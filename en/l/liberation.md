@@ -1,4 +1,5 @@
 # Philosophy of Liberation
+
 **First published Thu Jan 28, 2016; substantive revision Wed Oct 7, 2020**
 
 *Mendieta, Eduardo*
@@ -131,21 +132,17 @@ To close, like most vibrant and still alive currents in world philosophy, the ph
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liberation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/liberation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=liberation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/liberation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liberation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/liberation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=liberation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/liberation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Latin American Philosophy](http://www.iep.utm.edu/latin-am/)
-- [Philosophy in Latin America](https://www.rep.routledge.com/articles/latin-america-philosophy-in)
-- [Proyecto Ensayo Hispánico](http://www.ensayistas.org/)
+* [Latin American Philosophy](http://www.iep.utm.edu/latin-am/)
+* [Philosophy in Latin America](https://www.rep.routledge.com/articles/latin-america-philosophy-in)
+* [Proyecto Ensayo Hispánico](http://www.ensayistas.org/)
 
 ## Related Entries
 
-Chile: philosophy in | Latin American Philosophy | Latin American Philosophy: metaphilosophical foundations
+[Chile: philosophy in](../p/philosophy-chile.md) | [Latin American Philosophy](../l/latin-american-philosophy.md) | [Latin American Philosophy: metaphilosophical foundations](../l/latin-american-metaphilosophy.md)
 
 ## Notes（原文脚注）
 
@@ -249,7 +246,7 @@ Chile: philosophy in | Latin American Philosophy | Latin American Philosophy: me
 
 [^gracia-2004]: Gracia, Jorge J.E. and Elizabeth Millán-Zaibert (eds), 2004, *Latin American Philosophy for the 21st Century*: The Human Condition, Values, and the Search for Identity. Amherst, NY: Prometheus Books.
 
-[^gracia-2013]: Gracia, Jorge J.E. and Manuel Vargas, 2013, “Latin American Philosophy”, in *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/latin-american-philosophy/](https://plato.stanford.edu/archives/fall2013/entries/latin-american-philosophy/)>.
+[^gracia-2013]: Gracia, Jorge J.E. and Manuel Vargas, 2013, “Latin American Philosophy”, in *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/latin-american-philosophy/](../l/latin-american-philosophy.md)>.
 
 [^grant-2020]: Grant, Silva, 2020, “Liberation Philosophy” in Robert Eli Sanchez (ed.), *Latin American and Latinx Philosophy: A Collaborative Introduction*, New York and London: Routledge, 137–160.
 

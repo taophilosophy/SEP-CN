@@ -1,4 +1,5 @@
 # Lambert of Auxerre
+
 **First published Wed Apr 3, 2024**
 
 *Uckelman, Sara L.*
@@ -25,9 +26,9 @@ No other works, logical or otherwise, by this author have been identified.
 
 The identity of the author of the text *Summa Lamberti* is uncertain, beyond that he was named Lambert (this attribution occurs in at least four of the manuscripts, and was repeated by later chroniclers and historians, Maloney 2015: xvi)[^maloney-2015]. Three of the manuscripts differ on the further differentiation they give (de Libera 1981: 229)[^libera-1981]:
 
-- In MS Troyes 2402, f. 88v, he is called *magistri Lamberti di Liniaco castro,* “Master Lambert of Ligny-le-Châtel”.
-- In MS Cambridge 210, f. 47rb, he is called *magistri Lamberti fratris de Sancto Victore sive Sancti Victoris*, “Master Lambert, brother of Saint-Victor”.
-- In MS Padova 647, f. 131v, he is called *fratre de ordine Predicatorum qui vocatus fuerat Lambertus*, “a brother of the Order of the Preachers, who was called Lambert”.
+* In MS Troyes 2402, f. 88v, he is called *magistri Lamberti di Liniaco castro,* “Master Lambert of Ligny-le-Châtel”.
+* In MS Cambridge 210, f. 47rb, he is called *magistri Lamberti fratris de Sancto Victore sive Sancti Victoris*, “Master Lambert, brother of Saint-Victor”.
+* In MS Padova 647, f. 131v, he is called *fratre de ordine Predicatorum qui vocatus fuerat Lambertus*, “a brother of the Order of the Preachers, who was called Lambert”.
 
 Medieval historians from the fifteenth century onwards identified the author as a canon of Auxerre, and a member of the Dominican order (Maloney 2015: xvii; Pignon 1936: 31)[^maloney-2015][^pignon-1936]; Alessio in his edition of the *Summa* identified the brother of Auxerre with the Lambert from Ligny (Maloney 2015: xvi)[^maloney-2015]. Assuming this identification is correct, there are two competing biographies of Lambert that have been offered:
 
@@ -134,19 +135,15 @@ These twelfth-century and earlier thirteenth-century sources may be responsible 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lambert-auxerre). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lambert-auxerre/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lambert-auxerre&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lambert-auxerre/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lambert-auxerre" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lambert-auxerre/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lambert-auxerre&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lambert-auxerre/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Logic Museum: Lambert of Lagny](https://www.logicmuseum.com/wiki/Lambert_of_Lagny)
+* [Logic Museum: Lambert of Lagny](https://www.logicmuseum.com/wiki/Lambert_of_Lagny)
 
 ## Related Entries
 
-Albert the Great [= Albertus Magnus] | Bacon, Roger | Kilwardby, Robert | Peter of Spain [= Petrus Hispanus] | terms, properties of: medieval theories of | William of Sherwood
+[Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [Bacon, Roger](../r/roger-bacon.md) | [Kilwardby, Robert](../r/robert-kilwardby.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md) | [William of Sherwood](../w/william-sherwood.md)
 
 [^lambert-1971]: Lambert, [Logica/Alessio] *Logica (Summa Lamberti)* (Pubblicazioni della Facoltà di lettere e filosofia dell’Università di Milano, 59; Sezione a cura dell’Istituto di storia della filosofia. [Pubblicaziono] 19), Franco Alessio (ed.), Firenze: La nuova Italia, 1971.
 

@@ -1,4 +1,5 @@
 # Stanisław Leśniewski
+
 **First published Fri Nov 23, 2007; substantive revision Tue Sep 1, 2020**
 
 *Simons, Peter*
@@ -20,7 +21,7 @@ According to Leśniewski’s dissertation and first paper, all positive existent
 Leśniewski saves appearances, which are that some existential propositions are true and others are false, by proposing a normative schema that propositions should fulfill to be proper expressions of the thought intended. Every proposition is to represent the possessing by the object(s) denoted by the subject of the properties connoted by the predicate. Sentences which fail to conform to this norm are improper or inadequate, and should be replaced by proper alternatives. For example ‘People exist’, which is true but is intended to be synthetic, should be expressed as ‘Some beings are people’, while ‘A square circle does not exist’ should be expressed by ‘No being is a square circle’. Here is a table of some of the equivalences:
 
 | **Inadequate Expression** | **Adequate Alternative** |
-| --- | --- |
+| ------------------------- | ------------------------ |
 | Only objects $A$ exist | All beings are objects $A$ |
 | Objects $A$ exist | Some beings are objects $A$ |
 | Object $A$ exists | One (a certain) being is object $A$ |
@@ -312,19 +313,15 @@ Secondary literature is mainly scattered across journals, but the most useful co
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lesniewski). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lesniewski/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lesniewski&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lesniewski/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lesniewski" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lesniewski/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lesniewski&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lesniewski/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Stanislaw Lesniewski’s Logical Systems: Protothetic, Ontology, Mereology](https://www.ontology.co/lesniewskis.htm#maincontent), maintained by Raul Corazzon
+* [Stanislaw Lesniewski’s Logical Systems: Protothetic, Ontology, Mereology](https://www.ontology.co/lesniewskis.htm#maincontent), maintained by Raul Corazzon
 
 ## Related Entries
 
-definitions | logic: classical | Lvov-Warsaw School | mereology | nominalism: in metaphysics | quantifiers and quantification | Tarski, Alfred | types and tokens
+[definitions](../d/definitions.md) | [logic: classical](../l/logic-classical.md) | [Lvov-Warsaw School](../l/lvov-warsaw.md) | [mereology](../m/mereology.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | [quantifiers and quantification](../q/quantification.md) | [Tarski, Alfred](../t/tarski.md) | [types and tokens](../t/types-tokens.md)
 
 [^przyczynek-1911]: Przyczynek do analizy zdań egzystencjalnych [Contributions to the Analysis of Existential Propositions], *Przegląd Filozoficzny*, 14 (1911), 329–345.
 

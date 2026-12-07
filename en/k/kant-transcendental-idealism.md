@@ -1,4 +1,5 @@
 # Kant’s Transcendental Idealism
+
 **First published Fri Mar 4, 2016**
 
 *Stang, Nicholas F.*
@@ -9,11 +10,11 @@ In the *Critique of Pure Reason* Kant argues that space and time are merely form
 
 In the first edition (A) of the *Critique of Pure Reason*, published in 1781, Kant argues for a surprising set of claims about space, time, and objects:
 
-- Space and time are merely the forms of our sensible intuition of objects. They are not beings that exist independently of our intuition (things in themselves), nor are they properties of, nor relations among, such beings. (A26, A33)
-- The objects we intuit in space and time are appearances, not objects that exist independently of our intuition (things in themselves). This is also true of the mental states we intuit in introspection; in “inner sense” (introspective awareness of my inner states) I intuit only how I appear to myself, not how I am “in myself”. (A37–8, A42)
-- We can only cognize objects that we can, in principle, intuit. Consequently, we can only cognize objects in space and time, appearances. We cannot cognize things in themselves. (A239)
-- Nonetheless, we can think about things in themselves using the categories (A254).
-- Things in themselves affect us, activating our sensible faculty (A190, A387).[^note-1]
+* Space and time are merely the forms of our sensible intuition of objects. They are not beings that exist independently of our intuition (things in themselves), nor are they properties of, nor relations among, such beings. (A26, A33)
+* The objects we intuit in space and time are appearances, not objects that exist independently of our intuition (things in themselves). This is also true of the mental states we intuit in introspection; in “inner sense” (introspective awareness of my inner states) I intuit only how I appear to myself, not how I am “in myself”. (A37–8, A42)
+* We can only cognize objects that we can, in principle, intuit. Consequently, we can only cognize objects in space and time, appearances. We cannot cognize things in themselves. (A239)
+* Nonetheless, we can think about things in themselves using the categories (A254).
+* Things in themselves affect us, activating our sensible faculty (A190, A387).[^note-1]
 
 In the “Fourth Paralogism” Kant defines “transcendental idealism”:
 
@@ -163,7 +164,7 @@ One main source of the phenomenalist reading is the A Edition “Fourth Paralogi
 
 Given its brevity, the “Refutation of Idealism”, added to the “Postulates of empirical thinking in general” in the B Edition, is, line for line, one of the most thoroughly commented upon passages in all of Kant’s writings.[^note-19] Kant’s argument, very briefly, is that the existence of objects in space outside me (“empirically external” objects) is a condition on the possibility of my being conscious of the determinate temporal relations of my inner states. Consequently, it is impossible to be a self-conscious subject without there existing objects in space outside of me, and in being conscious of the temporal relations of my inner states I am immediately conscious of the existence of these objects.[^note-20] The problem of “problematic idealism”—how can I infer the existence of objects outside of me on the basis of my immediate knowledge of my inner states?—is based on a false premise.
 
-Nothing about this conclusion, or how Kant argues for it, is *prima facie* incompatible with a qualified phenomenalist reading of transcendental idealism, or even a strong phenomenalist one.[^note-21] It may be incompatible with “identity” phenomenalism, since Kant argues that self-consciousness requires the existence of permanent objects in space, yet there is no permanent representation in the mind (B278). If objects just are representations, it follows that none of them are permanent.[^note-22] At B274 Kant makes it clear that the “idealism” that he intends to refute is idealism as he defined it in the *Prolegomena* and the “Fourth A Paralogism”: the claim that objects in space do not exist (dogmatic idealism) or at least that we do not know whether they exist (problematic idealism). The sense of idealism that is at issue in the phenomenalist reading—empirical objects exist, and exist in virtue of the contents of experience—is not, apparently, addressed here. On an extreme phenomenalist reading, all there is to the existence of empirical objects in space is our having appropriately unified experiences of them. The phenomenalist can interpret Kant’s argument in the “Refutation” as an argument that consciousness of the temporal relations of my inner states requires that these inner states constitute appropriately unified experiences. Consequently, self-consciousness requires the existence of objects in space (spatially) outside me.[^note-23] ^{,} [^note-24]
+Nothing about this conclusion, or how Kant argues for it, is *prima facie* incompatible with a qualified phenomenalist reading of transcendental idealism, or even a strong phenomenalist one.[^note-21] It may be incompatible with “identity” phenomenalism, since Kant argues that self-consciousness requires the existence of permanent objects in space, yet there is no permanent representation in the mind (B278). If objects just are representations, it follows that none of them are permanent.[^note-22] At B274 Kant makes it clear that the “idealism” that he intends to refute is idealism as he defined it in the *Prolegomena* and the “Fourth A Paralogism”: the claim that objects in space do not exist (dogmatic idealism) or at least that we do not know whether they exist (problematic idealism). The sense of idealism that is at issue in the phenomenalist reading—empirical objects exist, and exist in virtue of the contents of experience—is not, apparently, addressed here. On an extreme phenomenalist reading, all there is to the existence of empirical objects in space is our having appropriately unified experiences of them. The phenomenalist can interpret Kant’s argument in the “Refutation” as an argument that consciousness of the temporal relations of my inner states requires that these inner states constitute appropriately unified experiences. Consequently, self-consciousness requires the existence of objects in space (spatially) outside me.[^note-23] <sup>,</sup> [^note-24]
 
 #### 2.4.6 General note to the principles
 
@@ -227,7 +228,7 @@ Elsewhere, he sheds further light on the coherence relation that defines univers
 
 > In space and time, however, the empirical truth of appearances is satisfactorily secured, and sufficiently distinguished from its kinship with dreams, if both are correctly and thoroughly connected up according to empirical laws in one experience. Accordingly, the objects of experience are never given in themselves, but only in experience, and they do not exist at all outside it. (A493/B521)
 
-Perception *P*_{*n*} coheres with perceptions *P*₁ through *P*_{*n*−1} to the extent that the causal laws observed in *P*₁ through *P*_{*n*−1} are observed in *P*_{*n*}. This gives us reason to exclude hallucinatory perceptions from universal experience: hallucinatory perceptions involve apparent violations of the causal laws that are observed to hold in our “waking” perceptions, so they do not cohere with those other perceptions.
+Perception *P*<sub>*n*</sub> coheres with perceptions *P*₁ through *P*<sub>*n*−1</sub> to the extent that the causal laws observed in *P*₁ through *P*<sub>*n*−1</sub> are observed in *P*<sub>*n*</sub>. This gives us reason to exclude hallucinatory perceptions from universal experience: hallucinatory perceptions involve apparent violations of the causal laws that are observed to hold in our “waking” perceptions, so they do not cohere with those other perceptions.
 
 We know *a priori* something very general about the form of universal experience, of course: it will be spatiotemporal and the principles of experience (applications of the categories) will hold in it. But that does not determine the determinate *a posteriori* content of universal experience, and the idea of a qualified phenomenalist analysis of empirical objects is to hold that their existence and empirical properties are (partly and wholly, respectively) grounded in that fully determinate *a posteriori* content. So we might begin with the following analysis:
 
@@ -255,12 +256,12 @@ To fully develop such a view, a lot more would have to be said about exactly how
 
 Since the Feder-Garve objection to Kant has been around almost as long as the *Critique* itself, many objections to broadly phenomenalist readings of Kant’s idealism have accumulated. Perhaps the most comprehensive list of such objections is given by Allais (2004)[^allais-2004]. They include:
 
-- *“*Kant’s claim that his notion of appearance implies that there is something that appears”. We have already discussed how the qualified phenomenalist can accommodate this point.
-- *“*Empirically real objects and the space they inhabit are public”. Allais seems to assume that, on a phenomenalist analysis of objects in space, objects are “private”, meaning the objects each subject perceives are constituted by sense data of that subject, which, by definition, cannot be perceived by other subjects. But the qualified phenomenalist conception of universal experience sketched above is explicitly “non-private” in this sense; it is based on the perceptions of *all* subjects.
-- “Kant’s distinction between primary and secondary qualities”. However, the qualified phenomenalist can claim that while our perceptions represent objects as having secondary qualities, the best scientific theory justified by the totality of those perceptions (universal experience) does not represent them as having those properties, because there is a better theory available: objects do not possess such properties but do possess powers to cause us to perceive them as having such properties. There is, in principle, no barrier to a qualified phenomenalist allowing the distinction between primary and secondary qualities.
-- “Kant’s realism about the unobservable entities of theoretical science”. Kant is a scientific realist, in that he accepts the existence of unobservable entities posited by our best physical theories (magnetic matter, Newtonian “lamellae”). Allais thinks this is incompatible with a phenomenalist reading, but it is compatible with the conception of universal experience developed in the previous section. If universal experience has the content of the scientific theory best justified by our perceptions, then universal experience can represent unobservable (=unperceivable) objects (cf. Allison (2004: 46)[^allison-2004]) who also objects that phenomenalism is incompatible with Kant’s empirical realism).
-- “Empirically real objects exist through time and unperceived, and are in causal relations”. The fact that empirically real objects exist through time while unperceived might be thought to pose a problem for phenomenalism, although it should be remembered that Berkeley (at least on some readings) is a phenomenalist and yet accepts that objects exist while unperceived (although he denies that they stand in causal relations). So it isn’t clear why Allais think this is incompatible with phenomenalism. And it clearly is compatible with the conception of universal experience developed in the previous section: experience represents objects as existing through time and unperceived, because a theory that represents them as existing only when perceived would be far less unified and lawful.
-- “We do not know what ideas are in themselves”. Allais’s idea seems to be that the phenomenalist is committed to grounding empirical objects not in “empirical ideas” (temporally ordered mental states available in conscious introspection) but in “noumenal ideas” (the non-temporal states of the subject in itself). But it is unclear why; the phenomenalist conception of experience developed in the previous section explicitly grounds the *a posteriori* content of universal experience in “empirical” ideas, the totality of subjects’ perceptions.[^note-30]
+* *“*Kant’s claim that his notion of appearance implies that there is something that appears”. We have already discussed how the qualified phenomenalist can accommodate this point.
+* *“*Empirically real objects and the space they inhabit are public”. Allais seems to assume that, on a phenomenalist analysis of objects in space, objects are “private”, meaning the objects each subject perceives are constituted by sense data of that subject, which, by definition, cannot be perceived by other subjects. But the qualified phenomenalist conception of universal experience sketched above is explicitly “non-private” in this sense; it is based on the perceptions of *all* subjects.
+* “Kant’s distinction between primary and secondary qualities”. However, the qualified phenomenalist can claim that while our perceptions represent objects as having secondary qualities, the best scientific theory justified by the totality of those perceptions (universal experience) does not represent them as having those properties, because there is a better theory available: objects do not possess such properties but do possess powers to cause us to perceive them as having such properties. There is, in principle, no barrier to a qualified phenomenalist allowing the distinction between primary and secondary qualities.
+* “Kant’s realism about the unobservable entities of theoretical science”. Kant is a scientific realist, in that he accepts the existence of unobservable entities posited by our best physical theories (magnetic matter, Newtonian “lamellae”). Allais thinks this is incompatible with a phenomenalist reading, but it is compatible with the conception of universal experience developed in the previous section. If universal experience has the content of the scientific theory best justified by our perceptions, then universal experience can represent unobservable (=unperceivable) objects (cf. Allison (2004: 46)[^allison-2004]) who also objects that phenomenalism is incompatible with Kant’s empirical realism).
+* “Empirically real objects exist through time and unperceived, and are in causal relations”. The fact that empirically real objects exist through time while unperceived might be thought to pose a problem for phenomenalism, although it should be remembered that Berkeley (at least on some readings) is a phenomenalist and yet accepts that objects exist while unperceived (although he denies that they stand in causal relations). So it isn’t clear why Allais think this is incompatible with phenomenalism. And it clearly is compatible with the conception of universal experience developed in the previous section: experience represents objects as existing through time and unperceived, because a theory that represents them as existing only when perceived would be far less unified and lawful.
+* “We do not know what ideas are in themselves”. Allais’s idea seems to be that the phenomenalist is committed to grounding empirical objects not in “empirical ideas” (temporally ordered mental states available in conscious introspection) but in “noumenal ideas” (the non-temporal states of the subject in itself). But it is unclear why; the phenomenalist conception of experience developed in the previous section explicitly grounds the *a posteriori* content of universal experience in “empirical” ideas, the totality of subjects’ perceptions.[^note-30]
 
 Allais appears to have conflated phenomenalist readings of Kant in general with the “strong” phenomenalism (or even identity phenomenalism) discussed in section 2, and one, moreover, that identifies experience with mere perception.
 
@@ -618,19 +619,19 @@ While Langton initially explains her view in a way that suggests an identity rea
 
 Some scholars have defended what might initially seem like a contradiction in terms: a phenomenalist “one object” (identity) interpretation of appearances and things in themselves.[^note-61] On such a view, the appearance and the thing in itself are one and the same object, but considered with respect to different properties: the properties we experience the object as having, and the properties it has. On this interpretation, Kant is qualified phenomenalist because he holds that:
 
-(*Phenomenalism_{P}*) The core physical properties of objects in space are grounded in the contents of our experience of them.
+(*Phenomenalism<sub>P</sub>*) The core physical properties of objects in space are grounded in the contents of our experience of them.
 
 His attitude to:
 
-(*Phenomenalism_{E}*) The existence of objects in space is ground partly or wholly in the contents of our experience of them.
+(*Phenomenalism<sub>E</sub>*) The existence of objects in space is ground partly or wholly in the contents of our experience of them.
 
 depends upon how we read it, on this interpretation. On the one hand, we can understand it either as the “*de re*” claim
 
-(*Phenomenalism*_{E}\*) (*x*)(*x* is an object in space ⊃ the existence of *x* is partly or wholly grounded in our experience of *x*)
+(*Phenomenalism*<sub>E</sub>\*) (*x*)(*x* is an object in space ⊃ the existence of *x* is partly or wholly grounded in our experience of *x*)
 
 in which case Kant would reject it, because each such object in space is also a thing in itself and, as such, does not depend for its existence on our experience of it. On the other hand, we could understand it as the *de dicto* claim
 
-(*Phenomenalism*_{E}\*\*) The fact that there are objects in space is partly or wholly grounded in our experience of objects in space.
+(*Phenomenalism*<sub>E</sub>\*\*) The fact that there are objects in space is partly or wholly grounded in our experience of objects in space.
 
 in which case Kant would accept it, because there being objects in space depends upon our experiencing objects as in space.
 
@@ -646,11 +647,7 @@ But the conjunction of this and (P2) does not entail (C); they are compatible wi
 
 We have seen some reasons to think that the resolutely anti-phenomenalist reading of Langton (1998)[^langton-1998] and the phenomenalist reading can be re-interpreted as, respectively, a non-identity reading and an identity reading. One reaction would be to conclude that the interpretive options are simply more complex than is usually appreciated:
 
-|   | **Non-Identity** | **Identity** |   |
-| --- | --- | --- | --- |
-| **Epistemic** | **Metaphysical** |   |   |
-| **Phenomenalist** | Aquila (1983)[^aquila-1983], Van Cleve (1999)[^van-1999], cf. section 3 | N/A | Adickes (1924)[^adickes-1924], Westphal (1968)[^westphal-1968] |
-| **Anti-phenomenalist** | Alternate version of Langton | Allison (1983/2004), Bird (1962)[^bird-1962], Prauss (1974)[^prauss-1974] | Langton (1998)[^langton-1998], Allais (2006)[^allais-2006] |
+<table> <tr> <td rowspan="2"></td> <td rowspan="2"><strong>Non-Identity</strong></td> <td colspan="2"><strong>Identity</strong></td> </tr> <tr> <td><strong>Epistemic</strong> </td> <td><strong>Metaphysical</strong> </td> </tr> <tr> <td><strong>Phenomenalist</strong> </td> <td>Aquila (1983)[^aquila-1983], Van Cleve (1999)[^van-1999], cf. section 3 </td> <td>N/A </td> <td>Adickes (1924)[^adickes-1924], Westphal (1968)[^westphal-1968] </td> </tr> <tr> <td><strong>Anti-phenomenalist</strong> </td> <td>Alternate version of Langton </td> <td>Allison (1983/2004), Bird (1962)[^bird-1962], Prauss (1974)[^prauss-1974] </td> <td>Langton (1998)[^langton-1998], Allais (2006)[^allais-2006] </td> </tr> </table>
 
 *Table 1*
 
@@ -662,11 +659,7 @@ Furthermore, Henry Allison has recently argued that even his view is neutral on 
 
 Allison’s idea is that the distinction between the empirical and the transcendental standpoint is a distinction between how they consider objects *as a whole*, not how they consider particular objects. The Epistemic reading is not committed to Identity, but neither is it committed to Non-Identity. So an Identity version of the Epistemic reading is possible (according to which we can consider each object individually from either standpoint), as is an Epistemic reading that is neither an Identity nor a Non-Identity reading (on which we remain agnostic as to whether objects considered from one standpoint are numerically identical to objects considered from another).[^note-62] So we might conclude that our interpretive options are even more numerous than we initially thought:
 
-|   | **Neither Identity nor Non-Identity** | **Non-Identity** | **Identity** |   |
-| --- | --- | --- | --- | --- |
-| **Epistemic** | **Metaphysical** |   |   |   |
-| **Phenomenalist** | N/A | Aquila (1983)[^aquila-1983], Van Cleve (1999)[^van-1999], cf. section 3 | N/A | Adickes (1924)[^adickes-1924], Westphal (1968)[^westphal-1968] |
-| **Anti-phenomenalist** | Allison (1983/2004) | Alternate version of Langton | Bird (1962)[^bird-1962], Prauss (1974)[^prauss-1974], alternate version of Allison (1983/2004), | Langton (1998)[^langton-1998], Allais (2006)[^allais-2006] |
+<table> <tr> <td rowspan="2"></td> <td rowspan="2"><strong>Neither Identity nor Non-Identity</strong> </td> <td rowspan="2"><strong>Non-Identity</strong> </td> <td colspan="2"><strong>Identity</strong> </td> </tr> <tr> <td><strong>Epistemic</strong> </td> <td><strong>Metaphysical</strong> </td> </tr> <tr> <td><strong>Phenomenalist</strong> </td> <td>N/A </td> <td>Aquila (1983)[^aquila-1983], Van Cleve (1999)[^van-1999], cf. section 3 </td> <td>N/A </td> <td>Adickes (1924)[^adickes-1924], Westphal (1968)[^westphal-1968] </td> </tr> <tr> <td><strong>Anti-phenomenalist</strong> </td> <td>Allison (1983/2004)</td> <td>Alternate version of Langton </td> <td>Bird (1962)[^bird-1962], Prauss (1974)[^prauss-1974], alternate version of Allison (1983/2004), </td> <td>Langton (1998)[^langton-1998], Allais (2006)[^allais-2006] </td> </tr> </table>
 
 *Table 2*
 
@@ -674,10 +667,7 @@ But notice we now have doubling of interpretations: identity and non-identity ve
 
 However, if one thinks that claims of identity between appearances and things in themselves are contentless (see section 5.1), at least outside of the context of practical philosophy, then the menu of interpretive options will appear as:
 
-| **Phenomenalist** | **Anti-Phenomenalist** |   |
-| --- | --- | --- |
-| **Epistemic** | **Metaphysical** |   |
-| Aquila (1983)[^aquila-1983], Van Cleve (1999)[^van-1999], Adickes (1924)[^adickes-1924], Westphal (1968)[^westphal-1968], cf. section 3 | Allison (1983/2004), Bird (1962)[^bird-1962], Prauss (1974)[^prauss-1974] | Langton (1998)[^langton-1998], Allais (2006)[^allais-2006] |
+<table> <tr> <td rowspan="2"><strong>Phenomenalist</strong> </td> <td colspan="2"><strong>Anti-Phenomenalist</strong> </td> </tr> <tr> <td><strong>Epistemic</strong> </td> <td><strong>Metaphysical</strong> </td> </tr> <tr> <td>Aquila (1983)[^aquila-1983], Van Cleve (1999)[^van-1999], Adickes (1924)[^adickes-1924], Westphal (1968)[^westphal-1968], cf. section 3 </td> <td>Allison (1983/2004), Bird (1962)[^bird-1962], Prauss (1974)[^prauss-1974] </td> <td>Langton (1998)[^langton-1998], Allais (2006)[^allais-2006] </td> </tr> </table>
 
 *Table 3*
 
@@ -761,20 +751,16 @@ We refer to certain Kantian works by the following abbreviations:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-transcendental-idealism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-transcendental-idealism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-transcendental-idealism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-transcendental-idealism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-transcendental-idealism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-transcendental-idealism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-transcendental-idealism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-transcendental-idealism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Immanuel Kant Corpora (in German)](http://www.korpora.org/kant/)
-- [Kant Papers.org](http://kantpapers.org/)
+* [Immanuel Kant Corpora (in German)](http://www.korpora.org/kant/)
+* [Kant Papers.org](http://kantpapers.org/)
 
 ## Related Entries
 
-Kant, Immanuel | Kant, Immanuel: view of mind and consciousness of self | Kant, Immanuel: views on space and time
+[Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: view of mind and consciousness of self](../k/kant-mind.md) | [Kant, Immanuel: views on space and time](../k/kant-spacetime.md)
 
 ## Notes（原文脚注）
 
@@ -932,19 +918,19 @@ But assuming that classes of properties are *entities* then “phenomena” and 
 
 [^note-64]: For more on intellectual intuition in the *Critique* see Bxl, B145, B150, A 252/B 308–9, and A 256/B 311–12.A279/B335, B308 and Kant’s marginal notes in his own copy (*E* CXXX and CXXXI at A248; Ak. 23:36; *E* CXXXVII at A253, Ak. 23:49). The *locus classicus* for intellectual intuition and the closely notion of intuitive intellect [*intuitiver Verstand*] is the *Critique of Judgment*, §76–77 (Ak. 5:401–410). For critical commentary see Gram (1981)[^gram-1981], Westphal (2000)[^westphal-2000], and Förster (2012: 140–143)[^förster-2012].
 
-[^note-65]: 65\. With one qualification: Berkeley, of course, does believe that God is “transcendentally external” (in Kant’s sense) but would deny, arguably, that God is an object for us, for we do not have an idea of God. We do have a *notion* of God, according to Berkeley, but Berkeley’s doctrine of non-sensory notions lies far outside the scope of this article.
+[^note-65]: 65. With one qualification: Berkeley, of course, does believe that God is “transcendentally external” (in Kant’s sense) but would deny, arguably, that God is an object for us, for we do not have an idea of God. We do have a *notion* of God, according to Berkeley, but Berkeley’s doctrine of non-sensory notions lies far outside the scope of this article.
 
-[^note-66]: 66\. It seems independently implausible that at 4:289 by “objects outside us” Kant means things in themselves. Kant often distinguishes between two forms of idealism: dogmatic idealism (which denies the existence of outer objects) and problematic idealism (which is agnostic about the existence of outer objects). Immediately after the definition of idealism at 4:289 Kant reminds us that we cannot know things in themselves. So if he mean “objects outside us” to refer to things in themselves, he would just have committed himself to problematic idealism, but Kant consistently argues that transcendental idealism is the only way to *avoid* problematic idealism. The issue of idealism, for Kant, is an issue about objects in space.
+[^note-66]: 66. It seems independently implausible that at 4:289 by “objects outside us” Kant means things in themselves. Kant often distinguishes between two forms of idealism: dogmatic idealism (which denies the existence of outer objects) and problematic idealism (which is agnostic about the existence of outer objects). Immediately after the definition of idealism at 4:289 Kant reminds us that we cannot know things in themselves. So if he mean “objects outside us” to refer to things in themselves, he would just have committed himself to problematic idealism, but Kant consistently argues that transcendental idealism is the only way to *avoid* problematic idealism. The issue of idealism, for Kant, is an issue about objects in space.
 
-[^note-67]: 67\. This point is, arguably, missed by the discussion of B70–1 in Allison 2004: 25.
+[^note-67]: 67. This point is, arguably, missed by the discussion of B70–1 in Allison 2004: 25.
 
-[^note-68]: 68\. Beiser (2002: 98–99)[^beiser-2002] anticipates this objection and replies, on Kant’s behalf, that even if Berkeley intended to establish the reality of objects in space, Kant could plausibly argue that he is committed to their being mere illusions. But Kant’s claim is that Berkeley’s idealism *is* the denial that objects exist in space. It is not germane for Kant to argue that Berkeley’s idealism entails, given Kantian premises about what constitutes the difference between truth and illusion, that objects are illusory.
+[^note-68]: 68. Beiser (2002: 98–99)[^beiser-2002] anticipates this objection and replies, on Kant’s behalf, that even if Berkeley intended to establish the reality of objects in space, Kant could plausibly argue that he is committed to their being mere illusions. But Kant’s claim is that Berkeley’s idealism *is* the denial that objects exist in space. It is not germane for Kant to argue that Berkeley’s idealism entails, given Kantian premises about what constitutes the difference between truth and illusion, that objects are illusory.
 
-[^note-69]: 69\. In the second *Critique* Kant does identify Hume as a transcendental realist (Ak. 5:53); Beiser (2002)[^beiser-2002], however, argues that this is because Kant knew Hume only from the first *Enquiry* and was thus unaware of the phenomenalist elements in the *Treatise*.
+[^note-69]: 69. In the second *Critique* Kant does identify Hume as a transcendental realist (Ak. 5:53); Beiser (2002)[^beiser-2002], however, argues that this is because Kant knew Hume only from the first *Enquiry* and was thus unaware of the phenomenalist elements in the *Treatise*.
 
-[^note-70]: 70\. The only evidence Allison gives for this claim are some texts (quoted earlier) in which Kant calls transcendental realism the ‘common prejudice’ and a passage from his notes for the *What real progress?* essay in which Kant claims that all philosophy before the *Critique* was essentially the same (Ak. 20: 287, 377).
+[^note-70]: 70. The only evidence Allison gives for this claim are some texts (quoted earlier) in which Kant calls transcendental realism the ‘common prejudice’ and a passage from his notes for the *What real progress?* essay in which Kant claims that all philosophy before the *Critique* was essentially the same (Ak. 20: 287, 377).
 
-[^note-71]: 71\. Cf. B71 and a long passage in the Pölitz lectures on theology (Ak. 28: 1053–4) where Kant expresses agnosticism about whether, after death, our separated souls might be able to cognize things in themselves.
+[^note-71]: 71. Cf. B71 and a long passage in the Pölitz lectures on theology (Ak. 28: 1053–4) where Kant expresses agnosticism about whether, after death, our separated souls might be able to cognize things in themselves.
 
 [^königlichen-1900]: [Ak.] Königlichen Preußischen (later Deutschen) Akademie der Wissenschaften (ed.), 1900–, *Kants gesammelte Schriften*, Berlin: Georg Reimer (later Walter De Gruyter).
 

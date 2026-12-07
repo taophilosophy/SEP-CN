@@ -1,4 +1,5 @@
 # Johann Gottlieb Fichte
+
 **First published Thu Aug 30, 2001; substantive revision Fri Feb 18, 2022**
 
 *Breazeale, Dan*
@@ -155,19 +156,15 @@ Editions of Fichte’s Complete Works in German
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=johann-fichte). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/johann-fichte/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=johann-fichte&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/johann-fichte/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=johann-fichte" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/johann-fichte/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=johann-fichte&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/johann-fichte/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The North American Fichte Society](http://digilib.bu.edu/nafs/)
+* [The North American Fichte Society](http://digilib.bu.edu/nafs/)
 
 ## Related Entries
 
-Hegel, Georg Wilhelm Friedrich | Kant, Immanuel | Maimon, Salomon | Reinhold, Karl Leonhard | Schelling, Friedrich Wilhelm Joseph von
+[Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Kant, Immanuel](../k/kant.md) | [Maimon, Salomon](../m/maimon.md) | [Reinhold, Karl Leonhard](../k/karl-reinhold.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md)
 
 [^johann-1834]: *Johann Gottlieb Fichtes nachgelassene Werke*, 3 volumes, I. H. Fichte (ed.), Bonn: Adolph-Marcus, 1834-35.
 

@@ -1,4 +1,5 @@
 # Japanese Confucian Philosophy
+
 **First published Tue May 20, 2008; substantive revision Mon Oct 3, 2022**
 
 *Tucker, John*
@@ -293,11 +294,7 @@ Along similar lines, the International Association for Japanese Philosophy (IAJP
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=japanese-confucian). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/japanese-confucian/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=japanese-confucian&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/japanese-confucian/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=japanese-confucian" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/japanese-confucian/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=japanese-confucian&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/japanese-confucian/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -305,7 +302,7 @@ Along similar lines, the International Association for Japanese Philosophy (IAJP
 
 ## Related Entries
 
-Chinese Philosophy: Chan Buddhism | Confucianism | Confucius | Daoism | Japanese Philosophy | Mencius | Xunzi
+[Chinese Philosophy: Chan Buddhism](../b/buddhism-chan.md) | Confucianism | [Confucius](../c/confucius.md) | [Daoism](../d/daoism.md) | [Japanese Philosophy](../j/japanese-philosophy.md) | [Mencius](../m/mencius.md) | [Xunzi](../x/xunzi.md)
 
 [^abe-1965]: Abe, Yoshio, 1965. *Nihon Shushigaku to Chōsen*, Tōkyō: Tōkyō daigaku shuppansha.
 

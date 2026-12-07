@@ -1,4 +1,5 @@
 # John of Salisbury
+
 **First published Wed Aug 10, 2016; substantive revision Wed Apr 27, 2022**
 
 *Bollermann, Karen, Nederman, Cary*
@@ -272,7 +273,7 @@ Tracing the philosophical lineage of John’s thought through his later works il
 #### Works by John of Salisbury
 
 | [A&B] | *Anselm & Becket: Two Canterbury Saints’ Lives by John of Salisbury*, R.E. Pepin (trans.), Toronto: Pontifical Institute of Medieval Studies, 2009. |
-| --- | --- |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [EMM] | *Entheticus maior et minor*, L. Van Laarhoven (ed.), 3 vols., Leiden: Brill, 1987. |
 | [FCP] | *Frivolities of Courtiers and Footprints of Philosophers*, J.B. Pike (ed.), Minneapolis: University of Minnesota Press, 1938. |
 | [HP] | *Historia Pontificalis*, M. Chibnall (ed.), rev. ed., Oxford: Oxford University Press, 1986. |
@@ -287,20 +288,16 @@ Tracing the philosophical lineage of John’s thought through his later works il
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=john-salisbury). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/john-salisbury/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=john-salisbury&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/john-salisbury/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=john-salisbury" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/john-salisbury/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=john-salisbury&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/john-salisbury/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Entry on John in the Catholic Encyclopedia (1910)](http://www.newadvent.org/cathen/08478b.htm)
-- [Medieval Sourcebook’s selections from *Policraticus*, Book 4](http://legacy.fordham.edu/halsall/source/salisbury-poli4.html)
+* [Entry on John in the Catholic Encyclopedia (1910)](http://www.newadvent.org/cathen/08478b.htm)
+* [Medieval Sourcebook’s selections from *Policraticus*, Book 4](http://legacy.fordham.edu/halsall/source/salisbury-poli4.html)
 
 ## Related Entries
 
-Abelard [Abailard], Peter | Aristotle | Augustine of Hippo | Cicero | Epicurus | Plato | political philosophy: medieval | skepticism: ancient | skepticism: medieval | universals: the medieval problem of
+[Abelard \[Abailard\], Peter](../a/abelard.md) | [Aristotle](../a/aristotle.md) | [Augustine of Hippo](../a/augustine.md) | [Cicero](../c/cicero.md) | [Epicurus](../e/epicurus.md) | [Plato](../p/plato.md) | [political philosophy: medieval](../m/medieval-political.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [skepticism: medieval](../s/skepticism-medieval.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 [^augustine-1995]: Augustine, *Against the Academicians*, P. King (ed.), Indianapolis: Hackett, 1995.
 

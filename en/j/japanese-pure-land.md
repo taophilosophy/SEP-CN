@@ -1,4 +1,5 @@
 # Japanese Pure Land Philosophy
+
 **First published Mon Nov 19, 2012; substantive revision Wed Sep 7, 2022**
 
 *Hirota, Dennis*
@@ -125,13 +126,13 @@ In addition, for convenience, I will discuss these issues under the headings of 
 
 The principal metaphysical question occasioned by Japanese Pure Land Buddhism arises most naturally concerning the meaning of a being’s birth in the Pure Land and the ontological status of Amida Buddha. Although Western researchers have often been confident in imposing substantialist assumptions on Pure Land thought, asserting, for example, that Hōnen and his followers thought of the Pure Land as a geographical place, and although many Pure Land Buddhists assume that past thinkers regarded the Dharmakara-Amida narrative as historical in a modern sense, in fact the dominant traditional motif in treating questions of the reality of Amida and the Pure Land reflects, not such notions as substance, identity, autonomy, and permanence, but an interactive, dynamic movement across provisional dichotomies of formless reality and form, enlightened wisdom and ignorance, transtemporality and time, buddha and sentient being. This thinking characterized by the discriminative perception of the world of beings rooted in the nondiscriminative apprehension of reality may be seen in relation to the question of the real existence of beings born in the Pure Land in the following passage from the sixth century Chinese Pure Land thinker Tanluan (476–542):
 
-- Question: In the Mahayana sutras and treatises it is frequently taught that sentient beings are in the final analysis unborn, like empty space. Why does Bodhisattva Vasubandhu express aspiration for “birth”?
-- Answer: The statement, “Sentient beings are unborn, like empty space,” is open to two interpretations. First, what ordinary people see—such as sentient beings, which they conceive as real, or the acts of being born and dying, which they view as real—is ultimately non-existent, like imaginary “tortoise fur,” or like empty space. Second, since all things are “born” from causal conditions, they are actually unborn; that is, they are non-existent, like empty space.
+* Question: In the Mahayana sutras and treatises it is frequently taught that sentient beings are in the final analysis unborn, like empty space. Why does Bodhisattva Vasubandhu express aspiration for “birth”?
+* Answer: The statement, “Sentient beings are unborn, like empty space,” is open to two interpretations. First, what ordinary people see—such as sentient beings, which they conceive as real, or the acts of being born and dying, which they view as real—is ultimately non-existent, like imaginary “tortoise fur,” or like empty space. Second, since all things are “born” from causal conditions, they are actually unborn; that is, they are non-existent, like empty space.
 
 The “birth” to which Bodhisattva Vasubandhu aspires refers to being born through causal conditions. Hence it is provisionally termed “birth.” This does not mean that there are real beings or that being born and dying is real, as ordinary people imagine.
 
-- Question: In what sense do you speak of birth in the Pure Land?
-- Answer: For the provisionally-called “person” in this world who practices the five gates of mindfulness, the preceding thought is the cause of the succeeding thought. The provisionally-called “person” of this defiled world and the provisionally-called “person” of the Pure Land cannot be definitely called the same or definitely called different. The same is true of preceding thought and succeeding thought. The reason is that if they were one and the same, then there would be no causality; if they were different, there would be no continuity. This principle is the gate of contemplating sameness and difference; it is discussed in detail in the treatises. (Shinran CWS, 1: 27–28)
+* Question: In what sense do you speak of birth in the Pure Land?
+* Answer: For the provisionally-called “person” in this world who practices the five gates of mindfulness, the preceding thought is the cause of the succeeding thought. The provisionally-called “person” of this defiled world and the provisionally-called “person” of the Pure Land cannot be definitely called the same or definitely called different. The same is true of preceding thought and succeeding thought. The reason is that if they were one and the same, then there would be no causality; if they were different, there would be no continuity. This principle is the gate of contemplating sameness and difference; it is discussed in detail in the treatises. (Shinran CWS, 1: 27–28)
 
 We see that from very early in the East Asian tradition, as well known in Japan, Pure Land thinkers applied the Mahayana logic of the nonduality and interpenetration of discriminative and nondiscriminative realms to Pure Land concepts.
 
@@ -283,22 +284,18 @@ Christianity challenged Japanese Buddhists by teaching a personal religiosity an
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=japanese-pure-land). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/japanese-pure-land/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=japanese-pure-land&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/japanese-pure-land/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=japanese-pure-land" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/japanese-pure-land/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=japanese-pure-land&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/japanese-pure-land/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Collected Works of Shinran](http://www.shinranworks.com/sitemap.htm), translations and glossary from The Collected Works of Shinran.
-- [Pure Land Buddhism WWW Virtual Library](http://www.pitaka.ch/vlpl.htm), maintained by Jerome Ducor, Musée d’ethnographie de genève. Bibliographies and links to some translations of basic Pure Land Buddhist texts.
-- [Muryoko: Journal of Shin Buddhism](http://www.nembutsu.info/links.htm), links to books and articles treating Shin Buddhism.
-- [Independent Shin Buddhist](http://www.nembutsu.info/indshin/), maintained by Dennis Hirota.
+* [The Collected Works of Shinran](http://www.shinranworks.com/sitemap.htm), translations and glossary from The Collected Works of Shinran.
+* [Pure Land Buddhism WWW Virtual Library](http://www.pitaka.ch/vlpl.htm), maintained by Jerome Ducor, Musée d’ethnographie de genève. Bibliographies and links to some translations of basic Pure Land Buddhist texts.
+* [Muryoko: Journal of Shin Buddhism](http://www.nembutsu.info/links.htm), links to books and articles treating Shin Buddhism.
+* [Independent Shin Buddhist](http://www.nembutsu.info/indshin/), maintained by Dennis Hirota.
 
 ## Related Entries
 
-Buddha | Japanese Philosophy | Japanese Philosophy: Kūkai | Japanese Philosophy: Kyoto School | Japanese Philosophy: Zen Buddhism | Nāgārjuna | Vasubandhu
+[Buddha](../b/buddha.md) | [Japanese Philosophy](../j/japanese-philosophy.md) | [Japanese Philosophy: Kūkai](../k/kukai.md) | [Japanese Philosophy: Kyoto School](../k/kyoto-school.md) | [Japanese Philosophy: Zen Buddhism](../j/japanese-zen.md) | [Nāgārjuna](../n/nagarjuna.md) | [Vasubandhu](../v/vasubandhu.md)
 
 [^genshin-1973]: Genshin, 1973. *The Teachings Essential for Rebirth : A Study of Genshin’s Ōjōyōshū*, Allan A. Andrews, Tokyo: Sophia University. Partial translation and outline of the seminal work of the Tendai Pure Land master.
 

@@ -1,4 +1,5 @@
 # Lvov-Warsaw School
+
 **First published Thu May 29, 2003; substantive revision Thu Nov 30, 2023**
 
 *Woleński, Jan*
@@ -204,20 +205,16 @@ The bibliography is divided into two sections. The first contains writings of th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lvov-warsaw). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lvov-warsaw/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lvov-warsaw&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lvov-warsaw/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lvov-warsaw" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lvov-warsaw/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lvov-warsaw&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lvov-warsaw/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Archiwum Cyfrowe](https://www.nac.gov.pl/) (National Digital Archives).
-- [The Lvov-Warsaw School Research Center](https://slw.uw.edu.pl/), University of Warsaw.
+* [Archiwum Cyfrowe](https://www.nac.gov.pl/) (National Digital Archives).
+* [The Lvov-Warsaw School Research Center](https://slw.uw.edu.pl/), University of Warsaw.
 
 ## Related Entries
 
-logic: many-valued | mereology | Tarski, Alfred | Tarski, Alfred: truth definitions
+[logic: many-valued](../l/logic-manyvalued.md) | [mereology](../m/mereology.md) | [Tarski, Alfred](../t/tarski.md) | [Tarski, Alfred: truth definitions](../t/tarski-truth.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Modal Logic
+
 **First published Tue Feb 29, 2000; substantive revision Mon Jan 23, 2023**
 
 *Garson, James*
@@ -12,16 +13,16 @@ Narrowly construed, modal logic studies reasoning that involves the use of the e
 A list describing the best known of these logics follows.
 
 | **Logic** | **Symbols** | **Expressions Symbolized** |
-| --- | --- | --- |
+| --------- | ----------- | -------------------------- |
 | Modal Logic | $\Box$ | It is necessary that … |
-|   | $\Diamond$ | It is possible that … |
+| | $\Diamond$ | It is possible that … |
 | Deontic Logic | $O$ | It is obligatory that … |
-|   | $P$ | It is permitted that … |
-|   | $F$ | It is forbidden that … |
+| | $P$ | It is permitted that … |
+| | $F$ | It is forbidden that … |
 | Temporal Logic | $G$ | It will always be the case that … |
-|   | $F$ | It will be the case that … |
-|   | $H$ | It has always been the case that … |
-|   | $P$ | It was the case that … |
+| | $F$ | It will be the case that … |
+| | $H$ | It has always been the case that … |
+| | $P$ | It was the case that … |
 | Doxastic Logic | $Bx$ | $x$ believes that … |
 | Epistemic Logic | $Kx$ | $x$ knows that … |
 
@@ -71,7 +72,7 @@ $O(OA\rightarrow A)$ is another deontic axiom that seems desirable. Although it 
 
 Controversy about iteration (repetition) of operators arises again in deontic logic. In some conceptions of obligation, $OOA$ just amounts to $OA$. ‘It ought to be that it ought to be’ is treated as a sort of stuttering; the extra ‘ought’s do not add anything new. So axioms are added to guarantee the equivalence of $OOA$ and $OA$. The more general iteration policy embodied in $\mathbf{S5}$ may also be adopted. However, there are conceptions of obligation where distinction between $OA$ and $OOA$ is preserved. The idea is that there are genuine differences between the obligations we *actually* have and the obligations we *should* adopt. So, for example, ‘it ought to be that it ought to be that $A$’ commands adoption of some obligation which may not actually be in place, with the result that $OOA$ can be true even when $OA$ is false.
 
-For a more detailed discussion, see the entry on deontic logic.
+For a more detailed discussion, see the entry on [deontic logic](../l/logic-deontic.md).
 
 ## 4. Temporal Logics
 
@@ -93,13 +94,13 @@ $$\begin{align*} GA\rightarrow GGA &\text{ and } HA\rightarrow HHA \\ GGA\righta
 
 It is interesting to note that certain combinations of past tense and future tense operators may be used to express complex tenses in English. For example, $FPA$, corresponds to sentence $A$ in the future perfect tense (as in ‘20 seconds from now the light will have changed’). Similarly, $PPA$ expresses the past perfect tense.
 
-For a more detailed discussion, see the entry on temporal logic.
+For a more detailed discussion, see the entry on [temporal logic](../l/logic-temporal.md).
 
 ## 5. Conditional and Relevance Logics
 
-The founder of modal logic, C. I. Lewis, defined a series of modal logics which did not have $\Box$ as a primitive symbol. Lewis was concerned to develop a logic of conditionals that was free of the so called Paradoxes of Material Implication, namely the classical theorems $A\rightarrow({\sim}A\rightarrow B)$ and $B\rightarrow(A\rightarrow B)$. He introduced the symbol $\fishhook$ for “strict implication” and developed logics where neither $A\fishhook ({\sim}A\fishhook B)$ nor $B\fishhook (A\fishhook B)$ is provable. The modern practice has been to define $A\fishhook B$ by $\Box(A\rightarrow B)$ and use modal logics governing $\Box$ to obtain similar results. However, the provability of such formulas as $(A \amp{\sim}A)\fishhook B$ in such logics seems at odds with concern for the paradoxes. Anderson and Belnap (1975) have developed systems $\mathbf{R}$ (for Relevance Logic) and $\mathbf{E}$ (for Entailment) which are designed to overcome such difficulties. These systems require revision of the standard systems of propositional logic. (See Mares (2004)[^mares-2004] and the entry on relevance logic.)
+The founder of modal logic, C. I. Lewis, defined a series of modal logics which did not have $\Box$ as a primitive symbol. Lewis was concerned to develop a logic of conditionals that was free of the so called Paradoxes of Material Implication, namely the classical theorems $A\rightarrow({\sim}A\rightarrow B)$ and $B\rightarrow(A\rightarrow B)$. He introduced the symbol $\fishhook$ for “strict implication” and developed logics where neither $A\fishhook ({\sim}A\fishhook B)$ nor $B\fishhook (A\fishhook B)$ is provable. The modern practice has been to define $A\fishhook B$ by $\Box(A\rightarrow B)$ and use modal logics governing $\Box$ to obtain similar results. However, the provability of such formulas as $(A \amp{\sim}A)\fishhook B$ in such logics seems at odds with concern for the paradoxes. Anderson and Belnap (1975) have developed systems $\mathbf{R}$ (for Relevance Logic) and $\mathbf{E}$ (for Entailment) which are designed to overcome such difficulties. These systems require revision of the standard systems of propositional logic. (See Mares (2004)[^mares-2004] and the entry on [relevance logic](../l/logic-relevance.md).)
 
-David Lewis (1973)[^lewis-1973], Robert Stalnaker (1968)[^stalnaker-1968], and others have developed conditional logics to handle counterfactual expressions, that is, expressions of the form ‘if $A$ *were* to happen then $B$ *would* happen’. (Kvart (1980) is another good source on the topic.) Counterfactual logics differ from those based on strict implication because the former reject while the latter accept contraposition.
+David Lewis (1973)[^lewis-1973], Robert Stalnaker (1968)[^stalnaker-1968], and others have developed [conditional logics](../l/logic-conditionals.md) to handle counterfactual expressions, that is, expressions of the form ‘if $A$ *were* to happen then $B$ *would* happen’. (Kvart (1980) is another good source on the topic.) Counterfactual logics differ from those based on strict implication because the former reject while the latter accept contraposition.
 
 ## 6. Possible Worlds Semantics
 
@@ -156,7 +157,7 @@ In this chart, systems are given by the list of their axioms. So, for example $\
 The following list indicates axioms, their names, and the corresponding conditions on the accessibility relation $R$, for axioms so far discussed in this encyclopedia entry.
 
 | **Name** | **Axiom** | **Condition on Frames** | **R is…** |
-| --- | --- | --- | --- |
+| -------- | --------- | ----------------------- | --------- |
 | $(D)$ | $\Box A\rightarrow \Diamond A$ | $\exists u wRu$ | Serial |
 | $(M)$ | $\Box A\rightarrow A$ | $wRw$ | Reflexive |
 | (4) | $\Box A\rightarrow \Box \Box A$ | $(wRv \amp vRu) \Rightarrow wRu$ | Transitive |
@@ -237,13 +238,13 @@ In possible worlds semantics, a sentence’s truth-value depended on the world a
 
 One of Kaplan’s most interesting observations is that some indexical sentences are contingent but at the same time analytically true. An example is (1).
 
-- (1) I am here now.
+* (1) I am here now.
 
 Just from the meaning of the words, you can see that (1) must be true in any context $c = \langle s, p, t\rangle$. After all, $c$ counts as a linguistic context just in case $s$ is a speaker who is at place $p$ at time $t$. Therefore (1) is true at $c$, and that means that the pattern of truth-values (1) has along the context dimension must be all Ts (given the possible world is held fixed). This suggests that the context dimension is apt for tracking analytic knowledge obtained from the mastery of our language. On the other hand, the possible-worlds dimension keeps track of what is necessary. Holding the context fixed, there there are possible worlds where (1) is false. For example, when $c = \langle$Jim Garson, Houston, 3:00 P.M. CST on 4/3/$2014\rangle$, (1) fails at $c$ in a possible world where Jim Garson is in Boston at 3:00 P.M. CST on 4/3/2014. It follows that ‘I am here now’ is a contingent analytic truth. Therefore, two-dimensional semantics can handle situations where necessity and analyticity come apart.
 
 Another example where bringing in two dimension is useful is in the logic for an open future (Thomason, 1984; Belnap, et al., 2001)[^belnap-2001][^thomason-1984]. Here one employs a temporal structure where many possible future histories extend from a given time. Consider (2).
 
-- (2) Joe will order a sea battle tomorrow.
+* (2) Joe will order a sea battle tomorrow.
 
 If (2) is contingent, then there is a possible history where the battle occurs the day after the time of evaluation and another one where it does not occur then. So to evaluate (2) you need to know two things: what is the time $t$ of evaluation, and which of the histories $h$ that run through $t$ is the one to be considered. So a sentence in such a logic is evaluated at a pair $\langle t, h\rangle$.
 
@@ -253,7 +254,7 @@ $$\tag{Now} v(\text{Now} B, t)=\mathrm{T} \text{ iff } v(B, t)=\mathrm{T}. $$
 
 However this will not work for sentences like (3).
 
-- (3) At some point in the future, everyone now living will be unknown.
+* (3) At some point in the future, everyone now living will be unknown.
 
 With $\mathrm{F}$ as the future tense operator, (3) might be translated:
 
@@ -271,13 +272,13 @@ This has it that the Now$B$ is true at a time $u$ of utterance and time $e$ of e
 
 A similar phenomenon arises in modal logics with an actuality operator A (read ‘it is actually the case that’). To properly evaluate (4) we need to keep track of which world is taken to be the actual (or real) world as well as which one is taken to be the world of evaluation.
 
-- (4) It is possible that everyone actually living be unknown.
+* (4) It is possible that everyone actually living be unknown.
 
 The idea of distinguishing different possible world dimensions in semantics has had useful applications in philosophy. For example, Chalmers (1996)[^chalmers-1996] has presented arguments from the conceivability of (say) zombies to dualist conclusions in the philosophy of mind. Chalmers (2006)[^chalmers-2006] has deployed two-dimensional semantics to help identify an a priori aspect of meaning that would support such conclusions.
 
 The idea has also been deployed in the philosophy of language. Kripke (1980)[^kripke-1980] famously argued that ‘Water is H2O’ is a posteriori but nevertheless a necessary truth, for given that water just is H20, there is no possible world where THAT stuff is (say) a basic element as the Greeks thought. On the other hand, there is a strong intuition that had the real world been somewhat different from what it is, the odorless liquid that falls from the sky as rain, fills our lakes and rivers, etc. might perfectly well have been an element. So in some sense it is conceivable that water is not H20. Two dimensional semantics makes room for these intuitions by providing a separate dimension that tracks a conception of water that lays aside the chemical nature of what water actually is. Such a ‘narrow content’ account of the meaning of ‘water’ can explain how one may display semantical competence in the use of that term and still be ignorant about the chemistry of water (Chalmers, 2002)[^chalmers-2002].
 
-For a more detailed discussion, see the entry on two-dimensional semantics.
+For a more detailed discussion, see the entry on [two-dimensional semantics](../t/two-dimensional-semantics.md).
 
 ## 11. Provability Logics
 
@@ -297,7 +298,7 @@ It has been shown that $\mathbf{GL}$ is adequate for provability in the followin
 
 $\mathbf{GL}$ can also be outfitted with a possible world semantics for which it is sound and complete. A corresponding condition on frames for $\mathbf{GL}$-validity is that the frame be transitive, finite and irreflexive.
 
-For a more detailed discussion, see the entry on provability logic.
+For a more detailed discussion, see the entry on [provability logic](../l/logic-provability.md).
 
 ## 12. Advanced Modal Logic
 
@@ -385,7 +386,7 @@ A problem with the translation strategy used by defenders of fixed-domain quanti
 
 However, some work on actualism tends to undermine this objection. For example, Linsky and Zalta (1994) and Williamson (2013)[^williamson-2013] argue that the fixed-domain quantifier can be given an interpretation that is perfectly acceptable to actualists. Pavone (2018)[^pavone-2018] even contends that on the haecceitist interpretation, which quantifies over individual essences, fixed domains are required. Actualists who employ possible worlds semantics routinely quantify over possible worlds in their semantical theory of language. So it would seem that possible worlds are actual by these actualist’s lights. By populating the domain with abstract entities no more objectionable than possible worlds, actualists may vindicate the Barcan Formula and classical principles.
 
-However, recent work suggests that the fixed domain option may not be as actualist as originally thought; see Menzel 2020 and the entry on the possibilism-actualism debate. And some actualists might respond that they need not be committed to the actuality of possible worlds so long as it is understood that quantifiers used in their theory of language lack strong ontological import. Furthermore, Hayaki (2006)[^hayaki-2006] argues that quantifying over abstract entities is actually incompatible with any serious form of actualism. In any case, it is open to actualists (and non-actualists as well) to investigate the logic of quantifiers with more robust domains, for example domains excluding possible worlds and other such abstract entities, and containing only the spatio-temporal particulars found in a given world. For quantifiers of this kind, world-relative domains are appropriate.
+However, recent work suggests that the fixed domain option may not be as actualist as originally thought; see Menzel 2020 and the entry on [the possibilism-actualism debate](../p/possibilism-actualism.md). And some actualists might respond that they need not be committed to the actuality of possible worlds so long as it is understood that quantifiers used in their theory of language lack strong ontological import. Furthermore, Hayaki (2006)[^hayaki-2006] argues that quantifying over abstract entities is actually incompatible with any serious form of actualism. In any case, it is open to actualists (and non-actualists as well) to investigate the logic of quantifiers with more robust domains, for example domains excluding possible worlds and other such abstract entities, and containing only the spatio-temporal particulars found in a given world. For quantifiers of this kind, world-relative domains are appropriate.
 
 Such considerations motivate interest in systems that acknowledge the context dependence of quantification by introducing world-relative domains. Here each possible world has its own domain of quantification (the set of objects that actually exist in that world), and the domains vary from one world to the next. When this decision is made, a difficulty arises for classical quantification theory. Notice that the sentence $\exists x(x=t)$ is a theorem of classical logic, and so $\Box \exists x(x=t)$ is a theorem of $\bK$ by the Necessitation Rule. Let the term $t$ stand for Saul Kripke. Then this theorem says that it is necessary that Saul Kripke exists, so that he is in the domain of every possible world. The whole motivation for the world-relative approach was to reflect the idea that objects in one world may fail to exist in another. If standard quantifier rulers are used, however, every term $t$ must refer to something that exists in all the possible worlds. This seems incompatible with our ordinary practice of using terms to refer to things that only exist contingently.
 
@@ -397,7 +398,7 @@ $$\tag{\(CBF\)} \Box \forall xA\rightarrow \forall x\Box A. $$
 
 This fact has serious consequences for the system’s semantics. It is not difficult to show that every world-relative model of $(CBF)$ must meet condition $(ND)$ (for ‘nested domains’).
 
-- $(ND)$ If $wRv$ then the domain of $w$ is a subset of the domain of $v$.
+* $(ND)$ If $wRv$ then the domain of $w$ is a subset of the domain of $v$.
 
 However $(ND)$ conflicts with the point of introducing world-relative domains. The whole idea was that existence of objects is contingent so that there are accessible possible worlds where one of the things in our world fails to exist.
 
@@ -431,22 +432,18 @@ A final complication in the semantics for quantified modal logic is worth mentio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-modal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-modal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-modal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-modal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-modal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-modal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-modal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-modal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Advances in Modal Logic](http://www.aiml.net/)
-- [List of Resources from Wikipedia ](http://en.wikipedia.org/wiki/Modal_logic#References)
-- [Modal Logic Handbook by Blackburn, Bentham, and Wolter](http://www.csc.liv.ac.uk/~frank/MLHandbook//)
-- [John McCarthy’s Modal Logic Page](http://www-formal.stanford.edu/jmc/mcchay69/node22.html)
+* [Advances in Modal Logic](http://www.aiml.net/)
+* [List of Resources from Wikipedia ](http://en.wikipedia.org/wiki/Modal_logic#References)
+* [Modal Logic Handbook by Blackburn, Bentham, and Wolter](http://www.csc.liv.ac.uk/~frank/MLHandbook//)
+* [John McCarthy’s Modal Logic Page](http://www-formal.stanford.edu/jmc/mcchay69/node22.html)
 
 ## Related Entries
 
-logic, history of: modal logic | logic: classical | logic: deontic | logic: free | logic: provability | logic: relevance | logic: temporal | possibilism-actualism debate | possible worlds
+[logic, history of: modal logic](../l/logic-modal-origins.md) | [logic: classical](../l/logic-classical.md) | [logic: deontic](../l/logic-deontic.md) | [logic: free](../l/logic-free.md) | [logic: provability](../l/logic-provability.md) | [logic: relevance](../l/logic-relevance.md) | [logic: temporal](../l/logic-temporal.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible worlds](../p/possible-worlds.md)
 
 [^texts-1968]: Texts on modal logic with philosophers in mind include Hughes and Cresswell (1968, 1984, 1996), Chellas (1980), Fitting and Mendelsohn (1998), Garson (2013), Girle (2009), and Humberstone (2015).
 

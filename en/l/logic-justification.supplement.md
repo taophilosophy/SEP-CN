@@ -2,16 +2,16 @@
 
 > （《logic-justification》词条补充材料，源：plato.stanford.edu/entries/logic-justification/supplement.html）
 
-#### Supplement to Justification Logic
+## Supplement to Justification Logic
 
 ## Some More Technical Matters
 
-- 1. Mathematical Logic Tradition
-- 2. Logical Awareness and Constant Specifications
-- 3. Single-Agent Possible World Models for $\mathsf{J}$
-- 4. Realization Theorems
-- 5. Multi-Agent Justification Models
-- 6. Self-referentiality of Justifications
+* 1\. Mathematical Logic Tradition
+* 2\. Logical Awareness and Constant Specifications
+* 3\. Single-Agent Possible World Models for $\mathsf{J}$
+* 4\. Realization Theorems
+* 5\. Multi-Agent Justification Models
+* 6\. Self-referentiality of Justifications
 
 ### 1. Mathematical Logic Tradition
 
@@ -75,23 +75,7 @@ with constant specification
 
 > $\{a :( x : A \rightarrow x : A \vee B ), b :( B \rightarrow x : A \vee B ) \}$.
 
-*Comparing derivations in $\mathsf{S4}$ and $\mathsf{LP}$*
-
-|   | Derivation in $\mathsf{S4}$ | Derivation in $\mathsf{LP}$ |
-| --- | --- | --- |
-| 1. | $\Box A \rightarrow \Box A \vee B$ | $x : A \rightarrow x : A \vee B$ |
-| 2. | $\Box ( \Box A \rightarrow \Box A \vee B)$ | $a :( x : A \rightarrow x : A \vee B)$ |
-| 3. | $\Box \Box A \rightarrow \Box ( \Box A \vee B)$ | !$x : x : A \rightarrow ( a \cdot ! x ):( x : A \vee B)$ |
-| 4. | $\Box A \rightarrow \Box \Box A$ | $x : A \rightarrow ! x : x : A$ |
-| 5. | $\Box A \rightarrow \Box ( \Box A \vee B)$ | $x : A \rightarrow ( a \cdot ! x ):( x : A \vee B)$ |
-| 5$'$. |   | $(a \cdot ! x ):( x : A \vee B ) \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$ |
-| 5$''$. |   | $x : A \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$ |
-| 6. | $B \rightarrow \Box A \vee B$ | $B \rightarrow x : A \vee B$ |
-| 7. | $\Box ( B \rightarrow \Box A \vee B)$ | $b :( B \rightarrow x : A \vee B)$ |
-| 8. | $\Box B \rightarrow \Box ( \Box A \vee B)$ | $y : B \rightarrow ( b \cdot y ):( x : A \vee B)$ |
-| 8$'$. |   | $(b \cdot y ):( x : A \vee B ) \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$ |
-| 8$''$. |   | $y : B \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$ |
-| 9. | $\Box A \vee \Box B \rightarrow \Box ( \Box A \vee B)$ | $x : A \vee y : B \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$ |
+<table> <caption>Comparing derivations in $\mathsf{S4}$ and $\mathsf{LP}$</caption> <tr> <td></td> <td>Derivation in $\mathsf{S4}$ </td> <td>Derivation in $\mathsf{LP}$ </td> </tr> <tr> <td>1.</td> <td>$\Box A \rightarrow \Box A \vee B$ </td> <td>$x : A \rightarrow x : A \vee B$ </td> </tr> <tr> <td>2.</td> <td>$\Box ( \Box A \rightarrow \Box A \vee B)$ </td> <td>$a :( x : A \rightarrow x : A \vee B)$ </td> </tr> <tr> <td>3. </td> <td>$\Box \Box A \rightarrow \Box ( \Box A \vee B)$ </td> <td>!$x : x : A \rightarrow ( a \cdot ! x ):( x : A \vee B)$ </td> </tr> <tr> <td>4. </td> <td>$\Box A \rightarrow \Box \Box A$ </td> <td>$x : A \rightarrow ! x : x : A$ </td> </tr> <tr> <td>5. </td> <td>$\Box A \rightarrow \Box ( \Box A \vee B)$ </td> <td>$x : A \rightarrow ( a \cdot ! x ):( x : A \vee B)$ </td> </tr> <tr> <td class="nw">5$'$. </td> <td> </td> <td>$(a \cdot ! x ):( x : A \vee B ) \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$ </td> </tr> <tr> <td class="nw">5$''$.</td> <td> </td> <td>$x : A \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$ </td> </tr> <tr> <td>6. </td> <td>$B \rightarrow \Box A \vee B$ </td> <td>$B \rightarrow x : A \vee B$ </td> </tr> <tr> <td>7. </td> <td>$\Box ( B \rightarrow \Box A \vee B)$ </td> <td>$b :( B \rightarrow x : A \vee B)$ </td> </tr> <tr> <td>8. </td> <td>$\Box B \rightarrow \Box ( \Box A \vee B)$ </td> <td>$y : B \rightarrow ( b \cdot y ):( x : A \vee B)$ </td> </tr> <tr> <td class="nw">8$'$. </td> <td> </td> <td>$(b \cdot y ):( x : A \vee B ) \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$</td> </tr> <tr> <td class="nw">8$''$.</td> <td> </td> <td>$y : B \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$ </td> </tr> <tr> <td>9. </td> <td>$\Box A \vee \Box B \rightarrow \Box ( \Box A \vee B)$</td> <td>$x : A \vee y : B \rightarrow ( a \cdot ! x$ + $b \cdot y ):( x : A \vee B)$ </td> </tr> </table>
 
 Extra steps $5' , 5'' , 8'$, and $8''$ are needed in the $\mathsf{LP}$ case to reconcile different internalized proofs of the same formula: $(a \cdot ! x ):( x : A \vee B)$ and $(b \cdot y ):( x : A \vee B)$. The resulting realization respects Skolem’s idea that negative occurrences of existential quantifiers (here over proofs hidden in the modality of provability) are realized by free variables whereas positive occurrences are realized by functions of those variables.
 
@@ -156,7 +140,6 @@ Furthermore, here is how this derivation is realized in $\mathsf{LP}$.
 6. $\neg x :( R \wedge \neg [ c \cdot x ]: R)$ (from 3 and 5 in Boolean logic)
 
 Note that Constant Specification in line 2 is self-referential.
-
 
 ## Notes（原文脚注，引自主文）
 

@@ -1,4 +1,5 @@
 # Life
+
 **First published Tue Nov 30, 2021; substantive revision Fri Jan 23, 2026**
 
 *Mariscal, Carlos*
@@ -15,11 +16,11 @@ Few things in biology have been more discussed than the definition of life. It i
 
 Philosophers often seek *theoretical* definitions (also called *real*, *ideal* or *philosophical* definitions). A complete theoretical definition will include individually necessary and jointly sufficient conditions. Anything that has those will count as that concept. Theoretical definitions can be fragile as we can reject them with a single imagined counterexample. A classic case is the definition of “bachelors” as “unmarried males.” While it seems straightforward, non-bachelors fit this definition. Consider male dogs, baby boys, widowers, etc. Similarly, any definition of life will tend to exclude living cases or exclude non-living cases:
 
-- *Life is organized, but so are geological formations.*
-- *Life processes energy, but so does fire.*
-- *Life evolves using complex biochemistry, but so do prions.*
-- *Life is self-sustaining, but parasites are not.*
-- *Life is at thermodynamic disequilibrium, but so is much else.*
+* *Life is organized, but so are geological formations.*
+* *Life processes energy, but so does fire.*
+* *Life evolves using complex biochemistry, but so do prions.*
+* *Life is self-sustaining, but parasites are not.*
+* *Life is at thermodynamic disequilibrium, but so is much else.*
 
 Theoretical definitions are too rigid a standard. The real world is far too complex for limited criteria to decide every marginal case.
 
@@ -55,32 +56,7 @@ The 20th century saw the mechanist/vitalist divide dissipate. But without a vita
 
 There are many books, articles, and workshops on the nature of life (Pályi et al. 2002, Popa 2004, Bedau & Cleland 2010)[^bedau-2010][^pályi-2002][^popa-2004].
 
-|   | *Popa 2004* | *Trifonov 2011* | *Malaterre & Chartier 2019* |
-| --- | --- | --- | --- |
-| Matter & Energy |   |   |   |
-|   | *Mechanistic*: pragmatic interpretations that see life as a complex machine, including thermodynamic approaches | *Energy*: relating to terms like *force* |   |
-|   | *Material-Related*: those based on biochemistry and other feature of life on Earth | *Matter*: relating to terms like *organic*, *material*, and *molecules* | *1. Matter/Energy*, including the categories: |
-|   | *Holistic Definitions*: function- and purpose-related descriptions that treat life as a collective property | *System*: relating to terms: *systems, organization, organism, order, network, etc.* | *1a. Metabolism*: including digestion, fermentation, digestion, and thermodynamics |
-|   |   | *Chemical*: relating to terms: *process*, *metabolism*, *reactions*, etc. | *1b. Catalysis and Synthesis of Proteins:* including everything from monomers to macromolecules |
-| Structure |   |   |   |
-|   | *Reductionist*: definitions which focus on underlying structures common to life |   | *2. Structural*, including the single subcategory: |
-|   | *Cellularist:* views of life that take single cells to be the relevant origin and, hence central feature of life |   | *2a. Cellular/Structural Features*: including cell division, stressors, and transporters |
-| Environment |   |   |   |
-|   |   | *Environment*: relating to terms: *external*, etc. | *3. Environmental Interactions*, a broad category that included: |
-|   |   |   | *3a. Micro/Macro Environment*: including all sorts of mutualisms and properties for interacting with other creatures |
-|   |   |   | *3b. Plant/animals related*: including those intersecting with human society: ticks, farming, spillover diseases, etc. |
-|   |   |   | *3c. Human related*: including phenomena that resemble human physiology or produces immune responses, as in humans |
-| Evolution |   |   |   |
-|   |   | *Evolution*: relating to terms: *evolve*, *change*, *mutation*, etc. | *4. Evolution*, including the single subcategory: |
-|   |   |   | *4a. Evolvability*: including most features of heredity and evolution, such as variation, adaptation, and speciation |
-| Information |   |   |   |
-|   | *Minimalist*: approaches that use the least amount of information to demarcate life from non-life | *Complexity:* relating to terms: *complex*, *information*, etc. | *5. Information*, including the single subcategory: |
-|   | *Genetic*: views of life that take replication and variability to be the origin and key feature of life | *Reproduction*: relating to terms: *reproduce*, *replication*, etc. | *5a. Genetics:* including all genetic material, transcription and translation, and subsequent epigenetic modification |
-| Miscellaneous |   |   |   |
-|   | *Cybernetic*: approaches to life that abstract in such a way as to incorporate computer-based artificial life | *Ability:* relating to terms:*ability*, *capacity*, etc. |   |
-|   | *Generalist*: approaches that are broad, obscurantist, or otherwise vague |   |   |
-|   | *Vitalist*: definitions that take life to be an as-yet mysterious force, organization of matter, or other phenomenon |   |   |
-|   | *Parametric:* definitions that identify one or more relevant features of life |   |   |
+<table> <tbody> <tr class="vert-bot"> <td> </td> <td class="wid40"><em>Popa 2004</em></td> <td class="wid25"><em>Trifonov 2011</em></td> <td class="wid33"><em>Malaterre &amp; Chartier 2019</em></td> </tr> <tr> <td colspan="4"> <br /> <span class="sc"><u>Matter &amp; Energy</u></span></td> </tr> <tr> <td> </td> <td><em>Mechanistic</em>: pragmatic interpretations that see life as a complex machine, including thermodynamic approaches</td> <td><em>Energy</em>: relating to terms like <em>force</em></td> <td> </td> </tr> <tr> <td> </td> <td><em>Material-Related</em>: those based on biochemistry and other feature of life on Earth</td> <td><em>Matter</em>: relating to terms like <em>organic</em>, <em>material</em>, and <em>molecules</em></td> <td><em>1. Matter/Energy</em>, including the categories:</td> </tr> <tr> <td> </td> <td><em>Holistic Definitions</em>: function- and purpose-related descriptions that treat life as a collective property</td> <td><em>System</em>: relating to terms: <em>systems, organization, organism, order, network, etc.</em></td> <td><em>1a. Metabolism</em>: including digestion, fermentation, digestion, and thermodynamics</td> </tr> <tr> <td> </td> <td> </td> <td><em>Chemical</em>: relating to terms: <em>process</em>, <em>metabolism</em>, <em>reactions</em>, etc.</td> <td><em>1b. Catalysis and Synthesis of Proteins:</em> including everything from monomers to macromolecules</td> </tr> <tr> <td colspan="4"> <br /> <span class="sc"><u>Structure</u></span></td> </tr> <tr> <td> </td> <td><em>Reductionist</em>: definitions which focus on underlying structures common to life</td> <td> </td> <td><em>2. Structural</em>, including the single subcategory:</td> </tr> <tr> <td> </td> <td><em>Cellularist:</em> views of life that take single cells to be the relevant origin and, hence central feature of life</td> <td> </td> <td><em>2a. Cellular/Structural Features</em>: including cell division, stressors, and transporters</td> </tr> <tr> <td colspan="4"> <br /> <span class="sc"><u>Environment</u></span></td> </tr> <tr> <td> </td> <td> </td> <td><em>Environment</em>: relating to terms: <em>external</em>, etc.</td> <td><em>3. Environmental Interactions</em>, a broad category that included:</td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td><em>3a. Micro/Macro Environment</em>: including all sorts of mutualisms and properties for interacting with other creatures</td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td><em>3b. Plant/animals related</em>: including those intersecting with human society: ticks, farming, spillover diseases, etc.</td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td><em>3c. Human related</em>: including phenomena that resemble human physiology or produces immune responses, as in humans</td> </tr> <tr> <td colspan="4"><span class="sc"><u>Evolution</u></span></td> </tr> <tr> <td> </td> <td> </td> <td><em>Evolution</em>: relating to terms: <em>evolve</em>, <em>change</em>, <em>mutation</em>, etc.</td> <td><em>4. Evolution</em>, including the single subcategory:</td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td><em>4a. Evolvability</em>: including most features of heredity and evolution, such as variation, adaptation, and speciation</td> </tr> <tr> <td colspan="4"> <br /> <span class="sc"><u>Information</u></span></td> </tr> <tr> <td> </td> <td><em>Minimalist</em>: approaches that use the least amount of information to demarcate life from non-life</td> <td><em>Complexity:</em> relating to terms: <em>complex</em>, <em>information</em>, etc.</td> <td><em>5. Information</em>, including the single subcategory:</td> </tr> <tr> <td> </td> <td><em>Genetic</em>: views of life that take replication and variability to be the origin and key feature of life</td> <td><em>Reproduction</em>: relating to terms: <em>reproduce</em>, <em>replication</em>, etc.</td> <td><em>5a. Genetics:</em> including all genetic material, transcription and translation, and subsequent epigenetic modification</td> </tr> <tr> <td colspan="4"> <br /> <span class="sc"><u>Miscellaneous</u></span></td> </tr> <tr> <td> </td> <td><em>Cybernetic</em>: approaches to life that abstract in such a way as to incorporate computer-based artificial life</td> <td><em>Ability:</em> relating to terms:<em>ability</em>, <em>capacity</em>, etc.</td> <td> </td> </tr> <tr> <td> </td> <td><em>Generalist</em>: approaches that are broad, obscurantist, or otherwise vague</td> <td> </td> <td> </td> </tr> <tr> <td> </td> <td><em>Vitalist</em>: definitions that take life to be an as-yet mysterious force, organization of matter, or other phenomenon</td> <td> </td> <td> </td> </tr> <tr> <td> </td> <td><em>Parametric:</em> definitions that identify one or more relevant features of life</td> <td> </td> <td> </td> </tr> </tbody> </table>
 
 *Table 1.* Some recent attempts at meta-categories for life definitions. Each column is one account’s categories, the rows are lined up according to rough similarity.
 
@@ -96,13 +72,13 @@ Categorizing involves making choices and reasonable people can disagree about wh
 
 One may see the previous section as a kind of conceptual tug o’ war. Perhaps that ought to lead us to be skeptical in some way of the project of defining life. In the presence of rampant disagreement between experts, there are several ‘moves’ available (e.g. Kelley 2024)[^kelley-2024]:
 
-- Advocacy: find or create a view and advocate for it
-- Next-best theory: find the theory that accounts for the ‘most’ phenomena that overlap across accounts (cf. Sterelny 1993, p. 83)[^sterelny-1993]
-- Stipulate: define a new term of art
-- Specify: divide the concept into distinct types and label them
-- Polysemy: accept a concept that is vague and slippery among uses
-- Skepticism: hold that we may never get an answer and move on with a lessened project (c.f. Cleland 2019)[^cleland-2019].
-- Eliminativism: disregard the concept of life altogether and reformulate the issue (e.g. Jabr 2013)[^jabr-2013]
+* Advocacy: find or create a view and advocate for it
+* Next-best theory: find the theory that accounts for the ‘most’ phenomena that overlap across accounts (cf. Sterelny 1993, p. 83)[^sterelny-1993]
+* Stipulate: define a new term of art
+* Specify: divide the concept into distinct types and label them
+* Polysemy: accept a concept that is vague and slippery among uses
+* Skepticism: hold that we may never get an answer and move on with a lessened project (c.f. Cleland 2019)[^cleland-2019].
+* Eliminativism: disregard the concept of life altogether and reformulate the issue (e.g. Jabr 2013)[^jabr-2013]
 
 Most researchers agree there is a distinction between life and non-life. It is often understood as a difference in kind rather than one of degree. Furthermore, most accept that life is a natural kind, rather than a human concept. That said, a recent theme has been to express skepticism of life definitions as a goal. The literature on the definition of life is vast, repetitive, and utterly inconclusive. Philosophers disagree about the source of the lack of consensus. They cite unstated assumptions in either the definer’s approach or the question itself. Many scientists are less skeptical of the goal of defining life, albeit more resistant to engaging in the philosophical debate.
 
@@ -208,20 +184,16 @@ It is still an open question as to how long the current situation will persist. 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=life). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/life/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=life&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/life/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=life" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/life/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=life&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/life/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Weber, Bruce, “Life”, *Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/life/](https://plato.stanford.edu/archives/fall2021/entries/life/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=life).]
-- Darwin, C., [Letter to J. D. Hooker, 01 February 1871](https://www.darwinproject.ac.uk/letter/DCP-LETT-7471.xml), Letter no. 7471, Darwin Correspondence Project.
+* Weber, Bruce, “Life”, *Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/life/](../l/life.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=life).]
+* Darwin, C., [Letter to J. D. Hooker, 01 February 1871](https://www.darwinproject.ac.uk/letter/DCP-LETT-7471.xml), Letter no. 7471, Darwin Correspondence Project.
 
 ## Related Entries
 
-abortion, ethics of | death | death: definition of | definitions | end of life, aging and | life: meaning of
+[abortion, ethics of](../a/abortion.md) | [death](../d/death.md) | [death: definition of ](../d/death-definition.md) | [definitions](../d/definitions.md) | end of life, aging and | [life: meaning of](../l/life-meaning.md)
 
 [^aparicio-2025]: Aparicio, Alberto, 2025, “Accept No Limits: Biocontainment and the Construction of a Safer Space for Experimentation in Xenobiology as a Legacy of Asilomar,” *BioSocieties*, 20(1): 49–72.
 
@@ -267,7 +239,7 @@ abortion, ethics of | death | death: definition of | definitions | end of life, 
 
 [^cowie-2009]: Cowie, Fiona, 2009, “Why isn’t Stich an Eliminativist?” in D. Murphy and M. Bishop (eds.), *Stich: And his Critics*, Chichester: Blackwell Publishing, pp. 74–100.
 
-[^degrazia-2017]: DeGrazia, David, “The Definition of Death,”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/death-definition/](https://plato.stanford.edu/archives/spr2017/entries/death-definition/)>.
+[^degrazia-2017]: DeGrazia, David, “The Definition of Death,”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/death-definition/](../d/death-definition.md)>.
 
 [^dellapenna-1978]: Dellapenna, Joseph W., 1978, “The History of Abortion: Technology, Morality, and Law.” *University of Pittsburgh Law Review*, 40: 359–428.
 
@@ -309,7 +281,7 @@ abortion, ethics of | death | death: definition of | definitions | end of life, 
 
 [^gromski-2020]: Gromski, Piotr S., Granda, Jaroslaw M. and Cronin, Leroy, 2020, “Universal chemical synthesis and discovery with ‘the chemputer,’” *Trends in Chemistry*, 2(1): 4–12.
 
-[^gupta-2023]: Gupta, Anil and Mackereth, Stephen“Definitions,”, *The Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), E.N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/definitions/](https://plato.stanford.edu/archives/fall2023/entries/definitions/)>.
+[^gupta-2023]: Gupta, Anil and Mackereth, Stephen“Definitions,”, *The Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), E.N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/definitions/](../d/definitions.md)>.
 
 [^haldane-1929]: Haldane, John Burdon Sanderson, 1929, “The Origin of Life,” *Rationalist Annual*, 148: 3–10.
 
@@ -437,7 +409,7 @@ abortion, ethics of | death | death: definition of | definitions | end of life, 
 
 [^raman-2024]: Raman, Ritu, 2024, “Biofabrication of Living Actuators,” *Annual Review of Biomedical Engineering*, 26(1): 223–245.
 
-[^ramsey-2020]: Ramsey, William, “Eliminative Materialism,” *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.),URL = <[https://plato.stanford.edu/archives/sum2020/entries/materialism-eliminative/](https://plato.stanford.edu/archives/sum2020/entries/materialism-eliminative/)>.
+[^ramsey-2020]: Ramsey, William, “Eliminative Materialism,” *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.),URL = <[https://plato.stanford.edu/archives/sum2020/entries/materialism-eliminative/](../m/materialism-eliminative.md)>.
 
 [^ray-1993]: Ray, Thomas S., 1993, “An evolutionary approach to synthetic biology: Zen and the art of creating life,” *Artificial Life*, 1(1/2): 179–209.
 

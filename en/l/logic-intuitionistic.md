@@ -1,13 +1,14 @@
 # Intuitionistic Logic
+
 **First published Wed Sep 1, 1999; substantive revision Fri Dec 16, 2022**
 
 *Moschovakis, Joan*
 
-Intuitionistic logic encompasses the general principles of logical reasoning which have been abstracted by logicians from intuitionistic mathematics, as developed by L. E. J. Brouwer beginning in his [1907] and [1908]. Because these principles also hold for Russian recursive mathematics and the constructive analysis of E. Bishop and his followers, intuitionistic logic may be considered the logical basis of constructive mathematics. Although intuitionistic analysis conflicts with classical analysis, intuitionistic Heyting arithmetic is a subsystem of classical Peano arithmetic. It follows that intuitionistic propositional logic is a proper subsystem of classical propositional logic, and pure intuitionistic predicate logic is a proper subsystem of pure classical predicate logic.
+Intuitionistic logic encompasses the general principles of logical reasoning which have been abstracted by logicians from intuitionistic mathematics, as developed by [L. E. J. Brouwer](../b/brouwer.md) beginning in his [1907] and [1908]. Because these principles also hold for Russian recursive mathematics and the constructive analysis of E. Bishop and his followers, intuitionistic logic may be considered the logical basis of [constructive mathematics](../m/mathematics-constructive.md). Although intuitionistic analysis conflicts with classical analysis, intuitionistic Heyting arithmetic is a subsystem of classical Peano arithmetic. It follows that intuitionistic propositional logic is a proper subsystem of classical propositional logic, and pure intuitionistic predicate logic is a proper subsystem of pure classical predicate logic.
 
-Philosophically, intuitionism differs from logicism by treating logic as a part of mathematics rather than as the foundation of mathematics; from finitism by allowing constructive reasoning about potentially uncountable structures (e.g., monotone bar induction on the tree of potentially infinite sequences of natural numbers); and from Platonism by viewing mathematical objects as mental constructs with no independent ideal existence. Hilbert’s formalist program, to justify classical mathematics by reducing it to a formal system whose consistency should be established by finitistic (hence constructive) means, was the most powerful contemporary rival to Brouwer’s developing intuitionism. In his 1912 essay *Intuitionism and Formalism* Brouwer correctly predicted that any attempt to prove the consistency of complete induction on the natural numbers would lead to a vicious circle.
+Philosophically, [intuitionism](../i/intuitionism.md) differs from [logicism](../l/logicism.md) by treating logic as a part of mathematics rather than as the foundation of mathematics; from finitism by allowing constructive reasoning about potentially uncountable structures (e.g., monotone bar induction on the tree of potentially infinite sequences of natural numbers); and from [Platonism](../p/platonism-mathematics.md) by viewing mathematical objects as mental constructs with no independent ideal existence. Hilbert’s [formalist program](../h/hilbert-program.md), to justify classical mathematics by reducing it to a formal system whose consistency should be established by finitistic (hence constructive) means, was the most powerful contemporary rival to Brouwer’s developing intuitionism. In his 1912 essay *Intuitionism and Formalism* Brouwer correctly predicted that any attempt to prove the consistency of complete induction on the natural numbers would lead to a vicious circle.
 
-Brouwer rejected formalism *per se* but admitted the potential usefulness of formulating general logical principles expressing intuitionistically correct constructions, such as *modus ponens*. Formal systems for intuitionistic propositional and predicate logic and arithmetic were fully developed by Heyting [1930], Gentzen [1935] and Kleene [1952]. Gödel [1933] proved the equiconsistency of intuitionistic and classical theories. Beth [1956] and Kripke [1965] provided semantics with respect to which intuitionistic logic is correct and complete, although the completeness proofs for intuitionistic predicate logic require some classical reasoning.
+Brouwer rejected [formalism](../f/formalism-mathematics.md) *per se* but admitted the potential usefulness of formulating general logical principles expressing intuitionistically correct constructions, such as *modus ponens*. Formal systems for intuitionistic propositional and predicate logic and arithmetic were fully developed by Heyting [1930], Gentzen [1935] and Kleene [1952]. Gödel [1933] proved the equiconsistency of intuitionistic and classical theories. Beth [1956] and Kripke [1965] provided semantics with respect to which intuitionistic logic is correct and complete, although the completeness proofs for intuitionistic predicate logic require some classical reasoning.
 
 ## 1. Rejection of *Tertium Non Datur*
 
@@ -29,37 +30,37 @@ $$ \neg A \rightarrow (A \rightarrow B). $$
 
 Brouwer [1908] observed that LEM was abstracted from finite situations, then extended without justification to statements about infinite collections. For example, let $x, y$ range over the natural numbers $0, 1, 2, \ldots$ and let $B(y)$ abbreviate $(\primepred(y) \oldand \primepred(y+2)),$ where $\primepred(y)$ expresses “$y$ is a prime number.” Then $\forall y (B(y) \vee \neg B(y))$ holds intuitionistically as well as classically, because in order to determine whether or not a natural number is prime we need only check whether or not it has a divisor strictly between itself and 1.
 
-But if $A(x)$ abbreviates $\exists y(y\gt x \oldand B(y)),$ then in order to assert $\forall x (A(x) \vee \neg A(x))$ intuitionistically we would need an *effective* (cf. the Church-Turing thesis) method to determine whether or not there is a pair of twin primes larger than an arbitrary natural number $x,$ and so far no such method is known. An obvious *semi-effective* method is to list the prime number pairs using a refinement of Eratosthenes’ sieve (generating the natural numbers one by one and striking out every number $y$ which fails to satisfy $B(y)$), and if there is a pair of twin primes larger than $x$ this method will eventually find the first one. However, $\forall x A(x)$ expresses the Twin Primes Conjecture, which has not yet been proved or disproved, so in the present state of our knowledge we can assert neither $\forall x (A(x) \vee \neg A(x))$ nor $\forall x A(x) \vee \neg \forall x A(x).$
+But if $A(x)$ abbreviates $\exists y(y\gt x \oldand B(y)),$ then in order to assert $\forall x (A(x) \vee \neg A(x))$ intuitionistically we would need an *effective* (cf. [the Church-Turing thesis](../c/church-turing.md)) method to determine whether or not there is a pair of twin primes larger than an arbitrary natural number $x,$ and so far no such method is known. An obvious *semi-effective* method is to list the prime number pairs using a refinement of Eratosthenes’ sieve (generating the natural numbers one by one and striking out every number $y$ which fails to satisfy $B(y)$), and if there is a pair of twin primes larger than $x$ this method will eventually find the first one. However, $\forall x A(x)$ expresses the Twin Primes Conjecture, which has not yet been proved or disproved, so in the present state of our knowledge we can assert neither $\forall x (A(x) \vee \neg A(x))$ nor $\forall x A(x) \vee \neg \forall x A(x).$
 
 One may object that these examples depend on the fact that the Twin Primes Conjecture has not yet been settled. A number of Brouwer’s original “counterexamples” depended on problems (such as Fermat’s Last Theorem) which have since been solved. But to Brouwer the general LEM was equivalent to the *a priori* assumption that *every* mathematical problem has a solution—an assumption he rejected, anticipating Gödel’s incompleteness theorem by a quarter of a century.
 
 The rejection of LEM has far-reaching consequences. On the one hand:
 
-- Intuitionistically, *reductio ad absurdum* only proves *negative* statements, since $\neg \neg A \rightarrow A$ does not hold in general. (If it did, LEM would follow by *modus ponens* from the intuitionistically provable $\neg \neg(A \vee \neg A).$)
-- Intuitionistic propositional logic does not have a finite truth-table interpretation. There are infinitely many distinct axiomatic systems between intuitionistic and classical logic.
-- Not every propositional formula has an intuitionistically equivalent disjunctive or conjunctive normal form, built from prime formulas and their negations using only $\vee$ and $\oldand.$
-- Not every predicate formula has an intuitionistically equivalent prenex normal form, with all the quantifiers at the front.
-- While $\forall x \neg \neg(A(x) \vee \neg A(x))$ is a theorem of intuitionistic predicate logic, $\neg \neg \forall x(A(x) \vee \neg A(x))$ is not; so $\neg \forall x(A(x) \vee \neg A(x))$ is consistent with intuitionistic predicate logic.
+* Intuitionistically, *reductio ad absurdum* only proves *negative* statements, since $\neg \neg A \rightarrow A$ does not hold in general. (If it did, LEM would follow by *modus ponens* from the intuitionistically provable $\neg \neg(A \vee \neg A).$)
+* Intuitionistic propositional logic does not have a finite truth-table interpretation. There are infinitely many distinct axiomatic systems between intuitionistic and classical logic.
+* Not every propositional formula has an intuitionistically equivalent disjunctive or conjunctive normal form, built from prime formulas and their negations using only $\vee$ and $\oldand.$
+* Not every predicate formula has an intuitionistically equivalent prenex normal form, with all the quantifiers at the front.
+* While $\forall x \neg \neg(A(x) \vee \neg A(x))$ is a theorem of intuitionistic predicate logic, $\neg \neg \forall x(A(x) \vee \neg A(x))$ is not; so $\neg \forall x(A(x) \vee \neg A(x))$ is consistent with intuitionistic predicate logic.
 
 On the other hand:
 
-- Every intuitionistic proof of a closed statement of the form $A \vee B$ can be effectively transformed into an intuitionistic proof of $A$ or an intuitionistic proof of $B,$ and similarly for closed existential statements.
-- Intuitionistic propositional logic is effectively decidable, in the sense that a finite constructive process applies uniformly to every propositional formula, either producing an intuitionistic proof of the formula or demonstrating that no such proof can exist.
-- The negative fragment of intuitionistic logic (without $\vee$ or $\exists$) contains a faithful translation of classical logic, and similarly for intuitionistic and classical arithmetic.
-- Intuitionistic arithmetic can consistently be extended by axioms which contradict classical arithmetic, enabling the formal study of recursive mathematics.
-- Brouwer’s controversial intuitionistic analysis, which conflicts with LEM, can be formalized and shown consistent relative to a classically *and* intuitionistically correct subtheory.
+* Every intuitionistic proof of a closed statement of the form $A \vee B$ can be effectively transformed into an intuitionistic proof of $A$ or an intuitionistic proof of $B,$ and similarly for closed existential statements.
+* Intuitionistic propositional logic is effectively decidable, in the sense that a finite constructive process applies uniformly to every propositional formula, either producing an intuitionistic proof of the formula or demonstrating that no such proof can exist.
+* The negative fragment of intuitionistic logic (without $\vee$ or $\exists$) contains a faithful translation of classical logic, and similarly for intuitionistic and classical arithmetic.
+* Intuitionistic arithmetic can consistently be extended by axioms which contradict classical arithmetic, enabling the formal study of [ recursive mathematics.](../m/mathematics-constructive.md)
+* Brouwer’s controversial [ intuitionistic analysis,](../i/intuitionism.md) which conflicts with LEM, can be formalized and shown consistent relative to a classically *and* intuitionistically correct subtheory.
 
 ## 2. Intuitionistic First-Order Predicate Logic
 
-Formalized intuitionistic logic is naturally motivated by the informal Brouwer-Heyting-Kolmogorov explanation of intuitionistic truth, outlined in the entries on intuitionism in the philosophy of mathematics and the development of intuitionistic logic. The constructive independence of the logical operations $\oldand, \vee , \rightarrow , \neg , \forall , \exists$ contrasts with the classical situation, where e.g., $A \vee B$ is equivalent to $\neg(\neg A \oldand \neg B),$ and $\exists xA(x)$ is equivalent to $\neg \forall x \neg A(x).$ From the B-H-K viewpoint, a sentence of the form $A \vee B$ asserts that either a proof of $A,$ or a proof of $B,$ has been constructed; while $\neg(\neg A \oldand \neg B)$ asserts that an algorithm has been constructed which would effectively convert any pair of constructions proving $\neg A$ and $\neg B$ respectively, into a proof of a known contradiction.
+Formalized intuitionistic logic is naturally motivated by the informal Brouwer-Heyting-Kolmogorov explanation of intuitionistic truth, outlined in the entries on [intuitionism in the philosophy of mathematics](../i/intuitionism.md) and [the development of intuitionistic logic](../i/intuitionistic-logic-development.md). The constructive independence of the logical operations $\oldand, \vee , \rightarrow , \neg , \forall , \exists$ contrasts with the classical situation, where e.g., $A \vee B$ is equivalent to $\neg(\neg A \oldand \neg B),$ and $\exists xA(x)$ is equivalent to $\neg \forall x \neg A(x).$ From the B-H-K viewpoint, a sentence of the form $A \vee B$ asserts that either a proof of $A,$ or a proof of $B,$ has been constructed; while $\neg(\neg A \oldand \neg B)$ asserts that an algorithm has been constructed which would effectively convert any pair of constructions proving $\neg A$ and $\neg B$ respectively, into a proof of a known contradiction.
 
 ### 2.1 The formal systems $\mathbf{H–IPC}$ and $\mathbf{H–IQC}$
 
 Following is a Hilbert-style formalism $\mathbf{H–IQC}$ from Kleene [1952] (cf. Troelstra and van Dalen [1988]) for intuitionistic first-order predicate logic. The language $L$ of $\mathbf{H–IQC}$ has predicate letters $P, Q(.), \ldots$ of all arities and individual variables $x, y, z, \ldots$ (with or without subscripts $1, 2, \ldots$), as well as symbols $\oldand, \vee , \rightarrow , \neg , \forall , \exists$ for the logical connectives and quantifiers, and parentheses (, ). The *atomic* (or *prime*) *formulas* of $L$ are expressions such as $P, Q(x), R(x, y, x)$ where $P, Q({.}), R({.}{.}{.})$ are $0$-ary, $1$-ary and $3$-ary predicate letters respectively; that is, the result of filling each blank in a predicate letter by an individual variable symbol is a prime formula. The *(well-formed) formulas* of $L$ are defined inductively as follows:
 
-- Each atomic formula is a *formula*.
-- If $A$ and $B$ are *formulas*, so are $(A \oldand B), (A \vee B), (A \rightarrow B)$ and $\neg A.$
-- If $A$ is a *formula* and $x$ is a variable, then $\forall xA$ and $\exists xA$ are *formulas*.
+* Each atomic formula is a *formula*.
+* If $A$ and $B$ are *formulas*, so are $(A \oldand B), (A \vee B), (A \rightarrow B)$ and $\neg A.$
+* If $A$ is a *formula* and $x$ is a variable, then $\forall xA$ and $\exists xA$ are *formulas*.
 
 In general, we use $A, B, C$ as metavariables for well-formed formulas and $x, y, z$ as metavariables for individual variables. Anticipating applications (for example to intuitionistic arithmetic) we use $s, t$ as metavariables for *terms*; in the case of pure predicate logic, terms are simply individual variables. An occurrence of a variable $x$ in a formula $A$ is *bound* if it is within the scope of a quantifier $\forall x$ or $\exists x,$ otherwise *free*. Intuitionistically as classically, $(A \leftrightarrow B)$ abbreviates $((A \rightarrow B) \oldand (B \rightarrow A)),$ and parentheses will be omitted when this causes no confusion.
 
@@ -109,7 +110,7 @@ Decidability implies stability, but not conversely. The conjunction of stability
 
 ### 2.2 Alternative formalisms, and the deduction theorem
 
-The Hilbert-style system $\mathbf{H–IQC}$ is useful for metamathematical investigations of intuitionistic logic, but its forced linearization of deductions and its preference for axioms over rules make it an awkward instrument for establishing derivability. A natural deduction system $\mathbf{N–IQC}$ for intuitionistic predicate logic results from the deductive system $\mathbf{D},$ presented in Section 3 of the entry on classical logic in this Encyclopedia, by omitting the symbol and rules for identity, and replacing the classical rule (DNE) of double negation elimination by the intuitionistic negation elimination rule expressing *ex falso*:
+The Hilbert-style system $\mathbf{H–IQC}$ is useful for metamathematical investigations of intuitionistic logic, but its forced linearization of deductions and its preference for axioms over rules make it an awkward instrument for establishing derivability. A natural deduction system $\mathbf{N–IQC}$ for intuitionistic predicate logic results from the deductive system $\mathbf{D},$ presented in Section 3 of the entry on [classical logic](../l/logic-classical.md) in this Encyclopedia, by omitting the symbol and rules for identity, and replacing the classical rule (DNE) of double negation elimination by the intuitionistic negation elimination rule expressing *ex falso*:
 
 **(INE)**
 
@@ -149,7 +150,7 @@ When the details of the formalism are not important, from now on we follow Troel
 
 Both $\mathbf{IPC}$ and $\mathbf{IQC}$ satisfy *interpolation theorems*, e.g.: If $A$ and $B$ are propositional formulas having at least one proposition letter in common, and if $A \rightarrow B$ is provable in $\mathbf{IPC},$ then there is a formula $C,$ containing only proposition letters which occur in both $A$ and $B,$ such that both $A \rightarrow C$ and $C \rightarrow B$ are provable. These topics are treated in Kleene [1952] and Troelstra and Schwichtenberg [2000].
 
-While identity can of course be added to intuitionistic logic, for applications (e.g., to arithmetic) the equality symbol is generally treated as a distinguished predicate constant satisfying the axioms for an equivalence relation (reflexivity, symmetry and transitivity) and additional nonlogical axioms (e.g., the primitive recursive definitions of addition and multiplication). Identity is decidable, intuitionistically as well as classically, but intuitionistic extensional equality is not always decidable; see the discussion of Brouwer’s continuity axioms in Section 3 of the entry on intuitionism in the philosophy of mathematics.
+While identity can of course be added to intuitionistic logic, for applications (e.g., to arithmetic) the equality symbol is generally treated as a distinguished predicate constant satisfying the axioms for an equivalence relation (reflexivity, symmetry and transitivity) and additional nonlogical axioms (e.g., the primitive recursive definitions of addition and multiplication). Identity is decidable, intuitionistically as well as classically, but intuitionistic extensional equality is not always decidable; see the discussion of Brouwer’s continuity axioms in Section 3 of the entry on [intuitionism in the philosophy of mathematics](../i/intuitionism.md).
 
 ## 3. Intuitionistic Number Theory (Heyting Arithmetic) $\mathbf{HA}$
 
@@ -183,23 +184,23 @@ $$\begin{aligned} \forall x[&\forall y (y \lt x \rightarrow (A(y) \vee \neg A(y)
 
 The hypothesis is needed because not all arithmetical formulas are decidable in $\mathbf{HA}.$ However, $\forall x\forall y(x = y \vee \neg(x = y))$ can be proved directly by mathematical induction, and so:
 
-- Prime formulas (and hence all *quantifier-free* formulas) are decidable and stable in $\mathbf{HA}.$
+* Prime formulas (and hence all *quantifier-free* formulas) are decidable and stable in $\mathbf{HA}.$
 
 If $A(x)$ is decidable in $\mathbf{HA},$ then by induction on $x$ so are $\forall y (y \lt x \rightarrow A(y))$ and $\exists y (y \lt x \oldand A(y)).$ Hence:
 
-- Formulas in which all quantifiers are *bounded* are decidable and stable in $\mathbf{HA}.$
+* Formulas in which all quantifiers are *bounded* are decidable and stable in $\mathbf{HA}.$
 
 The collection $\Delta_0$ of arithmetical formulas in which all quantifiers are bounded is the lowest level of a classical arithmetical hierarchy based on the pattern of alternations of quantifiers in a prenex formula. In $\mathbf{HA}$ not every formula has a prenex form, but Burr [2004] discovered a simple intuitionistic arithmetical hierarchy corresponding level by level to the classical. For the purposes of the next two definitions only, $\forall x$ denotes a block of finitely many universal number quantifiers, and similarly $\exists x$ denotes a block of finitely many existential number quantifiers. With these conventions, Burr’s classes $\Phi_n$ and $\Psi_n$ are defined by:
 
-- $\Phi_0 = \Psi_0 = \Delta_0,$
-- $\Phi_1$ is the class of all formulas of the form $\forall x A(x)$ where $A(x)$ is in $\Psi_0.$ For $n \ge 2,$ $\Phi_n$ is the class of all formulas of the form $\forall x [A(x) \rightarrow \exists y B(x,y)]$ where $A(x)$ is in $\Phi_{n-1}$ and $B(x,y)$ is in $\Phi_{n-2},$
-- $\Psi_1$ is the class of all formulas of the form $\exists x A(x)$ where $A(x)$ is in $\Phi_0.$ For $n \ge 2,$ $\Psi_n$ is the class of all formulas of the form $A \rightarrow B$ where $A$ is in $\Phi_n$ and $B$ is in $\Phi_{n-1}.$
+* $\Phi_0 = \Psi_0 = \Delta_0,$
+* $\Phi_1$ is the class of all formulas of the form $\forall x A(x)$ where $A(x)$ is in $\Psi_0.$ For $n \ge 2,$ $\Phi_n$ is the class of all formulas of the form $\forall x [A(x) \rightarrow \exists y B(x,y)]$ where $A(x)$ is in $\Phi_{n-1}$ and $B(x,y)$ is in $\Phi_{n-2},$
+* $\Psi_1$ is the class of all formulas of the form $\exists x A(x)$ where $A(x)$ is in $\Phi_0.$ For $n \ge 2,$ $\Psi_n$ is the class of all formulas of the form $A \rightarrow B$ where $A$ is in $\Phi_n$ and $B$ is in $\Phi_{n-1}.$
 
 The corresponding classical prenex classes are defined more simply:
 
-- $\Pi_0 = \Sigma_0 = \Delta_0,$
-- $\Pi_{n +1}$ is the class of all formulas of the form $\forall x A(x)$ where $A(x)$ is in $\Sigma_n,$
-- $\Sigma_{n +1}$ is the class of all formulas of the form $\exists x A(x)$ where $A(x)$ is in $\Pi_n.$
+* $\Pi_0 = \Sigma_0 = \Delta_0,$
+* $\Pi_{n +1}$ is the class of all formulas of the form $\forall x A(x)$ where $A(x)$ is in $\Sigma_n,$
+* $\Sigma_{n +1}$ is the class of all formulas of the form $\exists x A(x)$ where $A(x)$ is in $\Pi_n.$
 
 Peano arithmetic $\mathbf{PA}$ comes from Heyting arithmetic $\mathbf{HA}$ by adding LEM or $\neg \neg A \rightarrow A$ to the list of logical axioms, i.e., by using classical instead of intuitionistic logic. The following results hold even in the fragments of $\mathbf{HA}$ and $\mathbf{PA}$ with the induction schema restricted to $\Delta_0$ formulas.
 
@@ -239,9 +240,9 @@ For each formula $A,$ $g(A)$ is provable intuitionistically if and only if $A$ i
 
 The negative translation of classical into intuitionistic number theory is even simpler, since prime formulas of intuitionistic arithmetic are stable. Thus $g(s=t)$ can be taken to be $s=t,$ and the other clauses are unchanged. The negative translation of each instance of the schema of mathematical induction is an instance of the same schema, and the other nonlogical axioms of arithmetic are their own negative translations, so:
 
-- (I), (II), (III) and (IV) hold also for number theory.
+* (I), (II), (III) and (IV) hold also for number theory.
 
-Gödel [1933e] interpreted these results as showing that intuitionistic logic and arithmetic are *richer* than classical logic and arithmetic, because the intuitionistic theory distinguishes formulas which are classically equivalent, and has the same consistency strength as the classical theory. In particular, Gödel’s incompleteness theorems apply to $\mathbf{HA}$ as well as to $\mathbf{PA}.$
+Gödel [1933e] interpreted these results as showing that intuitionistic logic and arithmetic are *richer* than classical logic and arithmetic, because the intuitionistic theory distinguishes formulas which are classically equivalent, and has the same [consistency strength](../h/hilbert-program.md) as the classical theory. In particular, Gödel’s incompleteness theorems apply to $\mathbf{HA}$ as well as to $\mathbf{PA}.$
 
 Direct attempts to extend the negative interpretation to analysis fail because the negative translation of the countable axiom of choice is not a theorem of intuitionistic analysis. However, it is consistent with intuitionistic analysis, including Brouwer’s controversial continuity principle, by the functional version of Kleene’s recursive realizability (cf. Section 6.3 below). It follows that intuitionistic mathematics, which can only be expressed by using all the standard logical connectives and quantifiers, is consistent with a faithful translation of classical mathematics avoiding $\vee$ and $\exists.$
 
@@ -263,7 +264,7 @@ If $\exists x A(x)$ is a closed theorem, then for some closed term $t,$ $A(t)$ i
 
 The disjunction and existence properties are special cases of a general phenomenon peculiar to nonclassical theories. The *admissible rules* of a theory are the rules under which the theory is closed. For example, Harrop [1960] observed that the rule:
 
-- If $\neg A \rightarrow (B \vee C)$ is a theorem, so is $(\neg A \rightarrow B) \vee(\neg A \rightarrow C)$
+* If $\neg A \rightarrow (B \vee C)$ is a theorem, so is $(\neg A \rightarrow B) \vee(\neg A \rightarrow C)$
 
 is admissible for intuitionistic propositional logic $\mathbf{IPC}$ because if $A,$ $B$ and $C$ are any formulas such that $\neg A \rightarrow(B \vee C)$ is provable in $\mathbf{IPC},$ then $(\neg A \rightarrow B) \vee (\neg A \rightarrow C)$ is provable in $\mathbf{IPC}.$ Harrop’s rule is not *derivable* in $\mathbf{IPC}$ because the formula
 
@@ -271,7 +272,7 @@ $$(\neg A \rightarrow(B \vee C)) \rightarrow ((\neg A \rightarrow B) \vee (\neg 
 
 is not intuitionistically provable. Another important example of an admissible nonderivable rule of $\mathbf{IPC}$ is Mints’s rule:
 
-- If $(A \rightarrow B) \rightarrow (A \vee C)$ is a theorem, so is $((A \rightarrow B) \rightarrow A) \vee ((A \rightarrow B) \rightarrow C).$
+* If $(A \rightarrow B) \rightarrow (A \vee C)$ is a theorem, so is $((A \rightarrow B) \rightarrow A) \vee ((A \rightarrow B) \rightarrow C).$
 
 The two-valued truth table interpretation of classical propositional logic $\mathbf{CPC}$ gives rise to a simple proof that every admissible rule of $\mathbf{CPC}$ is derivable: otherwise, some assignment to $A,$ $B,$ etc. would make the hypothesis true and the conclusion false, and by substituting e.g. $P \rightarrow P$ for the letters assigned “true” and $P \oldand \neg P$ for those assigned “false” one would have a provable hypothesis and unprovable conclusion. The fact that the intuitionistic situation is more interesting leads to many natural questions, some of which have recently been answered.
 
@@ -279,21 +280,21 @@ By generalizing Mints’s Rule, Visser and de Jongh identified a recursively enu
 
 Much less is known about the admissible rules of intuitionistic predicate logic. Pure $\mathbf{IQC},$ without individual or predicate constants, has the following remarkable admissible rule for $A(x)$ with no variables free but $x$:
 
-- If $\exists x A(x)$ is a theorem, so is $\forall x A(x).$
+* If $\exists x A(x)$ is a theorem, so is $\forall x A(x).$
 
 Not every admissible predicate rule of $\mathbf{IQC}$ is admissible for all formal systems based on $\mathbf{IQC};$ for example, $\mathbf{HA}$ evidently violates the rule just stated. Visser proved in [1999] that the property of being an admissible predicate rule of $\mathbf{HA}$ is $\Pi_2$ complete, and in [2002] that $\mathbf{HA}$ $+$ MP has the same predicate admissible rules as $\mathbf{HA}.$ Plisko [1992] proved that the *predicate logic* of $\mathbf{HA}$ $+$ MP (the set of sentences in the language of $\mathbf{IQC}$ all of whose uniform substitution instances in the language of arithmetic are provable in $\mathbf{HA}$ $+$ MP) is $\Pi_2$ complete; Visser [2006] extended this result to some constructively interesting consistent extensions of $\mathbf{HA}$ which are not contained in $\mathbf{PA}.$
 
 While they have not been completely classified, the admissible rules of intuitionistic predicate logic are known to include **Markov’s Rule** for decidable predicates:
 
-- If $\forall x(A(x) \vee \neg A(x)) \oldand \neg \forall x\neg A(x)$ is a theorem, so is $\exists x A(x).$
+* If $\forall x(A(x) \vee \neg A(x)) \oldand \neg \forall x\neg A(x)$ is a theorem, so is $\exists x A(x).$
 
 And the following **Independence-of-Premise Rule** (where $y$ is assumed not to occur free in $A(x))$:
 
-- If $\forall x(A(x) \vee \neg A(x)) \oldand (\forall x A(x) \rightarrow \exists y B(y))$ is a theorem, so is $\exists y (\forall x A(x) \rightarrow B(y)).$
+* If $\forall x(A(x) \vee \neg A(x)) \oldand (\forall x A(x) \rightarrow \exists y B(y))$ is a theorem, so is $\exists y (\forall x A(x) \rightarrow B(y)).$
 
 Both rules are also admissible for $\mathbf{HA}.$ The corresponding implications (MP and IP respectively), which are not provable intuitionistically, are verified by Gödel’s “Dialectica” interpretation of $\mathbf{HA}$ (cf. Section 6.3 below). So is the implication (CT) corresponding to one of the most interesting admissible rules of Heyting arithmetic, let us call it the **Church-Kleene Rule**:
 
-- If $\forall x \exists y A(x, y)$ is a closed theorem of $\mathbf{HA}$ then there is a number $n$ such that, provably in $\mathbf{HA},$ the partial recursive function with Gödel number $n$ is total and maps each $x$ to a $y$ satisfying $A(x, y)$ (and moreover $A(\mathbf{x},\mathbf{y})$ is provable, where $\mathbf{x}$ is the numeral for the natural number $x$ and $\mathbf{y}$ is the numeral for $y).$
+* If $\forall x \exists y A(x, y)$ is a closed theorem of $\mathbf{HA}$ then there is a number $n$ such that, provably in $\mathbf{HA},$ the partial recursive function with Gödel number $n$ is total and maps each $x$ to a $y$ satisfying $A(x, y)$ (and moreover $A(\mathbf{x},\mathbf{y})$ is provable, where $\mathbf{x}$ is the numeral for the natural number $x$ and $\mathbf{y}$ is the numeral for $y).$
 
 Combining Markov’s Rule with the negative translation gives the result that classical and intuitionistic arithmetic prove the same formulas of the form $\forall x \exists y A(x, y)$ where $A(x, y)$ is quantifier-free. In general, if $A(x, y)$ is provably decidable in $\mathbf{HA}$ and if $\forall x \exists y A(x, y)$ is a closed theorem of *classical* arithmetic $\mathbf{PA},$ the conclusion of the Church-Kleene Rule holds even in *intuitionistic* arithmetic. For if $\mathbf{HA}$ proves $\forall x \forall y (A(x,y) \vee \neg A(x,y))$ then by the Church-Kleene Rule the characteristic function of $A(x,y)$ has a Gödel number $m,$ provably in $\mathbf{HA};$ so $\mathbf{HA}$ proves $\forall x \exists y A(x,y) \leftrightarrow \forall x \exists y \exists z B(\mathbf{m},x,y,z)$ where $B$ is quantifier-free, and the adjacent existential quantifiers can be contracted in $\mathbf{HA}.$ It follows that $\mathbf{HA}$ and $\mathbf{PA}$ have the same provably recursive functions.
 
@@ -322,7 +323,7 @@ $k$ $\Vdash$ $Q(d_0 ,\ldots, d_n)$ if and only if $(d_0 ,\ldots ,d_n) \in T(Q, k
 Now define $k$ $\Vdash$ $E$ (which may be read “ $k$ *forces* $E$ ”) for compound sentences $E$ of $L(k)$ inductively as follows:
 
 | $k$ $\Vdash$ $(A \oldand B)$ | if $k$ $\Vdash$ $A$ and $k$ $\Vdash$ $B.$ |
-| --- | --- |
+| ---------------------------- | ----------------------------------------- |
 | $k$ $\Vdash$ $(A \vee B)$ | if $k$ $\Vdash$ $A$ or $k$ $\Vdash$ $B.$ |
 | $k$ $\Vdash$ $(A \rightarrow B)$ | if, for every $k' \ge k,$ if $k'$ $\Vdash$ $A$ then $k'$ $\Vdash$ $B.$ |
 | $k$ $\Vdash$ $\neg A$ | if for no $k' \ge k$ does $k'$ $\Vdash$ $A.$ |
@@ -351,14 +352,14 @@ The decidability of $\mathbf{IPC}$ was first obtained by Gentzen in 1935. The un
 
 Familiar non-intuitionistic logical schemata correspond to structural properties of Kripke models, for example:
 
-- DNS holds in every Kripke model with finite frame.
-- $(A \rightarrow B) \vee (B \rightarrow A)$ holds in every Kripke model with linearly ordered frame. Conversely, every propositional formula which is not derivable in $\mathbf{IPC} + (A \rightarrow B) \vee (B \rightarrow A)$ has a Kripke countermodel with linearly ordered frame (cf. Section 6.1 below).
-- If $x$ is not free in $A$ then $\forall x (A \vee B(x)) \rightarrow (A \vee \forall x B(x))$ holds in every Kripke model $\mathbf{K}$ with constant domain (so that $D(k) = D(k')$ for all $k, k'$ in $K).$ The same is true for MP.
+* DNS holds in every Kripke model with finite frame.
+* $(A \rightarrow B) \vee (B \rightarrow A)$ holds in every Kripke model with linearly ordered frame. Conversely, every propositional formula which is not derivable in $\mathbf{IPC} + (A \rightarrow B) \vee (B \rightarrow A)$ has a Kripke countermodel with linearly ordered frame (cf. Section 6.1 below).
+* If $x$ is not free in $A$ then $\forall x (A \vee B(x)) \rightarrow (A \vee \forall x B(x))$ holds in every Kripke model $\mathbf{K}$ with constant domain (so that $D(k) = D(k')$ for all $k, k'$ in $K).$ The same is true for MP.
 
 **Beth’s semantic tableaux**, inspired by Brouwer’s notion of *spread*, predated Kripke’s semantics; [Troelstra and van Ulsen](https://festschriften.illc.uva.nl/j50/contribs/troelstra/) give an authoritative account of the history. For a modern version of Beth semantics which facilitates comparison with Kripke semantics, a *Beth structure* is a Kripke structure in which the partially ordered set $K$ is a rooted tree with $k_0$ as the root, and the forcing conditions in a *Beth model* are the same as those in a Kripke model with two exceptions. The forcing conditions for $(A \vee B)$ and $\exists x A(x)$ in a Beth model are as follows, where a *branch* of $K$ is a maximal linearly ordered subset $k_0 \le k_1 \le k_2 \le ...$ of $K.$
 
 | $k$ $\Vdash$ $(A \vee B)$ | if every branch of $K$ passing through $k$ contains a node $k' \ge k$ such that $k'$ $\Vdash$ $A$ or $k'$ $\Vdash$ $B.$ |
-| --- | --- |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | $k$ $\Vdash$ $\exists x A(x)$ | if every branch of $K$ passing through $k$ contains a node $k' \ge k$ such that $k'$ $\Vdash$ $A(d)$ for some $d \in D(k').$ |
 
 To use a temporal analogy, a Beth model allows a decision between two alternatives, or the production of a witness to an existential statement, to be postponed until more information and possibly more individuals are available. A Kripke model demands an immediate decision between two alternatives, or the immediate choice of a witness to an existential statement from the current domain of individuals.
@@ -374,7 +375,7 @@ By modifying the definition of a Kripke model to allow “exploding nodes” whi
 One way to implement the B-H-K explanation of intuitionistic truth for arithmetic is to associate with each sentence $E$ of $\mathbf{HA}$ some collection of numerical codes for algorithms which could establish the constructive truth of $E.$ Following Kleene [1945], a number $e$ *realizes* a sentence $E$ of the language of arithmetic by induction on the logical form of $E$:
 
 | $e$ realizes $r = t$ | if $r = t$ is true. |
-| --- | --- |
+| -------------------- | ------------------- |
 | $e$ realizes $A \oldand B$ | if $e$ codes a pair $(f,g)$ such that $f$ realizes $A$ and $g$ realizes $B.$ |
 | $e$ realizes $A \vee B$ | if $e$ codes a pair $(f,g)$ such that if $f = 0$ then $g$ realizes $A,$ and if $f \gt 0$ then $g$ realizes $B.$ |
 | $e$ realizes $A\rightarrow B$ | if, whenever $f$ realizes $A,$ then the $e$th partial recursive function is defined at $f$ and its value realizes $B.$ |
@@ -412,7 +413,7 @@ Without claiming that number-realizability coincides with intuitionistic arithme
 > 1. $\mathbf{HA}$ + ECT $\vdash$ $(A \leftrightarrow \exists y (y \realizesrel A)).$
 > 2. $\mathbf{HA}$ + ECT $\vdash$ $A$ if and only if $\mathbf{HA}$ $\vdash$ $\exists y (y \realizesrel A).$
 
-In $\mathbf{HA}$ $+$ MP $+$ ECT, which Troelstra considers to be a formalization of Russian recursive mathematics (cf. section 3.2 of the entry on constructive mathematics), every formula of the form $(y \realizesrel A)$ has an equivalent “classical” prenex form $A'(y)$ consisting of a quantifier-free subformula preceded by alternating “classical” quantifiers of the forms $\neg \neg \exists x $ and $\forall z \neg \neg ,$ and so $\exists y A'(y)$ is a kind of prenex form of $A.$
+In $\mathbf{HA}$ $+$ MP $+$ ECT, which Troelstra considers to be a formalization of Russian recursive mathematics (cf. section 3.2 of the entry on [constructive mathematics](../m/mathematics-constructive.md)), every formula of the form $(y \realizesrel A)$ has an equivalent “classical” prenex form $A'(y)$ consisting of a quantifier-free subformula preceded by alternating “classical” quantifiers of the forms $\neg \neg \exists x $ and $\forall z \neg \neg ,$ and so $\exists y A'(y)$ is a kind of prenex form of $A.$
 
 ## 6. Additional Topics and Further Reading
 
@@ -458,17 +459,17 @@ Some *intermediate predicate logics*, extending $\mathbf{IQC}$ and closed under 
 
 ### 6.2 Basic Intuitionistic Modal Logic
 
-This section offers only a glimpse of intuitionistic modal logic. Any classical modal logic has an intuitionistic companion defined by replacing the underlying classical propositional or predicate logic by the corresponding intuitionistic propositional or predicate logic. Simpson [1994] and Plotkin and Stirling [1986] provide a general framework for intuitionistic modal logics which is adaptable to a multitude of uses.
+This section offers only a glimpse of intuitionistic modal logic. Any classical [modal logic](../l/logic-modal.md) has an intuitionistic companion defined by replacing the underlying classical propositional or predicate logic by the corresponding intuitionistic propositional or predicate logic. Simpson [1994] and Plotkin and Stirling [1986] provide a general framework for intuitionistic modal logics which is adaptable to a multitude of uses.
 
 The basic intuitionistic modal propositional logic $\mathbf{iK}$ has as axioms:
 
-- all propositional axioms of intuitionistic logic in the modal language with logical connectives $\wedge, \vee, \rightarrow, \leftrightarrow, \neg,$ logical constants $\top$ and $\bot,$ and a unary operator $\Box$ (necessity), and
-- all substitution instances of Kripke’s distributive schema $\Box(A \rightarrow B) \rightarrow (\Box A \rightarrow \Box B);$
+* all propositional axioms of intuitionistic logic in the modal language with logical connectives $\wedge, \vee, \rightarrow, \leftrightarrow, \neg,$ logical constants $\top$ and $\bot,$ and a unary operator $\Box$ (necessity), and
+* all substitution instances of Kripke’s distributive schema $\Box(A \rightarrow B) \rightarrow (\Box A \rightarrow \Box B);$
 
 and as rules of inference all substitution instances of:
 
-- modus ponens: from $A$ and $(A \rightarrow B),$ infer $B,$ and
-- necessitation: from $A$ infer $\Box A.$
+* modus ponens: from $A$ and $(A \rightarrow B),$ infer $B,$ and
+* necessitation: from $A$ infer $\Box A.$
 
 $\mathbf{iL}$ adds to $\mathbf{iK}$ the Löb axiom schema $\Box (\Box A \rightarrow A) \rightarrow \Box A.$
 
@@ -476,24 +477,24 @@ $\mathbf{iK4}$ adds to $\mathbf{iL}$ the transitive axiom schema $\Box A \righta
 
 The unary operator $\lozenge$ (possibility), classically equivalent to $\neg \Box \neg$, increases the expressiveness of the intuitionistic modal language. Simpson argues that the correct intuitionistic analogue of the classical modal logic $\mathbf{K}$ is Plotkin and Stirling’s $\mathbf{IK}$, which treats $\lozenge$ as an additional primitive and adds to $\mathbf{iK}$ the schemas:
 
-- $\Box (A \rightarrow B) \rightarrow (\lozenge A \rightarrow \lozenge B).$
-- $\neg \lozenge \bot.$
-- $\lozenge (A \vee B) \rightarrow (\lozenge A \vee \lozenge B).$
-- $(\lozenge A \rightarrow \Box B) \rightarrow \Box (A \rightarrow B).$
+* $\Box (A \rightarrow B) \rightarrow (\lozenge A \rightarrow \lozenge B).$
+* $\neg \lozenge \bot.$
+* $\lozenge (A \vee B) \rightarrow (\lozenge A \vee \lozenge B).$
+* $(\lozenge A \rightarrow \Box B) \rightarrow \Box (A \rightarrow B).$
 
 ### 6.3 Advanced topics
 
-Brouwer’s influence on Gödel was significant, although Gödel never became an intuitionist. Gödel’s [1933f] translation of intuitionistic propositional logic into the modal logic $\mathbf{S4}$ is described in Section 2.5 of the entry on Gödel and in Troelstra’s introductory note to the translation of [1933f] in Volume I of Gödel’s Collected Works. See also Mints [2012]. Kripke models for modal logic predated those for intuitionistic logic.
+Brouwer’s influence on Gödel was significant, although Gödel never became an intuitionist. Gödel’s [1933f] translation of intuitionistic propositional logic into the [modal logic](../l/logic-modal.md) $\mathbf{S4}$ is described in Section 2.5 of the entry on [Gödel](../g/goedel.md) and in Troelstra’s introductory note to the translation of [1933f] in Volume I of Gödel’s Collected Works. See also Mints [2012]. Kripke models for modal logic predated those for intuitionistic logic.
 
 Alternatives to Kripke and Beth semantics for intuitionistic propositional and predicate logic include the topological interpretation of Stone [1937], Tarski [1938] and Mostowski [1948] (cf. Rasiowa and Sikorski [1963], Rasiowa [1974]), which was extended to intuitionistic analysis by Scott [1968] and Krol [1978]. M. Hyland [1982] defined the effective topos *Eff* and proved that its logic is intuitionistic. For a very informative discussion of semantics for intuitionistic logic and mathematics by W. Ruitenberg, and an interesting new perspective by G. Bezhanishvili and W. Holliday, see Other Internet Resources (below).
 
 One alternative to realizability semantics for intuitionistic arithmetic is Gödel’s [1958] “Dialectica” interpretation, which associates with each formula $B$ of $L(\mathbf{HA})$ a quantifier-free formula $B_D$ in the language of intuitionistic arithmetic of all finite types. The *“Dialectica” interpretation* of $B,$ call it $B^D,$ is $\exists Y\forall x B_D (Y, x).$ If $B$ is a closed theorem of $\mathbf{HA},$ then $B_D (F, x)$ is provable for some term $F$ in Gödel’s theory $\mathbf{T}$ of “primitive recursive” functionals of higher type. The translation from $B$ to $B^D$ requires the axiom of choice (at all finite types), MP and IP, so is not strictly constructive; however, the number-theoretic functions expressible by terms $F$ of $\mathbf{T}$ are precisely the provably recursive functions of $\mathbf{HA}$ (and of $\mathbf{PA}).$ The interpretation was extended to analysis by Spector [1962]; cf. Howard [1973]. Clear expositions, and additional references, are to be found in Troelstra’s introduction to the English translation in Gödel [1990] of the original *Dialectica* article, in Avigad and Feferman [1998], and in Ferreira [2008].
 
-While $\mathbf{HA}$ is a proper part of classical arithmetic, the intuitionistic attitude toward mathematical objects results in a theory of real numbers (cf. sections 3.4–3.7 of the entry on intuitionism in the philosophy of mathematics) diverging from the classical. Kleene’s function-realizability interpretation, developed to prove the consistency of his formalization $\mathbf{FIM}$ of the intuitionistic theory of sequences (“intuitionistic analysis”), changes the interpretation of arithmetical formulas; for example, $\neg \neg \forall x (A(x) \vee \neg A(x))$ is function-realizable for every arithmetical formula $A(x).$ In the language of analysis, Markov’s Principle and the negative translation of the countable axiom of choice are among the many non-intuitionistic principles which are function-realizable (by classical arguments) and hence consistent with $\mathbf{FIM};$ cf. Kleene [1965], Vesley [1972] and Moschovakis [2003].
+While $\mathbf{HA}$ is a proper part of classical arithmetic, the intuitionistic attitude toward mathematical objects results in a theory of real numbers (cf. sections 3.4–3.7 of the entry on [intuitionism in the philosophy of mathematics](../i/intuitionism.md)) diverging from the classical. Kleene’s function-realizability interpretation, developed to prove the consistency of his formalization $\mathbf{FIM}$ of the intuitionistic theory of sequences (“intuitionistic analysis”), changes the interpretation of arithmetical formulas; for example, $\neg \neg \forall x (A(x) \vee \neg A(x))$ is function-realizable for every arithmetical formula $A(x).$ In the language of analysis, Markov’s Principle and the negative translation of the countable axiom of choice are among the many non-intuitionistic principles which are function-realizable (by classical arguments) and hence consistent with $\mathbf{FIM};$ cf. Kleene [1965], Vesley [1972] and Moschovakis [2003].
 
 Concrete and abstract realizability semantics for a wide variety of formal systems have been developed and studied by logicians and computer scientists; cf. Troelstra [1998] and van Oosten [2002] and [2008]. Variations of the basic notions are especially useful for establishing relative consistency and relative independence of the nonlogical axioms in theories based on intuitionistic logic; some examples are Moschovakis [1971], Lifschitz [1979], and the realizability notions for constructive and intuitionistic set theories developed by Rathjen [2006, 2012] and Chen [2012]. Early abstract realizability notions include the *slashes* of Kleene [1962, 1963] and Aczel [1968], and Läuchli [1970]. Kohlenbach, Avigad and others have developed realizability interpretations for parts of classical mathematics.
 
-Artemov’s justification logic is an alternative interpretation of the B-H-K explanation of the intuitionistic connectives and quantifiers, with (idealized) proofs playing the part of realizing objects. See also Artemov and Iemhoff [2007].
+Artemov’s [justification logic](../l/logic-justification.md) is an alternative interpretation of the B-H-K explanation of the intuitionistic connectives and quantifiers, with (idealized) proofs playing the part of realizing objects. See also Artemov and Iemhoff [2007].
 
 Another line of research in intuitionistic logic concerns Brouwer’s controversial “creating subject counterexamples” to principles of classical analysis (such as Markov’s Principle) which could not be refuted on the basis of the theory $\mathbf{FIM}$ of Kleene and Vesley [1965]. By weakening Kleene’s strong form of Brouwer’s principle of continuous choice, and adding an axiom he called *Kripke’s Schema* (KP), Myhill [1967] formalized Brouwer’s creating subject arguments in the language of intuitionistic analysis. Krol [1978] and Scowcroft gave topological consistency proofs for intuitionistic analysis with Kripke’s Schema and weak continuity. Kripke himself preferred *Weak Kripke’s Schema* (WKP), which still conflicts with strong continuous choice. Kripke [2019] and Brauer, Linnebo and Shapiro [2022] recently provided an attractive modal interpretation of Brouwer’s theory of the creating subject.
 
@@ -503,13 +504,13 @@ Constructive mathematicians, following Bishop, traditionally assume intuitionist
 
 ### 6.4 Recommended reading
 
-The entry on L. E. J. Brouwer discusses Brouwer’s philosophy and mathematics, with a chronology of his life and a selected list of publications including translations and secondary sources. The best way to learn more is to read some of the original papers. English translations of Brouwer’s doctoral dissertation and other papers which originally appeared in Dutch, along with a number of articles in German, can be found in *L. E. J. Brouwer: Collected Works* [1975], edited by Heyting. Benacerraf and Putnam’s essential source book contains Brouwer [1912] (in English translation), Brouwer [1949] and Dummett [1975]. Mancosu’s [1998] provides English translations of many fundamental articles by Brouwer, Heyting, Glivenko and Kolmogorov, with illuminating introductory material by W. van Stigt whose [1990] is another valuable resource.
+The entry on [L. E. J. Brouwer](../b/brouwer.md) discusses Brouwer’s philosophy and mathematics, with a chronology of his life and a selected list of publications including translations and secondary sources. The best way to learn more is to read some of the original papers. English translations of Brouwer’s doctoral dissertation and other papers which originally appeared in Dutch, along with a number of articles in German, can be found in *L. E. J. Brouwer: Collected Works* [1975], edited by Heyting. Benacerraf and Putnam’s essential source book contains Brouwer [1912] (in English translation), Brouwer [1949] and Dummett [1975]. Mancosu’s [1998] provides English translations of many fundamental articles by Brouwer, Heyting, Glivenko and Kolmogorov, with illuminating introductory material by W. van Stigt whose [1990] is another valuable resource.
 
 A delightful, accessible and authoritative introduction to intuitionistic mathematics and logic is Wim Veldman’s [2021]. The third edition [1971] of Heyting’s classic [1956] is an attractive introduction to intuitionistic philosophy, logic and mathematical practice. As part of the formidable project of editing and publishing Brouwer’s *Nachlass*, van Dalen [1981] provides a comprehensive view of Brouwer’s own intuitionistic philosophy. The English translation, in van Heijenoort [1969], of Brouwer’s [1927] (with a fine introduction by Parsons) is still an indispensable reference for Brouwer’s theory of the continuum. Veldman [1990] and [2005] are authentic modern examples of traditional intuitionistic mathematical practice. Troelstra [1991] places intuitionistic logic in its historical context as the common foundation of constructive mathematics in the twentieth century. Bezhanishvili and de Jongh [2005, Other Internet Resources] includes recent developments in intuitionistic logic.
 
 Kleene and Vesley’s [1965] gives a careful axiomatic treatment of intuitionistic analysis, a proof of its consistency relative to a classically correct subtheory, and an extended application to Brouwer’s theory of real number generators. Kleene’s [1969] formalizes the theory of partial recursive functionals, enabling precise formalizations of the function-realizability interpretation used in [1965] and of a related q-realizability interpretation which gives the Church-Kleene Rule for intuitionistic analysis.
 
-Troelstra’s [1973], Beeson’s [1985] and Troelstra and van Dalen’s [1988] (with [corrections](https://www.math.ucla.edu/%7Ejoan/ourTvDcorr030818.pdf)) stand out as the most comprehensive studies of intuitionistic and semi-intuitionistic formal theories, using both constructive and classical methods, with useful bibliographies. Troelstra and Schwichtenberg [2000] presents the proof theory of classical, intuitionistic and minimal logic in parallel, focusing on sequent systems. Troelstra’s [1998] presents formulas-as-types and (Kleene and Aczel) slash interpretations for propositional and predicate logic, as well as abstract and concrete realizabilities for a multitude of applications. Martin-Löf’s constructive theory of types [1984] (cf. Section 3.4 of the entry on constructive mathematics) provides another general framework within which intuitionistic reasoning continues to develop.
+Troelstra’s [1973], Beeson’s [1985] and Troelstra and van Dalen’s [1988] (with [corrections](https://www.math.ucla.edu/%7Ejoan/ourTvDcorr030818.pdf)) stand out as the most comprehensive studies of intuitionistic and semi-intuitionistic formal theories, using both constructive and classical methods, with useful bibliographies. Troelstra and Schwichtenberg [2000] presents the proof theory of classical, intuitionistic and minimal logic in parallel, focusing on sequent systems. Troelstra’s [1998] presents formulas-as-types and (Kleene and Aczel) slash interpretations for propositional and predicate logic, as well as abstract and concrete realizabilities for a multitude of applications. Martin-Löf’s constructive theory of types [1984] (cf. Section 3.4 of the entry on [constructive mathematics](../m/mathematics-constructive.md)) provides another general framework within which intuitionistic reasoning continues to develop.
 
 ## References（引用注释）
 
@@ -517,27 +518,23 @@ Troelstra’s [1973], Beeson’s [1985] and Troelstra and van Dalen’s [1988] (
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-intuitionistic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-intuitionistic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-intuitionistic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-intuitionistic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-intuitionistic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-intuitionistic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-intuitionistic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-intuitionistic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bezhanishvili, G. and Holliday, W., 2018, “[A semantic hierarchy for intuitionistic logic](https://escholarship.org/uc/item/2vp2x4rx),” manuscript, UC Berkeley Faculty Publications.
-- Bezhanishvili, N. and de Jongh, D. H. J., 2005, [*Intuitionistic Logic*](http://www.cs.le.ac.uk/people/nb118/Publications/ESSLLI'05.pdf), Lecture notes presented at ESSLLI, Edinburgh.
-- Brouwer, [Excerpts from Brouwer’s Cambridge lectures.](http://www.marxists.org/reference/subject/philosophy/works/ne/brouwer.htm)
-- Citkin, A., 2016, “[Hereditarily structurally complete superintuitionistic deductive systems](https://arxiv.org/pdf/1611.04809.pdf),” manuscript at arXiv.org.
-- de Paiva, Valeria, 2015, [Intuitionistic modal logic: 15 years later](https://logic.berkeley.edu/colloquium/dePaivaSlides.pdf).
-- Troelstra, A. S., 2018, [Corrections to some publications](https://eprints.illc.uva.nl/id/eprint/1650).
-- Troelstra, A. S., and van Ulsen, P., [The discovery of E. W. Beth’s semantics for intuitionistic logic](https://festschriften.illc.uva.nl/j50/contribs/troelstra/).
-- [Realizability Bibliography](https://cs.au.dk/~birke/realizability/index.html), maintained by Lars Birkedal.
-- [van Oosten 2000, and other preprints related to realizability,](http://www.math.uu.nl/people/jvoosten/realizability.html) maintained by Jaap van Oosten.
+* Bezhanishvili, G. and Holliday, W., 2018, “[A semantic hierarchy for intuitionistic logic](https://escholarship.org/uc/item/2vp2x4rx),” manuscript, UC Berkeley Faculty Publications.
+* Bezhanishvili, N. and de Jongh, D. H. J., 2005, [*Intuitionistic Logic*](http://www.cs.le.ac.uk/people/nb118/Publications/ESSLLI'05.pdf), Lecture notes presented at ESSLLI, Edinburgh.
+* Brouwer, [Excerpts from Brouwer’s Cambridge lectures.](http://www.marxists.org/reference/subject/philosophy/works/ne/brouwer.htm)
+* Citkin, A., 2016, “[Hereditarily structurally complete superintuitionistic deductive systems](https://arxiv.org/pdf/1611.04809.pdf),” manuscript at arXiv.org.
+* de Paiva, Valeria, 2015, [Intuitionistic modal logic: 15 years later](https://logic.berkeley.edu/colloquium/dePaivaSlides.pdf).
+* Troelstra, A. S., 2018, [Corrections to some publications](https://eprints.illc.uva.nl/id/eprint/1650).
+* Troelstra, A. S., and van Ulsen, P., [The discovery of E. W. Beth’s semantics for intuitionistic logic](https://festschriften.illc.uva.nl/j50/contribs/troelstra/).
+* [Realizability Bibliography](https://cs.au.dk/~birke/realizability/index.html), maintained by Lars Birkedal.
+* [van Oosten 2000, and other preprints related to realizability,](http://www.math.uu.nl/people/jvoosten/realizability.html) maintained by Jaap van Oosten.
 
 ## Related Entries
 
-Brouwer, Luitzen Egbertus Jan | Gödel, Kurt | logic, history of: intuitionistic logic | logic: classical | logic: modal | logic: provability | logicism and neologicism | mathematics, philosophy of | mathematics, philosophy of: formalism | mathematics, philosophy of: intuitionism | mathematics, philosophy of: Platonism | mathematics: constructive | proof theory: development of | set theory: constructive and intuitionistic ZF
+[Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [Gödel, Kurt](../g/goedel.md) | [logic, history of: intuitionistic logic](../i/intuitionistic-logic-development.md) | [logic: classical](../l/logic-classical.md) | [logic: modal](../l/logic-modal.md) | [logic: provability](../l/logic-provability.md) | [logicism and neologicism](../l/logicism.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: formalism](../f/formalism-mathematics.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics, philosophy of: Platonism](../p/platonism-mathematics.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [proof theory: development of](../p/proof-theory-development.md) | [set theory: constructive and intuitionistic ZF](../s/set-theory-constructive.md)
 
 ### Acknowledgments
 

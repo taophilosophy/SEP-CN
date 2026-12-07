@@ -1,4 +1,5 @@
 # David Lewis’s Metaphysics
+
 **First published Tue Jan 5, 2010; substantive revision Thu Jun 24, 2021**
 
 *Hall, Ned, Rabern, Brian, Schwarz, Wolfgang*
@@ -9,7 +10,7 @@ I should forestall one possible misunderstanding. You might think that, given wh
 
 > One comes to philosophy already endowed with a stock of opinions. It is not the business of philosophy either to undermine or to justify these preexisting opinions, to any great extent, but only to try to discover ways of expanding them into an orderly system. (1973b, p. 88)
 
-Still, while Lewis’s method of philosophical inquiry is certainly not “bottom-up”, in my opinion it is best to present the *results* of that inquiry in a bottom-up fashion. That is what this essay, and ones to follow, will attempt to do. I will divide the terrain into four parts: Lewis’s fundamental ontology; his theory of metaphysical modality; his “applied” metaphysics (covering such topics as laws of nature, counterfactuals, causation, identity through time, and the mind); and Lewisian methodology in metaphysics. I’ll explain these distinctions shortly, but be advised that the present essay will almost exclusively address the first of these four topics. Other aspects of Lewis’s thought are covered in the general entry on David Lewis.
+Still, while Lewis’s method of philosophical inquiry is certainly not “bottom-up”, in my opinion it is best to present the *results* of that inquiry in a bottom-up fashion. That is what this essay, and ones to follow, will attempt to do. I will divide the terrain into four parts: Lewis’s fundamental ontology; his theory of metaphysical modality; his “applied” metaphysics (covering such topics as laws of nature, counterfactuals, causation, identity through time, and the mind); and Lewisian methodology in metaphysics. I’ll explain these distinctions shortly, but be advised that the present essay will almost exclusively address the first of these four topics. Other aspects of Lewis’s thought are covered in the general entry on [David Lewis](../d/david-lewis.md).
 
 ## 1. Lewisian metaphysics: an overview
 
@@ -34,11 +35,11 @@ Second, he offers an account of *modality*, his famous “realism” about possi
 
 Third, Lewis offers an account of how facts about everything else *reduce* to the sorts of facts laid out in his accounts of fundamental ontology and modality. (Note that given the remarks in the last paragraph, these reductions ultimately rest on facts about fundamental ontology *alone*; no unanalyzed modal notions are involved in them.) Better: he offers an assortment of distinctive approaches for constructing such reductions, of which there are many examples but no single, canonical exposition. At this point I wish to make just three observations about these strategies. First, they can be seen to be directed at providing answers to a distinctively metaphysical kind of question, of the form, “What is it for such-and-such a fact to obtain?” Examples will pin down the idea:
 
-- Question: What is it for an object to persist through time? Lewis’s answer: It is for that object to be constituted by three-dimensional, instantaneous time-slices that exist at different times. (Lewis 1988)
-- Question: What is it for an object to have a certain property essentially? Lewis’s answer: It is for every one of that object’s counterparts in other possible worlds to have that property. (Lewis 1968)
-- Question: What is an event? Lewis’s answer: It is a certain kind of property of spacetime regions. (Lewis 1986d)
-- Question: What is it for one event to be a cause of another? Lewis’s (preliminary) answer: It is for the second event to counterfactually depend on the first, in the sense that had the first not occurred, the second would not have.[^note-1] (Lewis 1973a, 1986b)
-- Question: What is an explanation of some event? Lewis’s answer: It is a quantity of information about that event’s causes. (Lewis 1986c)
+* Question: What is it for an object to persist through time? Lewis’s answer: It is for that object to be constituted by three-dimensional, instantaneous time-slices that exist at different times. (Lewis 1988)
+* Question: What is it for an object to have a certain property essentially? Lewis’s answer: It is for every one of that object’s counterparts in other possible worlds to have that property. (Lewis 1968)
+* Question: What is an event? Lewis’s answer: It is a certain kind of property of spacetime regions. (Lewis 1986d)
+* Question: What is it for one event to be a cause of another? Lewis’s (preliminary) answer: It is for the second event to counterfactually depend on the first, in the sense that had the first not occurred, the second would not have.[^note-1] (Lewis 1973a, 1986b)
+* Question: What is an explanation of some event? Lewis’s answer: It is a quantity of information about that event’s causes. (Lewis 1986c)
 
 And so on. It is this kind of question—albeit not always phrased in this way, and accompanied by definite views about what constitutes a philosophically appropriate answer—that animate what we might call Lewis’s “applied metaphysics”: the application of his basic positions in ontology and modality to a range of perennial metaphysical topics. Note that the *reductionist* character of his approach comes out when we pursue the obvious follow-up questions: For example, what is it for one event to counterfactually depend on another? Roughly, it is for the closest possible world in which the second does not occur to be a world in which the first does not occur. What is it for one world to be closer to actuality than another? We’ll skip the answer for now—but rest assured that it and the answers to subsequent follow-up questions are designed to hang together in such a way as to collectively display how facts about what causes what ultimately reduce to facts about fundamental ontology. And so it goes, for personal identity, free will, the mind, knowledge, ethics, laws of nature, you name it.
 
@@ -80,12 +81,12 @@ Remember that laying out the foundations of one’s ontology requires two things
 
 for an overview.)
 
-It is not enough merely to *appeal* to such a distinction; for metaphysics to do its job properly, it must also provide an *account*. Now, one way to proceed would be to provide a theory of what properties and relations are, in which it is stipulated that all such things are to count as “perfectly natural”. On such an approach, while there may well be a property corresponding to the predicate “has mass 5 kg” (for example), there will almost certainly be no property corresponding to the predicate “is green” (let alone that familiar gerrymander, “is grue”). Lewis favors a different approach. Given his commitment to set theory, he *already* believes in things that, by his lights, deserve to be called the property of being green, and indeed the property of being grue: these are merely certain *sets*—sets of actual and possible objects. (See the section on Lewis’s modal metaphysics in the entry on David Lewis, and the supplement on [The Natural/Non-natural Distinction.](lewis-metaphysics.natural-distinction.md)) The question for him, then, is how to *distinguish* among these sets those that are perfectly natural. Here I will present Almost-Lewis as being, almost like Lewis, agnostic as between four broad alternatives. (Almost, because Lewis eventually decided that the first alternative, according to which natural properties and relations are Aristotelian universals, is unworkable; see his 1986f for the reasons.)
+It is not enough merely to *appeal* to such a distinction; for metaphysics to do its job properly, it must also provide an *account*. Now, one way to proceed would be to provide a theory of what properties and relations are, in which it is stipulated that all such things are to count as “perfectly natural”. On such an approach, while there may well be a property corresponding to the predicate “has mass 5 kg” (for example), there will almost certainly be no property corresponding to the predicate “is green” (let alone that familiar gerrymander, “is grue”). Lewis favors a different approach. Given his commitment to set theory, he *already* believes in things that, by his lights, deserve to be called the property of being green, and indeed the property of being grue: these are merely certain *sets*—sets of actual and possible objects. (See the section on Lewis’s modal metaphysics in the entry on [David Lewis](../d/david-lewis.md), and the supplement on [The Natural/Non-natural Distinction.](lewis-metaphysics.natural-distinction.md)) The question for him, then, is how to *distinguish* among these sets those that are perfectly natural. Here I will present Almost-Lewis as being, almost like Lewis, agnostic as between four broad alternatives. (Almost, because Lewis eventually decided that the first alternative, according to which natural properties and relations are Aristotelian universals, is unworkable; see his 1986f for the reasons.)
 
-- One could adopt a *theory of universals* of the kind developed by David Armstrong (1978a,1978b)[^armstrong-1978a][^armstrong-1978b]: “…we could call a property [viz., set of actual and possible objects] *perfectly* natural if its members are all and only those things that share some one universal.” (1999 p. 13)
-- One could treat “natural” as a *primitive* predicate of sets of actual and possible objects: “…a Nominalist could take it as a primitive fact that some classes of things are perfectly natural properties; others are less-than-perfectly natural to various degrees; and most are not at all natural. Such a Nominalist uses ‘natural’ as a primitive predicate, and offers no analysis of what he means in predicating it of classes.” (1999, p. 14)[^note-2]
-- One could define “natural” in terms of a suitably complex, and primitive, notion of *resemblance*: “Alternatively, a Nominalist in pursuit of adequacy might prefer to rest with primitive objective resemblance among things. …Then he could undertake to define natural properties in terms of the mutual resemblance of their members and the failure of resemblance between their members and their non-members.” (1999, p. 14)
-- One could adopt an ontology of *tropes*—roughly, property-instances, entities that occupy a sort of ontological halfway house between particulars and properties. (See Lewis 1986f, Williams 1953, Campbell 1990.)[^campbell-1990][^williams-1953]
+* One could adopt a *theory of universals* of the kind developed by David Armstrong (1978a,1978b)[^armstrong-1978a][^armstrong-1978b]: “…we could call a property [viz., set of actual and possible objects] *perfectly* natural if its members are all and only those things that share some one universal.” (1999 p. 13)
+* One could treat “natural” as a *primitive* predicate of sets of actual and possible objects: “…a Nominalist could take it as a primitive fact that some classes of things are perfectly natural properties; others are less-than-perfectly natural to various degrees; and most are not at all natural. Such a Nominalist uses ‘natural’ as a primitive predicate, and offers no analysis of what he means in predicating it of classes.” (1999, p. 14)[^note-2]
+* One could define “natural” in terms of a suitably complex, and primitive, notion of *resemblance*: “Alternatively, a Nominalist in pursuit of adequacy might prefer to rest with primitive objective resemblance among things. …Then he could undertake to define natural properties in terms of the mutual resemblance of their members and the failure of resemblance between their members and their non-members.” (1999, p. 14)
+* One could adopt an ontology of *tropes*—roughly, property-instances, entities that occupy a sort of ontological halfway house between particulars and properties. (See Lewis 1986f, Williams 1953, Campbell 1990.)[^campbell-1990][^williams-1953]
 
 Returning now to Almost-Lewis’s fundamental ontology, the options seem to be these: It might be that a spacetime point (or sequence of points) instantiates a perfectly natural property (respectively, relation) by instantiating a universal, in the sense of Armstrong. It might be that it has it by having as one part a certain kind of trope, in roughly the sense of Williams. (Whence we must amend slightly, and take these *tropes* to be the fundamental entities.) It might be that it has it by belonging to a special sort of set of (actual and merely possible) spacetime points—special either on account of the resemblances that unite its members and distinguish them from non-members, or on account of simply *being perfectly natural*. Regardless of which one chooses, Lewis thinks, one’s theory of natural properties and relations ought to respect four philosophically-motivated constraints:
 
@@ -115,11 +116,11 @@ To say that they are spacetime *points*, finally, is to say that they have no pr
 
 One upshot is that my original statement of Almost-Lewis’s ontology needs an amendment: for it was misleading to say that according to him, the fundamental particulars are *spacetime* points. That’s true, but it wrongly suggests that he is making a choice of one fundamental *kind* of particular, distinguished from other possible choices by the essential nature of its members. Not so. It is more accurate to describe his fundamental ontology thus:
 
-- There are particulars.
-- They are, or are wholly composed of, *simples*—particulars have no other particulars as proper parts.
-- These simples have various perfectly natural monadic properties.
-- They stand in various spatiotemporal relations to one another.
-- And that is all.
+* There are particulars.
+* They are, or are wholly composed of, *simples*—particulars have no other particulars as proper parts.
+* These simples have various perfectly natural monadic properties.
+* They stand in various spatiotemporal relations to one another.
+* And that is all.
 
 ## 5. Humean Supervenience
 
@@ -165,7 +166,7 @@ So far, this entry focused on the general shape of Lewis’s metaphysics. In thi
 
 Counterpart theory was originally introduced in Lewis (1968) as a formal theory about possible worlds and their inhabitants, but the label quickly came to be used for a loosely defined approach towards trans-world identity and the interpretation of modal or temporal discourse. For the modal case, the central idea is that a *de re* modal claim like ‘Joe Biden might be immaterial’ is understood as saying that at some possible world, someone who sufficiently resembles Joe Biden in certain respects—a *counterpart* of Biden—is immaterial. Accordingly, ‘Biden is necessarily material’ is understood as saying that all of Biden’s counterparts at all worlds are material.
 
-While counterpart theory was Lewis’s invention, it was also a product of its time, the 1960’s, when quantified modal logic was “in the air” and questions about essentialism and the so-called problem of transworld identity gained attention (e.g. Quine 1953, Hintikka 1962)[^hintikka-1962][^quine-1953].[^note-7] The counterpart-theoretic approach does, however, bear a striking similarity to certain views of Leibniz concerning essential and accidental properties.[^note-8] (See Mondadori (1973)[^mondadori-1973] for a counterpart-theoretic interpretation of Leibniz.)
+While counterpart theory was Lewis’s invention, it was also a product of its time, the 1960’s, when quantified modal logic was “in the air” and questions about essentialism and the so-called problem of [transworld identity](../i/identity-transworld.md) gained attention (e.g. Quine 1953, Hintikka 1962)[^hintikka-1962][^quine-1953].[^note-7] The counterpart-theoretic approach does, however, bear a striking similarity to certain views of Leibniz concerning essential and accidental properties.[^note-8] (See Mondadori (1973)[^mondadori-1973] for a counterpart-theoretic interpretation of Leibniz.)
 
 ### 8.1 Motivation and applications
 
@@ -235,23 +236,19 @@ Lewis himself had no interest in preserving traditional principles of modal logi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lewis-metaphysics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lewis-metaphysics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lewis-metaphysics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lewis-metaphysics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lewis-metaphysics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lewis-metaphysics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lewis-metaphysics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lewis-metaphysics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Corsi, Giovanna, 2002, “[Counterpart Semantics. A Foundational Study on Quantified Modal Logics](https://eprints.illc.uva.nl/id/eprint/84/1/PP-2002-20.text.pdf)”, Amsterdam, Institute for Logic, Language, and Computation, Research Report PP-2002-20.
-- Schwarz, Wolfgang, 2013, [*Generalising Kripke Semantics for Quantified Modal Logics*](https://www.umsu.de/papers/generalising.pdf), manuscript available online.
-- Sider, Ted, 2008, [*Beyond the Humphrey Objection*](http://www.tedsider.org/papers/counterpart_theory.pdf), manuscript available online.
-- [David Kellog Lewis](http://users.ox.ac.uk/~worc0337/authors/david.lewis.html), by Peter King (Oxford University).
-- [Obituary of David Lewis](https://philpapers.org/archive/CRAODL.pdf), by Tim Crane, published in *The Independent*, October 23, 2001.
+* Corsi, Giovanna, 2002, “[Counterpart Semantics. A Foundational Study on Quantified Modal Logics](https://eprints.illc.uva.nl/id/eprint/84/1/PP-2002-20.text.pdf)”, Amsterdam, Institute for Logic, Language, and Computation, Research Report PP-2002-20.
+* Schwarz, Wolfgang, 2013, [*Generalising Kripke Semantics for Quantified Modal Logics*](https://www.umsu.de/papers/generalising.pdf), manuscript available online.
+* Sider, Ted, 2008, [*Beyond the Humphrey Objection*](http://www.tedsider.org/papers/counterpart_theory.pdf), manuscript available online.
+* [David Kellog Lewis](http://users.ox.ac.uk/~worc0337/authors/david.lewis.html), by Peter King (Oxford University).
+* [Obituary of David Lewis](https://philpapers.org/archive/CRAODL.pdf), by Tim Crane, published in *The Independent*, October 23, 2001.
 
 ## Related Entries
 
-Lewis, David | logic: modal | metaphysics | ontological commitment | properties | reduction, scientific
+[Lewis, David](../d/david-lewis.md) | [logic: modal](../l/logic-modal.md) | [metaphysics](../m/metaphysics.md) | [ontological commitment](../o/ontological-commitment.md) | [properties](../p/properties.md) | [reduction, scientific](../s/scientific-reduction.md)
 
 ### Acknowledgments
 

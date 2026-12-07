@@ -1,4 +1,5 @@
 # Kant’s Critique of Metaphysics
+
 **First published Sun Feb 29, 2004; substantive revision Wed Sep 14, 2022**
 
 *Grier, Michelle*
@@ -193,21 +194,17 @@ For an important discussion on the “unity” of theoretical and practical reas
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-metaphysics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-metaphysics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-metaphysics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-metaphysics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-metaphysics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-metaphysics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-metaphysics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-metaphysics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Mainz Kant Site](http://www.kant.uni-mainz.de/)
-- [Steve Palmquist’s Kant Site](http://www.hkbu.edu.hk/~ppp/Kant.html)
-- [Society of German Idealism](https://sites.google.com/a/lclark.edu/idealism/sgi)
+* [Mainz Kant Site](http://www.kant.uni-mainz.de/)
+* [Steve Palmquist’s Kant Site](http://www.hkbu.edu.hk/~ppp/Kant.html)
+* [Society of German Idealism](https://sites.google.com/a/lclark.edu/idealism/sgi)
 
 ## Related Entries
 
-Fichte, Johann Gottlieb | Hegel, Georg Wilhelm Friedrich | Hume, David
+[Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hume, David](../h/hume.md)
 
 [^critique-1956]: *Critique of Practical Reason*, 1956, trans. L. W. Beck, Indianapolis: Bobbs-Merrill.
 

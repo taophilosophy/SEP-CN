@@ -2,7 +2,7 @@
 
 > （《logic-inductive》词条补充材料，源：plato.stanford.edu/entries/logic-inductive/appendix3.html）
 
-#### Supplement to Inductive Logic
+## Supplement to Inductive Logic
 
 ## Appendix 3: Derivations of the Two Bayesian Estimation Rules, *Rule BE-D* and *Rule BE-C*
 

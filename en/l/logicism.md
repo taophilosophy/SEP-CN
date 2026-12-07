@@ -1,4 +1,5 @@
 # Logicism and Neologicism
+
 **First published Wed Aug 21, 2013; substantive revision Sat Dec 2, 2023**
 
 *Tennant, Neil*
@@ -333,7 +334,7 @@ The most important of these remaining postulates is the one saying that every na
 
 His answer has earned the label ‘Frege’s trick’. The sought concept would be none other than ‘successor$^* xn$’, i.e., “$x$ is a natural number preceding or identical to $n$”. The natural numbers relentlessly generate ever more of their kind, as soon as we try to count them. *This* is why there are infinitely many of them. The idea that each natural number tallies its predecessors in the series of natural numbers was fully formed in the *Grundlagen*, at §82, and rigorously executed in Volume I of the *Grundgesetze*, at §§114–119.
 
-By the time of the *Grundgesetze*, Frege had settled on an explication of cardinal numbers in class-theoretic terms, which would preserve the structure of the foregoing considerations. The number of $F$s (i.e., the cardinal number of the class of all $F$s) was identified as the class of all classes that are equinumerous with (i.e., in 1–1 correspondence with) the class of all $F$s.[^note-21] Thus the class of all $F$s is a member of its own cardinal number. So too is any class that is equinumerous with the class of all $F$s. Thus the cardinal number of any one-membered class is the class of all one-membered classes; the cardinal number of any two-membered class is the class of all two-membered classes; … and so on. It is easy to see that, on Frege’s class-theoretic definition of cardinal number, any two equinumerous classes have the same cardinal number. And numbers are not *sui generis*, but are rather classes of a very special kind. See also the Encyclopedia article on Frege’s Theorem and Foundations for Arithmetic.
+By the time of the *Grundgesetze*, Frege had settled on an explication of cardinal numbers in class-theoretic terms, which would preserve the structure of the foregoing considerations. The number of $F$s (i.e., the cardinal number of the class of all $F$s) was identified as the class of all classes that are equinumerous with (i.e., in 1–1 correspondence with) the class of all $F$s.[^note-21] Thus the class of all $F$s is a member of its own cardinal number. So too is any class that is equinumerous with the class of all $F$s. Thus the cardinal number of any one-membered class is the class of all one-membered classes; the cardinal number of any two-membered class is the class of all two-membered classes; … and so on. It is easy to see that, on Frege’s class-theoretic definition of cardinal number, any two equinumerous classes have the same cardinal number. And numbers are not *sui generis*, but are rather classes of a very special kind. See also the Encyclopedia article on [Frege’s Theorem and Foundations for Arithmetic](../f/frege-theorem.md).
 
 #### 1.2.5 Russell’s Paradox
 
@@ -594,8 +595,8 @@ Details of this alternative approach, in pursuit of neologicist derivation of th
 Constructive logicism is based on rules of natural deduction that are arguably analytic of the central notions zero (0), successor $(s)$, and ‘number of’ ($\#$). The rules pin down the meaning of the number-term-forming operator $\# x\Phi(x)$ (the number of *Φ*s). In the terminology introduced above, the rules for $\# x$ amount to a *single-barreled abstraction* principle. The remaining rules are allowed to carry only very local and modest ontological commitment, on the grounds that it is part of the very meaning of a term such as ‘0’ that its use in the language commits one to the existence of the number 0. Here, for example, are the natural-deduction rules governing zero. ‘$\bot$’ is the symbol for absurdity.
 
 | $$\text{0-Introduction }\frac{ \begin{array}{c} \underbrace{{\scriptsize (i)}\dfrac{\ }{F(a)}\ \ \dfrac{\ }{\exists!a}{\scriptsize (i)}} \\ \vdots \\ \bot \end{array} } { 0 = \# xF(x) }{\scriptsize{(i)}}$$ | $$\text{0-Elimination }\frac{0= \# xF(x) \quad \exists !t F(t)}{\bot } $$ |
-| --- | --- |
-| (where the parameter $a$ may occur only in the assumptions) |   |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| (where the parameter $a$ may occur only in the assumptions) | |
 
 In order to temper the modest commitment just mentioned, all derivations are constructed within a *free* logic, so that all existential commitments other than those incurred by the rules themselves would have to be made explicit.[^note-46] All of the existential commitments that the constructive logicist incurs in this way will be incurred, anyway, by the HP-er who advocates Hume’s Principle in its unrestricted form. Recall that the HP-er is committed, not only to the number of all natural numbers, but also to the number of all self-identical things.
 
@@ -647,11 +648,11 @@ For example, Plato’s Form of a Triangle encodes the property of being a triang
 
 Among Zalta’s fundamental principles are the following.
 
-- Ordinary objects cannot encode any properties.
-- Given any condition on properties, some abstract object encodes just those properties meeting that condition.
-- Identical individuals are intersubstitutable *salva veritate*.
-- Identical properties are intersubstitutable *salva veritate*.
-- Particular encodings are necessary if possible.
+* Ordinary objects cannot encode any properties.
+* Given any condition on properties, some abstract object encodes just those properties meeting that condition.
+* Identical individuals are intersubstitutable *salva veritate*.
+* Identical properties are intersubstitutable *salva veritate*.
+* Particular encodings are necessary if possible.
 
 Zalta defines an equinumerosity relation $\approx$ among properties with respect to *ordinary* objects—that is, the *possibly concrete* ones. With $\approx$ in hand, Zalta offers the notion of a (cardinal) number (Zalta 1993: 630)[^zalta-1993]:
 
@@ -693,7 +694,7 @@ $$ \forall F \forall G [@xF(x) = @xG(x) \leftrightarrow \forall x(F(x) \leftrigh
 
 Parsons 1987 gives a model-theoretic proof that *schema* V is consistent with first-order logic. (This had been conjectured by Schroeder-Heister 1987.)[^schroeder-heister-1987] J. Burgess 1998 gives a proof-theoretic and constructive proof of the same result. Heck 1996 extends Parsons’ argument to prove that both the simple and the ramified *predicative* fragments of Frege’s system are consistent. Wehmeier 1999 provides a consistency proof for a theory in monadic second-order logic, consisting of *axiom* V and a higher-order comprehension principle. Ferreira and Wehmeier 2002 proves the consistency of *schema* V and the same comprehension principle. The higher-order principle in question is known as $\Delta^{1}_1$-comprehension.[^note-49]
 
-Another recent innovation akin to the study of proper fragments of *Grundgesetze* involves use of the resources of the logic of plural quantification. This of course takes us out of the realm of genuine *fragments* of *Grundgesetze*. But the ideas are closely related to those of the foregoing fragmenters.
+Another recent innovation akin to the study of proper fragments of *Grundgesetze* involves use of the resources of the logic of [plural quantification](../p/plural-quant.md). This of course takes us out of the realm of genuine *fragments* of *Grundgesetze*. But the ideas are closely related to those of the foregoing fragmenters.
 
 Boccuni 2011 provides an interpretation for a language admitting plural quantification, an interpretation that Boccuni argues makes true every instance of the principles constituting the system she calls PG (short for ‘Plural *Grundgesetze*’). These are a Plural Comprehension Principle, a Predicative Comprehension Principle, and Schema V. Boccuni 2013 presents PG as ‘a consistent second-order system which is aimed [at deriving] second-order Peano arithmetic’.[^note-50]
 
@@ -731,19 +732,15 @@ Some of these problems confront any version of logicism, and their solutions mig
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logicism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logicism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logicism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logicism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logicism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logicism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logicism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logicism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Koellner, Peter, “[Carnap on the Foundations of Logic and Mathematics](http://logic.harvard.edu/koellner/CFLM.pdf)” (PDF), unpublished manuscript, 2009.
+* Koellner, Peter, “[Carnap on the Foundations of Logic and Mathematics](http://logic.harvard.edu/koellner/CFLM.pdf)” (PDF), unpublished manuscript, 2009.
 
 ## Related Entries
 
-analytic/synthetic distinction | choice, axiom of | Dedekind, Richard: contributions to the foundations of mathematics | Frege, Gottlob | Frege, Gottlob: theorem and foundations for arithmetic | Gödel, Kurt | identity: of indiscernibles | Kant, Immanuel | Leibniz, Gottfried Wilhelm | plural quantification | Russell’s paradox | set theory | type theory
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [choice, axiom of](../a/axiom-choice.md) | [Dedekind, Richard: contributions to the foundations of mathematics](../d/dedekind-foundations.md) | [Frege, Gottlob](../f/frege.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [Gödel, Kurt](../g/goedel.md) | [identity: of indiscernibles](../i/identity-indiscernible.md) | [Kant, Immanuel](../k/kant.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [plural quantification](../p/plural-quant.md) | [Russell’s paradox](../r/russell-paradox.md) | [set theory](../s/set-theory.md) | [type theory](../t/type-theory.md)
 
 ### Acknowledgments
 

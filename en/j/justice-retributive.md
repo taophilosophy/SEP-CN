@@ -1,4 +1,5 @@
 # Retributive Justice
+
 **First published Wed Jun 18, 2014; substantive revision Tue Nov 24, 2026**
 
 *Dahan-Katz, Leora, Walen, Alec*
@@ -15,7 +16,7 @@ While retributivism was for a long period of time disregarded as “a barbaric r
 
 ### 1.1 On Punishment
 
-Retributivism offers a justification of punishment. While the definition of punishment is itself a matter of controversy, punishment generally refers to the deliberate or intentional imposition of burdens or suffering on wrongdoers *for* an act or omission that the punisher believes to be (a culpable) wrong. (The entry on legal punishment discusses this concept in depth.) This definition includes both punishment as it is imposed by the state in the public sphere for the commission of crimes and punitive responses to wrongdoing in other spheres, including the private and the institutional. Still, the challenge of justifying state punishment is the most pressing, as the forms of punishment imposed by the state generally involve sanctions that are different in kind from and more onerous than those imposed outside the political sphere, paradigmatically involving the deprivation of basic human rights (to life, liberty, and property, among others).
+Retributivism offers a justification of punishment. While the definition of punishment is itself a matter of controversy, punishment generally refers to the deliberate or intentional imposition of burdens or suffering on wrongdoers *for* an act or omission that the punisher believes to be (a culpable) wrong. (The entry on [legal punishment](../l/legal-punishment.md) discusses this concept in depth.) This definition includes both punishment as it is imposed by the state in the public sphere for the commission of crimes and punitive responses to wrongdoing in other spheres, including the private and the institutional. Still, the challenge of justifying state punishment is the most pressing, as the forms of punishment imposed by the state generally involve sanctions that are different in kind from and more onerous than those imposed outside the political sphere, paradigmatically involving the deprivation of basic human rights (to life, liberty, and property, among others).
 
 Punishment is often analyzed in terms of two constituent parts: *censure* (or condemnation) and *sanction* (or hard treatment, that is, treatment that involves a hardship imposed on the person being punished, or at the very least the withdrawal of a benefit to which they would otherwise be entitled).
 
@@ -39,10 +40,10 @@ To respond to these challenges, retributive justice must ultimately be justified
 
 While retributivism has intuitive appeal, it has also been subject to serious criticisms. Some of the major objections directed at retributivism include the following:
 
-- To deserve punishment one must have acted under conditions of freedom that are necessary for morally responsible action. But, many argue, this is an illusion because humans do not possess the sort of freedom required for moral responsibility of the kind envisioned by retributive punishment; and so the retributive idea fails. (See, e.g., G. Strawson 1986; Pereboom 2001; N. Levy 2011; Caruso 2021; for more on this challenge generally see the entry on Skepticism About Moral Responsibility.)[^caruso-2021][^levy-2011][^pereboom-2001][^strawson-1986]
-- Even if people have the sort of freedom required to be responsible, the idea that they could “deserve” punishment rests on a morally objectionable claim, that human suffering could ever be intrinsically good. But this claim is “morally repugnant” (Scanlon 2013: 102)[^scanlon-2013], and so should be rejected.
-- Even if we accept that imposing suffering on the deserving can have morally positive valence, this is insufficient to warrant punishment, for establishing that something is good does not suffice to show that anyone, let alone the state, has the right to give another person what they deserve (see, e.g., Dolinko 1991; Golash 2005: 80)[^dolinko-1991][^golash-2005].
-- Finally, even if people can deserve punishment for their wrongdoing, and even if there are people who have the right to punish those who deserve it, our epistemic access to the facts that make them responsible (and culpable for particular actions) is highly limited, undermining the possibility of finding punishments that are justifiable in individual cases (see, e.g., Smilansky 2000; Kelly 2018)[^kelly-2018][^smilansky-2000].
+* To deserve punishment one must have acted under conditions of freedom that are necessary for morally responsible action. But, many argue, this is an illusion because humans do not possess the sort of freedom required for moral responsibility of the kind envisioned by retributive punishment; and so the retributive idea fails. (See, e.g., G. Strawson 1986; Pereboom 2001; N. Levy 2011; Caruso 2021; for more on this challenge generally see the entry on Skepticism About Moral Responsibility.)[^caruso-2021][^levy-2011][^pereboom-2001][^strawson-1986]
+* Even if people have the sort of freedom required to be responsible, the idea that they could “deserve” punishment rests on a morally objectionable claim, that human suffering could ever be intrinsically good. But this claim is “morally repugnant” (Scanlon 2013: 102)[^scanlon-2013], and so should be rejected.
+* Even if we accept that imposing suffering on the deserving can have morally positive valence, this is insufficient to warrant punishment, for establishing that something is good does not suffice to show that anyone, let alone the state, has the right to give another person what they deserve (see, e.g., Dolinko 1991; Golash 2005: 80)[^dolinko-1991][^golash-2005].
+* Finally, even if people can deserve punishment for their wrongdoing, and even if there are people who have the right to punish those who deserve it, our epistemic access to the facts that make them responsible (and culpable for particular actions) is highly limited, undermining the possibility of finding punishments that are justifiable in individual cases (see, e.g., Smilansky 2000; Kelly 2018)[^kelly-2018][^smilansky-2000].
 
 These objections only begin to unpack the challenges faced by any attempt to move from the intuitive idea that “culpable wrongdoing should not go unpunished” to a sustained, defensible account of retributive justice. Whether retributivism is vulnerable to these objections and how devastating they are depends on the specific retributive theory endorsed. See section 3 for Varieties of Retributivism. (For a discussion of objections to which many forms of retributivism are not vulnerable, see Dahan Katz 2023a; 2023c.)[^dahan-2023a]
 
@@ -210,7 +211,7 @@ This, however, gives rise to an important challenge: to articulate under what co
 
 ### 3.6 Blame-Based Theories
 
-Recent decades have seen an explosion of interest in the norms and practices of blame. (See entry on blame.) And it makes sense to think about the practice of criminal punishment through this lens since criminal law, as Andrew Simester notes, is “a blaming institution” (2021: 493).
+Recent decades have seen an explosion of interest in the norms and practices of blame. (See entry on [blame.](../b/blame.md)) And it makes sense to think about the practice of criminal punishment through this lens since criminal law, as Andrew Simester notes, is “a blaming institution” (2021: 493).
 
 Blame is a responsive practice that, when expressed, takes the form of a negative, disapproving response, directed at an agent, for their wrongdoing or other failure (e.g. character flaw, poor quality of will, or defective exercise of agency). In modern, liberal jurisdictions, the criminal law at least purports to mete out blame, in the form of censure, only for criminal acts or omissions, not character flaws or thought crimes (but see Mendlow 2020)[^mendlow-2020]. It can be expressed without (additional) hard treatment, but it also easily pairs with additional hard treatment in the form of punishment.
 
@@ -282,7 +283,7 @@ Furthermore, the mere violation of a norm or commission of an impermissible act 
 
 A pair of substantive doctrinal questions about the limits of culpability have received much attention of late. One question is whether negligent acts suffice as a desert basis: for criticism of punishing negligent acts, see Alexander, Ferzan, & Morse 2009: ch. 3; for a defense of punishing negligent acts, see Stark 2016: chs. 7 & 8; Simester 2021: 248–251 & ch. 12. Another question is whether the resultant harms generated by wrongdoing matter to the desert basis: for criticism of the view that luck matters see, e.g., Alexander, Ferzan, & Morse 2009: ch. 5; for the contrary view, that luck can matter to the total punishment deserved, even if not to the desert basis itself, see Fletcher 2000: 472–483; Moore 1994; Duff 1996: ch. 13; Simester 2021: ch. 14; Berman 2023; Dahan Katz 2023d.
 
-Finally, some have argued that nothing can serve as a desert basis because humans lack the free will necessary to deserve punishment. The laws of physics might be thought to imply that we are no more free and responsible for our “choices”, and therefore no more capable of deserving punishment, than any other physical object, be it a falling tree or a wild animal, or at least not subject to any form of responsibility that involves blame or condemnation (G. Strawson 1986; Pereboom 2001; N. Levy 2011; Caruso 2021)[^caruso-2021][^levy-2011][^pereboom-2001][^strawson-1986]. One can resist this move by arguing that while we are physical beings, most of us have the capacity to weigh reasons for and against particular options, and to choose—these being the key abilities for being responsible agents who can *deserve* punishment if they act wrongly (Fischer and Ravizza 1998; Morse 2004; Nadelhoffer 2013; Brink 2021; Sartorio 2023)[^brink-2021][^fischer-1998][^morse-2004][^nadelhoffer-2013][^sartorio-2023]. See the entry on compatibilism for a survey of a range of possible responses to this argument.
+Finally, some have argued that nothing can serve as a desert basis because humans lack the free will necessary to deserve punishment. The laws of physics might be thought to imply that we are no more free and responsible for our “choices”, and therefore no more capable of deserving punishment, than any other physical object, be it a falling tree or a wild animal, or at least not subject to any form of responsibility that involves blame or condemnation (G. Strawson 1986; Pereboom 2001; N. Levy 2011; Caruso 2021)[^caruso-2021][^levy-2011][^pereboom-2001][^strawson-1986]. One can resist this move by arguing that while we are physical beings, most of us have the capacity to weigh reasons for and against particular options, and to choose—these being the key abilities for being responsible agents who can *deserve* punishment if they act wrongly (Fischer and Ravizza 1998; Morse 2004; Nadelhoffer 2013; Brink 2021; Sartorio 2023)[^brink-2021][^fischer-1998][^morse-2004][^nadelhoffer-2013][^sartorio-2023]. See the entry on [compatibilism](../c/compatibilism.md) for a survey of a range of possible responses to this argument.
 
 ### 4.4 Who May Punish?
 
@@ -328,20 +329,16 @@ Retributive justice remains a central, though contested, component of contempora
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-retributive). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justice-retributive/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justice-retributive&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/justice-retributive/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-retributive" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justice-retributive/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justice-retributive&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justice-retributive/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Beyond Intractability](https://www.beyondintractability.org/essay/retributive-justice), by Michelle Maiese (University of Colorado); updated by Sarah Cast and Heidi Burgess.
-- [Punishment](https://www.iep.utm.edu/punishme/), Kevin Murtagh (John Jay College of Criminal Justice), in the *Internet Encyclopedia of Philosophy*.
+* [Beyond Intractability](https://www.beyondintractability.org/essay/retributive-justice), by Michelle Maiese (University of Colorado); updated by Sarah Cast and Heidi Burgess.
+* [Punishment](https://www.iep.utm.edu/punishme/), Kevin Murtagh (John Jay College of Criminal Justice), in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-blame | compatibilism | desert | forgiveness | Hegel, Georg Wilhelm Friedrich | justice | Kant, Immanuel | Kant, Immanuel: social and political philosophy | punishment, legal skepticism about moral responsibility
+[blame](../b/blame.md) | [compatibilism](../c/compatibilism.md) | [desert](../d/desert.md) | [forgiveness](../f/forgiveness.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [justice](../j/justice.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [punishment, legal](../l/legal-punishment.md) [skepticism about moral responsibility](../s/skepticism-moral-responsibility.md)
 
 [^aeschylus-2011]: Aeschylus, *The Oresteia*, in *The Complete Aeschylus*, Volume I, P. Burian and A. Shapiro (eds.), Oxford: Oxford University Press, 2011.
 
@@ -451,7 +448,7 @@ blame | compatibilism | desert | forgiveness | Hegel, Georg Wilhelm Friedrich | 
 
 [^duff-2012]: –––, 2012, “Responsibility, Restoration and Retribution”, in *Retributivism Has a Past: Has it a Future?*, Michael Tonry (ed.), Oxford: Oxford University Press.
 
-[^duff-2013]: –––, 2013, “Legal Punishment”, *The Stanford Encyclopedia of Philosophy* (Summer 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2013/entries/legal-punishment/](https://plato.stanford.edu/archives/sum2013/entries/legal-punishment/)>.
+[^duff-2013]: –––, 2013, “Legal Punishment”, *The Stanford Encyclopedia of Philosophy* (Summer 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2013/entries/legal-punishment/](../l/legal-punishment.md)>.
 
 [^duff-2018]: –––, 2018, *The Realm of Criminal Law*, New York: Oxford University Press.
 
@@ -519,7 +516,7 @@ blame | compatibilism | desert | forgiveness | Hegel, Georg Wilhelm Friedrich | 
 
 [^hobbes-1651]: Hobbes, Thomas, 1651 [1962], *Leviathan*, M. Oakeshott (ed.), New York: Macmillan, 1962.
 
-[^hoskins-2024]: Hoskins, Zachary, and Antony Duff, 2024, “Legal Punishment”, *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/legal-punishment/](https://plato.stanford.edu/archives/spr2024/entries/legal-punishment/)>
+[^hoskins-2024]: Hoskins, Zachary, and Antony Duff, 2024, “Legal Punishment”, *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/legal-punishment/](../l/legal-punishment.md)>
 
 [^husak-1990]: Husak, Douglas N., 1990, “Already Punished Enough”, *Philosophical Topics*, 18: 79–99. (Reprinted in Douglas Husak, *The Philosophy of Criminal Law: Selected Essays*, New York: Oxford University Press, 2010.)
 

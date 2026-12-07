@@ -1,4 +1,5 @@
 # The Meaning of Life
+
 **First published Tue May 15, 2007; substantive revision Fri Jun 26, 2026**
 
 *Metz, Thaddeus*
@@ -233,21 +234,17 @@ In reply, some maintain that compatibilism between determinism and moral respons
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=life-meaning). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/life-meaning/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=life-meaning&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/life-meaning/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=life-meaning" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/life-meaning/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=life-meaning&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/life-meaning/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Delon, N., 2021, “[The Meaning of Life](https://philpapers.org/browse/the-meaning-of-life)”, a bibliography on PhilPapers.
-- O’Brien, W., 2021, “[The Meaning of Life: Early Continental and Analytic Perspectives](https://www.iep.utm.edu/mean-ear/)”, in *Internet Encyclopedia of Philosophy*, J. Fieser and B. Dowden (eds.).
-- Seachris, J., 2021, “[Meaning of Life: The Analytic Perspective](https://www.iep.utm.edu/mean-ana/)”, in *Internet Encyclopedia of Philosophy*, J. Fieser and B. Dowden (eds.).
+* Delon, N., 2021, “[The Meaning of Life](https://philpapers.org/browse/the-meaning-of-life)”, a bibliography on PhilPapers.
+* O’Brien, W., 2021, “[The Meaning of Life: Early Continental and Analytic Perspectives](https://www.iep.utm.edu/mean-ear/)”, in *Internet Encyclopedia of Philosophy*, J. Fieser and B. Dowden (eds.).
+* Seachris, J., 2021, “[Meaning of Life: The Analytic Perspective](https://www.iep.utm.edu/mean-ana/)”, in *Internet Encyclopedia of Philosophy*, J. Fieser and B. Dowden (eds.).
 
 ## Related Entries
 
-afterlife | death | ethics: ancient | existentialism | friendship | love | perfectionism, in moral and political philosophy | value: intrinsic vs. extrinsic | well-being
+[afterlife](../a/afterlife.md) | [death](../d/death.md) | [ethics: ancient](../e/ethics-ancient.md) | [existentialism](../e/existentialism.md) | [friendship](../f/friendship.md) | [love](../l/love.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md) | [well-being](../w/well-being.md)
 
 [^agar-2013]: Agar, N., 2013, *Humanity’s End: Why We Should Reject Radical Enhancement*, Cambridge, MA: MIT Press.
 

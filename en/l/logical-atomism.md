@@ -1,4 +1,5 @@
 # Russell’s Logical Atomism
+
 **First published Mon Oct 24, 2005; substantive revision Wed Jul 23, 2025**
 
 *Klement, Kevin*
@@ -95,7 +96,7 @@ Russell fundamentally conceived of a class as the extension of a concept, or as 
 
 Russell spent the years between 1902 and 1910 searching for a philosophically motivated solution to such paradoxes. He tried solutions of various sorts. However, in late 1905, after the discovery of the theory of descriptions, he became convinced that an expression for a class is an “incomplete symbol”, i.e., that while such an expression can occur as part of a meaningful sentence, it should not be regarded as representing a single entity in the corresponding proposition. Russell dubbed this approach the “no classes” theory of classes (see e.g., *TNOT*, 145), because, while it allows discourse about classes to be meaningful, it does not posit classes as among the fundamental ontological furniture of the world. The precise nature of Russell’s “no classes” theory underwent significant changes between 1905 and 1910. However, in the version adopted in the first edition of *Principia Mathematica*, Russell believed that a statement apparently about a class could always be reconstructed, using higher-order quantification, in terms of a statement involving its defining propositional function. Russell believed that whenever a class term of the form “{*z*|ψ*z*}” appeared in some sentence, the sentence as a whole could be regarded as defined as follows (cf. *PM*, 188):
 
-> *f*({*z*|ψ*z*})   =_{*df*}   ∃φ((*x*)(φ!*x* ≡ ψ*x*) & *f*(φ))
+> *f*({*z*|ψ*z*})   =<sub>*df*</sub>   ∃φ((*x*)(φ!*x* ≡ ψ*x*) & *f*(φ))
 
 The above view can be paraphrased, somewhat crudely, as the claim that any truth seemingly about a class can be reduced to a claim about some or all of its members. For example, it follows from this contextual definition of class terms that the statement to the effect that one class *A* is a subset of another class *B* is equivalent to the claim that whatever satisfies the defining propositional function of *A* also satisfies the defining propositional function of *B*. Russell also sometimes described this as the view that classes are “logical constructions”, not part of the “real world”, but only the world of logic. Another way Russell expressed himself is by saying that a class is a “logical fiction”. While it may seem that a class term is representative of an entity, according to Russell, class terms are meaningful in a different way. Classes are not among the basic stuff of the world; yet it is possible to make use of class terms in significant speech, *as if* there were such things as classes. A class is thus portrayed by Russell as a mere *façon de parler*, or convenient way of speaking about all or some of the entities satisfying some propositional function.
 
@@ -242,7 +243,7 @@ Nevertheless, despite the criticisms, many so-called “analytic” philosophers
 ### Works By Russell
 
 | *AMa* | *The Analysis of Matter*. London: Kegan Paul, 1927. |
-| --- | --- |
+| ----- | --------------------------------------------------- |
 | *AMi* | *The Analysis of Mind*. London: Allen & Unwin, 1921. |
 | *AMR* | “An Analysis of Mathematical Reasoning” (1898), in *CPBR2*, pp. 162–242. |
 | *BReal* | “The Basis of Realism” (1911), in *ROM* pp. 87–90 and *CPBR6* pp. 128–81. |
@@ -305,24 +306,20 @@ Nevertheless, despite the criticisms, many so-called “analytic” philosophers
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logical-atomism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logical-atomism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logical-atomism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logical-atomism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logical-atomism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logical-atomism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logical-atomism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logical-atomism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bertrand Russell Research Centre](http://www.humanities.mcmaster.ca/~russell/)
-- [Bertrand Russell Archives](http://www.mcmaster.ca/russdocs/russell.htm)
-- [Bertrand Russell Society](https://bertrandrussellsociety.org/)
-- [Russell: The Journal of Bertrand Russell Studies](http://www.humanities.mcmaster.ca/~russell/journal.htm)
-- [Writings by Bertrand Russell](http://www.users.drew.edu/~jlenz/brtexts.html)
-- [Encyclopaedia Brittanica Online: Analytic Philosophy](http://www.britannica.com/topic/analytic-philosophy)
+* [Bertrand Russell Research Centre](http://www.humanities.mcmaster.ca/~russell/)
+* [Bertrand Russell Archives](http://www.mcmaster.ca/russdocs/russell.htm)
+* [Bertrand Russell Society](https://bertrandrussellsociety.org/)
+* [Russell: The Journal of Bertrand Russell Studies](http://www.humanities.mcmaster.ca/~russell/journal.htm)
+* [Writings by Bertrand Russell](http://www.users.drew.edu/~jlenz/brtexts.html)
+* [Encyclopaedia Brittanica Online: Analytic Philosophy](http://www.britannica.com/topic/analytic-philosophy)
 
 ## Related Entries
 
-analysis | descriptions | facts | Frege, Gottlob | logical constructions | Moore, George Edward | Ockham [Occam], William | *Principia Mathematica* | propositional function | propositions | Russell, Bertrand | sense data | simplicity | Vienna Circle | Wittgenstein, Ludwig | Wittgenstein, Ludwig: logical atomism
+[analysis](../a/analysis.md) | [descriptions](../d/descriptions.md) | [facts](../f/facts.md) | [Frege, Gottlob](../f/frege.md) | [logical constructions](../l/logical-construction.md) | [Moore, George Edward](../m/moore.md) | [Ockham \[Occam\], William](../o/ockham.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [propositional function](../p/propositional-function.md) | [propositions](../p/propositions.md) | [Russell, Bertrand](../r/russell.md) | [sense data](../s/sense-data.md) | [simplicity](../s/simplicity.md) | [Vienna Circle](../v/vienna-circle.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md) | [Wittgenstein, Ludwig: logical atomism](../w/wittgenstein-atomism.md)
 
 [^austin-1962]: Austin, J.L., 1962. *Sense and Sensibilia*, ed. G. J. Warnock. Oxford: Clarendon Press.
 

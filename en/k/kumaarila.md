@@ -1,4 +1,5 @@
 # Kumārila
+
 **First published Tue May 4, 2010; substantive revision Sun Mar 24, 2024**
 
 *Arnold, Daniel*
@@ -161,20 +162,16 @@ Exemplifying, that is, a long-standing tradition that has always already precede
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kumaarila). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kumaarila/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kumaarila&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kumaarila/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kumaarila" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kumaarila/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kumaarila&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kumaarila/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Göttingen Register of Electronic Texts in Indian Languages (“GRETIL”)](https://gretil.sub.uni-goettingen.de/gretil.html)
-- [Bibliography of Indian Philosophies](https://web.archive.org/web/20211113104439/http://faculty.washington.edu/kpotter/ckeyt/home.htm), compiled by Karl Potter; maintained by Christine Keyt [archived]
+* [Göttingen Register of Electronic Texts in Indian Languages (“GRETIL”)](https://gretil.sub.uni-goettingen.de/gretil.html)
+* [Bibliography of Indian Philosophies](https://web.archive.org/web/20211113104439/http://faculty.washington.edu/kpotter/ckeyt/home.htm), compiled by Karl Potter; maintained by Christine Keyt [archived]
 
 ## Related Entries
 
-abstract objects | Dharmakīrti | Early Modern India, analytic philosophy in | Indian Philosophy (Classical): language and testimony | Indian Philosophy (Classical): logic | Indian Philosophy (Classical): perceptual experience and concepts | Indian Philosophy (Classical): self-knowledge | justification, epistemic: internalist vs. externalist conceptions of | meaning, theories of | Reid, Thomas | reliabilist epistemology | Śāntarakṣita
+[abstract objects](../a/abstract-objects.md) | [Dharmakīrti](../d/dharmakiirti.md) | [Early Modern India, analytic philosophy in](../e/early-modern-india.md) | [Indian Philosophy (Classical): language and testimony](../l/language-india.md) | [Indian Philosophy (Classical): logic](../l/logic-india.md) | [Indian Philosophy (Classical): perceptual experience and concepts](../p/perception-india.md) | Indian Philosophy (Classical): self-knowledge | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [meaning, theories of](../m/meaning.md) | [Reid, Thomas](../r/reid.md) | [reliabilist epistemology](../r/reliabilism.md) | [Śāntarakṣita](../s/saantarak-sita.md)
 
 [^tantravārttika-1970]: *Tantravārttika*. Edited by Kashinath Vasudev Abhyankar, et al, 1970, ff., in *Śrīmajjaiminipraṇīte Mīmāṃsādarśane…: (Mīmāṃsākaṇṭīravakumārilabhaṭṭapraṇītatantravārttika sahitaśābarabhāṣyopetaḥ)* [7 volumes, comprising Kumārila’s *Tantravārttika*], Pune: Ānandāśrama Sanskrit Series.
 

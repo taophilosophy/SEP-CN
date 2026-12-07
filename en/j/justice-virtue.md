@@ -1,9 +1,10 @@
 # Justice as a Virtue
+
 **First published Fri Mar 8, 2002; substantive revision Fri Aug 8, 2025**
 
 *LeBar, Mark*
 
-Justice as a virtue was originally understood to be a property of individuals or, more precisely, of an individual’s character. Today, we tend to think of the virtue of justice primarily as attaching to social institutions. And insofar as we do think of justice as an individual virtue, we regard it as having a (grounding) reference to social justice. But the original idea, that justice is an individual virtue, remains worthy of attention and is the focus of this entry. (Justice as a virtue of societies, polities, and their institutions is addressed in the entry on distributive justice; see, also, the general entry on justice.)
+Justice as a virtue was originally understood to be a property of individuals or, more precisely, of an individual’s character. Today, we tend to think of the virtue of justice primarily as attaching to social institutions. And insofar as we do think of justice as an individual virtue, we regard it as having a (grounding) reference to social justice. But the original idea, that justice is an individual virtue, remains worthy of attention and is the focus of this entry. (Justice as a virtue of societies, polities, and their institutions is addressed in the entry on [distributive justice](../j/justice-distributive.md); see, also, the general entry on [justice](../j/justice.md).)
 
 From the start, the idea of justice as a virtue of individuals faced several challenges. First, “justice as a virtue” is ambiguous as between individual and social applications. Rawls and others regard justice as “the first virtue of social institutions” (1971, p. 3), but Rawls is not the first to think of justice as a virtue of social institutions or societies — Plato was there long before him. So the application to individuals has always been subject to eclipse. That said, individuals typically live as members of political communities, so the societal dimension of justice as a virtue will never be long out of view (Woodruff 2018)[^woodruff-2018].
 
@@ -143,11 +144,7 @@ There are many different conceptions of the virtue of justice, and only some of 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-virtue). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justice-virtue/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justice-virtue&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/justice-virtue/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-virtue" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justice-virtue/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justice-virtue&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justice-virtue/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -155,7 +152,7 @@ There are many different conceptions of the virtue of justice, and only some of 
 
 ## Related Entries
 
-Aquinas, Thomas | capability approach | desert | ethics: ancient | ethics: virtue | justice | justice: distributive | justice: intergenerational | justice: international distributive | Rawls, John
+[Aquinas, Thomas](../a/aquinas.md) | [capability approach](../c/capability-approach.md) | [desert](../d/desert.md) | [ethics: ancient](../e/ethics-ancient.md) | [ethics: virtue](../e/ethics-virtue.md) | [justice](../j/justice.md) | [justice: distributive](../j/justice-distributive.md) | [justice: intergenerational](../j/justice-intergenerational.md) | [justice: international distributive](../i/international-justice.md) | [Rawls, John](../r/rawls.md)
 
 [^anderson-2010]: Anderson, Elizabeth, 2010, “The Fundamental Disagreement between Luck Egalitarians and Relational Egalitarians,” *Canadian Journal of Philosophy* (Supplemental Volume), 36: 1–24.
 

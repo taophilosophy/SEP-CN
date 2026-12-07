@@ -1,4 +1,5 @@
 # Coherentist Theories of Epistemic Justification
+
 **First published Tue Nov 11, 2003; substantive revision Tue Sep 2, 2025**
 
 *Olsson, Erik*
@@ -23,11 +24,11 @@ Historically, foundationalist theories have been defended as solutions to a regr
 
 A fair number of distinguished contemporary philosophers have declared that they advocate a coherence theory of justification. Apart from this superficial fact, these theories often address some rather diverse issues loosely united by the fact that they in one way or the other take a holistic approach to the justification of beliefs. Here are some of the problems and questions that have attracted the attention of coherence theorists (cf. Bender, 1989)[^bender-1989]:
 
-- How can a regress of justification be avoided?
-- How can we gain knowledge given that our information sources (senses, testimony etc) are not reliable?
-- How can we know anything at all given that we do not even know whether our own beliefs or memories are reliable?
-- Given a set of beliefs and a new piece of information (typically an observation), when is a person justified in accepting that information?
-- What should a person believe if confronted with a possibly inconsistent set of data?
+* How can a regress of justification be avoided?
+* How can we gain knowledge given that our information sources (senses, testimony etc) are not reliable?
+* How can we know anything at all given that we do not even know whether our own beliefs or memories are reliable?
+* Given a set of beliefs and a new piece of information (typically an observation), when is a person justified in accepting that information?
+* What should a person believe if confronted with a possibly inconsistent set of data?
 
 The fact that these separate, though related, issues are not always clearly distinguished presents a challenge to the reader of the relevant literature.
 
@@ -48,7 +49,7 @@ By a traditional account of coherence we will mean one which construes coherence
 While Ewing’s definition is admirably precise, it defines coherence too narrowly. Few belief sets that occur naturally in everyday life satisfy the austere second part of his definition: the requirement that each element follow logically from the rest when combined. Consider, for instance, the set consisting of propositions $A, B$ and $C$, where
 
 | $A =$ | “John was at the crime scene at the time of the robbery” |
-| --- | --- |
+| ----- | -------------------------------------------------------- |
 | $B =$ | “John owns a gun of the type used by the robber” |
 | $C =$ | “John deposited a large sum of money in his bank account the next day” |
 
@@ -203,7 +204,7 @@ The new enlarged set $S'$ is more coherent than the original smaller set $S$. An
 But, as will soon be clear, this conclusion is premature. As a preliminary, let us state Klein and Warfield’s argument more formally using the following abbreviations:
 
 | $A_1 =$ | “Tweety is a bird.” |
-| --- | --- |
+| ------- | ------------------- |
 | $A_2 =$ | “Tweety cannot fly.” |
 | $A_3 =$ | “Tweety is a penguin.” |
 
@@ -218,7 +219,7 @@ $$ P(A_1,A_2,A_3) \lt P(A_1,A_2). $$
 Yet behind this seemingly impeccable piece of reasoning lurks a serious difficulty. As we saw, it is part of the example that we are supposed to know also that *Jane reports* that Tweety is a bird, that *Carl reports* that Tweety cannot fly and that *Rick reports* that Tweety is a penguin (Klein and Warfield’s example is similar in this way). Let:
 
 | $E_1 =$ | “Jane reports that Tweety is a bird” |
-| --- | --- |
+| ------- | ------------------------------------ |
 | $E_2 =$ | “Carl reports that Tweety cannot fly” |
 | $E_3 =$ | “Rick reports that Tweety is a penguin” |
 
@@ -272,20 +273,16 @@ The coherence theory of justification represents an initially suggestive solutio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justep-coherence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justep-coherence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justep-coherence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/justep-coherence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justep-coherence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justep-coherence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justep-coherence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justep-coherence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Coherentism – Bibliography – PhilPapers](http://philpapers.org/browse/coherentism), at PhilPapers.org, maintained by David Bourget and David Chalmers.
-- [Coherentism in Epistemology](http://www.iep.utm.edu/coherent/), by Peter Murphy, in the *Internet Encyclopedia of Philosophy*, James Fieser (ed.).
+* [Coherentism – Bibliography – PhilPapers](http://philpapers.org/browse/coherentism), at PhilPapers.org, maintained by David Bourget and David Chalmers.
+* [Coherentism in Epistemology](http://www.iep.utm.edu/coherent/), by Peter Murphy, in the *Internet Encyclopedia of Philosophy*, James Fieser (ed.).
 
 ## Related Entries
 
-epistemology | justification, epistemic: foundationalist theories of | justification, epistemic: internalist vs. externalist conceptions of | knowledge: analysis of
+[epistemology](../e/epistemology.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [knowledge: analysis of](../k/knowledge-analysis.md)
 
 ### Acknowledgments
 

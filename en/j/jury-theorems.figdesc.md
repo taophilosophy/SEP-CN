@@ -2,7 +2,7 @@
 
 > （《jury-theorems》词条补充材料，源：plato.stanford.edu/entries/jury-theorems/figdesc.html）
 
-#### Supplement to Jury Theorems
+## Supplement to Jury Theorems
 
 ## Long descriptions for some figures in Jury Theorems
 

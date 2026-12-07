@@ -1,4 +1,5 @@
 # Legal Rights
+
 **First published Fri Jan 27, 2023**
 
 *Herstein, Ori*
@@ -27,7 +28,7 @@ Rights can also justify other rights when the successful exercise and implementa
 
 > The right of freedom of speech and press includes not only the right to utter or to print, but the right to distribute, the right to receive, the right to read … and freedom of inquiry, freedom of thought, and freedom to teach … Without those peripheral rights, the specific rights would be less secure. (482–483)
 
-Notice that this conception of legal validity and justification flows from the tradition of legal positivism in general jurisprudence. That said, the elucidation that follows of the concept of “legal rights” is mostly compatible with other jurisprudential traditions as well.
+Notice that this conception of legal validity and justification flows from the tradition of [legal positivism](../l/legal-positivism.md) in general jurisprudence. That said, the elucidation that follows of the concept of “legal rights” is mostly compatible with other jurisprudential traditions as well.
 
 ## 2. What Rights Are: Methodology
 
@@ -37,7 +38,7 @@ A (valid) legal norm is a legal right if and only if it exhibits the form (Secti
 
 ### 3.1 The Hohfeldian Analysis of Rights
 
-Later refined by others and echoing ideas from Bentham and other predecessors, Wesley Newcomb Hohfeld’s analysis of rights is by far the most widely followed and influential systemization of the form of rights (Hohfeld 1919: 35–64)[^hohfeld-1919]. Some noteworthy introductions and elucidations of the Hohfeldian analysis include Fitzgerald [Salmond] (1966: 221–233); Wellman (1985: 7–15)[^wellman-1985]; Sumner (1987: 18–31)[^sumner-1987]; Jones (1994: 12–25)[^jones-1994]; Kramer (1998: 7–60)[^kramer-1998][^kramer-1998-2]; Edmundson (2004: 87–102)[^edmundson-2004]; Wenar (2005: 224–237; 2005 [2021] the SEP entry on rights); and Harel (2005: 192–193)[^harel-2005].
+Later refined by others and echoing ideas from Bentham and other predecessors, Wesley Newcomb Hohfeld’s analysis of rights is by far the most widely followed and influential systemization of the form of rights (Hohfeld 1919: 35–64)[^hohfeld-1919]. Some noteworthy introductions and elucidations of the Hohfeldian analysis include Fitzgerald [Salmond] (1966: 221–233); Wellman (1985: 7–15)[^wellman-1985]; Sumner (1987: 18–31)[^sumner-1987]; Jones (1994: 12–25)[^jones-1994]; Kramer (1998: 7–60)[^kramer-1998][^kramer-1998-2]; Edmundson (2004: 87–102)[^edmundson-2004]; Wenar (2005: 224–237; 2005 [2021] the SEP entry on [rights](../r/rights.md)); and Harel (2005: 192–193)[^harel-2005].
 
 Writing specifically on the law, Hohfeld distills four different legal positions residing under the term “right” as it is used in law: *claim*, *privilege*, *power*, and *immunity*. Each position designates a type of normative relation between a *right-subject* and a *right-object* (Raz 1970: 176)[^raz-1970]. “Right-subject” denotes a right’s holder. “Right-object” denotes the party the right is held over or against. Finally, a right’s “*content*” denotes the normative component of the right; that is, the specific normative relation obtaining pursuant to the right between the right’s subject and its object (Sumner 1987: 24)[^sumner-1987]. As normative *relations*, each one of the four Hohfeldian positions held by right-subjects correlates to a certain type of normative position in the right-object. Altogether, Hohfeld identifies four pairs of correlatives: *claim/duty*; *privilege/no-claim*; *power/liability*; and, *immunity/disability*. For example, *X* (right-subject) can hold a contractual *claim* against *Y* (right-object) that *Y* paint *X*’s house, where *Y* is under a correlative *duty* to *X* to paint her house (right-content).
 
@@ -171,7 +172,7 @@ Marx thought that legal rights at most provide right-holders with formal justice
 
 This line of criticism can, however, go too far. Firstly, civil liberties do benefit right-holders, to some degree. Moreover, even if imperfect, rights (certainly in their more modern manifestations) can and do provide a measure of social and economic freedoms, entitlements, and justice (Waldron 1987c: 156–159)[^waldron-1987c], and have occasionally facilitated social change and progressive politics.
 
-A second influential Marxist critique is that legal rights promote egoism and social atomism. A criticism that also echoes in communitarian and conservative traditions in political theory. In a nutshell, by ordering people’s relations based on directed claims, duties, and powers, rights distance and separate people, promote conflict and competition, invite antisocial behavior, structure relationships based on economic roles, and foster selfish and self-absorbed practices and unvirtuous character. All at the cost of interpersonal relationships, social solidarity, duties to one’s community, acceptance of responsibilities, a sense of belonging, and ties of fraternity and community. (Marx 1844 [1987: 140–142, 146–147]; Taylor 1985: 187–210; Gutmann 1985; Waldron 1987b: 128–129; 1987c: 188)[^gutmann-1985][^marx-1844][^taylor-1985][^waldron-1987b].
+A second influential Marxist critique is that legal rights promote egoism and social atomism. A criticism that also echoes in [communitarian](../c/communitarianism.md) and [conservative](../c/conservatism.md) traditions in political theory. In a nutshell, by ordering people’s relations based on directed claims, duties, and powers, rights distance and separate people, promote conflict and competition, invite antisocial behavior, structure relationships based on economic roles, and foster selfish and self-absorbed practices and unvirtuous character. All at the cost of interpersonal relationships, social solidarity, duties to one’s community, acceptance of responsibilities, a sense of belonging, and ties of fraternity and community. (Marx 1844 [1987: 140–142, 146–147]; Taylor 1985: 187–210; Gutmann 1985; Waldron 1987b: 128–129; 1987c: 188)[^gutmann-1985][^marx-1844][^taylor-1985][^waldron-1987b].
 
 In response, the protections, liberty, and empowerment that rights provide become crucial to right-holders exactly when social and interpersonal ties and solidarity break down, or turn discriminatory, or oppressively collectivist, or predatorial (Waldron 1987c: 189–190; Waldron 1993: 370–391)[^waldron-1987c][^waldron-1993]. Rights in this respect do not derail community as such, but rather partake in forming communities that are morally legitimate (Finnis 2011: 210–218; Jones 1994: 209–211)[^finnis-2011][^jones-1994].
 
@@ -199,7 +200,7 @@ A virtue of “right as outcome” is that once the scope of a right is determin
 
 Jurisprudentially, “right as outcome” is hospitable to skeptics of legal formalism. In a nutshell, formalism is the view that legal determinations are governed by a logic internal to law itself, without referencing or relying on extra-legal reasons or considerations (for example moral, social, ideological, or self-interested). A criticism of formalism typical to “legal realists”, is that the canons of legal interpretations and the language and categories of the law—such as “rights”—cannot fully determine law’s edicts. In reality, the criticism continues, extra-legal forces and reasons are often (if not always) explicitly or implicitly incorporated into determinations of what the law is (see Leiter 2005: 50–53)[^leiter-2005]. The more skeptical one is of the notion of legal reasons, the more likely it is that one would view “legal rights” as empty formalistic rhetoric and less as genuine reasons for legal determinations (e.g., F. S. Cohen 1935)[^cohen-1935]. As such, it makes sense to transform law’s language of “rights” into mere legalistic expression of the culmination of the extra-legal considerations determinative of what law is and what it ought to be.
 
-Normatively, over the centuries many have thought of legal rights as (at least ideally) reflective of natural rights, that is of moral rights not depended on enforcement or social convention, or recognition; a view rooted in the natural law tradition. Legal rights are also often associated with deontological principles, eschewing considerations of utility and policy.
+Normatively, over the centuries many have thought of legal rights as (at least ideally) reflective of natural rights, that is of moral rights not depended on enforcement or social convention, or recognition; a view rooted in the [natural law](../n/natural-law-theories.md) tradition. Legal rights are also often associated with [deontological](../e/ethics-deontological.md) principles, eschewing considerations of utility and policy.
 
 The more dominant such views on the content of legal rights, the more likely are those dismissive of natural rights and deontology to grow hostile to treating legal rights as reasons. Accordingly, given the influence (especially over the past 150 years) of approaches to political morality based on consequentialist considerations of utility, public policy, or the common good, it is not surprising to find occasions of legal rights relegated from weighty legal reasons to mere vessels for the legalistic expression of underlying public policy. A key philosophical figure in this regard was Jeremy Bentham (1843b: 490–534; see Hart 1962: 311–314; Edmundson 2004: 51–59)[^edmundson-2004][^hart-1962]. Bentham advocated the view that law ought to promote good social consequences, as opposed to reflecting what he viewed as vague, dogmatic, antiquated, and moralistic notions of natural rights, famously branding the transplanting of natural rights into law as a form of “mischievous nonsense” (Bentham 1843b: 501)[^bentham-1843b].
 
@@ -243,7 +244,7 @@ Accordingly, rights’ preemptory quality is likely more accurately described no
 
 The type of reasons that rights can clash with are varied, and can include reasons such as other rights, justice, and welfare (for a discussion in the context of moral human rights see Griffith 2008: 58–66).
 
-In law, rights vary in stringency. The most stringent legal rights are typically those rights the law deems “fundamental” or “core”, or rights protective of particularly significant interests or values. These regularly include civil and human rights. The extent of a right’s stringency and the legal doctrines for determining it are matters of normative jurisprudence, political and constitutional theory, and judicial practice. The same is true of the weight of rights, discussed in the section below. Common considerations relevant to such assessments include the ingredients of the legal right’s moral justification, background social and political values and commitments, expediency, and institutional considerations.
+In law, rights vary in stringency. The most stringent legal rights are typically those rights the law deems “fundamental” or “core”, or rights protective of particularly significant interests or values. These regularly include [civil](../c/civil-rights.md) and [human rights](../r/rights-human.md). The extent of a right’s stringency and the legal doctrines for determining it are matters of normative jurisprudence, political and constitutional theory, and judicial practice. The same is true of the weight of rights, discussed in the section below. Common considerations relevant to such assessments include the ingredients of the legal right’s moral justification, background social and political values and commitments, expediency, and institutional considerations.
 
 ### 8.3 Legal Rights as Straightforward (Non-Preemptory) Reasons
 
@@ -359,19 +360,15 @@ The intricacy of secondary and, more broadly, of remedial rights in the law, far
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-rights). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/legal-rights/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=legal-rights&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/legal-rights/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-rights" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/legal-rights/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=legal-rights&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/legal-rights/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Campbell, Kenneth, “Legal Rights”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/legal-rights/](https://plato.stanford.edu/archives/win2022/entries/legal-rights/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-rights).]
+* Campbell, Kenneth, “Legal Rights”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/legal-rights/](../l/legal-rights.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-rights).]
 
 ## Related Entries
 
-civil rights | communitarianism | conservatism | ethics: deontological | Marx, Karl | nature of law | nature of law: legal positivism | nature of law: natural law theories | rights | rights: group | rights: human
+[civil rights](../c/civil-rights.md) | [communitarianism](../c/communitarianism.md) | [conservatism](../c/conservatism.md) | [ethics: deontological](../e/ethics-deontological.md) | [Marx, Karl](../m/marx.md) | [nature of law](../l/lawphil-nature.md) | [nature of law: legal positivism](../l/legal-positivism.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [rights](../r/rights.md) | [rights: group](../r/rights-group.md) | [rights: human](../r/rights-human.md)
 
 [^aleinikoff-1987]: Aleinikoff, Alexander T., 1987, “Constitutional Law in the Age of Balancing”, *The Yale Law Journal*, 96(5): 943–1005.
 
@@ -679,7 +676,7 @@ civil rights | communitarianism | conservatism | ethics: deontological | Marx, K
 
 [^wenar-2013]: –––, 2013, “The Nature of Claim-Rights”, *Ethics*, 123(2): 202–229. doi:10.1086/668707
 
-[^wenar-2005-2]: –––, 2005 [2021], “Rights”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/rights/](https://plato.stanford.edu/archives/spr2021/entries/rights/)>.
+[^wenar-2005-2]: –––, 2005 [2021], “Rights”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/rights/](../r/rights.md)>.
 
 [^zipursky-1998]: Zipursky, Benjamin C., 1998, “Rights, Wrongs, and Recourse in the Law of Torts”, *Vanderbilt Law Review*, 51(1): 3–100.
 

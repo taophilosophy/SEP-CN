@@ -1,4 +1,5 @@
 # Thomas Jefferson
+
 **First published Tue Nov 17, 2015; substantive revision Fri Mar 28, 2025**
 
 *Holowchak, M. Andrew*
@@ -422,23 +423,19 @@ Jefferson’s mistaken views on Blacks and his refusal upon retirement to do mor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jefferson). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/jefferson/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=jefferson&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/jefferson/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jefferson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/jefferson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=jefferson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/jefferson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Founders Online: Thomas Jefferson](http://founders.archives.gov/)
-- [Books by Thomas Jefferson](http://www.gutenberg.org/ebooks/author/1638)
-- [Thomas Jefferson: Monticello](http://www.monticello.org/)
-- [Thomas Jefferson Heritage Society](http://www.tjheritage.org/)
-- [Online Library of Liberty: Thomas Jefferson](http://oll.libertyfund.org/people/thomas-jefferson)
+* [Founders Online: Thomas Jefferson](http://founders.archives.gov/)
+* [Books by Thomas Jefferson](http://www.gutenberg.org/ebooks/author/1638)
+* [Thomas Jefferson: Monticello](http://www.monticello.org/)
+* [Thomas Jefferson Heritage Society](http://www.tjheritage.org/)
+* [Online Library of Liberty: Thomas Jefferson](http://oll.libertyfund.org/people/thomas-jefferson)
 
 ## Related Entries
 
-civic education | civic humanism | equality: of opportunity | Hume, David | moral sentimentalism | race | reparations, Black | republicanism | rights: human | Scottish Philosophy: in the 18th Century
+[civic education](../c/civic-education.md) | [civic humanism](../h/humanism-civic.md) | [equality: of opportunity](../e/equal-opportunity.md) | [Hume, David](../h/hume.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [race](../r/race.md) | [reparations, Black](../b/black-reparations.md) | [republicanism](../r/republicanism.md) | [rights: human](../r/rights-human.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md)
 
 ### Acknowledgments
 
@@ -658,7 +655,7 @@ Madison’s objections to Jefferson’s notion of usufruct come in a letter the 
 
 [^hutcheson-1726]: Hutcheson, Francis, 1726, *Inquiry into the Original of our Ideas of Beauty and Virtue*, Wolfgang Leidhold (ed.), Indianapolis: Liberty Fund, 2004. [[Hutcheson 1726 available online](https://oll.libertyfund.org/titles/2462)]
 
-[^james-2012]: James, Michael, 2012, “Race”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/race/](https://plato.stanford.edu/archives/win2012/entries/race/)>.
+[^james-2012]: James, Michael, 2012, “Race”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/race/](../r/race.md)>.
 
 [^jordan-1969]: Jordan, W., 1969, *White over Black: American Attitudes toward the Negro, 1550–1812*, Baltimore: Penguin Books.
 

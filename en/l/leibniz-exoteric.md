@@ -1,4 +1,5 @@
 # Leibniz’s Exoteric Philosophy
+
 **First published Tue Jun 18, 2013; substantive revision Sun Jul 3, 2022**
 
 *Whipple, John*
@@ -244,11 +245,7 @@ Note that all quotes from untranslated sources listed below are translated by th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-exoteric). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/leibniz-exoteric/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=leibniz-exoteric&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/leibniz-exoteric/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-exoteric" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/leibniz-exoteric/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=leibniz-exoteric&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/leibniz-exoteric/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -256,7 +253,7 @@ Note that all quotes from untranslated sources listed below are translated by th
 
 ## Related Entries
 
-Arnauld, Antoine | Bayle, Pierre | identity: of indiscernibles | Leibniz, Gottfried Wilhelm | Leibniz, Gottfried Wilhelm: on causation | metaphor
+[Arnauld, Antoine](../a/arnauld.md) | [Bayle, Pierre](../b/bayle.md) | [identity: of indiscernibles](../i/identity-indiscernible.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leibniz, Gottfried Wilhelm: on causation](../l/leibniz-causation.md) | [metaphor](../m/metaphor.md)
 
 [^sämtliche-1923]: *Sämtliche Schriften und Briefe*, Darmstadt and Berlin: Berlin Academy, 1923–, (cited by series, volume, and page).
 

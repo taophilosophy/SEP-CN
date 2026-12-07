@@ -1,4 +1,5 @@
 # Jayarāśi
+
 **First published Wed Jan 19, 2011; substantive revision Wed Sep 30, 2020**
 
 *Balcerowicz, Piotr*
@@ -71,14 +72,14 @@ Jayarāśi can be classified as a sceptic  only in a qualified sense (‘qualif
 
 The point of departure of his methodology is a sophisticated and highly elaborated reductio type of argument (prasaṅga), developed earlier within the Madhyamaka school of Buddhism and its prominent adherent Nagārjuna (c. 150 CE).
 
-In his method, Jayarāśi analyses a particular thesis T of his opponent by, first, listing all logical implications or all doctrinally possible conclusions C₁, C₂, C₃, … C_{*n*}, admissible within the opponent’s system, that follow from thesis T. Then he demonstrates how and why each of such conclusions C₁, C₂, C₃, … C_{*n*} either leads to an undesired consequence (logically problematic or unwelcome within the opponent’s system) or contradicts the initial thesis T:
+In his method, Jayarāśi analyses a particular thesis T of his opponent by, first, listing all logical implications or all doctrinally possible conclusions C₁, C₂, C₃, … C<sub>*n*</sub>, admissible within the opponent’s system, that follow from thesis T. Then he demonstrates how and why each of such conclusions C₁, C₂, C₃, … C<sub>*n*</sub> either leads to an undesired consequence (logically problematic or unwelcome within the opponent’s system) or contradicts the initial thesis T:
 
-> | (1) | T → C₁ ∧ C₂ ∧ C₃ ∧ … ∧ C_{*n*} |
-> | --- | --- |
-> | (2) | \|C₁\| = 0 \|C₂\| = 0 \|C₃\| = 0 … \|C_{*n*}\| = 0 |
+> | (1) | T → C₁ ∧ C₂ ∧ C₃ ∧ … ∧ C<sub>*n*</sub> |
+> | --- | -------------------------------------- |
+> | (2) | \|C₁\| = 0 \|C₂\| = 0 \|C₃\| = 0 … \|C<sub>*n*</sub>\| = 0 |
 > | (3) | \|T\| = 0 |
 
-where ‘0’ stands not simply for ‘false’ (logically), but may also stand for ‘not admissible within the opponent’s specific set of beliefs’, or ‘not compatible with the opponent’s specific set of beliefs’. To analyse the truth value or admissibility of each of the conclusions C₁, C₂, C₃, … C_{*n*}, if their structure is complex, Jayarāśi analyses the conclusions in their turn using exactly the same method.
+where ‘0’ stands not simply for ‘false’ (logically), but may also stand for ‘not admissible within the opponent’s specific set of beliefs’, or ‘not compatible with the opponent’s specific set of beliefs’. To analyse the truth value or admissibility of each of the conclusions C₁, C₂, C₃, … C<sub>*n*</sub>, if their structure is complex, Jayarāśi analyses the conclusions in their turn using exactly the same method.
 
 What may look like a well-known logical law that underlies the reductio ad absurdum argument, i.e.,
 
@@ -147,7 +148,7 @@ The conclusion of his work: ‘Thus, when all categories are completely dissolve
 #### Sanskrit Works
 
 | [AAV] | *Abhisamayâlaṁkara-vṛtti*. Tripathi, Ram Shankar (ed.), *Abhisamayâlaṁkara-vṛtti sphuṭârtha*. Central Institute of Higher Tibetan Studies, Sarnath 1977. |
-| --- | --- |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [AṣS] | Vidyānanda Pātrakesarisvāmin: *Aṣṭa-sahasrī*. (1)Vaṁśīdhar (ed.): *Aṣṭa-sahasrī tārkika-cakra-cūḍā-maṇi-syādvāda-vidyāpatinā śrī-Vidyānanda-svāminā nirākṛta.* Nirṇaya-sāgara Press, Bombay 1915. (2)Darbārī Lāl Koṭhiyā; Brahmacārī Sandīpa Jain (eds.): *Tārkika-śiromaṇi ācārya vidyānanda-kṛtra Aṣṭa-sahasrī*. Jaina-vidyā Saṁsthāna, Digambara Jaina Atiśaya Kṣetra, Śrīmahāvīrajī (Rājasthān) 1997. |
 | [AṣŚ] | Akalaṅka: *Aṣṭa-śatī*. Nagin Shah (ed., tr.): *Samantabhadra’s Āptamīmāṁsā. Critique of an Authority [Along with English Translation, Introduction, Notes and Akalaṅka’s Sanskrit Commentary Aṣṭaśatī]*. Sanskrit-Sanskriti Grantha-mālā 7, Dr. Jagruti Dilip Sheth, Ahmedabad 1999. |
 | [MBh] | Sukthankar, Vishnu S.: *Āraṇyakaparvan (Part 2). Being the Third Book of the Mahābhārata, the Great Epic of India*. Bhandrakar Oriental Research Institute, Poona 1942. |
@@ -162,7 +163,7 @@ The conclusion of his work: ‘Thus, when all categories are completely dissolve
 #### Critical Editions of Primary Texts
 
 | [TUP] | Saṁghavī, Sukhlāljī; Pārīkh, Rasiklāl C. (eds.): *Tattvopaplavasimha of Shri Jayarasi Bhatta. Edited with an introduction and indices*. Gaekwad Oriental Series 87, Oriental Institute, Baroda 1940 [Reprinted: Bauddha Bharati Series 20, Varanasi 1987]. [The edition of the complete Sanskrit text]. |
-| --- | --- |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 #### Translations of Primary Texts
 
@@ -170,11 +171,7 @@ The conclusion of his work: ‘Thus, when all categories are completely dissolve
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jayaraasi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/jayaraasi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=jayaraasi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/jayaraasi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jayaraasi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/jayaraasi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=jayaraasi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/jayaraasi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -182,7 +179,7 @@ The conclusion of his work: ‘Thus, when all categories are completely dissolve
 
 ## Related Entries
 
-Early Modern India, analytic philosophy in | Madhyamaka | perception: the problem of | physicalism | skepticism | truth
+[Early Modern India, analytic philosophy in](../e/early-modern-india.md) | [Madhyamaka](../m/madhyamaka.md) | [perception: the problem of](../p/perception-problem.md) | [physicalism](../p/physicalism.md) | [skepticism](../s/skepticism.md) | [truth](../t/truth.md)
 
 ## Notes（原文脚注）
 

@@ -2,18 +2,18 @@
 
 > （《levinas》词条补充材料，源：plato.stanford.edu/entries/levinas/supplements.html）
 
-#### Supplement to Emmanuel Levinas
+## Supplement to Emmanuel Levinas
 
 ## Supplements to Emmanuel Levinas
 
-- S.1 Transcendence and Being
-- S.2 Levinas and Contemporary Ethics
-- S.3 Levinas’ Hermeneutics
-- S.4 Commentators on Levinas’ Politics
-- S.5 Hermeneutics and Jewish Philosophy
-- S.6 Politics and the State
-- S.7 Justice and the State
-- S.8 Essays after *Otherwise than Being*
+* S.1 Transcendence and Being
+* S.2 Levinas and Contemporary Ethics
+* S.3 Levinas’ Hermeneutics
+* S.4 Commentators on Levinas’ Politics
+* S.5 Hermeneutics and Jewish Philosophy
+* S.6 Politics and the State
+* S.7 Justice and the State
+* S.8 Essays after *Otherwise than Being*
 
 ## S.1 Transcendence and Being
 
@@ -136,7 +136,6 @@ Whatever we make of this claim, the point is to approach the Talmudic readings a
 > [a]sylums create the conditions for awareness of the existence, impact and significance of the components of socialization in ordinary violence, through the cessation or weakening of their impact and through the potential to experience … the openness to otherness. (Włodarczyk 2021: 367–368)
 
 On a contrasting note, Lisa Guenther ponders the ambiguity of residence in the framework of carceral systems. Within the context of “homeowner citizenship”, understood in light of gated communities and other carceral spaces, sites of lock-in or sites of lock-out, she demands how to conceive hospitality within fundamentally oppressive contexts (Guenther 2018).
-
 
 ## Notes（原文脚注，引自主文）
 

@@ -1,4 +1,5 @@
 # The Limits of Law
+
 **First published Sat Jan 29, 2022**
 
 *Stanton-Ife, John*
@@ -159,14 +160,14 @@ Whether or not Feinberg broke significantly with Mill on the question of offense
 
 > a general decline in the belief that individuals know their own interests best, and to an increased awareness that a great range of factors which diminish the significance to be attached to an apparently free choice or consent. (Hart 1963 [1982: 32–33])[^hart-1963]
 
-Raz in turn speaks of his “ready embrace of various paternalistic measures”, asserting it is “senseless to formulate either a general pro- or a general anti-paternalistic conclusion” (Raz 1986: 422: Simester & von Hirsch 2011: Part IV; Stanton-Ife 2020: 211–220)[^raz-1986][^simester-2011][^stanton-ife-2020]. The issue of paternalism is of considerable importance to the limits of the law, but for a deeper discussion beyond the brief remarks just made see the entry on paternalism (G. Dworkin 2020; cf. Hurd 2018; De Marneffe 2018; Conly 2018)[^conly-2018][^dworkin-2020][^hurd-2018].
+Raz in turn speaks of his “ready embrace of various paternalistic measures”, asserting it is “senseless to formulate either a general pro- or a general anti-paternalistic conclusion” (Raz 1986: 422: Simester & von Hirsch 2011: Part IV; Stanton-Ife 2020: 211–220)[^raz-1986][^simester-2011][^stanton-ife-2020]. The issue of paternalism is of considerable importance to the limits of the law, but for a deeper discussion beyond the brief remarks just made see the entry on [paternalism](../p/paternalism.md) (G. Dworkin 2020; cf. Hurd 2018; De Marneffe 2018; Conly 2018)[^conly-2018][^dworkin-2020][^hurd-2018].
 
 Hence Hart and Raz defend a “harm principle”, not a “harm *to others”* principle. Both nevertheless argue that it will often be the case that the state should not act paternalistically, only not in such a way that an exclusionary principle is merited. The dramatic differences between major proponents of the harm principle makes it misleading to speak of *the* harm principle as one principle, although one suspects the term is too far embedded in the debate to be dislodged. Therefore we continue to speak of the harm principle, though strictly speaking, there is more than one. The table below illustrates the divergence in the views of the leading thinkers associated with the harm principle. No one of them has an account with conclusions identical to any of the others (see also Edwards 2014)[^edwards-2014]. What unites them all is the rejection of legal moralism.
 
 *A family of harm-principle accounts: potentially legitimating grounds for legal coercion*
 
 | Legitimate basis for coercion? | Harm to Others? | Offence to Others? | Harm to Self? | Legal Moralism? |
-| --- | --- | --- | --- | --- |
+| ------------------------------ | --------------- | ------------------ | ------------- | --------------- |
 | Mill | Yes | No | No | No |
 | Feinberg | Yes | Yes | No | No |
 | Hart | Yes | Yes, can be | Yes, can be | No |
@@ -348,19 +349,15 @@ This remark could be taken as the essence of legal moralism. The basic core of l
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=law-limits). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/law-limits/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=law-limits&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/law-limits/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=law-limits" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/law-limits/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=law-limits&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/law-limits/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Stanton-Ife, John, “The Limits of Law”, *Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/law-limits/](https://plato.stanford.edu/archives/win2021/entries/law-limits/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=law-limits).]
+* Stanton-Ife, John, “The Limits of Law”, *Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/law-limits/](../l/law-limits.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=law-limits).]
 
 ## Related Entries
 
-civil disobedience | coercion | consequentialism | constitutionalism | criminal law, theories of | death: definition of | feminist philosophy, interventions: liberal feminism | feminist philosophy, topics: perspectives on autonomy | homosexuality | justification, political: public | legal obligation and authority | liberalism | liberty: positive and negative | Mill, John Stuart | Mill, John Stuart: moral and political philosophy | nature of law: legal positivism | paternalism | perfectionism, in moral and political philosophy | pornography: and censorship | public reason | republicanism | Ross, William David | rule of law and procedural fairness | torture
+[civil disobedience](../c/civil-disobedience.md) | [coercion](../c/coercion.md) | [consequentialism](../c/consequentialism.md) | [constitutionalism](../c/constitutionalism.md) | [criminal law, theories of](../c/criminal-law.md) | [death: definition of ](../d/death-definition.md) | [feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [feminist philosophy, topics: perspectives on autonomy](../f/feminism-autonomy.md) | [homosexuality](../h/homosexuality.md) | [justification, political: public](../j/justification-public.md) | [legal obligation and authority](../l/legal-obligation.md) | [liberalism](../l/liberalism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [Mill, John Stuart](../m/mill.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [nature of law: legal positivism](../l/legal-positivism.md) | [paternalism](../p/paternalism.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [pornography: and censorship](../p/pornography-censorship.md) | [public reason](../p/public-reason.md) | [republicanism](../r/republicanism.md) | [Ross, William David](../w/william-david-ross.md) | [rule of law and procedural fairness](../r/rule-of-law.md) | [torture](../t/torture.md)
 
 ### Acknowledgments
 
@@ -418,7 +415,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^arrell-2019]: Arrell, Robbie, 2019, “Public Reason and Abortion: Was Rawls Right After All?”, *The Journal of Ethics*, 23(1): 37–53. doi:10.1007/s10892-019-09280-8
 
-[^baehr-2021]: Baehr, Amy R., 2021, “Liberal Feminism”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/feminism-liberal/](https://plato.stanford.edu/archives/spr2021/entries/feminism-liberal/)>
+[^baehr-2021]: Baehr, Amy R., 2021, “Liberal Feminism”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/feminism-liberal/](../f/feminism-liberal.md)>
 
 [^barrett-2020]: Barrett, Jacob and Gerald F. Gaus, 2020, “Laws, Norms, and Public Justification: The Limits of Law as an Instrument of Reform”, in *Public Reason and Courts*, Silje Langvatn, Mattias Kumm, and Wojciech Sadurski (eds.), Cambridge: Cambridge University Press, 201–228. doi:10.1017/9781108766579.009
 
@@ -432,11 +429,11 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^brink-2013]: Brink, David O., 2013, *Mill’s Progressive Principles*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199672141.001.0001
 
-[^brink-2018]: –––, 2018, “Mill’s Moral and Political Philosophy”, in *The Stanford Encyclopedia of Philosophy* (Winter 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/mill-moral-political/](https://plato.stanford.edu/archives/win2018/entries/mill-moral-political/)>
+[^brink-2018]: –––, 2018, “Mill’s Moral and Political Philosophy”, in *The Stanford Encyclopedia of Philosophy* (Winter 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/mill-moral-political/](../m/mill-moral-political.md)>
 
 [^brown-2017]: Brown, D.G., 2017, “The Harm Principle”, in *A Companion to Mill*, Christopher Macleod and Dale E. Miller (eds.), Oxford: John Wiley & Sons, Inc., 407–424. doi:10.1002/9781118736739.ch27
 
-[^carter-2019]: Carter, Ian, 2019, “Positive and Negative Liberty”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/liberty-positive-negative/](https://plato.stanford.edu/archives/win2019/entries/liberty-positive-negative/)>
+[^carter-2019]: Carter, Ian, 2019, “Positive and Negative Liberty”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/liberty-positive-negative/](../l/liberty-positive-negative.md)>
 
 [^chambers-2018]: Chambers, Clare, 2018, “Reasonable Disagreement and the Neutralist Dilemma: Abortion and Circumcision in Matthew Kramer’s *Liberalism with Excellence*”, *The American Journal of Jurisprudence*, 63(1): 9–32. doi:10.1093/ajj/auy006
 
@@ -448,11 +445,11 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^curtice-2019]: Curtice, J., E. Clery, J. Perry, M. Phillips, and N. Rahim (eds), 2019, *British Social Attitudes 36*, London: The National Centre for Social Research. [[Curtice et al. 2019 available online (pdf)](https://natcen.ac.uk/sites/default/files/2023-08/BSA_36.pdf)]
 
-[^degrazia-2017]: DeGrazia, David, 2017, “The Definition of Death”, in *The Stanford Encyclopedia of Philosophy* (Spring 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/death-definition/](https://plato.stanford.edu/archives/spr2017/entries/death-definition/)>
+[^degrazia-2017]: DeGrazia, David, 2017, “The Definition of Death”, in *The Stanford Encyclopedia of Philosophy* (Spring 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/death-definition/](../d/death-definition.md)>
 
 [^deigh-2011]: Deigh, John and David Dolinko (eds.), 2011, *The Oxford Handbook of Philosophy of Criminal Law*, Oxford: Oxford University Press. doi:10.1093/oxfordhb/9780195314854.001.0001
 
-[^delmas-2021]: Delmas, Candice and Kimberley Brownlee, 2021, “Civil Disobedience”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/civil-disobedience/](https://plato.stanford.edu/archives/sum2021/entries/civil-disobedience/)>
+[^delmas-2021]: Delmas, Candice and Kimberley Brownlee, 2021, “Civil Disobedience”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/civil-disobedience/](../c/civil-disobedience.md)>
 
 [^de-2018]: De Marneffe, Peter, 2018, “Moralism and Moral Paternalism”, in Grill and Hanna 2018: 35–45.
 
@@ -482,7 +479,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^dworkin-2011]: –––, 2011, “The Limits of the Criminal Law”, in Deigh and Dolinko 2011: 3–16.
 
-[^dworkin-2020]: –––, 2020, “Paternalism”, in *The Stanford Encyclopaedia of Philosophy* (Fall 2020 Edition), Edward N Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/paternalism/](https://plato.stanford.edu/archives/fall2020/entries/paternalism/)>
+[^dworkin-2020]: –––, 2020, “Paternalism”, in *The Stanford Encyclopaedia of Philosophy* (Fall 2020 Edition), Edward N Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/paternalism/](../p/paternalism.md)>
 
 [^dworkin-1966]: Dworkin, Ronald, 1966, “Lord Devlin and the Enforcement of Morals”, *Yale Law Journal*, 75(6): 986–1005.
 
@@ -502,7 +499,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^edwards-2014]: Edwards, James, 2014, “Harm Principles”, *Legal Theory*, 20(4): 253–285. doi:10.1017/S135232521500004X
 
-[^edwards-2018]: –––, 2018 [2021], “Theories of Criminal Law”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/criminal-law/](https://plato.stanford.edu/archives/fall2021/entries/criminal-law/)>
+[^edwards-2018]: –––, 2018 [2021], “Theories of Criminal Law”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/criminal-law/](../c/criminal-law.md)>
 
 [^edwards-2019]: –––, 2019, “No Offense”, in Alexander and Ferzan 2019: 499–518.
 
@@ -578,7 +575,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^green-2000]: –––, 2000, “Pornographies”, *Journal of Political Philosophy*, 8(1): 27–52. doi:10.1111/1467-9760.00091
 
-[^green-2004]: –––, 2004 [2012], “Legal Obligation and Authority”, in *The Stanford Encyclopedia of Philosophy* (Winter 2012 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/legal-obligation/](https://plato.stanford.edu/archives/win2012/entries/legal-obligation/)
+[^green-2004]: –––, 2004 [2012], “Legal Obligation and Authority”, in *The Stanford Encyclopedia of Philosophy* (Winter 2012 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/legal-obligation/](../l/legal-obligation.md)
 
 [^green-2008]: –––, 2008, “On Being Tolerated”, in Kramer et al. 2008: 277–298.
 
@@ -586,7 +583,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^green-2013]: –––, 2013, “The Nature of Limited Government”, in Keown and George 2013: 186–203. doi:10.1093/acprof:oso/9780199675500.003.0013
 
-[^green-2019]: Green, Leslie and Thomas Adams, 2019, “Legal Positivism”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/win2019/entries/legal-positivism/](https://plato.stanford.edu/archives/win2019/entries/legal-positivism/)>.
+[^green-2019]: Green, Leslie and Thomas Adams, 2019, “Legal Positivism”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/win2019/entries/legal-positivism/](../l/legal-positivism.md)>.
 
 [^green-2005]: Green, Leslie and Brian Leiter, 2005, “H.L.A. Hart and *The Concept of Law*”, Letters to the Editor, *Times Literary Supplement*, 11 March 2005, p. 15, issue 5319.
 
@@ -704,11 +701,11 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^petersen-2020b]: –––, 2020b, *Why Criminalize: New Perspectives on Normative Principles of Criminalization*, (Law and Philosophy Library, 134), Cham: Springer International Publishing. doi:10.1007/978-3-030-34690-4
 
-[^pickett-2020]: Pickett, Brent, 2020 [2021], “Homosexuality”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/homosexuality/](https://plato.stanford.edu/archives/spr2021/entries/homosexuality/)>
+[^pickett-2020]: Pickett, Brent, 2020 [2021], “Homosexuality”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/homosexuality/](../h/homosexuality.md)>
 
 [^quong-2011]: Quong, Jonathan, 2011, *Liberalism without Perfection*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780199594870.001.0001
 
-[^quong-2018]: –––, 2018, “Public Reason”, in *The Stanford Encyclopedia of Philosophy* (Spring 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/public-reason/](https://plato.stanford.edu/archives/spr2018/entries/public-reason/)
+[^quong-2018]: –––, 2018, “Public Reason”, in *The Stanford Encyclopedia of Philosophy* (Spring 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/public-reason/](../p/public-reason.md)
 
 [^rawls-1993]: Rawls, John, 1993, *Political Liberalism*, New York: Columbia.
 
@@ -774,9 +771,9 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^simester-2011]: –––, 2011, *Crimes, Harms and Wrongs: On the Principles of Criminalisation*, Oxford: Hart Publishing.
 
-[^sinnott-armstrong-2019]: Sinnott-Armstrong, Walter, 2019 [2021], “Consequentialism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/consequentialism/](https://plato.stanford.edu/archives/fall2021/entries/consequentialism/)>
+[^sinnott-armstrong-2019]: Sinnott-Armstrong, Walter, 2019 [2021], “Consequentialism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/consequentialism/](../c/consequentialism.md)>
 
-[^skelton-2012]: Skelton, Anthony, 2012, “William David Ross”, in *The Stanford Encyclopedia of Philosophy* (Summer 2012 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/william-david-ross/](https://plato.stanford.edu/archives/sum2012/entries/william-david-ross/)>
+[^skelton-2012]: Skelton, Anthony, 2012, “William David Ross”, in *The Stanford Encyclopedia of Philosophy* (Summer 2012 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/william-david-ross/](../w/william-david-ross.md)>
 
 [^stanton-ife-2010]: Stanton-Ife, John, 2010, “Horrific Crime”, in *The Boundaries of the Criminal Law*, R.A. Duff, Lindsay Farmer, S.E. Marshall, Massimo Renzo, and Victor Tadros (eds.), New York: Oxford University Press, 138–162. doi:10.1093/acprof:oso/9780199600557.003.0006
 
@@ -790,7 +787,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^stephen-1873]: Stephen, James Fitzjames, 1873 [1993], *Liberty, Equality, Fraternity*, London: Smith, Elder; reprinted Stuart D. Warner (ed.), Indianapolis, IN: Liberty Fund, 1993.
 
-[^stoljar-2018]: Stoljar, Natalie, 2018, “Feminist Perspectives on Autonomy”, in *The Stanford Encyclopedia of Philosophy* (Winter 2018 edition), Edward N. Zalta (ed.), URl = <[https://plato.stanford.edu/archives/win2018/entries/feminism-autonomy/](https://plato.stanford.edu/archives/win2018/entries/feminism-autonomy/)>
+[^stoljar-2018]: Stoljar, Natalie, 2018, “Feminist Perspectives on Autonomy”, in *The Stanford Encyclopedia of Philosophy* (Winter 2018 edition), Edward N. Zalta (ed.), URl = <[https://plato.stanford.edu/archives/win2018/entries/feminism-autonomy/](../f/feminism-autonomy.md)>
 
 [^stuntz-2000]: Stuntz, William J., 2000, “Self-Defeating Crimes”, *Virginia Law Review*, 86(8): 1871–1899.
 
@@ -852,7 +849,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^waldron-2015]: –––, 2015, “The Rule of Law in Public Law”, in *The Cambridge Companion to Public Law*, Mark Elliott and David Feldman (eds.), Cambridge: Cambridge University Press, 56–72. doi:10.1017/CCO9781139342551.004
 
-[^waldron-2016]: –––, 2016 [2020], “The Rule of Law”, in *The Stanford Encyclopedia of Philosophy* (Summer 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/rule-of-law/](https://plato.stanford.edu/archives/sum2020/entries/rule-of-law/)>
+[^waldron-2016]: –––, 2016 [2020], “The Rule of Law”, in *The Stanford Encyclopedia of Philosophy* (Summer 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/rule-of-law/](../r/rule-of-law.md)>
 
 [^wall-2013]: Wall, Steven, 2013, “Enforcing Morality”, *Criminal Law and Philosophy*, 7(3): 455–471. doi:10.1007/s11572-013-9238-5
 

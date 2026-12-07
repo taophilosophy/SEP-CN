@@ -1,4 +1,5 @@
 # Korean Philosophy
+
 **First published Fri Jan 14, 2022**
 
 *Kim, Halla*
@@ -171,11 +172,7 @@ Korean philosophy today is in its unique, particularized situation in the politi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=korean-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/korean-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up this entry topic](https://www.inphoproject.org/entity?sep=korean-philosophy&redirect=True) at the [Internet Philosophy Ontology Project](https://www.inphoproject.org/) (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/korean-philosophy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=korean-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/korean-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=korean-philosophy&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/korean-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -183,7 +180,7 @@ Korean philosophy today is in its unique, particularized situation in the politi
 
 ## Related Entries
 
-Abhidharma | Buddha | Chinese Philosophy: Song-Ming Confucianism | Korean Philosophy: Confucianism | Mencius
+[Abhidharma](../a/abhidharma.md) | [Buddha](../b/buddha.md) | [Chinese Philosophy: Song-Ming Confucianism](../s/song-ming-confucianism.md) | [Korean Philosophy: Confucianism](../k/korean-confucianism.md) | [Mencius](../m/mencius.md)
 
 ### Acknowledgments
 

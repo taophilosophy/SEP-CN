@@ -1,4 +1,5 @@
 # Liberalism in Latin America
+
 **First published Mon Feb 1, 2016; substantive revision Wed Oct 5, 2022**
 
 *Rivera, Faviola*
@@ -129,23 +130,19 @@ The late twentieth and early twenty-first centuries have seen a modest revival o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liberalism-latin-america). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/liberalism-latin-america/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=liberalism-latin-america&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/liberalism-latin-america/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liberalism-latin-america" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/liberalism-latin-america/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=liberalism-latin-america&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/liberalism-latin-america/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Works of Juan Bautista Alberdi (1810–1884)](https://www.cervantesvirtual.com/buscador/?q=Juan+Bautista+Alberdi), Biblioteca Virtual Miguel de Cervantes
-- [Works of Domingo Faustino Sarmiento (1811–1888)](https://www.cervantesvirtual.com/buscador/?q=Domingo+Faustino+Sarmiento+), Biblioteca Virtual Miguel de Cervantes
-- [Works of Joaquín Varela Suanzes-Carpegna (1954–)](https://www.cervantesvirtual.com/buscador/?q=Joaquin+Varela+Suanzes-Carpegna), Biblioteca Virtual Miguel de Cervantes
-- [La tradición republicana. Alberdi, Sarmiento y las ideas políticas de su tiempo [selección]](http://www.cervantesvirtual.com/obra/la-tradicion-republicana-alberdi-sarmiento-y-las-ideas-politicas-de-su-tiempo-seleccion/), Biblioteca Virtual Miguel de Cervantes
-- [José Victorino Lastarria](http://www.memoriachilena.cl/602/w3-article-31493.html), Biblioteca nacional de Chile
+* [Works of Juan Bautista Alberdi (1810–1884)](https://www.cervantesvirtual.com/buscador/?q=Juan+Bautista+Alberdi), Biblioteca Virtual Miguel de Cervantes
+* [Works of Domingo Faustino Sarmiento (1811–1888)](https://www.cervantesvirtual.com/buscador/?q=Domingo+Faustino+Sarmiento+), Biblioteca Virtual Miguel de Cervantes
+* [Works of Joaquín Varela Suanzes-Carpegna (1954–)](https://www.cervantesvirtual.com/buscador/?q=Joaquin+Varela+Suanzes-Carpegna), Biblioteca Virtual Miguel de Cervantes
+* [La tradición republicana. Alberdi, Sarmiento y las ideas políticas de su tiempo [selección]](http://www.cervantesvirtual.com/obra/la-tradicion-republicana-alberdi-sarmiento-y-las-ideas-politicas-de-su-tiempo-seleccion/), Biblioteca Virtual Miguel de Cervantes
+* [José Victorino Lastarria](http://www.memoriachilena.cl/602/w3-article-31493.html), Biblioteca nacional de Chile
 
 ## Related Entries
 
-Latin American Philosophy | liberalism
+[Latin American Philosophy](../l/latin-american-philosophy.md) | [liberalism](../l/liberalism.md)
 
 [^alberdi-1837]: Alberdi, Juan Bautista, 1837, “Fragmento preliminar al estudio del derecho”, in *Obras Completas de Juan Bautista Alberdi*, Buenos Aires: La tribuna nacional, 1886, Vol. I, pp. 99–256.
 

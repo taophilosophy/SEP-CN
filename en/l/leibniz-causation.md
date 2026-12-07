@@ -1,4 +1,5 @@
 # Leibniz on Causation
+
 **First published Tue Feb 15, 2005; substantive revision Wed Sep 30, 2026**
 
 *Bobro, Marc, Flattery, Tobias*
@@ -96,7 +97,7 @@ What exactly causes the change of perceptions of a substance? Leibniz holds that
 There are two types of active force, according to Leibniz: the *primitive* and the *derivative* (Lee 2014, 130)[^lee-2014]. Leibniz describes each in his correspondence with De Volder:
 
 > I think that it is obvious that primitive forces can be nothing but the internal strivings [*tendentia*] of simple substances, strivings by means of which they pass from perception to perception in accordance with a certain law of their nature. (Letter to De Volder 1704 or 1705/AG 181)
-
+>
 > Derivative force is the present state itself insofar as it tends toward a following state, i.e., preinvolves a following state, just as everything in the present is pregnant with the future. But the persisting thing itself, insofar as it involves all cases, has primitive force, so that primitive force is like the law of a series, and derivative force is like a determination that designates some term in the series. (Letter to De Volder January 21 1704/LDV 287)
 
 Both primitive and derivative forces then are *strivings*. It is difficult to know exactly what the difference is, besides one being more fundamental than the other. A common approach is to identify primitive forces with the powers of substances, and derivative forces with *appetitions*. (Rutherford 2005, 165, 2017, 189, Adams 1994, 380, and Kulstad 1990, 136, all consider appetitions to be derivative active forces.)[^adams-1994][^kulstad-1990][^rutherford-2005][^rutherford-2017][^rutherford-2005-2] Regarding primitive forces, each substance has the power of causing each of its subsequent perceptions or perceptual states according to its internal law. Primitive forces are not merely dispositional. They are not merely tendencies; accordingly, they sound like efficient (i.e., productive) causes. And, regarding the latter, given that in simple substances there are only perceptions and appetites (Letter to De Volder June 30 1704/AG 181), this tending toward or preinvolvement of the substance’s future state seems to be the aspect of the present state that corresponds to appetites. Leibniz writes that “[t]he action of the internal principle which brings about the change or passage from one perception to another can be called *appetition;* it is true that the appetite cannot always completely reach the whole perception toward which it tends, but it always obtains something of it, and reaches new perceptions” (*Monadology* §15/AG 215). Appetition has a teleological ring to it, so it makes sense to associate derivative forces with final causes. But it is difficult to know exactly what is going on, for Leibniz makes none of this clear for the reader. Sukjae Lee’s 2014 paper demonstrates well the interpretive obstacles.
@@ -224,7 +225,7 @@ All told, it seems that Leibniz ascribes to a heterogeneous account of causation
 #### Leibniz’s Works
 
 | [A] | *Gottfried Wilhelm Leibniz: Sämtliche Schriften und Briefe*. Edited by the German Academy of Science. Darmstadt and Berlin: Berlin Academy, 1923–. Cited by series, volume, and page. |
-| --- | --- |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [AG] | *Philosophical Essays*. Edited and translated by Roger Ariew and Daniel Garber. Indianapolis: Hackett, 1989. |
 | [C] | *Opuscules et Fragments Inédits de Leibniz*. Edited by Louis Couturat. Paris: Felix Alcan, 1903. |
 | [FW] | *Philosophical Texts*. Edited and translated by Richard Francks and Roger Woolhouse. Oxford: Oxford University Press, 1998. |
@@ -247,26 +248,22 @@ All told, it seems that Leibniz ascribes to a heterogeneous account of causation
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-causation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/leibniz-causation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=leibniz-causation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/leibniz-causation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-causation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/leibniz-causation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=leibniz-causation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/leibniz-causation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Gallica](https://gallica.bnf.fr/) (Contains searchable texts from Leibniz)
-- [Leibnitiana](http://www.gwleibniz.com/), maintained by Gregory Brown (University of Houston)
-- [Leibniz](http://web.ics.purdue.edu/~jacover/Leibniz.htm), maintained by Jan Cover (Purdue University)
-- [Leibniz-Forschungsstelle](http://www.uni-muenster.de/Leibniz/Welcome.html)
-- [Gottfried-Wilhelm-Leibniz-Gesellschaft](http://www.gottfried-wilhelm-leibniz-gesellschaft.de/)
-- [Leibniz Translations](http://www.leibniz-translations.com/index.php), maintained by Lloyd Strickland (Lancaster University, England)
-- [Leibniz – online texts](http://philosophyfaculty.ucsd.edu/faculty/ctolley/texts/leibniz.html), links to a variety of online texts by Leibniz, maintained by Clinton Tolley (Philosophy, UCSD)
-- [MacTutor page on Leibniz](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/), including a[picture of a model of Leibniz’s calculating machine](https://web.archive.org/web/20160305103908/http://www-groups.dcs.st-and.ac.uk/~history/Bookpages/Leibniz_machine.jpeg)
+* [Gallica](https://gallica.bnf.fr/) (Contains searchable texts from Leibniz)
+* [Leibnitiana](http://www.gwleibniz.com/), maintained by Gregory Brown (University of Houston)
+* [Leibniz](http://web.ics.purdue.edu/~jacover/Leibniz.htm), maintained by Jan Cover (Purdue University)
+* [Leibniz-Forschungsstelle](http://www.uni-muenster.de/Leibniz/Welcome.html)
+* [Gottfried-Wilhelm-Leibniz-Gesellschaft](http://www.gottfried-wilhelm-leibniz-gesellschaft.de/)
+* [Leibniz Translations](http://www.leibniz-translations.com/index.php), maintained by Lloyd Strickland (Lancaster University, England)
+* [Leibniz – online texts](http://philosophyfaculty.ucsd.edu/faculty/ctolley/texts/leibniz.html), links to a variety of online texts by Leibniz, maintained by Clinton Tolley (Philosophy, UCSD)
+* [MacTutor page on Leibniz](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/), including a[picture of a model of Leibniz’s calculating machine](https://web.archive.org/web/20160305103908/http://www-groups.dcs.st-and.ac.uk/~history/Bookpages/Leibniz_machine.jpeg)
 
 ## Related Entries
 
-Aristotle | Hume, David | Leibniz, Gottfried Wilhelm | Malebranche, Nicolas | occasionalism | perception: the problem of | principle of sufficient reason | Spinoza, Baruch | substance
+[Aristotle](../a/aristotle.md) | [Hume, David](../h/hume.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Malebranche, Nicolas](../m/malebranche.md) | [occasionalism](../o/occasionalism.md) | [perception: the problem of](../p/perception-problem.md) | [principle of sufficient reason](../s/sufficient-reason.md) | [Spinoza, Baruch](../s/spinoza.md) | [substance](../s/substance.md)
 
 [^hume-1739]: Hume, David. 1739 [2000], *A Treatise of Human Nature*, edited by David Fate Norton and Mary J. Norton, Oxford: Clarendon Press, 2000. Cited by book.part.section.paragraph.
 

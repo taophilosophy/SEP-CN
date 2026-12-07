@@ -2,7 +2,7 @@
 
 > （《john-salisbury》词条补充材料，源：plato.stanford.edu/entries/john-salisbury/tyrant.html）
 
-#### Supplement to John of Salisbury
+## Supplement to John of Salisbury
 
 ## The Epicurean Tyrant
 

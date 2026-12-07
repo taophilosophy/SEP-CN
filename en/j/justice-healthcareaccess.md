@@ -1,4 +1,5 @@
 # Justice and Access to Health Care
+
 **First published Mon Sep 29, 2008; substantive revision Fri Oct 20, 2017**
 
 *Daniels, Norman*
@@ -276,22 +277,18 @@ If the basic tier is not undermined by higher tiers, and if the structure of the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-healthcareaccess). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justice-healthcareaccess/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justice-healthcareaccess&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/justice-healthcareaccess/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-healthcareaccess" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justice-healthcareaccess/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justice-healthcareaccess&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/justice-healthcareaccess/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Henry J. Kaiser Family Foundation](http://www.kff.org/), health policy, media resources, public health education, etc.
-- [The Commonwealth Fund](http://www.commonwealthfund.org/), health policy, health reform, and performance improvement.
-- [National Center for Health Statistics](http://www.cdc.gov/nchs/), Department of Health and Human Services/Center for Disease Control.
-- [Families USA: The Voice for Health Care Consumers](http://www.familiesusa.org/).
+* [The Henry J. Kaiser Family Foundation](http://www.kff.org/), health policy, media resources, public health education, etc.
+* [The Commonwealth Fund](http://www.commonwealthfund.org/), health policy, health reform, and performance improvement.
+* [National Center for Health Statistics](http://www.cdc.gov/nchs/), Department of Health and Human Services/Center for Disease Control.
+* [Families USA: The Voice for Health Care Consumers](http://www.familiesusa.org/).
 
 ## Related Entries
 
-beneficence, principle of | egalitarianism | equality | equality: of opportunity | ethics, biomedical: justice, inequality, and health | ethics, biomedical: justice and allocation of scarce resources | health | justice | justice: distributive | social minimum [basic income]
+[beneficence, principle of](../p/principle-beneficence.md) | [egalitarianism](../e/egalitarianism.md) | [equality](../e/equality.md) | [equality: of opportunity](../e/equal-opportunity.md) | [ethics, biomedical: justice, inequality, and health](../j/justice-inequality-health.md) | ethics, biomedical: justice and allocation of scarce resources | [health](../h/health-disease.md) | [justice](../j/justice.md) | [justice: distributive](../j/justice-distributive.md) | [social minimum \[basic income\]](../s/social-minimum.md)
 
 [^acheson-1998]: Acheson, D., 1998, *Report of the Independent Inquiry into Inequalities in Health*, London: The Stationery Office.
 

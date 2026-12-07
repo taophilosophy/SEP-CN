@@ -2,7 +2,7 @@
 
 > （《logic-temporal》词条补充材料，源：plato.stanford.edu/entries/logic-temporal/axiomatic-fotl-varying.html）
 
-#### Supplement to Temporal Logic
+## Supplement to Temporal Logic
 
 ## Supplement: Axiomatic System **FOTL(VD)** for the Minimal FOTL with Varying Domain Semantics
 

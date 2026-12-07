@@ -1,4 +1,5 @@
 # Leibniz’s Influence on 19th Century Logic
+
 **First published Fri Sep 4, 2009; substantive revision Fri Feb 2, 2024**
 
 *Peckhaus, Volker*
@@ -99,19 +100,15 @@ No doubt, the new logic emerging in the second half of the 19th century was crea
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-logic-influence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/leibniz-logic-influence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=leibniz-logic-influence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/leibniz-logic-influence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-logic-influence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/leibniz-logic-influence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=leibniz-logic-influence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/leibniz-logic-influence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Leibniz Digital Resources](http://www.gottfried-wilhelm-leibniz-gesellschaft.de/leibniz-digital-resources.html).
+* [Leibniz Digital Resources](http://www.gottfried-wilhelm-leibniz-gesellschaft.de/leibniz-digital-resources.html).
 
 ## Related Entries
 
-algebra of logic tradition | Boole, George | Frege, Gottlob | Leibniz, Gottfried Wilhelm | syllogism: medieval theories of
+[algebra of logic tradition](../a/algebra-logic-tradition.md) | [Boole, George](../b/boole.md) | [Frege, Gottlob](../f/frege.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md)
 
 [^aiton-1985]: Aiton, E. J. , 1985, *Leibniz. A Biography*, Bristol/Boston: Adam Hilger.
 

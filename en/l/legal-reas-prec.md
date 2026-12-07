@@ -1,4 +1,5 @@
 # Precedent and Analogy in Legal Reasoning
+
 **First published Tue Jun 20, 2006**
 
 *Lamond, Grant*
@@ -56,7 +57,7 @@ There are three ways in which it has been argued that precedents should be under
 
 ### 2.1 Precedents as laying down rules
 
-On the first approach precedents operate by laying down rules which later courts are then bound to apply to the facts before them. (For versions of this view, see Raz 1979; MacCormick 1978 (especially 82–6, 213–28) and 1987; Alexander 1989; and Schauer 1989, 469–71 and 1991, 174–87.^{[[^note-7]]}) In holding that (i)–(iii) were the crucial facts for the resolution of the case, the court is creating a rule that whenever trust property is transferred in breach of trust to a volunteer (i.e., one who does not pay for the property), the volunteer must restore the property to the beneficiary. The case decides a particular dispute, but the court creates a rule to deal with that type of dispute and applies it to the case at hand. On this view, then, precedents are akin to statutes in that they lay down rules which apply to later cases whose facts satisfy the conditions for application.
+On the first approach precedents operate by laying down rules which later courts are then bound to apply to the facts before them. (For versions of this view, see Raz 1979; MacCormick 1978 (especially 82–6, 213–28) and 1987; Alexander 1989; and Schauer 1989, 469–71 and 1991, 174–87.<sup>[[^note-7]]</sup>) In holding that (i)–(iii) were the crucial facts for the resolution of the case, the court is creating a rule that whenever trust property is transferred in breach of trust to a volunteer (i.e., one who does not pay for the property), the volunteer must restore the property to the beneficiary. The case decides a particular dispute, but the court creates a rule to deal with that type of dispute and applies it to the case at hand. On this view, then, precedents are akin to statutes in that they lay down rules which apply to later cases whose facts satisfy the conditions for application.
 
 In favour of this interpretation of precedent is the distinction drawn in legal practice between what is known as the ‘*ratio* *decidendi*’ of a case and ‘*obiter dicta*’. The *ratio* of a case represents the ‘holding’ or ‘ruling’, i.e., the proposition of law for which the case is authority—it is the aspect of the case which is binding on later courts. *Obiter dicta*, by contrast, represent other statements and views expressed in the judgment which are not binding on later courts. On this view of precedent, the rule laid down in the earlier case is represented by the *ratio*.
 
@@ -116,7 +117,7 @@ The idea that a precedent is reaching a conclusion on the balance of reasons in 
 
 The main challenge for this account of precedent lies in explaining when a later court is *bound* to follow a precedent which it regards as having been *incorrectly* decided. In the case of the trust property, the later court may think the precedent court mistaken to have concluded that the recipient must return the property to the beneficiary. May a later court avoid the result of the precedent by pointing to *any* general factual difference between the cases (e.g. this is real property rather than personal property, this is an implied rather than an express trust), and distinguish the precedent by stating a narrower *ratio*? After all, the balance of reasons never supported the precedent in the first place, so shouldn't it be confined to the narrowest possible statement of its facts? In which case precedents seem to have very little binding force indeed.
 
-One obvious possibility for avoiding this problem would be to ask how the *precedent court* would have assessed the facts in later case. But although this would be satisfactory in theory (if sometimes difficult in practice), it again does not reflect legal practice. Courts sometimes approach the question in this way, but often they do not, and there is no legal *requirement* that they do so. A better response is this: the basic common law requirement in *stare decisis* is to treat earlier cases as correctly decided. A case may be distinguished, but only if that distinction does not imply that the precedent was wrongly decided. So in the later case the court must decide whether the factual difference (real versus personal property, implied versus express trust) provides a *better* justification against the earlier decision than the facts of that case on their own. If it does, then the court may distinguish (citing that differences with the original case), since that does not imply that precedent _{}was mistaken. If not—because real property or implied trusts raise no special considerations in this context—then the precedent must be followed. This approach, of course, assumes that it *is* possible to make these sorts of comparative judgements (for arguments that this is not generally possible see Alexander 1989, 34–7)[^alexander-1989].
+One obvious possibility for avoiding this problem would be to ask how the *precedent court* would have assessed the facts in later case. But although this would be satisfactory in theory (if sometimes difficult in practice), it again does not reflect legal practice. Courts sometimes approach the question in this way, but often they do not, and there is no legal *requirement* that they do so. A better response is this: the basic common law requirement in *stare decisis* is to treat earlier cases as correctly decided. A case may be distinguished, but only if that distinction does not imply that the precedent was wrongly decided. So in the later case the court must decide whether the factual difference (real versus personal property, implied versus express trust) provides a *better* justification against the earlier decision than the facts of that case on their own. If it does, then the court may distinguish (citing that differences with the original case), since that does not imply that precedent <sub></sub>was mistaken. If not—because real property or implied trusts raise no special considerations in this context—then the precedent must be followed. This approach, of course, assumes that it *is* possible to make these sorts of comparative judgements (for arguments that this is not generally possible see Alexander 1989, 34–7)[^alexander-1989].
 
 ## 3. The Justifications for Precedent
 
@@ -225,11 +226,7 @@ In an institutionalised system with many decision-makers and a heterogeneous gro
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-reas-prec). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/legal-reas-prec/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=legal-reas-prec&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/legal-reas-prec/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-reas-prec" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/legal-reas-prec/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=legal-reas-prec&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/legal-reas-prec/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -237,7 +234,7 @@ In an institutionalised system with many decision-makers and a heterogeneous gro
 
 ## Related Entries
 
-legal reasoning: interpretation and coherence in | nature of law: interpretivist theories | nature of law: legal positivism | nature of law: natural law theories | reasoning: moral
+[legal reasoning: interpretation and coherence in](../l/legal-reas-interpret.md) | [nature of law: interpretivist theories](../l/law-interpretivist.md) | [nature of law: legal positivism](../l/legal-positivism.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [reasoning: moral](../r/reasoning-moral.md)
 
 ### Acknowledgments
 

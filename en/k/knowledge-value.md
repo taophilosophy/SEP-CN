@@ -1,4 +1,5 @@
 # The Value of Knowledge
+
 **First published Tue Aug 21, 2007; substantive revision Thu Oct 1, 2026**
 
 *Pritchard, Duncan, Turri, John, Carter, J. Adam*
@@ -145,7 +146,7 @@ Recently, there have been additional attempts to follow—broadly speaking—Cra
 
 In one sense, such accounts are in competition with one another, in that they offer different practical explications of ‘knowledge’. However, these accounts all accept (explicitly or tacitly) a more general insight, which is that considerations about the function that the concept of knowledge plays in fulfilling practical needs should inform our theories of the nature and corresponding value of knowledge. This more general point remains controversial in contemporary metaepistemology. For some arguments against supposing that a practical explication of ‘knowledge’, in terms of some need-fulfilling function, should inform our accounts of the nature or knowledge, see for example Gerken (2015)[^gerken-2015]. For a more extreme form of argument in favor of divorcing considerations to do with how and why we use ‘knows’ from epistemological theorizing altogether, see Hazlett (2010; cf. Turri 2011b)[^turri-2011b].
 
-A further and more recent practically oriented approach to the value of knowledge is defended by Grindrod (2019)[^grindrod-2019], who considers specifically the ramifications of *epistemic contextualism* for the value of knowledge. Contextualists maintain that knowledge attributing sentences can vary in truth value across different contexts of utterance. This kind of position about the semantics of knowledge attributions is often motivated by context-shifting cases, such as DeRose’s (1992)[^derose-1992] bank case, which seem to suggest that the a knowledge attribution is *true* depends on the epistemic standards (as fixed by practical stakes) of the attributor of the knowledge ascription (see entry on epistemic contextualism). Grindrod maintains that if epistemic contextualism is true, then *epistemic value*(including whatever epistemic value might separate knowledge from mere true belief) should be contextualised.
+A further and more recent practically oriented approach to the value of knowledge is defended by Grindrod (2019)[^grindrod-2019], who considers specifically the ramifications of *epistemic contextualism* for the value of knowledge. Contextualists maintain that knowledge attributing sentences can vary in truth value across different contexts of utterance. This kind of position about the semantics of knowledge attributions is often motivated by context-shifting cases, such as DeRose’s (1992)[^derose-1992] bank case, which seem to suggest that the a knowledge attribution is *true* depends on the epistemic standards (as fixed by practical stakes) of the attributor of the knowledge ascription (see entry on [epistemic contextualism](../c/contextualism-epistemology.md)). Grindrod maintains that if epistemic contextualism is true, then *epistemic value*(including whatever epistemic value might separate knowledge from mere true belief) should be contextualised.
 
 ## 7. Weak and Strong Conceptions of Knowledge
 
@@ -227,21 +228,17 @@ The suggestion that knowledge requires an autonomy condition, together with the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-value). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/knowledge-value/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=knowledge-value&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/knowledge-value/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-value" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/knowledge-value/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=knowledge-value&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/knowledge-value/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Brogaard, Berit, 2005, “[I Know. Therefore, I Understand](https://philpapers.org/rec/BROIKT)”, manuscript, available at philpapers.org.
-- [Epistemic Value](http://epistemicvaluestirling.blogspot.com/), a weblog devoted to the topic of epistemic value.
-- [Epistemic Value](https://www.iep.utm.edu/ep-value/), entry by Patrick Bondy in the *Internet Encyclopedia of Philosophy* (2015).
+* Brogaard, Berit, 2005, “[I Know. Therefore, I Understand](https://philpapers.org/rec/BROIKT)”, manuscript, available at philpapers.org.
+* [Epistemic Value](http://epistemicvaluestirling.blogspot.com/), a weblog devoted to the topic of epistemic value.
+* [Epistemic Value](https://www.iep.utm.edu/ep-value/), entry by Patrick Bondy in the *Internet Encyclopedia of Philosophy* (2015).
 
 ## Related Entries
 
-epistemology: virtue | externalism about the mind | justification, epistemic: coherentist theories of | knowledge: analysis of | knowledge how | Plato | reliabilist epistemology
+[epistemology: virtue](../e/epistemology-virtue.md) | [externalism about the mind](../c/content-externalism.md) | [justification, epistemic: coherentist theories of](../j/justep-coherence.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [knowledge how](../k/knowledge-how.md) | [Plato](../p/plato.md) | [reliabilist epistemology](../r/reliabilism.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Ludwig Andreas Feuerbach
+
 **First published Mon Dec 9, 2013; substantive revision Wed Sep 20, 2023**
 
 *Gooch, Todd*
@@ -245,23 +246,19 @@ The moral will, as Feuerbach conceives of it here, is not a disinterested will. 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ludwig-feuerbach). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ludwig-feuerbach/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ludwig-feuerbach&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ludwig-feuerbach/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ludwig-feuerbach" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ludwig-feuerbach/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ludwig-feuerbach&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ludwig-feuerbach/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Harvey, Van, “Ludwig Andreas Feuerbach”, *The Stanford Encyclopedia of Philosophy* (Fall 2011 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/ludwig-feuerbach/](https://plato.stanford.edu/archives/fall2011/entries/ludwig-feuerbach/)>. [This was the previous entry on Feuerbach in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ludwig-feuerbach).]
-- [International Society of Feuerbach Researchers](https://www.uni-muenster.de/EW/forschung/forschungsstellen/feuerbach/kooperationen/international.html)
-- [Ludwig Feuerbach Society](http://www.ludwig-feuerbach.de/) (Germany).
-- [Ludwig Feuerbach Archive](http://www.marxists.org/reference/archive/feuerbach/index.htm)
-- [Feuerbach](http://people.bu.edu/wwildman/bce/feuerbach.htm), entry at the Boston Collaborative Encyclopedia of Western Theology.
+* Harvey, Van, “Ludwig Andreas Feuerbach”, *The Stanford Encyclopedia of Philosophy* (Fall 2011 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/ludwig-feuerbach/](../l/ludwig-feuerbach.md)>. [This was the previous entry on Feuerbach in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ludwig-feuerbach).]
+* [International Society of Feuerbach Researchers](https://www.uni-muenster.de/EW/forschung/forschungsstellen/feuerbach/kooperationen/international.html)
+* [Ludwig Feuerbach Society](http://www.ludwig-feuerbach.de/) (Germany).
+* [Ludwig Feuerbach Archive](http://www.marxists.org/reference/archive/feuerbach/index.htm)
+* [Feuerbach](http://people.bu.edu/wwildman/bce/feuerbach.htm), entry at the Boston Collaborative Encyclopedia of Western Theology.
 
 ## Related Entries
 
-afterlife | atheism and agnosticism | Bauer, Bruno | Bayle, Pierre | death | egoism | Engels, Friedrich | faith | Hegel, Georg Wilhelm Friedrich | Leibniz, Gottfried Wilhelm | Marx, Karl | pantheism | Schelling, Friedrich Wilhelm Joseph von | Schleiermacher, Friedrich Daniel Ernst | Schopenhauer, Arthur | Spinoza, Baruch | Stirner, Max
+[afterlife](../a/afterlife.md) | [atheism and agnosticism](../a/atheism-agnosticism.md) | [Bauer, Bruno](../b/bauer.md) | [Bayle, Pierre](../b/bayle.md) | [death](../d/death.md) | [egoism](../e/egoism.md) | [Engels, Friedrich](../e/engels.md) | [faith](../f/faith.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Marx, Karl](../m/marx.md) | [pantheism](../p/pantheism.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Spinoza, Baruch](../s/spinoza.md) | [Stirner, Max](../m/max-stirner.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Kant’s Philosophy of Religion
+
 **First published Tue Jun 22, 2004; substantive revision Mon Oct 13, 2025**
 
 *Pasternack, Lawrence, Fugate, Courtney*
@@ -230,7 +231,7 @@ Kant then goes on to explain that hope is
 
 > simultaneously practical and theoretical, so that the practical leads like a clue to a reply to the theoretical question and, in its highest form, the speculative question.
 
-Kant further describes hope in relation to our interest in happiness (A805/B833). The latter point perhaps connects more specifically with how Kant frames the highest good in the *Critique of Pure Reason* versus later work. Nevertheless, despite how Kant highlights the question of hope in this text, it does not receive the same level of exposition as knowledge, opinion or faith. For further discussion of Kant on hope, see the section on Kant in the entry on [hope](https://plato.stanford.edu/entries/hope/#ImmaKant).
+Kant further describes hope in relation to our interest in happiness (A805/B833). The latter point perhaps connects more specifically with how Kant frames the highest good in the *Critique of Pure Reason* versus later work. Nevertheless, despite how Kant highlights the question of hope in this text, it does not receive the same level of exposition as knowledge, opinion or faith. For further discussion of Kant on hope, see the section on Kant in the entry on [hope](../h/hope.md).
 
 ### 3.4 The Highest Good
 
@@ -410,22 +411,18 @@ Other writings from the critical period relevant to Kant’s view of God and rel
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-religion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-religion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-religion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-religion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [North American Kant Society](https://northamericankantsociety.org/)
-- [Kant in the Classroom](https://users.manchester.edu/FacStaff/SSNaragon/Kant/Home/index.htm)
-- [Kant on the Web](https://staffweb.hkbu.edu.hk/ppp/Kant.html), maintained by Steve Palmquist, Hong Kong Baptist University
-- [Kant Research Center, Mainz University](https://www.kant.uni-mainz.de/e_index.html)
+* [North American Kant Society](https://northamericankantsociety.org/)
+* [Kant in the Classroom](https://users.manchester.edu/FacStaff/SSNaragon/Kant/Home/index.htm)
+* [Kant on the Web](https://staffweb.hkbu.edu.hk/ppp/Kant.html), maintained by Steve Palmquist, Hong Kong Baptist University
+* [Kant Research Center, Mainz University](https://www.kant.uni-mainz.de/e_index.html)
 
 ## Related Entries
 
-afterlife | evil: problem of | free will | German Philosophy: in the 18th century, prior to Kant | God: and other ultimates | Hartshorne, Charles | Jacobi, Friedrich Heinrich | Kant, Immanuel: critique of metaphysics | Kant, Immanuel: moral philosophy | Kant, Immanuel: philosophical development | Kierkegaard, Søren | Mendelssohn, Moses | ontological arguments | providence, divine | Schleiermacher, Friedrich Daniel Ernst | teleology: teleological arguments for God’s existence | Wolff, Christian
+[afterlife](../a/afterlife.md) | [evil: problem of](../e/evil.md) | [free will](../f/freewill.md) | [German Philosophy: in the 18th century, prior to Kant](../1/18thGerman-preKant.md) | [God: and other ultimates](../g/god-ultimates.md) | [Hartshorne, Charles](../h/hartshorne.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [Kant, Immanuel: critique of metaphysics](../k/kant-metaphysics.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Kant, Immanuel: philosophical development](../k/kant-development.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Mendelssohn, Moses](../m/mendelssohn.md) | [ontological arguments](../o/ontological-arguments.md) | [providence, divine](../p/providence-divine.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md) | [teleology: teleological arguments for God’s existence](../t/teleological-arguments.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 ### Acknowledgments
 

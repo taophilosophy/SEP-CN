@@ -1,4 +1,5 @@
 # Imre Lakatos
+
 **First published Mon Apr 4, 2016; substantive revision Fri Jun 19, 2026**
 
 *Musgrave, Alan, Pigden, Charles*
@@ -416,20 +417,16 @@ The upshot is that if there is a Lakatosian answer to Feyerabend’s dilemma, it
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lakatos). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lakatos/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lakatos&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lakatos/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lakatos" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lakatos/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lakatos&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lakatos/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Lakatos](http://www.lse.ac.uk/philosophy/lakatos/), webpages on Lakatos at the London School of Economics.
-- [From Budapest: the story of Imre Lakatos](http://www.abc.net.au/radionational/programs/philosopherszone/from-budapest-the-story-of-imre-lakatos/3342222), at the Philosopher’s Zone.
+* [Lakatos](http://www.lse.ac.uk/philosophy/lakatos/), webpages on Lakatos at the London School of Economics.
+* [From Budapest: the story of Imre Lakatos](http://www.abc.net.au/radionational/programs/philosopherszone/from-budapest-the-story-of-imre-lakatos/3342222), at the Philosopher’s Zone.
 
 ## Related Entries
 
-Brouwer, Luitzen Egbertus Jan | Copernicus, Nicolaus | Descartes, René | Descartes, René: physics | Feyerabend, Paul | Galileo Galilei | Hegel, Georg Wilhelm Friedrich | Hilbert, David: program in the foundations of mathematics | Kuhn, Thomas | laws of nature: *ceteris paribus* | logic: paraconsistent | logicism and neologicism | Lukács, Georg [György] | Marx, Karl | mathematical: explanation | mathematics, philosophy of | mathematics, philosophy of: formalism | mathematics, philosophy of: intuitionism | mathematics: constructive | mathematics: inconsistent | mathematics: non-deductive methods in | Newton, Isaac | Popper, Karl | *Principia Mathematica* | probability, interpretations of | rationality: historicist theories of | Russell, Bertrand | science: and pseudo-science | scientific progress | scientific revolutions | set theory: Zermelo’s axiomatization of | skepticism: ancient
+[Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [Copernicus, Nicolaus](../c/copernicus.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: physics](../d/descartes-physics.md) | [Feyerabend, Paul](../f/feyerabend.md) | [Galileo Galilei](../g/galileo.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [laws of nature: *ceteris paribus*](../c/ceteris-paribus.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [logicism and neologicism](../l/logicism.md) | [Lukács, Georg \[György\]](../l/lukacs.md) | [Marx, Karl](../m/marx.md) | [mathematical: explanation](../m/mathematics-explanation.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: formalism](../f/formalism-mathematics.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [mathematics: inconsistent](../m/mathematics-inconsistent.md) | [mathematics: non-deductive methods in](../m/mathematics-nondeductive.md) | [Newton, Isaac](../n/newton.md) | [Popper, Karl](../p/popper.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [probability, interpretations of](../p/probability-interpret.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [Russell, Bertrand](../r/russell.md) | [science: and pseudo-science](../p/pseudo-science.md) | [scientific progress](../s/scientific-progress.md) | [scientific revolutions](../s/scientific-revolutions.md) | [set theory: Zermelo’s axiomatization of](../z/zermelo-set-theory.md) | [skepticism: ancient](../s/skepticism-ancient.md)
 
 [^lakatos-1946a]: 1946a: “Citoyen és Munkásosztály” (Citoyen and the working class), *Valóság*, 1: 77–88.
 
@@ -513,7 +510,7 @@ Brouwer, Luitzen Egbertus Jan | Copernicus, Nicolaus | Descartes, René | Descar
 
 [^lakatos-1999d]: 1999d: “The Intellectuals’ Betrayal of Reason” in Motterlini 1999: 393–397.
 
-[^ariew-2014]: Ariew, R., 2014, “Pierre Duhem”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 edition), E.N. Zalta (ed.). URL=<[https://plato.stanford.edu/archives/fall2014/entries/duhem/](https://plato.stanford.edu/archives/fall2014/entries/duhem/)>
+[^ariew-2014]: Ariew, R., 2014, “Pierre Duhem”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 edition), E.N. Zalta (ed.). URL=<[https://plato.stanford.edu/archives/fall2014/entries/duhem/](../d/duhem.md)>
 
 [^bandy-2009]: Bandy, A., 2009, *Chess and Chocolate: Unlocking Lakatos*, Budapest: Akadémiai Kiadó.
 

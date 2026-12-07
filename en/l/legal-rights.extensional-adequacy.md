@@ -2,12 +2,12 @@
 
 > （《legal-rights》词条补充材料，源：plato.stanford.edu/entries/legal-rights/extensional-adequacy.html）
 
-#### Supplement to Legal Rights
+## Supplement to Legal Rights
 
 ## Extensional Adequacy of Theories of Rights
 
-- A. Challenges to The Will Theory of Rights
-- B. Challenges to The Interest Theory of Rights
+* A. Challenges to The Will Theory of Rights
+* B. Challenges to The Interest Theory of Rights
 
 ### A. Challenges to The Will Theory of Rights
 

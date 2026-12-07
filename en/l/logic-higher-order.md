@@ -1,4 +1,5 @@
 # Second-order and Higher-order Logic
+
 **First published Thu Aug 1, 2019; substantive revision Sat Aug 31, 2024**
 
 *Väänänen, Jouko*
@@ -57,7 +58,7 @@ The concepts of a *free* and *bound* *occurrence* of a variable in a formula are
 
 ## 3. The Semantics of Second-Order Logic
 
-In order to define the semantics of second-order logic we have to agree what our *metalanguage* is. This fact has nothing to do with second-order logic but is rather a general feature of semantics (Tarski 1933 [1956])[^tarski-1933]. The most commonly used metalanguage for second-order logic is *set theory*. We thus give a set-theoretical interpretation of second-order logic, interpreting “properties” as sets in a domain which itself is a set. This is the most common choice and brings out the main features of second-order logic. We cannot interpret *all* properties by sets, e.g. the property of being identical to oneself. But if the domain that the individual variables range over is taken to be a set, then we can meaningfully interpret properties of individuals in that domain as sets. If we want to interpret second-order logic in a domain which is too large to be a set, we can use the set-theoretical concept of a class (see entry on set theory for more on classes).
+In order to define the semantics of second-order logic we have to agree what our *metalanguage* is. This fact has nothing to do with second-order logic but is rather a general feature of semantics (Tarski 1933 [1956])[^tarski-1933]. The most commonly used metalanguage for second-order logic is *set theory*. We thus give a set-theoretical interpretation of second-order logic, interpreting “properties” as sets in a domain which itself is a set. This is the most common choice and brings out the main features of second-order logic. We cannot interpret *all* properties by sets, e.g. the property of being identical to oneself. But if the domain that the individual variables range over is taken to be a set, then we can meaningfully interpret properties of individuals in that domain as sets. If we want to interpret second-order logic in a domain which is too large to be a set, we can use the set-theoretical concept of a class (see entry on [set theory](../s/set-theory.md) for more on classes).
 
 We use the same concept of an *L*-structure (or equivalently, an *L*-model) as in first order logic. That is, an *L*-*structure* $\mm$ has a *domain* *M*, which is any non-empty set, an *interpretation* $c^\mm \in M$ of any constant symbol *c* of *L*, an interpretation $R^\mm \subseteq M^n$ of any *n*-ary relation symbol *R* of *L*, as well as an interpretation $H^\mm : M^n \to M$ of any *n*-ary function symbol *H* of *L*. In principle, the domain could be a class but we disregard this possibility here. For a discussion on the set/class distinction in this context, we refer to Shapiro (1991, p. 16).
 
@@ -69,7 +70,7 @@ Note that $0$-ary relation variables are essentially propositions. Their interpr
 
 The value $t^\mm\langle s\rangle$ of a term *t* in a model $\mm$ under the interpretation *s* is defined as in first order logic.
 
-The concept $\mm\models\phi$ of the *truth* of the sentence *φ* in $\mm$ can now be defined by first defining the auxiliary concept $\mm\models_s\phi$ of the assignment $s$ *satisfying* *φ* in $\mm$ (see entry on Tarski’s truth definitions for more details):
+The concept $\mm\models\phi$ of the *truth* of the sentence *φ* in $\mm$ can now be defined by first defining the auxiliary concept $\mm\models_s\phi$ of the assignment $s$ *satisfying* *φ* in $\mm$ (see entry on [Tarski’s truth definitions](../t/tarski-truth.md) for more details):
 
 **Definition 2 (Tarski’s Truth Definition)** The truth definition for second-order logic extends the respective truth definition for first order logic by the clauses:
 
@@ -91,7 +92,7 @@ When we use set theory as the metatheory for the semantics of *first order* logi
 
 ### 3.1 The Ehrenfeucht-Fraïssé game of second-order logic
 
-The *Ehrenfeucht-Fraïssé game* is a game-theoretic tool for investigating to what extent two models are similar (see entry on logic and games for a general introduction to Ehrenfeucht-Fraïssé games). Two isomorphic models would be very similar but normally we are interested in similarity of models that are not isomorphic. The Ehrenfeucht-Fraïssé game of second-order logic characterizes $\ma\equiv_{L^2}\mn$, i.e. the proposition that exactly the same second-order sentences are true in $\ma$ and $\mb$, just as the Ehrenfeucht-Fraïssé game of first order logic characterizes the first order elementary equivalence $\ma\equiv\mn$. See the entry on first-order model theory for more on elementary equivalence.
+The *Ehrenfeucht-Fraïssé game* is a game-theoretic tool for investigating to what extent two models are similar (see entry on [logic and games](../l/logic-games.md) for a general introduction to Ehrenfeucht-Fraïssé games). Two isomorphic models would be very similar but normally we are interested in similarity of models that are not isomorphic. The Ehrenfeucht-Fraïssé game of second-order logic characterizes $\ma\equiv_{L^2}\mn$, i.e. the proposition that exactly the same second-order sentences are true in $\ma$ and $\mb$, just as the Ehrenfeucht-Fraïssé game of first order logic characterizes the first order elementary equivalence $\ma\equiv\mn$. See the entry on [first-order model theory](../m/modeltheory-fo.md) for more on elementary equivalence.
 
 For simplicity we disallow function and constant symbols as well as function variables in this section. Suppose $\ma$ and $\mb$ are two models of the same finite relational vocabulary. In the game which we denote by $G^2_n(\ma,\mb)$ two players I and II pick one at a time subsets (or elements) of *A* or subsets (or elements) of *B*. During round *i* of the game player I can pick a relation $A_i$ on *A* (or an element $a_i$ of *A*) and then player II has to pick a relation $B_i$ on *B* of the same arity as $A_i$ (or an element $b_i$ of on *B*) and vice versa: Player I can instead pick a relation $B_i$ on *B* (or an element $b_i$ of *B*) and then II picks a relation $A_i$ on *A* of the same arity as $B_i$ (or an element $a_i$) of *A*. After *n* rounds the pairs of played elements $(a_i,b_i)$ form a binary relation *R* on $A\times B$. If this relation is a partial isomorphism of the structures $\ma$ and $\mb$ expanded by the played relations $A_i$ and $B_i$, i.e., it preserves atomic formulas and their negations, we say that II has won. The models $\ma$ and $\mb$ satisfy the same second-order sentences if and only if for each $n\in \oN$ Player II has a winning strategy in $G^2_n(\ma,\mb)$. A model class (i.e. a class of models of a fixed vocabulary, closed under isomorphisms) *K* is definable in second-order logic if and only if there is an *n* such that if $\ma\in K$ and Player II has a winning strategy in the $G^2_n(\ma,\mb)$, then $\mb\in K$.
 
@@ -107,7 +108,7 @@ $$\mm\models\phi^{U}\iff \mm^{U^\mm}\models\phi. $$
 
 Intuitively, $\phi^{U}$ says about $U^\mm$ what *φ* says about *M*. To obtain $\phi^{U}$ from *φ* one restricts all the first order quantifiers to elements of *U* and second-order quantifiers to subsets, relations and functions on *U*.
 
-Hierarchies based on quantifier structure are a useful method to compare the definability of concepts in different systems. In first order logic it was observed very early on that formulas can be brought into a logically equivalent *Prenex Normal Form* in which all quantifiers occur in the beginning of the formula. This is possible also in second-order logic and the proof is essentially the same. Moreover, using the equivalence (which is reminiscent of a principle of set theory called Axiom of Choice, to which we return in Section 5.4., since in the below formula the relation $Y$ in a sense chooses one $X$ for each $x$ and puts them together into one relation $Y$ – see entry on Axiom of Choice for more on the topic.)
+Hierarchies based on quantifier structure are a useful method to compare the definability of concepts in different systems. In first order logic it was observed very early on that formulas can be brought into a logically equivalent *Prenex Normal Form* in which all quantifiers occur in the beginning of the formula. This is possible also in second-order logic and the proof is essentially the same. Moreover, using the equivalence (which is reminiscent of a principle of set theory called Axiom of Choice, to which we return in Section 5.4., since in the below formula the relation $Y$ in a sense chooses one $X$ for each $x$ and puts them together into one relation $Y$ – see entry on [Axiom of Choice](../a/axiom-choice.md) for more on the topic.)
 
 $$\forall x\,\exists X\,\phi\equiv \exists Y\,\forall x\,\phi', $$
 
@@ -118,7 +119,7 @@ $$\tag{4}\label{qqq} Q_1X_1\ldots Q_nX_n\phi, $$
 where each $Q_i$ is either $\exists$ or $\forall$ and *φ* is first order. That is, all second order quantifiers of the formula are in the front.
 
 | Notation | The $Q_i$ in (\\ref{qqq}) are: |
-| --- | --- |
+| -------- | ------------------------------ |
 | $\Sigma^1_1$ | All existential |
 | $\Pi^1_1$ | All universal |
 | $\Sigma^1_2$ | First existential, then universal |
@@ -126,7 +127,7 @@ where each $Q_i$ is either $\exists$ or $\forall$ and *φ* is first order. That 
 | $\vdots$ | $\vdots$ |
 
 | Notation | The formula is logically equivalent to: |
-| --- | --- |
+| -------- | --------------------------------------- |
 | $\Delta^1_1$ | Both $\Sigma^1_1$ and $\Pi^1_1$ formulas |
 | $\Delta^1_2$ | Both $\Sigma^1_2$ and $\Pi^1_2$ formulas |
 | $\vdots$ | $\vdots$ |
@@ -187,7 +188,7 @@ is valid. We know that truth of first order sentences in $(\oN,+,\cdot,0)$ is un
 
 ### 5.2 The collapse of the Completeness Theorem
 
-The Completeness Theorem is one of the cornerstones of our understanding of first order logic. Also many extensions of first order logic have a Completeness Theorem, most notably the extension of first order logic by the generalized quantifier “There are uncountably many” and the infinitary language $L_{\omega_1\omega}$. We shall now see that there is no hope of a Completeness Theorem for second-order logic. Later in §9.1 we shall modify the semantics so that a Completeness Theorem can be proved.
+The Completeness Theorem is one of the cornerstones of our understanding of first order logic. Also many extensions of first order logic have a Completeness Theorem, most notably the extension of first order logic by the [generalized quantifier](../g/generalized-quantifiers.md) “There are uncountably many” and the [infinitary language](../l/logic-infinitary.md) $L_{\omega_1\omega}$. We shall now see that there is no hope of a Completeness Theorem for second-order logic. Later in §9.1 we shall modify the semantics so that a Completeness Theorem can be proved.
 
 Behind the failure of the Completeness Theorem is the fact that second-order logic is—almost by definition—able to say that a set is the power set of another set. What this means is the following: Let *L* be a vocabulary. Let *E* be a binary and *U* a unary relation symbol, both not in *L*. Let $\theta_{\textrm{Pow}}(U,E)$ be the second-order formula (\\ref{ex6}). Let us consider the conjunction
 
@@ -225,7 +226,7 @@ The curious quality of second-order logic is that the truth of a sentence such a
 
 ### 5.4 Does second-order logic depend on the Axiom of Choice?
 
-The Axiom of Choice (AC) is a philosophical puzzle in the foundations of mathematics. Roughly speaking, this axiom, that originally emerged in set theory, says that if we have a set $A$ of non-empty disjoint sets, then we can form a new set $B$ which contains exactly one element from each set in $A$. What can be seen as a problem is the fact that when $A$ is infinite, forming the set $B$ seems to require making an infinite number of choices. See entry on Axiom of Choice for a thorough definition and discussion. On the one hand the Axiom of Choice seems magic, for example when it implies that the wildest sets have a well-ordering. On the other hand it seems innocuous, for example when it implies that the Cartesian product of a family of non-empty sets is non-empty. The Axiom of Choice is typically used to construct odd “paradoxical” sets, such as a non-Lebesgue measurable set of real numbers, a well-ordering of the real numbers, a paradoxical decomposition of the sphere (see entry on set theory), and so on. Such sets are usually in one sense or another undefinable. For example, a non-Lebesgue measurable set of real numbers *has* to be undefinable in second-order logic over $(\oN,+,\cdot)$, if there are sufficiently large cardinals (see the entry on large cardinals and determinacy).
+The Axiom of Choice (AC) is a philosophical puzzle in the foundations of mathematics. Roughly speaking, this axiom, that originally emerged in set theory, says that if we have a set $A$ of non-empty disjoint sets, then we can form a new set $B$ which contains exactly one element from each set in $A$. What can be seen as a problem is the fact that when $A$ is infinite, forming the set $B$ seems to require making an infinite number of choices. See entry on [Axiom of Choice](../a/axiom-choice.md) for a thorough definition and discussion. On the one hand the Axiom of Choice seems magic, for example when it implies that the wildest sets have a well-ordering. On the other hand it seems innocuous, for example when it implies that the Cartesian product of a family of non-empty sets is non-empty. The Axiom of Choice is typically used to construct odd “paradoxical” sets, such as a non-Lebesgue measurable set of real numbers, a well-ordering of the real numbers, a paradoxical decomposition of the sphere (see entry on [set theory](../s/set-theory.md)), and so on. Such sets are usually in one sense or another undefinable. For example, a non-Lebesgue measurable set of real numbers *has* to be undefinable in second-order logic over $(\oN,+,\cdot)$, if there are sufficiently large cardinals (see the entry on [large cardinals and determinacy](../l/large-cardinals-determinacy.md)).
 
 The puzzling Axiom of Choice arises also in the middle of second-order logic: Let *θ* be the sentence
 
@@ -255,7 +256,7 @@ $$\ZFC\vdash\forall x_1\ldots\forall x_n(\phi(x_1,\ldots,x_n)\leftrightarrow \fo
 
 In such a case we say that $\phi(x_1,\ldots,x_n)$ is $\Delta_1^{\text{ZFC}}$.
 
-For first order logic it can be proved that “$\mm\models_s\phi$” is an absolute property of $\mm$, *s* and *φ* relative to ZFC. In fact, this is true even if ZFC is replaced by the weaker Kripke-Platek set theory KP (see Barwise 1972a)[^barwise-1972a]. The usual Tarski Truth Definition of first order logic can be written in $\Delta_1^{\text{ZFC}}$ form. For second-order logic the propositions “*φ* is a second-order formula”, “$\mm$ is an *L*-structure” and “*s* is an assignment” are all absolute relative to ZFC as well, but “$\mm\models_s\phi$” is not, as we shall now see. This is a crucial property of second-order logic. One may consider it a weakness, if one thinks of absoluteness as a desirable property, or a strength, if one takes non-absoluteness as a sign of expressive power. Whether a weakness or not, it is an important feature of second-order logic and a dominating topic in discussions about it. Second-order logic is, however, not the only non-absolute logic. For example, $L(Q_1)$ (see the entry on generalized quantifiers) and $L_{\omega_1\omega_1}$ (see then entry on infinitary languages) are non-absolute, while $L(Q_0)$ and $L_{\omega_1\omega}$ are absolute. The reason why $L(Q_0)$ is absolute is essentially that the property of a set being infinite is absolute in transitive models of ZFC. Although the set of sentences of $L_{\omega_1\omega}$ may vary from one transitive model of ZFC to another, the truth of a sentence of $L_{\omega_1\omega}$ in a model is absolute in transitive models of ZFC essentially because the truth has a simple inductive definition which only refers to subformulas of the sentence and elements of the model.
+For first order logic it can be proved that “$\mm\models_s\phi$” is an absolute property of $\mm$, *s* and *φ* relative to ZFC. In fact, this is true even if ZFC is replaced by the weaker Kripke-Platek set theory KP (see Barwise 1972a)[^barwise-1972a]. The usual Tarski Truth Definition of first order logic can be written in $\Delta_1^{\text{ZFC}}$ form. For second-order logic the propositions “*φ* is a second-order formula”, “$\mm$ is an *L*-structure” and “*s* is an assignment” are all absolute relative to ZFC as well, but “$\mm\models_s\phi$” is not, as we shall now see. This is a crucial property of second-order logic. One may consider it a weakness, if one thinks of absoluteness as a desirable property, or a strength, if one takes non-absoluteness as a sign of expressive power. Whether a weakness or not, it is an important feature of second-order logic and a dominating topic in discussions about it. Second-order logic is, however, not the only non-absolute logic. For example, $L(Q_1)$ (see the entry on [generalized quantifiers)](../g/generalized-quantifiers.md) and $L_{\omega_1\omega_1}$ (see then entry on [infinitary languages](../l/logic-infinitary.md)) are non-absolute, while $L(Q_0)$ and $L_{\omega_1\omega}$ are absolute. The reason why $L(Q_0)$ is absolute is essentially that the property of a set being infinite is absolute in transitive models of ZFC. Although the set of sentences of $L_{\omega_1\omega}$ may vary from one transitive model of ZFC to another, the truth of a sentence of $L_{\omega_1\omega}$ in a model is absolute in transitive models of ZFC essentially because the truth has a simple inductive definition which only refers to subformulas of the sentence and elements of the model.
 
 Recall the definition of the sentence $\theta_{\textrm{EC}}(P,R)$ in §5.3, which says that the interpretations of the predicates *P* and *R* have the same cardinality. Cardinality is not an absolute property. Two sets (even two ordinals) can be of different cardinality in one transitive model of ZFC and of the same cardinality in a transitive extension. It is easy to see that “$\mm\models_s\theta_{\textrm{EC}}(P,R)$” is not absolute relative to ZFC. Essentially, the reason is that two sets have the same cardinality if there is a bijection between them. In a small transitive set it may happen that the sets are there but the bijection manifesting their equicardinality is not. The bijection may be one obtained by the method of forcing. Or the lack of the bijection may be the result of applying the Downward Löwenheim-Skolem Theorem[^note-6].
 
@@ -269,7 +270,7 @@ Another indication of the dependence of second-order logic on set theory as the 
 
 Let us start by noting that there are some trivial consequences of second-order logic being able to quantify over relations. For example, the Craig Interpolation Theorem holds for second-order logic for trivial reasons: If the finite relational vocabulary of *φ* is *L*, the finite relational vocabulary of $\phi'$ is $L'$ and $\models\phi\to\phi',$ then there is *θ* such that $\models\phi\to\theta\text{ and } \models\theta\to\phi'$ and the vocabulary of *θ* is $L\cap L'$, because we can let *θ* be the sentence $\exists X_1\ldots\exists X_n\,\phi$, where $L\setminus L'=\{X_1,\ldots, X_n\}$. We can additionally demand that every predicate symbol occurring positively in *θ* occurs positively in *φ* and *ψ*, and every predicate symbol occurring negatively in *θ* occurs negatively in *φ* and *ψ* (the *Lyndon Interpolation Theorem* [Lyndon 1959])[^lyndon-1959]. In the same way the Beth Definability Theorem holds for trivial reasons, also some preservation results[^note-7] have a trivial proof. For a negative result, see Craig 1965.
 
-However, second-order logic does not have a model theory in the same sense as first order logic does. There is no Compactness Theorem to produce non-standard models. One reason why first order logic has such a rich model theory is that first order logic is relatively weak. Countable first order theories that have infinite models have models of all infinite cardinalities. This is a consequence of a weakness of first order logic: its sentences cannot limit the size of the model unless the size is finite. In model theory this weakness is turned to a strength: the structure of models of first order theories can be analyzed in interesting ways. See the entry on model theory for examples of this.
+However, second-order logic does not have a model theory in the same sense as first order logic does. There is no Compactness Theorem to produce non-standard models. One reason why first order logic has such a rich model theory is that first order logic is relatively weak. Countable first order theories that have infinite models have models of all infinite cardinalities. This is a consequence of a weakness of first order logic: its sentences cannot limit the size of the model unless the size is finite. In model theory this weakness is turned to a strength: the structure of models of first order theories can be analyzed in interesting ways. See the entry on [model theory](../m/model-theory.md) for examples of this.
 
 Second-order theories can typically have just one model up to isomorphism. Thus if we investigate the class of models of a second-order sentence, the class may very well consist of just one model, up to isomorphism. With just one model one cannot really develop a model theory. One ends up investigating the one and only model and there are no compelling reasons to use logic in the study of it. If the one and only model is an algebraic structure, one should use algebra to study it. If it is an ordered structure, one should use the general theory of ordered structures to study it, and so on. It is unlikely that being second-order characterizable (see §7.1) tells much about the structure. It reveals more about second-order logic in general. For example, being able to characterize the structure of natural numbers means that the Compactness Theorem and the Completeness Theorem fail. Being able to characterize the ordered field of real numbers means that both the Downward and the Upward Löwenheim-Skolem Theorems fail. It is from this perspective—to understand second-order logic itself—that it is interesting to know exactly which structures are second-order characterizable up to isomorphism.
 
@@ -325,7 +326,7 @@ Structuralism in this sense (for other kinds of structuralism, see, e.g., Hellma
 
 ### 7.2 Second-order logic and large cardinals
 
-We refer to the SEP entries independence and large cardinals and large cardinals and determinacy for the definition of concepts related to large cardinals.
+We refer to the SEP entries [independence and large cardinals](../i/independence-large-cardinals.md) and [large cardinals and determinacy](../l/large-cardinals-determinacy.md) for the definition of concepts related to large cardinals.
 
 The following early result on the connection between model theory of second-order logic and large cardinals is a model for other more delicate results. It is a kind of Downward Löwenheim-Skolem Theorem for second-order logic. It says that if a second-order sentence has a model of the cardinality of a measurable cardinal, then it has a smaller submodel:
 
@@ -587,11 +588,11 @@ where $E'\subseteq \P(\oN)\times\P(\P(\oN)$ is the relation $rE'X\iff r\in X$. M
 
 There is a marked similarity in the way $\mn_2$ arises from $\mn_1$ and in the way $\mn_3$ arises from $\mn_2$. In both cases we simply add a power set construction on top of what the model already has. Second-order logic alone is very good with power sets as we saw in §5.3. A consequence of this is that all the higher order logics (of any finite order and up to a point also of infinite order) from second-order on have Turing-equivalent decision problems and the same Hanf- and Löwenheim numbers (see §4). Thus, even though higher than second-order logics are strictly speaking stronger than second-order logic no difference can be seen by the usual criteria of strength of expressive power.
 
-*Type theory* is a systematic approach to higher order logics. Variables are assigned types, just as in second-order logic we have variables for individual type, relation type and function type. In a higher order logic it would make sense to have variables for relations between objects of any lower types as well as functions mapping objects of lower type to objects of lower type. In set theory objects have a rank. Elements of a set have a lower rank than the set itself. However, the difference between set-theoretical rank and typing in type theory is that in set theory the rank can be computed when the set is known while in type theory the type of an object can be seen from the type of the variable that the object is the value of. In a sense type theory imposes from the syntax a type for each object considered while in set theory a set has a rank given by the semantics. Arguably set theory gained dominance over type theory after the 1930s because of its simpler syntax and semantics. On the other hand type theory is used in computer science, especially in the theory of programming languages (see SEP entry on type theory).
+*Type theory* is a systematic approach to higher order logics. Variables are assigned types, just as in second-order logic we have variables for individual type, relation type and function type. In a higher order logic it would make sense to have variables for relations between objects of any lower types as well as functions mapping objects of lower type to objects of lower type. In set theory objects have a rank. Elements of a set have a lower rank than the set itself. However, the difference between set-theoretical rank and typing in type theory is that in set theory the rank can be computed when the set is known while in type theory the type of an object can be seen from the type of the variable that the object is the value of. In a sense type theory imposes from the syntax a type for each object considered while in set theory a set has a rank given by the semantics. Arguably set theory gained dominance over type theory after the 1930s because of its simpler syntax and semantics. On the other hand type theory is used in computer science, especially in the theory of programming languages (see SEP entry on [type theory](../t/type-theory.md)).
 
 ## 13. Foundations of Mathematics
 
-Mathematics can be based on set theory. This means that mathematical objects are construed as sets and their properties are derived from the axioms of set theory. The intuitive informal picture behind set theory is that there is a cumulative hierarchy $V_\alpha$ (*α* an ordinal) of sets and the axioms are intended to describe the basic properties of such sets. This kind of set theoretical foundation of mathematics has become widely accepted among working mathematicians. We refer to the SEP entry on set theory for more details. Alternatives to set theory are at least category theory, constructive mathematics, and second-order logic.
+Mathematics can be based on set theory. This means that mathematical objects are construed as sets and their properties are derived from the axioms of set theory. The intuitive informal picture behind set theory is that there is a cumulative hierarchy $V_\alpha$ (*α* an ordinal) of sets and the axioms are intended to describe the basic properties of such sets. This kind of set theoretical foundation of mathematics has become widely accepted among working mathematicians. We refer to the SEP entry on [set theory](../s/set-theory.md) for more details. Alternatives to set theory are at least [category theory](../c/category-theory.md), [constructive mathematics](../m/mathematics-constructive.md), and second-order logic.
 
 If one tries to follow as a logician the language mathematicians use in their research, one cannot help seeing that they use second-order concepts very freely. For example, the Induction Axiom is without doubt used by mathematicians in the second-order form depicted in (\\ref{ind}). In their natural language mathematicians do not hesitate to use higher order concepts, and indeed do not always even (need to) know the difference.
 
@@ -657,21 +658,17 @@ This highly non-trivial theorem is one of the corner stones of the study of seco
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-higher-order). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-higher-order/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-higher-order&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-higher-order/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-higher-order" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-higher-order/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-higher-order&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-higher-order/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Solovay, Robert M., 2006, “[An example of an axiomatizable second order theory that is complete but non-categorical?](http://cs.nyu.edu/pipermail/fom/2006-May/010561.html)”, Foundations of Mathematics mailing list, 16 May 2006.
-- Enderton, Herbert B., “Second-order and Higher-Order Logic”, *Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/logic-higher-order/](https://plato.stanford.edu/archives/sum2019/entries/logic-higher-order/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-higher-order).]
-- Saarinen, Tapio, Jouko Väänänen, and Hugh Woodin, 2024, “[On the categoricity of complete second order theories](https://arxiv.org/abs/2405.03428)”, manuscript at arXiv.org.
+* Solovay, Robert M., 2006, “[An example of an axiomatizable second order theory that is complete but non-categorical?](http://cs.nyu.edu/pipermail/fom/2006-May/010561.html)”, Foundations of Mathematics mailing list, 16 May 2006.
+* Enderton, Herbert B., “Second-order and Higher-Order Logic”, *Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/logic-higher-order/](../l/logic-higher-order.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-higher-order).]
+* Saarinen, Tapio, Jouko Väänänen, and Hugh Woodin, 2024, “[On the categoricity of complete second order theories](https://arxiv.org/abs/2405.03428)”, manuscript at arXiv.org.
 
 ## Related Entries
 
-category theory | computability and complexity | mathematics: constructive | plural quantification | set theory | set theory: independence and large cardinals | set theory: large cardinals and determinacy | type theory
+[category theory](../c/category-theory.md) | [computability and complexity](../c/computability.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [plural quantification](../p/plural-quant.md) | [set theory](../s/set-theory.md) | [set theory: independence and large cardinals](../i/independence-large-cardinals.md) | [set theory: large cardinals and determinacy](../l/large-cardinals-determinacy.md) | [type theory](../t/type-theory.md)
 
 ## Notes（原文脚注）
 
@@ -725,19 +722,19 @@ $$ \begin{align} &\exists v_1(v_1=c_n), \\ &\forall w^n_m\forall w^n_k(\forall v
 
 for $n,m,k\in\oN$. We define a translation $\phi\mapsto\phi^*$ from second-order logic to many-sorted logic as follows:
 
-- $x_n^*$ is $ v_n$, $c^*_n=c_n$,
-- $F^n_m(t_1,\ldots, t_n)^*$ is $ \sF(t^*_1,\ldots, t^*_n,u^n_m)$,
-- $X^n_m(t_1,\ldots, t_n)^*$ is $ \sA(t^*_1,\ldots, t^*_n,w^n_m)$,
-- $(t_1=t_2)^*$ is $ t^*_1=t^*_2$,
-- $R(t_1,\ldots, t_n)^*$ is $ R(t^*_1,\ldots, t^*_n)$,
-- $(\neg\phi)^*$ is $ \neg\phi^*$,
-- $(\phi\land\psi)^*$ is $ \phi^*\land\psi^*$,
+* $x_n^*$ is $ v_n$, $c^*_n=c_n$,
+* $F^n_m(t_1,\ldots, t_n)^*$ is $ \sF(t^*_1,\ldots, t^*_n,u^n_m)$,
+* $X^n_m(t_1,\ldots, t_n)^*$ is $ \sA(t^*_1,\ldots, t^*_n,w^n_m)$,
+* $(t_1=t_2)^*$ is $ t^*_1=t^*_2$,
+* $R(t_1,\ldots, t_n)^*$ is $ R(t^*_1,\ldots, t^*_n)$,
+* $(\neg\phi)^*$ is $ \neg\phi^*$,
+* $(\phi\land\psi)^*$ is $ \phi^*\land\psi^*$,
 
 similarly for $(\phi\lor\psi)^*$, $(\phi\to\psi)^*$, and $(\phi\leftrightarrow\psi)^*$,
 
-- $(\exists x_n\,\phi)^*$ is $ \exists v_n\,\phi^*$,
-- $(\exists X^n_m\,\phi)^*$ is $ \exists w^n_m\,\phi^*$,
-- $(\exists F^n_m\,\phi)^*$ is $ \exists u^n_m\,\phi^*$,
+* $(\exists x_n\,\phi)^*$ is $ \exists v_n\,\phi^*$,
+* $(\exists X^n_m\,\phi)^*$ is $ \exists w^n_m\,\phi^*$,
+* $(\exists F^n_m\,\phi)^*$ is $ \exists u^n_m\,\phi^*$,
 
 similarly for $(\forall x_n\,\phi)^*$, $(\forall X^n_m\,\phi)^*$, and $(\forall F^n_m\,\phi)^*$.
 

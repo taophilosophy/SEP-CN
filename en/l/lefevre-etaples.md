@@ -1,4 +1,5 @@
 # Jacques Lefèvre d’Étaples
+
 **First published Fri Apr 10, 2015; substantive revision Mon Feb 24, 2025**
 
 *Oosterhoff, Richard J.*
@@ -231,11 +232,7 @@ His students and successive generations of scholars carried forward Lefèvre’s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lefevre-etaples). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lefevre-etaples/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lefevre-etaples&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lefevre-etaples/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lefevre-etaples" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lefevre-etaples/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lefevre-etaples&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lefevre-etaples/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -245,7 +242,7 @@ His students and successive generations of scholars carried forward Lefèvre’s
 
 ## Related Entries
 
-Aristotelianism: in the Renaissance | Aristotle | Aristotle, commentators on | Bruno, Giordano | Cusanus, Nicolaus [Nicolas of Cusa] | Erasmus, Desiderius | Ficino, Marsilio | hermitism | Neoplatonism | Patrizi, Francesco | Peter of Spain [= Petrus Hispanus] | Pico della Mirandola, Giovanni | Pseudo-Dionysius the Areopagite | Ramus, Petrus | Valla, Lorenzo | Vives, Juan Luis
+[Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Bruno, Giordano](../b/bruno.md) | [Cusanus, Nicolaus \[Nicolas of Cusa\]](../c/cusanus.md) | [Erasmus, Desiderius](../e/erasmus.md) | [Ficino, Marsilio](../f/ficino.md) | hermitism | [Neoplatonism](../n/neoplatonism.md) | [Patrizi, Francesco](../p/patrizi.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [Ramus, Petrus](../r/ramus.md) | [Valla, Lorenzo](../l/lorenzo-valla.md) | [Vives, Juan Luis](../v/vives.md)
 
 ### Acknowledgments
 

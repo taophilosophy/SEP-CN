@@ -1,4 +1,5 @@
 # Jacques Lacan
+
 **First published Tue Apr 2, 2013; substantive revision Fri Jan 16, 2026**
 
 *Johnston, Adrian*
@@ -167,32 +168,28 @@ As regards secondary sources, I have been highly selective in compiling the list
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lacan). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lacan/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lacan&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lacan/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lacan" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lacan/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lacan&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lacan/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Affiliated Psychoanalytic Workgroups](http://www.apwonline.org/Welcome.html).
-- [Après-Coup Psychoanalytic Association](http://www.apres-coup.org/).
-- [Center for the Study of Psychoanalysis and Culture](https://www.buffalo.edu/cas/english/graduate/psychoanalysis.html), State University of New York, Buffalo.
-- [Centre for Freudian Analysis and Research](http://www.cfar.org.uk/).
-- [École de la Cause freudienne](http://www.causefreudienne.net/).
-- [École lacanienne de psychanalyse](http://ecole-lacanienne.net/en/home/).
-- [Freudian School of Melbourne](http://www.fsom.org.au/).
-- [GIFRIC](http://www.gifric.com/), Groupe interdisciplinaire freudien de recherche et d’intervention clinique et culturelle.
-- [Lacanian Ink](http://lacan.com/).
-- [LACK](https://lackorg.wordpress.com/conferences/), website of an organization devoted to the promotion and development of thought in the tradition of Lacanian psychoanalytic theory and German Idealism.
-- [London Society of the New Lacanian School](http://www.londonsociety-nls.org.uk/).
-- [Philadelphia Lacan Study Group](http://lacangroup.org/).
-- [San Francisco Society for Lacanian Studies](http://lacan.org/).
-- [World Association of Psychoanalysis](http://www.wapol.org/).
+* [Affiliated Psychoanalytic Workgroups](http://www.apwonline.org/Welcome.html).
+* [Après-Coup Psychoanalytic Association](http://www.apres-coup.org/).
+* [Center for the Study of Psychoanalysis and Culture](https://www.buffalo.edu/cas/english/graduate/psychoanalysis.html), State University of New York, Buffalo.
+* [Centre for Freudian Analysis and Research](http://www.cfar.org.uk/).
+* [École de la Cause freudienne](http://www.causefreudienne.net/).
+* [École lacanienne de psychanalyse](http://ecole-lacanienne.net/en/home/).
+* [Freudian School of Melbourne](http://www.fsom.org.au/).
+* [GIFRIC](http://www.gifric.com/), Groupe interdisciplinaire freudien de recherche et d’intervention clinique et culturelle.
+* [Lacanian Ink](http://lacan.com/).
+* [LACK](https://lackorg.wordpress.com/conferences/), website of an organization devoted to the promotion and development of thought in the tradition of Lacanian psychoanalytic theory and German Idealism.
+* [London Society of the New Lacanian School](http://www.londonsociety-nls.org.uk/).
+* [Philadelphia Lacan Study Group](http://lacangroup.org/).
+* [San Francisco Society for Lacanian Studies](http://lacan.org/).
+* [World Association of Psychoanalysis](http://www.wapol.org/).
 
 ## Related Entries
 
-Althusser, Louis | desire | feminist philosophy, approaches: continental philosophy | feminist philosophy, approaches: psychoanalytic philosophy | Freud, Sigmund | Hegel, Georg Wilhelm Friedrich | Kant, Immanuel: critique of metaphysics | love | postmodernism
+[Althusser, Louis](../a/althusser.md) | [desire](../d/desire.md) | [feminist philosophy, approaches: continental philosophy](../f/femapproach-continental.md) | [feminist philosophy, approaches: psychoanalytic philosophy](../f/feminism-psychoanalysis.md) | Freud, Sigmund | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Kant, Immanuel: critique of metaphysics](../k/kant-metaphysics.md) | [love](../l/love.md) | [postmodernism](../p/postmodernism.md)
 
 [^several-2025]: Several remarks are warranted about the bibliographies of primary and secondary Lacanian literature below. As regards primary sources, nineteen of Lacan’s twenty-five annual seminars have been published by Jacques-Alain Miller through the Champ freudien series. As of 2025, the following seminars are available in official French editions: I, II, III, IV, V, VI, VII, VIII, X, XI, XII, XIV, XV, XVI, XVII, XVIII, XIX, XX, and XXIII (with XIII scheduled for release in early 2026 by Seuil). Of these, sixteen have been published as authorized English translations: I, II, III, IV, V, VI, VII, VIII, X, XI, XVI, XVII, XVIII, XIX, XX, and XXIII (with an English translation of XIV scheduled for publication in mid-2026). The primary sources listed below are the available book-length texts by Lacan. These lists do not include various separate essay-length pieces scattered across numerous places.
 

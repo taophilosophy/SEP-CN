@@ -1,11 +1,12 @@
 # Logics for Analyzing Games
+
 **First published Mon Mar 4, 2019; substantive revision Mon Dec 19, 2022**
 
 *van Benthem, Johan, Klein, Dominik*
 
 In light of logic’s historical roots in dialogue and argumentation, games and logic are a natural fit. Argumentation is a game-like activity that involves taking turns, saying the right things at the right time, and, in competitive settings, has clear pay-offs in terms of winning and losing. Pursuing this connection, specialized logic games have already been used in the middle ages as a tool for logic training (Hamblin 1970)[^hamblin-1970]. The modern area augmented this picture with formal dialogue games as foundation for logic, relating winning strategies in argumentation to cogent proofs (Kamlah 1973 [1984])[^kamlah-1973]. Today, connections between logic and game theory span across a great number of different strands, involving the interface with game theory, but also linguistics, computer science, and further fields.
 
-Themes from the extensive and growing area surrounding logic and games occur in various entries of this Encyclopedia, in particular on uses of games in logic, epistemic foundations of game theory, formal approaches to social procedures, logics for analyzing powers of agents, and game semantics for programming and process languages. These entries differ in their emphasis, which may be on logic, game theory, or foundations of computer science. The present entry is concerned with logics for analyzing games, broadly speaking. It makes reference to other perspectives in this Encyclopedia where relevant.
+Themes from the extensive and growing area surrounding logic and games occur in various entries of this Encyclopedia, in particular on [uses of games in logic](../l/logic-games.md), [epistemic foundations of game theory](../e/epistemic-game.md), [formal approaches to social procedures](../s/social-procedures.md), [logics for analyzing powers of agents](../l/logic-power-games.md), and [game semantics for programming and process languages](../g/games-abstraction.md). These entries differ in their emphasis, which may be on logic, game theory, or foundations of computer science. The present entry is concerned with logics for analyzing games, broadly speaking. It makes reference to other perspectives in this Encyclopedia where relevant.
 
 ## 1. Overview
 
@@ -33,7 +34,7 @@ The analysis is structured by a few broad distinctions. Intuitively, games invol
 
 ### 1.2 Logic and Game Theory
 
-In many of the above topics, logics meets game theory. One such interface area is epistemic game theory where game play and solution concepts are analyzed and justified in light of various assumptions about players and their epistemic states, such as common knowledge or common belief in rationality. Epistemic game theory may be viewed as a joint offspring of logic and game theory, a form of progeny which constitutes a reliable sign of success of an interdisciplinary contact.
+In many of the above topics, logics meets game theory. One such interface area is [epistemic game theory](../e/epistemic-game.md) where game play and solution concepts are analyzed and justified in light of various assumptions about players and their epistemic states, such as common knowledge or common belief in rationality. Epistemic game theory may be viewed as a joint offspring of logic and game theory, a form of progeny which constitutes a reliable sign of success of an interdisciplinary contact.
 
 There are also other viable logical perspectives. In particular, one can look at game theory the way mathematical logicians look at any branch of mathematics. Following the style of the famous Erlangen Program, one can discuss the structures studied in that field and look for structural invariance relations and matching logical languages. Game theory is rich in structure, as it has several different natural notions of invariance. The tree format of extensive games offers a detailed view of what happens step by step as players make their moves, whereas the matrix format of strategic form games offers a high-level view that centers on outcomes. Yet other formats, to be discussed below, focus on players’ control over the various outcomes. All these different levels of game structure come with their own logical systems, as will be detailed in Section 2. Moreover, these different logics do not just provide isolated snapshots: they can be related in a systematic manner.
 
@@ -69,11 +70,7 @@ Strategic form games, too, can model significant social scenarios. Here is an il
 
 **Example** The following game in matrix form is the *Stag Hunt* of Skyrms (2003)[^skyrms-2003], going back to ideas of David Hume. It serves as a metaphor for the social contract.
 
-|   |   | *E* |   |
-| --- | --- | --- | --- |
-|   |   | H | S |
-| *A* | H | 1,1 | 1,0 |
-| S | 0,1 | 2,2 |   |
+<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black"><i>E</i></th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none">H</td> <td style="border: 1px solid black">S</td></tr> <tr> <th rowspan="2" style="border-top:none;border-right:1px solid black"><i>A</i></th> <td style="border: 1px solid black">H</td> <td>1,1 </td> <td style="border: 1px solid black">1,0</td></tr> <tr> <td style="border: 1px solid black">S</td> <td style="border: 1px solid black">0,1 </td> <td style="border: 1px solid black">2,2</td></tr> </table>
 
 Each agent must decide between pursuing their own little project, hunting a hare, or joining in a larger collective endeavor, hunting stag. The former gives a moderate but guaranteed income, no matter what others do. The collective endeavor, on the other hand, can only succeed if all contribute, in which case everybody receives a high profit. If, however, some do not join, all contributions are lost and no contributor receives anything. In the corresponding strategic form game, all players have to decide on what to do in parallel, without knowing the actions of others.
 
@@ -97,9 +94,9 @@ Philosophical logic and mathematical logic are not the only illuminating perspec
 
 ### 1.4 Games in Logic
 
-Finally, recall the start of this section, but with reverse perspective: instead of asking what logic can do for games, ask what games can do for logic. Argumentation and dialogue are basic notions for logic. Both can be studied using techniques and results from game theory (Lorenzen & Lorenz 1978; Hamblin 1970)[^hamblin-1970][^lorenzen-1978]. In this perspective, logical validity of consequence rests on there being a winning strategy for a Proponent claiming the conclusion against an Opponent granting the premises in a game where moves are regulated by the logical constants. Many games have found uses in modern logic since the 1950s, with Ehrenfeucht-Fraïssé games for model comparison being a paradigmatic example. Besides these, also semantic verification or model construction can be cast as natural logic games.
+Finally, recall the start of this section, but with reverse perspective: instead of asking what logic can do for games, ask what games can do for logic. Argumentation and dialogue are basic notions for logic. Both can be studied using techniques and results from game theory (Lorenzen & Lorenz 1978; Hamblin 1970)[^hamblin-1970][^lorenzen-1978]. In this perspective, logical validity of consequence rests on there being a winning strategy for a Proponent claiming the conclusion against an Opponent granting the premises in a game where moves are regulated by the logical constants. Many games have found uses in modern logic since the 1950s, with Ehrenfeucht-Fraïssé games for model comparison being a paradigmatic example. Besides these, also semantic verification or model construction can be cast as [natural logic games](../l/logic-games.md).
 
-This raises an intricate issue within in the philosophy of logic, concerning the nature of logic and in particular that of logical constants. A ‘weak thesis’ would hold that games constitute a natural technique for analyzing logical notions, as well as a didactic tool for teaching logic that appeals directly to vivid intuitions. Parts of the literature, however, also defend a ‘strong thesis’, suggesting that the primary semantics of certain logical systems may be procedural and game-theoretic, rather than denotational in a standard sense. This perspective, sometimes called ‘logic as games’, occurs in some attractive semantics for first-order languages (Hintikka & Sandu 1997)[^hintikka-1997], as well as in game semantics for programming languages.
+This raises an intricate issue within in the philosophy of logic, concerning the nature of logic and in particular that of logical constants. A ‘weak thesis’ would hold that games constitute a natural technique for analyzing logical notions, as well as a didactic tool for teaching logic that appeals directly to vivid intuitions. Parts of the literature, however, also defend a ‘strong thesis’, suggesting that the primary semantics of certain logical systems may be procedural and game-theoretic, rather than denotational in a standard sense. This perspective, sometimes called ‘logic as games’, occurs in some attractive semantics for first-order languages (Hintikka & Sandu 1997)[^hintikka-1997], as well as in [game semantics for programming languages](../g/games-abstraction.md).
 
 The theme of logic as games will appear only briefly in the present entry, which is mainly directed toward logics of games. Section 6 will discuss which questions arise from joining both perspectives on the interface of logic and games.
 
@@ -111,7 +108,7 @@ Game theory may be understood as generalized interactive decision theory. A majo
 
 ### 1.6 Zooming In
 
-Games have a natural interface with logic in all its varieties, including mathematical, philosophical, and computational logic. In one direction of contact, logic can provide new abstract notions underneath game theory. Conversely, game-theoretic notions can also serve to enrich logical analysis. The present entry mainly concentrates on the first of these directions, the use of logic for analyzing games. It does so mostly from a semantic perspective, the dominant paradigm so far in the area. Though proof-theoretic approaches will be mentioned occasionally. The sections to follow elaborate on this theme along several dimensions. Specific perspectives include logics for game structures (Section 2), logical analysis of the nature of players (Section 3) and of the process of game play (Section 4). Additional spotlights are put on the relationship between logic and probability in the context of games (Section 5) and the endeavor of Gamification (Section 6). Each section forms a free-standing exposition, which results in some unavoidable, and perhaps useful, overlap. Throughout the exposition, some familiarity is assumed with the basic concepts of logic and game theory. In particular, notions of game theory left unexplained here can be found in the corresponding entry and in Leyton-Brown and Shoham (2008)[^shoham-2008].
+Games have a natural interface with logic in all its varieties, including mathematical, philosophical, and computational logic. In one direction of contact, logic can provide new abstract notions underneath game theory. Conversely, game-theoretic notions can also serve to enrich logical analysis. The present entry mainly concentrates on the first of these directions, the use of logic for analyzing games. It does so mostly from a semantic perspective, the dominant paradigm so far in the area. Though proof-theoretic approaches will be mentioned occasionally. The sections to follow elaborate on this theme along several dimensions. Specific perspectives include logics for game structures (Section 2), logical analysis of the nature of players (Section 3) and of the process of game play (Section 4). Additional spotlights are put on the relationship between logic and probability in the context of games (Section 5) and the endeavor of Gamification (Section 6). Each section forms a free-standing exposition, which results in some unavoidable, and perhaps useful, overlap. Throughout the exposition, some familiarity is assumed with the basic concepts of logic and game theory. In particular, notions of game theory left unexplained here can be found in the corresponding [entry](../g/game-theory.md) and in Leyton-Brown and Shoham (2008)[^shoham-2008].
 
 ## 2. Game Structure and Game Logics
 
@@ -133,11 +130,7 @@ The second major perspective on games emphasizes the players’ available strate
 
 **Example** A two-player strategic form game.
 
-|   |   | *E* |   |
-| --- | --- | --- | --- |
-|   |   | *a* | *b* |
-| *A* | *c* | $O_1$ | $O_2$ |
-| *d* | $O_3$ | $O_4$ |   |
+<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black"><i>E</i></th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>a</i></td> <td style="border: 1px solid black"><i>b</i></td></tr> <tr> <th rowspan="2" style="border-top:none;border-right:1px solid black"><i>A</i></th> <td style="border-left:none"><i>c</i></td> <td>$O_1$ </td> <td style="border: 1px solid black">$O_2$</td></tr> <tr> <td style="border: 1px solid black"><i>d</i></td> <td style="border: 1px solid black">$O_3$</td> <td style="border: 1px solid black">$O_4$</td></tr> </table>
 
 Extensive and strategic forms differ in their focus. The former emphasize the sequential temporal structure of a game, while the latter highlights strategy choice prior to play. One can freely switch between both when appropriate to the purpose at hand. Besides these two, there are other natural dimensions, highlighting players’ powers for influencing outcomes (cf. Section 2.5) or players’ information about the game (cf. Section 3.6).
 
@@ -219,7 +212,7 @@ Finally, modal logic has many complete proof systems for capturing the valid con
 
 ### 2.5 Modal Neighborhood Logic for Powers
 
-Besides extensive form games, standard modal logic is also suitable for the power perspective on game structure. Sometimes, one ignores the internal mechanisms of a game altogether, merely viewing it as a black box social mechanisms where players control outcomes to a certain extent. In this perspective, a player can *force* the outcome of the game to be in some set *X* if she commands a strategy that ensures the game to end up in an outcome of *X*, no matter what the other players do (van der Hoek & Pauly 2007)[^hoek-2007]. Similarly, a player can force that some proposition *φ* holds if she has the power to enforce that the game ends in a *φ* state. The collection of all sets of outcomes an agent can force are often called her *forcing powers*. In classical game theory, these forcing powers sometimes go by the name of *effectivity functions* (Peleg 1997)[^peleg-1997], which are often also studied for coalitions of players (see Pauly 2001; Goranko, Jamroga, & Turrini 2013; and the entry on logics for analyzing power in normal form games)[^goranko-2013][^pauly-2001].
+Besides extensive form games, standard modal logic is also suitable for the power perspective on game structure. Sometimes, one ignores the internal mechanisms of a game altogether, merely viewing it as a black box social mechanisms where players control outcomes to a certain extent. In this perspective, a player can *force* the outcome of the game to be in some set *X* if she commands a strategy that ensures the game to end up in an outcome of *X*, no matter what the other players do (van der Hoek & Pauly 2007)[^hoek-2007]. Similarly, a player can force that some proposition *φ* holds if she has the power to enforce that the game ends in a *φ* state. The collection of all sets of outcomes an agent can force are often called her *forcing powers*. In classical game theory, these forcing powers sometimes go by the name of *effectivity functions* (Peleg 1997)[^peleg-1997], which are often also studied for coalitions of players (see Pauly 2001; Goranko, Jamroga, & Turrini 2013; and the entry on [logics for analyzing power in normal form games](../l/logic-power-games.md)).
 
 **Example** Powers in extensive games.
 
@@ -268,14 +261,14 @@ In terms of matching logical languages, this suggest a *multi-modal* approach, w
 Games in strategic form can be viewed naturally as models for a modal language of choice and uncertainty, where each *state* *m* consists of a strategy profiles, i.e., a sequence $(m_1,m_2\ldots)$ listing each player’s choice of action. For convenience, the preference modality has been included:
 
 | $\G,m\vDash[\approx_i]\varphi$ | Given the opponents’ actions, *φ* holds whatever *i* does. |
-| --- | --- |
+| ------------------------------ | ---------------------------------------------------------- |
 | $\G,m\vDash[\equiv_i]\varphi$ | Given *i*’s choice, *φ* holds whatever the opponents do. |
 | $\G,m\vDash[\preceq_i]\varphi$ | *φ* holds in all states at least as good as the current one. |
 
 This multi-modal language can express a variety of statements about strategic form games, such as:
 
 | ${\langle\approx_i\rangle\langle\equiv_i\rangle} \varphi$ | *φ* is a possible outcome of the game |
-| --- | --- |
+| --------------------------------------------------------- | ------------------------------------- |
 | ${[\approx_i][\equiv_i]}\varphi$ | all outcomes of the game satisfy *φ* |
 | $[\preceq_i]\langle\preceq_i\rangle\varphi$ | some optimal states for player *i* satisfy *φ* |
 
@@ -295,7 +288,7 @@ The step from two to more players, often routine in epistemic logics, can be del
 
 There is further structure in extensive games than just single moves. In game trees, a player’s *strategy* specifies what to do at each turn, whether this turn will ever be reached or not. An increasing body of work examines such strategies and their underlying formats, see van Benthem, Ghosh, and Verbrugge (2015) for an overview of various logical frameworks for reasoning about strategies.
 
-In one concrete perspective, a strategy is akin to a program that instructs the agent on how to navigate a game tree. Hence, a natural logic of strategies uses the language of propositional dynamic logic of programs PDL, an approach that will return later. As programs are in general non-deterministic, such logics let a strategy recommend one or more actions the agent should take at each turn. In this perspective, strategies resemble plans that might remain partial.
+In one concrete perspective, a strategy is akin to a program that instructs the agent on how to navigate a game tree. Hence, a natural logic of strategies uses the language of [propositional dynamic logic of programs](../l/logic-dynamic.md) PDL, an approach that will return later. As programs are in general non-deterministic, such logics let a strategy recommend one or more actions the agent should take at each turn. In this perspective, strategies resemble plans that might remain partial.
 
 In a program format, strategies start with basic actions, representing individual moves in a game tree. From there, complex programs *π* can be created using operations including sequential compositions $\pi_{1} \,;\pi_{2}$ ($\pi_{1}$ is to be performed followed by $\pi_{2}$), or choice $\pi_{1}\, \cup_{i} \pi_{2}$ (agent *i* is to pick between actions $\pi_{1}$ and $\pi_{2}$ ). Moreover, a test operation $?\varphi$ for checking whether *φ* holds, enables strategies to react to properties of states or opponents’ past actions. Finally, to describe continuous execution of a strategy along a game tree, it makes sense to have an operation $\pi^{*}$ of program iteration, stating that *π* be executed arbitrarily often.
 
@@ -318,7 +311,7 @@ So far, games were treated as monolithic entities that agents reason about in th
 Here is an illustration of this approach. For simplicity, consider only two players, *A* and *E*, the latter of which starts the game. One influential game algebra has the following operations, cf. Parikh (1985)[^parikh-1985].
 
 | $G\,\cup G'$ | Agent *E* has the choice between playing *G* and $G'$, i.e., represented by a choice node with two outcomes *G* and $G'$ |
-| --- | --- |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------ |
 | $G\,;G'$ | *G* is played first, followed by $G'$ |
 | $(\cdot)^d$ | The roles of the players *A* and *E* are interchanged |
 | $?\varphi$ | Test game whether some property *φ* holds. |
@@ -337,7 +330,7 @@ It should be said that imperfect information challenges this approach to game al
 
 ### 2.10 Special Topics
 
-**Coalitions and Networks** Nothing has been said so far about social or structural relations between players: they move individually and in interaction with all other players. However, in many games, groups of players can team up to jointly pursue goals, possibly in competition with other groups. Coalitions are a natural, but non-trivial extension of the logical frameworks introduced here, as strategic abilities of groups may exceed those of all members combined, see Peleg (1997)[^peleg-1997], Van de Putte & Klein (2021, 2022), and the entry on coalition powers in games. In other studies of social phenomena, the set of players is equipped with an additional network structure. An agents’ outcome or behavior will then depend upon what network neighbors do (Baltag et al. 2019; Christoff 2016)[^baltag-2019][^christoff-2016]. Lastly, games on networks are closely related to information flows in social networks, as studied in depth by Liu, Seligman, and Girard (2014) and Seligman and Thompson (2015) from a logical perspective.
+**Coalitions and Networks** Nothing has been said so far about social or structural relations between players: they move individually and in interaction with all other players. However, in many games, groups of players can team up to jointly pursue goals, possibly in competition with other groups. Coalitions are a natural, but non-trivial extension of the logical frameworks introduced here, as strategic abilities of groups may exceed those of all members combined, see Peleg (1997)[^peleg-1997], Van de Putte & Klein (2021, 2022), and the entry on [coalition powers in games](../l/logic-power-games.md). In other studies of social phenomena, the set of players is equipped with an additional network structure. An agents’ outcome or behavior will then depend upon what network neighbors do (Baltag et al. 2019; Christoff 2016)[^baltag-2019][^christoff-2016]. Lastly, games on networks are closely related to information flows in social networks, as studied in depth by Liu, Seligman, and Girard (2014) and Seligman and Thompson (2015) from a logical perspective.
 
 **Tracking** This section contains a wide variety of perspectives on games. These differ in their invariance relations and their matching languages, offering different foci such as outcomes, powers, or the detailed temporal evolution of games. Even further perspectives will no doubt keep emerging. This diversity may seem overwhelming, making the field rather scattered. But here, another role of logic shows, by not just proliferating systems, but also as connecting them. Various logical translations exist between the languages and levels involved. Often, reasoning about games in a logic for some level can be mirrored precisely under translation into the logic of another level. Moreover, these translations can often keep track of changes in games under actions of information updates, a topic to be taken up in Section 3. Tracking of this kind is defined and studied in general logical terms in van Benthem (2016)[^benthem-2016] and Cinà (2017)[^cinà-2017], and in category-theoretic terms in Ye (2022).
 
@@ -423,20 +416,11 @@ Iterative reasoning strategies akin to Backward Induction also exist for games i
 
 Just as Backward Induction, dominance reasoning has an iterative flavor. Assuming common belief of rationality, players can expect their opponents to also drop dominated actions from consideration. Doing so reduces the game and might render further moves dominated, as is illustrated in the following example. Within the left-to-right temporal progression, moves are greyed out as they get discarded. Players’ preferences are represented with numerical values with 1 the best and 4 the worst.
 
-|   | *c* | *d* |
-| --- | --- | --- |
-| *a* | 1,1 | 4,3 |
-| *b* | 2,2 | 3,4 |
+<table> <tbody> <tr class="header"> <td></td> <td><i>c</i></td> <td><i>d</i></td> </tr> <tr> <td><i>a</i></td> <td>1,1</td> <td>4,3</td> </tr> <tr> <td><i>b</i></td> <td>2,2</td> <td>3,4</td> </tr> </tbody> </table>
 
-|   | *c* | *d* |
-| --- | --- | --- |
-| *a* | 1,1 | 4,3 |
-| *b* | 2,2 | 3,4 |
+<table> <tbody> <tr class="header"> <td></td> <td><i>c</i></td> <td><i>d</i></td> </tr> <tr> <td><i>a</i></td> <td>1,1</td> <td>4,3</td> </tr> <tr> <td><i>b</i></td> <td>2,2</td> <td>3,4</td> </tr> </tbody> </table>
 
-|   | *c* | *d* |
-| --- | --- | --- |
-| *a* | 1,1 | 4,3 |
-| *b* | 2,2 | 3,4 |
+<table> <tbody> <tr class="header"> <td></td> <td><i>c</i></td> <td><i>d</i></td> </tr> <tr> <td><i>a</i></td> <td>1,1</td> <td>4,3</td> </tr> <tr> <td><i>b</i></td> <td>2,2</td> <td>3,4</td> </tr> </tbody> </table>
 
 The fact that further strategies may become dominated suggests to repeat the procedure, turning removal of dominated strategies into an iterated process. When games are finite, this process is guaranteed to converge in finite time. Iterated removal of dominated strategies on binary preference relations is a qualitative variant of the version employed in classical game theory, where cardinal utility values are assumed (Leyton-Brown & Shoham 2008)[^leyton-brown-2008][^shoham-2008].
 
@@ -446,7 +430,7 @@ A closely related process is iterated removal of *weakly dominated* strategies, 
 
 Generalizing the concept of winning or losing, agents can be assigned goals they pursue in a game. Restricting to a single goal per agent retains a binary perspective: A goal is reached or not. Goals, however, allow for additional flexibility. Besides pure competition as in win-lose games, these can also express pure coordination games, with everybody pursuing the same goal, or mixed motive games with partial overlap between different players’ goals.
 
-The concept of goal functions is particularly prominent in the logical framework of Boolean games (Harrenstein 2004)[^harrenstein-2004]. There, each agent is given control over some atomic propositions, permitting her to freely decide on their truth value. Goals are then formulated as propositional formulas over the set of all players’ atoms. Crucially, a player’s goal formula might hence involve atoms that are not under her control. In iterated extensive Boolean games, goal formulas might also refer to properties of histories of play defined in temporal logics (Gutierrez, Harrenstein, & Wooldridge 2015)[^gutierrez-2015]
+The concept of goal functions is particularly prominent in the logical framework of [Boolean games](../l/logic-power-games.md) (Harrenstein 2004)[^harrenstein-2004]. There, each agent is given control over some atomic propositions, permitting her to freely decide on their truth value. Goals are then formulated as propositional formulas over the set of all players’ atoms. Crucially, a player’s goal formula might hence involve atoms that are not under her control. In iterated extensive Boolean games, goal formulas might also refer to properties of histories of play defined in temporal logics (Gutierrez, Harrenstein, & Wooldridge 2015)[^gutierrez-2015]
 
 ### 3.6 Knowledge, Belief, and Limits of Information
 
@@ -542,13 +526,13 @@ Conditional belief, important to players’ planning within a game, can be inter
 
 $\mathcal{M},w\vDash B_i^\psi\varphi\quad$ *φ* holds in all $\geq_i$-maximal *ψ*-states in *i*’s epistemic range.
 
-These clauses are intended to work in finite as well as in infinite settings. However, in the latter case minor modifications might be needed akin to those in conditional logic. These have been proposed in various alternatives. Notably, this enriched epistemic-doxastic logic allows for further, less standard interpretations beyond those illustrated so far. Examples are ‘strong belief’, expressing that all relevant *φ*-states are more plausible than all relevant $\neg\varphi$ states, or ‘safe belief’ saying that *φ* holds at all states that are at least as plausible as the current one. See van Benthem and Smets (2015) for an overview of plausibility semantics and its connections to conditional logic, belief revision theory, dynamic-epistemic logic, and a wide range of philosophical and technical issues.
+These clauses are intended to work in finite as well as in infinite settings. However, in the latter case minor modifications might be needed akin to those in [conditional logic](../l/logic-conditionals.md). These have been proposed in various alternatives. Notably, this enriched epistemic-doxastic logic allows for further, less standard interpretations beyond those illustrated so far. Examples are ‘strong belief’, expressing that all relevant *φ*-states are more plausible than all relevant $\neg\varphi$ states, or ‘safe belief’ saying that *φ* holds at all states that are at least as plausible as the current one. See van Benthem and Smets (2015) for an overview of plausibility semantics and its connections to conditional logic, belief revision theory, dynamic-epistemic logic, and a wide range of philosophical and technical issues.
 
 ### 3.7 Higher Order Uncertainty and Type Spaces
 
-In various scenarios, agents reason not only about the opponents’ preferences or admissible moves, but also about their beliefs about the game and others’ behavior therein. In fact, such higher-order reasoning can have a major impact on game play. A prime example is the Backward Induction procedure of Section 3.3, where the construction of a best move relation crucially relied on common knowledge of rationality. More generally, agent’s best moves frequently depend upon what they expect others to do. This phenomenon is especially prominent for simultaneous move games, where it occurs in both coordinative scenarios (Skyrms 2003; Lewis 2002)[^lewis-2002][^skyrms-2003] as well as competitive ones (Hotelling 1929)[^hotelling-1929]. More details can be found in the entry on epistemic game theory.
+In various scenarios, agents reason not only about the opponents’ preferences or admissible moves, but also about their beliefs about the game and others’ behavior therein. In fact, such higher-order reasoning can have a major impact on game play. A prime example is the Backward Induction procedure of Section 3.3, where the construction of a best move relation crucially relied on common knowledge of rationality. More generally, agent’s best moves frequently depend upon what they expect others to do. This phenomenon is especially prominent for simultaneous move games, where it occurs in both coordinative scenarios (Skyrms 2003; Lewis 2002)[^lewis-2002][^skyrms-2003] as well as competitive ones (Hotelling 1929)[^hotelling-1929]. More details can be found in the entry on [epistemic game theory](../e/epistemic-game.md).
 
-Arbitrary first and higher order levels of knowledge and belief can be represented with the above relational models, the standard tool in epistemic and doxastic logic. For information in extensive form games, the epistemic-doxastic perspective on states can be combined with $\move$-relations in exactly the way described before. The result are *epistemic-doxastic trees* or *forests* that can represent most types of knowledge or belief players might have about the game, including its exact shape, previous moves, opponents’ preferences or opponents’ first- and higher-order beliefs on any of these matters.
+Arbitrary first and higher order levels of knowledge and belief can be represented with the above relational models, the standard tool in [epistemic](../l/logic-epistemic.md) and doxastic logic. For information in extensive form games, the epistemic-doxastic perspective on states can be combined with $\move$-relations in exactly the way described before. The result are *epistemic-doxastic trees* or *forests* that can represent most types of knowledge or belief players might have about the game, including its exact shape, previous moves, opponents’ preferences or opponents’ first- and higher-order beliefs on any of these matters.
 
 Outside of logic, higher-order information has also been modeled in classical game theory. Quantitative frameworks represent information as probability distributions over a given event space. In this setting, higher-order information corresponds to probability distributions over probability distributions of the right kind. More specifically, $n^{\textrm{th}}$ order information corresponds to a probability distribution over the space of $(n-1)^{\textrm{th}}$ order beliefs. As shown by Harsanyi (1967–1968), the limit of specifying higher and higher levels of information can be represented as a type space, where each agents’ type is a probability distribution over states of nature and the other players’ types. In an abstract sense to be discussed below, these types correspond to states in standard models of modal logic.
 
@@ -572,7 +556,7 @@ Finally, it should be noted that type spaces assume a static perspective on game
 
 Besides variations in preferences and beliefs, a third crucial aspect of players is their styles of information processing, decision making, and reasoning. Real cognitive agents are bounded in their information processing, as both their memory and reasoning capacities are limited. In particular, players may not be able to represent the entire game they are in, nor reason until the end of the game. This phenomenon of *short sight* has been studied in Grossi and Turrini (2012) and Turrini (2016)[^turrini-2016]. Moreover, in real-life iterated social interaction, payoffs are generated along the game, and may not be clear beforehand, (Axelrod & Hamilton 1981)[^axelrod-1981]. In such contexts, the best strategy in terms of short-term payoffs need not be optimal in the long run, but bounded agents may miss this longer horizon, (Klein, Marx, & Scheller 2021).
 
-Logical literature on bounded agency is too broad to be surveyed here. For a few research lines relevant to games, see Fagin and Halpern (1987) and Heifetz, Meier, and Schipper (2006) on epistemic logics with awareness, Artemov (2008)[^artemov-2008] on justification logics, van Benthem and Pacuit (2011)[^pacuit-2011] on evidence logics, and Hansson (1998)[^hansson-1998] and Lorini (2018)[^lorini-2018] on doxastic logics with computationally tractable belief bases.
+Logical literature on bounded agency is too broad to be surveyed here. For a few research lines relevant to games, see Fagin and Halpern (1987) and Heifetz, Meier, and Schipper (2006) on epistemic logics with awareness, Artemov (2008)[^artemov-2008] on [justification logics](../l/logic-justification.md), van Benthem and Pacuit (2011)[^pacuit-2011] on evidence logics, and Hansson (1998)[^hansson-1998] and Lorini (2018)[^lorini-2018] on doxastic logics with computationally tractable belief bases.
 
 In the game theoretic literature, bounded agents have often been represented as finite state machines (Gutierrez, Harrenstein, & Wooldridge 2015; Binmore & Samuelson 1992)[^binmore-1992][^gutierrez-2015][^samuelson-1992]. Limitations on reasoning capacities or memory size then translate into bounds on the machine size. The resulting hierarchy allows for a fine grained analysis of information processing, reasoning, and thus bounded players of different types. This perspective fits well with the logical study of agency in computer science, (Grädel, Thomas, & Wilke 2002; Wooldridge 2009)[^grädel-2002][^wooldridge-2009].
 
@@ -590,7 +574,7 @@ The distinction between thick and thin logical models seems folklore in applied 
 
 ### 3.10 Special Topics
 
-**Deontic reasoning** Preference is closely related to obligation and permission. This shows in particular on the formal side, where preference logic in both static and dynamic variants (Hansson 1990; van Benthem, Grossi, & Liu 2014)[^benthem-2014][^benthem-2014-2][^benthem-2014-3][^hansson-1990][^liu-2014] has clear analogies with deontic logic. Moreover, deontic and game-theoretic perspectives have given rise to many fruitful connections. In one direction, deontic notions may be seen as high-level descriptions of optimal actions given the information and obligations of agents (Kooi & Tamminga 2008; Anglberger, Gratzl, & Roy 2015)[^anglberger-2015][^kooi-2008]. Conversely, an agent’s goals and intentions may be derived from their obligations (Klein & Marra 2020)[^klein-2020][^klein-2020-2][^klein-2020-3]. More generally, game solution procedures can enrich accounts of deontic notions (Başkent, Loohuis and Parikh 2012; Horty 2018)[^başkent-2012][^horty-2018]. The connection between games and deontic reasoning may also highlight new topics, for instance on the relation between individual and collective preferences (Duijf, Tamminga & Van De Putte 2021)[^duijf-2021][^putte-2021]. Lastly, in artificial intelligence, deontic perspectives arise in tracking the behavior of a distributed system in relation to its goals, (Ågotnes & Wooldridge 2010)[^ågotnes-2010].
+**Deontic reasoning** Preference is closely related to obligation and permission. This shows in particular on the formal side, where preference logic in both static and dynamic variants (Hansson 1990; van Benthem, Grossi, & Liu 2014)[^benthem-2014][^benthem-2014-2][^benthem-2014-3][^hansson-1990][^liu-2014] has clear analogies with [deontic logic](../l/logic-deontic.md). Moreover, deontic and game-theoretic perspectives have given rise to many fruitful connections. In one direction, deontic notions may be seen as high-level descriptions of optimal actions given the information and obligations of agents (Kooi & Tamminga 2008; Anglberger, Gratzl, & Roy 2015)[^anglberger-2015][^kooi-2008]. Conversely, an agent’s goals and intentions may be derived from their obligations (Klein & Marra 2020)[^klein-2020][^klein-2020-2][^klein-2020-3]. More generally, game solution procedures can enrich accounts of deontic notions (Başkent, Loohuis and Parikh 2012; Horty 2018)[^başkent-2012][^horty-2018]. The connection between games and deontic reasoning may also highlight new topics, for instance on the relation between individual and collective preferences (Duijf, Tamminga & Van De Putte 2021)[^duijf-2021][^putte-2021]. Lastly, in artificial intelligence, deontic perspectives arise in tracking the behavior of a distributed system in relation to its goals, (Ågotnes & Wooldridge 2010)[^ågotnes-2010].
 
 **Mathematical foundations** Incorporating players raises new questions about game equivalence. When agency matters, adequate notions of equivalence cannot stop at preserving properties of the underlying game form. Rather, *player-dependent equivalences* will also require preservation of players’ beliefs, preferences or reasoning types. Incorporating such additional parameters makes it harder for two games to be equivalent, as new space for variation comes into play. On the other hand, agent limitations might also create new simpler game equivalences that can be studied by the tools of this entry.
 
@@ -602,7 +586,7 @@ Many themes in the literature on logic and games fall into three phases connecte
 
 ### 4.1 Game Solution and Pregame Deliberation
 
-When viewing games as static structures, rationality can be defined in terms of coherence between players’ beliefs, preferences and choices or intentions (Elster 1988)[^elster-1988]. However, rationality also describes a quality of behavior, related to how players act or what they take advantage of when deliberating about a game. The relation between both perspectives can be made concrete when interpreting game solution procedures as styles of pregame deliberation. To follow is a dynamic analysis of Backward Induction (cf. Section 3.3) that differs conceptually from characterization theorems in terms of static properties such as common knowledge or common belief. In the dynamic analysis, these group properties are not assumed as preconditions. Rather, they are produced through the logic of deliberation.
+When viewing games as static structures, rationality can be defined in terms of coherence between players’ [beliefs, preferences and choices or intentions](../d/decision-theory.md) (Elster 1988)[^elster-1988]. However, rationality also describes a quality of behavior, related to how players act or what they take advantage of when deliberating about a game. The relation between both perspectives can be made concrete when interpreting game solution procedures as styles of pregame deliberation. To follow is a dynamic analysis of Backward Induction (cf. Section 3.3) that differs conceptually from [characterization theorems](../e/epistemic-game.md) in terms of static properties such as common knowledge or common belief. In the dynamic analysis, these group properties are not assumed as preconditions. Rather, they are produced through the logic of deliberation.
 
 #### 4.1.1 Backward Induction via public announcement
 
@@ -620,7 +604,7 @@ no player arrived at the current node via a strictly dominated move
 
 Dominance here is a relation between the outcomes available after a certain move has been made. In one interpretation, some move *a* dominates another move *b* if every outcome that remains obtainable after *a* is preferred to any outcome reachable after a *b* move. However, there is a dynamic twist: crucially, the game tree considered, and hence the outcomes available, changes during the deliberation procedure.
 
-The semantics of announcement updates works by trimming models. $!\varphi$ transforms a model *M* into a sub-model $M_{|\varphi}$ consisting of all those points in *M* that satisfy *φ*, while deleting all $\neg\varphi$ nodes. Relations on $M_{|\varphi}$ are those inherited from *M*. Crucially, deletion may change the truth value of formulas: after announcing $!\varphi$, some nodes in $M_{|\varphi}$ may satisfy $\neg\varphi$. In particular, with *M* the set of points in a game tree, the set of available histories may keep shrinking as successive announcements are made. Hence, repeated announcements of $!\rat $ make sense. In finite games, this process always reaches a limit, a smallest subgame where no move is dominated by another.
+The semantics of [announcement updates](../d/dynamic-epistemic.md) works by trimming models. $!\varphi$ transforms a model *M* into a sub-model $M_{|\varphi}$ consisting of all those points in *M* that satisfy *φ*, while deleting all $\neg\varphi$ nodes. Relations on $M_{|\varphi}$ are those inherited from *M*. Crucially, deletion may change the truth value of formulas: after announcing $!\varphi$, some nodes in $M_{|\varphi}$ may satisfy $\neg\varphi$. In particular, with *M* the set of points in a game tree, the set of available histories may keep shrinking as successive announcements are made. Hence, repeated announcements of $!\rat $ make sense. In finite games, this process always reaches a limit, a smallest subgame where no move is dominated by another.
 
 **Example** Solving games through iterated assertions of rationality.
 
@@ -684,12 +668,7 @@ Further game solution concepts can be analyzed with logics of iterated update. I
 
 Consider the following matrix. As usual, pairs list *A*’s utility first, *E*’s second.
 
-|   |   | *E* |   |   |
-| --- | --- | --- | --- | --- |
-|   |   | *a* | *b* | *c* |
-| *A* | *d* | 2, 3 | 2, 2 | 1, 1 |
-| *e* | 0, 2 | 4, 1 | 1, 0 |   |
-| *f* | 0, 1 | 1, 4 | 2, 0 |   |
+<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="3" style="border-left:none;border-bottom: 1px solid black"><i>E</i></th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>a</i></td> <td style="border-top:none"><i>b</i></td> <td style="border: 1px solid black"><i>c</i></td></tr> <tr> <th rowspan="3" style="border-top: none; border-right: 1px solid black"><i>A</i></th> <td style="border-left:none"><i>d</i></td> <td>2, 3 </td> <td>2, 2</td> <td style="border: 1px solid black">1, 1</td></tr> <tr> <td><i>e</i></td> <td>0, 2 </td> <td>4, 1 </td> <td style="border: 1px solid black">1, 0</td></tr> <tr> <td style="border: 1px solid black"><i>f</i></td> <td style="border: 1px solid black">0, 1 </td> <td style="border: 1px solid black">1, 4</td> <td style="border: 1px solid black">2, 0</td></tr> </table>
 
 First remove the right-hand column, i.e., *E*’s action *c* which is dominated by either of *a* and *b*. With *c* being removed, *A*’s action *f* has become strictly dominated. After its removal, *E*’s action *b* becomes strictly dominated, and after that, *A*’s action *e*. At the end of the process, iterated removal leaves nothing but the state $(d,a)$, the game’s unique Nash equilibrium. In general, the resulting game matrix after all removals is guaranteed to contain all Nash equilibria of the original game, but it may also contain further strategy combinations.
 
@@ -712,25 +691,25 @@ Briefly, the formula expresses that both players have a reasonable hope of doing
 Consider a slight variation on the previous example. Below is the sequence of updates for iterated announcements of strong rationality $(\textit{SR}^\omega)$
 
 | 2, 3 | 2, 2 | 1, 1 |
-| --- | --- | --- |
+| ---- | ---- | ---- |
 | 0, 2 | 4, 1 | 1, 0 |
 | 1, 1 | 3, 4 | 2, 0 |
 
 | 2, 3 | 2, 2 |
-| --- | --- |
+| ---- | ---- |
 | 0, 2 | 4, 1 |
 | 1, 1 | 3, 4 |
 
 | 2, 3 | 2, 2 |
-| --- | --- |
+| ---- | ---- |
 | 0, 2 | 4, 1 |
 
 | 2, 3 |
-| --- |
+| ---- |
 | 0, 2 |
 
 | 2, 3 |
-| --- |
+| ---- |
 
 Each box may be viewed as an epistemic game model, as explained earlier. Again, every step of announcement increases players’ knowledge, until a fixed-point is reached, constituting an equilibrium where each player knows as much as they can.
 
@@ -766,7 +745,7 @@ Game play is a dynamic process, where players repeatedly obtain new information 
 
 #### 4.2.1 Epistemic update and imperfect information
 
-In one perspective, games annotated with imperfect information cells can be interpreted as recording a process of actual play. However, an imperfect information tree does not suffice to fully specify the trace of a real game. This raises the question on how to tease out what has really happened. One style of analysis involves techniques from dynamic-epistemic logic. In this approach, players are assumed to have perfect recall, they do not forget anything they once knew, while also satisfying No Miracles: observation of actual game play is their only source of information, (cf. Section 3.6).
+In one perspective, games annotated with imperfect information cells can be interpreted as recording a process of actual play. However, an imperfect information tree does not suffice to fully specify the trace of a real game. This raises the question on how to tease out what has really happened. One style of analysis involves techniques from [dynamic-epistemic logic](../d/dynamic-epistemic.md). In this approach, players are assumed to have perfect recall, they do not forget anything they once knew, while also satisfying No Miracles: observation of actual game play is their only source of information, (cf. Section 3.6).
 
 In a first approximation, every move triggers a public announcement, informing all players what just happened. Many games, however, include partially observable moves, where some players merely learn that an act has been performed, but not necessarily which. In this case, information processing requires *product updates* from dynamic-epistemic logic (cf. Baltag & Moss 2004)[^baltag-2004], allowing for an appropriate mixture of knowledge and uncertainty.
 
@@ -838,11 +817,11 @@ Preference change can also occur during a game. Players may receive new informat
 
 #### 4.2.4 Play in a long-term temporal perspective
 
-The main focus of this section is the local dynamics of what happens before, during and after a single game. There is also a broader perspective of time, in which all these activities are embedded in an extended temporal universe, large enough to include all possible trajectories of the game, finite or just as well infinite. In evolutionary game theory, in particular, infinite games typically arise from iterated play of finite games, with Lewis’ signaling games (2002) as prominent example in philosophy.
+The main focus of this section is the local dynamics of what happens before, during and after a single game. There is also a broader perspective of time, in which all these activities are embedded in an extended temporal universe, large enough to include all possible trajectories of the game, finite or just as well infinite. In [evolutionary game theory](../g/game-evolutionary.md), in particular, infinite games typically arise from iterated play of finite games, with Lewis’ signaling games (2002) as prominent example in philosophy.
 
 Assuming an extended infinite temporal perspective raises additional questions about players’ strategic foresight and adaptation (Christoff 2016)[^christoff-2016]. Various long-term perspectives differ drastically in this respect, ranging from the minimal rationality assumptions typical of evolutionary game theory to high reasoning complexities of agents anticipating the long term effects of their choices.
 
-**Temporal logics** While infinite game forms were briefly alluded to in Section 2.10, infinite play focuses on agency over time. A host of temporal logics for this end have been put forward, including interpreted systems (Fagin, Halpern et al. 1995)[^fagin-1995], epistemic-temporal logic (Parikh & Ramanujam 2003)[^parikh-2003], STIT (Belnap & Perloff 1988; Horty & Belnap 1995)[^belnap-1988][^horty-1995], ATL (Alur, Henzinger, & Kupferman 2002; van der Hoek & Wooldridge 2003)[^alur-2002][^hoek-2003], and others. Many of these systems combine multiple modalities. Consequentially, their complexity can be very high (undecidable, non-axiomatizable, or even non-arithmetical), as Halpern & Vardi (1986) show in a pioneering study for the case of combining time and knowledge. Surveying this area is beyond the scope of this entry, cf. the entry on temporal logics. A unifying view of connections between the various paradigms is presented in van Benthem and Pacuit (2006)[^pacuit-2006].
+**Temporal logics** While infinite game forms were briefly alluded to in Section 2.10, infinite play focuses on agency over time. A host of temporal logics for this end have been put forward, including interpreted systems (Fagin, Halpern et al. 1995)[^fagin-1995], epistemic-temporal logic (Parikh & Ramanujam 2003)[^parikh-2003], STIT (Belnap & Perloff 1988; Horty & Belnap 1995)[^belnap-1988][^horty-1995], ATL (Alur, Henzinger, & Kupferman 2002; van der Hoek & Wooldridge 2003)[^alur-2002][^hoek-2003], and others. Many of these systems combine multiple modalities. Consequentially, their complexity can be very high (undecidable, non-axiomatizable, or even non-arithmetical), as Halpern & Vardi (1986) show in a pioneering study for the case of combining time and knowledge. Surveying this area is beyond the scope of this entry, cf. the entry on [temporal logics](../l/logic-temporal.md). A unifying view of connections between the various paradigms is presented in van Benthem and Pacuit (2006)[^pacuit-2006].
 
 ![This is a tree diagram. The extended description (link in figure caption) will describe the tree.](../assets/logics-for-games/fig23.svg)
 
@@ -862,7 +841,7 @@ Topics discussed in this section are less standard in the literature than those 
 
 ### 4.4 Further Directions
 
-**Belief revision and learning theory** Belief revision in repeated games bears natural resemblance to limit learning of formal learning theory (Kelly 1996)[^kelly-1996]. Baltag, Gierasimczuk, and Smets (2011) analyze learning in terms of initial epistemic-doxastic models over which finite histories of signals trigger the learner to revise beliefs, represented as changes in epistemic accessibility or plausibility order. It turns out that both iterated public announcement and iterated radical upgrade as discussed above are universal learning methods, though only the latter maintains this property in the presence of (finitely many) errors in the input stream.
+**Belief revision and learning theory** Belief revision in repeated games bears natural resemblance to limit learning of [formal learning theory](../l/learning-formal.md) (Kelly 1996)[^kelly-1996]. Baltag, Gierasimczuk, and Smets (2011) analyze learning in terms of initial epistemic-doxastic models over which finite histories of signals trigger the learner to revise beliefs, represented as changes in epistemic accessibility or plausibility order. It turns out that both iterated public announcement and iterated radical upgrade as discussed above are universal learning methods, though only the latter maintains this property in the presence of (finitely many) errors in the input stream.
 
 **Goal dynamics and intentions** While preferences and goals have so far been assumed fixed and universally known, this is by no means necessary. van Otterloo (2005)[^otterloo-2005] presents a dynamic logic of strategic powers, where information about players’ intentions and preferences can be announced during play. Roy (2008)[^roy-2008] uses announcements of intentions to obtain simplified solution procedures for strategic games. More concrete scenarios of extraneous information flow are found in Parikh, Taşdemı̇r, and Witzel (2013), where agents manipulate the knowledge of others during play.
 
@@ -878,11 +857,11 @@ The topic of limit behavior also raises the issue of how local dynamic logics of
 
 Probabilities are central to game theory, where they serve two prominent roles. First, they structure players’ uncertainty about various aspects of the game, including the state of nature, the type of opponent faced, and past, present, and future moves of other players. Second, ever since the origins of Game Theory (von Neumann & Morgenstern 1944), probabilistic randomization has served to expand the agents’ space of possible actions. While the interpretation of such mixed strategies has been the subject of extensive debate (Sugden 1991)[^sugden-1991], it is uncontroversial that randomized moves add significant depth to the analysis of games. In fact, the concept of mixed strategies is vital for a number of seminal results in classic game theory including the existence of Nash equilibria in finite games of imperfect information.
 
-Probability and its logic is a major topic in both mathematics and philosophy, as discussed in the entries on interpretations of probability, and logic and probability. The current section merely outlines a few key connections between probability and the logical analysis of games. The following presentation assumes all state spaces to be finite, ignoring important technical and conceptual issues around the transition from finite to infinite state spaces.
+Probability and its logic is a major topic in both mathematics and philosophy, as discussed in the entries on [interpretations of probability](../p/probability-interpret.md), and [logic and probability](../l/logic-probability.md). The current section merely outlines a few key connections between probability and the logical analysis of games. The following presentation assumes all state spaces to be finite, ignoring important technical and conceptual issues around the transition from finite to infinite state spaces.
 
 ### 5.1 Probabilities and Beliefs
 
-Probabilistic methods are widely employed to represent beliefs of agents within and outside of games, witness Bayesian epistemology. Typically, a probabilistic belief model consists of two components: a space of possible states that the agent’s beliefs range over, plus a quantitative probability function denoting how probable the agent judges different propositions or states to be. In qualitative logical models, on the other hand, agentive belief is represented in varying degree of detail. The coarsest approach only distinguishes states the agent considers possible from those she rules out. This is the perspective of standard epistemic-doxastic logics, such as multi-agent S5 and KD45 discussed in Section 3.6. More fine-grained perspectives are employed in the plausibility models of Boutilier (1994)[^boutilier-1994] and Baltag and Smets (2008), where the range of epistemic options is structured further by plausibility orderings encoding which options agents take to be less or more likely. See also Sections 3.6.4 and 4.2.
+Probabilistic methods are widely employed to represent beliefs of agents within and outside of games, witness [Bayesian epistemology](../e/epistemology-bayesian.md). Typically, a probabilistic belief model consists of two components: a space of possible states that the agent’s beliefs range over, plus a quantitative probability function denoting how probable the agent judges different propositions or states to be. In qualitative logical models, on the other hand, agentive belief is represented in varying degree of detail. The coarsest approach only distinguishes states the agent considers possible from those she rules out. This is the perspective of standard epistemic-doxastic logics, such as multi-agent S5 and KD45 discussed in Section 3.6. More fine-grained perspectives are employed in the plausibility models of Boutilier (1994)[^boutilier-1994] and Baltag and Smets (2008), where the range of epistemic options is structured further by plausibility orderings encoding which options agents take to be less or more likely. See also Sections 3.6.4 and 4.2.
 
 Both probabilistic and plausibilistic perspectives can express that some alternative is more likely than another. However, there are also conceptual differences between the two frameworks. Probabilistic models can aggregate, allowing their logic to express, for instance, whether many low-probability events combined can outweigh even the highest-probability worlds. Aggregated probabilities play a key role, for instance, in calculations of expected utility. Yet no such thing can be expressed in plausibility semantics. For another striking difference, plausibility models lead to a notion of belief that is closed under conjunction. This conjunction closure typically fails for probabilistic accounts of belief. See however Leitgeb (2017)[^leitgeb-2017] for a sophisticated bridge between both types of modeling.
 
@@ -918,11 +897,7 @@ Virtually all aspects of game theory provide contacts between logical and probab
 
 Consider the well-known game of matching pennies in matrix form:
 
-|   |   | Bob |   |
-| --- | --- | --- | --- |
-|   |   | *x* | *y* |
-| Ann | *a* | 1,−1 | −1, 1 |
-| *b* | −1,1 | 1,−1 |   |
+<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black">Bob</th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>x</i></td> <td style="border: 1px solid black"><i>y</i></td></tr> <tr> <th rowspan="2" style="border-top:none;border-right:1px solid black">Ann</th> <td style="border-left:none"><i>a</i></td> <td>1,&minus;1 </td> <td style="border: 1px solid black">&minus;1, 1</td></tr> <tr> <td style="border: 1px solid black"><i>b</i></td> <td style="border: 1px solid black">&minus;1,1</td> <td style="border: 1px solid black">1,&minus;1</td></tr> </table>
 
 For Ann, a mixed strategy of playing *a* exactly half of the time guarantees an expected outcome of 0, no matter what Bob does. No pure strategy could have achieved this.
 
@@ -940,15 +915,9 @@ $$0.5(b,x)+0.5(b,y)\succeq_A (a,x)$$
 
 holding in the game to the left, but not in that to the right.
 
-|   | *x* | *y* |
-| --- | --- | --- |
-| *a* | 1,0 | 2,1 |
-| *b* | 0,1 | 4,0 |
+<table> <tbody> <tr class="header"> <td></td> <td><i>x</i></td> <td><i>y</i></td> </tr> <tr> <td><i>a</i></td> <td>1,0</td> <td>2,1</td> </tr> <tr> <td><i>b</i></td> <td>0,1</td> <td>4,0</td> </tr> </tbody> </table>
 
-|   | *x* | *y* |
-| --- | --- | --- |
-| *a* | 1,0 | 2,1 |
-| *b* | −10,1 | 4,0 |
+<table> <tbody> <tr class="header"> <td></td> <td><i>x</i></td> <td><i>y</i></td> </tr> <tr> <td><i>a</i></td> <td>1,0</td> <td>2,1</td> </tr> <tr> <td><i>b</i></td> <td>&minus;10,1</td> <td>4,0</td> </tr> </tbody> </table>
 
 Going this way poses some logical challenges. For example, consider a preference relation over probabilistic mixtures of outcomes, where $m^t(a,b)$ stands for obtaining *a* with a probability of *t*, and *b* otherwise. This setting is in the scope of von Neumann and Morgenstern’s 1944 well-known ‘continuity axiom’ that is characterized by an implicit infinite disjunction:
 
@@ -958,12 +927,7 @@ This seems well beyond the expressive power of standard probabilistic logics.
 
 **Solution concepts and game play** Probabilization also impact the process of game play and its reasoning dynamics, for instance by changing the earlier-mentioned calculus of weak and strong dominance (Section 3.4). Consider the following game, cf. de Bruin (2005)[^bruin-2005]:
 
-|   |   | B |   |
-| --- | --- | --- | --- |
-|   |   | *x* | *y* |
-| A | *a* | 0, 5 | 5, 0 |
-| *b* | 5, 0 | 0, 5 |   |
-| *c* | 1, 1 | 1, 1 |   |
+<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black">B</th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>x</i></td> <td style="border: 1px solid black"><i>y</i></td></tr> <tr> <th rowspan="3" style="border-top:none; border-right:1px solid black">A</th> <td style="border-left:none"><i>a</i></td> <td>0, 5 </td> <td style="border: 1px solid black">5, 0</td></tr> <tr> <td><i>b</i></td> <td>5, 0 </td> <td style="border: 1px solid black">0, 5 </td></tr> <tr> <td style="border: 1px solid black"><i>c</i></td> <td style="border: 1px solid black">1, 1 </td> <td style="border: 1px solid black">1, 1</td></tr> </table>
 
 None of *A*’s strategies are dominated in terms of pure strategies. However, in terms of expected outcomes, *c* is dominated by an equal mixture of *a* and *b*. Thus, solution procedures analyzed earlier such as iterated removal of weakly or strongly dominated strategies may provide different and incompatible outcomes, depending on whether mixed strategies are considered or not. No satisfactory logical analysis of the earlier kind seems to exist for this setting.
 
@@ -973,7 +937,7 @@ Further challenges to the interplay of logic and probabilistic reasoning abound.
 
 ## 6. Gamification
 
-The main topic of this entry is a logical approach to game theory, bringing classical notions and methods from logic to bear upon games. This project is sometimes called ‘logic of games’. There also is a converse direction of ‘logic as games’, where game theoretic concepts are employed to elucidate basic notions of logic. This section presents a brief discussion on this direction as a natural counterpoint to the main lines of the entry. For an extensive survey see the entries on logic and games and games, abstraction and completeness.
+The main topic of this entry is a logical approach to game theory, bringing classical notions and methods from logic to bear upon games. This project is sometimes called ‘logic of games’. There also is a converse direction of ‘logic as games’, where game theoretic concepts are employed to elucidate basic notions of logic. This section presents a brief discussion on this direction as a natural counterpoint to the main lines of the entry. For an extensive survey see the entries on [logic and games](../l/logic-games.md) and [games, abstraction and completeness](../g/games-abstraction.md).
 
 ### 6.1 Logic Games
 
@@ -1031,13 +995,13 @@ These games are conducted under imperfect information, as players may not know t
 
 **Example** Boolean games.
 
-A third example of game design in between game logics and logic games are the Boolean games of Harrenstein et al. (2001) and Gutierrez, Harrenstein, and Wooldridge (2015) that have been mentioned several times already. Each player is handed control over a subset of the propositional variables, and can pick truth values for these at will. Using goals specified in temporal logics, these games can model a large number of relevant scenarios of agency. By now, a growing body of work addresses various aspects of Boolean games including their computational characteristics (both single-shot and iterated), their game-theoretic properties and equilibria (Gutierrez, Harrenstein, & Wooldridge 2015)[^gutierrez-2015], and their connections with games played on social networks (Seligman & Thompson 2015)[^seligman-2015]. Further discussion can be found in the entry on coalitional powers.
+A third example of game design in between game logics and logic games are the Boolean games of Harrenstein et al. (2001) and Gutierrez, Harrenstein, and Wooldridge (2015) that have been mentioned several times already. Each player is handed control over a subset of the propositional variables, and can pick truth values for these at will. Using goals specified in temporal logics, these games can model a large number of relevant scenarios of agency. By now, a growing body of work addresses various aspects of Boolean games including their computational characteristics (both single-shot and iterated), their game-theoretic properties and equilibria (Gutierrez, Harrenstein, & Wooldridge 2015)[^gutierrez-2015], and their connections with games played on social networks (Seligman & Thompson 2015)[^seligman-2015]. Further discussion can be found in the entry on [coalitional powers](../l/logic-power-games.md).
 
 ### 6.3 Special Topics
 
 **Back and forth between game logics and logic games** The topic of this section suggests cycles between the two perspectives on logic and games. Given a logical system, one can design logical games for it, which can then again be studied using some appropriate game logic. Conversely, given a game, one can introduce a logic for describing it, and then introduce evaluation games for that logic, and so on. Sometimes these cycles reach fixed-points, where, say, the evaluation game for a formula describing some game is isomorphic to that game itself. But sometimes, the cycling continues. For discussion, see Rebuschi (2006)[^rebuschi-2006] and van Benthem (2014)[^benthem-2014][^benthem-2014-2][^benthem-2014-3].
 
-**Imperfect information** Logic games naturally support imperfect information, where players do not have complete access to what their opponents do. Epistemic variations can have far-reaching consequences for the corresponding logics. A particularly prominent framework among this lines is the independence friendly logic of Hintikka and Sandu (1989), see also Hintikka and Sandu (1997) and Mann, Sandu, and Sevenster (2011).
+**Imperfect information** Logic games naturally support imperfect information, where players do not have complete access to what their opponents do. Epistemic variations can have far-reaching consequences for the corresponding logics. A particularly prominent framework among this lines is the [independence friendly logic](../l/logic-if.md) of Hintikka and Sandu (1989), see also Hintikka and Sandu (1997) and Mann, Sandu, and Sevenster (2011).
 
 **Argumentation games and graph games** Another strand of game analysis with a connection to logic is the study of argumentation networks (Dung 1995; Caminada & Gabbay 2009)[^caminada-2009][^dung-1995], with uses in AI and philosophy (Grossi 2013; Shi 2018)[^grossi-2013][^shi-2018]
 
@@ -1077,19 +1041,15 @@ All in all, the claim of this entry is a modest one. Logic and games form a natu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logics-for-games). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logics-for-games/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logics-for-games&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logics-for-games/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logics-for-games" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logics-for-games/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logics-for-games&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logics-for-games/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Chen, Qian, Chenwei Shi, and Yiyan Wang, 2022, “[Reasoning about Dependence, Preference and Coalitional Power](https://arxiv.org/abs/2209.08213)”, preprint available at arXiv.org.
+* Chen, Qian, Chenwei Shi, and Yiyan Wang, 2022, “[Reasoning about Dependence, Preference and Coalitional Power](https://arxiv.org/abs/2209.08213)”, preprint available at arXiv.org.
 
 ## Related Entries
 
-decision theory | epistemology: Bayesian | games: abstraction and completeness | game theory | game theory: epistemic foundations of | game theory: evolutionary | learning theory, formal | logic: and games | logic: and probability | logic: conditionals | logic: deontic | logic: dependence | logic: dynamic epistemic | logic: epistemic | logic: for analyzing power in normal form games | logic: independence friendly | logic: justification | logic: modal | logic: propositional dynamic | logic: temporal | probability, interpretations of | social procedures, formal approaches
+[decision theory](../d/decision-theory.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [games: abstraction and completeness](../g/games-abstraction.md) | [game theory](../g/game-theory.md) | [game theory: epistemic foundations of](../e/epistemic-game.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [learning theory, formal](../l/learning-formal.md) | [logic: and games](../l/logic-games.md) | [logic: and probability](../l/logic-probability.md) | [logic: conditionals](../l/logic-conditionals.md) | [logic: deontic](../l/logic-deontic.md) | [logic: dependence](../l/logic-dependence.md) | [logic: dynamic epistemic](../d/dynamic-epistemic.md) | [logic: epistemic](../l/logic-epistemic.md) | [logic: for analyzing power in normal form games](../l/logic-power-games.md) | [logic: independence friendly](../l/logic-if.md) | [logic: justification](../l/logic-justification.md) | [logic: modal](../l/logic-modal.md) | [logic: propositional dynamic](../l/logic-dynamic.md) | [logic: temporal](../l/logic-temporal.md) | [probability, interpretations of](../p/probability-interpret.md) | [social procedures, formal approaches](../s/social-procedures.md)
 
 [^abramsky-1997]: Abramsky, Samson, 1997, “Semantics of Interaction: An Introduction to Game Semantics”, in *Semantics and Logics of Computation*, Andrew M. Pitts and Peter Dybjer (eds.) (Publications of the Newton Institute 14), Cambridge: Cambridge University Press, 1–32. doi:10.1017/CBO9780511526619.002
 
@@ -1105,7 +1065,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^alexander-2007]: Alexander, J. McKenzie, 2007, *The Structural Evolution of Morality*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511550997
 
-[^alexander-2009]: –––, 2009, “Evolutionary Game Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/game-evolutionary/](https://plato.stanford.edu/archives/fall2009/entries/game-evolutionary/)>.
+[^alexander-2009]: –––, 2009, “Evolutionary Game Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/game-evolutionary/](../g/game-evolutionary.md)>.
 
 [^alur-2002]: Alur, Rajeev, Thomas A. Henzinger, and Orna Kupferman, 2002, “Alternating-Time Temporal Logic”, *Journal of the ACM*, 49(5): 672–713. doi:10.1145/585265.585270
 
@@ -1121,13 +1081,13 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^areces-2007]: Areces, Carlos and Balder ten Cate, 2007, “Hybrid Logics”, in *Handbook of Modal Logic*, Patrick Blackburn, Johan van Benthem, and Frank Wolter (eds.) (Studies in Logic and Practical Reasoning 3), Amsterdam: Elsevier, 821–868. doi:10.1016/S1570-2464(07)80017-6
 
-[^arlo-costa-2016]: Arlo-Costa, Horacio, 2016, “The Logic of Conditionals”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-conditionals/](https://plato.stanford.edu/archives/win2016/entries/logic-conditionals/)>
+[^arlo-costa-2016]: Arlo-Costa, Horacio, 2016, “The Logic of Conditionals”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-conditionals/](../l/logic-conditionals.md)>
 
 [^artemov-2008]: Artemov, Sergei, 2008, “The Logic of Justification”, *The Review of Symbolic Logic*, 1(4): 477–513. doi:10.1017/S1755020308090060
 
 [^artemov-2014]: –––, 2014, “On Definitive Solutions of Strategic Games”, in *Johan van Benthem on Logic and Information Dynamics*, Alexandru Baltag and Sonja Smets (eds.), Cham: Springer International Publishing, 487–507. doi:10.1007/978-3-319-06025-5_17
 
-[^artemov-2016]: Artemov, Sergei and Melvin Fitting, “Justification Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-justification/](https://plato.stanford.edu/archives/win2016/entries/logic-justification/)>
+[^artemov-2016]: Artemov, Sergei and Melvin Fitting, “Justification Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-justification/](../l/logic-justification.md)>
 
 [^aucher-2018]: Aucher, Guillaume, Johan van Benthem, and Davide Grossi, 2018, “Modal Logics of Sabotage Revisited”, *Journal of Logic and Computation*, 28(2): 269–303. doi:10.1093/logcom/exx034
 
@@ -1153,7 +1113,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^baltag-2004]: Baltag, Alexandru, and Larry S. Moss, 2004, “Logics for Epistemic Programs”, *Synthese*, 139(2): 165–224. doi:10.1023/B_SYNT.0000024912.56773.5e
 
-[^baltag-2016-2]: Baltag, Alexandru and Bryan Renne, 2016, “Dynamic Epistemic Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic/](https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic/)>
+[^baltag-2016-2]: Baltag, Alexandru and Bryan Renne, 2016, “Dynamic Epistemic Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic/](../d/dynamic-epistemic.md)>
 
 [^baltag-2008]: Baltag, Alexandru and Sonja Smets, 2008, “A Qualitative Theory of Dynamic Interactive Belief Revision”, in Bonanno, van der Hoek, and Wooldridge 2008: 11–58.
 
@@ -1261,7 +1221,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^caminada-2009]: Caminada, Martin W. A. and Dov M. Gabbay, 2009, “A Logical Account of Formal Argumentation”, *Studia Logica*, 93(2–3): 109–145. doi:10.1007/s11225-009-9218-x
 
-[^cardone-2017]: Cardone, Felice, 2017, “Games, Full Abstraction and Full Completeness”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/games-abstraction/](https://plato.stanford.edu/archives/win2017/entries/games-abstraction/)>
+[^cardone-2017]: Cardone, Felice, 2017, “Games, Full Abstraction and Full Completeness”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/games-abstraction/](../g/games-abstraction.md)>
 
 [^cho-1987]: Cho, In-Koo and David M. Kreps, 1987, “Signaling Games and Stable Equilibria”, *The Quarterly Journal of Economics*, 102(2): 179–222. doi:10.2307/1885060
 
@@ -1285,7 +1245,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^delgrande-2015]: Delgrande, James P. and Bryan Renne, 2015, “The Logic of Qualitative Probability”, in *Proceedings of the 24th International Conference on Artificial Intelligence, (IJCAI’15), Buenos Aires, Argentina*, AAAI Press, 2904–2910.
 
-[^demey-2017]: Demey, Lorenz, Barteld Kooi, and Joshua Sack, 2017, “Logic and Probability”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/logic-probability/](https://plato.stanford.edu/archives/sum2017/entries/logic-probability/)>
+[^demey-2017]: Demey, Lorenz, Barteld Kooi, and Joshua Sack, 2017, “Logic and Probability”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/logic-probability/](../l/logic-probability.md)>
 
 [^ditmarsch-2000]: Ditmarsch, Hans P. van, 2000, “Knowledge Games”, Ph.D. thesis, Amsterdam: Institute for Logic, Language and Computation, University of Amsterdam. [ Ditmarsch 2000 available online](http://www.illc.uva.nl/Research/Publications/Dissertations/DS-2000-06.text.pdf)
 
@@ -1307,7 +1267,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^ehrenfeucht-1961]: Ehrenfeucht, A., 1961, “An Application of Games to the Completeness Problem for Formalized Theories”, *Fundamenta Mathematicae*, 49(2): 129–141. [[Ehrenfeucht 1961 available online](http://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv49i2p129bwm)]
 
-[^eijck-2017]: van Eijck, Jan and Rineke (L.C.) Verbrugge, 2017, “Formal Approaches to Social Procedures”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/social-procedures/](https://plato.stanford.edu/archives/spr2017/entries/social-procedures/)>
+[^eijck-2017]: van Eijck, Jan and Rineke (L.C.) Verbrugge, 2017, “Formal Approaches to Social Procedures”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/social-procedures/](../s/social-procedures.md)>
 
 [^elster-1983]: Elster, Jon, 1983, *Sour Grapes: Studies in the Subversion of Rationality*, Cambridge: Cambridge University Press. doi:10.1017/CBO9781139171694
 
@@ -1331,9 +1291,9 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^galeazzi-2016]: Galeazzi, Paolo and Emiliano Lorini, 2016, “Epistemic Logic Meets Epistemic Game Theory: A Comparison between Multi-Agent Kripke Models and Type Spaces”, *Synthese*, 193(7): 2097–2127. doi:10.1007/s11229-015-0834-x
 
-[^galliani-2017]: Galliani, Pietro, 2017, “Dependence Logic”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/logic-dependence/](https://plato.stanford.edu/archives/spr2017/entries/logic-dependence/)>
+[^galliani-2017]: Galliani, Pietro, 2017, “Dependence Logic”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/logic-dependence/](../l/logic-dependence.md)>
 
-[^garson-2018]: Garson, James, 2018, “Modal Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/logic-modal/](https://plato.stanford.edu/archives/fall2018/entries/logic-modal/)>
+[^garson-2018]: Garson, James, 2018, “Modal Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/logic-modal/](../l/logic-modal.md)>
 
 [^gasser-1996]: Gasser, Ralph, 1996, “Solving Nine Men’s Morris”, *Computational Intelligence*, 12(1): 24–41. doi:10.1111/j.1467-8640.1996.tb00251.x
 
@@ -1353,7 +1313,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^goranko-2003]: Goranko, Valentin, 2003, “The Basic Algebra of Game Equivalences”, *Studia Logica*, 75(2): 221–238. doi:10.1023/A:1027311011342
 
-[^goranko-2015]: Goranko, Valentin and Antony Galton, 2015, “Temporal Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2015/entries/logic-temporal/](https://plato.stanford.edu/archives/win2015/entries/logic-temporal/)>
+[^goranko-2015]: Goranko, Valentin and Antony Galton, 2015, “Temporal Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2015/entries/logic-temporal/](../l/logic-temporal.md)>
 
 [^goranko-2013]: Goranko, Valentin, Wojciech Jamroga, and Paolo Turrini, 2013, “Strategic Games and Truly Playable Effectivity Functions”, *Autonomous Agents and Multi-Agent Systems*, 26(2): 288–314. doi:10.1007/s10458-012-9192-y
 
@@ -1401,7 +1361,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^heifetz-1998]: Heifetz, Aviad and Dov Samet, 1998, “Knowledge Spaces with Arbitrarily High Rank”, *Games and Economic Behavior*, 22(2): 260–273. doi:10.1006/game.1997.0591
 
-[^hendricks-2015]: Hendricks, Vincent and John Symons, 2015, “Epistemic Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2015/entries/logic-epistemic/](https://plato.stanford.edu/archives/fall2015/entries/logic-epistemic/)>
+[^hendricks-2015]: Hendricks, Vincent and John Symons, 2015, “Epistemic Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2015/entries/logic-epistemic/](../l/logic-epistemic.md)>
 
 [^herik-2011]: Herik, H. Jaap van den, Hiroyuki Iida, and Aske Plaat (eds.), 2011, *Computers and Games: 7th International Conference, CG 2010, Kanazawa, Japan, September 24–26, 2010*, (Lecture Notes in Computer Science 6515), Berlin, Heidelberg: Springer Berlin Heidelberg. doi:10.1007/978-3-642-17928-0
 
@@ -1421,7 +1381,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^hodges-1985]: Hodges, Wilfrid, 1985, *Building Models by Games*, (London Mathematical Society Student Texts 2), Cambridge: Cambridge University Press.
 
-[^hodges-2019]: Hodges, Wilfrid and Jouko Väänänen, 2019, “Logic and Games”, *The Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/logic-games/](https://plato.stanford.edu/archives/fall2019/entries/logic-games/)>
+[^hodges-2019]: Hodges, Wilfrid and Jouko Väänänen, 2019, “Logic and Games”, *The Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/logic-games/](../l/logic-games.md)>
 
 [^hoek-2007]: Hoek, Wiebe van der and Marc Pauly, 2007, “20 Modal Logic for Games and Information”, in *Handbook of Modal Logic*, Patrick Blackburn, Johan van Benthem, and Frank Wolter (eds.), (Studies in Logic and Practical Reasoning 3), Elsevier, 1077–1148. doi:10.1016/S1570-2464(07)80023-1
 
@@ -1515,7 +1475,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^maynard-1982]: Maynard Smith, John, 1982, *Evolution and the Theory of Games*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511806292
 
-[^mcnamara-2018]: McNamara, Paul, 2018, “Deontic Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/logic-deontic/](https://plato.stanford.edu/archives/fall2018/entries/logic-deontic/)>
+[^mcnamara-2018]: McNamara, Paul, 2018, “Deontic Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/logic-deontic/](../l/logic-deontic.md)>
 
 [^meyer-1995]: Meyer, J.-J. Ch. and W. van der Hoek, 1995, *Epistemic Logic for AI and Computer Science*, (Cambridge Tracts in Theoretical Computer Science 41), Cambridge: Cambridge University Press. doi:10.1017/CBO9780511569852
 
@@ -1537,7 +1497,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^pacuit-2011]: Pacuit, Eric and Olivier Roy, 2011, “A Dynamic Analysis of Interactive Rationality”, in *Logic, Rationality, and Interaction*, (LORI 2011, Guangzhou, China), Hans van Ditmarsch, Jérôme Lang, and Shier Ju (eds.) (Lecture Notes in Computer Science 6953), Berlin, Heidelberg: Springer Berlin Heidelberg, 244–257. doi:10.1007/978-3-642-24130-7_18
 
-[^pacuit-2017-2]: –––, 2017,, “Epistemic Foundations of Game Theory”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/epistemic-game/](https://plato.stanford.edu/archives/sum2017/entries/epistemic-game/)>
+[^pacuit-2017-2]: –––, 2017,, “Epistemic Foundations of Game Theory”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/epistemic-game/](../e/epistemic-game.md)>
 
 [^parikh-1985]: Parikh, Rohit, 1985, “The Logic of Games and Its Applications”, in *Topics in the Theory of Computation: Selected Papers of the International Conference on ‘Foundations of Computation Theory’, FCT ’83*, Marek Karpinski and Jan van Leeuwen (eds.) (North-Holland Mathematics Studies 102), Elsevier, 111–139. doi:10.1016/S0304-0208(08)73078-0
 
@@ -1577,7 +1537,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^rooy-2004]: Rooy [Rooij], Robert van, 2004, “Signalling Games Select Horn Strategies”, *Linguistics and Philosophy*, 27(4): 493–527. doi:10.1023/B_LING.0000024403.88733.3f
 
-[^ross-2018]: Ross, Don, 2018, “Game Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/game-theory/](https://plato.stanford.edu/archives/fall2018/entries/game-theory/)>
+[^ross-2018]: Ross, Don, 2018, “Game Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/game-theory/](../g/game-theory.md)>
 
 [^rouse-2000]: Rouse, Richard, 2000, *Game Design Theory and Practice*, second edition, Plano, TX: Wordware Publishing.
 
@@ -1615,7 +1575,7 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^stalnaker-1999]: –––, 1999, “Extensive and Strategic Forms: Games and Models for Games”, *Research in Economics*, 53(3): 293–319. doi:10.1006/reec.1999.0200
 
-[^steele-2016]: Steele, Katie and H. Orri Stefánsson, 2016, “Decision Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/decision-theory/](https://plato.stanford.edu/archives/win2016/entries/decision-theory/)>
+[^steele-2016]: Steele, Katie and H. Orri Stefánsson, 2016, “Decision Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/decision-theory/](../d/decision-theory.md)>
 
 [^sugden-1991]: Sugden, Robert, 1991, “Rational Choice: A Survey of Contributions from Economics and Philosophy”, *The Economic Journal*, 101(407): 751–785. doi:10.2307/2233854
 
@@ -1623,11 +1583,11 @@ decision theory | epistemology: Bayesian | games: abstraction and completeness |
 
 [^torre-1997]: Torre, Leon W.N. van der, 1997, “Reasoning about Obligations: Defeasibility in Preference-Based Deontic Logic”, Ph.D. thesis, Amsterdam: Tinbergen Institute.
 
-[^tulenheimo-2018]: Tulenheimo, Tero, 2018, “Independence Friendly Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/logic-if/](https://plato.stanford.edu/archives/fall2018/entries/logic-if/)>
+[^tulenheimo-2018]: Tulenheimo, Tero, 2018, “Independence Friendly Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/logic-if/](../l/logic-if.md)>
 
 [^turrini-2016]: Turrini, Paolo, 2016, “Computing Rational Decisions in Extensive Games with Limited Foresight”, in *Proceedings of the Thirtieth AAAI Conference on Artificial Intelligence, (AAAI’16)*, Phoenix, Arizona, AAAI Press, 630–636.
 
-[^turrini-2017]: –––, 2017, “Logics for Analyzing Power in Normal Form Games”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/logic-power-games/](https://plato.stanford.edu/archives/fall2017/entries/logic-power-games/)>
+[^turrini-2017]: –––, 2017, “Logics for Analyzing Power in Normal Form Games”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/logic-power-games/](../l/logic-power-games.md)>
 
 [^väänänen-2007]: Väänänen, Jouko, 2007, *Dependence Logic: A New Approach to Independence Friendly Logic*, (London Mathematical Society Student Texts 70), Cambridge: Cambridge University Press. doi:10.1017/CBO9780511611193
 

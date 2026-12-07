@@ -1,4 +1,5 @@
 # Transitional Justice
+
 **First published Mon Jan 26, 2009; substantive revision Fri Apr 4, 2014**
 
 *Eisikovits, Nir*
@@ -389,38 +390,34 @@ When all is said and done, it appears that the main difference between the domes
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-transitional). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justice-transitional/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justice-transitional&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/justice-transitional/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-transitional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justice-transitional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justice-transitional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/justice-transitional/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- **Cited Web Resources:**
-- Cobban, H., 2004, “[Rwanda today: The International Criminal Tribunal and the Prospects of Peace and Reconciliation, an Interview with Helena Cobban](http://www.pbs.org/wgbh/pages/frontline/shows/ghosts/today/)”, Posted April 1, 2004, Frontline, PBS.
-- Hanson, S., 2008, “[Peace, Justice, and Darfur](http://www.cfr.org/human-rights/peace-justice-darfur/p16840)”, Council on Foreign Relations, July 28, 2008.
-- Morris, E., 2003, *The Fog of War: Eleven Lessons from the Life of Robert S. McNamara*, distributed by Sony Pictures Classic. [Morris 2003 transcript available online](http://www.errolmorris.com/film/fow_transcript.html)
-- Pike, A., 2002, “Prey Ta Tauch: The Killer Next Door”, in *Cambodia, Pol Pot's Shadow*, October, 2002, Frontline/World, PBS. [Pike 2002 available online](http://www.pbs.org/frontlineworld/stories/cambodia/diary03.html).
-- **Trial Documents and Truth Commission Reports:**
-- [The International Military Tribunal for Germany: Contents of The Nuremberg Trials Collection (Yale)](http://avalon.law.yale.edu/subject_menus/imt.asp)
-- [Materials concerning the International Criminal Tribunal for Yugoslavia (ICTY)](http://www.icty.org/)
-- [Slobodan Milošević Trial Public Archive (Bard College)](http://hrp.bard.edu/slobodan-milosevic-trial-public-archive/)
-- **Other Web Resources:**
-- [Potsdam Agreement](http://www.pbs.org/wgbh/americanexperience/features/primary-resources/truman-potsdam/), August 1, 1945.
-- [Rome Statute of the International Criminal Court](http://legal.un.org/icc/statute/99_corr/cstatute.htm). Signed July 17, 1998.
-- [United Nations Security Resolution 1970](http://www.un.org/en/ga/search/view_doc.asp?symbol=S/RES/1970%282011%29). Passed February 26, 2011.
-- [Human Rights Watch](http://www.hrw.org/)
-- [Strategic Choices in the Design of Truth Commissions](http://truthcommission.org/)
-- [International Center for Transitional Justice](http://ictj.org/)
-- [The International Journal of Transitional Justice](http://ijtj.oxfordjournals.org/)
-- [Essex Transitional Justice Network](http://www.essex.ac.uk/tjn/)
-- [United State Institute of Peace](http://www.usip.org/), an “independent, federally-funded national security institution devoted to the nonviolent prevention and mitigation of deadly conflict abroad”.
-- [Beyond Intractability](http://BeyondIntractability.org/), at the University of Colorado Conflict Information Consortium
+* **Cited Web Resources:**
+* Cobban, H., 2004, “[Rwanda today: The International Criminal Tribunal and the Prospects of Peace and Reconciliation, an Interview with Helena Cobban](http://www.pbs.org/wgbh/pages/frontline/shows/ghosts/today/)”, Posted April 1, 2004, Frontline, PBS.
+* Hanson, S., 2008, “[Peace, Justice, and Darfur](http://www.cfr.org/human-rights/peace-justice-darfur/p16840)”, Council on Foreign Relations, July 28, 2008.
+* Morris, E., 2003, *The Fog of War: Eleven Lessons from the Life of Robert S. McNamara*, distributed by Sony Pictures Classic. [Morris 2003 transcript available online](http://www.errolmorris.com/film/fow_transcript.html)
+* Pike, A., 2002, “Prey Ta Tauch: The Killer Next Door”, in *Cambodia, Pol Pot's Shadow*, October, 2002, Frontline/World, PBS. [Pike 2002 available online](http://www.pbs.org/frontlineworld/stories/cambodia/diary03.html).
+* **Trial Documents and Truth Commission Reports:**
+* [The International Military Tribunal for Germany: Contents of The Nuremberg Trials Collection (Yale)](http://avalon.law.yale.edu/subject_menus/imt.asp)
+* [Materials concerning the International Criminal Tribunal for Yugoslavia (ICTY)](http://www.icty.org/)
+* [Slobodan Milošević Trial Public Archive (Bard College)](http://hrp.bard.edu/slobodan-milosevic-trial-public-archive/)
+* **Other Web Resources:**
+* [Potsdam Agreement](http://www.pbs.org/wgbh/americanexperience/features/primary-resources/truman-potsdam/), August 1, 1945.
+* [Rome Statute of the International Criminal Court](http://legal.un.org/icc/statute/99_corr/cstatute.htm). Signed July 17, 1998.
+* [United Nations Security Resolution 1970](http://www.un.org/en/ga/search/view_doc.asp?symbol=S/RES/1970%282011%29). Passed February 26, 2011.
+* [Human Rights Watch](http://www.hrw.org/)
+* [Strategic Choices in the Design of Truth Commissions](http://truthcommission.org/)
+* [International Center for Transitional Justice](http://ictj.org/)
+* [The International Journal of Transitional Justice](http://ijtj.oxfordjournals.org/)
+* [Essex Transitional Justice Network](http://www.essex.ac.uk/tjn/)
+* [United State Institute of Peace](http://www.usip.org/), an “independent, federally-funded national security institution devoted to the nonviolent prevention and mitigation of deadly conflict abroad”.
+* [Beyond Intractability](http://BeyondIntractability.org/), at the University of Colorado Conflict Information Consortium
 
 ## Related Entries
 
-cosmopolitanism | nationalism | responsibility: collective | rights: human | torture | war | world government
+[cosmopolitanism](../c/cosmopolitanism.md) | [nationalism](../n/nationalism.md) | [responsibility: collective](../c/collective-responsibility.md) | [rights: human](../r/rights-human.md) | [torture](../t/torture.md) | [war](../w/war.md) | [world government](../w/world-government.md)
 
 ### Acknowledgments
 

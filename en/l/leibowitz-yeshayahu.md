@@ -1,4 +1,5 @@
 # Yeshayahu Leibowitz
+
 **First published Tue Mar 29, 2011; substantive revision Wed Mar 6, 2019**
 
 *Rynhold, Daniel*
@@ -231,11 +232,7 @@ Leibowitz’s moral critique of the actions of the state and the Israeli army, w
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibowitz-yeshayahu). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/leibowitz-yeshayahu/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=leibowitz-yeshayahu&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/leibowitz-yeshayahu/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibowitz-yeshayahu" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/leibowitz-yeshayahu/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=leibowitz-yeshayahu&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/leibowitz-yeshayahu/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -243,7 +240,7 @@ Leibowitz’s moral critique of the actions of the state and the Israeli army, w
 
 ## Related Entries
 
-Kant, Immanuel: moral philosophy | Levinas, Emmanuel | Maimonides
+[Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Levinas, Emmanuel](../l/levinas.md) | [Maimonides](../m/maimonides.md)
 
 ### Acknowledgments
 

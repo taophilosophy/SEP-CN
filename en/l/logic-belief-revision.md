@@ -1,4 +1,5 @@
 # Logic of Belief Revision
+
 **First published Fri Apr 21, 2006; substantive revision Wed Jul 29, 2026**
 
 *Hansson, Sven Ove*
@@ -540,7 +541,7 @@ $$ \begin{align} [\div p]q \quad & q \text{ holds after contraction by } p \\ [*
 
 The combination of these two elements, belief operators and dynamic operators, results in a framework that differs from AGM in important ways (Leitgeb and Segerberg 2007, 169)[^leitgeb-2007].
 
-Largely similar systems have been developed under the name of Dynamic Epistemic Logic, DEL (Plaza 1989; Baltag et al. 1998; van Ditmarsch et al. 2007; see the entry on dynamic-epistemic logic)[^baltag-1998][^plaza-1989][^ditmarsch-2007]. A major difference between DDL and DEL is that the latter has mostly been studied in multiagent contexts. The most studied dynamics is that of the public announcement of some sentence (van Ditmarsch et al. 2007)[^ditmarsch-2007].
+Largely similar systems have been developed under the name of Dynamic Epistemic Logic, DEL (Plaza 1989; Baltag et al. 1998; van Ditmarsch et al. 2007; see the entry on [dynamic-epistemic logic](../d/dynamic-epistemic.md)). A major difference between DDL and DEL is that the latter has mostly been studied in multiagent contexts. The most studied dynamics is that of the public announcement of some sentence (van Ditmarsch et al. 2007)[^ditmarsch-2007].
 
 ### 9.3 Descriptor revision
 
@@ -614,19 +615,15 @@ Citations annotated in smaller text refer to books or articles that are recommen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-belief-revision). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-belief-revision/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-belief-revision&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-belief-revision/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-belief-revision" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-belief-revision/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-belief-revision&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-belief-revision/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Rott, H., 2007, “[Bounded Revision: Two Dimensional Belief Change Between Conservative and Moderate Revision](http://www.fil.lu.se/hommageawlodek/site/papper/RottHans.pdf)”, in T. Rønnow-Rasmussen, B. Petersson, J. Josefsson and D. Egonsson, [Hommage à Wlodek](http://www.fil.lu.se/hommageawlodek/index.htm), Philosophical Papers Dedicated to Wlodek Rabinowicz.
+* Rott, H., 2007, “[Bounded Revision: Two Dimensional Belief Change Between Conservative and Moderate Revision](http://www.fil.lu.se/hommageawlodek/site/papper/RottHans.pdf)”, in T. Rønnow-Rasmussen, B. Petersson, J. Josefsson and D. Egonsson, [Hommage à Wlodek](http://www.fil.lu.se/hommageawlodek/index.htm), Philosophical Papers Dedicated to Wlodek Rabinowicz.
 
 ## Related Entries
 
-logic: conditionals | logic: dynamic epistemic | logic: non-monotonic | reasoning: defeasible
+[logic: conditionals](../l/logic-conditionals.md) | [logic: dynamic epistemic](../d/dynamic-epistemic.md) | [logic: non-monotonic](../l/logic-nonmonotonic.md) | [reasoning: defeasible](../r/reasoning-defeasible.md)
 
 [^alchourrón-1985]: Alchourrón, C.E., P. Gärdenfors, and D. Makinson, 1985, “On the Logic of Theory Change: Partial Meet Contraction and Revision Functions”, *Journal of Symbolic Logic*, 50: 510–530. [The starting-point for all subsequent studies of belief revision.]
 

@@ -1,4 +1,5 @@
 # Many-Sorted Logic
+
 **First published Thu Dec 15, 2022**
 
 *Manzano, María, Aranda, Víctor*
@@ -115,9 +116,9 @@ $$\forall x\,\forall y(\epsilon _{1}xy\rightarrow Ox\land Py)\\ \forall x(Px\rig
 
 To specify the syntax of a many-sorted language and associated structures we need first to say what our (countable) set of sorts is. We take $\Sort=\{ s_{1},\dots ,s_{n}\}$ as the sorts of an *n*-sorted language.[^note-1]
 
-- **Structures:** A many-sorted structure has several non-empty domains, one for each sort, and variables of a given sort take values over the corresponding domain. An *n*-ary relation could be freely established between elements of different domains or only between certain ones. These two options are called *liberal* and *strict*. A liberal relation may relate objects of arbitrary domains and only the arity (a natural number) has to be stated. For a strict relation, the sorts involved have to be specified as well as the arity.
-- **Alphabet:** The alphabet of a many-sorted language $L$ includes all the relation, function, and constant symbols in a set called $\OperSym$, as well as an infinite number of variables for each sort $s_{i}\in \Sort$, and the corresponding sets of variables are disjoint. An *n*-ary relation symbol $R$ could be strict or liberal and, in the first case, we must provide information about what are the involved sorts. To achieve this requirement, we define a function $\Rank$ having as domain the set $\OperSym$ and whose values are either natural numbers other than zero (liberal option) or finite strings of $\Sort\cup \{ 0\}$ (strict option). For any strict $f\in \OperSym$, its value $\Rank(f)$ always has the form $\langle i_{1},\ldots,i_{m},i_{0}\rangle$, with $i_{0},i_{1},\ldots,i_{m}\in \Sort\cup \{ 0\}$. When $f$ is an *m*-ary predicate, $i_{0}=0$, and $i_{0}\not=0$ for *m*-ary function symbols; individual constants are considered as zero-ary function symbols with $\Rank(f)=\langle i_{0}\rangle$, simplified as $i_{0}$.
-- **Signature:** By a *signature $\Sigma$* we mean the ordered triple $$\ \Sigma =\langle \Sort,\OperSym,\Rank\rangle$$ Equality is a binary symbol that could be strict or liberal. In our language, the equality symbol $\approx$ with $\Rank(\approx )=2$ is liberal (having arity 2 and being allowed to work between terms of any sort).[^note-2] The quantifier $\exists x^{i}$ is used for variables $x^{i}$ of any sort $i$.
+* **Structures:** A many-sorted structure has several non-empty domains, one for each sort, and variables of a given sort take values over the corresponding domain. An *n*-ary relation could be freely established between elements of different domains or only between certain ones. These two options are called *liberal* and *strict*. A liberal relation may relate objects of arbitrary domains and only the arity (a natural number) has to be stated. For a strict relation, the sorts involved have to be specified as well as the arity.
+* **Alphabet:** The alphabet of a many-sorted language $L$ includes all the relation, function, and constant symbols in a set called $\OperSym$, as well as an infinite number of variables for each sort $s_{i}\in \Sort$, and the corresponding sets of variables are disjoint. An *n*-ary relation symbol $R$ could be strict or liberal and, in the first case, we must provide information about what are the involved sorts. To achieve this requirement, we define a function $\Rank$ having as domain the set $\OperSym$ and whose values are either natural numbers other than zero (liberal option) or finite strings of $\Sort\cup \{ 0\}$ (strict option). For any strict $f\in \OperSym$, its value $\Rank(f)$ always has the form $\langle i_{1},\ldots,i_{m},i_{0}\rangle$, with $i_{0},i_{1},\ldots,i_{m}\in \Sort\cup \{ 0\}$. When $f$ is an *m*-ary predicate, $i_{0}=0$, and $i_{0}\not=0$ for *m*-ary function symbols; individual constants are considered as zero-ary function symbols with $\Rank(f)=\langle i_{0}\rangle$, simplified as $i_{0}$.
+* **Signature:** By a *signature $\Sigma$* we mean the ordered triple $$\ \Sigma =\langle \Sort,\OperSym,\Rank\rangle$$ Equality is a binary symbol that could be strict or liberal. In our language, the equality symbol $\approx$ with $\Rank(\approx )=2$ is liberal (having arity 2 and being allowed to work between terms of any sort).[^note-2] The quantifier $\exists x^{i}$ is used for variables $x^{i}$ of any sort $i$.
 
 In Euclid’s example we have two sorts, $l$ (lines) and $p$ (points) and a 3-place predicate $\Join$ with $\Rank(\Join)=\langle l,p,p,0\rangle$. In the example of binary relations we have two sorts, $i$ (individuals) and $r$ (binary relations) and a 3-place predicate symbol $\epsilon _{2}$ with $\Rank(\epsilon_{2})=\langle i,i,r,0\rangle$. For the comprehension example we have two sorts, $i$ (individuals) and *π* (properties) and a 2-place predicate symbol $\epsilon_{1}$ with $\Rank(\epsilon_{1})=\langle i,\pi ,0\rangle$.
 
@@ -131,7 +132,7 @@ In consequence, the *terms* of many-sorted logic are defined recursively as foll
 
 *Atomic formulas* are defined by means of predicates and terms: If $R\in \OperSym$ is such that $\Rank(R)=\langle i_{1},\ldots ,i_{m},0\rangle$, and $\tau _{1},\ldots $,$\tau _{m}$ are terms of sorts $i_{1},\ldots,$ $i_{m}$, then $R\tau _{1}\ldots \tau _{m}$ is a formula (when $R$ is a liberal predicate, we drop the sort requirement for terms). For any terms $\tau _{1}\ $and $\tau _{2}$, the expression $\tau _{1}\approx \tau _{2}$ is a formula. Notice that the sorts of $\tau _{1}\ $and $\tau _{2}$ do not matter, because our choice of equality symbol is the liberal one.[^note-3]
 
-Complex *well-formed formulas* (wffs) are defined as usual in first-order languages (see the entry on classical logic), except for quantified expressions. The new rule says: If *φ* is a formula and $x^{i}$ is a variable of sort $i$, then $\exists x^{i}\varphi$ is a formula as well.
+Complex *well-formed formulas* (wffs) are defined as usual in first-order languages (see the entry on [classical logic](../l/logic-classical.md)), except for quantified expressions. The new rule says: If *φ* is a formula and $x^{i}$ is a variable of sort $i$, then $\exists x^{i}\varphi$ is a formula as well.
 
 #### Free and bound variables
 
@@ -153,10 +154,10 @@ This rule is not saying that existence of a particular object is eternal, it is 
 
 Thus, the argument can be reformulated in the following way, where $\alpha ,$ *β* and *γ* are the premises and *δ* is the conclusion:
 
-- $\alpha :=$ If things exist at a given point in time, then at any given previous moment in time things must have existed.
-- $\beta :=$ Things exist today.
-- $\gamma :=$ The dawn of time is previous to all else.
-- $\delta :=$ Things existed at the dawn of time.
+* $\alpha :=$ If things exist at a given point in time, then at any given previous moment in time things must have existed.
+* $\beta :=$ Things exist today.
+* $\gamma :=$ The dawn of time is previous to all else.
+* $\delta :=$ Things existed at the dawn of time.
 
 Now, the premises and the conclusion can be formalized by means of a *two sorted language*, $\Sort=\{ i,\tau \}$, including *objects* (sort $i$) and *instants of time* (sort *τ*). The set $\OperSym$ contains a binary predicate of existence at a given time, $E$, another binary predicate of precedence between instants, $P$, and two individual constants for *today* ($t$) and the *dawn* of times $(d)$. So, in this case,
 
@@ -170,15 +171,15 @@ In many sorted logic, the conclusion is easily obtained from these hypotheses by
 
 ### 1.4 Many-sorted Structures
 
-The semantics of many-sorted logic is rather similar to that of classical first-order logic, because it follows Tarski’s truth definition to introduce the concept of *truth in a structure* (see Tarski 1933 and Tarski & Vaught 1956; for historical clarifications, see Hodges 1986 and the entry on Tarski’s truth definitions)[^hodges-1986][^tarski-1933][^tarski-1956]. In our case, the *object language* is many-sorted logic and the *metalanguage* is set theory. Set theory is the commonly used metalanguage, where relation symbols are interpreted as *relations* defined over *universes* (sets) of mathematical structures.
+The semantics of many-sorted logic is rather similar to that of classical first-order logic, because it follows Tarski’s truth definition to introduce the concept of *truth in a structure* (see Tarski 1933 and Tarski & Vaught 1956; for historical clarifications, see Hodges 1986 and the entry on [Tarski’s truth definitions](../t/tarski-truth.md)). In our case, the *object language* is many-sorted logic and the *metalanguage* is set theory. Set theory is the commonly used metalanguage, where relation symbols are interpreted as *relations* defined over *universes* (sets) of mathematical structures.
 
 In many-sorted first-order logic, a structure is understood as a tuple having a family of non-empty sets as domains and a family of operations (functions and relations) defined over these domains. These relations and functions are defined according to a given signature.
 
 #### Examples of many-sorted structures
 
-- An appropriate structure $\mathcal{E}$ for the example in **The Book of Perfect Emptiness** has two universes: instants of time $\mathbf{A}_{\tau}$ and objects $\mathbf{A}_{i}$. It also has two distinguished instants, today and the dawn of times, a binary relation between objects and instants, and a binary temporal relation of precedence. $$\mathcal{E}=\langle \langle \mathbf{A}_{i},\mathbf{A}_{\tau }\rangle ,E^{\mathcal{E}},P^{\mathcal{E}},t^{\mathcal{E}},d^{\mathcal{E}}\rangle$$ In such a structure, $t^{\mathcal{E}},d^{\mathcal{E}}\in \mathbf{A}_{i}$, $E^{\mathcal{E}}\subseteq \mathbf{A}_{i}\times \mathbf{A}_{\tau }$ and $P^{\mathcal{E}}\subseteq \mathbf{A}_{\tau }\times \mathbf{A}_{\tau }$.
-- A second-order *standard structure* (or *full structure*) $$\mathcal{A}=\langle \mathbf{A},\langle \wp \left(\mathbf{A}^{n}\right)\rangle _{n\in \mathbb{N}},\langle f^{\mathcal{A}}\rangle _{f\in \OperSym}\rangle$$ is another example of many-sorted structure. This structure includes the domain of individuals $\mathbf{A}$ as well as a family of second order domains of *n*-ary relations on individuals, $\wp (\mathbf{A}^{n})$, for each natural number $n$. The relations and functions in $\langle f^{\mathcal{A}}\rangle _{f\in \OperSym}$ are first-order relations and functions defined over the universe of individuals (for more details about second-order logic, see the entry on second-order and higher-order Logic).
-- A second-order *general structure* $\mathcal{A}=\langle \mathbf{A},\langle \mathbf{A}_{n}\rangle _{n\in \mathbb{N}},\ldots \rangle$ could also be seen as many-sorted. As in standard structures, $\mathcal{A}$ contains the domain of individuals $\mathbf{A}$ as well as domains of *n*-ary relations for each natural number, $\mathbf{A}_{n}\subseteq \wp (\mathbf{A}^{n})$. But since $\mathcal{A}$ is a general structure, the universes $\mathbf{A}_{n}$ are not arbitrarily chosen, for the reason that they must satisfy the *Comprehension Schema*. Therefore, the universes are closed under definability (more information on general structures in section 4.1).
+* An appropriate structure $\mathcal{E}$ for the example in **The Book of Perfect Emptiness** has two universes: instants of time $\mathbf{A}_{\tau}$ and objects $\mathbf{A}_{i}$. It also has two distinguished instants, today and the dawn of times, a binary relation between objects and instants, and a binary temporal relation of precedence. $$\mathcal{E}=\langle \langle \mathbf{A}_{i},\mathbf{A}_{\tau }\rangle ,E^{\mathcal{E}},P^{\mathcal{E}},t^{\mathcal{E}},d^{\mathcal{E}}\rangle$$ In such a structure, $t^{\mathcal{E}},d^{\mathcal{E}}\in \mathbf{A}_{i}$, $E^{\mathcal{E}}\subseteq \mathbf{A}_{i}\times \mathbf{A}_{\tau }$ and $P^{\mathcal{E}}\subseteq \mathbf{A}_{\tau }\times \mathbf{A}_{\tau }$.
+* A second-order *standard structure* (or *full structure*) $$\mathcal{A}=\langle \mathbf{A},\langle \wp \left(\mathbf{A}^{n}\right)\rangle _{n\in \mathbb{N}},\langle f^{\mathcal{A}}\rangle _{f\in \OperSym}\rangle$$ is another example of many-sorted structure. This structure includes the domain of individuals $\mathbf{A}$ as well as a family of second order domains of *n*-ary relations on individuals, $\wp (\mathbf{A}^{n})$, for each natural number $n$. The relations and functions in $\langle f^{\mathcal{A}}\rangle _{f\in \OperSym}$ are first-order relations and functions defined over the universe of individuals (for more details about second-order logic, see the entry on [second-order and higher-order Logic](../l/logic-higher-order.md)).
+* A second-order *general structure* $\mathcal{A}=\langle \mathbf{A},\langle \mathbf{A}_{n}\rangle _{n\in \mathbb{N}},\ldots \rangle$ could also be seen as many-sorted. As in standard structures, $\mathcal{A}$ contains the domain of individuals $\mathbf{A}$ as well as domains of *n*-ary relations for each natural number, $\mathbf{A}_{n}\subseteq \wp (\mathbf{A}^{n})$. But since $\mathcal{A}$ is a general structure, the universes $\mathbf{A}_{n}$ are not arbitrarily chosen, for the reason that they must satisfy the *Comprehension Schema*. Therefore, the universes are closed under definability (more information on general structures in section 4.1).
 
 #### Many-sorted structures
 
@@ -218,7 +219,7 @@ $$\mathcal{I}(f\ \tau _{1}\ldots \tau _{n})=f^{\mathcal{A}}(\mathcal{I}(\tau _{1
 
 It is easy to check that terms of a certain sort denote individuals of that sort.
 
-**Definition (Tarski’s Truth).** The definition is nearly the same as in classical first-order logic, see the entry on classical logic.
+**Definition (Tarski’s Truth).** The definition is nearly the same as in classical first-order logic, see the entry on [classical logic](../l/logic-classical.md).
 
 For atomic formulas: $\mathcal{A}, s\models R\tau _{1}\ldots \tau _{n}$ if and only if
 
@@ -230,7 +231,7 @@ In many-sorted logic the connectives are standard and, therefore, we use the cla
 
 #### Coincidence lemma
 
-As in classical first-order logic, the coincidence lemma holds (see the entry on classical logic): For any formula *φ* and assignments $s_{1}$ and $s_{2}$: if $s_{1}$ and $s_{2}$ agree on the free variables in *φ*, then $\mathcal{A},s_{1}\models \varphi$ if and only if $\mathcal{A},s_{2}\models \varphi$.
+As in classical first-order logic, the coincidence lemma holds (see the entry on [classical logic](../l/logic-classical.md)): For any formula *φ* and assignments $s_{1}$ and $s_{2}$: if $s_{1}$ and $s_{2}$ agree on the free variables in *φ*, then $\mathcal{A},s_{1}\models \varphi$ if and only if $\mathcal{A},s_{2}\models \varphi$.
 
 For a formula $\varphi (x_{1},\ldots ,x_{n})$ whose free variables are in $\{ x_{1},\ldots ,x_{n}\}$ one can write
 
@@ -274,7 +275,7 @@ In case *Γ* and *φ* were sentences, $\Gamma \models \varphi$ can be expressed 
 
 It is common in model theory to regard a logic as comprising at least three different things: a class of structures, a formal language to describe these structures, and a satisfaction relation that determines when a formula of the language is true with respect to a given structure. A deductive calculus might be added.
 
-In fact, any calculus for one-sorted first-order logic can be easily extended to a many-sorted one; the only rules which need to be adapted are the ones dealing with quantifiers and substitution, as they have to take into consideration the variety of sorts admitted. In the entry classical logic the rules that need to be changed are: introduction and elimination of universal quantifier ($\forall \mathbf{I}$ and $\forall \mathbf{E}$), introduction and elimination of existential quantifier ($\exists \mathbf{I}$ and $\exists \mathbf{E}$) as well as the rules dealing with equality ($=\mathbf{I}$ and $=\mathbf{E}$).
+In fact, any calculus for one-sorted first-order logic can be easily extended to a many-sorted one; the only rules which need to be adapted are the ones dealing with quantifiers and substitution, as they have to take into consideration the variety of sorts admitted. In the entry [classical logic](../l/logic-classical.md) the rules that need to be changed are: introduction and elimination of universal quantifier ($\forall \mathbf{I}$ and $\forall \mathbf{E}$), introduction and elimination of existential quantifier ($\exists \mathbf{I}$ and $\exists \mathbf{E}$) as well as the rules dealing with equality ($=\mathbf{I}$ and $=\mathbf{E}$).
 
 The sequent calculus presented in Manzano (1996: 240–257)[^manzano-1996] is the many-sorted extension of the one in Ebbinghaus, Flum, and Thomas (1984). Hao Wang (1952: 106)[^wang-1952], one of the pioneering logicians working on many-sorted logic, already introduced an axiomatic calculus for this logic in his seminal work (see the [supplement on early history](logic-many-sorted.early-history.md) for more information).
 
@@ -335,7 +336,7 @@ As we have already mentioned, soundness is the essential requirement of a calcul
 
 Propositional logic is decidable but first-order logic, many-sorted version included, is undecidable. However, in between propositional and first-order logic there are decidable logics, like *monadic predicate logic* (first-order logic whose predicates are all unary predicates), as well as decidable fragments[^note-10] of the undecidable logic. Moreover, among the decidable problems there are degrees of time-space complexity measuring time and memory register used by the computer.
 
-Therefore, in a theorem prover for many-sorted calculus there is no guarantee of getting an answer to the question: *Does $\Gamma \models \varphi$?* However, there are efficient theorem provers able to solve the problem in many cases; for instance, when there are decidable fragments to implement. See the entries on automated reasoning and Church’s type theory. Section 4 of the entry on Church’s type theory is devoted to automation and provides information about machine-oriented proof calculi as well as early proof assistants. An excellent selection of theorem provers for Church’s type theory are presented. Among them are LEO-II and LEO-III, the latter is said to “cooperate with first-order reasoning tools using translations to many-sorted logic”.
+Therefore, in a theorem prover for many-sorted calculus there is no guarantee of getting an answer to the question: *Does $\Gamma \models \varphi$?* However, there are efficient theorem provers able to solve the problem in many cases; for instance, when there are decidable fragments to implement. See the entries on [automated reasoning](../r/reasoning-automated.md) and [Church’s type theory](../t/type-theory-church.md). Section 4 of the entry on Church’s type theory is devoted to automation and provides information about machine-oriented proof calculi as well as early proof assistants. An excellent selection of theorem provers for Church’s type theory are presented. Among them are LEO-II and LEO-III, the latter is said to “cooperate with first-order reasoning tools using translations to many-sorted logic”.
 
 Church’s simple type theory usually starts with base types “i” (individuals/entities) and “o” (Booleans) only and then iteratively defines all function types (such as “$\text{i} = > \text{o}$”, “$\text{i}=>\text{i}$”, “$\text{o}=>\text{o}$”, “$\text{i}=>(\text{i}=>\text{o})$”, etc.) starting from those. But in fact one can have arbitrary many base types $i_1$, $i_2$, $i_3$,…, $i_n$ and apply an analogous construction. These base types $i_1$, $i_2$, $i_3$,…, $i_n$ can be considered as sorts.
 
@@ -349,7 +350,7 @@ thf(sortForObjects, type, (object: \$tType)). thf(sortForTimes, type, (time: \$t
 
 Currently, the proliferation of logical systems used in mathematics, computer science, philosophy, and linguistics makes the relationships between and their possible translations into one another a pressing issue. We saw above that many-sorted logic is a natural logic for reasoning about more than one sort of objects. In this section, we will present it as a unifying framework in which we may situate most of the many logics available to us. The general plan of translations into MSL is described with some details. Three possible levels of translations are settled and, at each level, when successfully reached, one completeness result is gained: abstract completeness at the first level, strong completeness at the third. Therefore, when a logic is translated into many-sorted logic we only need a unique deductive calculus, the many-sorted one, as well as an efficient theorem prover. In cases like *basic propositional modal logic*, where formulas could be translated into a decidable fragment of first-order logic with only two variables, the translation mechanism implies decidability for the modal logic. Moreover, some metaproperties of many-sorted logic can be transferred to the logic being translated.
 
-Translations offer a better understanding of the logics being translated and could be used to compare two logics when they are transformed into theories of a common target logic, many-sorted first-order logic in our case. It is not a positive answer to the question *“The One Right Logic?”* (see the entry classical logic) as this question was not posed and it is not in the spirit of this translation into many-sorted logic. In *Modal Logic for Open Minds* (van Benthem 2010)[^benthem-2010] translations into first-order logic are extensively treated and there is a section entitled “Discussion: what good is a translation” (2010: 77) where Johan van Benthem analyzes the balance of expressive power and complexity and advocates for a tandem approach to answer the question *Does the translation ST mean that we can forget the modal language and just do first-order logic?*
+Translations offer a better understanding of the logics being translated and could be used to compare two logics when they are transformed into theories of a common target logic, many-sorted first-order logic in our case. It is not a positive answer to the question *“The One Right Logic?”* (see the entry [classical logic](../l/logic-classical.md)) as this question was not posed and it is not in the spirit of this translation into many-sorted logic. In *Modal Logic for Open Minds* (van Benthem 2010)[^benthem-2010] translations into first-order logic are extensively treated and there is a section entitled “Discussion: what good is a translation” (2010: 77) where Johan van Benthem analyzes the balance of expressive power and complexity and advocates for a tandem approach to answer the question *Does the translation ST mean that we can forget the modal language and just do first-order logic?*
 
 #### Translations
 
@@ -367,7 +368,7 @@ As far as intensional logic is concerned, let us quote Johan van Benthem:
 
 ### 3.2 Correspondence Language for Basic Modal Language
 
-Among the so called “non-classical logics”, modal logic occupies the first position as its history goes back to Aristotle, as well as Megarians, Stoics, and other Greek philosophers. Over the years it has been used to talk about necessity and possibility, time, and computer programs. See the entry on modal logic as well as Blackburn and van Benthem (2007) and van Benthem (2010)[^benthem-2010].
+Among the so called “non-classical logics”, modal logic occupies the first position as its history goes back to Aristotle, as well as Megarians, Stoics, and other Greek philosophers. Over the years it has been used to talk about necessity and possibility, time, and computer programs. See the entry on [modal logic](../l/logic-modal.md) as well as Blackburn and van Benthem (2007) and van Benthem (2010)[^benthem-2010].
 
 The features of modal logic most relevant to this entry on many-sorted logic are that truth can be qualified (or relativized) and that modal models include a universe of what are called “possible worlds”. The classical semantical concept of *truth in a model*, written as $\mathcal{A}\models \varphi$ is now replaced by *truth at a world $w$ in a model $\mathcal{A}$*, written as $\mathcal{A},w\models \varphi$.
 
@@ -401,9 +402,9 @@ The set of validities of *basic modal logic* is not only recursively enumerable 
 
 Concerning translation of *basic modal logic* into first-order correspondence language, there are at least two results to highlight:
 
-- The first relevant result is that *basic propositional modal logic* can be translated into the two variable fragment[^note-13] of first-order logic (formulas of first-order logic where only two variables are used) and the satisfiability problem for the two variable fragment is decidable.
+* The first relevant result is that *basic propositional modal logic* can be translated into the two variable fragment[^note-13] of first-order logic (formulas of first-order logic where only two variables are used) and the satisfiability problem for the two variable fragment is decidable.
 
-- The second relevant result is the *Modal Characterization Theorem*[^note-14] establishing, for any first-order formula with a free variable, the equivalence between being equivalent to a modal formula and being invariant under bisimulation (see van Benthem 2010: 26–27 for a definition)[^benthem-2010]. Bisimulation is a useful result as it can be employed to make a model $\mathcal{A}$ as small as possible, by *bisimulation constraction*, as well as to make bigger models.
+* The second relevant result is the *Modal Characterization Theorem*[^note-14] establishing, for any first-order formula with a free variable, the equivalence between being equivalent to a modal formula and being invariant under bisimulation (see van Benthem 2010: 26–27 for a definition)[^benthem-2010]. Bisimulation is a useful result as it can be employed to make a model $\mathcal{A}$ as small as possible, by *bisimulation constraction*, as well as to make bigger models.
 
 However, these results apply to *basic modal logic*; in that logic we are talking about *satisfiability* as meaning “satisfiable on some model”, no restrictions (like transitivity) are imposed on the accessibility relation. And for any modal logic other than *system* *K* we are looking for models with additional properties. It is true that similar method can be applied with other propositional systems when the relevant properties can be expressed by first-order formulas with only two variables. Nevertheless, transitivity is a clear counter case.
 
@@ -487,7 +488,7 @@ $$\Pi \models _{\Str(\XL)}\varphi \text{ if and only if }\Pi \vdash _{\XL}\varph
 
 ### 4.1 Second-order Logic
 
-Second-order logic, SOL, is a very expressive formal language which differs from FOL (one-sorted first-order logic) in the following respects: (1) alphabet, (2) standard and non-standard semantics and (3) overwhelming expressive power with standard semantics. See the entry on second-order and higher-order logic as well as the entry on Church’s type theory.
+Second-order logic, SOL, is a very expressive formal language which differs from FOL (one-sorted first-order logic) in the following respects: (1) alphabet, (2) standard and non-standard semantics and (3) overwhelming expressive power with standard semantics. See the entry on [second-order and higher-order logic](../l/logic-higher-order.md) as well as the entry on [Church’s type theory](../t/type-theory-church.md).
 
 The alphabet of second-order logic is obtained by including the first-order one-sorted variables and adding relation variables that can be quantified. As a result, in addition to the formula $\forall x\varphi$ saying *“for all individuals \(\varphi\) holds”*, we have formulas $\forall X\varphi$, $\forall X^{2}\varphi$, etc. saying *“for all properties, \(\varphi\) holds”*, *“for all binary relations, \(\varphi\) holds”*, etc.
 
@@ -521,7 +522,7 @@ is added.
 
 *What is the conclusion of these results?* As you know, a logic is like a balance scale: you have expressive power in one pan and computability power in the other. In case you wanted to retain logical properties, you had to change the semantics and lose some expressive power, you cannot have both at a maximum, they are “optimal impossible”. One can express the same idea in a more technical way by resorting to Lindström’s results (Lindström 1969)[^lindström-1969] mentioned in section 2.3.
 
-For more information on second-order logic, see the entry on second-order and higher-order logic, as well as Church 1956 and Enderton 1972. Very recommended is Henkin 1996 as well as some of the papers in *The Life and Work of Leon Henkin* (see Manzano, Sain, & Alonso 2014)[^manzano-2014][^manzano-2014-2], in particular: “Changing a Semantics, Opportunism or courage?” (Andréka, van Benthem, Bezhanishvili and Németi 2014)[^andréka-2014], “Henkin on Completeness” (Manzano 2014b)[^manzano-2014b], and “April the 19th” (Manzano 2014a)[^manzano-2014a].
+For more information on second-order logic, see the entry on [second-order and higher-order logic](../l/logic-higher-order.md), as well as Church 1956 and Enderton 1972. Very recommended is Henkin 1996 as well as some of the papers in *The Life and Work of Leon Henkin* (see Manzano, Sain, & Alonso 2014)[^manzano-2014][^manzano-2014-2], in particular: “Changing a Semantics, Opportunism or courage?” (Andréka, van Benthem, Bezhanishvili and Németi 2014)[^andréka-2014], “Henkin on Completeness” (Manzano 2014b)[^manzano-2014b], and “April the 19th” (Manzano 2014a)[^manzano-2014a].
 
 ### 4.2 Translation of Formulas and Conversion of Structures
 
@@ -618,7 +619,7 @@ As mentioned already, in Henkin 1953 a new calculus for second order logic was d
 
 There is another interesting idea, appearing explicitly in the 1953 paper, which is also useful. The idea is: If we weaken comprehension, we obtain a calculus between $F^{\ast}$ and $F^{\ast \ast}$. And it is easy to find a semantics for the logic thus defined. Of course, this class of structures is placed between $\mathfrak{F}$ and $\mathfrak{GS}$. The new logic, call it $\XL$, will also be complete; the main reason being that this class of models is again axiomatizable.
 
-In what follows, this idea is exploited in several propositional modal logics as well as in propositional dynamic logic with *Kripke semantics* (see the entry on modal logic as well as the entry on propositional dynamic logic).
+In what follows, this idea is exploited in several propositional modal logics as well as in propositional dynamic logic with *Kripke semantics* (see the entry on [modal logic](../l/logic-modal.md) as well as the entry on [propositional dynamic logic](../l/logic-dynamic.md)).
 
 The second-order appearance mentioned in the title is as follows: when defining the conversion of structures into MSL we will add new universes containing all the categories of mathematical objects you can talk about in PML (or PDL); therefore, we add all sets and relations defined in these logics with their respective formulas and programs. And so, we are somehow shifting to SOL structures. We can add as well membership relation symbols to the language and membership relations to the structures, as we did in the conversion of SOL into MSL; we will end up in MSL but the inspiration is SOL.
 
@@ -670,7 +671,7 @@ These results are relevant when we proceed further to prove the *Main Theorem*.[
 
 #### Level three for Modal Logics *K* and *S*4
 
-In case we wanted to prove that modal calculi for *K* and *S*4 (see the entry on modal logic) are complete by using the completeness of MSL, *Deductive Correspondence* between the modal logic concerned and its many-sorted counterpart have to be proved. Proving deductive correspondence from propositional modal logic to many-sorted logic is easy
+In case we wanted to prove that modal calculi for *K* and *S*4 (see the entry on [modal logic](../l/logic-modal.md)) are complete by using the completeness of MSL, *Deductive Correspondence* between the modal logic concerned and its many-sorted counterpart have to be proved. Proving deductive correspondence from propositional modal logic to many-sorted logic is easy
 
 $$\begin{align} \Pi \vdash _{K}\varphi & \Rightarrow \Trans(\Pi )\cup \Delta _{K}\vdash \Trans(\varphi ) \\ \Pi \vdash _{S4}\varphi & \Rightarrow \Trans(\Pi )\cup \Delta _{S4}\vdash \Trans(\varphi ) \end{align} $$
 
@@ -688,7 +689,7 @@ and the soundness and completeness of the modal logics under investigation is re
 
 #### Propositional Dynamic Logic as Many-sorted Logic
 
-A similar method can be applied in Propositional Dynamic Logic (PDL). PDL is a modal logic initially designed to talk about states and computer programs, it has a complete calculus whose axioms include the usual ones in modal logic *K* as well as other axioms describing the composition of programs (see the entry on propositional dynamic logic). Among them, it is worth highlighting Axiom 5. This axiom is also known as “induction axiom” and it is the responsible for one of the characteristic of PDL, its *uncompactness*. For this reason, the calculus of PDL is sound and complete but only in the weak sense.
+A similar method can be applied in Propositional Dynamic Logic (PDL). PDL is a modal logic initially designed to talk about states and computer programs, it has a complete calculus whose axioms include the usual ones in modal logic *K* as well as other axioms describing the composition of programs (see the entry on [propositional dynamic logic](../l/logic-dynamic.md)). Among them, it is worth highlighting Axiom 5. This axiom is also known as “induction axiom” and it is the responsible for one of the characteristic of PDL, its *uncompactness*. For this reason, the calculus of PDL is sound and complete but only in the weak sense.
 
 The translation of formulas and programs into many-sorted logic is the expected one:[^note-26] we express in the target logic $\MSL^{\PDL}$ the semantical interpretation of the formulas and programs being translated.
 
@@ -756,9 +757,9 @@ We have seen that many-sorted structures are always convertible into one-sorted 
 
 What we do is to formulate in the one-sorted language three conditions whose validity in a model makes it easily convertible into a many-sorted one. Let *Π* be the set of all sentences of the following forms:
 
-- $\exists x\ Q_{i}x$, for each $i\in \Sort$
-- $\forall x_{1}\ldots x_{n}(Q_{i_{1}}x_{1}\land \ldots \land Q_{i_{n}}x_{n}\rightarrow Q_{i_{0}}(f\ x_{1}\ldots x_{n}))$, where $\Rank(f)=\langle i_{1},\ldots ,i_{n},i_{0}\rangle$, $f\in \OperSym$
-- $Q_{i}c$, for each $c\in \OperSym$ with $\Rank(c)=i$.
+* $\exists x\ Q_{i}x$, for each $i\in \Sort$
+* $\forall x_{1}\ldots x_{n}(Q_{i_{1}}x_{1}\land \ldots \land Q_{i_{n}}x_{n}\rightarrow Q_{i_{0}}(f\ x_{1}\ldots x_{n}))$, where $\Rank(f)=\langle i_{1},\ldots ,i_{n},i_{0}\rangle$, $f\in \OperSym$
+* $Q_{i}c$, for each $c\in \OperSym$ with $\Rank(c)=i$.
 
 Notice that the structure $\mathcal{A}^{\ast}$ of the previous theorem is a model of *Π*. Moreover, a one-sorted model of *Π*, $\mathcal{E}$, is easily convertible into a many-sorted one, $\mathcal{E}^{\ddag }$. We take $Q_{i}^{\mathcal{E}}$ as the universe of sort $i$, strict relations and functions are obtained as restrictions to the corresponding domains to obtain relations and functions with the desired sorts.[^note-29] Due to the axioms in *Π*, construction of $\mathcal{E}^{\ddag }$ can be carried out. It is now easy to obtain the following result.
 
@@ -774,7 +775,7 @@ However, other theorems about many-sorted logic are not straightforwardly obtain
 
 ### 6.2 The Interpolation Theorem
 
-The Interpolation Theorem, which according to Wilfrid Hodges has “the longest pedigree of any theorem of model theory”,[^note-30] plays a relevant role in logic. In the first place, several important results such us Beth’s definability theorem and Robinson theorem could be obtained directly from it (see the entry first-order model theory). In the second place, interpolation can be seen as a central logical property which “has been used to reveal a deep harmony between syntax and semantics” (Feferman 2008: 341)[^feferman-2008].
+The Interpolation Theorem, which according to Wilfrid Hodges has “the longest pedigree of any theorem of model theory”,[^note-30] plays a relevant role in logic. In the first place, several important results such us Beth’s definability theorem and Robinson theorem could be obtained directly from it (see the entry [first-order model theory](../m/modeltheory-fo.md)). In the second place, interpolation can be seen as a central logical property which “has been used to reveal a deep harmony between syntax and semantics” (Feferman 2008: 341)[^feferman-2008].
 
 The one-sorted version of interpolation was proved by William Craig in 1957a. Roger Lyndon (1959)[^lyndon-1959] gave a generalization of Craig’s theorem and, in 1968, Feferman extended the latter formulation to many-sorted logic (see Feferman 2008: 349)[^feferman-2008]. Obviously, the one-sorted version is a special case of the many-sorted one. However, many-sorted interpolation cannot be straightforwardly transferred from the one-sorted case.
 
@@ -831,11 +832,7 @@ Väänänen (2014: 181)[^väänänen-2014] applied sort logic to Foundations of 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-many-sorted). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-many-sorted/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-many-sorted&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-many-sorted/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-many-sorted" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-many-sorted/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-many-sorted&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-many-sorted/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -843,11 +840,11 @@ Väänänen (2014: 181)[^väänänen-2014] applied sort logic to Foundations of 
 
 ## Related Entries
 
-logic: classical | logic: modal | logic: propositional dynamic | logic: second-order and higher-order | model theory | model theory: first-order | reasoning: automated | Tarski, Alfred: truth definitions | type theory: Church’s type theory
+[logic: classical](../l/logic-classical.md) | [logic: modal](../l/logic-modal.md) | [logic: propositional dynamic](../l/logic-dynamic.md) | [logic: second-order and higher-order](../l/logic-higher-order.md) | [model theory](../m/model-theory.md) | [model theory: first-order](../m/modeltheory-fo.md) | [reasoning: automated](../r/reasoning-automated.md) | [Tarski, Alfred: truth definitions](../t/tarski-truth.md) | [type theory: Church’s type theory](../t/type-theory-church.md)
 
 ## Notes（原文脚注）
 
-[^note-1]: One might, alternatively, include sort 0, as the sort of truth values. However, including the sort 0 is not mandatory. In general, the truth values are the classical Boolean truth and falsity, but we could consider a many-sorted logic which is also many-valued. In that case we would need to add a domain of sort 0, thereby opening the door to a many-valued, many-sorted logic. Another reason for choosing to add sort 0 would be to get closer to the common presentation of type theory (see the entry on Church’s type theory).
+[^note-1]: One might, alternatively, include sort 0, as the sort of truth values. However, including the sort 0 is not mandatory. In general, the truth values are the classical Boolean truth and falsity, but we could consider a many-sorted logic which is also many-valued. In that case we would need to add a domain of sort 0, thereby opening the door to a many-valued, many-sorted logic. Another reason for choosing to add sort 0 would be to get closer to the common presentation of type theory (see the entry on [Church’s type theory](../t/type-theory-church.md)).
 
 [^note-2]: Under certain circumstances, it is better to have an equality symbol for each sort $i$ (strict option), with $\Rank(\approx _{i})=\langle i,i,0\rangle$.
 
@@ -859,8 +856,8 @@ $$\mathcal{A}=\langle \langle A_{i}\rangle _{i\in \Sort}\text{, }\langle f^{\mat
 
 where
 
-- $\langle A_{i}\rangle _{i\in \Sort}$ is a family of non-empty sets such that, for each $i\in \Sort$, $\mathbf{A}_{i}$ is the *i*ᵗʰ universe of $\mathcal{A}$.
-- $\langle f^{\mathcal{A}}\rangle _{f\in \OperSym}$ is a family of functions such that, for every $f\in \OperSym$ with $\Rank(f)=\langle i_{1},\ldots,i_{m},i_{0}\rangle$, it holds that $$f^{\mathcal{A}}:\mathbf{A}_{i_{1}}\times \ldots\times \mathbf{A}_{i_{m}}\longrightarrow \mathbf{A}_{i_{0}}.$$ When $\Rank(R)=n$, then $$R^{\mathcal{A}}:\left(\bigcup\limits_{i\in \Sort}\kern-.5em\mathbf{A}_{i}\right)^{n}\longrightarrow \lbrace T,F \rbrace.$$
+* $\langle A_{i}\rangle _{i\in \Sort}$ is a family of non-empty sets such that, for each $i\in \Sort$, $\mathbf{A}_{i}$ is the *i*ᵗʰ universe of $\mathcal{A}$.
+* $\langle f^{\mathcal{A}}\rangle _{f\in \OperSym}$ is a family of functions such that, for every $f\in \OperSym$ with $\Rank(f)=\langle i_{1},\ldots,i_{m},i_{0}\rangle$, it holds that $$f^{\mathcal{A}}:\mathbf{A}_{i_{1}}\times \ldots\times \mathbf{A}_{i_{m}}\longrightarrow \mathbf{A}_{i_{0}}.$$ When $\Rank(R)=n$, then $$R^{\mathcal{A}}:\left(\bigcup\limits_{i\in \Sort}\kern-.5em\mathbf{A}_{i}\right)^{n}\longrightarrow \lbrace T,F \rbrace.$$
 
 Logical connectives and equality are standard.
 
@@ -944,8 +941,8 @@ $$\begin{align} \MS(T)& :=\forall uY(\forall v(Suv\rightarrow \epsilon _{1}vY)\r
 
 [^note-24]: Main Theorem:
 
-- $\Pi \models \varphi$ (in the whole class of Kripke structures) ${}\Longleftrightarrow \Trans(\Pi )\cup \Delta _{K}\models \Trans(\varphi )$
-- $\Pi \models _{\mathfrak{D}}\varphi$ (in the class $\mathcal{D}$ of *reflexive* and *transitive* Kripke structures) ${} \Longleftrightarrow \Trans(\Pi )\cup \Delta _{S4}\models \Trans(\varphi )$
+* $\Pi \models \varphi$ (in the whole class of Kripke structures) ${}\Longleftrightarrow \Trans(\Pi )\cup \Delta _{K}\models \Trans(\varphi )$
+* $\Pi \models _{\mathfrak{D}}\varphi$ (in the class $\mathcal{D}$ of *reflexive* and *transitive* Kripke structures) ${} \Longleftrightarrow \Trans(\Pi )\cup \Delta _{S4}\models \Trans(\varphi )$
 
 As in modal logics *K* and *S*4 we already have the concept of logical consequence, and we obtain the desired theorem for both, by defining the reverse conversion of structures by getting rid of the domain $\mathbf{W}'$.
 
@@ -969,10 +966,10 @@ $$\mathcal{A}^{\ast }=\langle A^{\ast },\langle f_{{}}^{\mathcal{A^{\ast }}}\ran
 
 and by means of the following clauses:
 
-- The domain of $\mathcal{A}^{\ast }$ is the union of the individuals domains of $\mathcal{A}$, that is, $\mathbf{A}^{\ast }=\bigcup_{i\in \Sort}\kern-.5em\mathbf{A}_{i}$.
-- For each $f\in \OperDSym$ with $\Rank(f)=\langle i_{1},\ldots ,i_{n},i_{0}\rangle$ and $i_{0}\neq 0$, $f^{\mathcal{A}^{\ast }}$ is any extension of $f^{\mathcal{A}}$ such that the domain of the function is the whole $(A^{\ast })^{n}$ and the restriction to the old domain is the original $f^{\mathcal{A}}$, that is $$\ f^{\mathcal{A}^{\ast }}\upharpoonright (\mathbf{A}_{i_{1}}\times \ldots \times \mathbf{A}_{i_{n}})=f^{\mathcal{A}}$$ (where new values in $f^{\mathcal{A}^{\ast }}$ are chosen arbitrarily).
-- For each $R\in \OperDSym$ with either $\Rank(R)=\langle i_{1},\ldots ,i_{n},0\rangle$ or $\Rank(R)=n$, the relations used as interpretation are the same in both structures, $R^{\mathcal{A}^{\ast }}=R^{\mathcal{A}}$.
-- $Q_{i}^{\mathcal{A^{\ast }}}=\mathbf{A}_{i}$ for each $i\in \Sort$.
+* The domain of $\mathcal{A}^{\ast }$ is the union of the individuals domains of $\mathcal{A}$, that is, $\mathbf{A}^{\ast }=\bigcup_{i\in \Sort}\kern-.5em\mathbf{A}_{i}$.
+* For each $f\in \OperDSym$ with $\Rank(f)=\langle i_{1},\ldots ,i_{n},i_{0}\rangle$ and $i_{0}\neq 0$, $f^{\mathcal{A}^{\ast }}$ is any extension of $f^{\mathcal{A}}$ such that the domain of the function is the whole $(A^{\ast })^{n}$ and the restriction to the old domain is the original $f^{\mathcal{A}}$, that is $$\ f^{\mathcal{A}^{\ast }}\upharpoonright (\mathbf{A}_{i_{1}}\times \ldots \times \mathbf{A}_{i_{n}})=f^{\mathcal{A}}$$ (where new values in $f^{\mathcal{A}^{\ast }}$ are chosen arbitrarily).
+* For each $R\in \OperDSym$ with either $\Rank(R)=\langle i_{1},\ldots ,i_{n},0\rangle$ or $\Rank(R)=n$, the relations used as interpretation are the same in both structures, $R^{\mathcal{A}^{\ast }}=R^{\mathcal{A}}$.
+* $Q_{i}^{\mathcal{A^{\ast }}}=\mathbf{A}_{i}$ for each $i\in \Sort$.
 
 [^note-29]: The precise definition is as follows. For each sort $i$, we take $Q_{i}^{\mathcal{E}}$ as the universe of this sort, that now we know is nonempty. For each predicate symbol $R$ with $\Rank(R)=n$, $R^{\mathcal{E}^{\ddag }}=R^{\mathcal{E}}$, nothing changes. For each predicate symbol $R$ with $\Rank(R)=\langle i_{1},\ldots,i_{n},0\rangle$, its interpretation is the restriction to the new local universes,
 

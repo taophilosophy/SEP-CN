@@ -1,4 +1,5 @@
 # Intensional Logic
+
 **First published Thu Jul 6, 2006; substantive revision Thu Apr 2, 2015**
 
 *Fitting, Melvin*
@@ -433,20 +434,16 @@ More and more extreme examples can be given. The fixed point construction may ha
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-intensional). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-intensional/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-intensional&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/logic-intensional/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-intensional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-intensional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-intensional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/logic-intensional/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Intensional Entities](http://pantheon.yale.edu/~gb275/Intensional%20Entities.pdf), preprint of G. Bealer, in E. Craig (Ed.), *Routledge Encyclopedia of Philosophy*, London: Routledge (1998).
-- [An Introduction to Pavel Tichý and Transparent Intensional Logic](http://philsci-archive.pitt.edu/1479/), Andrew Holster, 2003.
+* [Intensional Entities](http://pantheon.yale.edu/~gb275/Intensional%20Entities.pdf), preprint of G. Bealer, in E. Craig (Ed.), *Routledge Encyclopedia of Philosophy*, London: Routledge (1998).
+* [An Introduction to Pavel Tichý and Transparent Intensional Logic](http://philsci-archive.pitt.edu/1479/), Andrew Holster, 2003.
 
 ## Related Entries
 
-logic: classical | logic: modal | logic: temporal | type theory: Church’s type theory
+[logic: classical](../l/logic-classical.md) | [logic: modal](../l/logic-modal.md) | [logic: temporal](../l/logic-temporal.md) | [type theory: Church’s type theory](../t/type-theory-church.md)
 
 ## Notes（原文脚注）
 

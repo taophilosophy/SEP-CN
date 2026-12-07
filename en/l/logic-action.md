@@ -1,4 +1,5 @@
 # The Logic of Action
+
 **First published Tue Mar 31, 2009; substantive revision Tue Apr 2, 2013**
 
 *Segerberg, Krister, Meyer, John-Jules, Kracht, Marcus*
@@ -93,11 +94,11 @@ Searle and Vanderveken (1985) develop a logic of speech acts which they call *il
 
 There are exactly five points according to Searle and Vanderveken (1985):
 
-- The *assertive* point is to say how things are.
-- The *commissive* point is to commit speaker to doing something.
-- The *directive* point is to get other people to do things.
-- The *declarative* point is to change the world by saying so.
-- The *expressive* point is to express feelings and attitudes.
+* The *assertive* point is to say how things are.
+* The *commissive* point is to commit speaker to doing something.
+* The *directive* point is to get other people to do things.
+* The *declarative* point is to change the world by saying so.
+* The *expressive* point is to express feelings and attitudes.
 
 Later treatments of this matter tend to disregard much of the complexity of this earlier approach for the reason that it fails to have any predictive power. Especially difficult to handle are “strengths”, for example. Modern models try to use update models instead (see Section 2.3 below). Van der Sandt 1991 uses a discourse model with three different slates (for each speaker, and one common slate). While each speaker is responsible for maintaining his own slate, changes to the common slate can only be made through communication with each other. Merin 1994 seeks to reduce the manipulations to a sequential combination of so-called *elementary social acts*: *claim*, *concession*, *denial*, and *retraction*.
 
@@ -130,11 +131,11 @@ Heim 1983 contains an attempt to make this idea fruitful for the treatment of pr
 
 The idea of going dynamic was further developed in Dynamic Predicate Logic (DPL, see Groenendijk and Stokhof 1991)[^groenendijk-1991], where all expressions are interpreted dynamically. The specific insight in this grammar is that existential quantifiers have a dynamically growing scope. This has first been noted in Kamp 1981, where a semantics was given in terms of intermediate representations, so-called Discourse Representation Structures. Groenendijk and Stokhof replace these structures by introducing a dynamics into the evaluation of a formula, as proposed in Dynamic Logic (DL). An existential quantifier is translated as a random assignment “$x \leftarrow\ ?$” of DL, whose interpretation is a relation between assignments: it is the set of pairs $\langle \beta ,\gamma \rangle$ such that $\beta(y) = \gamma(y)$ for all $y \ne x$ (in symbols $\beta \sim_x \gamma$). The translation of the sentence “A man walks.” is
 
-- (1) $\langle x \leftarrow ?\rangle \mathop{\mathrm{man}}'(x) \wedge \mathop{\mathrm{walk}}'(x)$
+* (1) $\langle x \leftarrow ?\rangle \mathop{\mathrm{man}}'(x) \wedge \mathop{\mathrm{walk}}'(x)$
 
 This is a proposition, hence interpreted as a set. One can however, push the dynamicity even lower, and make all meanings relational. Then “A man walks.” is interpreted by the ‘program’
 
-- (2) $x \leftarrow ?; \mathop{\mathrm{man}}'(x)?; \mathop{\mathrm{walk}}'(x)?$
+* (2) $x \leftarrow ?; \mathop{\mathrm{man}}'(x)?; \mathop{\mathrm{walk}}'(x)?$
 
 Here, $\mathop{\mathrm{man}}'(x)?$ uses the test constructor “$?$”: $\phi ?$ is the set of all $\langle \beta ,\beta \rangle$ such that *β* satisfies *φ*. The meaning of the entire program (2) therefore also is a relation between assignments. Namely, it is the set $R$ of all pairs $\langle \beta ,\gamma \rangle$ where $\beta \sim_x \gamma$, and $\gamma(x)$ walks and is a man. The meaning of (1) by contrast is the set of all *β* such that some $\langle \beta ,\gamma \rangle \in R$. Existential quantifiers thus have ‘side effects’: the change in assignment is never undone by a quantifier over a different variable. Hence the open-endedness to the right of the existential. This explains the absence of brackets in (1). For an overview of dynamic semantics see Muskens *et al.* 1997.
 
@@ -224,12 +225,12 @@ where $\mathbf{A}$ stands for the universal path quantifier in CTL.
 
 Finally there is the KARO approach by Van Linder et al. (Van der Hoek *et al.* 1998, Meyer *et al.* 1999)[^meyer-1999][^hoek-1998], which takes dynamic logic as a basis instead of a temporal logic. First a core is built, consisting of the language of propositional dynamic logic augmented with modal operators for knowledge $(\mathbf{K})$, belief $(\mathbf{B})$ and desire $(\mathbf{D})$ as well as an operator $(\mathbf{A})$ that stands for ability to perform an action. Next the language is extended mostly by abbreviations (definitions in terms of the other operators) to get a fully-fledged BDI-like logic. The most prominent operators are:
 
-- *opportunity* to do an action (meaning that there is a way the action can be executed leading to a next state)
-- *practical possibility* to do an action with respect to an assertion (the conjunction of ability and opportunity of doing the action, together with the statement that the execution of the action leads to the truth of the assertion)
-- *can* do an action with respect to an assertion (knowing to have the practical possibility to do the action with respect to the assertion at hand)
-- *realizability* of an assertion (the existence of a plan, i.e. a sequence of atomic actions, which the agent has the practical possibility to perform with respect to the assertion at hand)
-- *goal* with respect to an assertion (the conjunction of the assertion being desirable, not true yet, but realizable)
-- *possibly intend* to do an action with respect to an assertion (expressing that the agent can do the action with respect to the assertion of which he knows it to be a goal of his)
+* *opportunity* to do an action (meaning that there is a way the action can be executed leading to a next state)
+* *practical possibility* to do an action with respect to an assertion (the conjunction of ability and opportunity of doing the action, together with the statement that the execution of the action leads to the truth of the assertion)
+* *can* do an action with respect to an assertion (knowing to have the practical possibility to do the action with respect to the assertion at hand)
+* *realizability* of an assertion (the existence of a plan, i.e. a sequence of atomic actions, which the agent has the practical possibility to perform with respect to the assertion at hand)
+* *goal* with respect to an assertion (the conjunction of the assertion being desirable, not true yet, but realizable)
+* *possibly intend* to do an action with respect to an assertion (expressing that the agent can do the action with respect to the assertion of which he knows it to be a goal of his)
 
 The framework furthermore has special actions $\lcommit$ and $\luncommit$ to control the agent’s commitments. The semantics of these actions is such that the agent obviously can only commit to an action *α* if there is good reason for it, *viz*. that there is a possible intention of *α* with a known goal *φ* as result. Furthermore the agent cannot uncommit to a certain action *α* that is part of the agent’s commitments, as long there is a good reason for it to be committed to *α*, i.e. as long as there is some possible intention where *α* is involved. This results in having the following validities in KARO: (Here $\mathbf{I}(\alpha, \phi)$ denotes the possibly intend operator and $\mathbf{Com}(\alpha)$ is an operator that expresses that the agent is committed to the action *α*, which is similar to Cohen & Levesque’s intention-to-do operator $\lintend_1$ in Cohen and Levesque 1990.)
 
@@ -261,11 +262,7 @@ In this entry we have briefly reviewed the history of the logic of action, in ph
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-action). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-action/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-action&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-action/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-action" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-action/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-action&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-action/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -273,7 +270,7 @@ In this entry we have briefly reviewed the history of the logic of action, in ph
 
 ## Related Entries
 
-events | frame problem | logic: dynamic epistemic | logic: non-monotonic | logic: propositional dynamic | logic: temporal | semantics: dynamic | situations: in natural language semantics | speech acts
+[events](../e/events.md) | [frame problem](../f/frame-problem.md) | [logic: dynamic epistemic](../d/dynamic-epistemic.md) | [logic: non-monotonic](../l/logic-nonmonotonic.md) | [logic: propositional dynamic](../l/logic-dynamic.md) | [logic: temporal](../l/logic-temporal.md) | [semantics: dynamic](../d/dynamic-semantics.md) | [situations: in natural language semantics](../s/situations-semantics.md) | [speech acts](../s/speech-acts.md)
 
 ## Notes（原文脚注）
 
@@ -367,7 +364,7 @@ events | frame problem | logic: dynamic epistemic | logic: non-monotonic | logic
 
 [^heim-1983]: Heim, I., 1983, “On the projection problem for presuppositions”, in M. Barlow, D. Flickinger and D. Westcoat (eds.), *Proceedings of the 2nd West Coast Conference on Formal Linguistics*, Stanford, CA: Stanford University, pp. 114–126.
 
-[^hendricks-2006]: Hendricks, V. and J. Symons, J., 2006, “Epistemic Logic”, in *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/logic-epistemic/](https://plato.stanford.edu/archives/spr2009/entries/logic-epistemic/)>.
+[^hendricks-2006]: Hendricks, V. and J. Symons, J., 2006, “Epistemic Logic”, in *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/logic-epistemic/](../l/logic-epistemic.md)>.
 
 [^hennessy-1980]: Hennessy, M. and Milner, R., 1980, “On Observing Nondeterminism and Concurrency”, in *Proceedings ICALP ‘80* (Lecture Notes in Computer Science: 85), Berlin: Springer, pp. 295–309.
 
@@ -501,7 +498,7 @@ events | frame problem | logic: dynamic epistemic | logic: non-monotonic | logic
 
 [^thielscher-2005]: Thielscher, M., 2005, *Reasoning Robots, The Art and Science of Programming Robotic Agents*, Dordrecht: Springer.
 
-[^thomason-2003]: Thomason, R., 2003, “Logic and Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/logic-ai/](https://plato.stanford.edu/archives/spr2009/entries/logic-ai/)>.
+[^thomason-2003]: Thomason, R., 2003, “Logic and Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/logic-ai/](../l/logic-ai.md)>.
 
 [^turing-1949]: Turing, A. M., 1949, “On Checking a Large Routine”, Report of a Conference on High-Speed Automatic Calculating Machines, Cambridge: University Mathematical Laboratory, pp. 67–69.
 

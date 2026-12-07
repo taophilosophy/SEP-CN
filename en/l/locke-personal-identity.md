@@ -1,4 +1,5 @@
 # Locke on Personal Identity
+
 **First published Mon Feb 11, 2019; substantive revision Mon Sep 29, 2025**
 
 *Gordon-Roth, Jessica*
@@ -273,22 +274,18 @@ Locke’s discussion of personal identity is central to the current debate over 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=locke-personal-identity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/locke-personal-identity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=locke-personal-identity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/locke-personal-identity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=locke-personal-identity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/locke-personal-identity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=locke-personal-identity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/locke-personal-identity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- *[Author Meets Critics on “Locke’s Moral Man”](https://philosophymodsquad.wordpress.com/2013/07/01/this-week-on-the-mod-squad-author-meets-critics-on-lockes-moral-man/)*, July 2013 discussion of LoLordo’s book at The Mod Squad (Modern Philosophy Group Blog).
-- [John Locke Bibliography](https://web.archive.org/web/20241212140940/https://openpublishing.psu.edu/locke/bib/index.html), part of the *John Locke Resources* site, maintained by John C. Attig.
-- [The John Locke Society](https://thejohnlockesociety.com/)
-- Tabb, Kathryn, [description of in-progress book *Agents and Patients: John Locke’s Ethics of Thinking*](https://www.kathryntabb.com/research.html)
+* *[Author Meets Critics on “Locke’s Moral Man”](https://philosophymodsquad.wordpress.com/2013/07/01/this-week-on-the-mod-squad-author-meets-critics-on-lockes-moral-man/)*, July 2013 discussion of LoLordo’s book at The Mod Squad (Modern Philosophy Group Blog).
+* [John Locke Bibliography](https://web.archive.org/web/20241212140940/https://openpublishing.psu.edu/locke/bib/index.html), part of the *John Locke Resources* site, maintained by John C. Attig.
+* [The John Locke Society](https://thejohnlockesociety.com/)
+* Tabb, Kathryn, [description of in-progress book *Agents and Patients: John Locke’s Ethics of Thinking*](https://www.kathryntabb.com/research.html)
 
 ## Related Entries
 
-animalism | Clarke, Samuel | Cockburn, Catharine Trotter | consciousness: seventeenth-century theories of | Descartes, René | Hume, David | Leibniz, Gottfried Wilhelm | Locke, John | Locke, John: moral philosophy | personal identity
+[animalism](../a/animalism.md) | [Clarke, Samuel](../c/clarke.md) | [Cockburn, Catharine Trotter](../c/cockburn.md) | [consciousness: seventeenth-century theories of](../c/consciousness-17th.md) | [Descartes, René](../d/descartes.md) | [Hume, David](../h/hume.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Locke, John](../l/locke.md) | [Locke, John: moral philosophy](../l/locke-moral.md) | [personal identity](../i/identity-personal.md)
 
 ### Acknowledgments
 

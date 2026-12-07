@@ -2,7 +2,7 @@
 
 > （《lewis-metaphysics》词条补充材料，源：plato.stanford.edu/entries/lewis-metaphysics/counterpart-sem.html）
 
-#### Supplement to David Lewis’s Metaphysics
+## Supplement to David Lewis’s Metaphysics
 
 ## Counterpart-theoretic Semantics for Quantified Modal Logic
 
@@ -49,7 +49,7 @@ As we will see, in each case one can argue that the non-standard feature should 
 
 ### Non-equivalence
 
-In propositional modal logic, there is a well-known correspondence between modal schemas and properties of the accessibility relation: $\Box A \rightarrow \Box \Box A$ is valid on a relational frame iff the accessibility relation is transitive; $A \rightarrow \Box \Diamond A$ is valid iff the relation is symmetric; and so on. In Lewis’s semantics, these results do not carry over to quantified modal logic. For example, $\Box A \rightarrow \Box \Box A$ can be invalid even though the accessibility relation is transitive, provided that the counterpart relation is intransitive.
+In propositional [modal logic](../l/logic-modal.md), there is a well-known correspondence between modal schemas and properties of the accessibility relation: $\Box A \rightarrow \Box \Box A$ is valid on a relational frame iff the accessibility relation is transitive; $A \rightarrow \Box \Diamond A$ is valid iff the relation is symmetric; and so on. In Lewis’s semantics, these results do not carry over to quantified modal logic. For example, $\Box A \rightarrow \Box \Box A$ can be invalid even though the accessibility relation is transitive, provided that the counterpart relation is intransitive.
 
 In the main entry, we mentioned that this might be seen as an advantage of counterpart semantics, since it allows for a resolution of puzzles like the Chisholm-Chandler paradox, where we seem to have an intuitive counterexample to $\Box A \rightarrow \Box \Box A$. Counterpart semantics promises to vindicate the intuition without assuming that metaphysical accessibility is not an equivalence relation.
 
@@ -125,4 +125,4 @@ An advantage of reading the box as weak necessity is that we don’t need to thi
 
 From a technical perspective, an easy way to avoid all complications arising from missing counterparts is to stipulate that—perhaps for certain applications—every individual at every world has a counterpart at every world. This move resembles assuming constant domains in Kripke semantics. It makes the “weak” reading of the box equivalent to the “strong” reading. Like in Kripke semantics, the assumption simplifies the logic, but may be regarded as philosophically problematic. To avoid rendering $\forall x \Box \exists y (x=y)$ valid, one may add that the quantifiers only range over some of the individuals at the relevant world, distinguishing between an “inner” and an “outer domain” (see e.g., Forbes 1982; Forbes 1985; Kracht & Kutz 2002; Varzi 2020).
 
-One can also replace Lewis’s weak reading of the box by a strong reading without assuming that everything has a counterpart at every world. Instead, one can assume that when modal operators shift the point of evaluation to another world, then the relevant terms either pick out a counterpart of their previous referent at that world, or they become empty. One then has a range of familiar options from free logic for how to interpret formulas with empty terms. (See e.g., Stalnaker 1994 and Schwarz 2012; also Ramachandran 1989 for a related approach.)
+One can also replace Lewis’s weak reading of the box by a strong reading without assuming that everything has a counterpart at every world. Instead, one can assume that when modal operators shift the point of evaluation to another world, then the relevant terms either pick out a counterpart of their previous referent at that world, or they become empty. One then has a range of familiar options from [free logic](../l/logic-free.md) for how to interpret formulas with empty terms. (See e.g., Stalnaker 1994 and Schwarz 2012; also Ramachandran 1989 for a related approach.)

@@ -1,4 +1,5 @@
 # James Mill
+
 **First published Wed Nov 30, 2005; substantive revision Fri Aug 16, 2024**
 
 *Ball, Terence, Loizides, Antis*
@@ -187,21 +188,17 @@ Although right in one respect, Barry’s and Ryan’s reassessments are rather w
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james-mill). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/james-mill/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=james-mill&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/james-mill/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james-mill" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/james-mill/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=james-mill&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/james-mill/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Works of James Mill](http://oll.libertyfund.org/people/james-mill), available at Online Library of Liberty (oll.libertyfund.org).
-- [James Mill’s ](https://arts.st-andrews.ac.uk/intellectualhistory/exhibits/show/mill-cpb/intro)*[Commonplace Books](https://arts.st-andrews.ac.uk/intellectualhistory/exhibits/show/mill-cpb/intro)*, available at Intellectual History Archive of the University of St. Andrews
-- [Elements of Political Economy](http://socserv2.mcmaster.ca/%7Eecon/ugcm/3ll3/milljames/elements.html), 3rd edition, 1844.
+* [Works of James Mill](http://oll.libertyfund.org/people/james-mill), available at Online Library of Liberty (oll.libertyfund.org).
+* [James Mill’s ](https://arts.st-andrews.ac.uk/intellectualhistory/exhibits/show/mill-cpb/intro)*[Commonplace Books](https://arts.st-andrews.ac.uk/intellectualhistory/exhibits/show/mill-cpb/intro)*, available at Intellectual History Archive of the University of St. Andrews
+* [Elements of Political Economy](http://socserv2.mcmaster.ca/%7Eecon/ugcm/3ll3/milljames/elements.html), 3rd edition, 1844.
 
 ## Related Entries
 
-Bentham, Jeremy | consequentialism | democracy | liberalism | Mill, John Stuart | Scottish Philosophy: in the 18th Century
+[Bentham, Jeremy](../b/bentham.md) | [consequentialism](../c/consequentialism.md) | [democracy](../d/democracy.md) | [liberalism](../l/liberalism.md) | [Mill, John Stuart](../m/mill.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md)
 
 [^james-mill-1806]: (1806) Letter to William Forbes, 7 July 1806, in Anna J. Mill, 1976. ‘The Education of John—Further evidence’, *Mill Newsletter*, 11 (1): 10–14 at 10–11.
 

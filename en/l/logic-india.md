@@ -1,4 +1,5 @@
 # Logic in Classical Indian Philosophy
+
 **First published Tue Apr 19, 2011; substantive revision Wed Aug 23, 2023**
 
 *Gillon, Brendan*
@@ -32,7 +33,7 @@ The *Yamaka* (*Couplets*) is the sixth of the seven works comprising the Therav�
 The *Yamaka* comprises ten chapters, most with up to three sections. Each chapter asks for various pairs, or *yamakas*, of terms falling under the chapter’s rubric whether or not the corresponding universal categorical proposition holds. Here is chapter 2, section 1, in schematic form:
 
 | 1.1 Are all M MA? | 5.1 Are all -M -MA? |
-| --- | --- |
+| ----------------- | ------------------- |
 | 1.2 Are all MA M? | 5.2 Are all -MA -M? |
 | 2.1 Are all M MA? | 6.1 Are all -M -MA? |
 | 2.2 Are all A SA? | 6.2 Are all -SA -A? |
@@ -48,29 +49,29 @@ where M is matter, A is aggregate, MA is matter-aggregate and SA sensation aggre
 The *Kathā-vatthu* (*Points of controversy*) is the fifth of the seven canonical Abhidhamma works in the Theravāda tradition. Unlike the *Yamaka*, the *Kathā-vatthu* consists of arguments. The arguments are designed to show the inconsistency of some two hundred propositions which are at odds with the views of the Theravādins. The kind of arguments found in the text is well exemplified in the following often cited passage, where the Theravādin questions his opponent, here a Pudgalavādin, about whether or not the soul is known truly and ultimately.
 
 | Sthaviravādin: | Is the soul known truly and ultimately? |
-| --- | --- |
+| -------------- | --------------------------------------- |
 | Pudgalavādin: | Yes. |
 | Sthaviravādin: | Is the soul known truly and ultimately just like any ultimate fact? |
 | Pudgalavādin: | No. |
 | Sthaviravādin: | Acknowledge your refutation, |
-|   | If the soul is known truly and ultimately, then indeed, good sir, you should also say that the soul is known truly and ultimately just like any ultimate fact. |
-|   | What you say here is wrong: namely, that we ought to say (a) that the soul is known truly and ultimately; but we ought not to say (b) that the soul is known truly and ultimately just like any ultimate fact. |
-|   | If the latter statement (b) cannot be admitted, then indeed the former statement (a) should not be admitted. |
-|   | It is wrong to affirm the former statement (a) and to deny the latter (b). |
+| | If the soul is known truly and ultimately, then indeed, good sir, you should also say that the soul is known truly and ultimately just like any ultimate fact. |
+| | What you say here is wrong: namely, that we ought to say (a) that the soul is known truly and ultimately; but we ought not to say (b) that the soul is known truly and ultimately just like any ultimate fact. |
+| | If the latter statement (b) cannot be admitted, then indeed the former statement (a) should not be admitted. |
+| | It is wrong to affirm the former statement (a) and to deny the latter (b). |
 
 One easily abstracts from this the following form,
 
 | Sthaviravādin: | Is A B? |
-| --- | --- |
+| -------------- | ------- |
 | Pudgalavādin: | Yes. |
 | Sthaviravādin: | Is C D? |
 | Pudgalavādin: | No. |
 | Sthaviravādin: | Acknowledge your refutation, |
-|   | If A is B, then C is D. |
-|   | What you say here is wrong: namely, that |
-|   | A is B but that C is not D. |
-|   | If C is not D, then A is not B. |
-|   | It is wrong that A is B and C is not D. |
+| | If A is B, then C is D. |
+| | What you say here is wrong: namely, that |
+| | A is B but that C is not D. |
+| | If C is not D, then A is not B. |
+| | It is wrong that A is B and C is not D. |
 
 Indeed, this form is repeatedly instantiated throughout Book 1, Chapter 1.
 
@@ -133,7 +134,7 @@ What emerges from the passages of the *Vaiśeṣika-sūtra* and the *Ṣaṣṭi
 inferential syllogism
 
 | proposition: | p has S |
-| --- | --- |
+| ------------ | ------- |
 | reason: | because p has H. |
 | relation: | A relation which possessors of H bear to possessors of S. |
 
@@ -166,7 +167,7 @@ The *Caraka-saṃhitā* (CS 3.8.31), like the *Nyāya-sūtra* (NS 1.1.32), takes
 canonical syllogism (analogical)
 
 | proposition: | The soul is eternal |
-| --- | --- |
+| ------------ | ------------------- |
 | reason: | because of being un-produced. |
 | example: | Space is unproduced and it is eternal. |
 | application: | And just as space is unproduced, so is the soul. |
@@ -183,10 +184,10 @@ The only argument to appear in a form with five parts is given in the fourth, or
 canonical syllogism (deductively valid)
 
 | proposition: | The self is eternal |
-| --- | --- |
+| ------------ | ------------------- |
 | reason: | because it is not perceptible by the senses. |
 | example: | Space, because of not being perceptible by senses, is eternal. |
-|   | **Everything** which is not perceptible by senses is eternal. |
+| | **Everything** which is not perceptible by senses is eternal. |
 | application: | And the self is not perceptible by senses. |
 | conclusion: | Could the self possibly be non-eternal? |
 
@@ -197,7 +198,7 @@ When we turn to the *Rúshí lùn*, customarily referred to as the *Tarka-śāst
 canonical syllogism (analogical)
 
 | proposition: | Sound is not eternal |
-| --- | --- |
+| ------------ | -------------------- |
 | reason: | because, arising due to an effort, it arises immediately. |
 | example: | **As** a clay vessel, arising due to an effort, and having arisen, perishes, |
 | application: | sound too is that way. |
@@ -210,7 +211,7 @@ What the text’s author advocates instead are syllogisms which are in fact dedu
 canonical syllogism (deductively valid)
 
 | proposition: | Sound is not eternal |
-| --- | --- |
+| ------------ | -------------------- |
 | reason: | because, arising due to an effort, it arises immediately. |
 | example: | If a thing is eternal, (then) it does not arise due to an effort. For example, space is eternal and does not arise due to an effort. |
 | application: | Sound too is not that way. |
@@ -230,10 +231,10 @@ Finally we come to Vasubandhu’s *Vāda-vidhi*. Here the endorsed argument reta
 canonical syllogism (deductively valid): Vasubandhu
 
 | proposition: | p has S |
-| --- | --- |
+| ------------ | ------- |
 | reason: | because p has H. |
 | example: | That which has H has S, like d. |
-|   | (where d, distinct from p, has properties H and S). |
+| | (where d, distinct from p, has properties H and S). |
 
 It harks back to the form of the inferential syllogism mentioned earlier in our discussion of the *Ṣaṣṭi-tantra* and the *Vaiśeṣika-sūtra*. However, there is one crucial difference: Vasubandhu is absolutely clear that the example statement expresses an indispensability relation (*a-vinā-bhāva*: lit. *not existing without*, or *sine qua non*). As is clear, instances of this schema are deductively valid arguments.
 
@@ -262,7 +263,7 @@ Dignāga apparently enlarges the form of Vasubandhu’s canonical syllogism. Eve
 canonical syllogism (deductively valid): Dignāga
 
 | thesis: | Sound is non-eternal |
-| --- | --- |
+| ------- | -------------------- |
 | reason: | because it is immediately connected with an effort. |
 | similarity example: | That which is immediately connected with an effort is observed to be non-eternal, like a pot. |
 | dissimilarity example: | That which is eternal is observed not to be immediately connected with an effort, like space. |
@@ -274,12 +275,12 @@ Dignāga’s canonical syllogism, like that of Vasubandhu, has neither an applic
 Perhaps most original in Dignāga’s work on argument and inference is what he called the *wheel of reasons* (*hetu-cakra*), an equivalent alternative to the three forms of reason (*tri-rūpa-hetu*). It comprises a three by three matrix, which distinguishes a proper from an improper reason. It specifies, on the one hand, the three cases of the reason (*hetu*) occurring in some, none, or all of subject-like things (*sa-pakṣa*), and, on the other, the three cases of the reason (*hetu*) occurring in some, none, or all of subject-unlike things (*vi-pakṣa*). Letting H be the reason, S the subject-like things and $\bar{\mbox{S}}$ the subject-unlike things, we obtain the following table.
 
 | H occurs in: | all S | all S | all S |
-| --- | --- | --- | --- |
-|   | all $\bar{\mbox{S}}$ | no $\bar{\mbox{S}}$ | some $\bar{\mbox{S}}$ |
+| ------------ | ----- | ----- | ----- |
+| | all $\bar{\mbox{S}}$ | no $\bar{\mbox{S}}$ | some $\bar{\mbox{S}}$ |
 | H occurs in: | no S | no S | no S |
-|   | all $\bar{\mbox{S}}$ | no $\bar{\mbox{S}}$ | some $\bar{\mbox{S}}$ |
+| | all $\bar{\mbox{S}}$ | no $\bar{\mbox{S}}$ | some $\bar{\mbox{S}}$ |
 | H occurs in: | some S | some S | some S |
-|   | all $\bar{\mbox{S}}$ | no $\bar{\mbox{S}}$ | some $\bar{\mbox{S}}$ |
+| | all $\bar{\mbox{S}}$ | no $\bar{\mbox{S}}$ | some $\bar{\mbox{S}}$ |
 
 Dignāga identified the syllogisms corresponding to the top and bottom cases of the middle column as good syllogisms and those corresponding to the other cases as bad.
 
@@ -294,7 +295,7 @@ That said, it is nonetheless perfectly reasonable to exclude some deductively va
 A good reason for Dignāga to retain an example phrase in the example statements of his canonical syllogism would be to exclude syllogisms which are patently unpersuasive, even though, like circular syllogisms, they are deductively valid. Consider the following argument:
 
 | thesis: | Sound is eternal |
-| --- | --- |
+| ------- | ---------------- |
 | reason: | because it is audible. |
 | similarity example: | Whatever is audible is eternal. |
 
@@ -323,7 +324,7 @@ Starting with Dignāga, those interested in logic started to add the particle *e
 three forms of reason (tri-rūpa-hetu)
 
 | first form: | the reason’s definite (*eva*) existence in the subject; |
-| --- | --- |
+| ----------- | ------------------------------------------------------- |
 | second form: | the reason’s existence in subject-like things only (*eva*); |
 | third form: | the reason’s utter (*eva*) non-existence in subject-unlike things. |
 
@@ -334,7 +335,7 @@ Ideas on the nature of reasoning and argumentation very similar to those of Dign
 canonical syllogism (deductively valid): Praśastapāda
 
 | proposition: | Wind is a substance [266] |
-| --- | --- |
+| ------------ | ------------------------- |
 | reason: | because it possesses action. [268] |
 | example: | That which possesses movement is observed to be a substance, like an arrow. [278] |
 | application: | And in the same way wind possesses action. [281] |
@@ -364,20 +365,16 @@ Though the canonical syllogism is central to the development of reflection on ar
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-india). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-india/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-india&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-india/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography of Indian Philosophies](https://web.archive.org/web/20200102063233/http://faculty.washington.edu/kpotter/) by Karl Potter, written for the *Encyclopedia of Indian Philosophies*, maintained by Christine Keyt.
-- Please contact the author with any suggestions about other sites.
+* [Bibliography of Indian Philosophies](https://web.archive.org/web/20200102063233/http://faculty.washington.edu/kpotter/) by Karl Potter, written for the *Encyclopedia of Indian Philosophies*, maintained by Christine Keyt.
+* Please contact the author with any suggestions about other sites.
 
 ## Related Entries
 
-Dharmakīrti | Kumārila | Nāgārjuna | Vasubandhu
+[Dharmakīrti](../d/dharmakiirti.md) | [Kumārila](../k/kumaarila.md) | [Nāgārjuna](../n/nagarjuna.md) | [Vasubandhu](../v/vasubandhu.md)
 
 ### Acknowledgments
 
@@ -605,7 +602,7 @@ I am grateful to Shoryu Katsura for comments on two previous versions of this en
 
 [^kieffer-pulz-1997]: Kieffer-Pulz, Petra and Hartmann, Jens-Uwe (eds.), 1997, *Bauddhavidyāsudhākaraḥ: Studies in Honour of Heinz Bechert on the Occasion of His 65ᵗʰ Birthday*, Swisttal-Odendorf, Indica et Tibetica Verlag (*Monographien zu den Sprachen und Literaturen des indo-tibetischen Kulturraumes*: 30).
 
-[^lamotte-1935]: Lamotte, Étienne (ed.) (trans.), 1935, *Saṁdhi-nirmocana-sūtra*: *L’explication des mystères* (*Texte Tibétain édité et traduit*), Louvain, Université de Louvain (*Recueil de travaux publiés par les membres des Conférences d’Histoire et de Philologie*: 2^{*e*} Série, 34³ Fascicule).
+[^lamotte-1935]: Lamotte, Étienne (ed.) (trans.), 1935, *Saṁdhi-nirmocana-sūtra*: *L’explication des mystères* (*Texte Tibétain édité et traduit*), Louvain, Université de Louvain (*Recueil de travaux publiés par les membres des Conférences d’Histoire et de Philologie*: 2<sup>*e*</sup> Série, 34³ Fascicule).
 
 [^lang-1996]: Lang, Karen, 1996, “*Yamaka*,” in Potter (ed.): ch. 12.
 

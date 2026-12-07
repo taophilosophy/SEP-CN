@@ -1,4 +1,5 @@
 # Clarence Irving Lewis
+
 **First published Tue Sep 25, 2007; substantive revision Mon May 19, 2025**
 
 *Hunter, Bruce*
@@ -183,7 +184,7 @@ $P$ = There is a doorknob before one. $M$ = One’s fingers have been permanentl
 to be true and:
 
 > | $(S \amp A) \rightarrow(h)E$ | = | If one were to seem to see a doorknob and have the experience of reaching out with one’s hand, then, in all likelihood, one would seem to feel something and round. |
-> | --- | --- | --- |
+> | ---------------------------- | - | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 to be false. However, Lewis (1948a) also gives a second, less clear cut, but perhaps more promising, response: when we break down the possible scenarios in Chisholm’s counterexample in detail, the challenge fails. First, in normal cases where $M$, “One’s fingers have been permanently anaesthetized” manifests itself by affecting the sensory cues and making $S_1$ “one seems to have tingly, numb fingers” true, in addition to $S$ “one seems to see a doorknob”, $(S \amp S_1 \amp A) \rightarrow$ not $(h)E$ might indeed be true, but, as Lewis emphasizes, it is consistent with $(S \amp A) \rightarrow(h)E$. Second, in other scenarios where the truth of $M$ somehow doesn’t affect the sensory cues and is recent enough to have not (yet) significantly altered the patterns in the data D, e.g. of instances of $E$ usually following $S$ and $A, (S \amp A) \rightarrow(h)E$ remains true when $P$ and $M$ are true. That’s because in such cases $(S \amp A) \rightarrow(h)E$ is still supported by the extant data of experience and memory D in accord with the *a priori* rules, despite the truth of $M$. Further, the reliability of that probability assessment is still warranted by the data and rules for judging reliability, although $M$ might affect the actual reliability of the probability assessment in the cases at hand, and might eventually affect the actual frequency of $E$ over time. Of course, there may be occasional failures, but, as Lewis notes, the probabilistically qualified subjunctive $(S \amp A) \rightarrow (h)E$ is compatible with occasional failures of prediction. (Much depends here on Lewis’ own questionable understanding of probability and counterfactuals. ) Finally, there are yet different (and more bizarre) cases where the longstanding truth of $M$ when $P$ was true in the past didn’t affect the sensory cues but significantly affected the pattern with $E$, making D1, e.g. $E$ not usually following $S$ and $A$ in recalled instances, the actual empirical data, rather than D as in the second case. However, in these scenarios it seems that D1 wouldn’t have led us to expect $E$ upon $S$ and $A$. Yet, that expectation is constitutive in part of our objective thought $P$, and thus, as Firth (1950)[^firth-1950] suggests, the failure of the sensory conditional $(S \amp A) \rightarrow(h)E$ to hold relative to D1 is arguably irrelevant to its entailment by the thought we express by “P”.
 
@@ -239,19 +240,15 @@ Respect for the autonomy of others implies respect for their pursuit of their ow
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lewis-ci). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lewis-ci/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lewis-ci&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lewis-ci/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lewis-ci" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lewis-ci/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lewis-ci&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lewis-ci/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Clarence Irving Lewis](http://www.iep.utm.edu/l/lewisci.htm), by Eric Dayton, in the *Internet Encyclopedia of Philosophy*
+* [Clarence Irving Lewis](http://www.iep.utm.edu/l/lewisci.htm), by Eric Dayton, in the *Internet Encyclopedia of Philosophy*
 
 ## Related Entries
 
-analytic/synthetic distinction | *a priori* justification and knowledge | certainty | Chisholm, Roderick | cognitivism vs. non-cognitivism, moral | conditionals: counterfactual | Goodman, Nelson | justification, epistemic: foundationalist theories of | logic: inductive | logic: modal | logical consequence | logical positivism | naturalism: moral | pragmatism | probability, interpretations of | qualia | Quine, Willard Van Orman | value: intrinsic vs. extrinsic
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [*a priori* justification and knowledge](../a/apriori.md) | [certainty](../c/certainty.md) | [Chisholm, Roderick](../c/chisholm.md) | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [conditionals: counterfactual](../c/counterfactuals.md) | [Goodman, Nelson](../g/goodman.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [logic: inductive](../l/logic-inductive.md) | [logic: modal](../l/logic-modal.md) | [logical consequence](../l/logical-consequence.md) | logical positivism | [naturalism: moral](../n/naturalism-moral.md) | [pragmatism](../p/pragmatism.md) | [probability, interpretations of](../p/probability-interpret.md) | [qualia](../q/qualia.md) | [Quine, Willard Van Orman](../q/quine.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md)
 
 [^lewis-ci-1918]: 1918 [1960]. *A Survey of Symbolic Logic*, Berkeley: University of California Press; reprinted, New York: Dover Publications, 1960, with the omission of Chapters 5–6. [[Lewis 1918 available online](https://archive.org/details/asurveyofsymboli00lewiuoft)]
 

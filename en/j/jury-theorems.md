@@ -1,4 +1,5 @@
 # Jury Theorems
+
 **First published Wed Nov 17, 2021**
 
 *Dietrich, Franz, Spiekermann, Kai*
@@ -21,10 +22,10 @@ Jury theorems are mathematical theorems of the following general structure:
 
 This schematic statement contains several parameters, filled in differently by different jury theorems. The first and simplest jury theorem goes back to French enlightenment philosopher and mathematician Marie Jean Antoine Nicolas de Caritat, Marquis de Condorcet. In Condorcet’s (1785)[^condorcet-1785] theorem,
 
-- the choice problem is binary, like the guilty-or-innocent problem of juries;
-- the voting procedure is majority voting;
-- the premises on individuals are competence and independence assumptions of particularly simple kinds;
-- the conclusion is that “crowds are wise” in the twofold sense that the probability of a correct group decision (i) increases in group size and (ii) converges to one as group size approaches infinity.
+* the choice problem is binary, like the guilty-or-innocent problem of juries;
+* the voting procedure is majority voting;
+* the premises on individuals are competence and independence assumptions of particularly simple kinds;
+* the conclusion is that “crowds are wise” in the twofold sense that the probability of a correct group decision (i) increases in group size and (ii) converges to one as group size approaches infinity.
 
 These two Condorcetian “wisdom of crowds” conclusions have considerably shaped the field, because they reappear (partly or fully) in many other jury theorems, whilst being controversial. The research programme of the jury theorem literature is partly an attempt to place one or both Condorcetian conclusions on improved premises, and partly an attempt to derive jury theorems reaching rival conclusions, such as the optimality of some finite and possibly small group size (against Condorcet’s first conclusion) or the fallibility of asymptotically large bodies (against Condorcet’s second conclusion).
 
@@ -90,11 +91,11 @@ Although “increases” should be read as “weakly increases” in Condorcet�
 
 A tempting mistake is to believe that votes are probabilistically independent as soon as they are *causally* independent, i.e., do not affect one another. Votes are often causally independent: secret voting prevents someone’s vote from influencing someone else’s vote. Sometimes not only the votes (or voting acts), but even the individuals more broadly (their reasonings, perspectives, knowledge, votes, etc.) are causally independent. This happens if individuals do not deliberate or otherwise interact—a rare, but possible scenario. Deliberation immediately creates causal dependence between individuals, but not between their (secret) votes.
 
-Causal independence (between votes or even individuals) by no means makes votes *probabilistically* independent, since common causes create correlations. This fact will be obvious to empirical scientists, statisticians, or causal-network theorists; see, for instance, the entry on Reichenbach’s common cause principle, as well as Reichenbach (1956)[^reichenbach-1956], Pearl (2000)[^pearl-2000] and Dietrich and List (2004) on common causes in jury theorems. Common causes of votes are factors influencing two or more votes. They exist in abundance. Voters are usually exposed to
+Causal independence (between votes or even individuals) by no means makes votes *probabilistically* independent, since common causes create correlations. This fact will be obvious to empirical scientists, statisticians, or causal-network theorists; see, for instance, the entry on [Reichenbach’s common cause principle](../p/physics-Rpcc.md), as well as Reichenbach (1956)[^reichenbach-1956], Pearl (2000)[^pearl-2000] and Dietrich and List (2004) on common causes in jury theorems. Common causes of votes are factors influencing two or more votes. They exist in abundance. Voters are usually exposed to
 
-- shared evidence, such as witness reports;
-- shared perspective-shaping influences, coming from a shared language, shared concepts, a shared methodology, or shared hypotheses;
-- shared contextual influences that are unrelated to the decision task yet affect judgment skills, such as noise or heat.
+* shared evidence, such as witness reports;
+* shared perspective-shaping influences, coming from a shared language, shared concepts, a shared methodology, or shared hypotheses;
+* shared contextual influences that are unrelated to the decision task yet affect judgment skills, such as noise or heat.
 
 Unfortunately, the resulting correlations between votes—and ultimately between correctness events $R_{1},R_{2},\ldots$—are usually positive, which undermines diversity and reinforces tendencies and errors. Positive correlation between correctness events means: *given* that someone votes correctly, others are more likely to vote correctly. Why is the correlation positive? A correct judgment by, say, individual 1 (the event $R_{1}$) raises the probability that the common causes take a truth-conducive form (i.e., that evidence is non-misleading, contextual influences support judgmental skills, etc.), which in turn raises the probability that other individuals are correct (the events $R_{2},R_{3},\ldots$). Conversely, an error by individual 1 raises the probability of misleading common causes, which raises the probability of errors by others.
 
@@ -138,8 +139,8 @@ Unfortunately, the Conditional Jury Theorem maintains the unrealistic conclusion
 
 One might have hoped that the “conditional” premises CI and CC are jointly justified for at least *some* conditionalisation, i.e., *some* suitably designed facts variable $\mathbf{x}$. Then the Conditional Jury Theorem would rest on justified premises, and we could trust its conclusions. But a dilemma arises:
 
-- Conditional Independence is only plausible if one packs many facts into $\mathbf{x}$ (ideally all common causes).
-- Conditional Competence is only plausible if one packs few facts into $\mathbf{x}$ (ideally *no* facts, so that CC reduces to UC, the maximally plausible instance of CC).
+* Conditional Independence is only plausible if one packs many facts into $\mathbf{x}$ (ideally all common causes).
+* Conditional Competence is only plausible if one packs few facts into $\mathbf{x}$ (ideally *no* facts, so that CC reduces to UC, the maximally plausible instance of CC).
 
 Therefore, CI and CC require different conditionalisations. They are almost never justified *jointly*, but only justified *individually*, for different facts variables $\mathbf{x}$ (Dietrich 2008)[^dietrich-2008]. This is the fundamental tension between independence and competence. This tension lies not in a logical contradiction between both, but in the nature of realistic decision problems (for a potential exception, see Section 4.3).
 
@@ -175,14 +176,7 @@ The twofold evolution from the Conditional Jury Theorem is that the competence p
 
 Table 1 summarizes the three jury theorems.
 
-*Table 1. Three jury theorems compared*
-
-|   | *Condorcet’s Jury Theorem* | *Conditional Jury Theorem* | *Competence-Sensitive Jury Theorem* |
-| --- | --- | --- | --- |
-| *Premise 1* | Unconditional Independence | Conditional Independence | Conditional Independence |
-| *Premise 2* | Unconditional Competence | Conditional Competence | Tendency to Competence |
-| *Conclusion 1* | Increasing Reliability | Increasing Reliability | Increasing Reliability |
-| *Conclusion 2* | Asymptotic Infallibility | Asymptotic Infallibility | Asymptotic Fallibility |
+<table> <caption>Table 1. Three jury theorems compared</caption> <tbody> <tr> <td>&nbsp;</td> <td><em>Condorcet&rsquo;s <br /> Jury Theorem</em></td> <td><em>Conditional <br /> Jury Theorem</em></td> <td><em>Competence-Sensitive <br /> Jury Theorem</em></td> </tr> <tr> <td><em>Premise 1</em></td> <td>Unconditional <br /> Independence</td> <td>Conditional <br /> Independence</td> <td>Conditional <br /> Independence</td> </tr> <tr> <td><em>Premise 2</em></td> <td>Unconditional <br /> Competence</td> <td>Conditional <br /> Competence</td> <td>Tendency to <br /> Competence</td> </tr> <tr> <td><em>Conclusion&nbsp;1</em></td> <td>Increasing <br /> Reliability</td> <td>Increasing <br /> Reliability</td> <td>Increasing <br /> Reliability</td> </tr> <tr> <td><em>Conclusion&nbsp;2</em></td> <td>Asymptotic <br /> Infallibility</td> <td>Asymptotic <br /> Infallibility</td> <td>Asymptotic <br /> Fallibility</td> </tr> </tbody> </table>
 
 All theorems yield increasing reliability, but only the first two yield asymptotic infallibility. The independence assumption evolves from unconditional to conditional.
 
@@ -198,8 +192,8 @@ Figure 3 illustrates how the competence assumption evolves:
 
 Mathematically, the Competence-Sensitive Jury Theorem generalises the Conditional Jury Theorem, which generalises Condorcet’s Jury Theorem. Why?
 
-- The Competence-Sensitive Jury Theorem encompasses the Conditional Jury Theorem as a special case, the case when CC holds, because in this extreme case (of *always* competent voters) the theorem asserts asymptotic infallibility.[^note-11]
-- The Conditional Jury Theorem encompasses Condorcet’s Jury Theorem as a special case, obtained when plugging in a trivial facts variable $\mathbf{x}$ with only one possible value. Here the premises CI and CC reduce to Condorcet’s premises UI and UC, because conditionalising on facts that are certain is like not conditionalising at all.
+* The Competence-Sensitive Jury Theorem encompasses the Conditional Jury Theorem as a special case, the case when CC holds, because in this extreme case (of *always* competent voters) the theorem asserts asymptotic infallibility.[^note-11]
+* The Conditional Jury Theorem encompasses Condorcet’s Jury Theorem as a special case, obtained when plugging in a trivial facts variable $\mathbf{x}$ with only one possible value. Here the premises CI and CC reduce to Condorcet’s premises UI and UC, because conditionalising on facts that are certain is like not conditionalising at all.
 
 ## 3. Jury Theorems and Diversity
 
@@ -307,8 +301,8 @@ Some truths are hard to recognize as they are highly specific, and thus unlikely
 
 By contrast, the competence assumptions of Condorcet’s and the Competence-Sensitive Jury Theorem, UC and TC, are not vulnerable to this problem. Why?
 
-- UC pertains to the general (“unconditional”) competence of an individual $i$, $P(R_{i})$, not their specific competence given facts $x$, $P(R_{i}|x)$. General competence stays above $\frac{1}{2}$, because the (error-conducive) event of the “specific truth” is much less likely than the (truth-conducive) event of the “unspecific truth”.[^note-17]
-- TC explicitly allows (specific) competence to sometimes fall below $\frac{1}{2}$.
+* UC pertains to the general (“unconditional”) competence of an individual $i$, $P(R_{i})$, not their specific competence given facts $x$, $P(R_{i}|x)$. General competence stays above $\frac{1}{2}$, because the (error-conducive) event of the “specific truth” is much less likely than the (truth-conducive) event of the “unspecific truth”.[^note-17]
+* TC explicitly allows (specific) competence to sometimes fall below $\frac{1}{2}$.
 
 The problem of incredible truths is a variant of Estlund’s (2008: 232–4)[^estlund-2008] “disjunction problem” and of problems diagnosed in List (2005)[^list-2005] and Dietrich and Spiekermann (2020).
 
@@ -366,8 +360,8 @@ Aggregation problems in which voter inputs and collective decisions differ in ty
 
 **Correctness, state, and votes.** Each alternative possesses a “true” or “objective” value, quality, or correctness level. If alternatives are beliefs or belief sets, value usually depends on truth; if alternatives are evaluations of objects, value might depend on distance to correct evaluations; etc. Value is determined by an unknown “state”. Let $\mathcal{S}$ be the non-empty set of *possible states*. The votes of individuals $1, 2, \ldots$ and the state are interpreted as the outcomes of random variables $\mathbf{v}_{1},$ $\mathbf{v}_{2}, \ldots$ with range $\mathcal{A}$ and $\mathbf{s}$ with range $\mathcal{S}$, respectively. One can be more or less sophisticated:
 
-- The *“simple”* standard of correctness distinguishes between just two correctness levels, “correct” and “incorrect”, and identifies the state with the (single) correct alternative: $\mathcal{S}=\mathcal{A}$. Epistemic performance is measured by correctness probability, i.e., probability that the judgment matches the state. So, individual $i$’s performance is measured by $P(\mathbf{v}_{i}=\mathbf{s})$, and collective performance by $$P(F(\mathbf{v}_{1},\ldots,\mathbf{v}_{n})=\mathbf{s}).$$
-- Under a more general (“graded”) standard of correctness, each pair $(a,s)$ of an alternative and a state is assigned a number $V(a,s)$, the value or correctness degree of $a$ in state $s$. This defines a *value function* $V$ from $\mathcal{A}\times\mathcal{S}$ to $\mathbb{R}$. Epistemic performance is measured by expected decision value: $\mathbb{E} (V(\mathbf{v}_{i},\mathbf{s}))$ measures individual $i$’s performance, $\mathbb{E}(V(F(\mathbf{v}_{1},\ldots,\mathbf{v}_{n}),\mathbf{s}))$ measures collective performance. This general case is more flexible. It can, for instance, distinguish between type-1 errors (like false convictions) and type-2 errors (like false acquittals). The simple standard of correctness is a special case.[^note-24]
+* The *“simple”* standard of correctness distinguishes between just two correctness levels, “correct” and “incorrect”, and identifies the state with the (single) correct alternative: $\mathcal{S}=\mathcal{A}$. Epistemic performance is measured by correctness probability, i.e., probability that the judgment matches the state. So, individual $i$’s performance is measured by $P(\mathbf{v}_{i}=\mathbf{s})$, and collective performance by $$P(F(\mathbf{v}_{1},\ldots,\mathbf{v}_{n})=\mathbf{s}).$$
+* Under a more general (“graded”) standard of correctness, each pair $(a,s)$ of an alternative and a state is assigned a number $V(a,s)$, the value or correctness degree of $a$ in state $s$. This defines a *value function* $V$ from $\mathcal{A}\times\mathcal{S}$ to $\mathbb{R}$. Epistemic performance is measured by expected decision value: $\mathbb{E} (V(\mathbf{v}_{i},\mathbf{s}))$ measures individual $i$’s performance, $\mathbb{E}(V(F(\mathbf{v}_{1},\ldots,\mathbf{v}_{n}),\mathbf{s}))$ measures collective performance. This general case is more flexible. It can, for instance, distinguish between type-1 errors (like false convictions) and type-2 errors (like false acquittals). The simple standard of correctness is a special case.[^note-24]
 
 **The problem.** While much of epistemic social choice theory seeks to optimize the aggregation rule $F$ given a fixed group size $n$, jury theorems are an exception. They fix $F$ and vary $n$, addressing how collective epistemic performance—measured by correctness probability or more generally expected decision value—depends on group size. Notorious questions are: does performance increase in group size (increasing reliability) or peak at some finite group size? And how well does the collective perform in the limit?
 
@@ -397,7 +391,7 @@ Some option, prospect, or other object is being evaluated (“graded”) in term
 
 ### 5.5 Judgment aggregation over interconnected propositions
 
-In judgment aggregation, a group forms yes/no judgments on several propositions (List & Pettit 2002; Dietrich 2007; and see the entry on belief merging)[^dietrich-2007][^list-2002]. The group might judge whether economic growth will increase (proposition $p$), whether some climate goals will be missed (proposition $q$), and whether the former implies the latter (proposition $p\rightarrow q$). The three judgments are interconnected: one cannot consistently accept $p$, $p\rightarrow q$, and $\lnot q$. Let alternatives be complete and consistent judgment sets; in the example,
+In judgment aggregation, a group forms yes/no judgments on several propositions (List & Pettit 2002; Dietrich 2007; and see the entry on [belief merging](../b/belief-merging.md)). The group might judge whether economic growth will increase (proposition $p$), whether some climate goals will be missed (proposition $q$), and whether the former implies the latter (proposition $p\rightarrow q$). The three judgments are interconnected: one cannot consistently accept $p$, $p\rightarrow q$, and $\lnot q$. Let alternatives be complete and consistent judgment sets; in the example,
 
 $$\mathcal{A}=\{\{p,p\rightarrow q,q\},\{\lnot p,p\rightarrow q,q\},\ldots\}.$$
 
@@ -455,7 +449,7 @@ The jury theorem literature also offers analyses of opinion independence in soci
 
 ### 6.3 Jury theorems and epistemic social choice theory
 
-If viewed mathematically, jury theorems belong to epistemic social choice theory, a branch of social choice theory (see the entry on social choice theory). Social choice theory studies aggregation procedures in groups. Like democratic theory, social choice theory has a procedural and an epistemic branch. Procedural social choice theorists want procedures to be intrinsically “democratic” or “fair” to individuals; they formulate axiomatic requirements on procedures capturing normative principles (such as anonymity or Paretianism) and ask which procedure(s) satisfy them.[^note-36] Epistemic social choice theorists instead want procedures to “track the truth”; they formulate some epistemic criterion on outcomes (e.g., high probability of correctness) and analyse procedures in terms of how well their outcomes satisfy the criterion.
+If viewed mathematically, jury theorems belong to epistemic social choice theory, a branch of social choice theory (see the entry on [social choice theory](../s/social-choice.md)). Social choice theory studies aggregation procedures in groups. Like democratic theory, social choice theory has a procedural and an epistemic branch. Procedural social choice theorists want procedures to be intrinsically “democratic” or “fair” to individuals; they formulate axiomatic requirements on procedures capturing normative principles (such as anonymity or Paretianism) and ask which procedure(s) satisfy them.[^note-36] Epistemic social choice theorists instead want procedures to “track the truth”; they formulate some epistemic criterion on outcomes (e.g., high probability of correctness) and analyse procedures in terms of how well their outcomes satisfy the criterion.
 
 Jury theorems fall into the epistemic camp. What distinguishes them within epistemic social choice is the focus on decision-body size rather than more conventional procedural parameters, such as the acceptance threshold in a supermajority rule or the individual weights in a weighted voting rule. Jury theorems seek to optimize group size *given* a procedure (e.g., given majority rule), rather than optimizing the procedure *given* a group size. Procedure optimisation is sometimes possible analytically. The generic finding is that, under a classical independence assumption, the epistemically optimal procedure in binary choices is a weighted (simple, super- or sub-) majority rule in which a voter’s weight is a well-defined increasing function of competence (which becomes negative for competence below $\frac{1}{2}$); see, e.g., Nitzan and Paroush (1982), Ben-Yashar and Nitzan (1997), Dietrich (2006)[^dietrich-2006], and Pivato (2013)[^pivato-2013]. Simple majority rule can be far from optimal; in suitable circumstances, it is optimal if voters are *equally* competent and options are initially *equally* likely correct.
 
@@ -465,11 +459,7 @@ Jury theorems fall into the epistemic camp. What distinguishes them within epist
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jury-theorems). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/jury-theorems/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=jury-theorems&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/jury-theorems/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jury-theorems" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/jury-theorems/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=jury-theorems&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/jury-theorems/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -477,7 +467,7 @@ Jury theorems fall into the epistemic camp. What distinguishes them within epist
 
 ## Related Entries
 
-belief merging and judgment aggregation | Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism | democracy | epistemology: social | legitimacy, political | Reichenbach, Hans: common cause principle | social choice theory | voting: methods
+[belief merging and judgment aggregation](../b/belief-merging.md) | [Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism](../h/histfem-condorcet.md) | [democracy](../d/democracy.md) | [epistemology: social](../e/epistemology-social.md) | [legitimacy, political](../l/legitimacy.md) | [Reichenbach, Hans: common cause principle](../p/physics-Rpcc.md) | [social choice theory](../s/social-choice.md) | [voting: methods](../v/voting-methods.md)
 
 ## Notes（原文脚注）
 
@@ -663,7 +653,7 @@ A limit inferior always exists, and coincides with the ordinary limit when exist
 
 [^hahn-2016]: Hahn, Ulrike, Adam J. L. Harris, and Adam Corner, 2016, “Public Reception of Climate Science: Coherence, Reliability, and Independence”, *Topics in Cognitive Science*, 8(1): 180–195. doi:10.1111/tops.12173
 
-[^hitchcock-2020]: Hitchcock, Christopher and Miklós Rédei, 2020, “Reichenbach’s Common Cause Principle”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2020 edition). URL= $<$[https://plato.stanford.edu/archives/spr2020/entries/physics-Rpcc/](https://plato.stanford.edu/archives/spr2020/entries/physics-Rpcc/)$>$.
+[^hitchcock-2020]: Hitchcock, Christopher and Miklós Rédei, 2020, “Reichenbach’s Common Cause Principle”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2020 edition). URL= $<$[https://plato.stanford.edu/archives/spr2020/entries/physics-Rpcc/](../p/physics-Rpcc.md)$>$.
 
 [^hong-2009]: Hong, Lu and Scott E. Page, 2009, “Interpreted and Generated Signals”, *Journal of Economic Theory*, 144(5): 2174–2196. doi:10.1016/j.jet.2009.01.006
 
@@ -695,7 +685,7 @@ A limit inferior always exists, and coincides with the ordinary limit when exist
 
 [^list-2005]: List, Christian, 2005, “Group Knowledge and Group Rationality: A Judgment Aggregation Perspective”, *Episteme*, 2(1): 25–38. doi:10.3366/epi.2005.2.1.25
 
-[^list-2013]: –––, 2013, “Social Choice Theory”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy (Winter 2013)*, URL= $<$[https://plato.stanford.edu/archives/win2013/entries/social-choice](https://plato.stanford.edu/archives/win2013/entries/social-choice)/$>$.
+[^list-2013]: –––, 2013, “Social Choice Theory”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy (Winter 2013)*, URL= $<$[https://plato.stanford.edu/archives/win2013/entries/social-choice](../s/social-choice.md)/$>$.
 
 [^list-2001]: List, Christian and Robert E. Goodin, 2001, “Epistemic Democracy: Generalizing the Condorcet Jury Theorem”, *Journal of Political Philosophy*, 9(3): 277–306. doi:10.1111/1467-9760.00128
 
@@ -727,7 +717,7 @@ A limit inferior always exists, and coincides with the ordinary limit when exist
 
 [^peleg-2012]: Peleg, Bezalel and Shmuel Zamir, 2012, “Extending the Condorcet Jury Theorem to a General Dependent Jury”, *Social Choice and Welfare*, 39(1): 91–125. doi:10.1007/s00355-011-0546-1
 
-[^pigozzi-2016]: Pigozzi, Gabriella, 2016, “Belief Merging and Judgment Aggregation”, in Edward N. Zalta (ed.). *The Stanford Encyclopedia of Philosophy (Winter 2016)*, Available at URL = <[https://plato.stanford.edu/archives/win2016/entries/belief-merging/](https://plato.stanford.edu/archives/win2016/entries/belief-merging/)>.
+[^pigozzi-2016]: Pigozzi, Gabriella, 2016, “Belief Merging and Judgment Aggregation”, in Edward N. Zalta (ed.). *The Stanford Encyclopedia of Philosophy (Winter 2016)*, Available at URL = <[https://plato.stanford.edu/archives/win2016/entries/belief-merging/](../b/belief-merging.md)>.
 
 [^pivato-2013]: Pivato, Marcus, 2013, “Voting Rules as Statistical Estimators”, *Social Choice and Welfare*, 40(2): 581–630. doi:10.1007/s00355-011-0619-1
 

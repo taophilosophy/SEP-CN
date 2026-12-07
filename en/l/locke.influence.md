@@ -2,7 +2,7 @@
 
 > （《locke》词条补充材料，源：plato.stanford.edu/entries/locke/influence.html）
 
-#### Supplement to John Locke
+## Supplement to John Locke
 
 ## The Influence of John Locke’s Works
 

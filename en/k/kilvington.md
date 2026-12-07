@@ -1,4 +1,5 @@
 # Richard Kilvington
+
 **First published Tue Aug 7, 2001; substantive revision Tue Sep 6, 2022**
 
 *Jung, Elzbieta*
@@ -216,11 +217,7 @@ List of Abbreviations
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kilvington). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kilvington/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kilvington&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kilvington/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kilvington" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kilvington/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kilvington&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kilvington/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -228,7 +225,7 @@ List of Abbreviations
 
 ## Related Entries
 
-Albert of Saxony | Bradwardine, Thomas | Buridan, John [Jean] | Burley [Burleigh], Walter | Duns Scotus, John | Heytesbury, William | Ockham [Occam], William
+[Albert of Saxony](../a/albert-saxony.md) | Bradwardine, Thomas | [Buridan, John \[Jean\]](../b/buridan.md) | [Burley \[Burleigh\], Walter](../b/burley.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Heytesbury, William](../h/heytesbury.md) | [Ockham \[Occam\], William](../o/ockham.md)
 
 [^utrum-nd]: [DM]*Utrum in omni motu potentia motoris excedit potentiam rei motae*
 

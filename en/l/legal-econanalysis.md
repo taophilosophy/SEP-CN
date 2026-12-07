@@ -1,4 +1,5 @@
 # The Economic Analysis of Law
+
 **First published Mon Nov 26, 2001; substantive revision Fri Jan 7, 2022**
 
 *Kornhauser, Lewis*
@@ -525,21 +526,17 @@ Economic analysis of law suggests a similar research project. First, characteriz
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-econanalysis). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/legal-econanalysis/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=legal-econanalysis&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/legal-econanalysis/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-econanalysis" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/legal-econanalysis/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=legal-econanalysis&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/legal-econanalysis/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [American Law and Economics Association](http://www.amlecon.org/)
-- [Encyclopedia of Law and Economics](https://reference.findlaw.com/lawandeconomics.html), edited by Boudewijn Bouckaert (University of Ghent) and Gerrit De Geest (University of Ghent and Utrecht University)
-- ‘[Philosophy of Law](https://iep.utm.edu/law-phil/)’, by Kenneth Einar Himma (U. Washington), in the *Internet Encyclopedia of Philosophy*
+* [American Law and Economics Association](http://www.amlecon.org/)
+* [Encyclopedia of Law and Economics](https://reference.findlaw.com/lawandeconomics.html), edited by Boudewijn Bouckaert (University of Ghent) and Gerrit De Geest (University of Ghent and Utrecht University)
+* ‘[Philosophy of Law](https://iep.utm.edu/law-phil/)’, by Kenneth Einar Himma (U. Washington), in the *Internet Encyclopedia of Philosophy*
 
 ## Related Entries
 
-consequentialism | game theory | game theory: and ethics | legal obligation and authority | legal philosophy | nature of law | nature of law: interpretivist theories | well-being
+[consequentialism](../c/consequentialism.md) | [game theory](../g/game-theory.md) | [game theory: and ethics](../g/game-ethics.md) | [legal obligation and authority](../l/legal-obligation.md) | legal philosophy | [nature of law](../l/lawphil-nature.md) | [nature of law: interpretivist theories](../l/law-interpretivist.md) | [well-being](../w/well-being.md)
 
 ### Acknowledgments
 
@@ -695,7 +692,7 @@ Research for this entry was supported by the Filomen d’Agostino and Max E. Gre
 
 [^landes-1975]: Landes, William and Richard A. Posner, 1975, The Independent Judiciary in an Interest Group Perspective, *Journal of Law and Economics*, 18(3): 875–901.
 
-[^marmor-2011]: Marmor, Andrei, 2011, The Nature of Law, *The Stanford Encyclopedia of Philosophy*, (Spring 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2011/entries/lawphil-nature/](https://plato.stanford.edu/archives/spr2011/entries/lawphil-nature/)>.
+[^marmor-2011]: Marmor, Andrei, 2011, The Nature of Law, *The Stanford Encyclopedia of Philosophy*, (Spring 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2011/entries/lawphil-nature/](../l/lawphil-nature.md)>.
 
 [^murphy-2001]: Murphy, Liam, 2001, The Political Question and the Concept of Law, in Jules Coleman (ed.), *Hart’s Postscript: Essays on the Postscript to the Concept of Law*, Oxford: Oxford University Press, 371–409.
 

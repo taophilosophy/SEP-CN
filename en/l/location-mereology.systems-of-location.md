@@ -2,15 +2,15 @@
 
 > （《location-mereology》词条补充材料，源：plato.stanford.edu/entries/location-mereology/systems-of-location.html）
 
-#### Supplement to Location and Mereology
+## Supplement to Location and Mereology
 
 In the entry we discussed four locative relations—exact, weak, entire, and pervasive location—and we used exact location to define the others. This yields System 1 below. Here we sketch several other systems and discuss some of their consequences.
 
-- System 1: Primitive Exact Location
-- System 2: Primitive Weak Location, with Parsons-style Definitions
-- System 3: Primitive Weak Location, with Eagle-style Definitions
-- System 4: Primitive Entire Location
-- System 5: Primitive Plural Pervasive Location
+* System 1: Primitive Exact Location
+* System 2: Primitive Weak Location, with Parsons-style Definitions
+* System 3: Primitive Weak Location, with Eagle-style Definitions
+* System 4: Primitive Entire Location
+* System 5: Primitive Plural Pervasive Location
 
 ### System 1: Primitive Exact Location
 
@@ -30,18 +30,18 @@ $x$ is pervasively located at $y$ $=_{\df}$ $x$ is exactly located at something 
 
 One important fact about (DS1.1) is that it makes
 
-- **Exactness** If a thing is weakly located somewhere, then it’s exactly located somewhere. $$\forall x\forall y[\WKL (x, y) \rightarrow \exists zL(x, z)]$$
+* **Exactness** If a thing is weakly located somewhere, then it’s exactly located somewhere. $$\forall x\forall y[\WKL (x, y) \rightarrow \exists zL(x, z)]$$
 
 an analytic and hence necessary truth (Parsons 2007). This is important because there are reasons to doubt that Exactness is necessary. At least two exotic cases pose problems for Exactness. The first is
 
-- **Pointy objects in gunky space** (Gilmore 2006: 203; Parsons 2007: 207–9).
-- All regions are extended and gunky and decompose into smaller (but still extended and still gunky) regions,
-- object $o_p$ is an unextended, point-like, located entity, and
-- nothing is located any non-region.
+* **Pointy objects in gunky space** (Gilmore 2006: 203; Parsons 2007: 207–9).
+* All regions are extended and gunky and decompose into smaller (but still extended and still gunky) regions,
+* object $o_p$ is an unextended, point-like, located entity, and
+* nothing is located any non-region.
 
 Since $o_p$ is point-like, it is too small to be exactly located at any extended region, but it should still be weakly located at many regions—in particular, at each in a sequence of nested regions that ‘converge onto’ it. So, if it is possible that (i)–(iii) are all true, then it is possible that, contrary to Exactness, a thing is weakly located somewhere without being exactly located anywhere. A second problem case is
 
-- **Almond in the void** (Kleinschmidt 2016). An almond lies within an extended simple region larger than the almond. There are no regions as small as, or smaller than, the almond. The almond is not located at any non-regions.
+* **Almond in the void** (Kleinschmidt 2016). An almond lies within an extended simple region larger than the almond. There are no regions as small as, or smaller than, the almond. The almond is not located at any non-regions.
 
 Since the almond lies within the region, it should count as being weakly located at the region. Since the region is larger than the almond, the almond is not exactly located at the region. Since there are no regions that are the same size as the almond, the almond is not exactly located anywhere. Therefore, we have another apparent case of weak location without exact location, contrary to Exactness.
 
@@ -59,13 +59,13 @@ System 2 does not help, however, with Almond in the void. Since the almond is we
 
 A second problem for System 2 and (DS2.1) arises from the fact that they make
 
-- **Quasi-functionality** Nothing has two different exact locations, unless each of those locations overlaps exactly the same things as the other—i.e., unless they mereologically coincide. $$\forall x\forall y\forall z[(L(x, y) \amp L(x, z)) \rightarrow CO(y, z)]$$
+* **Quasi-functionality** Nothing has two different exact locations, unless each of those locations overlaps exactly the same things as the other—i.e., unless they mereologically coincide. $$\forall x\forall y\forall z[(L(x, y) \amp L(x, z)) \rightarrow CO(y, z)]$$
 
 an analytic and hence necessary truth. There are many who would deny Quasi-functionality, and there are others who would deny that it is necessary. (It is worth noting that in the presence of a suitably extensional mereology Quasi-functionality entails full-blown Functionality).
 
 For now, we can consider a third exotic problem case:
 
-- **Time traveling Suzy**. As an adult, Suzy travels back in time and visits herself as an infant. Time traveling, adult Suzy stands near the crib in which Baby Suzy sleeps. Adult Suzy is exactly located at a certain adult-sized region, $r_A$, and Baby Suzy is exactly located at a certain baby-sized region, $r_B$. The two regions, $r_A$ and $r_B$, do not even overlap, much less coincide. And yet one thing, Suzy, is exactly located at each of them. (We borrow the character of Suzy from Vihvelin 1996).
+* **Time traveling Suzy**. As an adult, Suzy travels back in time and visits herself as an infant. Time traveling, adult Suzy stands near the crib in which Baby Suzy sleeps. Adult Suzy is exactly located at a certain adult-sized region, $r_A$, and Baby Suzy is exactly located at a certain baby-sized region, $r_B$. The two regions, $r_A$ and $r_B$, do not even overlap, much less coincide. And yet one thing, Suzy, is exactly located at each of them. (We borrow the character of Suzy from Vihvelin 1996).
 
 As with the two previous cases, not everyone will grant the possibility of Time traveling Suzy. Some will deny the possibility of backward time travel or self-visitation; others will allow it but deny that it involves single thing having two exact locations. However, for those who grant the possibility of the case as described, it generates an argument against System 2.
 
@@ -91,7 +91,7 @@ What about the Almond in the void? The almond is contained and fills the (larger
 
 Finally, there is another case that spells trouble for System 3, namely:
 
-- **Nested Multilocation** (adapted from Kleinschmidt 2011, discussed in the main text). Clifford is a large statue of a dog, made of small statues. Clifford shrinks, travels back in time, and is given the name ‘Odie’. Odie, together with many other small statues, is used to build Clifford. Odie is exactly located at $r_S$, a small region; Clifford is exactly located at $r_L$, a large region; and $r_S$ is a proper part of $r_L$.
+* **Nested Multilocation** (adapted from Kleinschmidt 2011, discussed in the main text). Clifford is a large statue of a dog, made of small statues. Clifford shrinks, travels back in time, and is given the name ‘Odie’. Odie, together with many other small statues, is used to build Clifford. Odie is exactly located at $r_S$, a small region; Clifford is exactly located at $r_L$, a large region; and $r_S$ is a proper part of $r_L$.
 
 If we assume that Odie is identical to Clifford, we get the result that a single thing is exactly located at two different regions, one of which is a proper part of the other. (DS3.3) rules this out, which might strike some readers as a drawback. Interestingly, this system rules out extended simples by definition—Costa and Calosi (2022).
 
@@ -127,10 +127,10 @@ The second potentially problematic case for System 4 is Almond in the void. As C
 
 A fifth system of definitions may improve on the four considered so far. The fifth system (adapted with modification from Loss 2019 and 2023) is based on a primitive locative relation that we have not yet mentioned: plural pervasive location. The fifth system also crucially relies on the assumption that regions are located at themselves (Casati & Varzi 1999: 121). Here is an informal gloss of the new relation:
 
-- **Plural pervasive location**: one or more entities $xx$ are plurally pervasively located at region $y$ if and only if:
-- $xx$ collectively completely fill $y$,
-- each of $xx$ ‘helps’ to fill $y$, that is, each of $xx$ is at least weakly located at $y$, and
-- if there is just one of $xx$, then that thing has a size that is at least as great as the size of $y$ (Loss 2019, 2023). In symbols: $\PPL(xx, y)$.
+* **Plural pervasive location**: one or more entities $xx$ are plurally pervasively located at region $y$ if and only if:
+* $xx$ collectively completely fill $y$,
+* each of $xx$ ‘helps’ to fill $y$, that is, each of $xx$ is at least weakly located at $y$, and
+* if there is just one of $xx$, then that thing has a size that is at least as great as the size of $y$ (Loss 2019, 2023). In symbols: $\PPL(xx, y)$.
 
 The four locative relations we have considered so far are all, we assume, singular in both argument places. Plural pervasive location, however, has a plural argument place for occupants. Its first argument place can take either a single thing or more things collectively.
 
@@ -142,7 +142,7 @@ Let object $o_m$ be a square, one square meter in area. Suppose that $o_m$ is mu
 
 There seem to be two relations in the vicinity of plural pervasive location, and the answer to the foregoing question depends on which relation we are asking about. One of them, call it $\PPL_A$, obeys an additivity principle:
 
-- **$\boldsymbol{\PPL_A}$ Additivity**. For any $x$, any $yy$, and any $z$, if $z$ is a fusion of $yy$ and $x$ is plurally pervasively located$_A$ at each of $yy$, then $x$ is plurally pervasively located$_A$ at $z$.
+* **$\boldsymbol{\PPL_A}$ Additivity**. For any $x$, any $yy$, and any $z$, if $z$ is a fusion of $yy$ and $x$ is plurally pervasively located$_A$ at each of $yy$, then $x$ is plurally pervasively located$_A$ at $z$.
 
 If our question about $r_7 +r_8$ was about $\PPL_A$, then the answer is ‘Yes’. Object $o_m$ is exactly located at $r_7$, so it is plurally pervasively located there. Likewise, for $r_8$. So, given $\PPL_A$ Additivity, $o_m$ is plurally pervasively located$_A$ at their fusion, $r_7 +r_8$.
 
@@ -175,7 +175,7 @@ It is tempting to suggest that Suzy is plurally pervasively located at the fusio
 Finally, consider Nested Multilocation. Here System 5 offers us no help. The desired result was that a single thing, Clifford (which is identical to Odie), is exactly located at two regions, one of which is a proper part of the other. This is immediately ruled out by (DS5.1). The table below sums up the results.
 
 | *System* | *Pointy objects in gunky space* | *Almond in the void* | *Time traveling Suzy* | *Nested multilocation* |
-| --- | --- | --- | --- | --- |
+| -------- | ------------------------------- | -------------------- | --------------------- | ---------------------- |
 | 1. *Prim. Exact Loc.* | No | No | Yes | Yes |
 | 2. *Prim. Weak Loc., Parsons-style* | Yes | No | No | No |
 | 3. *Prim. Weak Loc., Eagle-style* | Yes | No | Problematic | No |

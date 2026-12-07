@@ -2,15 +2,15 @@
 
 > （《justice-retributive》词条补充材料，源：plato.stanford.edu/entries/justice-retributive/challenges.html）
 
-#### Supplement to Retributive Justice
+## Supplement to Retributive Justice
 
 ## Challenges to the Notion of Retributive Proportionality
 
 The discussion of the challenges to retributive proportionality is divided up into the following three sections:
 
-- 1. Measuring the gravity of a wrong
-- 2. Punishment proportional to a crime
-- 3. Criticisms of retributivism based on problems with proportionality
+* 1\. Measuring the gravity of a wrong
+* 2\. Punishment proportional to a crime
+* 3\. Criticisms of retributivism based on problems with proportionality
 
 ### 1. Measuring the gravity of a wrong
 

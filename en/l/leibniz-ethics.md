@@ -1,4 +1,5 @@
 # Leibniz’s Ethics
+
 **First published Thu Aug 26, 2004; substantive revision Tue Jun 17, 2025**
 
 *Youpa, Andrew, Parvizian, Saja*
@@ -183,22 +184,18 @@ Descartes account of the immortality of the soul also leads to patience without 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-ethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/leibniz-ethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=leibniz-ethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/leibniz-ethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/leibniz-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=leibniz-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/leibniz-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Leibniz Translations](http://www.leibniz-translations.com/), maintained by Lloyd Strickland (Lancaster University)
-- [Leibnitiana](http://www.gwleibniz.com/), maintained by Gregory Brown (University of Houston)
-- [Leibnizian Resources](http://www.helsinki.fi/~mroinila/leibniz.htm), maintained by Markku Roinila (University of Helsinki)
-- [G. W. Leibniz: Texts and Translations](http://philosophyfaculty.ucsd.edu/faculty/rutherford/Leibniz/index.php), maintained by Donald Rutherford (University of California San Diego)
+* [Leibniz Translations](http://www.leibniz-translations.com/), maintained by Lloyd Strickland (Lancaster University)
+* [Leibnitiana](http://www.gwleibniz.com/), maintained by Gregory Brown (University of Houston)
+* [Leibnizian Resources](http://www.helsinki.fi/~mroinila/leibniz.htm), maintained by Markku Roinila (University of Helsinki)
+* [G. W. Leibniz: Texts and Translations](http://philosophyfaculty.ucsd.edu/faculty/rutherford/Leibniz/index.php), maintained by Donald Rutherford (University of California San Diego)
 
 ## Related Entries
 
-ethics: natural law tradition | Leibniz, Gottfried Wilhelm | perfectionism, in moral and political philosophy
+[ethics: natural law tradition](../n/natural-law-ethics.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md)
 
 ### Acknowledgments
 

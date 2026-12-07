@@ -1,4 +1,5 @@
 # Ramon Llull
+
 **First published Fri Feb 10, 2017; substantive revision Mon Feb 24, 2025**
 
 *Priani, Ernesto*
@@ -257,11 +258,11 @@ Figure S can be combined with the rest of the figures of the *Ars*. As a result,
 
 Figure T is crucial because it is used to build solutions through its combination with other figures. It is formed by three circles connected by triangles of different colors. The triangles connect three concepts (i.e., Difference, Concordance, Contrariety), with three species in each one of the edges that form the circles (i.e., sensual and sensual, sensual and intellectual, intellectual and intellectual).
 
-- Blue Triangle: God (unity, essence, and dignities); Creature (sensual, intellectual, and animal); Operation (intellectual, natural, and artificial)
-- Green Triangle: Difference (between sensual and sensual, sensual and intellectual, intellectual and intellectual); Concordance (between sensual and sensual, sensual and intellectual, intellectual and intellectual); Contrariety (between sensual and sensual, sensual and intellectual, intellectual and intellectual)
-- Red Triangle: Beginning (time, quantity, or cause); Middle (extremities, measurement, or conjunction); End (final cause, termination, or privation)
-- Yellow Triangle: Majority (between substance and substance, substance and accident, accident and accident); Equality (between substance and substance, substance and accident, accident and accident); Minority (between substance and substance, substance and accident, accident and accident)
-- Black Triangle: Affirmation (doubt to being, to non-being, or to possible and impossible); Doubt (doubt to being, to non-being, or to possible and impossible); Negation (doubt to being, to non-being, or to possible and impossible)
+* Blue Triangle: God (unity, essence, and dignities); Creature (sensual, intellectual, and animal); Operation (intellectual, natural, and artificial)
+* Green Triangle: Difference (between sensual and sensual, sensual and intellectual, intellectual and intellectual); Concordance (between sensual and sensual, sensual and intellectual, intellectual and intellectual); Contrariety (between sensual and sensual, sensual and intellectual, intellectual and intellectual)
+* Red Triangle: Beginning (time, quantity, or cause); Middle (extremities, measurement, or conjunction); End (final cause, termination, or privation)
+* Yellow Triangle: Majority (between substance and substance, substance and accident, accident and accident); Equality (between substance and substance, substance and accident, accident and accident); Minority (between substance and substance, substance and accident, accident and accident)
+* Black Triangle: Affirmation (doubt to being, to non-being, or to possible and impossible); Doubt (doubt to being, to non-being, or to possible and impossible); Negation (doubt to being, to non-being, or to possible and impossible)
 
 ![[3 concentric circles with the rims divided into 15 even sectors. 5 equilateral triangles each a different color connect the sectors. Sectors and points of the triangles are labelled.]](../assets/llull/image004.png)
 
@@ -325,17 +326,7 @@ A general overview of these changes include the reduction of the seven basic fig
 
 The alphabet is a central element in the ternary formulation of the *Ars*. It is formed by nine letters, B, C, D, E, F, G, H, I, K, that using the figures, will be organized to form propositions and arguments, formulate and solve questions. Each letter has six terms associated with it:
 
-| **Letter** | **stands for** |   |   |   |   |   |
-| --- | --- | --- | --- | --- | --- | --- |
-| **B.** | goodness | difference | whether? | God | justice | avarice |
-| **C.** | greatness | concordance | what? | angels | prudence | gluttony |
-| **D.** | duration | contrariety | of what? | heaven | fortitude | lust |
-| **E.** | power | beginning | why? | man | temperance | conceit |
-| **F.** | wisdom | middle | how much? | imagination | faith | sloth (*acedia*) |
-| **G.** | will | end | what quality? | senses | hope | envy |
-| **H.** | virtue | majority | when? | vegetation | charity | wrath |
-| **I.** | truth | equality | where? | elements | patience | lies |
-| **K.** | glory | minority | how and with what? | instruments | compassion | inconstancy |
+<table> <tbody> <tr> <td><strong>Letter</strong></td> <td class="center" colspan="6"><strong>stands for</strong></td> </tr> <tr> <td><strong>B.</strong></td> <td>goodness</td> <td>difference</td> <td>whether?</td> <td>God</td> <td>justice</td> <td>avarice</td> </tr> <tr> <td><strong>C.</strong></td> <td>greatness</td> <td>concordance</td> <td>what?</td> <td>angels</td> <td>prudence</td> <td>gluttony</td> </tr> <tr> <td><strong>D.</strong></td> <td>duration</td> <td>contrariety</td> <td>of what?</td> <td>heaven</td> <td>fortitude</td> <td>lust</td> </tr> <tr> <td><strong>E.</strong></td> <td>power</td> <td>beginning</td> <td>why?</td> <td>man</td> <td>temperance</td> <td>conceit</td> </tr> <tr> <td><strong>F.</strong></td> <td>wisdom</td> <td>middle</td> <td>how much?</td> <td>imagination</td> <td>faith</td> <td>sloth (<em>acedia</em>)</td> </tr> <tr> <td><strong>G.</strong></td> <td>will</td> <td>end</td> <td>what quality?</td> <td>senses</td> <td>hope</td> <td>envy</td> </tr> <tr> <td><strong>H.</strong></td> <td>virtue</td> <td>majority</td> <td>when?</td> <td>vegetation</td> <td>charity</td> <td>wrath</td> </tr> <tr> <td><strong>I.</strong></td> <td>truth</td> <td>equality</td> <td>where?</td> <td>elements</td> <td>patience</td> <td>lies</td> </tr> <tr> <td><strong>K.</strong></td> <td>glory</td> <td>minority</td> <td>how and with what?</td> <td>instruments</td> <td>compassion</td> <td>inconstancy</td> </tr> </tbody> </table>
 
 The first of these terms refers to positive attributes that are applicable to all the scale of beings. The second corresponds to the definition of a relationship between entities (it is a reformulation of the former Figure T). The third term corresponds to the Rules and the Questions, and it constitutes the most important tool for research within this model, for they will be used to formulate problems and their solutions. The last three terms correspond to (a) the subjects addressed by the *Ars*, (b) virtues, and (c) vices. The figures will be used to visually represent the relationships between the different terms in a similar way to the previous formulation of the *Ars*. They are 54 principles in total, which constitute the basis of the whole system and whose relationships are established through the figures.
 
@@ -387,13 +378,7 @@ Both in *Ars generalis ultima* and *Ars brevis*, Llull explains the operation of
 
 Llull uses the term “evacuate” to illustrate how all the senses of each one of the combinations are extracted, using the intellect as agent. The evacuation starts “by making statements, then we interchange subjects with predicates, and then put questions” (*The Ars generalis ultima* 6–1. Translation Yanis Dambergs) That is, statements are formed using a term from the first meaning of the alphabet (e.g., B, C: goodness is great); then another one is formed by using the first and second meaning of the alphabet (e.g., b, B: difference is good), and then the subject and the predicate are inverted (e.g., B, b: goodness is different). There are 12 meanings in total for each combination of letters. The example for BC is:
 
-| B | C | goodness is great |   | b | B | difference is good |
-| --- | --- | --- | --- | --- | --- | --- |
-| B | b | goodness is different |   | b | C | difference is great |
-| B | c | goodness is concordant |   | b | c | difference is concordant |
-| C | B | greatness is good |   | c | B | concordance is good |
-| C | b | greatness is different |   | c | C | concordance is great |
-| C | c | greatness is concordant |   | c | b | concordance is different |
+<table> <tbody> <tr> <td>B</td> <td>C</td> <td>goodness is great</td> <td> </td> <td>b</td> <td>B</td> <td>difference is good</td> </tr> <tr> <td>B</td> <td>b</td> <td>goodness is different</td> <td> </td> <td>b</td> <td>C</td> <td>difference is great</td> </tr> <tr> <td>B</td> <td>c</td> <td>goodness is concordant</td> <td> </td> <td>b</td> <td>c</td> <td>difference is concordant</td> </tr> <tr> <td>C</td> <td>B</td> <td>greatness is good</td> <td> </td> <td>c</td> <td>B</td> <td>concordance is good</td> </tr> <tr> <td>C</td> <td>b</td> <td>greatness is different</td> <td> </td> <td>c</td> <td>C</td> <td>concordance is great</td> </tr> <tr> <td>C</td> <td>c</td> <td>greatness is concordant</td> <td> </td> <td>c</td> <td>b</td> <td>concordance is different</td> </tr> </tbody> </table>
 
 Afterwards, the corresponding questions to the third meaning of the letters according to the alphabet are introduced. In the case of B and C, it would be whether and what. Thus, based on the affirmations, the example would be: “Goodness is great”, “Whether goodness is great?”, and “What is great goodness?” This process is applied to the 12 affirmations, thus obtaining a total of 36 possible meanings for the combination BC. This procedure must be followed with all the combinations found in the Third Figure.
 
@@ -402,7 +387,7 @@ Afterwards, the corresponding questions to the third meaning of the letters acco
 The definitions and rules offered by Llull as part of the *Ars* must be used to complete the evacuation and make sense of all 36 possible combinations. There are 18 definitions: nine of them correspond to the first meaning of the alphabet, and the other nine, to the second meaning. The first five, for example, state that:
 
 | B. | Goodness is that whereby good does good. |
-| --- | --- |
+| -- | ---------------------------------------- |
 | C. | Greatness is that through which goodness, duration etc. are great. |
 | D. | Duration is that through which goodness, greatness etc. are lasting. |
 | E. | Power is that through which goodness, greatness etc. can exist and act. |
@@ -421,7 +406,7 @@ To finalize the evacuation of the third figure, the intellect has to build the m
 For the fourth figure, Llull follows a similar procedure to the one found in the third figure. First, ternary combinations can be made based on the initial combination. For example, based on B C D, B C E would follow, then B C F, and so on. Consequently, for each triple combination of letters, for example, B C D, it is possible to formulate 20 questions based on the first, the second, and the third meaning of the alphabet to obtain the form of a question. There are 20 questions in total for each column in the table. For example:
 
 | B | C | D | Whether goodness is so great that it is eternal? |
-| --- | --- | --- | --- |
+| - | - | - | ------------------------------------------------ |
 | B | C | b | Whether there is some goodness so great that it contains within itself different things coessential with itself? |
 | C | D | b | What is great difference of eternity? |
 | C | D | c | What is great and eternal concordance? |
@@ -460,24 +445,20 @@ But the ultimate sense of the teaching and use of the Art is illustrated in this
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=llull). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/llull/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=llull&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/llull/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=llull" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/llull/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=llull&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/llull/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Base de datos Ramon Llull](https://www.ub.edu/llulldb/), maintained by Centre de documentació Ramon Llull (Facultat de Filolofia Catalana. Universitat de Barcelona), is an electronic bibliography aimed at systematizing and facilitating a search for all information regarding the Lullian or pseudo-Lullian opus. Provides information concerning the 265 authentic Lullian Works, reference to manuscripts, and a extensive bibliography.
-- [Biblioteca digital NARPAN.](http://www.narpan.net/bibliotecadigital/biblio-digital.html) Espai de literatura i cultura medieval coordinate by Sandurní Marti and Miriam Cabré (Universidad de Girona) has digital transcription and editions of Llull Works as *Ars demostrativa*, *Doctrina Pueril*, *Tabula general*, among others.
-- [Mnemonic Arts of Blessed Raymond Lull](http://lullianarts.narpan.net/), maintained by Yanis Dambergs, is a repository of Llull’s documents translated to English by Dambergs. The site include versions of the *Ars Brevis*, *Ars Generalis Ultima*, *The Book of Propositions*.
-- [The Augsburg Web Edition of Llull’s Electoral Writings](http://www.uni-augsburg.de/llull/), maintained by the Institute of Mathematics of the University of Augsburg, exhibits the electoral writings of Ramon Lull: facsimiles, transcriptions, and translations of Llull’s three writings on electoral systems.
-- [Instituto Brasileiro de Filosofia e Ciência Raimundo Lúlio](http://www.ramonllull.net/). The site contains translations of Llull’s work in to Portuguese, publications and reference to research on Llull.
-- [The Freiburg manuscript database](https://www.theol.uni-freiburg.de/disciplinae/qtm/forschung/raimundus-lullus/projektbeschreibung-en) of the Freiburg University is a comprehensive collection of digitized manuscripts of Llull’s work.
+* [Base de datos Ramon Llull](https://www.ub.edu/llulldb/), maintained by Centre de documentació Ramon Llull (Facultat de Filolofia Catalana. Universitat de Barcelona), is an electronic bibliography aimed at systematizing and facilitating a search for all information regarding the Lullian or pseudo-Lullian opus. Provides information concerning the 265 authentic Lullian Works, reference to manuscripts, and a extensive bibliography.
+* [Biblioteca digital NARPAN.](http://www.narpan.net/bibliotecadigital/biblio-digital.html) Espai de literatura i cultura medieval coordinate by Sandurní Marti and Miriam Cabré (Universidad de Girona) has digital transcription and editions of Llull Works as *Ars demostrativa*, *Doctrina Pueril*, *Tabula general*, among others.
+* [Mnemonic Arts of Blessed Raymond Lull](http://lullianarts.narpan.net/), maintained by Yanis Dambergs, is a repository of Llull’s documents translated to English by Dambergs. The site include versions of the *Ars Brevis*, *Ars Generalis Ultima*, *The Book of Propositions*.
+* [The Augsburg Web Edition of Llull’s Electoral Writings](http://www.uni-augsburg.de/llull/), maintained by the Institute of Mathematics of the University of Augsburg, exhibits the electoral writings of Ramon Lull: facsimiles, transcriptions, and translations of Llull’s three writings on electoral systems.
+* [Instituto Brasileiro de Filosofia e Ciência Raimundo Lúlio](http://www.ramonllull.net/). The site contains translations of Llull’s work in to Portuguese, publications and reference to research on Llull.
+* [The Freiburg manuscript database](https://www.theol.uni-freiburg.de/disciplinae/qtm/forschung/raimundus-lullus/projektbeschreibung-en) of the Freiburg University is a comprehensive collection of digitized manuscripts of Llull’s work.
 
 ## Related Entries
 
-Anselm of Canterbury [Anselm of Bec] | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Aristotle | Augustine of Hippo | Bonaventure | condemnation of 1277 | medieval philosophy | Pseudo-Dionysius the Areopagite
+[Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Aristotle](../a/aristotle.md) | [Augustine of Hippo](../a/augustine.md) | [Bonaventure](../b/bonaventure.md) | [condemnation of 1277](../c/condemnation.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md)
 
 [^desconhort-1936]: *Desconhort*, in [ORL] XIX (1936), 217–254 pp.
 

@@ -1,4 +1,5 @@
 # Korean Confucianism
+
 **First published Wed Nov 24, 2021; substantive revision Wed Apr 15, 2026**
 
 *Cawley, Kevin N.*
@@ -13,19 +14,19 @@ The tradition that is known as Confucianism in the West is known as *Yuhak* in K
 
 The classical texts of Confucianism, which were later edited and probably re-organised by Confucius himself, are known as the *Five Classics* (五經, C. *Wujing*, K. *Ogyŏng*):
 
-- *Yijing* (易經) [Classic of Changes],
-- *Shujing* (書經) [Classic of History],
-- *Shijing* (詩經) [Classic of Poetry],
-- *Liji* (禮記) [Records of Rites], and
-- *Chunqiu* (春秋) [Spring and Autumn Annals].
+* *Yijing* (易經) [Classic of Changes],
+* *Shujing* (書經) [Classic of History],
+* *Shijing* (詩經) [Classic of Poetry],
+* *Liji* (禮記) [Records of Rites], and
+* *Chunqiu* (春秋) [Spring and Autumn Annals].
 
 Later, a new body of work would be grouped into a new set of texts collectively known as *The Four Books* (四書, C. *Sishu*, K. Sasŏ), by the great Southern Song dynasty (1126–1271) scholar Zhu Xi (1130–1200):
 
-- *Lunyu* (論語) [The Analects],
-- *Daxue* (大學) [The Great Learning],
-- *Zhongyong* (中庸) [The Doctrine of the Mean], and
-- *Mengzi* (孟子) [The Mencius].
-- (The *Daxue* and *Zhongyong* were originally separate chapters in the *Liji*—Record of Rites. See also Other Internet Resources for more information.)
+* *Lunyu* (論語) [The Analects],
+* *Daxue* (大學) [The Great Learning],
+* *Zhongyong* (中庸) [The Doctrine of the Mean], and
+* *Mengzi* (孟子) [The Mencius].
+* (The *Daxue* and *Zhongyong* were originally separate chapters in the *Liji*—Record of Rites. See also Other Internet Resources for more information.)
 
 Zhu, a severe critic of Buddhism, consolidated the later metaphysical developments of Confucian thought into what became known as Neo-Confucianism—a synthesis that profoundly influenced the course of Korean intellectual history. His commentaries on the *Four Books*—including their reorganization and occasional rephrasing—were elevated to the status of “orthodox” interpretation, while alternative readings were relegated to heterodoxy. Yet Korean Confucians engaged these inherited ideas in ways distinct from their Chinese counterparts, generating debates that not only reframed Neo-Confucian discourse but also underscored Korea’s unique and enduring contribution to the philosophical tradition.
 
@@ -303,24 +304,20 @@ See the supplementary document [ (Figures and their Works)](korean-confucianism.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=korean-confucianism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/korean-confucianism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=korean-confucianism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/korean-confucianism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=korean-confucianism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/korean-confucianism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=korean-confucianism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/korean-confucianism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Chinese Text Project](https://ctext.org/pre-qin-and-han), searchable Confucian texts online (original with English translation).
-- From [ChinaKnowledge.de](http://www.chinaknowledge.de/) information on
-- [*Lunyu*](http://www.chinaknowledge.de/Literature/Classics/lunyu.html) (論語) [The Analects]
-- [*Daxue*](http://www.chinaknowledge.de/Literature/Classics/daxue.html) (大學) [The Great Learning]
-- [*Zhongyong*](http://www.chinaknowledge.de/Literature/Classics/zhongyong.html) (中庸) [The Doctrine of the Mean]
-- [*Mengzi*](http://www.chinaknowledge.de/Literature/Classics/mengzi.html) (孟子) [The Mencius]
+* [Chinese Text Project](https://ctext.org/pre-qin-and-han), searchable Confucian texts online (original with English translation).
+* From [ChinaKnowledge.de](http://www.chinaknowledge.de/) information on
+* [*Lunyu*](http://www.chinaknowledge.de/Literature/Classics/lunyu.html) (論語) [The Analects]
+* [*Daxue*](http://www.chinaknowledge.de/Literature/Classics/daxue.html) (大學) [The Great Learning]
+* [*Zhongyong*](http://www.chinaknowledge.de/Literature/Classics/zhongyong.html) (中庸) [The Doctrine of the Mean]
+* [*Mengzi*](http://www.chinaknowledge.de/Literature/Classics/mengzi.html) (孟子) [The Mencius]
 
 ## Related Entries
 
-Chinese Philosophy: Song-Ming Confucianism | Confucius | Korean Philosophy | Korean Philosophy: Buddhism | Mencius | Xunzi | Zhu Xi
+[Chinese Philosophy: Song-Ming Confucianism](../s/song-ming-confucianism.md) | [Confucius](../c/confucius.md) | [Korean Philosophy](../k/korean-philosophy.md) | [Korean Philosophy: Buddhism](../k/korean-buddhism.md) | [Mencius](../m/mencius.md) | [Xunzi](../x/xunzi.md) | [Zhu Xi](../z/zhu-xi.md)
 
 [^book-nd]: Book of Rites, Li Yun 禮運, [[Book of Rites available online](https://ctext.org/liji/li-yun)].
 

@@ -13,38 +13,38 @@ James made some of his most important philosophical contributions in the last de
 
 ## 1. Chronology of James’s Life
 
-- 1842. Born in New York City, first child of Henry James and Mary Walsh. James. Educated by tutors and at private schools in New York.
-- 1843. Brother Henry born.
-- 1848. Sister Alice born.
-- 1855–8. Family moves to Europe. William attends school in Geneva, Paris, and Boulogne-sur-Mer; develops interests in painting and science.
-- 1858. Family settles in Newport, Rhode Island, where James studies painting with William Hunt.
-- 1859–60. Family settles in Geneva, where William studies science at Geneva Academy; then returns to Newport when William decides he wishes to resume his study of painting.
-- 1861. William abandons painting and enters Lawrence Scientific School at Harvard.
-- 1864. Enters Harvard School of Medicine.
-- 1865. Joins Amazon expedition of his teacher Louis Agassiz, contracts a mild form of smallpox, recovers and travels up the Amazon, collecting specimens for Agassiz’s zoological museum at Harvard.
-- 1866. Returns to medical school. Suffers eye strain, back problems, and suicidal depression in the fall.
-- 1867–8. Travels to Europe for health and education: Dresden, Bad Teplitz, Berlin, Geneva, Paris. Studies physiology at Berlin University, reads philosophy, psychology and physiology (Wundt, Kant, Lessing, Goethe, Schiller, Renan, Renouvier).
-- 1869. Receives M. D. degree, but never practices. Severe depression in the fall.
-- 1870–1. Depression and poor health continue.
-- 1872. Accepts offer from President Eliot of Harvard to teach undergraduate course in comparative physiology.
-- 1873. Accepts an appointment to teach full year of anatomy and physiology, but postpones teaching for a year to travel in Europe.
-- 1874–5. Begins teaching psychology; establishes first American psychology laboratory.
-- 1878. Marries Alice Howe Gibbens. Publishes “Remarks on Spencer’s Definition of Mind as Correspondence” in *Journal of Speculative Philosophy*.
-- 1879. Publishes “The Sentiment of Rationality” in *Mind*.
-- 1880. Appointed Assistant Professor of Philosophy at Harvard. Continues to teach psychology.
-- 1882. Travels to Europe. Meets with Ewald Hering, Carl Stumpf, Ernst Mach, Wilhelm Wundt, Joseph Delboeuf, Jean Charcot, George Croom Robertson, Shadworth Hodgson, Leslie Stephen.
-- 1884. Lectures on “The Dilemma of Determinism” and publishes “On Some Omissions of Introspective Psychology” in *Mind*.
-- 1885–92. Teaches psychology and philosophy at Harvard: logic, ethics, English empirical philosophy, psychological research.
-- 1890. Publishes *The Principles of Psychology* with Henry Holt of Boston, twelve years after agreeing to write it.
-- 1892. Publishes *Psychology: Briefer Course* with Henry Holt.
-- 1897. Publishes *The Will to Believe and Other Essays in Popular Philosophy*, with Longmans, Green & Co. Lectures on “Human Immortality” (published in 1898).
-- 1898. Identifies himself as a pragmatist in “Philosophical Conceptions and Practical Results,” given at the University of California, Berkeley. Develops heart problems.
-- 1899. Publishes *Talks to Teachers on Psychology: and to Students on Some of Life’s Ideals* (including “On a Certain Blindness in Human Beings” and “What Makes Life Worth Living?”) with Henry Holt. Becomes active member of the Anti-Imperialist League, opposing U. S. policy in Philippines.
-- 1901–2. Delivers Gifford lectures on “The Varieties of Religious Experience” in Edinburgh (published in 1902).
-- 1904–5 Publishes “Does ‘Consciousness’ Exist?,” “A World of Pure Experience,” “How Two Minds Can Know the Same Thing,” “Is Radical Empiricism Solipsistic?” and “The Place of Affectional Facts in a World of Pure Experience” in *Journal of Philosophy, Psychology and Scientific Methods*. All were reprinted in *Essays in Radical Empiricism* (1912).
-- 1907. Resigns Harvard professorship. Publishes *Pragmatism: A New Name for Some Old Ways of Thinking* with Longmans, Green & Co., based on lectures given in Boston and at Columbia.
-- 1909. Publishes *A Pluralistic Universe* with Longmans, Green & Co., based on Hibbert Lectures delivered in England and at Harvard the previous year.
-- 1910. Publishes “A Pluralistic Mystic” in *Hibbert Journal*. Abandons attempt to complete a “system” of philosophy. (His partially completed manuscript published posthumously as *Some Problems of Philosophy*). Dies of heart failure at summer home in Chocorua, New Hampshire.
+* 1842\. Born in New York City, first child of Henry James and Mary Walsh. James. Educated by tutors and at private schools in New York.
+* 1843\. Brother Henry born.
+* 1848\. Sister Alice born.
+* 1855–8. Family moves to Europe. William attends school in Geneva, Paris, and Boulogne-sur-Mer; develops interests in painting and science.
+* 1858\. Family settles in Newport, Rhode Island, where James studies painting with William Hunt.
+* 1859–60. Family settles in Geneva, where William studies science at Geneva Academy; then returns to Newport when William decides he wishes to resume his study of painting.
+* 1861\. William abandons painting and enters Lawrence Scientific School at Harvard.
+* 1864\. Enters Harvard School of Medicine.
+* 1865\. Joins Amazon expedition of his teacher Louis Agassiz, contracts a mild form of smallpox, recovers and travels up the Amazon, collecting specimens for Agassiz’s zoological museum at Harvard.
+* 1866\. Returns to medical school. Suffers eye strain, back problems, and suicidal depression in the fall.
+* 1867–8. Travels to Europe for health and education: Dresden, Bad Teplitz, Berlin, Geneva, Paris. Studies physiology at Berlin University, reads philosophy, psychology and physiology (Wundt, Kant, Lessing, Goethe, Schiller, Renan, Renouvier).
+* 1869\. Receives M. D. degree, but never practices. Severe depression in the fall.
+* 1870–1. Depression and poor health continue.
+* 1872\. Accepts offer from President Eliot of Harvard to teach undergraduate course in comparative physiology.
+* 1873\. Accepts an appointment to teach full year of anatomy and physiology, but postpones teaching for a year to travel in Europe.
+* 1874–5. Begins teaching psychology; establishes first American psychology laboratory.
+* 1878\. Marries Alice Howe Gibbens. Publishes “Remarks on Spencer’s Definition of Mind as Correspondence” in *Journal of Speculative Philosophy*.
+* 1879\. Publishes “The Sentiment of Rationality” in *Mind*.
+* 1880\. Appointed Assistant Professor of Philosophy at Harvard. Continues to teach psychology.
+* 1882\. Travels to Europe. Meets with Ewald Hering, Carl Stumpf, Ernst Mach, Wilhelm Wundt, Joseph Delboeuf, Jean Charcot, George Croom Robertson, Shadworth Hodgson, Leslie Stephen.
+* 1884\. Lectures on “The Dilemma of Determinism” and publishes “On Some Omissions of Introspective Psychology” in *Mind*.
+* 1885–92. Teaches psychology and philosophy at Harvard: logic, ethics, English empirical philosophy, psychological research.
+* 1890\. Publishes *The Principles of Psychology* with Henry Holt of Boston, twelve years after agreeing to write it.
+* 1892\. Publishes *Psychology: Briefer Course* with Henry Holt.
+* 1897\. Publishes *The Will to Believe and Other Essays in Popular Philosophy*, with Longmans, Green & Co. Lectures on “Human Immortality” (published in 1898).
+* 1898\. Identifies himself as a pragmatist in “Philosophical Conceptions and Practical Results,” given at the University of California, Berkeley. Develops heart problems.
+* 1899\. Publishes *Talks to Teachers on Psychology: and to Students on Some of Life’s Ideals* (including “On a Certain Blindness in Human Beings” and “What Makes Life Worth Living?”) with Henry Holt. Becomes active member of the Anti-Imperialist League, opposing U. S. policy in Philippines.
+* 1901–2. Delivers Gifford lectures on “The Varieties of Religious Experience” in Edinburgh (published in 1902).
+* 1904–5 Publishes “Does ‘Consciousness’ Exist?,” “A World of Pure Experience,” “How Two Minds Can Know the Same Thing,” “Is Radical Empiricism Solipsistic?” and “The Place of Affectional Facts in a World of Pure Experience” in *Journal of Philosophy, Psychology and Scientific Methods*. All were reprinted in *Essays in Radical Empiricism* (1912).
+* 1907\. Resigns Harvard professorship. Publishes *Pragmatism: A New Name for Some Old Ways of Thinking* with Longmans, Green & Co., based on lectures given in Boston and at Columbia.
+* 1909\. Publishes *A Pluralistic Universe* with Longmans, Green & Co., based on Hibbert Lectures delivered in England and at Harvard the previous year.
+* 1910\. Publishes “A Pluralistic Mystic” in *Hibbert Journal*. Abandons attempt to complete a “system” of philosophy. (His partially completed manuscript published posthumously as *Some Problems of Philosophy*). Dies of heart failure at summer home in Chocorua, New Hampshire.
 
 ## 2. Early Writings
 
@@ -170,20 +170,16 @@ The works that correspond to the abbreviations [PP], [WB], [TT], [V], [P], [PU],
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/james/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=james&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/james/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/james/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=james&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/james/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [William James](http://www.uky.edu/~eushe2/Pajares/james.html), web page by Frank Pajares
-- [Pragmatism Cybrary](http://www.pragmatism.org/)
+* [William James](http://www.uky.edu/~eushe2/Pajares/james.html), web page by Frank Pajares
+* [Pragmatism Cybrary](http://www.pragmatism.org/)
 
 ## Related Entries
 
-Dewey, John | Husserl, Edmund | pluralism | pragmatism | religious experience | Russell, Bertrand | Wittgenstein, Ludwig
+[Dewey, John](../d/dewey.md) | [Husserl, Edmund](../h/husserl.md) | pluralism | [pragmatism](../p/pragmatism.md) | [religious experience](../r/religious-experience.md) | [Russell, Bertrand](../r/russell.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 [^works-1975]: *The Works of William James*, Cambridge, MA and London: Harvard University Press, 17 vol., 1975–.
 
@@ -259,7 +255,7 @@ Dewey, John | Husserl, Edmund | pluralism | pragmatism | religious experience | 
 
 [^goodman-2016]: –––, 2016, “Thinking about Animals: James, Wittgenstein, Hearne”, in *Nordic Wittgenstein Review*, 5(1): 9–29.
 
-[^healey-2017]: Healey, Richard, 2017, “Quantum-Bayesian and Pragmatist Views of Quantum Theory,” in *The Stanford Encyclopedia of Philosophy* (Spring 2017 edition), Edward Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/quantum-bayesian/](https://plato.stanford.edu/archives/spr2017/entries/quantum-bayesian/)>.
+[^healey-2017]: Healey, Richard, 2017, “Quantum-Bayesian and Pragmatist Views of Quantum Theory,” in *The Stanford Encyclopedia of Philosophy* (Spring 2017 edition), Edward Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/quantum-bayesian/](../q/quantum-bayesian.md)>.
 
 [^jackman-2008]: Jackman, Henry, 2008, “William James,” in *The Oxford Handbook of American Philosophy*, Cheryl Misak (ed.), Oxford: Oxford University Press, pp. 60–86.
 

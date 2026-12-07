@@ -1,4 +1,5 @@
 # Leucippus
+
 **First published Sat Aug 14, 2004; substantive revision Mon Jan 9, 2023**
 
 *Berryman, Sylvia*
@@ -35,11 +36,7 @@ Aristotle frequently pairs Leucippus and Democritus in his reports, including hi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leucippus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/leucippus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=leucippus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/leucippus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leucippus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/leucippus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=leucippus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/leucippus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -47,7 +44,7 @@ Aristotle frequently pairs Leucippus and Democritus in his reports, including hi
 
 ## Related Entries
 
-atomism: ancient | Democritus | Epicurus | Lucretius | Melissus | Parmenides | Zeno of Elea
+[atomism: ancient](../a/atomism-ancient.md) | [Democritus](../d/democritus.md) | [Epicurus](../e/epicurus.md) | [Lucretius](../l/lucretius.md) | Melissus | [Parmenides](../p/parmenides.md) | [Zeno of Elea](../z/zeno-elea.md)
 
 ### Acknowledgments
 

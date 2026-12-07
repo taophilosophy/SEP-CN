@@ -1,4 +1,5 @@
 # Language and Testimony in Classical Indian Philosophy
+
 **First published Fri Aug 20, 2010; substantive revision Sat Jun 13, 2020**
 
 *Deshpande, Madhav*
@@ -128,21 +129,17 @@ The nuances of these different theories are closely related to the markedly diff
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=language-india). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/language-india/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=language-india&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/language-india/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=language-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/language-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=language-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/language-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Advaita Vedanta Homepage](http://www.advaita-vedanta.org/avhp/)
-- [Dvaita Homepage](http://www.dvaita.org/index.shtml)
-- [Bibliography](https://web.archive.org/web/20210104162224/http://faculty.washington.edu/kpotter/), by Karl Potter, in the *Encyclopedia of Indian Philosophies* (archived website at archive.org).
+* [Advaita Vedanta Homepage](http://www.advaita-vedanta.org/avhp/)
+* [Dvaita Homepage](http://www.dvaita.org/index.shtml)
+* [Bibliography](https://web.archive.org/web/20210104162224/http://faculty.washington.edu/kpotter/), by Karl Potter, in the *Encyclopedia of Indian Philosophies* (archived website at archive.org).
 
 ## Related Entries
 
-Bhartṛhari | Buddha | Gaṅgeśa | Indian Philosophy (Classical): epistemology | Indian Philosophy (Classical): language and testimony | Indian Philosophy (Classical): logic | Indian Philosophy (Classical): mental causation and consciousness | Indian Philosophy (Classical): perceptual experience and concepts | Indian Philosophy (Classical): self-knowledge | Kumārila | Madhyamaka | Yogācāra
+Bhartṛhari | [Buddha](../b/buddha.md) | [Gaṅgeśa](../g/gangesa.md) | [Indian Philosophy (Classical): epistemology](../e/epistemology-india.md) | [Indian Philosophy (Classical): language and testimony](../l/language-india.md) | [Indian Philosophy (Classical): logic](../l/logic-india.md) | Indian Philosophy (Classical): mental causation and consciousness | [Indian Philosophy (Classical): perceptual experience and concepts](../p/perception-india.md) | Indian Philosophy (Classical): self-knowledge | [Kumārila](../k/kumaarila.md) | [Madhyamaka](../m/madhyamaka.md) | [Yogācāra](../y/yogacara.md)
 
 [^bhartṛhari-1977]: Bhartṛhari, 400. *Vākyapadīya* (Series: Abhandlungen für die Kunde des Morgenlandes, XLII, 4), R. Wilhelm, Wiesbaden: Franz Steiner Verlag, 1977.
 

@@ -2,7 +2,7 @@
 
 > （《learning-formal》词条补充材料，源：plato.stanford.edu/entries/learning-formal/supplement.html）
 
-#### Supplement to Formal Learning Theory
+## Supplement to Formal Learning Theory
 
 ## Basic Formal Definitions
 
@@ -48,13 +48,13 @@ As we saw in the main entry, assessing methods by how well they do vis-a-vis the
 
 We continue with the example from the main entry: The investigator is concerned with the bias $p$ of a coin. The hypothesis $H$ is that the coin is fair, that is, $p = 0.5.$ Consider the following toy method.
 
-- If the sample is uniformly heads or tails, conjecture “the coin is not fair”.
-- If the sample contains a mix of heads or tails, conjecture “the coin is fair”.
+* If the sample is uniformly heads or tails, conjecture “the coin is not fair”.
+* If the sample contains a mix of heads or tails, conjecture “the coin is fair”.
 
 We choose this method because it is easy to describe and its conjectures are easy to describe; it would not be recommended for an actual learning problem. The table below shows all possible samples of size 2, the conjectures of our toy method, and the sample probabilities if the true bias is 0.7. The value 0.7 is simply chosen for illustration and has no significance.
 
 | *Observation 1* | *Observation 2* | *Sample Probability* | *Conjecture* |
-| --- | --- | --- | --- |
+| --------------- | --------------- | -------------------- | ------------ |
 | Heads | Heads | 0.49 | not $H$ |
 | Heads | Tails | 0.21 | $H$ |
 | Tails | Heads | 0.21 | $H$ |

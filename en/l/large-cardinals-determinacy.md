@@ -1,4 +1,5 @@
 # Large Cardinals and Determinacy
+
 **First published Wed May 22, 2013**
 
 *Koellner, Peter*
@@ -11,7 +12,7 @@ The theoretical reasons for new axioms that the non-pluralist gives are quite di
 
 The debate between the pluralist and the non-pluralist is really a hierarchy of debates. At the one extreme there is pluralism with regard to *all* of mathematics and at the other extreme there is *non*-pluralism with regard to all of mathematics. The intermediate positions (which are much more common) involve embracing non-pluralism for certain domains (say first-order arithmetic), while advocating pluralism with regard to others (say those where the notion of the full powerset enters the picture). Fortunately, the mathematical systems that arise in practice can be arranged in a well-founded hierarchy—ranging from weak systems like Robinson's arithmetic Q, up through Peano arithmetic PA, the subsystems of second-order arithmetic, the subsystems of set theory, and the hierarchy of large cardinal axioms. One can thus arrange the hybrid non-pluralist/pluralist positions and the corresponding debates in a well-founded hierarchy, where along the way one embraces more and more non-pluralism. The challenge for those with non-pluralist tendencies is to make the case that non-pluralism extends further and further into the upper reaches of higher mathematics. The challenge for those with pluralist tendencies is to draw the line in a principled manner and make the case that no argument for non-pluralism will succeed for the domains of mathematics beyond that line.
 
-It is sensible to approach the search for new axioms and the question of pluralism in a stepwise fashion, seeking first axioms that resolve certain low-level questions and making the case for non-pluralism at that level, and then proceeding upward to questions of greater complexity and the question of pluralism at higher levels. The present entry focuses on this debate as it takes place in the setting of *classical descriptive set theory*. There are three reasons for this choice. First, a popular view embraces non-pluralism for first-order arithmetic but rejects the search for new axioms for full second-order arithmetic and set theory and embraces pluralism at these levels.[^note-1] The questions of descriptive set theory are important in this connection since many of them are statements of second-order arithmetic which are independent of the standard axioms, ZFC. It thus represents a critical juncture in the debate between the pluralist and non-pluralist. Second, here the mathematical landscape with regard to the implications of new axioms has largely stabilized and we now have the resources required to address the issue between the pluralist and the non-pluralist. (In the case of questions of third- and higher-order arithmetic the matter still awaits further mathematical developments. That topic is treated in the entry “The Continuum Hypothesis”.) Finally, the case for new axioms at this level involves so-called “extrinsic justifications” (something we shall describe below) and, moreover, provides the strongest current example of such justifications.
+It is sensible to approach the search for new axioms and the question of pluralism in a stepwise fashion, seeking first axioms that resolve certain low-level questions and making the case for non-pluralism at that level, and then proceeding upward to questions of greater complexity and the question of pluralism at higher levels. The present entry focuses on this debate as it takes place in the setting of *classical descriptive set theory*. There are three reasons for this choice. First, a popular view embraces non-pluralism for first-order arithmetic but rejects the search for new axioms for full second-order arithmetic and set theory and embraces pluralism at these levels.[^note-1] The questions of descriptive set theory are important in this connection since many of them are statements of second-order arithmetic which are independent of the standard axioms, ZFC. It thus represents a critical juncture in the debate between the pluralist and non-pluralist. Second, here the mathematical landscape with regard to the implications of new axioms has largely stabilized and we now have the resources required to address the issue between the pluralist and the non-pluralist. (In the case of questions of third- and higher-order arithmetic the matter still awaits further mathematical developments. That topic is treated in the entry “[The Continuum Hypothesis](../c/continuum-hypothesis.md)”.) Finally, the case for new axioms at this level involves so-called “extrinsic justifications” (something we shall describe below) and, moreover, provides the strongest current example of such justifications.
 
 Here is an overview of the present entry: Section 1 provides further philosophical motivation and sharpens the question of pluralism by briefly discussing the interpretability hierarchy, the incompleteness phenomenon, and the nature of axioms. Section 2 describes the central notions and results of classical descriptive set theory along with the independence results concerning the questions that remained open and were ultimately shown to be unresolvable on the basis of the standard axioms, ZFC. Section 3 describes the two main approaches to new axioms—axioms of definable determinacy and large cardinal axioms—and discusses the implications of these axioms for the undecided questions of classical descriptive set theory. Section 4 treats of the intimate relationship between the two approaches and outlines the case that has been made for axioms of definable determinacy and large cardinal axioms. Section 5 revisits the debate between the pluralist and the non-pluralist in light of the foregoing mathematical developments.
 
@@ -23,9 +24,9 @@ One way to sharpen the question of pluralism involves appeal to the interpretabi
 
 Suppose *T*₁ and *T*₂ are recursively enumerable axiom systems. We say that *T*₁ is *interpretable* in *T*₂ (*T*₁ ≤ *T*₂) when, roughly speaking, there is a translation τ from the language of *T*₁ to the language of *T*₂ such that, for each sentence ϕ of the language of *T*₁, if *T*₁ ⊢ ϕ then *T*₂ ⊢ τ(ϕ). We shall write *T*₁ < *T*₂ when *T*₁ ≤ *T*₂ and *T*₂ ≰ *T*₁ and we shall write *T*₁ ≡ *T*₂ when both *T*₁ ≤ *T*₂ and *T*₂ ≤ *T*₁. In the latter case, *T*₁ and *T*₂ are said to be *mutually interpretable.* The equivalence class of all theories mutually interpretable with *T* is called the *interpretability degree of* *T*. The *interpretability hierarchy* is the collection of all theories ordered under the relation ≤.
 
-There is a useful characterization of the relation ≤ that applies when it is restricted to the type of theories that we will be considering. To describe this we need a few more notions. A theory *T* is *reflexive* provided it proves the consistency of each of its finite fragments, it is Σ01*-complete* provided it proves each true Σ01-statement, and it is Σ01*-sound* provided it does not prove a false Σ01-statement. Let ‘*T*₁ ⊆_{Π01} *T*₂’ be shorthand for the statement that all Π01-sentences provable in *T*₁ are provable in *T*₂. The following characterization of interpretability is central to the theory of interpretability: If *T*₁ is reflexive and Σ01-complete, then
+There is a useful characterization of the relation ≤ that applies when it is restricted to the type of theories that we will be considering. To describe this we need a few more notions. A theory *T* is *reflexive* provided it proves the consistency of each of its finite fragments, it is Σ01*-complete* provided it proves each true Σ01-statement, and it is Σ01*-sound* provided it does not prove a false Σ01-statement. Let ‘*T*₁ ⊆<sub>Π01</sub> *T*₂’ be shorthand for the statement that all Π01-sentences provable in *T*₁ are provable in *T*₂. The following characterization of interpretability is central to the theory of interpretability: If *T*₁ is reflexive and Σ01-complete, then
 
-> *T*₁ ≤ *T*₂ iff *T*₁ ⊆_{Π01} *T*₂.
+> *T*₁ ≤ *T*₂ iff *T*₁ ⊆<sub>Π01</sub> *T*₂.
 
 This result is due to Orey and Hájek (for further details see Theorem 6 on p. 103 of Lindström (2003)[^lindström-2003] and Fact 3.2 of Visser (1998)[^visser-1998]). It follows from this result and the second incompleteness theorem that for any theory *T* meeting these two conditions, the theory *T* + Con(*T*) is strictly stronger than *T*, that is, *T* < *T* + Con(*T*). Moreover, it follows from the arithmetized completeness theorem that the *T* + ¬Con(*T*) is interpretable in *T*, hence, *T* ≡ *T* + ¬Con(*T*) (see Feferman 1960)[^feferman-1960].
 
@@ -37,7 +38,7 @@ This well founded path through the interpretability hierarchy has a canonical se
 
 Of particular interest with regard to the question of pluralism are those points along the well-founded sequence that correspond to certain limitative conceptions of the nature of mathematics, such as the degree marked by Q (Robinson Arithmetic, which corresponds to *strict finitism* in the sense articulated by Nelson), the degree marked by PRA (Primitive Recursive Arithmetic, which corresponds to *finitism* in the sense articulated by Tait), and the degree marked by ATR₀ (Arithmetical Transfinite Recursion, which corresponds to *predicativism* in the sense articulated by Feferman). In each case, one draws the line at a certain point in the hierarchy, maintaining non-pluralism below and pluralism above.
 
-*Further Reading*: For a more detailed account of the interpretability hierarchy see the entry “Independence and Large Cardinals”. For even further detail see Lindström (2003)[^lindström-2003] and Visser (1998)[^visser-1998].
+*Further Reading*: For a more detailed account of the interpretability hierarchy see the entry “[Independence and Large Cardinals](../i/independence-large-cardinals.md)”. For even further detail see Lindström (2003)[^lindström-2003] and Visser (1998)[^visser-1998].
 
 ### 1.2 Independence Phenomenon
 
@@ -86,12 +87,12 @@ There is, however, a related notion that we shall employ, namely, the notion of 
 To illustrate this it is best to give some examples. Consider the following equivalences:
 
 1. Over the base theory EFA (Exponential Function Arithmetic), the Finite Ramsey Theorem is equivalent to the totality of superexponentiation (see Friedman (2011)[^friedman-2011], §0.5).[^note-5]
-2. Over the base theory RCA₀ (Recursive Comprehension Axiom), the Hilbert Basis Theorem is equivalent to the statement that ω^{ω} is well-ordered (see Friedman (2011)[^friedman-2011], §0.6D).
+2. Over the base theory RCA₀ (Recursive Comprehension Axiom), the Hilbert Basis Theorem is equivalent to the statement that ω<sup>ω</sup> is well-ordered (see Friedman (2011)[^friedman-2011], §0.6D).
 3. Over the base theory ACA′ (Arithemetical Comprehension Axiom (with finite Turing Jumps for all reals)), Goodstein's Theorem and the Hydra Theorem are each equivalent to the Σ01-soundness of PA (see Friedman (2011)[^friedman-2011], §§0.8B, 0.8E).
-4. Over the base theory RCA₀, Kruskal's Tree Theorem is equivalent to the statement that θΩ_{ω} is well-ordered (see Friedman (2011)[^friedman-2011], §0.9B).
+4. Over the base theory RCA₀, Kruskal's Tree Theorem is equivalent to the statement that θΩ<sub>ω</sub> is well-ordered (see Friedman (2011)[^friedman-2011], §0.9B).
 5. Over the base theory ACA′, the Exotic Case (of Boolean Relation Theory) is equivalent to the Σ01-soundness of SMAH (ZFC with strongly *n*-Mahlo cardinals) (see Friedman (2011)[^friedman-2011], §0.14C).
 
-In each of the above cases, the second statement is more evident than the first and there is general agreement on this fact. For example, the Hilbert Basis Theorem is far from immediate. It is the sort of thing that we set out to prove from things that are more evident. In contrast, the statement that ω^{ω} is well-founded is something that becomes clear by reflecting on the concepts involved. It is not the sort of thing that we set out to prove from something more evident. This is what lies behind the fact that the Hilbert Basis Theorem is called a theorem and not an axiom. As one climbs up through the other examples, the asymmetry becomes even more dramatic. For example, the Hydra Theorem and Kruskal's Theorem are actually quite surprising and counter-intuitive. These are definitely the sort of statements that require proof on the basis of statements that are more evident.
+In each of the above cases, the second statement is more evident than the first and there is general agreement on this fact. For example, the Hilbert Basis Theorem is far from immediate. It is the sort of thing that we set out to prove from things that are more evident. In contrast, the statement that ω<sup>ω</sup> is well-founded is something that becomes clear by reflecting on the concepts involved. It is not the sort of thing that we set out to prove from something more evident. This is what lies behind the fact that the Hilbert Basis Theorem is called a theorem and not an axiom. As one climbs up through the other examples, the asymmetry becomes even more dramatic. For example, the Hydra Theorem and Kruskal's Theorem are actually quite surprising and counter-intuitive. These are definitely the sort of statements that require proof on the basis of statements that are more evident.
 
 We shall organize the statements in each interpretability degree by the relation of being more evident than and we shall speak of the collection of all statements so ordered as the *evidentness order*.
 
@@ -99,7 +100,7 @@ A few words of caution are necessary concerning this ordering. First, in saying 
 
 In addition, one might raise skeptical worries about the evidentness order. For example, perhaps judgments of the form “*X* is prior to *Y* in the evidentness order” are really just reflections of our mathematical training. The best way to allay such concerns and test the robustness of the notion is to examine examples. Compare, for example, the statement of the Hydra Theorem and the statement that ϵ₀ is well-ordered with respect to primitive recursive relations (a weak (semi-constructive) form of the statement that ϵ₀ is well-ordered). If you describe the relevant notions to a mathematician or layperson who is not familiar with them then you will find the following: There will be no expectation that Hercules wins the Hydra. In fact, if you direct the person to one of the computer programs (available online) that simulates the Hydra you will find that they will be astounded at how fast the Hydra grows and if you assure them that if they kept on playing—for a period of more years than there are atoms in the physical universe (as currently estimated)—the tides will eventually turn, they will make gains and eventually cut the Hydra down to size, you will find that they will look at you in amazement. This is something that needs proof. Now if you describe to them the ordinals all the way up to ϵ₀ and you describe the notion of a well-ordering and ask them whether ϵ₀ is well-founded you will find that the answer rests solely on whether they have grasped the object in question. To come to the conclusion that ϵ₀ is well-founded one does not search for a proof from some other statement which is more evident. Rather one works directly with the concepts involved. The statement, as it were, rests on the legitimacy of the underlying concepts and one comes to accept it by grasping those concepts. It is here that the buck stops in the process of seeking justification. And this is what we mean in saying that the statement “ϵ₀ is well-ordered” is minimal in the evidentness order (of the degree of the Hydra Theorem).
 
-In seeking axioms for theories within a given interpretability degree[^note-6] we seek axioms that are as low as possible in the evidentness order. Ultimately one would like to find axioms that are *minimal* in the evidentness order. But questions remain: (1) Can we be assured of finding minimal points that are *secure*? The concern is that as one climbs up the interpretability degrees the security of the minimal points will weaken to the point where there would arguably be little security left. To see this consider statements of the form “α is well-ordered” where α is the proof-theoretic ordinal of the interpretability degree. As one climbs the degrees one passes through ϵ₀, Γ₀, and θΩ_{ω}. This barely scratches the surface and yet already the corresponding statements of wellfoundedness have become less evident. This leads to the second question. (2) Is finding a minimal point in the evidentness order (of a given interpretability degree) the most one could hope for or are there other, more subtle ways of accumulating evidence for axioms, ways that might further buttress even the minimal points in the evidentness order (of a given interpretability degree)?
+In seeking axioms for theories within a given interpretability degree[^note-6] we seek axioms that are as low as possible in the evidentness order. Ultimately one would like to find axioms that are *minimal* in the evidentness order. But questions remain: (1) Can we be assured of finding minimal points that are *secure*? The concern is that as one climbs up the interpretability degrees the security of the minimal points will weaken to the point where there would arguably be little security left. To see this consider statements of the form “α is well-ordered” where α is the proof-theoretic ordinal of the interpretability degree. As one climbs the degrees one passes through ϵ₀, Γ₀, and θΩ<sub>ω</sub>. This barely scratches the surface and yet already the corresponding statements of wellfoundedness have become less evident. This leads to the second question. (2) Is finding a minimal point in the evidentness order (of a given interpretability degree) the most one could hope for or are there other, more subtle ways of accumulating evidence for axioms, ways that might further buttress even the minimal points in the evidentness order (of a given interpretability degree)?
 
 #### 1.4.2 Intrinsic versus Extrinsic Justifications
 
@@ -125,7 +126,7 @@ Here by “success” Gödel means “fruitfulness in consequences, in particula
 
 Let us now consider some examples. Consider first the conception of natural number that underlies the theory of Peano Arithmetic (PA). This conception of natural number not only justifies mathematical induction for the language of PA but also for any mathematical extension of the language of PA that is meaningful.[^note-7] For example, if we extend the language of PA by adding the Tarski truth predicate and we extend the axioms of PA by adding the Tarski truth axioms, then, on the basis of the conception of natural number, we are justified in accepting instances of mathematical induction involving the truth predicate. In the resulting theory, one can prove Con(PA). This process can then be iterated (for more on this subject see Feferman (1991)[^feferman-1991] and the references therein) In contrast, the Π01-statement Con(ZFC + “There are ω-many Woodin cardinals”) (a statement to which we shall return below) is undoubtedly *not* intrinsically justified on the basis of the conception of natural number; rather its justification flows from an intricate network of theorems in contemporary set theory, as we shall argue below.
 
-Consider next the iterative conception of set. As in the case of arithmetic, this conception (arguably) intrinsically justifies instances of Replacement and Comprehension for certain extensions of the language of set theory. But there are richer principles that are (arguably) intrinsically justified on the basis of this conception, namely, the set-theoretic reflection principles. These principles assert (roughly) that any property that holds of *V* holds of some initial segment *V*_{α}. These principles yield inaccessible and Mahlo cardinals (and more) and quite likely underlie Gödel's claims in the above passage. Some have argued that such reflection principles are intrinsically justified on the basis of the iterative conception of set and, moreover, that they exhaust the principles that can be intrinsically justified on that conception (see, for example, Tait (2001)[^tait-2001], reprinted in (2005b), pp. 283–284).
+Consider next the iterative conception of set. As in the case of arithmetic, this conception (arguably) intrinsically justifies instances of Replacement and Comprehension for certain extensions of the language of set theory. But there are richer principles that are (arguably) intrinsically justified on the basis of this conception, namely, the set-theoretic reflection principles. These principles assert (roughly) that any property that holds of *V* holds of some initial segment *V*<sub>α</sub>. These principles yield inaccessible and Mahlo cardinals (and more) and quite likely underlie Gödel's claims in the above passage. Some have argued that such reflection principles are intrinsically justified on the basis of the iterative conception of set and, moreover, that they exhaust the principles that can be intrinsically justified on that conception (see, for example, Tait (2001)[^tait-2001], reprinted in (2005b), pp. 283–284).
 
 There is a view according to which intrinsically justified axioms are minimal points in the evidentness order and, moreover, that that is the most that one can hope for. On such a view, if one grants that the above principles of set theory are intrinsically justified on the basis of the iterative conception of set, then although one would have axioms that far surpassed the reaches of predicativism and even ZFC, limitations would still remain and presumably a proponent of such a view would embrace pluralism for the remainder. For example, if, as Tait (2001)[^tait-2001] argues, intrinsic justifications are confined to the hierarchy of reflection principles investigated in Tait (2005a)[^tait-2005a], then by the results of Koellner (2009a)[^koellner-2009a], such a view would have to embrace pluralism with regard to PU.
 
@@ -155,27 +156,27 @@ The independence results of Gödel and Cohen thus showed that if one wished to d
 
 #### 2.2.1 Hierarchies of Definability
 
-In descriptive set theory it is convenient to work with the “logician's reals”, that is, Baire space: ω^{ω}. This is the set of all infinite sequences of natural numbers (with the product topology (taking ω as discrete)).[^note-9] In what follows, when we write ‘ℝ’ we shall always mean ‘ω^{ω}’.
+In descriptive set theory it is convenient to work with the “logician's reals”, that is, Baire space: ω<sup>ω</sup>. This is the set of all infinite sequences of natural numbers (with the product topology (taking ω as discrete)).[^note-9] In what follows, when we write ‘ℝ’ we shall always mean ‘ω<sup>ω</sup>’.
 
 We are interested in sets of reals that are “definable” or “built up from below by simple operations.” We shall discuss three central regions of the hierarchy of definability—the *Borel* sets of reals, the *projective* sets of reals, and the sets of reals in *L*(ℝ).
 
-The *Borel* sets of reals (or sets of *k*-tuples of reals) are obtained by starting with the closed subsets of ω^{ω} (or (ω^{ω})^{*k*} for some k < ω) and closing under the operations of countable union and countable intersection. This can be described level by level as follows: Let *k* < ω. At the base level, let Σ̰01 consist of the open subsets of (ω^{ω})^{*k*} and let Π̰01 consist of the closed subsets of (ω^{ω})^{*k*}. For each ordinal α such that 0 < α < ω₁, recursively define Σ̰0α to consist of the sets that are countable unions of sets appearing in some Π̰0β, for β < α, and define Π̰0α to consist of the sets that are countable intersections of sets appearing in some Σ̰0β, for β < α. The Borel sets of (*k*-tuples of) reals are the sets appearing in this hierarchy.[^note-10] In 1905 Lebesgue employed Cantor's notion of a universal set and technique of diagonalization to show that the hierarchy of Borel sets is a *proper* hierarchy (that is, new sets appear at each level).
+The *Borel* sets of reals (or sets of *k*-tuples of reals) are obtained by starting with the closed subsets of ω<sup>ω</sup> (or (ω<sup>ω</sup>)<sup>*k*</sup> for some k < ω) and closing under the operations of countable union and countable intersection. This can be described level by level as follows: Let *k* < ω. At the base level, let Σ̰01 consist of the open subsets of (ω<sup>ω</sup>)<sup>*k*</sup> and let Π̰01 consist of the closed subsets of (ω<sup>ω</sup>)<sup>*k*</sup>. For each ordinal α such that 0 < α < ω₁, recursively define Σ̰0α to consist of the sets that are countable unions of sets appearing in some Π̰0β, for β < α, and define Π̰0α to consist of the sets that are countable intersections of sets appearing in some Σ̰0β, for β < α. The Borel sets of (*k*-tuples of) reals are the sets appearing in this hierarchy.[^note-10] In 1905 Lebesgue employed Cantor's notion of a universal set and technique of diagonalization to show that the hierarchy of Borel sets is a *proper* hierarchy (that is, new sets appear at each level).
 
-The *projective* sets of reals (or sets of *k*-tuples of reals) are obtained by starting with the closed subsets of (ω^{ω})^{*k*} and iterating the operations of complementation and projection. For *A* ⊆ (ω^{ω})^{*k*}, the *complement* of *A* is simply (ω^{ω})^{*k*} − *A*. For *A* ⊆ (ω^{ω})^{*k*+1}, the *projection* of *A* is
+The *projective* sets of reals (or sets of *k*-tuples of reals) are obtained by starting with the closed subsets of (ω<sup>ω</sup>)<sup>*k*</sup> and iterating the operations of complementation and projection. For *A* ⊆ (ω<sup>ω</sup>)<sup>*k*</sup>, the *complement* of *A* is simply (ω<sup>ω</sup>)<sup>*k*</sup> − *A*. For *A* ⊆ (ω<sup>ω</sup>)<sup>*k*+1</sup>, the *projection* of *A* is
 
-> *p*[*A*] = {⟨*x*₁,…, *x*_{*k*}⟩ ∈ (ω^{ω})^{*k*} | ∃*y* ⟨*x*₁,…, *x*_{*k*}, *y*⟩ ∈ *A*}.
+> *p*[*A*] = {⟨*x*₁,…, *x*<sub>*k*</sub>⟩ ∈ (ω<sup>ω</sup>)<sup>*k*</sup> | ∃*y* ⟨*x*₁,…, *x*<sub>*k*</sub>, *y*⟩ ∈ *A*}.
 
-(Think of the case where *k* + 1 = 3. Here *A* is a subset of three-dimensional space and *p*[*A*] is the result of “projecting” *A* along the third axis onto the plane spanned by the first two axes.) We can now define the hierarchy of projective sets as follows: At the base level, let Σ̰10 consist of the open subsets of (ω^{ω})^{*k*} and let Π̰10 consist of the closed subsets of (ω^{ω})^{*k*}. For each *n* such that 0 < n < ω, recursively define Π̰1*n* to consist of the complements of sets in Σ̰1*n*, and define Σ̰1*n*+1 to consist of the projections of sets in Π̰1*n*. The projective sets of (*k*-tuples of) reals are the sets appearing in this hierarchy. This hierarchy is also a proper hierarchy, as can be seen using universal sets and diagonalization.
+(Think of the case where *k* + 1 = 3. Here *A* is a subset of three-dimensional space and *p*[*A*] is the result of “projecting” *A* along the third axis onto the plane spanned by the first two axes.) We can now define the hierarchy of projective sets as follows: At the base level, let Σ̰10 consist of the open subsets of (ω<sup>ω</sup>)<sup>*k*</sup> and let Π̰10 consist of the closed subsets of (ω<sup>ω</sup>)<sup>*k*</sup>. For each *n* such that 0 < n < ω, recursively define Π̰1*n* to consist of the complements of sets in Σ̰1*n*, and define Σ̰1*n*+1 to consist of the projections of sets in Π̰1*n*. The projective sets of (*k*-tuples of) reals are the sets appearing in this hierarchy. This hierarchy is also a proper hierarchy, as can be seen using universal sets and diagonalization.
 
 It is useful to also introduce the Δ̰1*n* sets. A set of (*k*-tuples of) reals is Δ̰1*n* iff it is both Σ̰1*n* and Π̰1*n*. In 1917, Suslin showed that the Borel sets are precisely the Δ̰11 sets. Thus, the projective hierarchy extends the Borel hierarchy.
 
 It might seem odd to refer to the above hierarchies as hierarchies of definability. However, as the notation indicates, the above hierarchies can be recast in terms of definability. For example, the projective sets are exactly the sets which are definable (with parameters) in second-order arithmetic. In the notation Σ̰1*n*, the superscript indicates that we are allowing quantification over objects of second-order (that is, sets of integers (or, equivalently, real numbers)), ‘Σ’ indicates that the starting quantifier is existential, the subscript indicates that there are *n*-alternations of quantifiers, and ‘∼’ indicates that we are allowing real parameters. In the case where real parameters are prohibited, the corresponding pointclasses are denoted Σ1*n*, Π1*n*, and Δ1*n*. The former hierarchy (where real parameters are allowed) is called a *boldface* hierarchy, while the latter (where real parameters are prohibited) is called a *lightface* hierarchy. In a similar manner one can define a lightface version of the Borel hierarchy.[^note-11] Thus, we really have two hierarchies of definability: the lightface hierarchy and the boldface hierarchy.
 
-The projective hierarchy can be extended into the transfinite as follows: For a set *X*, let Def(*X*) consist of the subsets of *X* that are definable over *X* using parameters from *X*. This is the *definable powerset* operation. The hierarchy *L*(ℝ) is the result of starting with ℝ and iterating the definable powerset operation along the ordinals; more precisely, we let *L*₀(ℝ) = *V*_{ω+1}, *L*_{α+1}(ℝ) = Def(*L*_{α}(ℝ)), *L*_{λ}(ℝ) = ⋃_{α<λ}*L*_{α}(ℝ) for limit ordinals λ, and, finally,
+The projective hierarchy can be extended into the transfinite as follows: For a set *X*, let Def(*X*) consist of the subsets of *X* that are definable over *X* using parameters from *X*. This is the *definable powerset* operation. The hierarchy *L*(ℝ) is the result of starting with ℝ and iterating the definable powerset operation along the ordinals; more precisely, we let *L*₀(ℝ) = *V*<sub>ω+1</sub>, *L*<sub>α+1</sub>(ℝ) = Def(*L*<sub>α</sub>(ℝ)), *L*<sub>λ</sub>(ℝ) = ⋃<sub>α<λ</sub>*L*<sub>α</sub>(ℝ) for limit ordinals λ, and, finally,
 
-> *L*(ℝ) = ⋃_{α∈On} *L*_{α}(ℝ).
+> *L*(ℝ) = ⋃<sub>α∈On</sub> *L*<sub>α</sub>(ℝ).
 
-We are interested in the sets of (*k*-tuples of) reals appearing in this hierarchy, that is, P((ω^{ω})^{*k*}) ∩ *L*_{α}(ℝ) for α ∈ On. Notice that in the definition of the projective sets, complementation corresponds to negation and projection corresponds to existential quantification over real numbers. It follows that the projective sets of (*k*-tuples of) reals are exactly P((ω^{ω})^{*k*}) ∩ *L*₁(ℝ). Thus, the hierarchy of sets P((ω^{ω})^{*k*}) ∩ *L*_{α}(ℝ) (for α ∈ On) does indeed yield a transfinite extension of the projective sets.
+We are interested in the sets of (*k*-tuples of) reals appearing in this hierarchy, that is, P((ω<sup>ω</sup>)<sup>*k*</sup>) ∩ *L*<sub>α</sub>(ℝ) for α ∈ On. Notice that in the definition of the projective sets, complementation corresponds to negation and projection corresponds to existential quantification over real numbers. It follows that the projective sets of (*k*-tuples of) reals are exactly P((ω<sup>ω</sup>)<sup>*k*</sup>) ∩ *L*₁(ℝ). Thus, the hierarchy of sets P((ω<sup>ω</sup>)<sup>*k*</sup>) ∩ *L*<sub>α</sub>(ℝ) (for α ∈ On) does indeed yield a transfinite extension of the projective sets.
 
 One can pass beyond the above hierarchy of sets of reals by considering richer notions of definability. We shall say little about these stages, except to note that there are natural limits to the lightface and boldface hierarchy, namely that of being definable from ordinal parameters (OD) and that of being definable from ordinal parameters and real numbers (OD(ℝ)). To see that the notion of *ordinal definability* is a limiting case of the lightface hierarchy notice first that any notion of definability which does not render all of the ordinals definable can be transcended (as can be seen by considering the least ordinal which is not definable according to the notion) and second that the notion of ordinal definability cannot be so transcended (since by reflection OD is ordinal definable). (Similar considerations apply to the boldface hierarchy.) It is for this reason that Gödel proposed the notion of ordinal definability as a candidate for an “absolute” notion of definability. As a limiting case of the lightface and boldface hierarchy we therefore have the sets of reals that are OD and the sets of reals that are OD(ℝ), respectively.
 
@@ -195,7 +196,7 @@ In all three cases it is straightforward to use the Axiom of Choice to show that
 
 There are many structural properties connected with sets of reals—the uniformization property, the separation property, the prewellordering property, the basis property, the existence of scales, Suslin cardinals, the existence of homogeneous representations, etc. We shall concentrate on just one such property—the uniformization property.
 
-Let *A* and *B* be subsets of the plane (ω^{ω})². *A* *uniformizes* *B* iff *A* ⊆ *B* and for all *x* ∈ ω^{ω}, there exists *y* such that ⟨*x*,*y*⟩ ∈ *B* iff there is a *unique* *y* such that ⟨*x*,*y*⟩ ∈ *A*. In other words, *A* yields a choice function for *B*. Using AC it is clear that every set *B* has a uniformizing set *A*. However, the question of whether uniformizations exist becomes interesting when one imposes a definability constraint. Let Γ be a collection of (*k*-tuples of) sets of reals. Such a class is called a *pointclass*. The pointclass Γ has *uniformization property* (Unif(Γ)) iff every subset of the plane that is in Γ admits a uniformization that is also in Γ.
+Let *A* and *B* be subsets of the plane (ω<sup>ω</sup>)². *A* *uniformizes* *B* iff *A* ⊆ *B* and for all *x* ∈ ω<sup>ω</sup>, there exists *y* such that ⟨*x*,*y*⟩ ∈ *B* iff there is a *unique* *y* such that ⟨*x*,*y*⟩ ∈ *A*. In other words, *A* yields a choice function for *B*. Using AC it is clear that every set *B* has a uniformizing set *A*. However, the question of whether uniformizations exist becomes interesting when one imposes a definability constraint. Let Γ be a collection of (*k*-tuples of) sets of reals. Such a class is called a *pointclass*. The pointclass Γ has *uniformization property* (Unif(Γ)) iff every subset of the plane that is in Γ admits a uniformization that is also in Γ.
 
 ### 2.3 Classical Results
 
@@ -267,17 +268,15 @@ There were two main candidates for new axioms that underwent intensive investiga
 
 ### 3.1 Determinacy
 
-For a set of reals *A* ⊆ ω^{ω} consider the game where two players take turns playing natural numbers:
+For a set of reals *A* ⊆ ω<sup>ω</sup> consider the game where two players take turns playing natural numbers:
 
-| I | *x*(0) |   | *x*(2) |   | *x*(4) |   | … |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| II |   | *x*(1) |   | *x*(3) |   | … |   |
+<table> <tr><td style="width:3em">I</td> <td> <i>x</i>(0)</td> <td></td> <td> <i>x</i>(2)</td> <td></td><td> <i>x</i>(4)</td><td></td> <td>&hellip;</td></tr> <tr><td style="width:3em">II</td> <td></td> <td> <i>x</i>(1)</td><td></td> <td> <i>x</i>(3)</td><td></td> <td>&hellip;</td></tr> </table>
 
 At the end of a round of this game the two players will have produced a real *x*, obtained through “interleaving” their plays. We say that Player I wins the round if *x* ∈ *A*; otherwise Player II wins the round. The set *A* is said to be *determined* if one of the players has a “winning strategy” in the associated game, that is, a strategy which ensures that the player wins a round regardless of how the other player plays. The *Axiom of Determinacy* (AD) is the statement that *every* set of reals is determined. This axiom was introduced by Mycielski and Steinhaus in 1962.
 
-It is straightforward to see that very simple sets are determined. For example, if *A* is the set of all reals then clearly I has a winning strategy; if *A* is empty then clearly II has a winning strategy; and if *A* is countable then II has a winning strategy (by “diagonalizing”). This might lead one to expect that *all* sets of reals are determined. However, it is straightforward to use the Axiom of Choice (AC) to construct a non-determined set (by listing all winning strategies and “diagonalizing” across them). For this reason AD was never really considered as a serious candidate for a new axiom. However, there is an interesting class of related axioms that are consistent with AC, namely, the axioms of *definable determinacy*. These axioms extend the above pattern by asserting that all sets of reals at a given level of complexity are determined, notable examples being Δ̰11-determinacy (all Borel sets of reals are determined), PD (all projective sets of reals are determined) and AD^{*L*(ℝ)} (all sets of reals in *L*(ℝ) are determined).
+It is straightforward to see that very simple sets are determined. For example, if *A* is the set of all reals then clearly I has a winning strategy; if *A* is empty then clearly II has a winning strategy; and if *A* is countable then II has a winning strategy (by “diagonalizing”). This might lead one to expect that *all* sets of reals are determined. However, it is straightforward to use the Axiom of Choice (AC) to construct a non-determined set (by listing all winning strategies and “diagonalizing” across them). For this reason AD was never really considered as a serious candidate for a new axiom. However, there is an interesting class of related axioms that are consistent with AC, namely, the axioms of *definable determinacy*. These axioms extend the above pattern by asserting that all sets of reals at a given level of complexity are determined, notable examples being Δ̰11-determinacy (all Borel sets of reals are determined), PD (all projective sets of reals are determined) and AD<sup>*L*(ℝ)</sup> (all sets of reals in *L*(ℝ) are determined).
 
-One issue is whether these are really new axioms or whether they follow from ZFC. One of the earliest results in the subject (due to Gale and Stewart in 1953) is that (in ZFC) all Π̰01 (that is, closed) games are determined. This result was extended to the next few levels of the Borel hierarchy. Finally, in 1974, Martin proved the landmark result that Δ̰11-determinacy is provable in ZFC. It turns out that this result is close to optimal—as one climbs the hierarchy of definability, shortly after Δ̰11 one arrives at axioms that fall outside the provenance of ZFC. For example, this is true of Π̰11-determinacy, PD and AD^{*L*(ℝ)}. Thus, we have here a hierarchy of axioms (including PD and AD^{*L*(ℝ)}) which are genuine candidates for new axioms.
+One issue is whether these are really new axioms or whether they follow from ZFC. One of the earliest results in the subject (due to Gale and Stewart in 1953) is that (in ZFC) all Π̰01 (that is, closed) games are determined. This result was extended to the next few levels of the Borel hierarchy. Finally, in 1974, Martin proved the landmark result that Δ̰11-determinacy is provable in ZFC. It turns out that this result is close to optimal—as one climbs the hierarchy of definability, shortly after Δ̰11 one arrives at axioms that fall outside the provenance of ZFC. For example, this is true of Π̰11-determinacy, PD and AD<sup>*L*(ℝ)</sup>. Thus, we have here a hierarchy of axioms (including PD and AD<sup>*L*(ℝ)</sup>) which are genuine candidates for new axioms.
 
 For a pointclass Γ of (*k*-tuples of) sets of reals, let Det(Γ) be the statement that all sets of reals in Γ are determined. In what follows we shall assume that Γ has certain minimal closure properties; more precisely, we shall assume that Γ is an *adequate* pointclass in the sense of Moschovakis (1980)[^moschovakis-1980]. The precise details of this notion are not important for our purposes; suffice it to say that all of the pointclasses introduced thus far are adequate.
 
@@ -293,11 +292,11 @@ For a pointclass Γ of (*k*-tuples of) sets of reals, let Det(Γ) be the stateme
 
 *Assume* ZFC + Det(Γ). *Then the sets in* Γ *have the perfect set property.*
 
-In particular, if one assumes PD then all projective sets of reals have the regularity properties and if one assumes AD^{*L*(ℝ)} then all of the sets of reals in *L*(ℝ) have the regularity properties.
+In particular, if one assumes PD then all projective sets of reals have the regularity properties and if one assumes AD<sup>*L*(ℝ)</sup> then all of the sets of reals in *L*(ℝ) have the regularity properties.
 
-In fact by modifying the above proofs one can obtain the regularity properties for a larger pointclass, namely, ∃^{ℝ}Γ. This is the pointclass obtained by taking projections of sets in Γ. So, for example, if Γ is Δ̰11 then ∃^{ℝ}Γ is Σ̰11. It follows that assuming Δ̰11-determinacy (which is provable in ZFC) one gets that the Σ̰11 sets of reals have the regularity properties (see the exercises in 6.G of Moschovakis (1980)[^moschovakis-1980]). In this sense determinacy lies at the heart of the regularity properties and may be considered their true source.
+In fact by modifying the above proofs one can obtain the regularity properties for a larger pointclass, namely, ∃<sup>ℝ</sup>Γ. This is the pointclass obtained by taking projections of sets in Γ. So, for example, if Γ is Δ̰11 then ∃<sup>ℝ</sup>Γ is Σ̰11. It follows that assuming Δ̰11-determinacy (which is provable in ZFC) one gets that the Σ̰11 sets of reals have the regularity properties (see the exercises in 6.G of Moschovakis (1980)[^moschovakis-1980]). In this sense determinacy lies at the heart of the regularity properties and may be considered their true source.
 
-The above results show that axioms of definable determinacy extend the results on regularity properties that can be proved in ZFC. ZFC can establish that all Σ̰11 sets of reals have the regularity properties and Δ̰11-determinacy (a theorem of ZFC) lies at the heart of this result. The extension of Δ̰11-determinacy to stronger forms of definable determinacy (PD, AD^{*L*(ℝ)}, etc.) generalizes these results by extending the regularity properties to the corresponding pointclasses (projective, in *L*(ℝ), etc.)
+The above results show that axioms of definable determinacy extend the results on regularity properties that can be proved in ZFC. ZFC can establish that all Σ̰11 sets of reals have the regularity properties and Δ̰11-determinacy (a theorem of ZFC) lies at the heart of this result. The extension of Δ̰11-determinacy to stronger forms of definable determinacy (PD, AD<sup>*L*(ℝ)</sup>, etc.) generalizes these results by extending the regularity properties to the corresponding pointclasses (projective, in *L*(ℝ), etc.)
 
 In a similar fashion, axioms of definable determinacy extend the results on the uniformization property.
 
@@ -310,11 +309,11 @@ Thus, under PD the uniformization property has the following pattern:
 > ![This is a 2 row by 5 column, on the first row is 4 Sigmas each with a tilde underneath and a superscript of 1, and respectively a subscript of 1 through 4, the fifth element is '...'. The second row has 4 Pi symbols, each with a tilde below and a superscript of 1 and respectively a subscript of 1 through 4, the fifth column has '...'. Pi 1,1 is circled and link to Sigma 1,2 which is circled and linked to Pi 1,3 which is circled and linked to Sigma 1,4 which is circled and linked to '...'](../assets/large-cardinals-determinacy/fig3.png)
 > Figure 3: Uniformization under PD.
 
-This pattern recurs at higher levels under stronger forms of determinacy. For example, under AD^{*L*(ℝ)} the pattern recurs throughout the transfinite extension of the projective sets within *L*(ℝ). For all of *L*(ℝ) one has:
+This pattern recurs at higher levels under stronger forms of determinacy. For example, under AD<sup>*L*(ℝ)</sup> the pattern recurs throughout the transfinite extension of the projective sets within *L*(ℝ). For all of *L*(ℝ) one has:
 
 **Theorem 3.5** (Martin-Steel 1983).
 
-*Assume* ZFC +AD^{*L*(ℝ)}. *Then in* *L*(ℝ), Σ̰21 *has the uniformization property.*
+*Assume* ZFC +AD<sup>*L*(ℝ)</sup>. *Then in* *L*(ℝ), Σ̰21 *has the uniformization property.*
 
 (Here Σ̰21 is defined just as (the logical version) of Σ̰11 except that now the initial quantifier ranges over sets of reals and not just reals (as is indicated by the superscript).)
 
@@ -340,14 +339,14 @@ Since definable determinacy lay at the heart of the structure theory, much of th
 
 **Theorem 3.8** (Martin 1978).
 
-*Assume* ZFC *and that there is a non-trivial elementary embedding* j : *V*_{λ+1} → *V*_{λ+1}. *Then* Π̰12*-determinacy holds.*
+*Assume* ZFC *and that there is a non-trivial elementary embedding* j : *V*<sub>λ+1</sub> → *V*<sub>λ+1</sub>. *Then* Π̰12*-determinacy holds.*
 
 (Martin actually used a somewhat weaker assumption but it is somewhat technical and it would not be illuminating to state it here.)
 
-In early 1979, Woodin extended this by showing that PD follows from much stronger large cardinal hypotheses. To describe this, let us introduce some terminology: Suppose *j* : *V*_{λ+1} → *V*_{λ+1} is a non-trivial elementary embedding. Let κ₀(*j*) be the critical point of *j* and for each *n* let κ_{*n*+1}(*j*) = *j*(κ_{*n*}(*j*)). Let κ_{*w*}(*j*) ={sup}_{n<ω}κ_{*n*}(*j*). (Notice that *j*(κ_{ω}(*j*)) = κ_{ω}(*j*).) A sequence of embeddings *j*₀,…, *j*_{*n*} is an *n-fold strong rank to rank embedding sequence* if there exists a λ such that
+In early 1979, Woodin extended this by showing that PD follows from much stronger large cardinal hypotheses. To describe this, let us introduce some terminology: Suppose *j* : *V*<sub>λ+1</sub> → *V*<sub>λ+1</sub> is a non-trivial elementary embedding. Let κ₀(*j*) be the critical point of *j* and for each *n* let κ<sub>*n*+1</sub>(*j*) = *j*(κ<sub>*n*</sub>(*j*)). Let κ<sub>*w*</sub>(*j*) ={sup}<sub>n<ω</sub>κ<sub>*n*</sub>(*j*). (Notice that *j*(κ<sub>ω</sub>(*j*)) = κ<sub>ω</sub>(*j*).) A sequence of embeddings *j*₀,…, *j*<sub>*n*</sub> is an *n-fold strong rank to rank embedding sequence* if there exists a λ such that
 
-1. for each *i* ≤ *n*, *j*_{*i*} : *V*_{λ+1} → *V*_{λ+1} is a non-trivial elementary embedding and
-2. for each *i* < *n*, κ_{ω}(*j*_{*i*}) < κ_{ω}(*j*_{*i*+1}).
+1. for each *i* ≤ *n*, *j*<sub>*i*</sub> : *V*<sub>λ+1</sub> → *V*<sub>λ+1</sub> is a non-trivial elementary embedding and
+2. for each *i* < *n*, κ<sub>ω</sub>(*j*<sub>*i*</sub>) < κ<sub>ω</sub>(*j*<sub>*i*+1</sub>).
 
 **Theorem 3.9** (Woodin 1979).
 
@@ -361,9 +360,9 @@ Fortunately, in December of 1983 Woodin both strengthened the conclusion and red
 
 **Theorem 3.10** (Woodin 1984).
 
-*Assume* ZFC *and that there is a non-trivial elementary embedding* *j* : *L*(*V*_{λ+1}) → *L*(*V*_{λ+1}) *with critical point less than* λ. *Then* AD^{*L*(ℝ)} *holds.*
+*Assume* ZFC *and that there is a non-trivial elementary embedding* *j* : *L*(*V*<sub>λ+1</sub>) → *L*(*V*<sub>λ+1</sub>) *with critical point less than* λ. *Then* AD<sup>*L*(ℝ)</sup> *holds.*
 
-In fact, Woodin got much more definable determinacy than AD^{*L*(ℝ)}.
+In fact, Woodin got much more definable determinacy than AD<sup>*L*(ℝ)</sup>.
 
 Still, the large cardinal assumption was thought to be too strong. At this point the episode of history described earlier—the one involving Solovay's theorem of 1965 and Martin's theorem of 1970—repeated itself. For in 1984 Woodin showed that if there is a supercompact cardinal then all projective sets have the regularity properties. In joint work with Shelah, the hypothesis was significantly reduced.
 
@@ -381,7 +380,7 @@ Finally, in combination with Woodin's work on the stationary tower, the followin
 
 **Theorem 3.13** (Martin, Steel, and Woodin 1985).
 
-*Assume* ZFC *and that there are* ω *many Woodin cardinals with a measurable cardinal above them all. Then* AD^{*L*(ℝ)} *holds.*
+*Assume* ZFC *and that there are* ω *many Woodin cardinals with a measurable cardinal above them all. Then* AD<sup>*L*(ℝ)</sup> *holds.*
 
 In this way the two approaches to new axioms—via axioms of definable determinacy and via large cardinal axioms—were shown to be closely related. In fact, in subsequent work it was shown that the connections are much deeper. But to fully appreciate this we must first introduce the machinery of inner model theory.
 
@@ -405,15 +404,15 @@ Some have maintained that this is actually the situation with axioms of definabl
 
 ### 4.2 Structure Theory
 
-For definiteness, when we speak of the “structure theory” (at a given level) we shall be referring to the regularity properties introduced above—the perfect set property, and the property of Baire, and Lebesgue measurability—along with the uniformization property. There is actually much more (as indicated above) to the structure theory and what we shall have to say generalizes. We shall concentrate on two levels of definable determinacy—Δ̰11-determinacy and AD^{*L*(ℝ)}. Again, this is just for definiteness and what we shall have to say generalizes to certain higher forms of definable determinacy.
+For definiteness, when we speak of the “structure theory” (at a given level) we shall be referring to the regularity properties introduced above—the perfect set property, and the property of Baire, and Lebesgue measurability—along with the uniformization property. There is actually much more (as indicated above) to the structure theory and what we shall have to say generalizes. We shall concentrate on two levels of definable determinacy—Δ̰11-determinacy and AD<sup>*L*(ℝ)</sup>. Again, this is just for definiteness and what we shall have to say generalizes to certain higher forms of definable determinacy.
 
-The axiom Δ̰11-determinacy (equivalently, Borel-determinacy) is a theorem of ZFC and lies at the heart of the structure theory of Borel sets (and, in fact, the Σ̰11-sets and Σ̰12 sets). One virtue of AD^{*L*(ℝ)} is that it lifts this entire structure theory from the Borel sets to the sets in *L*(ℝ). Summarizing results from above we have:
+The axiom Δ̰11-determinacy (equivalently, Borel-determinacy) is a theorem of ZFC and lies at the heart of the structure theory of Borel sets (and, in fact, the Σ̰11-sets and Σ̰12 sets). One virtue of AD<sup>*L*(ℝ)</sup> is that it lifts this entire structure theory from the Borel sets to the sets in *L*(ℝ). Summarizing results from above we have:
 
 **Theorem 4.1.**
 
-*Assume* ZFC +AD^{*L*(ℝ)}. *Then every set of reals in* *L*(ℝ) *has the perfect set property, the property of Baire, is Lebesgue measurable, and* Σ21*-uniformization holds in* *L*(ℝ).
+*Assume* ZFC +AD<sup>*L*(ℝ)</sup>. *Then every set of reals in* *L*(ℝ) *has the perfect set property, the property of Baire, is Lebesgue measurable, and* Σ21*-uniformization holds in* *L*(ℝ).
 
-Many descriptive set theorists take these consequences to be intrinsically plausible. Moreover, they have found the particular pattern of the uniformization property provided by AD^{*L*(ℝ)} to be a plausible extension of the pattern initiated in ZFC. For this last point consider the first ω many levels and compare the case of *V* = *L* with that of PD. In ZFC, the uniformization property propagates from Π̰11 to Σ̰12. It is natural to expect it to continue to zig-zag back and forth. However, under *V* = *L* it stabilizes:
+Many descriptive set theorists take these consequences to be intrinsically plausible. Moreover, they have found the particular pattern of the uniformization property provided by AD<sup>*L*(ℝ)</sup> to be a plausible extension of the pattern initiated in ZFC. For this last point consider the first ω many levels and compare the case of *V* = *L* with that of PD. In ZFC, the uniformization property propagates from Π̰11 to Σ̰12. It is natural to expect it to continue to zig-zag back and forth. However, under *V* = *L* it stabilizes:
 
 > ![This is a 2 row by 5 column, on the first row is 4 Sigmas each with a tilde underneath and a superscript of 1, and respectively a subscript of 1 through 4. The fifth element is '...'. The second row has 4 Pi symbols, each with a tilde below and a superscript of 1 and respectively a subscript of 1 through 4, no fifth element. Pi 1,1 is circled and link to Sigma 1,2 which is also circled and linked to Sigma 1,3 which is circled and linked to Sigma 1,4 which is circled and linked to the '...'.](../assets/large-cardinals-determinacy/fig1.png)
 > Figure 4: Uniformization under *V* = *L*.
@@ -425,13 +424,13 @@ In contrast, PD provides what appears to be the correct extrapolation:
 
 Again, this “periodicity phenomenon” occurs at higher levels in *L*(ℝ).
 
-One might grant that these are indeed fruitful consequences of AD^{*L*(ℝ)} and as such are evidence that AD^{*L*(ℝ)} holds. However, one might be concerned that perhaps there are axioms that share these fruitful consequences and yet are incompatible with AD^{*L*(ℝ)}. As a response, one might note that this objection is never raised in the analogous case of physics where a multitude of incompatible theories can agree in their empirical consequences. But there is a much stronger response that one can make. For in contrast to the case of physics—where one could never hope to show that there was only one theory with the desired empirical consequences—in set theory this is actually the case; more precisely, any theory that has these fruitful consequences—that is, which lifts the structure theory to the level of *L*(ℝ)—*must* imply AD^{*L*(ℝ)}. This remarkable fact is embodied in the following theorem:
+One might grant that these are indeed fruitful consequences of AD<sup>*L*(ℝ)</sup> and as such are evidence that AD<sup>*L*(ℝ)</sup> holds. However, one might be concerned that perhaps there are axioms that share these fruitful consequences and yet are incompatible with AD<sup>*L*(ℝ)</sup>. As a response, one might note that this objection is never raised in the analogous case of physics where a multitude of incompatible theories can agree in their empirical consequences. But there is a much stronger response that one can make. For in contrast to the case of physics—where one could never hope to show that there was only one theory with the desired empirical consequences—in set theory this is actually the case; more precisely, any theory that has these fruitful consequences—that is, which lifts the structure theory to the level of *L*(ℝ)—*must* imply AD<sup>*L*(ℝ)</sup>. This remarkable fact is embodied in the following theorem:
 
 **Theorem 4.2** (Woodin).
 
-*Assume that all sets in* *L*(ℝ) *are Lebesgue measurable, have the property of Baire, and that* Σ21*-uniformization holds in* *L*(ℝ). *Then* AD^{*L*(ℝ)}.
+*Assume that all sets in* *L*(ℝ) *are Lebesgue measurable, have the property of Baire, and that* Σ21*-uniformization holds in* *L*(ℝ). *Then* AD<sup>*L*(ℝ)</sup>.
 
-Summary: There is a “good theory” (one that lifts the structure theory) and all good theories imply AD^{*L*(ℝ)}.
+Summary: There is a “good theory” (one that lifts the structure theory) and all good theories imply AD<sup>*L*(ℝ)</sup>.
 
 ### 4.3 Large Cardinals
 
@@ -439,7 +438,7 @@ Large cardinal axioms are taken (by those who study them) to have certain degree
 
 **Theorem 4.3** (Martin, Steel, and Woodin).
 
-*Assume* ZFC *and that there are* ω *many Woodin cardinals with a measurable above them all. Then* AD^{*L*(ℝ)}.
+*Assume* ZFC *and that there are* ω *many Woodin cardinals with a measurable above them all. Then* AD<sup>*L*(ℝ)</sup>.
 
 In fact, it turns out that the existence of certain *inner models* of large cardinal axioms is sufficient to prove definable determinacy. Since it is (arguably) even more plausible that there are such inner models, this (arguably) strengthens the case. So definable determinacy is a fruitful consequence of the existence of such inner models.
 
@@ -447,7 +446,7 @@ However, just as in the previous subsection, one would like some assurance that 
 
 **Theorem 4.4** (Woodin).
 
-*The following are equivalent:* Δ̰12*-determinacy.* *For all* *x* ∈ ω^{ω}, *there is an inner model* *M* *such that* *x* ∈ *M* *and* *M* ⊧ *“There is a Woodin cardinal”.*
+*The following are equivalent:* Δ̰12*-determinacy.* *For all* *x* ∈ ω<sup>ω</sup>, *there is an inner model* *M* *such that* *x* ∈ *M* *and* *M* ⊧ *“There is a Woodin cardinal”.*
 
 **Theorem 4.5** (Woodin).
 
@@ -455,27 +454,27 @@ However, just as in the previous subsection, one would like some assurance that 
 
 **Theorem 4.6** (Woodin).
 
-*The following are equivalent:* AD^{*L*(ℝ)}. *In* *L*(ℝ), *for every set* *S* *of ordinals, there is an inner model* *M* *and an* α < ω*L*(ℝ)1 *such that* *S* ∈ *M* *and* *M* ⊧ *“α is a Woodin cardinal”.*
+*The following are equivalent:* AD<sup>*L*(ℝ)</sup>. *In* *L*(ℝ), *for every set* *S* *of ordinals, there is an inner model* *M* *and an* α < ω*L*(ℝ)1 *such that* *S* ∈ *M* *and* *M* ⊧ *“α is a Woodin cardinal”.*
 
 **Theorem 4.7** (Woodin).
 
-*The following are equivalent:* AD^{*L*(ℝ)} *and* ℝ^{♯} *exists.* *M*♯ω *exists and is countably iterable.*
+*The following are equivalent:* AD<sup>*L*(ℝ)</sup> *and* ℝ<sup>♯</sup> *exists.* *M*♯ω *exists and is countably iterable.*
 
 **Theorem 4.8** (Woodin).
 
-*The following are equivalent:* *For all* *B*, *V*^{*B*} ⊧ AD^{*L*(ℝ)}. *M*♯ω *exists and is fully iterable.*
+*The following are equivalent:* *For all* *B*, *V*<sup>*B*</sup> ⊧ AD<sup>*L*(ℝ)</sup>. *M*♯ω *exists and is fully iterable.*
 
 Summary: Large cardinal axioms are sufficient to prove definable determinacy and inner models of large cardinal axioms are necessary to prove definable determinacy. In fact, through a series of deep results, these two conceptually distinct approaches to new axioms are ultimately seen to be at root equivalent.
 
 ### 4.4 Generic Absoluteness
 
-Large cardinal axioms have the fruitful consequence that they imply axioms of definable determinacy and hence illuminate the structure theory of definable sets of reals. In fact, AD^{*L*(ℝ)} appears to be “effectively complete” with regard to questions concerning *L*(ℝ). Let us try to make this precise in terms of *generic absoluteness*.
+Large cardinal axioms have the fruitful consequence that they imply axioms of definable determinacy and hence illuminate the structure theory of definable sets of reals. In fact, AD<sup>*L*(ℝ)</sup> appears to be “effectively complete” with regard to questions concerning *L*(ℝ). Let us try to make this precise in terms of *generic absoluteness*.
 
 The motivating result in this area is the following:
 
 **Theorem 4.9** (Shoenfield).
 
-*Assume* ZFC. *Suppose* ϕ *is a* Σ12 *sentence and* *B* *is a complete Boolean algebra. Then* *V* ⊧ ϕ *iff* *V*^{*B*} ⊧ ϕ.
+*Assume* ZFC. *Suppose* ϕ *is a* Σ12 *sentence and* *B* *is a complete Boolean algebra. Then* *V* ⊧ ϕ *iff* *V*<sup>*B*</sup> ⊧ ϕ.
 
 In other words, the Σ12-theory cannot be altered by the method of outer models. In such a situation we say that ϕ is *generically absolute*. Since our main method of establishing independence (without leaving an interpretability degree) is the method of outer models, this explains why there are no known Σ12 statements that lie in the interpretability degree of ZFC and are known to be independent of ZFC.
 
@@ -483,71 +482,71 @@ A fruitful consequence of large cardinal axioms is that they place us in exactly
 
 **Theorem 4.10** (Woodin).
 
-*Assume* ZFC *and that there is a proper class of Woodin cardinals. Suppose* ϕ *is a sentence and* *B* *is a complete Boolean algebra. Then* *L*(ℝ)^{*V*} ⊧ ϕ *iff* *L*(ℝ)^{*V*^{*B*}} ⊧ ϕ.
+*Assume* ZFC *and that there is a proper class of Woodin cardinals. Suppose* ϕ *is a sentence and* *B* *is a complete Boolean algebra. Then* *L*(ℝ)<sup>*V*</sup> ⊧ ϕ *iff* *L*(ℝ)<sup>*V*<sup>*B*</sup></sup> ⊧ ϕ.
 
-In this situation one, of course, has AD^{*L*(ℝ)}. Again, one might be concerned that one can have this fruitful consequence without having AD^{*L*(ℝ)}. This is addressed by the following theorem:
+In this situation one, of course, has AD<sup>*L*(ℝ)</sup>. Again, one might be concerned that one can have this fruitful consequence without having AD<sup>*L*(ℝ)</sup>. This is addressed by the following theorem:
 
 **Theorem 4.11** (Woodin).
 
-*Assume* ZFC *and that there is a proper class of strongly inaccessible cardinals. Suppose that the theory of* *L*(ℝ) *is generically absolute. Then* AD^{*L*(ℝ)}.
+*Assume* ZFC *and that there is a proper class of strongly inaccessible cardinals. Suppose that the theory of* *L*(ℝ) *is generically absolute. Then* AD<sup>*L*(ℝ)</sup>.
 
-Summary: There is a “good theory” (one that freezes the theory of *L*(ℝ)) and (granting a proper class of strongly inaccessible cardinals) all good theories imply AD^{*L*(ℝ)}.
+Summary: There is a “good theory” (one that freezes the theory of *L*(ℝ)) and (granting a proper class of strongly inaccessible cardinals) all good theories imply AD<sup>*L*(ℝ)</sup>.
 
 ### 4.5 Overlapping Consensus
 
-We have discussed two recovery results for AD^{*L*(ℝ)}. First, AD^{*L*(ℝ)} is implied by its structural consequences (Theorem 4.2). Second, AD^{*L*(ℝ)} is recovered by the generic absoluteness that follows from large cardinals that imply AD^{*L*(ℝ)} (Theorem 4.11).
+We have discussed two recovery results for AD<sup>*L*(ℝ)</sup>. First, AD<sup>*L*(ℝ)</sup> is implied by its structural consequences (Theorem 4.2). Second, AD<sup>*L*(ℝ)</sup> is recovered by the generic absoluteness that follows from large cardinals that imply AD<sup>*L*(ℝ)</sup> (Theorem 4.11).
 
-These recovery results are not isolated occurrences. The technique used to establish them is known as the *core model induction*. This technique has been used to show that many other strong theories imply AD^{*L*(ℝ)}. This even holds for theories that are *incompatible with one another*. For example, consider the following:
+These recovery results are not isolated occurrences. The technique used to establish them is known as the *core model induction*. This technique has been used to show that many other strong theories imply AD<sup>*L*(ℝ)</sup>. This even holds for theories that are *incompatible with one another*. For example, consider the following:
 
 **Theorem 4.12.** (Woodin)
 
-*Assume* ZFC + there *is an* ω₁*-dense ideal on* ω₁. *Then* AD^{*L*(ℝ)}.
+*Assume* ZFC + there *is an* ω₁*-dense ideal on* ω₁. *Then* AD<sup>*L*(ℝ)</sup>.
 
 **Theorem 4.13.** (Steel)
 
-*Assume* ZFC + PFA. *Then* AD^{*L*(ℝ)}.
+*Assume* ZFC + PFA. *Then* AD<sup>*L*(ℝ)</sup>.
 
-These two theories are incompatible. There are many other examples. In fact, the examples are so ubiquitous and the technique is so general that there is reason to believe that AD^{*L*(ℝ)} lies in the *overlapping consensus* of all sufficiently strong, natural theories.
+These two theories are incompatible. There are many other examples. In fact, the examples are so ubiquitous and the technique is so general that there is reason to believe that AD<sup>*L*(ℝ)</sup> lies in the *overlapping consensus* of all sufficiently strong, natural theories.
 
-Summary: AD^{*L*(ℝ)} lies in the overlapping consensus of numerous strong theories and so it inherits the considerations of each. Moreover, there is reason to believe that AD^{*L*(ℝ)} lies in the overlapping consensus of *all* sufficiently strong, “natural” theories.
+Summary: AD<sup>*L*(ℝ)</sup> lies in the overlapping consensus of numerous strong theories and so it inherits the considerations of each. Moreover, there is reason to believe that AD<sup>*L*(ℝ)</sup> lies in the overlapping consensus of *all* sufficiently strong, “natural” theories.
 
 ### 4.6 Beyond *L*(ℝ)
 
 Much of the above case can be pushed even beyond *L*(ℝ). To explain this we will need to introduce the notion of a *universally Baire* set of reals.
 
-For a cardinal δ, a set *A* ⊆ ℝ is δ*-universally Baire* if for all partial orders ℙ of cardinality δ, there exist trees *S* and *T* on ω × λ (for some λ) such that *A* = *p*[*T*] and, if *G* ⊆ ℙ is *V*-generic, then *p*[*T*]^{*V*[*G*]} = ℝ^{*V*[*G*]} − *p*[*S*]^{*V*[*G*]}. A set *A* ⊆ ℝ is *universally Baire* if it is δ-universally Baire for all δ. The key point is that universally Baire sets have canonical interpretations in generic extensions *V*[*G*]. Let Γ^{∞} be the collection of sets of reals that are universally Baire. This collection has strong closure properties. For example, Woodin showed that if there is a proper class of Woodin cardinals and A ∈ Γ^{∞} then (1) *L*(*A*,ℝ) ⊧ AD⁺ and (2) P(ℝ) ∩ *L*(*A*,ℝ) ⊆ Γ^{∞}. Here AD⁺ is a (potential) strengthening of AD designed for models of the form *L*(P(ℝ)) (see Woodin (1999)[^woodin-1999]).
+For a cardinal δ, a set *A* ⊆ ℝ is δ*-universally Baire* if for all partial orders ℙ of cardinality δ, there exist trees *S* and *T* on ω × λ (for some λ) such that *A* = *p*[*T*] and, if *G* ⊆ ℙ is *V*-generic, then *p*[*T*]<sup>*V*[*G*]</sup> = ℝ<sup>*V*[*G*]</sup> − *p*[*S*]<sup>*V*[*G*]</sup>. A set *A* ⊆ ℝ is *universally Baire* if it is δ-universally Baire for all δ. The key point is that universally Baire sets have canonical interpretations in generic extensions *V*[*G*]. Let Γ<sup>∞</sup> be the collection of sets of reals that are universally Baire. This collection has strong closure properties. For example, Woodin showed that if there is a proper class of Woodin cardinals and A ∈ Γ<sup>∞</sup> then (1) *L*(*A*,ℝ) ⊧ AD⁺ and (2) P(ℝ) ∩ *L*(*A*,ℝ) ⊆ Γ<sup>∞</sup>. Here AD⁺ is a (potential) strengthening of AD designed for models of the form *L*(P(ℝ)) (see Woodin (1999)[^woodin-1999]).
 
 For κ an infinite regular cardinal, let *H*(κ) be the set of all sets *x* such that the cardinality of the transitive closure of *x* is less than κ.
 
 **Theorem 4.14.** (Woodin)
 
-*Suppose there is a proper class of Woodin cardinals and* *A* ∈ Γ^{∞}. *Suppose* *G* ⊆ ℙ *is* *V-generic. Then* (*H*(ω₁),∈, *A*)^{*V*} ≺ (*H*(ω₁)^{*V*[*G*]},∈, *A*_{*G*}).
+*Suppose there is a proper class of Woodin cardinals and* *A* ∈ Γ<sup>∞</sup>. *Suppose* *G* ⊆ ℙ *is* *V-generic. Then* (*H*(ω₁),∈, *A*)<sup>*V*</sup> ≺ (*H*(ω₁)<sup>*V*[*G*]</sup>,∈, *A*<sub>*G*</sub>).
 
-That is, we have generic absoluteness for “projective-in-*A*” where *A* is universally Baire. In fact, one has “Σ21(Γ^{∞})-generic absoluteness”:
+That is, we have generic absoluteness for “projective-in-*A*” where *A* is universally Baire. In fact, one has “Σ21(Γ<sup>∞</sup>)-generic absoluteness”:
 
 **Theorem 4.15.** (Woodin)
 
-*Suppose there is a proper class of Woodin cardinals and let* ϕ *be a sentence of the form* ∃*A* ∈ Γ^{∞} (*H*(ω₁), ∈, *A*) ⊧ ψ. *Suppose* *G* ⊆ℙ *is* *V-generic. Then* *V* ⊧ ϕ *iff* *V*[*G*] ⊧ ϕ.
+*Suppose there is a proper class of Woodin cardinals and let* ϕ *be a sentence of the form* ∃*A* ∈ Γ<sup>∞</sup> (*H*(ω₁), ∈, *A*) ⊧ ψ. *Suppose* *G* ⊆ℙ *is* *V-generic. Then* *V* ⊧ ϕ *iff* *V*[*G*] ⊧ ϕ.
 
 Stronger large cardinal axioms imply that many sets of reals beyond *L*(ℝ) are universally Baire. Let us call a set *absolutely* Δ21 if there are Σ21 formulas which define complementary sets of reals in all generic extensions. Woodin showed that if there is a proper class of measurable Woodin cardinals then all absolutely Δ21 sets of reals are universally Baire.[^note-13] This is one precise sense in which CH was an unfortunate choice of a test case for the program for large cardinals—large cardinal axioms effectively settle all questions of complexity strictly below (in the above sense) that of CH.[^note-14]
 
 ### 4.7 Summary
 
-Each of the above arguments has two parts. In the first part, one argues that there is a “good” theory (one having certain fruitful consequences). In many cases this theory explicitly includes (or just is) AD^{*L*(ℝ)}. In the second part, one shows that all such theories include AD^{*L*(ℝ)}.
+Each of the above arguments has two parts. In the first part, one argues that there is a “good” theory (one having certain fruitful consequences). In many cases this theory explicitly includes (or just is) AD<sup>*L*(ℝ)</sup>. In the second part, one shows that all such theories include AD<sup>*L*(ℝ)</sup>.
 
 We want to stress this second part—the recovery theorems. Without the recovery theorems one could always wonder whether there are incompatible axioms with the same fruitful consequences. In contrast to the case of physics, where one could never hope to show that the data logically implies the theory, in the case of the search for new axioms this is in fact possible. It is the recovery theorems that seal the case.
 
-Perhaps the strongest argument in favour of axioms of definable determinacy is the last. For the results show that there are deep connections between approaches to new axioms from conceptually distinct domains and that, remarkably, AD^{*L*(ℝ)} is part of the picture provided by each. In short, AD^{*L*(ℝ)} lies in the overlapping consensus of all approaches that involve climbing the hierarchy of interpretability along a natural path.
+Perhaps the strongest argument in favour of axioms of definable determinacy is the last. For the results show that there are deep connections between approaches to new axioms from conceptually distinct domains and that, remarkably, AD<sup>*L*(ℝ)</sup> is part of the picture provided by each. In short, AD<sup>*L*(ℝ)</sup> lies in the overlapping consensus of all approaches that involve climbing the hierarchy of interpretability along a natural path.
 
 *Further Reading*: For more on the topics of this section see Koellner (2006, 2009b)[^koellner-2006][^koellner-2009b], Maddy (1988a,b), Martin (1998)[^martin-1998], Steel (2000)[^steel-2000], and Woodin (2001a,b, 2005a,b).
 
 ## 5. Philosophical Discussion
 
-Let us return to the question of pluralism. Do the above results collectively provide us with a strong extrinsic justification of AD^{*L*(ℝ)} and thereby secure non-pluralism at this level?
+Let us return to the question of pluralism. Do the above results collectively provide us with a strong extrinsic justification of AD<sup>*L*(ℝ)</sup> and thereby secure non-pluralism at this level?
 
-The pluralist will certainly accept the above results—after all, they are mathematical theorems—but will resist the claim that they provide us with theoretical reasons for adopting AD^{*L*(ℝ)}. The pluralist may grant that the results are quite interesting and that they show that AD^{*L*(ℝ)} has a certain appeal—since, for example, it renders *L*(ℝ) a paradise for analysts—but they will view this as a practical reason for adopting AD^{*L*(ℝ)}, not a theoretical reason. On this view there are many roads that one can take—*V* = *L*, AD^{*L*(ℝ)}, etc.—and that while each has its advantages with respect to certain aims there is no “fact of the matter” as to which is the correct one, any more than there is a “fact of the matter” as to which of two notations is the correct notation. At this level, according to the pluralist, no theoretical reasons are at play and there is no issue of objective mathematical truth. This is the view of Feferman (1999)[^feferman-1999], Kanamori (2003)[^kanamori-2003], Shelah (2003)[^shelah-2003], and many other philosophers and mathematicians.
+The pluralist will certainly accept the above results—after all, they are mathematical theorems—but will resist the claim that they provide us with theoretical reasons for adopting AD<sup>*L*(ℝ)</sup>. The pluralist may grant that the results are quite interesting and that they show that AD<sup>*L*(ℝ)</sup> has a certain appeal—since, for example, it renders *L*(ℝ) a paradise for analysts—but they will view this as a practical reason for adopting AD<sup>*L*(ℝ)</sup>, not a theoretical reason. On this view there are many roads that one can take—*V* = *L*, AD<sup>*L*(ℝ)</sup>, etc.—and that while each has its advantages with respect to certain aims there is no “fact of the matter” as to which is the correct one, any more than there is a “fact of the matter” as to which of two notations is the correct notation. At this level, according to the pluralist, no theoretical reasons are at play and there is no issue of objective mathematical truth. This is the view of Feferman (1999)[^feferman-1999], Kanamori (2003)[^kanamori-2003], Shelah (2003)[^shelah-2003], and many other philosophers and mathematicians.
 
-The non-pluralist regards the above results as collectively providing very strong theoretical reasons for thinking that AD^{*L*(ℝ)} holds and that the other, incompatible alternatives fail. This is the view of Martin (1998)[^martin-1998], Steel (2000)[^steel-2000], Woodin (2005a)[^woodin-2005a], many philosophers and mathematicians, and most descriptive set theorists and inner model theorists.
+The non-pluralist regards the above results as collectively providing very strong theoretical reasons for thinking that AD<sup>*L*(ℝ)</sup> holds and that the other, incompatible alternatives fail. This is the view of Martin (1998)[^martin-1998], Steel (2000)[^steel-2000], Woodin (2005a)[^woodin-2005a], many philosophers and mathematicians, and most descriptive set theorists and inner model theorists.
 
 As we mentioned in the introduction, some pluralists and non-pluralists take realism to be prior to reason while others take reason to be prior to realism. It is important to keep these two versions separate and address them individually.
 
@@ -557,9 +556,9 @@ Let us now turn to those who take reason to be prior to realism. People in this 
 
 We are certainly not in a position to resolve this debate here. But it will be helpful to draw a parallel with the debate between the *instrumentalist* and *non-instrumentalist* in physics. An extreme form of instrumentalism was advanced by the neo-Kantian Hans Vaihinger in his book *The Philosophy of As If* (1911). According to this view, the “hard data” of physics consists in the data of our immediate sense impressions. Upon this basis we are free to construct—in common sense and in physics—a “reality”, but the result is not genuine knowledge—rather, it is a useful fiction for moving around in everyday life and making predictions in physics. In a similar fashion, the extreme pluralist takes the “hard data” to consist of the theorems that have actually been established and regards everything else as a useful fiction.
 
-In the physical case the non-instrumentalist sees theoretical reason at play at a much higher-level, far beyond the data. For example, in the time of Copernicus, when the Ptolemaic and Copernican theory were observationally indistinguishable, theoretical reasons could still be given for the Copernican theory over the Ptolemaic theory.[^note-15] Similarly in the set theoretic case the non-pluralist sees theoretical reason at play at higher level, beyond the theorems and the intrinsically plausible statements. Just as in astronomy the non-instrumentalist finds evidence of a higher-level structure in the constellation of connections, likewise in the case of set theory the non-pluralist takes the constellation of connections in the interpretability hierarchy—in particular, the above theorems concerning AD^{*L*(ℝ)}—as providing evidence of structure of a higher level. There is, of course, much more to be said. But we hope to have brought the issues to the fore.
+In the physical case the non-instrumentalist sees theoretical reason at play at a much higher-level, far beyond the data. For example, in the time of Copernicus, when the Ptolemaic and Copernican theory were observationally indistinguishable, theoretical reasons could still be given for the Copernican theory over the Ptolemaic theory.[^note-15] Similarly in the set theoretic case the non-pluralist sees theoretical reason at play at higher level, beyond the theorems and the intrinsically plausible statements. Just as in astronomy the non-instrumentalist finds evidence of a higher-level structure in the constellation of connections, likewise in the case of set theory the non-pluralist takes the constellation of connections in the interpretability hierarchy—in particular, the above theorems concerning AD<sup>*L*(ℝ)</sup>—as providing evidence of structure of a higher level. There is, of course, much more to be said. But we hope to have brought the issues to the fore.
 
-It should be mentioned that the non-pluralist about AD^{*L*(ℝ)} is open to the possibility that pluralism holds at higher levels, say at the level of CH. For a treatment of that subject see the entry “The Continuum Hypothesis”
+It should be mentioned that the non-pluralist about AD<sup>*L*(ℝ)</sup> is open to the possibility that pluralism holds at higher levels, say at the level of CH. For a treatment of that subject see the entry “[The Continuum Hypothesis](../c/continuum-hypothesis.md)”
 
 ## References（引用注释）
 
@@ -567,11 +566,7 @@ It should be mentioned that the non-pluralist about AD^{*L*(ℝ)} is open to the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=large-cardinals-determinacy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/large-cardinals-determinacy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=large-cardinals-determinacy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/large-cardinals-determinacy/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=large-cardinals-determinacy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/large-cardinals-determinacy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=large-cardinals-determinacy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/large-cardinals-determinacy/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -579,7 +574,7 @@ It should be mentioned that the non-pluralist about AD^{*L*(ℝ)} is open to the
 
 ## Related Entries
 
-choice, axiom of | Gödel, Kurt | Gödel, Kurt: incompleteness theorems | set theory | set theory: alternative axiomatic theories | set theory: continuum hypothesis | set theory: independence and large cardinals
+[choice, axiom of](../a/axiom-choice.md) | [Gödel, Kurt](../g/goedel.md) | [Gödel, Kurt: incompleteness theorems](../g/goedel-incompleteness.md) | [set theory](../s/set-theory.md) | [set theory: alternative axiomatic theories](../s/settheory-alternative.md) | [set theory: continuum hypothesis](../c/continuum-hypothesis.md) | [set theory: independence and large cardinals](../i/independence-large-cardinals.md)
 
 ## Notes（原文脚注）
 

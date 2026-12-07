@@ -2,7 +2,7 @@
 
 > （《legal-probabilism》词条补充材料，源：plato.stanford.edu/entries/legal-probabilism/figdesc.html）
 
-#### Supplement to Legal Probabilism
+## Supplement to Legal Probabilism
 
 ## Long descriptions for some figures in Legal Probabilism
 
@@ -10,30 +10,30 @@
 
 The diagram consists of eight nodes:
 
-- node 1 labeled “Scenario” which has arrows pointing to
-- node 2 labeled “Guilt” which is an end point
-- node 3 labeled “State/event 1” with arrows pointing to
-- node 4 labeled “Evidence 1” which is an end point
-- node 5 labeled “State/event 2” which has arrows pointing to
-- node 6 labeled “Evidence 2” which is an end point
-- node 7 labeled “State/event 3” which has an arrow pointing to
-- node 8 labeled “Evidence 3” which is an end point
-- node 5 State/event 2 mentioned above
-- node 7 State/event 3 mentioned above
+* node 1 labeled “Scenario” which has arrows pointing to
+* node 2 labeled “Guilt” which is an end point
+* node 3 labeled “State/event 1” with arrows pointing to
+* node 4 labeled “Evidence 1” which is an end point
+* node 5 labeled “State/event 2” which has arrows pointing to
+* node 6 labeled “Evidence 2” which is an end point
+* node 7 labeled “State/event 3” which has an arrow pointing to
+* node 8 labeled “Evidence 3” which is an end point
+* node 5 State/event 2 mentioned above
+* node 7 State/event 3 mentioned above
 
 ### Figure 7 description
 
 The diagram consists of eight nodes:
 
-- node 1 labeled “A.cause” which has arrows pointing to
-- node 2 labeled “A.bruising” which is an end point
-- node 3 labeled “A.disease” which is an end point
-- node 4 labeled “B.cause” with arrows pointing to
-- node 5 labeled “B.bruising” which is an end point
-- node 6 labeled “B.disease” which is an end point
-- node 7 labeled “No.murdered” which has an arrow pointing to
-- node 8 labeled “Guilty” which is an end point
-- node 7 No.murdered mentioned above
+* node 1 labeled “A.cause” which has arrows pointing to
+* node 2 labeled “A.bruising” which is an end point
+* node 3 labeled “A.disease” which is an end point
+* node 4 labeled “B.cause” with arrows pointing to
+* node 5 labeled “B.bruising” which is an end point
+* node 6 labeled “B.disease” which is an end point
+* node 7 labeled “No.murdered” which has an arrow pointing to
+* node 8 labeled “Guilty” which is an end point
+* node 7 No.murdered mentioned above
 
 ### Figure 8 description
 

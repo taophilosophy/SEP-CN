@@ -581,20 +581,16 @@ The entirety of SW is available through the HathiTrust Digital Library at: <[htt
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=johann-herbart). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/johann-herbart/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=johann-herbart&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/johann-herbart/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=johann-herbart" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/johann-herbart/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=johann-herbart&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/johann-herbart/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Hathi Trust Digital Library: Joh. Fr. Herbart’s sämtliche Werke in chronologischer Reihenfolge](http://catalog.hathitrust.org/Record/005758671)
-- [Internationale Herbart Gesellschaft (in German)](http://www.herbart-gesellschaft.de)
+* [Hathi Trust Digital Library: Joh. Fr. Herbart’s sämtliche Werke in chronologischer Reihenfolge](http://catalog.hathitrust.org/Record/005758671)
+* [Internationale Herbart Gesellschaft (in German)](http://www.herbart-gesellschaft.de)
 
 ## Related Entries
 
-geometry: epistemology of | Kant, Immanuel: view of mind and consciousness of self | Leibniz, Gottfried Wilhelm: philosophy of mind | Wundt, Wilhelm Maximilian
+[geometry: epistemology of](../e/epistemology-geometry.md) | [Kant, Immanuel: view of mind and consciousness of self](../k/kant-mind.md) | [Leibniz, Gottfried Wilhelm: philosophy of mind](../l/leibniz-mind.md) | [Wundt, Wilhelm Maximilian](../w/wilhelm-wundt.md)
 
 ### Acknowledgments
 
@@ -754,7 +750,7 @@ Because the possibility of confusion is more acute in the case of the temporal, 
 
 [^note-64]: As an example, Herbart points to cases in which one observes the subject as one of its features is in the process of changing (SW VI: 127; cf. Stout 1888b: 479)[^stout-1888b].
 
-[^note-65]: Space constraints prevent a detailed account of how Herbart draws on the earlier use of “apperception” by Leibniz (e.g., *Monadology* 14; *Principles* 4); how it differs especially from Kant (esp. in the Transcendental Deduction); or how it would influence later psychologists like Wundt (see entry on Wilhelm Maximilian Wundt). But it is important to note that Herbart is deliberately attacking and reconceiving Kant’s concept of “transcendental apperception”. Herbart rejects Kant’s grounding of transcendental apperception in the *a priori* synthetic activity of the Understanding, because (a) he rejects the very idea of psychological faculties, and (b) tries to give his account entirely in *a posteriori* terms. Thus Herbart tries to show how something *like* the synthetic unity of the ego-phenomenon can be explained through nothing more than the perturbations of a simple soul. As will be explained below, “apperception” comes to mean for him nothing more than recursive attention, a phenomenon that *emerges over time* through the mere interaction of representations themselves: it follows, and does not precede representing (cf. Kant, first *Critique*, A107 and esp. B131–2; PS I: 202, n.\*).
+[^note-65]: Space constraints prevent a detailed account of how Herbart draws on the earlier use of “apperception” by Leibniz (e.g., *Monadology* 14; *Principles* 4); how it differs especially from Kant (esp. in the Transcendental Deduction); or how it would influence later psychologists like Wundt (see entry on [Wilhelm Maximilian Wundt](../w/wilhelm-wundt.md)). But it is important to note that Herbart is deliberately attacking and reconceiving Kant’s concept of “transcendental apperception”. Herbart rejects Kant’s grounding of transcendental apperception in the *a priori* synthetic activity of the Understanding, because (a) he rejects the very idea of psychological faculties, and (b) tries to give his account entirely in *a posteriori* terms. Thus Herbart tries to show how something *like* the synthetic unity of the ego-phenomenon can be explained through nothing more than the perturbations of a simple soul. As will be explained below, “apperception” comes to mean for him nothing more than recursive attention, a phenomenon that *emerges over time* through the mere interaction of representations themselves: it follows, and does not precede representing (cf. Kant, first *Critique*, A107 and esp. B131–2; PS I: 202, n.\*).
 
 [^note-66]: “*Bewußt*” in the ambiguous (if rare) German sense, suggesting both that they are conscious (subjectively), and *known*, “be-knownst”, or “aware-d” (objectively).
 

@@ -2,7 +2,7 @@
 
 > （《logic-temporal》词条补充材料，源：plato.stanford.edu/entries/logic-temporal/axiomatic-fotl-constant.html）
 
-#### Supplement to Temporal Logic
+## Supplement to Temporal Logic
 
 ## Supplement: Axiomatic System **FOTL(CD)** for the Minimal FOTL with Constant Domain Semantics
 

@@ -1,4 +1,5 @@
 # The Logic of Conditionals
+
 **First published Sat Jul 3, 2021**
 
 *Egré, Paul, Rott, Hans*
@@ -9,11 +10,7 @@ This article provides a survey of classic and recent work in conditional logic. 
 
 Logics of conditionals deal with inferences involving sentences of the form “if *A*, (then) *B*” of natural language. Despite the overwhelming presence of such sentences in everyday discourse and reasoning, there is surprisingly little agreement about what the right logic of conditionals might be, or even about whether a unified theory can be given for all kinds of conditionals. The problem is not new, but can be traced back to debates between Megarian and Stoic logicians (see Sextus Empiricus, *Outlines of Scepticism* II, 110–112; Kneale & Kneale 1962; Sanford 1989; Weiss 2019)[^kneale-1962][^sanford-1989][^weiss-2019]. Famously, Philo of Megara proposed that a conditional of the form “if *A* then *B*” is true exactly when it is not the case that *A* is true and *B* is false. The same definition is at the core of the modern treatment of the conditional as so-called “material implication” in the two-valued propositional framework of Frege (1879)[^frege-1879] and Whitehead and Russell (1910).
 
-|   | $B$ |   |   |
-| --- | --- | --- | --- |
-| $A \supset B$ | 1 | 0 |   |
-| $A$ | 1 | 1 | 0 |
-| 0 | 1 | 1 |   |
+<table> <colgroup class="colhead" span="2"> </colgroup> <colgroup class="colbody" span="2"> </colgroup> <thead> <tr> <th colspan="2">&nbsp;</th> <th colspan="2">$B$</th> </tr> <tr> <th colspan="2">$A \supset B$</th> <th>1</th> <th>0</th> </tr> </thead> <tbody> <tr> <th rowspan="2">$A$</th> <th>1</th> <td>1</td> <td>0</td> </tr> <tr> <th>0</th> <td>1</td> <td>1</td> </tr> </tbody> </table>
 
 *Table 1:* The material conditional
 
@@ -45,23 +42,13 @@ Logics of indicative conditionals, in so far as they are based on truth evaluati
 
 C. I. Lewis’s (1912)[^lewis-1912] response to the paradoxes of the material conditional is his proposal of a strict conditional (aka “strict implication”, section 3). The strict conditional is no longer truth-functional, however. A closer kin to standard two-valued logic in this regard is the family of three-valued logics originating from the work of Łukasiewicz (1920), which retain truth-functionality. Łukasiewicz’s main motivation was not to deal specifically with conditionals, however, but with the notion of possibility. Łukasiewicz’s conditional is shown in Table 2. Łukasiewicz defines validity to be the preservation of the value 1 from premises to conclusion, as in two-valued logic. His operator retains the law of Identity $A>A$ and various classic schemata (such as Modus Ponens), but it also fails some classical properties (it is non-contractive, for example, failing the inference from $A>(A>B)$ to $A>B$). It agrees with the two-valued conditional on classical input, and it does not block the paradoxes of the material conditional.
 
-|   | $B$ |   |   |   |
-| --- | --- | --- | --- | --- |
-| $A > B$ | 1 | ½ | 0 |   |
-|   | 1 | 1 | ½ | 0 |
-| $A$ | ½ | 1 | 1 | ½ |
-|   | 0 | 1 | 1 | 1 |
+<table> <colgroup class="colhead" span="2"> </colgroup> <colgroup class="colbody" span="3"> </colgroup> <thead> <tr> <th colspan="2">&nbsp;</th> <th colspan="3">$B$</th> </tr> <tr> <th colspan="2">$A &gt; B$</th> <th>1</th> <th>&frac12;</th> <th>0</th> </tr> </thead> <tbody> <tr> <th>&nbsp;</th> <th>1</th> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <th>$A$</th> <th>&frac12;</th> <td>1</td> <td>1</td> <td>&frac12;</td> </tr> <tr> <th>&nbsp;</th> <th>0</th> <td>1</td> <td>1</td> <td>1</td> </tr> </tbody> </table>
 
 *Table 2:* Łukasiewicz’s conditional
 
 Łukasiewicz’s work was a source of inspiration to Reichenbach, and subsequently to de Finetti, both of whom put forward the idea expressed earlier by Ramsey that a conditional must be indeterminate when its antecedent is false (see Reichenbach 1935, 1944; de Finetti 1936)[^finetti-1936][^reichenbach-1935][^reichenbach-1944]. Reichenbach deems *meaningless* the evaluation of a conditional $A>B$ when $A$ concerns some measurement rendered impossible by some other measurement (as predicted in quantum physics). For de Finetti, the idea is that a conditional sentence is like a bet. When someone bets that the card will be a king if it is a club, the bet should simply be called off if the card turns out to be of a different suit. On that basis, de Finetti proposed a table (sometimes called the “defective” conditional, see Baratgin et al. 2013, Over & Baratgin 2017)[^baratgin-2013][^over-2017] for what he calls the logic of tri-events, where a tri-event refers to “the event $B$ conditional upon event $A$”. The tri-event is true when both events are true, false when $A$ is true and $B$ false, and *null* otherwise (e.g., when $A$ is false).
 
-|   | $B$ |   |   |   |
-| --- | --- | --- | --- | --- |
-| $A > B$ | 1 | ½ | 0 |   |
-|   | 1 | 1 | ½ | 0 |
-| $A$ | ½ | ½ | ½ | ½ |
-|   | 0 | ½ | ½ | ½ |
+<table> <colgroup class="colhead" span="2"> </colgroup> <colgroup class="colbody" span="3"> </colgroup> <thead> <tr> <th colspan="2">&nbsp;</th> <th colspan="3">$B$</th> </tr> <tr> <th colspan="2">$A &gt; B$</th> <th>1</th> <th>&frac12;</th> <th>0</th> </tr> </thead> <tbody> <tr> <th>&nbsp;</th> <th>1</th> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <th>$A$</th> <th>&frac12;</th> <td>&frac12;</td> <td>&frac12;</td> <td>&frac12;</td> </tr> <tr> <th>&nbsp;</th> <th>0</th> <td>&frac12;</td> <td>&frac12;</td> <td>&frac12;</td> </tr> </tbody> </table>
 
 *Table 3:* De Finetti’s conditional
 
@@ -71,12 +58,7 @@ As Table 3 shows, there is now a third truth value ½ (for “null” or “void
 
 Amongst trivalent logics based on variations of de Finetti’s table, some systems stand out. First, there is Cooper’s logic **OL** and a close variant of it, Cantwell’s logic **CC/TT** (as named in Égré, Rossi, & Sprenger 2021, after Cooper and Cantwell)[^égré-2021], itself a fragment of the logic **LImp** of Olkhovikov (2002)[^olkhovikov-2002], which also incorporates a modal necessity operator. **OL** and **CC/TT** are defined for $L_2$, the full language allowing nested conditionals. Like de Finetti, Cooper (1968)[^cooper-1968] handles the conditional as indeterminate when the antecedent is false (0). However, the conditional takes the value of the consequent when the antecedent is *not false* (either 1 or ½). Hence, instead of grouping ½ with 0, as de Finetti does, it groups ½ with 1. Table 4 was rediscovered independently by Olkhovikov (2002)[^olkhovikov-2002] and by Cantwell (2008)[^cantwell-2008], with very similar motivations in mind. It was also proposed by Belnap (1973)[^belnap-1973], who presents it as a suitable modification from Belnap (1970)[^belnap-1970], who first used the same table as De Finetti’s.
 
-|   | $B$ |   |   |   |
-| --- | --- | --- | --- | --- |
-| $A > B$ | 1 | ½ | 0 |   |
-|   | 1 | 1 | ½ | 0 |
-| $A$ | ½ | 1 | ½ | 0 |
-|   | 0 | ½ | ½ | ½ |
+<table> <colgroup class="colhead" span="2"> </colgroup> <colgroup class="colbody" span="3"> </colgroup> <thead> <tr> <th colspan="2">&nbsp;</th> <th colspan="3">$B$</th> </tr> <tr> <th colspan="2">$A &gt; B$</th> <th>1</th> <th>&frac12;</th> <th>0</th> </tr> </thead> <tbody> <tr> <th>&nbsp;</th> <th>1</th> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <th>$A$</th> <th>&frac12;</th> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <th>&nbsp;</th> <th>0</th> <td>&frac12;</td> <td>&frac12;</td> <td>&frac12;</td> </tr> </tbody> </table>
 
 *Table 4:* Cooper’s conditional
 
@@ -210,11 +192,7 @@ These preferences “rationalize” the selections made by $f$. This, however, w
 
 For each semantics, specific conditions can be imposed on frames in order to secure the validity of particular axioms or argument schemata. Their effects on the logic of conditionals have been studied in detail. For illustration we give the examples of two specific axioms and their correspondence properties in the three frameworks. Identity requires that every $A$-closest world be indeed an $A$-world. Conditional excluded middle corresponds to a uniqueness condition: there is at most one closest $A$-world.
 
-|   | $A>A$ | $(A>B) \vee (A >\neg B)$ |
-| --- | --- | --- |
-| rm | $R_Avw \supset w\in A$ | $wR_Aw_1 \wedge wR_Aw_2 \supset w_1=w_2$ |
-| sf | $f(w,A)\subseteq A$ | $card(f(w,A))\leq 1$ |
-| o | $\forall x\,\forall y\,(\exists z(x\preceq_y z) \supset x\preceq_y x)$ | $\forall y\,\forall y'\,\forall w\,((y\in \lvert A\rvert^M_w \wedge \forall z(z\prec_{w}y \supset z\notin \lvert A\rvert^M_w))\supset {}$ $((y'\in \lvert A\rvert^M_w \wedge \forall z(z\prec_{w}y' \supset z\notin \lvert A\rvert^M_w))\supset y=y'))$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$A&gt;A$</td> <td>$(A&gt;B) \vee (A &gt;\neg B)$</td> </tr> <tr> <td>rm</td> <td>$R_Avw \supset w\in A$</td> <td>$wR_Aw_1 \wedge wR_Aw_2 \supset w_1=w_2$</td> </tr> <tr> <td>sf</td> <td>$f(w,A)\subseteq A$</td> <td>$card(f(w,A))\leq 1$</td> </tr> <tr> <td>o</td> <td>$\forall x\,\forall y\,(\exists z(x\preceq_y z) \supset x\preceq_y x)$</td> <td>$\forall y\,\forall y'\,\forall w\,((y\in \lvert A\rvert^M_w \wedge \forall z(z\prec_{w}y \supset z\notin \lvert A\rvert^M_w))\supset {}$ $((y'\in \lvert A\rvert^M_w \wedge \forall z(z\prec_{w}y' \supset z\notin \lvert A\rvert^M_w))\supset y=y'))$</td> </tr> </tbody> </table>
 
 *Table 5:* Some frame correspondence properties
 
@@ -224,9 +202,9 @@ We refer to Unterhuber and Schurz (2014) for a systematic presentation of frame 
 
 In order to present some central logics of conditionals based on the possible-worlds framework, we adopt a Frege-Hilbert axiomatic perspective and introduce a list of axioms and rules of inference. Our presentation and choice of terminology relies on Nute (1980)[^nute-1980] as well as Herzig (1996)[^herzig-1996], Unterhuber and Schurz (2014), and Crupi and Iacona (forthcoming-b).
 
-- As a first layer for all systems, we let **PC** consist of all tautologies of the classical propositional calculus.
-- We also assume the systems below to be closed under material Modus Ponens, but distinguish moreover the following inference rules (Left Logical Equivalence, Right Weakening, and Rule of Conditional K). Those mean that if the premises are theorems, then so is the conclusion. $$\tag*{LLE} \frac{B \equiv C}{(B >A) \equiv(C >A)} $$ $$\tag*{RW} \frac{B \supset C}{(A >B) \supset(A >C)} $$ $$\tag*{RCK} \frac{(B_1 \wedge \ldots \wedge B_n) \supset C} {(A >B_1) \wedge \ldots (A >B_n) \supset(A >C)\quad (n\geq 0)} $$
-- Axioms
+* As a first layer for all systems, we let **PC** consist of all tautologies of the classical propositional calculus.
+* We also assume the systems below to be closed under material Modus Ponens, but distinguish moreover the following inference rules (Left Logical Equivalence, Right Weakening, and Rule of Conditional K). Those mean that if the premises are theorems, then so is the conclusion. $$\tag*{LLE} \frac{B \equiv C}{(B >A) \equiv(C >A)} $$ $$\tag*{RW} \frac{B \supset C}{(A >B) \supset(A >C)} $$ $$\tag*{RCK} \frac{(B_1 \wedge \ldots \wedge B_n) \supset C} {(A >B_1) \wedge \ldots (A >B_n) \supset(A >C)\quad (n\geq 0)} $$
+* Axioms
 
   | LT | (Logical Truth) $A>\top$ |
   | --- | --- |
@@ -241,23 +219,7 @@ In order to present some central logics of conditionals based on the possible-wo
   | RMon | (Rational Monotonicity) $((A>B)\wedge \neg(A>\neg C))\supset((A\wedge C)>B)$ |
   | CEM | (Conditional Excluded Middle) $(A>B)\vee (A>\neg B)$ |
 
-| Rules and axioms | Systems |   |   |   |   |   |   |   |   |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ck | CK | B | SS | NP | V | VW | VC | C2 |   |
-| LLE |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| RW | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| RCK | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| LT | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| ID |   |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| AND | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| OR |   |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| CCut |   |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| CMon |   |   | ✓ | ✓ |   | ✓ | ✓ | ✓ | ✓ |
-| Rec |   |   | ✓ | ✓ |   | ✓ | ✓ | ✓ | ✓ |
-| RMon |   |   |   |   | ✓ | ✓ | ✓ | ✓ | ✓ |
-| SM |   |   |   | ✓ |   |   | ✓ | ✓ | ✓ |
-| CS |   |   |   | ✓ |   |   |   | ✓ | ✓ |
-| CEM |   |   |   | ✓ |   |   |   |   | ✓ |
+<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup class="colbody" span="9"> </colgroup> <thead> <tr> <th class="rule-below" rowspan="2">Rules and <br /> axioms</th> <th colspan="9">Systems</th> </tr> <tr> <th>Ck</th> <th>CK</th> <th>B</th> <th>SS</th> <th>NP</th> <th>V</th> <th>VW</th> <th>VC</th> <th>C2</th> </tr> </thead> <tbody> <tr> <th>LLE</th> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>RW</th> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>RCK</th> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>LT</th> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>ID</th> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>AND</th> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>OR</th> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>CCut</th> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>CMon</th> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>Rec</th> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>RMon</th> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>SM</th> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>CS</th> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&#10003;</td> </tr> <tr> <th>CEM</th> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&#10003;</td> </tr> </tbody> </table>
 
 *Table 6:* Salient logics of conditionals. **Ck** and **CK** correspond to basic conditional logics; System **B** is due to Burgess; system **SS** to Pollock; system **NP** to Delgrande; systems **V**, **VW** and **VC** to D. Lewis; system **C2** to Stalnaker.
 
@@ -270,7 +232,7 @@ System **B**, proposed by Burgess, is the smallest extension of **CK** containin
 Particularly noteworthy is the fact that none of these logics validates Monotonicity (also known as Strengthening the Antecedent), Transitivity or Contraposition for conditionals:
 
 | Monotonicity | $(A>C)\supset ((A\wedge B) >C)$ |
-| --- | --- |
+| ------------ | ------------------------------- |
 | Transitivity | $(A>B) \supset ((B>C) \supset (A>C))$ |
 | Contraposition | $(A>C)\supset (\neg C>\neg A)$ |
 
@@ -323,7 +285,7 @@ Negation Rationality is weaker than Disjunctive Rationality, which in turn is we
 To conclude this section we point out three axioms that are valid for the material conditional but which fail in the extensions of **CK** mentioned earlier, even in the strong logics **C2** and **VC** of Stalnaker and Lewis.[^note-3] These principles concern the interaction of conditionals with disjunction and conjunction. They are:
 
 | OI | $(A\vee B) \supset(\neg A >B)$ | (Or to If) |
-| --- | --- | --- |
+| -- | ------------------------------ | ---------- |
 | IE | $(A >(B >C)) \equiv (A\wedge B >C)$ | (Import-Export) |
 | SDA | $((A \vee B) >C) \supset((A >C) \wedge (B >C))$ | (Simplification of Disjunctive Antecedents) |
 
@@ -431,7 +393,7 @@ Indeed, based on its mathematical simplicity, the theory offers a universal fram
 
 Central to probabilistic treatments of conditionals is the notion of conditional probability. Given a Boolean formula $A$ of $L_0$, and a set $W$ of possible worlds over which they are interpreted, we let $\Pr(A)$ denote $\Pr(\lvert A\rvert)$, namely the probability assigned to the worlds in which $A$ is true. For $A$ and $C$ two Boolean formulae, the conditional probability $\Pr(C\mkern2mu|\mkern2muA)$ is definable by the Ratio Formula:
 
-- **(Ratio Formula)** $\Pr(C\mkern2mu|\mkern2muA)=\displaystyle\frac{\Pr(A\wedge C)}{\Pr(A)}$, provided $\Pr(A)>0$.
+* **(Ratio Formula)** $\Pr(C\mkern2mu|\mkern2muA)=\displaystyle\frac{\Pr(A\wedge C)}{\Pr(A)}$, provided $\Pr(A)>0$.
 
 Now consider the problem of determining the probability that if a fair die lands even, it will land on six. The probability of the material conditional “either it is not even, or it is a six” is
 
@@ -445,23 +407,23 @@ More generally, the probability $\Pr(A\supset C)$ of any material conditional is
 
 Adams’s central assumption is that for every conditional sentence $A>C$ in which $A$ and $C$ are Boolean sentences, and for every probability function $\Pr$, the probability of the conditional equals the corresponding conditional probability:
 
-- **(Adams’s Thesis)** For every Boolean sentences $A$, $C$, and every probability function $\Pr$, $\Pr(A>C)=\Pr(C\mkern2mu|\mkern2muA)$, provided $\Pr(A)>0$.
+* **(Adams’s Thesis)** For every Boolean sentences $A$, $C$, and every probability function $\Pr$, $\Pr(A>C)=\Pr(C\mkern2mu|\mkern2muA)$, provided $\Pr(A)>0$.
 
 Adams’s Thesis has two sides. From the inner standpoint of Adams’ logic of conditionals, it may be viewed as a *definition*: the conditional probability defines the degree of probability assigned to a simple conditional. From the outer standpoint of ordinary English, Adams’s Thesis makes an empirical claim: namely, that the *assertability* of a simple conditional is a function of the conditional probability of the consequent given the antecedent.
 
 Stipulating that $\Pr(A>C)=1$ when $\Pr(A)=0$, Adams investigates several notions of validity for the language $L_1$ of flat conditionals. His original definition is the following:
 
-- **(Probabilistic Validity)** An inference is *probabilistically valid* if and only if, for any positive *ε*, there exists a positive *δ* such that under any probability assignment under which each of the premises has a probability greater than $1 - \delta$, the conclusion will have a probability of at least $1 - \varepsilon$.
+* **(Probabilistic Validity)** An inference is *probabilistically valid* if and only if, for any positive *ε*, there exists a positive *δ* such that under any probability assignment under which each of the premises has a probability greater than $1 - \delta$, the conclusion will have a probability of at least $1 - \varepsilon$.
 
 One way of understanding this definition is by contraposing it: an argument is invalid when an arbitrarily high probability can be assigned to the premises, but such that the conclusion falls short of a high probability.
 
 Adams contrasts this definition with an alternative criterion for validity that is perhaps more intuitive:
 
-- **(Strict Validity)** An inference is *strictly valid* if and only if its conclusion has probability 1 under any probability assignment under which its premises each have probability 1.
+* **(Strict Validity)** An inference is *strictly valid* if and only if its conclusion has probability 1 under any probability assignment under which its premises each have probability 1.
 
 Every probabilistically valid inference is strictly valid, but not vice versa. Strict validity coincides with classical validity. In later work, Adams uses an alternative definition of probabilistic validity, based on the notion of uncertainty. Given a probability function $\Pr$, the uncertainty U$(A)$ of a sentence $A$ is defined as $1-\Pr(A)$:
 
-- **(p-Validity)** An inference is *p-valid* if and only if for every probability assignment, the uncertainty of the conclusion is no greater than the sum of the uncertainty of the premises.
+* **(p-Validity)** An inference is *p-valid* if and only if for every probability assignment, the uncertainty of the conclusion is no greater than the sum of the uncertainty of the premises.
 
 Probabilistic validity and $p$-validity can be shown to coincide (Adams 1975: Thm. 3.1)[^adams-1975]. For Boolean formulae, moreover, Adams shows that the three definitions of validity coincide with classical validity. For conditional sentences, however, the resulting logic is weaker, and corresponds in fact to system **P**.
 
@@ -477,18 +439,18 @@ This yields a counterexample according to either definition of probabilistic val
 
 Viewed as logics that tell us which conditionals are consequences of a given set of conditionals, Adams’s logic coincides, over their common language, with Stalnaker’s and Lewis’s logics. That is, for every argument with a finite set of premises *Γ* and conclusion $A$ of $L_1$, $A$ is a $p$-consequence of *Γ* iff $A$ is a consequence of *Γ* according to Stalnaker’s semantics (see Gibbard 1980 for a proof)[^gibbard-1980].[^note-7] However, the main limit of Adams’s logic is that it does not account for embeddings of conditionals (negated conditionals, disjunctions of conditionals, right-nested and left-nested conditionals). Nevertheless, the coincidence of the logics generated by possible worlds and probabilistic semantics suggests that Adams’ Thesis could be extended to the language $L_2$ of arbitrarily complex conditionals. This hypothesis is known as Stalnaker’s Hypothesis, who formulates it in his 1970 article.[^note-8]
 
-- **(Stalnaker’s Hypothesis)** For every probability function $\Pr$ and for every conditional $A>C$, possibly complex: $\Pr(A>C)=\Pr(C\mkern2mu|\mkern2muA)$, provided that $\Pr(A)>0$.
+* **(Stalnaker’s Hypothesis)** For every probability function $\Pr$ and for every conditional $A>C$, possibly complex: $\Pr(A>C)=\Pr(C\mkern2mu|\mkern2muA)$, provided that $\Pr(A)>0$.
 
 The empirical adequacy of Stalnaker’s Hypothesis depends on the treatment of nested conditionals. However, Lewis (1976)[^lewis-1976] shows that under rather uncontroversial assumptions on the probability of nested conditionals, the thesis leads to triviality. Lewis assumes the following Factorization Hypothesis (Fitelson 2015)[^fitelson-2015]:
 
-- **(Factorization Hypothesis)** For every probability function $\Pr$ and for all sentences $A$ and $B$ such that $\Pr(A\wedge B)>0$:
-- $$\Pr(B >C\mid A)=\Pr(C\mid A\wedge B).$$
+* **(Factorization Hypothesis)** For every probability function $\Pr$ and for all sentences $A$ and $B$ such that $\Pr(A\wedge B)>0$:
+* $$\Pr(B >C\mid A)=\Pr(C\mid A\wedge B).$$
 
 Given Stalnaker’s Hypothesis, the Factorization Hypothesis is equivalent to the Law of Import-Export, namely $\Pr(A > (B > C))=\Pr((A\wedge B) > C).$
 
 From Factorization, Lewis derives the following result, which basically expresses that the probability of the conditional collapses to the unconditional probability of its consequent:
 
-- **Triviality Theorem (Lewis)** If $A$ is probabilistically compatible with both $C$ and $\neg C$, that is, if $\Pr(A\wedge C)>0$ and $\Pr(A\wedge \neg C)>0$, then $\Pr(A>C)=\Pr(C)$.
+* **Triviality Theorem (Lewis)** If $A$ is probabilistically compatible with both $C$ and $\neg C$, that is, if $\Pr(A\wedge C)>0$ and $\Pr(A\wedge \neg C)>0$, then $\Pr(A>C)=\Pr(C)$.
 
 The proof goes as follows:
 
@@ -496,7 +458,7 @@ $$\begin{align} \Pr(A> C)&=\Pr(A>C\mid C)\Pr(C) + \Pr(A>C\mid \neg C)\Pr(\neg C)
 
 Lewis himself states further variants, and several generalizations have been proposed since (Hájek & Hall 1994; Bradley 2000; Milne 2003; Fitelson 2015)[^bradley-2000][^fitelson-2015][^hájek-1994][^milne-2003]. Bradley (2000)[^bradley-2000] in particular shows that the following Preservation Condition inspired by Belief Revision theory also leads to triviality.
 
-- **Preservation Condition (Bradley):** For every probability function $\Pr$ and all sentences $A$ and $C$, if $\Pr(A)>0$ and $\Pr(C)=0$, then $\Pr(A>C)=0$.
+* **Preservation Condition (Bradley):** For every probability function $\Pr$ and all sentences $A$ and $C$, if $\Pr(A)>0$ and $\Pr(C)=0$, then $\Pr(A>C)=0$.
 
 The condition is weaker than Stalnaker’s Thesis, and therefore it extends triviality to an even wider class of conditionals.
 
@@ -569,7 +531,7 @@ $$\tag{GRT} A >B \in K (\text{in } M) \text{ if and only if } B \in K*A.$$
 Principles for the logic of conditionals then fall out directly of the following rationality postulates for belief revision introduced by Gärdenfors (1978)[^gärdenfors-1978] and Alchourrón, Gärdenfors, and Makinson (“AGM”, 1985). Using the abbreviation $K+A$ for $\iCn(K\cup\{A\})$, the eight AGM-postulates read as follows: For all belief sets $K$ (in all BRMs $M$) and all sentences $A$ and $B$,
 
 | ($*$1) | $K*A$ is a belief set. | (Closure) |
-| --- | --- | --- |
+| ------ | ---------------------- | --------- |
 | ($*$2) | $A\in K*A.$ | (Success) |
 | ($*$3) | $K*A\subseteq K+A.$ | (Inclusion) |
 | ($*$4) | If $\neg A\not\in K$, then $K+A \subseteq K*A$. | (Vacuity) |
@@ -592,7 +554,7 @@ The logic of conditionals then mirrors the logic of belief revision: ($*$1) corr
 
 Gärdenfors (1986; 1988 sects. 7.4–7.7) soon noticed that coupling the Ramsey test with the AGM theory of belief revision leads to a trivialization, which is in many respects similar to Lewis’s trivialization (see section 5.2).
 
-- **Triviality Theorem (Gärdenfors):**A belief revision model satisfies the AGM postulates ($*$4) and ($*$5) and Gärdenfors’s Ramsey Test only if it is trivial in the sense that it does not contain any belief set that is logically compatible with three sentences $A$, $B$ and $C$ that are pairwise inconsistent with each other.
+* **Triviality Theorem (Gärdenfors):**A belief revision model satisfies the AGM postulates ($*$4) and ($*$5) and Gärdenfors’s Ramsey Test only if it is trivial in the sense that it does not contain any belief set that is logically compatible with three sentences $A$, $B$ and $C$ that are pairwise inconsistent with each other.
 
 A quick and simple proof goes as follows: Suppose for reductio that we have a BRM $M = \langle \cK, *\rangle$ with a belief set $K\in \cK$ that is logically compatible with three pairwise inconsistent sentences $A$, $B$ and $C$. First notice that
 
@@ -750,19 +712,15 @@ Further connections have been explored between the semantics of interrogatives a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-conditionals). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-conditionals/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-conditionals&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-conditionals/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-conditionals" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-conditionals/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-conditionals&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-conditionals/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Arlo-Costa, Horacio, “The Logic of Conditionals”, *Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/logic-conditionals/](https://plato.stanford.edu/archives/sum2021/entries/logic-conditionals/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-conditionals).]
+* Arlo-Costa, Horacio, “The Logic of Conditionals”, *Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/logic-conditionals/](../l/logic-conditionals.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-conditionals).]
 
 ## Related Entries
 
-conditionals | conditionals: counterfactual | Lewis, Clarence Irving | logic: connexive | logic: relevance | probability, interpretations of
+[conditionals](../c/conditionals.md) | [conditionals: counterfactual](../c/counterfactuals.md) | [Lewis, Clarence Irving](../l/lewis-ci.md) | [logic: connexive](../l/logic-connexive.md) | [logic: relevance](../l/logic-relevance.md) | [probability, interpretations of](../p/probability-interpret.md)
 
 ### Acknowledgments
 
@@ -800,7 +758,7 @@ We dedicate our work to the memory of Horacio Arló-Costa. We are grateful to Vi
 
 [^aleskerov-2007]: Aleskerov, Fuad, Denis Bouyssou, and Bernard Monjardet, 2007, *Utility Maximization, Choice and Preference*, second edition, Berlin: Springer. doi:10.1007/978-3-540-34183-3
 
-[^arló-costa-2007]: Arló-Costa, Horacio, 2007, “The Logic of Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2007 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2007/entries/logic-conditionals/](https://plato.stanford.edu/archives/fall2007/entries/logic-conditionals/)>.
+[^arló-costa-2007]: Arló-Costa, Horacio, 2007, “The Logic of Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2007 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2007/entries/logic-conditionals/](../l/logic-conditionals.md)>.
 
 [^arló-1996]: Arló Costa, Horacio and Isaac Levi, 1996, “Two Notions of Epistemic Validity: Epistemic Models for Ramsey’s Conditionals”, *Synthese*, 109(2): 217–262. doi:10.1007/BF00413768
 
@@ -874,7 +832,7 @@ We dedicate our work to the memory of Horacio Arló-Costa. We are grateful to Vi
 
 [^edgington-1995]: Edgington, Dorothy, 1995, “On Conditionals”, *Mind*, 104(414): 235–329. doi:10.1093/mind/104.414.235
 
-[^edgington-2020]: –––, 2020, “Indicative Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/conditionals/](https://plato.stanford.edu/archives/fall2020/entries/conditionals/)>
+[^edgington-2020]: –––, 2020, “Indicative Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/conditionals/](../c/conditionals.md)>
 
 [^ellis-1977]: Ellis, Brian, Frank Jackson, and Robert Pargetter, 1977, “An Objection to Possible-World Semantics for Counterfactual Logics”, *Journal of Philosophical Logic*, 6(1): 355–357. doi:10.1007/BF00262069
 
@@ -1026,7 +984,7 @@ We dedicate our work to the memory of Horacio Arló-Costa. We are grateful to Vi
 
 [^manor-1975]: Manor, Ruth, 1975, “Propositional Commitment and Presuppositions”, *American Philosophical Quarterly*, 12(2): 141–149.
 
-[^mares-2020]: Mares, Edwin, 2020, “Relevance Logic”, in *The Stanford Encyclopedia of Philosophy* (Summer 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/logic-relevance/](https://plato.stanford.edu/archives/sum2020/entries/logic-relevance/)>
+[^mares-2020]: Mares, Edwin, 2020, “Relevance Logic”, in *The Stanford Encyclopedia of Philosophy* (Summer 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/logic-relevance/](../l/logic-relevance.md)>
 
 [^mcdermott-1996]: McDermott, Michael, 1996, “On the Truth Conditions of Certain ’If’-Sentences”, *Philosophical Review*, 105(1): 1–37. doi:10.2307/2185762
 
@@ -1142,7 +1100,7 @@ We dedicate our work to the memory of Horacio Arló-Costa. We are grateful to Vi
 
 [^starr-2014b]: –––, 2014b, “What ‘If’?”, *Philosopher’s Imprint*, 14: art. 10. [[Starr 2014 available online](http://hdl.handle.net/2027/spo.3521354.0014.010)]
 
-[^starr-2019]: –––, 2019, “Counterfactuals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/counterfactuals/](https://plato.stanford.edu/archives/fall2019/entries/counterfactuals/)>
+[^starr-2019]: –––, 2019, “Counterfactuals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/counterfactuals/](../c/counterfactuals.md)>
 
 [^suzumura-1983]: Suzumura, Kotaro, 1983, *Rational Choice, Collective Decisions, and Social Welfare*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511897993
 

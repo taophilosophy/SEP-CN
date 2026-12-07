@@ -1,4 +1,5 @@
 # Kant’s View of the Mind and Consciousness of Self
+
 **First published Mon Jul 26, 2004; substantive revision Thu Oct 8, 2020**
 
 *Brook, Andrew, Wuerth, Julian*
@@ -9,7 +10,7 @@ Even though Kant himself held that his view of the mind and consciousness were i
 
 In this article, we will focus on Immanuel Kant’s (1724–1804) work on the mind and consciousness of self and related issues.
 
-Some commentators believe that Kant’s views on the mind are dependent on his idealism (he called it transcendental idealism). For the most part, that is not so. At worst, most of what he said about the mind and consciousness can be detached from his idealism. Though often viewed as a quintessentially German philosopher, Kant is said to have been one-quarter Scottish. Some philosophers (often Scottish) hold that ‘Kant’ is a Germanization of the Scottish name ‘Candt’, though many scholars now reject the idea. It is noteworthy, however, that his work on epistemology, which led him to his ideas about the mind, was a response to Hume as much as to any other philosopher.
+Some commentators believe that Kant’s views on the mind are dependent on his idealism (he called it transcendental idealism). For the most part, that is not so. At worst, most of what he said about the mind and consciousness can be detached from his idealism. Though often viewed as a quintessentially German philosopher, Kant is said to have been one-quarter Scottish. Some philosophers (often Scottish) hold that ‘Kant’ is a Germanization of the Scottish name ‘Candt’, though many scholars now reject the idea. It is noteworthy, however, that his work on epistemology, which led him to his ideas about the mind, was a response to [Hume](../h/hume.md) as much as to any other philosopher.
 
 In general structure, Kant’s model of the mind was the dominant model in the empirical psychology that flowed from his work and then again, after a hiatus during which behaviourism reigned supreme (roughly 1910 to 1965), toward the end of the 20ᵗʰ century, especially in cognitive science. Central elements of the models of the mind of thinkers otherwise as different as Sigmund Freud and Jerry Fodor are broadly Kantian, for example.
 
@@ -21,7 +22,7 @@ Three ideas define the basic shape (‘cognitive architecture’) of Kant’s mo
 
 These three ideas are fundamental to most thinking about cognition now. Kant’s most important method, the transcendental method, is also at the heart of contemporary cognitive science.
 
-- To study the mind, infer the conditions necessary for experience. Arguments having this structure are called *transcendental arguments*.
+* To study the mind, infer the conditions necessary for experience. Arguments having this structure are called *transcendental arguments*.
 
 Translated into contemporary terms, the core of this method is inference to the best explanation, the method of postulating unobservable mental mechanisms in order to explain observed behaviour.
 
@@ -31,16 +32,16 @@ Other topics equally central to Kant’s approach to the mind have hardly been d
 
 ## 2. Kant’s Critical Project and How the Mind Fits Into It
 
-The major works so far as Kant’s views on the mind are concerned are the monumental *Critique of Pure Reason (CPR)* and his little, late *Anthropology from a Pragmatic Point of View*, first published in 1798 only six years before his death. Since the *Anthropology* was worked up from notes for popular lectures, it is often superficial compared to *CPR.* Kant’s view of the mind arose from his general philosophical project in *CPR* the following way. Kant aimed among other things to,
+The major works so far as Kant’s views on the mind are concerned are the monumental *Critique of Pure Reason (CPR)* and his little, late *Anthropology from a Pragmatic Point of View*, first published in 1798 only six years before his death. Since the *Anthropology* was worked up from notes for popular lectures, it is often superficial compared to *CPR.* Kant’s view of the mind arose from his [general philosophical project](../k/kant-development.md) in *CPR* the following way. Kant aimed among other things to,
 
-- Justify our conviction that physics, like mathematics, is a body of necessary and universal truth.
-- Insulate religion, including belief in immortality, and free will from the corrosive effects of this very same science.
+* Justify our conviction that physics, like mathematics, is a body of necessary and universal truth.
+* Insulate religion, including belief in immortality, and free will from the corrosive effects of this very same science.
 
 Kant accepted without reservation that “God, freedom and immortality” (1781/7, Bxxx) exist but feared that, if science were relevant to their existence at all, it would provide reasons to doubt that they exist. As he saw it and very fortunately, science cannot touch these questions. “I have found it necessary to deny *knowledge*, … in order to make room for *faith.”* (Bxxx, his italics).
 
 Laying the foundation for pursuit of the first aim, which as he saw it was no less than the aim of showing why physics is a science, was what led Kant to his views about how the mind works. He approached the grounding of physics by asking: What are the necessary conditions of experience (A96)? Put simply, he held that for our experience, and therefore our minds, to be as they are, the way that our experience is tied together must reflect the way that, according to physics, says objects in the world must be tied together. Seeing this connection also tells us a lot about what our minds must be like.
 
-In pursuit of the second aim, Kant criticized some arguments of his predecessors that entailed if sound that we can know more about the mind’s consciousness of itself than Kant could allow. Mounting these criticisms led him to some extraordinarily penetrating ideas about our consciousness of ourselves.
+In pursuit of the second aim, Kant [criticized some arguments of his predecessors](../k/kant-metaphysics.md) that entailed if sound that we can know more about the mind’s consciousness of itself than Kant could allow. Mounting these criticisms led him to some extraordinarily penetrating ideas about our consciousness of ourselves.
 
 In *CPR,* Kant discussed the mind only in connection with his main projects, never in its own right, so his treatment is remarkably scattered and sketchy. As he put it, “Enquiry … [into] the pure understanding itself, its possibility and the cognitive faculties upon which it rests … is of great importance for my chief purpose, … [but] does not form an essential part of it” (Axvii). Indeed, Kant offers no sustained, focussed discussion of the mind anywhere in his work except the popular *Anthropology,* which, as we just said, is quite superficial.
 
@@ -62,7 +63,7 @@ The activity of locating items in the ‘forms of intuition’, space and time, 
 
 The Aesthetic is about the conditions of experience, Kant’s official project. The chapter leading up to the Transcendental Deduction, The Clue to the Discovery of All Pure Concepts of the Understanding (but generally called the Metaphysical Deduction because of a remark that Kant once made, B159) has a very different starting point.
 
-Starting from (and, Bvii, taking for granted the adequacy of) Aristotelian logic (the syllogisms and the formal concepts that Aristotle called categories), Kant proceeds by analysis to draw out the implications of these concepts and syllogisms for the conceptual structure (the “function of thought in judgment” (A70=B95)) within which all thought and experience must take place. The result is what Kant called the Categories. That is to say, Kant tries to deduce the conceptual structure of experience from the components of Aristotelian logic.
+Starting from (and, Bvii, taking for granted the adequacy of) Aristotelian logic (the syllogisms and the formal concepts that Aristotle called categories), Kant proceeds by analysis to draw out the implications of these concepts and syllogisms for the conceptual structure (the “function of thought in judgment” (A70=B95)) within which all thought and experience must take place. The result is what Kant called the [Categories](../c/categories.md). That is to say, Kant tries to deduce the conceptual structure of experience from the components of Aristotelian logic.
 
 Thus, in Kant’s thought about the mind early in *CPR*, there is not one central movement but two, one in the Transcendental Aesthetic and the other in the Metaphysical Deduction. The first is a move up from experience (of objects) to the necessary conditions of such experience. The second is a move down from the Aristotelian functions of judgment to the concepts that we have to use in judging, namely, the Categories. One is inference up from experience, the other deduction down from conceptual structures of the most abstract kind.
 
@@ -132,7 +133,7 @@ The synthesis of apprehension is closely related to the Transcendental Aesthetic
 
 #### 3.2.2 Synthesis of Reproduction in Imagination
 
-The synthesis of reproduction in imagination has two elements, a synthesis proper and associations necessary for performing that synthesis. (Kant explicitly treats them as separate on A125: “recognition, reproduction, association, apprehension”.) Both start from the appearances, as Kant now calls them, which the synthesis of apprehension has located in time. At first glance, the synthesis of reproduction looks very much like memory; however, it is actually quite different from memory. It is a matter of retaining earlier intuitions in such a way that certain other representations can “bring about a transition of the mind” to these earlier representations, even in the absence of any current representation of them (A100). Such transitions are the result of the setting up of associations (which, moreover, need not be conscious) and do not require memory. Likewise, no recognition of any sort need be involved; that the earlier representations have become associated with later ones is not something that we need recognize. Memory and recognition are the jobs of synthesis of recognition, yet to come.
+The synthesis of reproduction in imagination has two elements, a synthesis proper and associations necessary for performing that synthesis. (Kant explicitly treats them as separate on A125: “recognition, reproduction, association, apprehension”.) Both start from the appearances, as Kant now calls them, which the synthesis of apprehension has located in time. At first glance, the synthesis of reproduction looks very much like [memory](../m/memory.md); however, it is actually quite different from memory. It is a matter of retaining earlier intuitions in such a way that certain other representations can “bring about a transition of the mind” to these earlier representations, even in the absence of any current representation of them (A100). Such transitions are the result of the setting up of associations (which, moreover, need not be conscious) and do not require memory. Likewise, no recognition of any sort need be involved; that the earlier representations have become associated with later ones is not something that we need recognize. Memory and recognition are the jobs of synthesis of recognition, yet to come.
 
 To our ears now, it is a little strange to find Kant calling this activity of reproduction and the activity of apprehension acts of *imagination*. Kant describes the function he had in mind as “a blind but indispensable function of the soul” (A78=B103), so he meant something rather different from what we now mean by the term ‘imagination’ (A120 and fn.). For Kant, imagination is a connecting of elements by forming an image: “… imagination has to bring the manifold of intuitions into the form of an image” (A120). If ‘imagination’ is understood in its root sense of image-making and we see imagination not as opposed to but as part of perception, then Kant’s choice of term becomes less peculiar.
 
@@ -187,7 +188,7 @@ For Kant, consciousness being unified is a central feature of the mind, our kind
 
 The first requirement may look trivial but it is not. For Hume, for example, what makes a group of experiences one person’s experiences is that they are associated with one another in an appropriate way (the so-called bundle theory), not that they have a common subject. The need for a subject arises from two straightforward considerations: representations not only represent something, they represent it to someone; and, representations are not given to us – to become a representation, sensory inputs must be processed by an integrated cognitive system. Kant may have been conscious of both these points, but beyond identifying the need, he had little to say about what the subject of experience might be like, so we will say no more about it. (We will, however, say something about what its consciousness of itself is like later.)
 
-Kant seems to have used the terms ‘unity of consciousness’ (A103) and ‘unity of apperception’ (A105, A108) interchangeably. The well-known argument at the beginning of the first edition attack on the second paralogism (A352) focuses on this unity at a given time (among other things) and what can (or rather, cannot) be inferred from this about the nature of the mind (a topic to which we will return below). The attack on the third paralogism focuses on what can be inferred from unified consciousness over time. These are all from the first edition of *CPR*. In the second edition, Kant makes remarks about unity unlike anything in the first edition, for example, “this unity … is not the category of unity” (B131). The unity of consciousness and Kant’s views on it are complicated issues but some of the most important points include the following.
+Kant seems to have used the terms ‘[unity of consciousness](../c/consciousness-unity.md)’ (A103) and ‘unity of apperception’ (A105, A108) interchangeably. The well-known argument at the beginning of the first edition attack on the second paralogism (A352) focuses on this unity at a given time (among other things) and what can (or rather, cannot) be inferred from this about the nature of the mind (a topic to which we will return below). The attack on the third paralogism focuses on what can be inferred from unified consciousness over time. These are all from the first edition of *CPR*. In the second edition, Kant makes remarks about unity unlike anything in the first edition, for example, “this unity … is not the category of unity” (B131). The unity of consciousness and Kant’s views on it are complicated issues but some of the most important points include the following.
 
 By ‘unity of consciousness’, Kant seems to have the following in mind: I am conscious not only of single experiences but of a great many experiences at the same time. The same is true of actions; I can do and be conscious of doing a number of actions at the same time. In addition to such synchronic unity, many global representations, as we called them, display temporal unity: current representation is combined with retained earlier representation. (Temporal unity is often a feature of synthesis of recognition.) Any representation that we acquire in a series of temporal steps, such as hearing a sentence, will have unity across time (A104; A352).
 
@@ -197,11 +198,11 @@ Kant himself did not explicate his notion of unified consciousness but here is o
 
 As this definition makes clear, consciousness being unified is more than just being one state of consciousness. Unified consciousness is not just singular, it is unified.
 
-Kant placed great emphasis on the unity of consciousness, both positively and negatively. Positively, he held that conceptualized representation has to be unified both at and across time. Negatively, from a mind having unified consciousness, he held that nothing follows concerning its composition, its identity, especially its identity across time, nor its materiality or immateriality. He argued these points in his attacks on the second, third and fourth Paralogisms.
+Kant placed great emphasis on the unity of consciousness, both positively and negatively. Positively, he held that conceptualized representation has to be unified both at and across time. Negatively, from a mind having unified consciousness, he held that nothing follows concerning its composition, its identity, especially its [identity across time](../i/identity-personal.md), nor its materiality or immateriality. He argued these points in his attacks on the second, third and fourth Paralogisms.
 
 ## 4. Consciousness of Self and Knowledge of Self
 
-Many commentators hold that consciousness of self is central to the Critical philosophy. There is reason to question this: unified consciousness is central, but consciousness of self? That is not so clear. Whatever, the topic is intrinsically interesting and Kant achieved some remarkable insights into it. Strangely, none of his immediate successors took them up after his death and they next appeared at the earliest in Wittgenstein (1934–5) and perhaps not until Shoemaker (1968)[^shoemaker-1968]. Kant never discussed consciousness of self in its own right, only in the context of pursuing other objectives, and his remarks on the topic are extremely scattered. When we pull his various remarks together, we can see that Kant advanced at least seven major theses about consciousness of and knowledge of self. We will consider them one-by-one.
+Many commentators hold that consciousness of self is central to the Critical philosophy. There is reason to question this: unified consciousness is central, but consciousness of self? That is not so clear. Whatever, the topic is intrinsically interesting and Kant achieved some remarkable insights into it. Strangely, none of his immediate successors took them up after his death and they next appeared at the earliest in Wittgenstein (1934–5) and perhaps not until Shoemaker (1968)[^shoemaker-1968]. Kant never discussed consciousness of self in its own right, only in the context of pursuing other objectives, and his remarks on the topic are extremely scattered. When we pull his various remarks together, we can see that Kant advanced at least seven major theses about consciousness of and [knowledge of self](../s/self-knowledge.md). We will consider them one-by-one.
 
 ### 4.1 Thesis 1: Two Kinds of Consciousness of Self
 
@@ -290,7 +291,7 @@ Kant generated the special treatment he needed by focussing first on reference t
 This is a remarkably penetrating claim; remember, the study of reference and semantics generally is usually thought to have begun only with Frege. Kant is anticipating two important theses about reference to self that next saw the light of day only 200 years later.
 
 1. In certain kinds of consciousness of self, one can be conscious of something as oneself without identifying it (or anything) as oneself via properties that one has ascribed to the thing (self-reference without identification) (Shoemaker 1968)[^shoemaker-1968],[^note-8] and,
-2. In such cases, first-person indexicals (I, me, my, mine) cannot be analysed out in favour of anything else, in particular anything descriptionlike (the essential indexical) (Perry 1979).
+2. In such cases, first-person [indexicals](../i/indexicals.md) (I, me, my, mine) cannot be analysed out in favour of anything else, in particular anything descriptionlike (the essential indexical) (Perry 1979).
 
 Was Kant actually aware of (1) and/or (2) or had he just stumbled across something that later philosophers recognized as significant?
 
@@ -370,7 +371,7 @@ We will close by returning to the question of Kant’s relationship to contempor
 
 Consider the two forms of Synthesis of Recognition in a Concept. In the form of binding, the phenomenon that he had in mind in the first kind of synthesis is now widely studied. Indeed, one model, Anne Treisman’s (1980)[^treisman-1980] three-stage model, is very similar to all three stages of synthesis in Kant. According to Treisman and her colleagues, object recognition proceeds in three stages: first feature detection, then location of features on a map of locations, and then integration and identification of objects under concepts. This compares directly to Kant’s three-stage model of apprehension of features, association of features (reproduction), and recognition of integrated groups of under concepts (A98-A106). However, Kant’s second kind of recognition under concepts, the activity of tying multiple representations together into a global representation (A107–14), has received little attention.
 
-The same was true until recently of the unity of consciousness and Kant’s work on it. However, this is changing. In the past twenty years, the unity of consciousness has come back onto the research agenda and there are now hundreds of papers and a number of books on the topic. However, claims such as Kant’s that a certain form of synthesis and certain links among the contents of experience are required for unity continue to be ignored in cognitive science, though a few philosophers have done some work on them (Brook 2004)[^brook-2004]. The same is true of Kant’s views on consciousness of self; cognitive science has paid no attention to non-ascriptive identification of self and the idea of the essential indexical. Here, too, a few philosophers have worked on these issues, apparently without knowing of Kant’s contribution (Brook & DeVidi, 2001)[^brook-2001][^brook-2001-2][^brook-2001-3], but not cognitive scientists.
+The same was true until recently of the [unity of consciousness](../c/consciousness-unity.md) and Kant’s work on it. However, this is changing. In the past twenty years, the unity of consciousness has come back onto the research agenda and there are now hundreds of papers and a number of books on the topic. However, claims such as Kant’s that a certain form of synthesis and certain links among the contents of experience are required for unity continue to be ignored in cognitive science, though a few philosophers have done some work on them (Brook 2004)[^brook-2004]. The same is true of Kant’s views on consciousness of self; cognitive science has paid no attention to non-ascriptive identification of self and the idea of the essential indexical. Here, too, a few philosophers have worked on these issues, apparently without knowing of Kant’s contribution (Brook & DeVidi, 2001)[^brook-2001][^brook-2001-2][^brook-2001-3], but not cognitive scientists.
 
 In short, the dominant model of the mind in contemporary cognitive science is Kantian, but some of his most distinctive contributions have not been taken into it (Brook, 2004)[^brook-2004].
 
@@ -390,22 +391,18 @@ In the past two decades alone, of the order of 45,000 new books and new editions
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-mind). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-mind/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-mind&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-mind/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-mind" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-mind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-mind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-mind/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 *Kant on the Web* and the *NAKS* site listed below contain links to many other sites.
 
-- [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), maintained by Steve Palmquist, Hong Kong Baptist University. Contains a bibliography of translations of Kant up to 2011 and much else.
-- [North American Kant Society (NAKS)](http://www.sandiego.edu/naks/).
+* [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), maintained by Steve Palmquist, Hong Kong Baptist University. Contains a bibliography of translations of Kant up to 2011 and much else.
+* [North American Kant Society (NAKS)](http://www.sandiego.edu/naks/).
 
 ## Related Entries
 
-*a priori* justification and knowledge | consciousness: unity of | Descartes, René | functionalism | idealism | Kant, Immanuel | Kant, Immanuel: and Hume on causality | Kant, Immanuel: and Hume on morality | Kant, Immanuel: philosophy of science | Kant, Immanuel: transcendental arguments | Leibniz, Gottfried Wilhelm | Reid, Thomas | self-consciousness
+[*a priori* justification and knowledge](../a/apriori.md) | [consciousness: unity of](../c/consciousness-unity.md) | [Descartes, René](../d/descartes.md) | [functionalism](../f/functionalism.md) | [idealism](../i/idealism.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: and Hume on causality](../k/kant-hume-causality.md) | [Kant, Immanuel: and Hume on morality](../k/kant-hume-morality.md) | [Kant, Immanuel: philosophy of science](../k/kant-science.md) | [Kant, Immanuel: transcendental arguments](../k/kant-transcendental.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Reid, Thomas](../r/reid.md) | [self-consciousness](../s/self-consciousness.md)
 
 ### Acknowledgments
 
@@ -735,7 +732,7 @@ Thanks to Paul Guyer, Paul Raymont, Rick DeVidi, Julian Wuerth, Kirsta Anderson,
 
 [^zammito-2002]: Zammito, John H., 2002. *Kant, Herder, and the Birth of Anthropology*, Chicago: University of Chicago Press.
 
-[^brook-2001-2]: Brook, A., 2001, “The unity of consciousness”, in *The Stanford Encyclopedia of Philosophy (Summer 2001 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2001/entries/consciousness-unity/](https://plato.stanford.edu/archives/sum2001/entries/consciousness-unity/)>.
+[^brook-2001-2]: Brook, A., 2001, “The unity of consciousness”, in *The Stanford Encyclopedia of Philosophy (Summer 2001 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2001/entries/consciousness-unity/](../c/consciousness-unity.md)>.
 
 [^brook-2001-3]: Brook, A. and DeVidi, R. (eds.), 2001. *Self-Reference and Self-Awareness*, Amsterdam: John Benjamins.
 

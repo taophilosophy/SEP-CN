@@ -1,4 +1,5 @@
 # Kūkai
+
 **First published Tue Oct 3, 2006; substantive revision Thu Sep 10, 2026**
 
 *Krummel, John*
@@ -237,19 +238,15 @@ Kūkai’s ideas engender an holistic view towards nature and the cosmos as enco
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kukai). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kukai/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kukai&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kukai/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kukai" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kukai/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kukai&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kukai/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The “Six Schools” of Japan](http://www.friesian.com/six.htm#japan), by Kelley L. Ross (Los Angeles Valley College).
+* [The “Six Schools” of Japan](http://www.friesian.com/six.htm#japan), by Kelley L. Ross (Los Angeles Valley College).
 
 ## Related Entries
 
-Japanese Philosophy | Japanese Philosophy: Pure Land | Japanese Philosophy: Zen Buddhism | mysticism | pantheism
+[Japanese Philosophy](../j/japanese-philosophy.md) | [Japanese Philosophy: Pure Land](../j/japanese-pure-land.md) | [Japanese Philosophy: Zen Buddhism](../j/japanese-zen.md) | [mysticism](../m/mysticism.md) | [pantheism](../p/pantheism.md)
 
 [^kukai-1972]: 1972. *Kūkai: Major Works Translated, with an Account of his Life and a Study of his Thought*, Yoshito S. Hakeda (trans.), New York: Columbia University Press.
 

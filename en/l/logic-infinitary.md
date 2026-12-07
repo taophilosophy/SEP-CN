@@ -1,4 +1,5 @@
 # Infinitary Logic
+
 **First published Sun Jan 23, 2000; substantive revision Wed Sep 6, 2023**
 
 *Bell, John L.*
@@ -13,33 +14,33 @@ Given a pair κ, λ of infinite cardinals such that λ ≤ κ, we define a class
 
 Let L — the (finitary) *base language* — be an arbitrary but fixed first-order language with any number of extralogical symbols. The infinitary language L(κ,λ) has the following *basic symbols*:
 
-- All symbols of L
-- A set **Var** of individual variables, where the cardinality of **Var** (written: |**Var**|) is κ
-- A logical operator ∧ (*infinitary conjunction*)
+* All symbols of L
+* A set **Var** of individual variables, where the cardinality of **Var** (written: |**Var**|) is κ
+* A logical operator ∧ (*infinitary conjunction*)
 
 The class of *preformulas* of L(κ,λ) is defined recursively as follows:
 
-- Each formula of L is a preformula;
-- if φ and ψ are preformulas, so are φ∧ψ and ¬φ;
-- if Φ is a set of preformulas such that |Φ| < κ, then ∧Φ is a preformula;
-- if φ is a preformula and *X* ⊆ **Var** is such that |*X*| < λ, then ∃*X*φ is a preformula;
-- all preformulas are defined by the above clauses.
+* Each formula of L is a preformula;
+* if φ and ψ are preformulas, so are φ∧ψ and ¬φ;
+* if Φ is a set of preformulas such that |Φ| < κ, then ∧Φ is a preformula;
+* if φ is a preformula and *X* ⊆ **Var** is such that |*X*| < λ, then ∃*X*φ is a preformula;
+* all preformulas are defined by the above clauses.
 
-If Φ is a set of preformulas indexed by a set *I*, say Φ = {φ_{*i*} : *i* ∈ *I*}, then we agree to write ∧Φ for:
+If Φ is a set of preformulas indexed by a set *I*, say Φ = {φ<sub>*i*</sub> : *i* ∈ *I*}, then we agree to write ∧Φ for:
 
-> ∧_{*i*∈*I*} φ
+> ∧<sub>*i*∈*I*</sub> φ
 
 or, if *I* is the set of natural numbers, we write ∧Φ for:
 
 > φ₀ ∧ φ₁ ∧ …
 
-If *X* is a set of individual variables indexed by an ordinal α, say *X* = {*x*_{ξ} : ξ < α}, we agree to write (∃*x*_{ξ})_{ξ<α}φ for ∃*X*φ.
+If *X* is a set of individual variables indexed by an ordinal α, say *X* = {*x*<sub>ξ</sub> : ξ < α}, we agree to write (∃*x*<sub>ξ</sub>)<sub>ξ<α</sub>φ for ∃*X*φ.
 
 The logical operators ∨, →, ↔ are defined in the customary manner. We also introduce the operators ∨ (*infinitary disjunction*) and ∀ (*universal quantification*) by
 
-> ∨Φ =*_{df}* ¬∧{ ¬φ : φ ∈ Φ}
+> ∨Φ =*<sub>df</sub>* ¬∧{ ¬φ : φ ∈ Φ}
 >
-> ∀Xφ =*_{df}* ¬∃X¬φ,
+> ∀Xφ =*<sub>df</sub>* ¬∃X¬φ,
 
 and employ similar conventions as for ∧, ∃ .
 
@@ -47,7 +48,7 @@ Thus L(κ,λ) is the infinitary language obtained from L by permitting conjuncti
 
 Notice the following *anomaly* which can arise in an infinitary language but not in a finitary one. In the language L(ω₁,ω), which allows countably infinite conjunctions but only finite quantifications, there are preformulas with so many free variables that they cannot be “closed” into sentences of L(ω₁,ω) by prefixing quantifiers. Such is the case, for example, for the L(ω₁,ω)-preformula
 
-> *x*₀ < *x*₁  ∧  *x*₁ < *x*₂  ∧  …  ∧  *xₙ* < *x*_{*n*+1} …,
+> *x*₀ < *x*₁  ∧  *x*₁ < *x*₂  ∧  …  ∧  *xₙ* < *x*<sub>*n*+1</sub> …,
 
 where L contains the binary relation symbol <. For this reason we make the following
 
@@ -67,27 +68,27 @@ We now give some examples intended to display the expressive power of the infini
 
 **Characterization of the standard model of arithmetic in** L(ω₁,ω). Here the *standard model of arithmetic* is the structure **N** = ⟨*N*, +, ·, *s*, 0⟩, where *N* is the set of natural numbers, +, ·, and 0 have their usual meanings, and *s* is the successor operation. Let L be the first-order language appropriate for **N**. Then the class of L-structures isomorphic to **N** coincides with the class of models of the conjunction of the following L(ω₁,ω) sentences (where **0** is a name of 0):
 
-> ∧_{*m*∈ω} ∧_{*n*∈ω} *s*^{*m*}**0** + *s*^{*n*}**0** = *s*^{*m*+*n*}**0**
+> ∧<sub>*m*∈ω</sub> ∧<sub>*n*∈ω</sub> *s*<sup>*m*</sup>**0** + *s*<sup>*n*</sup>**0** = *s*<sup>*m*+*n*</sup>**0**
 >
-> ∧_{*m*∈ω} ∧_{*n*∈ω} *s*^{*m*}**0** · *s*^{*n*}**0** = *s*^{*m*·*n*}**0**
+> ∧<sub>*m*∈ω</sub> ∧<sub>*n*∈ω</sub> *s*<sup>*m*</sup>**0** · *s*<sup>*n*</sup>**0** = *s*<sup>*m*·*n*</sup>**0**
 >
-> ∧_{*m*∈ω} ∧_{*n*∈ω−{*m*}} *s*^{*m*}**0** ≠ *s*^{*n*}**0**
+> ∧<sub>*m*∈ω</sub> ∧<sub>*n*∈ω−{*m*}</sub> *s*<sup>*m*</sup>**0** ≠ *s*<sup>*n*</sup>**0**
 >
-> ∀*x*∨_{*m*∈ω} *x* = *s*^{*m*}**0**
+> ∀*x*∨<sub>*m*∈ω</sub> *x* = *s*<sup>*m*</sup>**0**
 
 The terms *sⁿx* are defined recursively by
 
 > | *s*⁰*x* | = | *x* |
-> | --- | --- | --- |
-> | *s*^{*n*+1}*x* | = | *s*(*sⁿx*) |
+> | ------- | - | --- |
+> | *s*<sup>*n*+1</sup>*x* | = | *s*(*sⁿx*) |
 
 **Characterization of the class of all finite sets in** L(ω₁,ω). Here the base language has no extralogical symbols. The class of all finite sets then coincides with the class of models of the L(ω₁,ω)-sentence
 
-> ∨_{*n*∈ω} ∃*v*₀ … ∃*vₙ*∀*x*(*x* = *v*₀ ∨ … ∨ *x* = *vₙ*).
+> ∨<sub>*n*∈ω</sub> ∃*v*₀ … ∃*vₙ*∀*x*(*x* = *v*₀ ∨ … ∨ *x* = *vₙ*).
 
 **Truth definition in** L(ω₁,ω) **for a countable base language** L. Let L be a countable first-order language (for example, the language of arithmetic or set theory) which contains a name ***n*** for each natural number *n*, and let σ₀, σ₁, … be an enumeration of its sentences. Then the L(ω₁,ω)-formula
 
-> **Tr**(*x*)  =*_{df}*  ∨_{*n*∈ω} (*x = **n*** ∧ σ*ₙ*)
+> **Tr**(*x*)  =*<sub>df</sub>*  ∨<sub>*n*∈ω</sub> (*x = **n*** ∧ σ*ₙ*)
 
 is a *truth predicate* for L inasmuch as the sentence
 
@@ -97,13 +98,13 @@ is valid for each *n*.
 
 **Characterization of well-orderings in** L(ω₁,ω₁). The base language L here includes a binary predicate symbol ≤. Let σ₁ be the usual L-sentence characterizing linear orderings. Then the class of L-structures in which the interpretation of ≤ is a well-ordering coincides with the class of models of the L(ω₁,ω₁) sentence σ = σ₁ ∧ σ₂, where
 
-> σ₂ =*_{df}* (∀*vₙ*)_{*n*∈ω} ∃*x* [∨_{*n*∈ω} (*x = vₙ*) ∧ ∧_{*n*∈ω} (*x* ≤ *vₙ*)].
+> σ₂ =*<sub>df</sub>* (∀*vₙ*)<sub>*n*∈ω</sub> ∃*x* [∨<sub>*n*∈ω</sub> (*x = vₙ*) ∧ ∧<sub>*n*∈ω</sub> (*x* ≤ *vₙ*)].
 
 Notice that the sentence σ₂ contains an *infinite quantifier*: it expresses the essentially *second-order* assertion that every countable subset has a least member. It can in fact be shown that the presence of this infinite quantifier is essential: the class of well-ordered structures cannot be characterized in any finite-quantifier language. This example indicates that infinite-quantifier languages such as L(ω₁,ω₁) behave rather like second-order languages; we shall see that they share the latters' defects (incompleteness) as well as some of their advantages (strong expressive power).
 
 Many extensions of first-order languages can be *translated* into infinitary languages. For example, consider the generalized quantifier language L(*Q*₀) obtained from L by adding a new quantifier symbol *Q*₀ and interpreting *Q*₀*x*φ(*x*) as *there exist infinitely many x such that* φ(*x*). It is easily seen that the sentence *Q*₀*x*φ(*x*) has the same models as the L(ω₁,ω)-sentence
 
-> ¬∨_{*n*∈ω} ∃*v*₀…∃*vₙ*∀ *x*[φ(*x*) → (*x = v*₀ ∨ … ∨ *x = vₙ*)].
+> ¬∨<sub>*n*∈ω</sub> ∃*v*₀…∃*vₙ*∀ *x*[φ(*x*) → (*x = v*₀ ∨ … ∨ *x = vₙ*)].
 
 Thus L(*Q*₀) is, in a natural sense, translatable into L(ω₁,ω). Another language translatable into L(ω₁,ω) in this sense is the *weak second-order language* obtained by adding a countable set of monadic predicate variables to L which are then interpreted as ranging over all *finite* sets of individuals.
 
@@ -120,8 +121,8 @@ The language L(ω₁,ω) occupies a special place among infinitary languages bec
 for any countable set Φ ⊆ **Form**(ω₁,ω) and any φ ∈ Φ, together with the new rule of inference
 
 > | φ₀, φ₁, …, φ*ₙ*, … |
-> | --- |
-> | ∧_{*n*∈ω} φ_{*n*} |
+> | ------------------ |
+> | ∧<sub>*n*∈ω</sub> φ<sub>*n*</sub> |
 
 and allow deductions to be of countable length. Writing ⊢\* for deducibility in this sense, we then have the
 
@@ -133,11 +134,11 @@ As an immediate corollary we infer that this deductive apparatus is *adequate fo
 
 This completeness theorem can be proved by modifying the usual Henkin completeness proof for first-order logic, or by employing Boolean-algebraic methods. Similar arguments, applied to suitable further augmentations of the axioms and rules of inference, yield analogous completeness theorems for many other finite-quantifier languages.
 
-If just deductions of countable length are admitted, then no deductive apparatus for L(ω₁,ω) can be set up which is adequate for deductions from *arbitrary* sets of premises, that is, for which (2.1) would hold for every set Δ ⊆ **Sent**(ω₁,ω), *regardless of cardinality*. This follows from the simple observation that there is a first-order language L and an uncountable set Γ of L(ω₁,ω)-sentences such that Γ *has no model but every countable subset of* Γ *does*. To see this, let L be the language of arithmetic augmented by ω₁ new constant symbols {***c***_{ξ} : ξ < ω₁} and let Γ be the set of L(ω₁,ω)-sentences {σ} ∪ {***c***_{ξ} ≠ ***c***_{η} : ξ ≠ η}, where σ is the L(ω₁,ω)-sentence characterizing the standard model of arithmetic. This example also shows that the *compactness theorem* fails for L(ω₁,ω) and so also for any L(κ,λ) with κ ≥ ω₁.
+If just deductions of countable length are admitted, then no deductive apparatus for L(ω₁,ω) can be set up which is adequate for deductions from *arbitrary* sets of premises, that is, for which (2.1) would hold for every set Δ ⊆ **Sent**(ω₁,ω), *regardless of cardinality*. This follows from the simple observation that there is a first-order language L and an uncountable set Γ of L(ω₁,ω)-sentences such that Γ *has no model but every countable subset of* Γ *does*. To see this, let L be the language of arithmetic augmented by ω₁ new constant symbols {***c***<sub>ξ</sub> : ξ < ω₁} and let Γ be the set of L(ω₁,ω)-sentences {σ} ∪ {***c***<sub>ξ</sub> ≠ ***c***<sub>η</sub> : ξ ≠ η}, where σ is the L(ω₁,ω)-sentence characterizing the standard model of arithmetic. This example also shows that the *compactness theorem* fails for L(ω₁,ω) and so also for any L(κ,λ) with κ ≥ ω₁.
 
 Another result which holds in the first-order case but fails for L(κ,ω) with κ ≥ ω₁ (and also for L(ω₁,ω₁), although this is more difficult to prove) is the *prenex normal form theorem*. A sentence is *prenex* if all its quantifiers appear at the front; we give an example of an L(ω₁,ω)-sentence which is not equivalent to a conjunction of prenex sentences. Let L be the first-order language without extralogical symbols and let σ be the L(ω₁,ω)-sentence which characterizes the class of finite sets. Suppose that σ were equivalent to a conjunction
 
-> ∧_{*i*∈*I*} σ*ᵢ*
+> ∧<sub>*i*∈*I*</sub> σ*ᵢ*
 
 of prenex L(ω₁,ω)-sentences σ*ᵢ*. Then each σ*ᵢ* is of the form
 
@@ -154,9 +155,9 @@ We define the *Hanf number* **h(L)** of a language L to be the least cardinal κ
 Define the cardinals μ(α) recursively by
 
 > | μ(0) | = | ℵ₀ |
-> | --- | --- | --- |
-> | μ(α+1) | = | 2^{μ(α)} |
-> | μ(λ) | = | ∑_{α<λ} μ(α), for limit λ. |
+> | ---- | - | -- |
+> | μ(α+1) | = | 2<sup>μ(α)</sup> |
+> | μ(λ) | = | ∑<sub>α<λ</sub> μ(α), for limit λ. |
 
 Then it can be shown that
 
@@ -176,61 +177,61 @@ Finally, we mention one further result which generalizes nicely to L(ω₁,ω) b
 
 The restriction to *countable* structures is essential because countability cannot in general be expressed by an L(ω₁,ω)-sentence.
 
-The language L(∞,ω) may also be counted as a finite-quantifier language. The concept of equivalence of structures with respect to this language is of especial significance: we call two (similar) structures ***A*** and ***B*** (∞,ω)-*equivalent*, written ***A*** ≡_{∞ω} ***B***, if the same sentences of L(∞,ω) hold in both ***A*** and ***B***. This relation can, first of all, be characterized in terms of the notion of partial isomorphism. A *partial isomorphism* between ***A*** and ***B*** is a nonempty family *P* of maps such that:
+The language L(∞,ω) may also be counted as a finite-quantifier language. The concept of equivalence of structures with respect to this language is of especial significance: we call two (similar) structures ***A*** and ***B*** (∞,ω)-*equivalent*, written ***A*** ≡<sub>∞ω</sub> ***B***, if the same sentences of L(∞,ω) hold in both ***A*** and ***B***. This relation can, first of all, be characterized in terms of the notion of partial isomorphism. A *partial isomorphism* between ***A*** and ***B*** is a nonempty family *P* of maps such that:
 
-- For each *p* ∈ *P*, dom(*p*) is a substructure of ***A***, ran(*p*) is a substructure of **B**, and *p* is an isomorphism of its domain onto its range; and
-- If *p* ∈ *P*, *a* ∈ ***A***, *b* ∈ ***B***, then there exist *r*, *s* ∈ *P* both extending *p* such that *a* ∈ dom(*r*), *b* ∈ ran(*s*) (“back and forth” property).
+* For each *p* ∈ *P*, dom(*p*) is a substructure of ***A***, ran(*p*) is a substructure of **B**, and *p* is an isomorphism of its domain onto its range; and
+* If *p* ∈ *P*, *a* ∈ ***A***, *b* ∈ ***B***, then there exist *r*, *s* ∈ *P* both extending *p* such that *a* ∈ dom(*r*), *b* ∈ ran(*s*) (“back and forth” property).
 
-If a partial isomorphism exists between ***A*** and ***B***, we say that ***A*** and ***B*** are partially isomorphic and write ***A*** ≅_{*p*} **B**. We then have
+If a partial isomorphism exists between ***A*** and ***B***, we say that ***A*** and ***B*** are partially isomorphic and write ***A*** ≅<sub>*p*</sub> **B**. We then have
 
 > **Karp's Partial Isomorphism Theorem.**
-> For any similar structures ***A***, ***B***, ***A*** ≡_{∞ω} ***B*** ⇔ ***A*** ≅_{*p*} ***B***.
+> For any similar structures ***A***, ***B***, ***A*** ≡<sub>∞ω</sub> ***B*** ⇔ ***A*** ≅<sub>*p*</sub> ***B***.
 
 There is also a version of Scott's isomorphism theorem for L(∞,ω), namely,
 
-> (2.2) Given any structure ***A***, there is an L(∞,ω)-sentence σ such that, for all structures ***B***, ***A*** ≅_{*p*} ***B*** ⇔ ***B*** ⊨ σ.
+> (2.2) Given any structure ***A***, there is an L(∞,ω)-sentence σ such that, for all structures ***B***, ***A*** ≅<sub>*p*</sub> ***B*** ⇔ ***B*** ⊨ σ.
 
-Partial isomorphism and (∞,ω)-equivalence are related to the notion of *Boolean isomorphism*. To define this we need to introduce the idea of a Boolean-valued model of set theory. Given a complete Boolean algebra *B*, the *universe* *V*^{(*B*)} *of B-valued sets*, also known as the *B-extension of the universe V of sets*, is obtained by first defining, recursively on α,
+Partial isomorphism and (∞,ω)-equivalence are related to the notion of *Boolean isomorphism*. To define this we need to introduce the idea of a Boolean-valued model of set theory. Given a complete Boolean algebra *B*, the *universe* *V*<sup>(*B*)</sup> *of B-valued sets*, also known as the *B-extension of the universe V of sets*, is obtained by first defining, recursively on α,
 
-> *V*_{α}^{(*B*)} = {*x*: *x* is a function ∧ range(*x*) ⊆ *B* ∧ ∃ξ<α[domain(*x*) ⊆ *V*_{ξ}^{(*B*)}]}
+> *V*<sub>α</sub><sup>(*B*)</sup> = {*x*: *x* is a function ∧ range(*x*) ⊆ *B* ∧ ∃ξ<α[domain(*x*) ⊆ *V*<sub>ξ</sub><sup>(*B*)</sup>]}
 
 and then setting
 
-> *V*^{(*B*)} = {*x*: ∃α(*x* ∈ *V*_{α}^{(*B*)})}.
+> *V*<sup>(*B*)</sup> = {*x*: ∃α(*x* ∈ *V*<sub>α</sub><sup>(*B*)</sup>)}.
 
-Members of *V*^{(*B*)} are called *B-valued sets*. It is now easily seen that a *B*-valued set is precisely a *B*-valued function with domain a set of *B*-valued sets. Now let **L** be the first-order language of set theory and let **L**^{(*B*)} be the language obtained by adding to **L** a name for each element of *V*^{(*B*)} (we shall use the same symbol for the element and its name). One can now construct a mapping [·]^{(*B*)} of the (sentences of the) language **L**^{(*B*)} into *B*: for each sentence σ of **L**^{(*B*)}, the element [σ]^{(*B*)} of *B* is the “Boolean truth value” of σ in *V*^{(*B*)}. This mapping [·]^{(*B*)} is defined so as to send all the theorems of Zermelo-Fraenkel set theory to the top element 1 of *B*, i.e., to “truth”; accordingly, *V*^{(*B*)} may be thought of as a *Boolean-valued model of set theory*. In general, if [σ]^{(*B*)} = 1, we say that σ is *valid* in *V*^{(*B*)}, and write *V*^{(*B*)} ⊨ σ.
+Members of *V*<sup>(*B*)</sup> are called *B-valued sets*. It is now easily seen that a *B*-valued set is precisely a *B*-valued function with domain a set of *B*-valued sets. Now let **L** be the first-order language of set theory and let **L**<sup>(*B*)</sup> be the language obtained by adding to **L** a name for each element of *V*<sup>(*B*)</sup> (we shall use the same symbol for the element and its name). One can now construct a mapping [·]<sup>(*B*)</sup> of the (sentences of the) language **L**<sup>(*B*)</sup> into *B*: for each sentence σ of **L**<sup>(*B*)</sup>, the element [σ]<sup>(*B*)</sup> of *B* is the “Boolean truth value” of σ in *V*<sup>(*B*)</sup>. This mapping [·]<sup>(*B*)</sup> is defined so as to send all the theorems of Zermelo-Fraenkel set theory to the top element 1 of *B*, i.e., to “truth”; accordingly, *V*<sup>(*B*)</sup> may be thought of as a *Boolean-valued model of set theory*. In general, if [σ]<sup>(*B*)</sup> = 1, we say that σ is *valid* in *V*<sup>(*B*)</sup>, and write *V*<sup>(*B*)</sup> ⊨ σ.
 
-Now each *x* ∈ *V* has a canonical representative *x* in *V*^{(*B*)}, satisfying
+Now each *x* ∈ *V* has a canonical representative *x* in *V*<sup>(*B*)</sup>, satisfying
 
-> *x* = *y* iff *V*^{(*B*)} ⊨ *x* = *y*
-> *x* ∈ *y* iff *V*^{(*B*)} ⊨ *x* ∈ *y*
+> *x* = *y* iff *V*<sup>(*B*)</sup> ⊨ *x* = *y*
+> *x* ∈ *y* iff *V*<sup>(*B*)</sup> ⊨ *x* ∈ *y*
 
-We say that two similar structures ***A***, ***B*** are Boolean isomorphic, written ***A*** ≅_{*b*} ***B***, if, for some complete Boolean algebra *B*, we have *V*^{(*B*)} ⊨ ***A*** ≅ ***B***, that is, if there is a Boolean extension of the universe of sets in which the canonical representatives of ***A*** and ***B*** are isomorphic with Boolean value 1. It can then be shown that:
+We say that two similar structures ***A***, ***B*** are Boolean isomorphic, written ***A*** ≅<sub>*b*</sub> ***B***, if, for some complete Boolean algebra *B*, we have *V*<sup>(*B*)</sup> ⊨ ***A*** ≅ ***B***, that is, if there is a Boolean extension of the universe of sets in which the canonical representatives of ***A*** and ***B*** are isomorphic with Boolean value 1. It can then be shown that:
 
-> (2.3) ***A*** ≡_{∞ω} ***B*** ⇔ ***A*** ≅_{*b*} ***B***.
+> (2.3) ***A*** ≡<sub>∞ω</sub> ***B*** ⇔ ***A*** ≅<sub>*b*</sub> ***B***.
 
 This result can be strengthened through category-theoretic formulation. For this we require the concept of a(n) (elementary) *topos*. To introduce this concept, we start with the familiary category of **Set** of sets and mappings. **Set** has the following key properties:
 
 1. There is a “terminal” object 1 such that, for any object *X*, there is a unique map *X* → 1 (for 1 we may take any one-element set, in particular, {0}).
 2. Any pair of objects *X*,Y has a Cartesian product *X* × *Y*.
-3. for any pair of objects one can form the “exponential” object *Y*^{*X*} of all maps from *X* → *Y*.
+3. for any pair of objects one can form the “exponential” object *Y*<sup>*X*</sup> of all maps from *X* → *Y*.
 4. There is a “truth-value” object Ω such that for each object *X* there is a natural correspondence between subobjects (subsets) of *X* and maps *X* → Ω. (For Ω we may take the set 2 = {0,1}; maps *X* → Ω are then *characteristic functions* on *X*.)
 
-All four of these conditions can be formulated in category-theoretic language — a category satisfying them is called a *topos*. The category **Set** is a topos; so also are (i) the category **Set**^{(*B*)} of Boolean-valued sets and mappings in any Boolean extension *V*^{(*B*)} of the universe of sets; (ii) the category of sheaves of sets on a topological space; (iii) the category of all diagrams of maps of sets
+All four of these conditions can be formulated in category-theoretic language — a category satisfying them is called a *topos*. The category **Set** is a topos; so also are (i) the category **Set**<sup>(*B*)</sup> of Boolean-valued sets and mappings in any Boolean extension *V*<sup>(*B*)</sup> of the universe of sets; (ii) the category of sheaves of sets on a topological space; (iii) the category of all diagrams of maps of sets
 
 > *X*₀ → *X*₁ → *X*₂ → …
 
 The objects of each of these categories may be regarded as sets which are *varying* in some manner: in case (i) over a *Boolean algebra*; in case (ii) over a topological *space*; in case (iii) over (discrete) time. A topos may be conceived, then, as a universe of “variable” sets. The familiar category **Set** is the special limiting case of a topos in which the “variation” of the objects has been reduced to zero.
 
-Just as in set theory, “logical operators” can be defined on the truth-value object in any topos. These are maps ¬: Ω → Ω; ∧, ∨, ⇒: Ω × Ω → Ω corresponding to the logical operations of negation, conjunction, disjunction and implication. With these operations, Ω becomes a Heyting algebra, thus embodying in general the laws not of classical but of intutionistic logic. In this sense intuitionistic logic is “internalized” in a topos: intuitionistic logic is the logic of variable sets. (Of course, classical logic is internalized in certain toposes, for instance **Set** and **Set**^{(*B*)} for any complete Boolean algebra *B*.)
+Just as in set theory, “logical operators” can be defined on the truth-value object in any topos. These are maps ¬: Ω → Ω; ∧, ∨, ⇒: Ω × Ω → Ω corresponding to the logical operations of negation, conjunction, disjunction and implication. With these operations, Ω becomes a Heyting algebra, thus embodying in general the laws not of classical but of intutionistic logic. In this sense intuitionistic logic is “internalized” in a topos: intuitionistic logic is the logic of variable sets. (Of course, classical logic is internalized in certain toposes, for instance **Set** and **Set**<sup>(*B*)</sup> for any complete Boolean algebra *B*.)
 
 Any topos may be conceived as possible “universe of discourse” in which mathematical assertions may be interpreted and mathematical constructions may be performed. Mathematical assertions are rendered interpretable in a topos E by expression within E's *internal language* — a type-theoretic version of the usual language of set theory. In a manner analogous to Boolean-valued validity, one can introduce an appropriate notion of validity in E of a sentence σ of its internal language. Again, we write E ⊨ σ for “σ is valid in E”.
 
-A topos E is said to be *full* if, for any set *I*, the *I*-fold copower[^note-3] ∐_{*I*}1 of its terminal object exists in E. ∐_{*I*}1 may be thought of as the canonical representative in E of the set *I*; accordingly, we write it simply as *I*. (In *V*^{(*B*)} this coincides with *I* as previously defined.) All the toposes mentioned above are full.
+A topos E is said to be *full* if, for any set *I*, the *I*-fold copower[^note-3] ∐<sub>*I*</sub>1 of its terminal object exists in E. ∐<sub>*I*</sub>1 may be thought of as the canonical representative in E of the set *I*; accordingly, we write it simply as *I*. (In *V*<sup>(*B*)</sup> this coincides with *I* as previously defined.) All the toposes mentioned above are full.
 
-Now let E be a full topos. If ***A*** = (*A*, *R*, …) is a structure, write ***A*** for (*A*, *R*, …). Two structures ***A*** and ***B*** are said to be *topos isomorphic*, written ***A*** ≅_{*t*} ***B***, if, for some topos E defined over the category of sets, we have E ⊨ *A* ≅ *B*. In other words two structures are topos isomorphic if their canonical representatives are isomorphic in the internal language of some topos. It can then be shown that
+Now let E be a full topos. If ***A*** = (*A*, *R*, …) is a structure, write ***A*** for (*A*, *R*, …). Two structures ***A*** and ***B*** are said to be *topos isomorphic*, written ***A*** ≅<sub>*t*</sub> ***B***, if, for some topos E defined over the category of sets, we have E ⊨ *A* ≅ *B*. In other words two structures are topos isomorphic if their canonical representatives are isomorphic in the internal language of some topos. It can then be shown that
 
-> (2.4) ***A*** ≡_{∞ω} ***B*** ⇔ ***A*** ≅_{*t*} ***B***.
+> (2.4) ***A*** ≡<sub>∞ω</sub> ***B*** ⇔ ***A*** ≅<sub>*t*</sub> ***B***.
 
 Accordingly (∞,ω)-equivalence may be regarded as isomorphism in the extremely general context of universes of “variable” sets. In this respect (∞,ω)-equivalence is an “invariant” notion of isomorphism.
 
@@ -246,11 +247,11 @@ An infinite cardinal κ is said to be *weakly inaccessible* if
 
 > (a) λ < κ → λ⁺ < κ, (where λ⁺ denotes the cardinal successor of λ), and
 >
-> (b) | *I* | < κ and λ*ᵢ* < κ (for all *i* ∈ *I*) ⇒ ∑_{*i*∈*I*} λ_{*i*} < κ.
+> (b) | *I* | < κ and λ*ᵢ* < κ (for all *i* ∈ *I*) ⇒ ∑<sub>*i*∈*I*</sub> λ<sub>*i*</sub> < κ.
 
 If in addition
 
-> (c) λ < κ ⇒ 2^{λ} < κ,
+> (c) λ < κ ⇒ 2<sup>λ</sup> < κ,
 
 then κ is said to be (*strongly*)*inaccessible*. Since ℵ₀ is inaccessible, it is normal practice to confine attention to those inaccessible, or weakly inaccessible, cardinals that exceed ℵ₀. Accordingly, inaccessible or weakly inaccessible cardinals will always be taken to be *uncountable*. It is clear that such cardinals—if they exist—must be extremely large; and indeed the Gödel incompleteness theorem implies that the existence of even weakly inaccessible cardinals cannot be proved from the usual axioms of set theory.
 
@@ -305,39 +306,39 @@ Turning now to the case in which **L** is an infinitary language L(κ,λ), what 
 
 For simplicity let us suppose that the only extralogical symbol of the base language L is the binary predicate symbol ∈ (the discussion is easily extended to the case in which L contains additional extralogical symbols). Guided by the remarks above, as coding structure for L(κ,λ) we take the structure,
 
-> H(κ) =*_{df}* ⟨*H*(κ), ∈ ⨡ *H*(κ)⟩.
+> H(κ) =*<sub>df</sub>* ⟨*H*(κ), ∈ ⨡ *H*(κ)⟩.
 
-Now we can define the coding map of **Form**(κ,λ) into H(κ). First, to each basic symbol *s* of L(κ,λ) we assign a code object ^{⌈}*s*^{⌉} ∈ *H*(κ) as follows. Let {*v*_{ξ}: ξ < κ} be an enumeration of the individual variables of L(κ,λ).
+Now we can define the coding map of **Form**(κ,λ) into H(κ). First, to each basic symbol *s* of L(κ,λ) we assign a code object <sup>⌈</sup>*s*<sup>⌉</sup> ∈ *H*(κ) as follows. Let {*v*<sub>ξ</sub>: ξ < κ} be an enumeration of the individual variables of L(κ,λ).
 
 > | **Symbol** | **Code Object** | **Notation** |
-> | --- | --- | --- |
-> | ¬ | 1 | ^{⌈}¬^{⌉} |
-> | ∧ | 2 | ^{⌈}∧^{⌉} |
-> | ∧ | 3 | ^{⌈}∧^{⌉} |
-> | ∃ | 4 | ^{⌈}∃^{⌉} |
-> | ∈ | 5 | ^{⌈} ∈ ^{⌉} |
-> | = | 6 | ^{⌈}=^{⌉} |
-> | *v*_{ξ} | ⟨0,ξ⟩ | ^{⌈}*v*_{ξ}^{⌉} |
+> | ---------- | --------------- | ------------ |
+> | ¬ | 1 | <sup>⌈</sup>¬<sup>⌉</sup> |
+> | ∧ | 2 | <sup>⌈</sup>∧<sup>⌉</sup> |
+> | ∧ | 3 | <sup>⌈</sup>∧<sup>⌉</sup> |
+> | ∃ | 4 | <sup>⌈</sup>∃<sup>⌉</sup> |
+> | ∈ | 5 | <sup>⌈</sup> ∈ <sup>⌉</sup> |
+> | = | 6 | <sup>⌈</sup>=<sup>⌉</sup> |
+> | *v*<sub>ξ</sub> | ⟨0,ξ⟩ | <sup>⌈</sup>*v*<sub>ξ</sub><sup>⌉</sup> |
 
-Then, to each φ ∈ **Form**(κ,λ) we assign the code object ^{⌈}φ^{⌉} recursively as follows:
+Then, to each φ ∈ **Form**(κ,λ) we assign the code object <sup>⌈</sup>φ<sup>⌉</sup> recursively as follows:
 
-> ^{⌈}*v*_{ξ} = *v*_{η}^{⌉}  =*_{df}*  ⟨^{⌈}*v*_{ξ}^{⌉}, ^{⌈}=^{⌉}, ^{⌈}*v*_{η}^{⌉}⟩,
+> <sup>⌈</sup>*v*<sub>ξ</sub> = *v*<sub>η</sub><sup>⌉</sup>  =*<sub>df</sub>*  ⟨<sup>⌈</sup>*v*<sub>ξ</sub><sup>⌉</sup>, <sup>⌈</sup>=<sup>⌉</sup>, <sup>⌈</sup>*v*<sub>η</sub><sup>⌉</sup>⟩,
 >
-> ^{⌈}*v*_{ξ} ∈ *v*_{η}^{⌉}  =*_{df}*  ⟨^{⌈}*v*_{ξ}^{⌉}, ^{⌈}∈^{⌉}, ^{⌈}*v*_{η}^{⌉}⟩;
+> <sup>⌈</sup>*v*<sub>ξ</sub> ∈ *v*<sub>η</sub><sup>⌉</sup>  =*<sub>df</sub>*  ⟨<sup>⌈</sup>*v*<sub>ξ</sub><sup>⌉</sup>, <sup>⌈</sup>∈<sup>⌉</sup>, <sup>⌈</sup>*v*<sub>η</sub><sup>⌉</sup>⟩;
 
 for φ, ψ ∈ **Form**(κ,λ),
 
-> ^{⌈}φ ∧ ψ^{⌉}  =*_{df}*  ⟨^{⌈}φ^{⌉}, ^{⌈}∧^{⌉}, ^{⌈}ψ^{⌉}⟩
+> <sup>⌈</sup>φ ∧ ψ<sup>⌉</sup>  =*<sub>df</sub>*  ⟨<sup>⌈</sup>φ<sup>⌉</sup>, <sup>⌈</sup>∧<sup>⌉</sup>, <sup>⌈</sup>ψ<sup>⌉</sup>⟩
 >
-> ^{⌈}¬φ^{⌉}  =*_{df}*  ⟨^{⌈}¬^{⌉}, ^{⌈}φ^{⌉}⟩
+> <sup>⌈</sup>¬φ<sup>⌉</sup>  =*<sub>df</sub>*  ⟨<sup>⌈</sup>¬<sup>⌉</sup>, <sup>⌈</sup>φ<sup>⌉</sup>⟩
 >
-> ^{⌈}∃*X*φ^{⌉}  =*_{df}*  ⟨^{⌈}∃^{⌉}, {^{⌈}*x*^{⌉}: *x* ∈ *X*}, ^{⌈}φ^{⌉}⟩;
+> <sup>⌈</sup>∃*X*φ<sup>⌉</sup>  =*<sub>df</sub>*  ⟨<sup>⌈</sup>∃<sup>⌉</sup>, {<sup>⌈</sup>*x*<sup>⌉</sup>: *x* ∈ *X*}, <sup>⌈</sup>φ<sup>⌉</sup>⟩;
 
 and finally if Φ ⊆ **Form**(κ,λ) with |Φ| < κ,
 
-> ^{⌈}∧Φ^{⌉}  =*_{df}*  ⟨^{⌈}∧^{⌉}, {^{⌈}φ^{⌉}: φ ∈ Φ}⟩.
+> <sup>⌈</sup>∧Φ<sup>⌉</sup>  =*<sub>df</sub>*  ⟨<sup>⌈</sup>∧<sup>⌉</sup>, {<sup>⌈</sup>φ<sup>⌉</sup>: φ ∈ Φ}⟩.
 
-The map φ ↦ ^{⌈}φ^{⌉} from **Form**(κ,λ) into *H*(κ) is easily seen to be one-one and is the required coding map. Accordingly, we agree to identify *Val*(L(κ,λ)) with its image in *H*(κ) under this coding map.
+The map φ ↦ <sup>⌈</sup>φ<sup>⌉</sup> from **Form**(κ,λ) into *H*(κ) is easily seen to be one-one and is the required coding map. Accordingly, we agree to identify *Val*(L(κ,λ)) with its image in *H*(κ) under this coding map.
 
 When is *Val*(L(κ,λ)) a *definable* subset of H(κ)? In order to answer this question we require the following definitions.
 
@@ -361,15 +362,15 @@ Accordingly, to prove Scott's undefinability theorem along the above lines, one 
 
 > (4.1) *Characterizability of the coding structure* H(ω₁) *in* L(ω₁,ω₁): there is an L(ω₁,ω₁)-sentence τ₀ such that, for all L-structures ***A***, ***A*** ⊨ τ₀  ⇔  ***A*** ≅ H(ω₁).
 >
-> (4.2) *Undefinability of truth for* L(ω₁,ω₁)-*sentences* *in the coding structure*: there is no L(ω₁,ω₁)-formula φ(*v*₀) such that, for all L(ω₁, ω₁)-sentences σ, H(ω₁) ⊨ σ↔φ(^{⌈}σ^{⌉}).
+> (4.2) *Undefinability of truth for* L(ω₁,ω₁)-*sentences* *in the coding structure*: there is no L(ω₁,ω₁)-formula φ(*v*₀) such that, for all L(ω₁, ω₁)-sentences σ, H(ω₁) ⊨ σ↔φ(<sup>⌈</sup>σ<sup>⌉</sup>).
 >
-> (4.3) *There is a term* *t*(*v*₀, *v*₁) *of* L(ω₁,ω₁) *such that, for each pair of sentences* σ, τ *of* L(ω₁,ω₁), H(ω₁)  ⊨  [*t*(^{⌈}σ^{⌉},^{⌈}τ^{⌉}) = ^{⌈}σ → τ^{⌉}].
+> (4.3) *There is a term* *t*(*v*₀, *v*₁) *of* L(ω₁,ω₁) *such that, for each pair of sentences* σ, τ *of* L(ω₁,ω₁), H(ω₁)  ⊨  [*t*(<sup>⌈</sup>σ<sup>⌉</sup>,<sup>⌈</sup>τ<sup>⌉</sup>) = <sup>⌈</sup>σ → τ<sup>⌉</sup>].
 
-(4.1) is proved by analyzing the set-theoretic definition of H(ω₁) and showing that it can be “internally” formulated in L(ω₁,ω₁). (4.2) is established in much the same way as Tarski's theorem on the undefinability of truth for first- or second-order languages. (4.3) is obtained by formalizing the definition of the coding map σ ↦ ^{⌈}σ^{⌉} in L(ω₁,ω₁).
+(4.1) is proved by analyzing the set-theoretic definition of H(ω₁) and showing that it can be “internally” formulated in L(ω₁,ω₁). (4.2) is established in much the same way as Tarski's theorem on the undefinability of truth for first- or second-order languages. (4.3) is obtained by formalizing the definition of the coding map σ ↦ <sup>⌈</sup>σ<sup>⌉</sup> in L(ω₁,ω₁).
 
 Armed with these facts, we can obtain Scott's undefinability theorem in the following way. Suppose it were false; then there would be an L(ω₁,ω₁)-formula θ(*v*₀) such that, for all L(ω₁,ω₁)-sentences σ,
 
-> (4.4) H(ω₁) ⊨ θ(^{⌈}σ^{⌉})  iff   σ ∈ *Val*(L(ω₁,ω₁)).
+> (4.4) H(ω₁) ⊨ θ(<sup>⌈</sup>σ<sup>⌉</sup>)  iff   σ ∈ *Val*(L(ω₁,ω₁)).
 
 Let τ₀ be the sentence given in (4.1). Then we have, for all L(ω₁,ω₁)-sentences σ,
 
@@ -377,15 +378,15 @@ Let τ₀ be the sentence given in (4.1). Then we have, for all L(ω₁,ω₁)-s
 
 so that, by (4.4),
 
-> H(ω₁) ⊨ σ   iff   H(ω₁) ⊨ θ(^{⌈}τ₀ → σ^{⌉}).
+> H(ω₁) ⊨ σ   iff   H(ω₁) ⊨ θ(<sup>⌈</sup>τ₀ → σ<sup>⌉</sup>).
 
 If *t* is the term given in (4.3), it would follow that
 
-> H(ω₁) ⊨ σ↔θ(*t*(^{⌈}τ₀^{⌉}, ^{⌈}σ^{⌉})).
+> H(ω₁) ⊨ σ↔θ(*t*(<sup>⌈</sup>τ₀<sup>⌉</sup>, <sup>⌈</sup>σ<sup>⌉</sup>)).
 
-Now write φ(*v*₀) for the L(ω₁,ω₁)-formula θ(*t*(^{⌈}τ₀^{⌉}, ^{⌈}σ^{⌉})). Then
+Now write φ(*v*₀) for the L(ω₁,ω₁)-formula θ(*t*(<sup>⌈</sup>τ₀<sup>⌉</sup>, <sup>⌈</sup>σ<sup>⌉</sup>)). Then
 
-> H(ω₁) ⊨ σ↔φ(^{⌈}σ^{⌉}),
+> H(ω₁) ⊨ σ↔φ(<sup>⌈</sup>σ<sup>⌉</sup>),
 
 contradicting (4.2), and completing the proof.
 
@@ -425,40 +426,40 @@ We now give a sketch of how this can be done.
 
 First, we identify the symbols and formulas of L(ω₁,ω) with their codes in *H*(ω₁), as in §4. For each countable transitive[^note-10] set *A*, let
 
-> L_{*A*} = **Form**(L(ω₁,ω)) ∩ *A*.
+> L<sub>*A*</sub> = **Form**(L(ω₁,ω)) ∩ *A*.
 
-We say that L*_{A}* is a *sublanguage* of L(ω₁,ω) if the following conditions are satisfied:
+We say that L*<sub>A</sub>* is a *sublanguage* of L(ω₁,ω) if the following conditions are satisfied:
 
-1. L ⊆ L*_{A}*
-2. if φ, ψ ∈ L*_{A}*, then φ ∧ ψ ∈ L*_{A}* and ¬φ ∈ L*_{A}*
-3. if φ ∈ L*_{A}* and *x* ∈ *A*, then ∃*x*φ ∈ L*_{A}*
-4. if φ(*x*) ∈ L*_{A}* and *y* ∈ *A*, then φ(*y*) ∈ L*_{A}*
-5. if φ ∈ L*_{A}*, every subformula of φ is in L*_{A}*
-6. if Φ ⊆ L*_{A}* and Φ ∈ *A*, then ∧Φ ∈ L*_{A}*.
+1. L ⊆ L*<sub>A</sub>*
+2. if φ, ψ ∈ L*<sub>A</sub>*, then φ ∧ ψ ∈ L*<sub>A</sub>* and ¬φ ∈ L*<sub>A</sub>*
+3. if φ ∈ L*<sub>A</sub>* and *x* ∈ *A*, then ∃*x*φ ∈ L*<sub>A</sub>*
+4. if φ(*x*) ∈ L*<sub>A</sub>* and *y* ∈ *A*, then φ(*y*) ∈ L*<sub>A</sub>*
+5. if φ ∈ L*<sub>A</sub>*, every subformula of φ is in L*<sub>A</sub>*
+6. if Φ ⊆ L*<sub>A</sub>* and Φ ∈ *A*, then ∧Φ ∈ L*<sub>A</sub>*.
 
-The notion of deduction in L*_{A}* is defined in the customary way; if Δ is a set of sentences of L*_{A}* and φ ∈ L*_{A}*, then a *deduction* of φ from Δ in L*_{A}* is a deduction of φ from Δ in L(ω₁, ω) every formula of which is in L*_{A}*. We say that φ is *deducible* from Δ in L*_{A}* if there is a deduction ***D*** of φ from Δ in L*_{A}*; under these conditions we write Δ ⊢*_{A}* φ. In general, ***D*** will not be a member of *A*; in order to ensure that such a deduction can be found in *A* it will be necessary to impose further conditions on *A*.
+The notion of deduction in L*<sub>A</sub>* is defined in the customary way; if Δ is a set of sentences of L*<sub>A</sub>* and φ ∈ L*<sub>A</sub>*, then a *deduction* of φ from Δ in L*<sub>A</sub>* is a deduction of φ from Δ in L(ω₁, ω) every formula of which is in L*<sub>A</sub>*. We say that φ is *deducible* from Δ in L*<sub>A</sub>* if there is a deduction ***D*** of φ from Δ in L*<sub>A</sub>*; under these conditions we write Δ ⊢*<sub>A</sub>* φ. In general, ***D*** will not be a member of *A*; in order to ensure that such a deduction can be found in *A* it will be necessary to impose further conditions on *A*.
 
-Let *A* be a countable transitive set such that L*_{A}* is a sublanguage of L(ω₁, ω) and let Δ be a set of sentences of L*_{A}*. We say that *A* (or, by abuse of terminology, L*_{A}*) is Δ-*closed* if, for any formula φ of L*_{A}* such that Δ ⊢*_{A}* φ, there is a deduction ***D*** of φ from Δ such that ***D*** ∈ *A*. It can be shown that the only countable language which is Δ-closed for *arbitrary* Δ is the first-order language L, i.e., when *A* = *H*(ω). However J. Barwise discovered that there are countable sets *A* ⊆ *H*(ω₁) whose corresponding languages L*_{A}* differ from L and yet are Δ-closed *for all* Σ₁-*sets of sentences* Δ. Such sets *A* are called *admissible sets*; roughly speaking, they are extensions of the hereditarily finite sets in which recursion theory—and hence proof theory—are still possible (for the full definition, see Section 5.1 below).
+Let *A* be a countable transitive set such that L*<sub>A</sub>* is a sublanguage of L(ω₁, ω) and let Δ be a set of sentences of L*<sub>A</sub>*. We say that *A* (or, by abuse of terminology, L*<sub>A</sub>*) is Δ-*closed* if, for any formula φ of L*<sub>A</sub>* such that Δ ⊢*<sub>A</sub>* φ, there is a deduction ***D*** of φ from Δ such that ***D*** ∈ *A*. It can be shown that the only countable language which is Δ-closed for *arbitrary* Δ is the first-order language L, i.e., when *A* = *H*(ω). However J. Barwise discovered that there are countable sets *A* ⊆ *H*(ω₁) whose corresponding languages L*<sub>A</sub>* differ from L and yet are Δ-closed *for all* Σ₁-*sets of sentences* Δ. Such sets *A* are called *admissible sets*; roughly speaking, they are extensions of the hereditarily finite sets in which recursion theory—and hence proof theory—are still possible (for the full definition, see Section 5.1 below).
 
 From Barwise's result one obtains immediately the
 
-> **Barwise Compactness Theorem.** *Let* A *be a countable admissible set and let* Δ *be a set of sentences of* L_{*A*} *which is* Σ₁ *on* A. *If each* Δ′ ⊆ Δ *such that* Δ′ ∈ A *has a model, then so does* Δ.
+> **Barwise Compactness Theorem.** *Let* A *be a countable admissible set and let* Δ *be a set of sentences of* L<sub>*A*</sub> *which is* Σ₁ *on* A. *If each* Δ′ ⊆ Δ *such that* Δ′ ∈ A *has a model, then so does* Δ.
 
 The presence of “Σ₁” here indicates that this theorem is a generalization of the compactness theorem for *recursively enumerable* sets of sentences.
 
 Another version of the Barwise compactness theorem, useful for constructing models of set theory, is the following. Let **ZFC** be the usual set of axioms for Zermelo-Fraenkel set theory, including the axiom of choice. Then we have:
 
-> **5.5 Theorem**. *Let A be a countable transitive set such that **A*** = ⟨*A*, ∈ ⨡ *A*⟩ *is a model of **ZFC***. *If* Δ *is a set of sentences of* L*_{A}* *which is definable in **A** by a formula of the language of set theory and if each* Δ′ ⊆ Δ *such that* Δ′ ∈ *A has a model, so does* Δ.
+> **5.5 Theorem**. *Let A be a countable transitive set such that **A*** = ⟨*A*, ∈ ⨡ *A*⟩ *is a model of **ZFC***. *If* Δ *is a set of sentences of* L*<sub>A</sub>* *which is definable in **A** by a formula of the language of set theory and if each* Δ′ ⊆ Δ *such that* Δ′ ∈ *A has a model, so does* Δ.
 
 To conclude, we give a simple application of this theorem. Let ***A*** = ⟨*A*, ∈ ⨡ *A*⟩ be a model of **ZFC**. A model ***B*** = ⟨*B, E*⟩ of **ZFC** is said to be a *proper end-extension* of ***A*** if (i) ***A*** ⊆ ***B***, (ii) ***A*** ≠ ***B***, (iii) *a* ∈ *A, b* ∈ *B*, *bEa* ⇒ *b*∈*A*. Thus a proper end-extension of a model of **ZFC** is a proper extension in which no “new” element comes “before” any “old” element. As our application of **5.5** we prove
 
 > **5.6 Theorem**. *Each countable transitive model of **ZFC** has a proper end-extension*.
 >
-> **Proof**. Let ***A*** = ⟨*A*, ∈ ⨡ *A*⟩ be a transitive model of **ZFC** and let L be the first-order language of set theory augmented by a name **a** for each *a* ∈ *A*, and an additional constant **c**. Let Δ be the set of L*_{A}*-sentences comprising:
+> **Proof**. Let ***A*** = ⟨*A*, ∈ ⨡ *A*⟩ be a transitive model of **ZFC** and let L be the first-order language of set theory augmented by a name **a** for each *a* ∈ *A*, and an additional constant **c**. Let Δ be the set of L*<sub>A</sub>*-sentences comprising:
 >
 > - all axioms of **ZFC**;
 > - **c** ≠ **a**, for each *a* ∈ *A*;
-> - ∀*x*(*x* ∈ **a** → ∨_{*b*∈*a*} *x* = **b**), for each *a* ∈ *A*;
+> - ∀*x*(*x* ∈ **a** → ∨<sub>*b*∈*a*</sub> *x* = **b**), for each *a* ∈ *A*;
 > - **a** ∈ **b**, for each *a* ∈ *b* ∈ *A*.
 >
 > It is easily shown that Δ is a subset of *A* which is definable in ***A*** by a formula of the language of set theory. Also, each subset Δ′ ⊆ Δ such that Δ′ ∈ *A* has a model. For the set *C* of all *a* ∈ *A* for which **a** occurs in Δ′ belongs to *A* — since Δ′ does — and so, if we interpret **c** as any member of the (necessarily nonempty) set *A − C*, then ***A*** is a model of Δ′. Accordingly, (5.5) implies that Δ has a model ⟨*B, E*⟩. If we interpret each constant **a** as the element *a* ∈ *A*, then ⟨*B, E*⟩ is a proper end-extension of ***A***. The proof is complete.
@@ -497,19 +498,15 @@ For further reading on the subject of infinitary languages, see Aczel [1973], Di
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-infinitary). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-infinitary/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-infinitary&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/logic-infinitary/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-infinitary" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-infinitary/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-infinitary&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/logic-infinitary/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [A Primer on Infinitary Logic](http://homepages.math.uic.edu/~marker/inf.pdf), by David Marker (Mathematics, Statistics, and Computer Science, University of Illinois/Chicago).
+* [A Primer on Infinitary Logic](http://homepages.math.uic.edu/~marker/inf.pdf), by David Marker (Mathematics, Statistics, and Computer Science, University of Illinois/Chicago).
 
 ## Related Entries
 
-Boolean algebra: the mathematics of | category theory | logic: classical
+[Boolean algebra: the mathematics of](../b/boolalg-math.md) | [category theory](../c/category-theory.md) | [logic: classical](../l/logic-classical.md)
 
 ## Notes（原文脚注）
 
@@ -524,12 +521,12 @@ Boolean algebra: the mathematics of | category theory | logic: classical
 together with arrows
 
 > | *A* | →_{σ}*i* | ∐_{*I*}*A* | (*i* ∈ *I*) |
-> | --- | --- | --- | --- |
+> | --- | -------- | ---------- | ----------- |
 
 such that, for any arrows ƒ_{*i*} : *A* → *B* (*i* ∈ *I*), there is a unique arrow
 
 > | ∐_{*I*}*A* | →_{*h*} | *B* |
-> | --- | --- | --- |
+> | ---------- | ------- | --- |
 
 for which ƒ_{*i*} = *h* ○ σ_{*i*} for all *i* ∈ *I*.
 
@@ -557,11 +554,11 @@ for which ƒ_{*i*} = *h* ○ σ_{*i*} for all *i* ∈ *I*.
 
 [^barwise-1985]: Barwise, J. and S. Feferman (eds.), 1985, *Handbook of Model-Theoretic Logics*, New York: Springer-Verlag.
 
-[^baumgartner-1974]: Baumgartner, J., 1974, “The Hanf number for complete L_{ω₁,ω} sentences (without GCH)”, *Journal of Symbolic Logic*, 39: 575–578.
+[^baumgartner-1974]: Baumgartner, J., 1974, “The Hanf number for complete L<sub>ω₁,ω</sub> sentences (without GCH)”, *Journal of Symbolic Logic*, 39: 575–578.
 
 [^bell-1970]: Bell, J. L., 1970, “Weak Compactness in Restricted Second-Order Languages”, *Bulletin of the Polish Academy of Sciences*, 18: 111–114.
 
-[^bell-1972]: –––, 1972, “On the Relationship between Weak Compactness in L_{ω₁, ω}, L_{ω₁, ω₁}, and Restricted Second-Order Languages”, *Archive for Mathematical Logic*, 15: 74–78.
+[^bell-1972]: –––, 1972, “On the Relationship between Weak Compactness in L<sub>ω₁, ω</sub>, L<sub>ω₁, ω₁</sub>, and Restricted Second-Order Languages”, *Archive for Mathematical Logic*, 15: 74–78.
 
 [^bell-1974]: –––, 1974, “On Compact Cardinals”, *Zeitschrift für Mathematical Logik und Grundlagen der Mathematik*, 20: 389–393.
 
@@ -599,7 +596,7 @@ for which ƒ_{*i*} = *h* ○ σ_{*i*} for all *i* ∈ *I*.
 
 [^morley-1965]: Morley, M., 1965, “Omitting Classes of Elements”, *The Theory of Models*, J. Addison, L. Henkin, and A. Tarski (eds.), Amsterdam: North-Holland, 265-273.
 
-[^nadel-1985]: Nadel, M., 1985, “L_{ω₁,ω} and Admissible Fragments”, in J. Barwise and S. Feferman (eds.) 1985, 271–287.
+[^nadel-1985]: Nadel, M., 1985, “L<sub>ω₁,ω</sub> and Admissible Fragments”, in J. Barwise and S. Feferman (eds.) 1985, 271–287.
 
 [^negri-2021]: Negri, Sara, 2021, “Geometric Rules in Infinitary Logic”, in O. Arieli and A. Zamansky (eds.), *Arnon Avron on Semantics and Proof Theory of Non-Classical Logics*, Cham: Springer, 265–293. doi:10.1007/978-3-030-71258-7_12
 

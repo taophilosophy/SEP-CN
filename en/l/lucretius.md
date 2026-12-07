@@ -1,4 +1,5 @@
 # Lucretius
+
 **First published Fri Sep 22, 2023**
 
 *Trépanier, Simon*
@@ -246,23 +247,19 @@ See Bailey and Smith, above. Also:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lucretius). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lucretius/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lucretius&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lucretius/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lucretius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lucretius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lucretius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lucretius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Sedley, David, “Lucretius”, *Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/lucretius/](https://plato.stanford.edu/archives/fall2023/entries/lucretius/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lucretius).]
-- Lucretius, [*De Rerum Natura*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.02.0131), English translation by William Ellery Leonard
-- Lucretius, [*De Rerum Natura*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.02.0130), Latin Text.
-- [Lucretius](https://www.historyofphilosophy.net/lucretius), a short podcast, by Peter Adamson.
-- [Leeds International Classical Studies](https://web.archive.org/web/20141129211647/http:/lics.leeds.ac.uk/volumes.html#1), Volume 1: Lucretius.
+* Sedley, David, “Lucretius”, *Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/lucretius/](../l/lucretius.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lucretius).]
+* Lucretius, [*De Rerum Natura*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.02.0131), English translation by William Ellery Leonard
+* Lucretius, [*De Rerum Natura*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.02.0130), Latin Text.
+* [Lucretius](https://www.historyofphilosophy.net/lucretius), a short podcast, by Peter Adamson.
+* [Leeds International Classical Studies](https://web.archive.org/web/20141129211647/http:/lics.leeds.ac.uk/volumes.html#1), Volume 1: Lucretius.
 
 ## Related Entries
 
-Empedocles | Epicurus | Gassendi, Pierre | Montaigne, Michel de | Philodemus
+[Empedocles](../e/empedocles.md) | [Epicurus](../e/epicurus.md) | [Gassendi, Pierre](../g/gassendi.md) | [Montaigne, Michel de](../m/montaigne.md) | [Philodemus](../p/philodemus.md)
 
 [^bailey-1947]: Bailey, C., 1947, *Titi Lucreti Cari De Rerum Natura Libri Sex*, 3 vols., Oxford: Oxford University Press. (Fullest edition with translation and commentary.)
 

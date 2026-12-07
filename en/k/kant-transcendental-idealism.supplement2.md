@@ -2,7 +2,7 @@
 
 > （《kant-transcendental-idealism》词条补充材料，源：plato.stanford.edu/entries/kant-transcendental-idealism/supplement2.html）
 
-#### Supplement to Kant’s Transcendental Idealism
+## Supplement to Kant’s Transcendental Idealism
 
 ## Allison on Transcendental Realism and Transcendental Idealism
 
@@ -18,11 +18,10 @@ Secondly, if transcendental idealism is equivalent to the thesis that there is n
 
 Finally, regarding the idea of a “theocentric” paradigm of knowledge, Kant himself repeatedly contrasts our discursive form of cognition with the intuitive intellect that God might possess; Kant holds that God would, but we do not, cognize things as they are in themselves.[^note-71] This does not mean that *knowledge for human beings* consists in approximating this divine model, but it does entail that there is something to objects that we, as discursive minds, are missing and God is not. Perhaps, then, Allison’s point is that the theocentric model is the assumption that knowledge for human beings consists in approximating this divine model, that for us to know some content is to approximate to the relation that God stands in to that object. If so, he would be right that Kant does not have a theocentric model of knowledge, but then neither do Kant’s empiricist predecessors. Allison anticipates this objection by arguing that Locke is committed to a theocentric model of knowledge, but all that Allison demonstrates is that Locke (like Kant) thinks that there is a kind of knowledge of objects we lack and God has, something almost any theist has to accept. Locke’s own definition of knowledge for human beings, quoted by Allison, does not depend upon his conception of divine knowledge (Allison 2004: 31–32).
 
-
 ## Notes（原文脚注，引自主文）
 
-[^note-69]: 69\. In the second *Critique* Kant does identify Hume as a transcendental realist (Ak. 5:53); Beiser (2002), however, argues that this is because Kant knew Hume only from the first *Enquiry* and was thus unaware of the phenomenalist elements in the *Treatise*.
+[^note-69]: 69. In the second *Critique* Kant does identify Hume as a transcendental realist (Ak. 5:53); Beiser (2002), however, argues that this is because Kant knew Hume only from the first *Enquiry* and was thus unaware of the phenomenalist elements in the *Treatise*.
 
-[^note-70]: 70\. The only evidence Allison gives for this claim are some texts (quoted earlier) in which Kant calls transcendental realism the ‘common prejudice’ and a passage from his notes for the *What real progress?* essay in which Kant claims that all philosophy before the *Critique* was essentially the same (Ak. 20: 287, 377).
+[^note-70]: 70. The only evidence Allison gives for this claim are some texts (quoted earlier) in which Kant calls transcendental realism the ‘common prejudice’ and a passage from his notes for the *What real progress?* essay in which Kant claims that all philosophy before the *Critique* was essentially the same (Ak. 20: 287, 377).
 
-[^note-71]: 71\. Cf. B71 and a long passage in the Pölitz lectures on theology (Ak. 28: 1053–4) where Kant expresses agnosticism about whether, after death, our separated souls might be able to cognize things in themselves.
+[^note-71]: 71. Cf. B71 and a long passage in the Pölitz lectures on theology (Ak. 28: 1053–4) where Kant expresses agnosticism about whether, after death, our separated souls might be able to cognize things in themselves.

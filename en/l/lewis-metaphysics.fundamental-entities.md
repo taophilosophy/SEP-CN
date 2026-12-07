@@ -2,7 +2,7 @@
 
 > （《lewis-metaphysics》词条补充材料，源：plato.stanford.edu/entries/lewis-metaphysics/fundamental-entities.html）
 
-#### Supplement to David Lewis’s Metaphysics
+## Supplement to David Lewis’s Metaphysics
 
 ## Fundamental Entities
 

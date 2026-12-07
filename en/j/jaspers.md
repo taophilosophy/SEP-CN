@@ -1,4 +1,5 @@
 # Karl Jaspers
+
 **First published Mon Jun 5, 2006; substantive revision Mon Mar 7, 2022**
 
 *Thornhill, Chris, Miron, Ronny*
@@ -140,7 +141,7 @@ The Heidelberg Academy (“Heidelberger Forum Edition”) and the academy of sci
 ### Major Works by Jaspers
 
 | 1909 | “*Heimweh und Verbrechen*” (Dissertation). In *Archiv für Kriminal-Anthropologie und Kriminalistik*, 35. |
-| --- | --- |
+| ---- | -------------------------------------------------------------------------------------------------------- |
 | 1910a | “*Ein Beitrag zur Frage*: ‘*Entwicklung einer Persönlichkeit*’ *oder* ‘*Prozess*’?”, *Zeitschrift für die gesamte Neurologie und Psychiatrie*, 1: 567–637. |
 | 1910b | “*Die Methode der Intelligenzprüfung und der Begriff der Demenz*”, *Zeitschrift für die gesamte Neurologie und Psychiatrie*, (Kritisches Referat): 402–452. |
 | 1911 | “*Zur Analyse der Trugwahrnehmungen*” (*Leibhaftigkeit und Realitätsurteil*), *Zeitschrift für die gesamte Neurologie und Psychiatrie*, 6: 460–535. |
@@ -174,11 +175,7 @@ The Heidelberg Academy (“Heidelberger Forum Edition”) and the academy of sci
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jaspers). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/jaspers/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=jaspers&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/jaspers/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jaspers" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/jaspers/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=jaspers&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/jaspers/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -186,7 +183,7 @@ The Heidelberg Academy (“Heidelberger Forum Edition”) and the academy of sci
 
 ## Related Entries
 
-Arendt, Hannah | existentialism | Hegel, Georg Wilhelm Friedrich | Kant, Immanuel | Kierkegaard, Søren | Nietzsche, Friedrich | Schelling, Friedrich Wilhelm Joseph von | Weber, Max
+[Arendt, Hannah](../a/arendt.md) | [existentialism](../e/existentialism.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Kant, Immanuel](../k/kant.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Weber, Max](../w/weber.md)
 
 ## Notes（原文脚注）
 

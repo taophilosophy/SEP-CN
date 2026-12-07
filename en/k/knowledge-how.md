@@ -1,4 +1,5 @@
 # Knowledge How
+
 **First published Tue Apr 20, 2021**
 
 *Pavese, Carlotta*
@@ -409,24 +410,20 @@ A final topic of interest is the relation between knowledge-how and faith. While
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-how). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/knowledge-how/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=knowledge-how&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/knowledge-how/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-how" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/knowledge-how/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=knowledge-how&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/knowledge-how/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Weatherson, Brian, 2006, “Ryle on Knowing How ’, blog post at Thoughts Arguments and Rants.
-- [Links in Phil Papers to recent work on knowledge-how](https://philpapers.org/browse/knowledge-how), edited by John Bengson.
-- “[Know-how](https://sites.google.com/site/minddict/know-how),’ by Charles Wallis in *Dictionary of Philosophy of Mind*.
-- “[Knowledge](https://iep.utm.edu/knowledg/#SH1d),” by Stephen Hetherington in *Internet Encyclopedia of Philosophy*.
-- Pavese, Carlotta, 2016, “Comments on “[Knowledge-How, Abilities, and Questions](https://mindsonline.philosophyofbrains.com/2016/2016-1/knowledge-how-abilities-and-questions/)” by Joshua Habgood-Coote”, *Minds Online* (blog), 5 September 2016.
-- Fantl, Jeremy, “Knowledge How”, *Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/knowledge-how/](https://plato.stanford.edu/archives/spr2021/entries/knowledge-how/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-how).]
+* Weatherson, Brian, 2006, “Ryle on Knowing How ’, blog post at Thoughts Arguments and Rants.
+* [Links in Phil Papers to recent work on knowledge-how](https://philpapers.org/browse/knowledge-how), edited by John Bengson.
+* “[Know-how](https://sites.google.com/site/minddict/know-how),’ by Charles Wallis in *Dictionary of Philosophy of Mind*.
+* “[Knowledge](https://iep.utm.edu/knowledg/#SH1d),” by Stephen Hetherington in *Internet Encyclopedia of Philosophy*.
+* Pavese, Carlotta, 2016, “Comments on “[Knowledge-How, Abilities, and Questions](https://mindsonline.philosophyofbrains.com/2016/2016-1/knowledge-how-abilities-and-questions/)” by Joshua Habgood-Coote”, *Minds Online* (blog), 5 September 2016.
+* Fantl, Jeremy, “Knowledge How”, *Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/knowledge-how/](../k/knowledge-how.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-how).]
 
 ## Related Entries
 
-action | epistemology: virtue | intention | knowledge: analysis of | knowledge: by acquaintance vs. description | propositional attitude reports | Ryle, Gilbert
+[action](../a/action.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [intention](../i/intention.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [knowledge: by acquaintance vs. description](../k/knowledge-acquaindescrip.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [Ryle, Gilbert](../r/ryle.md)
 
 ### Acknowledgments
 

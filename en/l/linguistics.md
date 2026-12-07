@@ -1,4 +1,5 @@
 # Philosophy of Linguistics
+
 **First published Wed Sep 21, 2011; substantive revision Fri Oct 30, 2026**
 
 *Scholz, Barbara C., Pelletier, Francis Jeffry, Pullum, Geoffrey K., Nefdt, Ryan*
@@ -7,14 +8,14 @@ Philosophy of linguistics is the philosophy of science as applied to linguistics
 
 As with the philosophy of other special sciences, there are general topics relating to matters like methodology and explanation (e.g., the status of statistical explanations in psychology and sociology, or the physics-chemistry relation in philosophy of chemistry), and more specific philosophical issues that come up in the special science at issue (simultaneity for philosophy of physics; individuation of species and ecosystems for the philosophy of biology). General topics of the first type in the philosophy of linguistics include:
 
-- What the subject matter is,
-- What the theoretical goals are,
-- What form theories should take, and
-- What counts as data.
+* What the subject matter is,
+* What the theoretical goals are,
+* What form theories should take, and
+* What counts as data.
 
 Specific topics include issues in language learnability, language change, the competence-performance distinction, and the expressive power of linguistic theories.
 
-There are also topics that fall on the borderline between philosophy of language and philosophy of linguistics: of “linguistic relativity” (see the [supplement on the linguistic relativity hypothesis](https://plato.stanford.edu/archives/sum2025/entries/relativism/supplement2.html) in the Summer 2015 version of the entry on relativism), language vs. idiolect, speech acts (including the distinction between locutionary, illocutionary, and perlocutionary acts), the language of thought, implicature, and the semantics of mental states (see the entries on analysis, semantic compositionality, mental representation, pragmatics, and defaults in semantics and pragmatics). In these cases it is often the kind of answer given and not the inherent nature of the topic itself that determines the classification. Topics that we consider to be more in the philosophy of language than the philosophy of linguistics include intensional contexts, direct reference, and empty names (see the entries on propositional attitude reports, intensional logic, rigid designators, reference, and descriptions).
+There are also topics that fall on the borderline between philosophy of language and philosophy of linguistics: of “linguistic relativity” (see the [supplement on the linguistic relativity hypothesis](https://plato.stanford.edu/archives/sum2025/entries/relativism/supplement2.html) in the Summer 2015 version of the entry on relativism), language vs. [idiolect](../i/idiolects.md), [speech acts](../s/speech-acts.md) (including the distinction between locutionary, illocutionary, and perlocutionary acts), the language of thought, implicature, and the semantics of mental states (see the entries on [analysis](../a/analysis.md), [semantic compositionality](../c/compositionality.md), [mental representation](../m/mental-representation.md), [pragmatics](../p/pragmatics.md), and [defaults in semantics and pragmatics](../d/defaults-semantics-pragmatics.md)). In these cases it is often the kind of answer given and not the inherent nature of the topic itself that determines the classification. Topics that we consider to be more in the philosophy of language than the philosophy of linguistics include intensional contexts, direct reference, and empty names (see the entries on [propositional attitude reports](../p/prop-attitude-reports.md), [intensional logic](../l/logic-intensional.md), [rigid designators](../r/rigid-designators.md), [reference](../r/reference.md), and [descriptions](../d/descriptions.md)).
 
 This entry does not aim to provide a general introduction to linguistics for philosophers; readers seeking that should consult a suitable textbook such as Akmajian et al. (2010) or Napoli (1996)[^napoli-1996]. For a general history of Western linguistic thought, including recent theoretical linguistics, see Seuren (1998)[^seuren-1998]. Newmeyer (1986)[^newmeyer-1986] is useful additional reading for post-1950 American linguistics. Tomalin (2006)[^tomalin-2006] traces the philosophical, scientific, and linguistic antecedents of Chomsky’s magnum opus (1955/1956; published 1975), and Scholz and Pullum (2007)[^pullum-2007] provide a critical review. Articles that have focused on the philosophical implications of generative linguistics include Ludlow (2011)[^ludlow-2011] and Rey (2020)[^rey-2020]. For recent articles on the philosophy of linguistics more generally, Itkonen (2013)[^itkonen-2013] discusses various aspects of the field from its early Greek beginnings, Pullum (2019)[^pullum-2019] details debates that have engaged philosophers from 1945 to 2015, and Nefdt (2019a)[^nefdt-2019a] discusses connections with contemporary issues in the philosophy of science.
 
@@ -24,15 +25,7 @@ The issues we discuss have been debated with vigor and sometimes venom. Some of 
 
 We see three tendencies or foci, divided by what they take to be the subject matter, the approach they advocate for studying it, and what they count as an explanation. We characterize them roughly in Table 1.
 
-|   | externalists | emergentists | essentialists |
-| --- | --- | --- | --- |
-| *Primary phenomena* | Actual utterances as produced by language users | Facts of social cognition, interaction, and communication | Intuitions of grammaticality and literal meaning |
-| *Primary subject matter* | Language use; structural properties of expressions and languages | Linguistic communication, cognition, variation, and change | Abstract universal principles that explain the properties of specific languages |
-| *Aim* | To describe attested expression structure and interrelations, and predicting properties of unattested expressions | To explain structural properties of languages in terms of general cognitive mechanisms and communicative functions | To articulate universal principles and provide explanations for deep and cross-linguistically constant linguistic properties |
-| *Linguistic structure* | A system of patterns, inferrable from generally accessible, objective features of language use | A system of constructions that range from fixed idiomatic phrases to highly abstract productive types | A system of abstract conditions that may not be evident from the experience of typical language users |
-| *Values* | Accurate modeling of linguistic form that accords with empirical data and permits prediction concerning unconsidered cases | Cognitive, cultural, historical, and evolutionary explanations of phenomena found in linguistic communication systems | Highly abstract, covering-law explanations for properties of language as inferred from linguistic intuitions |
-| *Children’s language* | A nascent form of language, very different from adult linguistic competence | A series of stages in an ontogenetic process of developing adult communicative competence | Very similar to adult linguistic competence though obscured by cognitive, articulatory, and lexical limits |
-| *What is acquired* | A grasp of the distributional properties of the constituents of expressions of a language | A mainly conventional and culturally transmitted system for linguistic communication | An internalized generative device that characterizes an infinite set of expressions |
+<table> <tbody> <tr> <td> </td> <td><span class="sc">externalists</span></td> <td><span class="sc">emergentists</span></td> <td><span class="sc">essentialists</span></td> </tr> <tr> <td><em>Primary phenomena</em></td> <td>Actual utterances as produced by language users</td> <td>Facts of social cognition, interaction, and communication</td> <td>Intuitions of grammaticality and literal meaning</td> </tr> <tr> <td><em>Primary subject matter</em></td> <td>Language use; structural properties of expressions and languages</td> <td>Linguistic communication, cognition, variation, and change</td> <td>Abstract universal principles that explain the properties of specific languages</td> </tr> <tr> <td><em>Aim</em></td> <td>To describe attested expression structure and interrelations, and predicting properties of unattested expressions</td> <td>To explain structural properties of languages in terms of general cognitive mechanisms and communicative functions</td> <td>To articulate universal principles and provide explanations for deep and cross-linguistically constant linguistic properties</td> </tr> <tr> <td><em>Linguistic structure</em></td> <td>A system of patterns, inferrable from generally accessible, objective features of language use</td> <td>A system of constructions that range from fixed idiomatic phrases to highly abstract productive types</td> <td>A system of abstract conditions that may not be evident from the experience of typical language users</td> </tr> <tr> <td><em>Values</em></td> <td>Accurate modeling of linguistic form that accords with empirical data and permits prediction concerning unconsidered cases</td> <td>Cognitive, cultural, historical, and evolutionary explanations of phenomena found in linguistic communication systems</td> <td>Highly abstract, covering-law explanations for properties of language as inferred from linguistic intuitions</td> </tr> <tr> <td><em>Children&rsquo;s language</em></td> <td>A nascent form of language, very different from adult linguistic competence</td> <td>A series of stages in an ontogenetic process of developing adult communicative competence</td> <td>Very similar to adult linguistic competence though obscured by cognitive, articulatory, and lexical limits</td> </tr> <tr> <td><em>What is acquired</em></td> <td>A grasp of the distributional properties of the constituents of expressions of a language</td> <td>A mainly conventional and culturally transmitted system for linguistic communication</td> <td>An internalized generative device that characterizes an infinite set of expressions</td> </tr> </tbody> </table>
 
 *Table 1.* Three Approaches to the Study of Language
 
@@ -184,11 +177,11 @@ When a particular verb is used in this construction, it may have obligatory acco
 
 ![Instance of Goldberg's Ditransitive Construction](../assets/linguistics/fig2.png)
 
-Because of this requirement of explicit presence, *Hand him your pass* is grammatical, but ^{\*}*Hand him* is not, and neither is ^{\*}*Hand your pass*. The verb *send*, on the other hand, illustrates the optional syntactic expression of the recipient role: we can say *Send a text message*, which is understood to involve some recipient but does not make the recipient explicit.
+Because of this requirement of explicit presence, *Hand him your pass* is grammatical, but <sup>\*</sup>*Hand him* is not, and neither is <sup>\*</sup>*Hand your pass*. The verb *send*, on the other hand, illustrates the optional syntactic expression of the recipient role: we can say *Send a text message*, which is understood to involve some recipient but does not make the recipient explicit.
 
 The R notation relates to the fact that particular verbs may express either an *instance* of causing someone to receive something, as with *hand*, or a *means* of causing someone to receive something, as with *kick*: what *Joe kicked Bill the ball* means is that Joe caused Bill to receive the ball by means of a kicking action.
 
-Goldberg’s discussion covers many subtle ways in which the scenario communicated affects whether the use of a construction is grammatical and appropriate. For example, there is something odd about ^{?}*Joe kicked Bill the ball he was trying to kick to Sam*: the Ditransitive Construction seems best suited to cases of volitional transfer (rather than transfer as an unexpected side effect of a blunder). However, an exception is provided by a class of cases in which the transfer is not of a physical object but is only metaphorical: *That guy gives me the creeps* does not imply any volitional transfer of a physical object.
+Goldberg’s discussion covers many subtle ways in which the scenario communicated affects whether the use of a construction is grammatical and appropriate. For example, there is something odd about <sup>?</sup>*Joe kicked Bill the ball he was trying to kick to Sam*: the Ditransitive Construction seems best suited to cases of volitional transfer (rather than transfer as an unexpected side effect of a blunder). However, an exception is provided by a class of cases in which the transfer is not of a physical object but is only metaphorical: *That guy gives me the creeps* does not imply any volitional transfer of a physical object.
 
 Metaphorical cases are distinguished from physical transfers in other ways as well. Goldberg notes sentences like *The music lent the event a festive air*, where *the music* is subject of the verb lend despite the fact that music cannot literally lend anything to anyone.
 
@@ -210,7 +203,7 @@ i. *She gave her husband a new interest in music.* [double object]
 
 **ii.**
 
-^{?}*She gave a new interest in music to her husband.* [recipient-PP]
+<sup>?</sup>*She gave a new interest in music to her husband.* [recipient-PP]
 
 There is a causation-as-transfer metaphor here, and it seems to be compatible with the double object construction but not with the recipient-PP. So (in Goldberg’s view) the two are not fully synonymous.
 
@@ -222,21 +215,21 @@ One kind of work that is representative of the Externalist tendency is nicely il
 
 Bresnan and colleagues used a three-million-word collection of recorded and transcribed spontaneous telephone conversations known as the Switchboard corpus to study the double-object and recipient-PP constructions. They first annotated the utterances with indications of a number of factors that they thought might influence the choice between the double-object and recipient-PP constructions:
 
-- Discourse accessibility of NPs: does a particular NP refer to something already mentioned, or to something new to the discourse?
-- Relative lengths of NPs: what is the difference in number of words between the recipient NP and the transferred-item NP?
-- Definiteness: are the recipient and transferred-item NPs definite like *the bishop* or indefinite like *some members*
-- Animacy: do the recipient and transferred-item NPs denote animate beings or inanimate things?
-- Pronominality: are the recipient and transferred-item NPs pronouns?
-- Number: are the recipient and transferred-item NPs singular or plural?
-- person: are the recipient and transferred-item NPs first-person or second-person pronouns, or third person?
+* Discourse accessibility of NPs: does a particular NP refer to something already mentioned, or to something new to the discourse?
+* Relative lengths of NPs: what is the difference in number of words between the recipient NP and the transferred-item NP?
+* Definiteness: are the recipient and transferred-item NPs definite like *the bishop* or indefinite like *some members*
+* Animacy: do the recipient and transferred-item NPs denote animate beings or inanimate things?
+* Pronominality: are the recipient and transferred-item NPs pronouns?
+* Number: are the recipient and transferred-item NPs singular or plural?
+* person: are the recipient and transferred-item NPs first-person or second-person pronouns, or third person?
 
 They also coded the verb meanings by assigning them to half a dozen semantic categories:
 
-- Abstract senses (*give it some thought*);
-- Transfer of possession (*give him an armband*);
-- Future transfer of possession (*I owe you a dollar*);
-- Prevention of possession (*They denied me my rights*);
-- Communication verb sense (*tell me your name*).
+* Abstract senses (*give it some thought*);
+* Transfer of possession (*give him an armband*);
+* Future transfer of possession (*I owe you a dollar*);
+* Prevention of possession (*They denied me my rights*);
+* Communication verb sense (*tell me your name*).
 
 They then constructed a statistical model of the corpus: a mathematical formula expressing, for each combination of the factors listed above, the ratio of the probabilities of the double object and the recipient-PP. (To be precise, they used the natural logarithm of the ratio of *p* to 1 − *p*, where *p* is the probability of a double-object or recipient-PP in the corpus being of the double-object form.) They then used logistic regression to predict the probability of fit to the data.
 
@@ -280,11 +273,11 @@ The complex and multi-faceted character of linguistic phenomena means that the d
 
 There is no reason for all of the discipline of linguistics to converge on a single subject matter, or to think that the entire field of linguistics cannot have a diverse range of subject matters. To give a few examples:
 
-- The influential Swiss linguist Ferdinand de Saussure (1916)[^saussure-1916] distinguished between *langue*, a socially shared set of abstract conventions (compare with (ii)) and *parole*, the particular choices made by a speaker deploying a language (compare (iii)).
-- The anthropological linguist Edward Sapir (1921, 1929)[^sapir-1921][^sapir-1929] thought that human beings have a seemingly species-universal capacity to acquire and use languages (compare (i)), but his own interest was limited to the systematic structural features of particular languages (compare (ii)) and the psychological reality of linguistic units such as the phoneme (an aspect of (vi)), and the psychological effects of language and thought (an aspect of (v)).
-- Bloomfield (1933)[^bloomfield-1933] showed a strong interest in historical linguistic change (compare (iv)), distinguishing that sharply (much as Saussure did) from synchronic description of language structure ((ii) again) and language use (compare (iii)), arguing that the study of (iv) presupposed (vi).
-- Bloomfield famously eschewed all dualistic mentalistic approaches to the study of language, but since he rejected them on materialist ontological grounds, his rejection of mentalism was not clearly a rejection of (vi) or (vii): his attempt to cast linguistics in terms of stimulus-response psychology indicates that he was sympathetic to the Weissian psychology of his time and accepted that linguistics might have psychological subject matter.
-- Zellig Harris, on the other hand, showed little interest in the psychology of language, concentrating on mathematical techniques for tackling (ii).
+* The influential Swiss linguist Ferdinand de Saussure (1916)[^saussure-1916] distinguished between *langue*, a socially shared set of abstract conventions (compare with (ii)) and *parole*, the particular choices made by a speaker deploying a language (compare (iii)).
+* The anthropological linguist Edward Sapir (1921, 1929)[^sapir-1921][^sapir-1929] thought that human beings have a seemingly species-universal capacity to acquire and use languages (compare (i)), but his own interest was limited to the systematic structural features of particular languages (compare (ii)) and the psychological reality of linguistic units such as the phoneme (an aspect of (vi)), and the psychological effects of language and thought (an aspect of (v)).
+* Bloomfield (1933)[^bloomfield-1933] showed a strong interest in historical linguistic change (compare (iv)), distinguishing that sharply (much as Saussure did) from synchronic description of language structure ((ii) again) and language use (compare (iii)), arguing that the study of (iv) presupposed (vi).
+* Bloomfield famously eschewed all dualistic mentalistic approaches to the study of language, but since he rejected them on materialist ontological grounds, his rejection of mentalism was not clearly a rejection of (vi) or (vii): his attempt to cast linguistics in terms of stimulus-response psychology indicates that he was sympathetic to the Weissian psychology of his time and accepted that linguistics might have psychological subject matter.
+* Zellig Harris, on the other hand, showed little interest in the psychology of language, concentrating on mathematical techniques for tackling (ii).
 
 Most saliently of all, Harris’s student Chomsky reacted strongly against indifference toward the mind, and insisted that the principal subject matter of linguistics was, and had to be, a narrow psychological version of (i), and an individual, non-social, and internalized conception of (ii).
 
@@ -420,7 +413,7 @@ His main argument against incompatibility, and in favour of intersection, is tha
 
 > Indeed, our world is replete with such hybrid objects: psychocultural kinds (e.g. dining room tables, footwear, bonfires, people, sport fishing [...]; intellectual artifacts (college diplomas, drivers’ licenses, the Canadian dollar [...]; and institutions (MIT’s Department of Linguistics and Philosophy, Disneyworld [...] (Stainton, 2014: 6)[^stainton-2014].
 
-Despite the decline in interest in the ontology of language itself, philosophers have recently embraced a subset of this debate in the philosophy of linguistic objects with a special focus on words. There is a recent debate in philosophy on the philosophy of what Rey (2006, 2020)[^rey-2006][^rey-2020] calls ‘Standard Linguistic Entities’ (SLEs) or tokens of word, sentence, morpheme, and phonemes types. Rey then defines a position called ’physical tokenism’ or PT as the assumption that SLEs can be identified with physical (acoustic) spatio-temporal phenomena. He doesn’t think that SLEs share the same kind of existence as his trusty Honda. In fact he thinks that they are ‘intentional inexistents’ (borrowed from Brentano, see the SEP entry on ‘Brentano’s Theory of Judgement, see also the section entitled ‘Intentional Inexistence’ in the entry on Intentionality) or purely intentional uses of the term ‘represents’ which denote fictions of a particular sort. Linguistic theory according to him is only committed to the intentional contents of things like nouns, verbs, verb phrases etc. where “an (intentional) content is whatever we understand x to be when we use the idiom ‘represent(ation of) x’ but there is no real x” (2006: 242).
+Despite the decline in interest in the ontology of language itself, philosophers have recently embraced a subset of this debate in the philosophy of linguistic objects with a special focus on words. There is a recent debate in philosophy on the philosophy of what Rey (2006, 2020)[^rey-2006][^rey-2020] calls ‘Standard Linguistic Entities’ (SLEs) or tokens of word, sentence, morpheme, and phonemes types. Rey then defines a position called ’physical tokenism’ or PT as the assumption that SLEs can be identified with physical (acoustic) spatio-temporal phenomena. He doesn’t think that SLEs share the same kind of existence as his trusty Honda. In fact he thinks that they are ‘intentional inexistents’ (borrowed from Brentano, see the [SEP entry](../b/brentano-judgement.md) on ‘Brentano’s Theory of Judgement, see also the section entitled ‘Intentional Inexistence’ in the [entry on Intentionality](../i/intentionality.md)) or purely intentional uses of the term ‘represents’ which denote fictions of a particular sort. Linguistic theory according to him is only committed to the intentional contents of things like nouns, verbs, verb phrases etc. where “an (intentional) content is whatever we understand x to be when we use the idiom ‘represent(ation of) x’ but there is no real x” (2006: 242).
 
 There has been some theoretical work on the nature of entities like phrases and words in linguistics. For example, Ross (2010)[^ross-2010] argues that the concept of parts of speech is fuzzy. Similarly, Szabó (2015)[^szabó-2015] rejects the idea that parts of speech should be identified by distributional analysis as is common in syntax. Instead he offers a semantic approach based on predicate logic where the aim is to model the major lexical categories directly in terms of open class constants. This, he claims, results in a reduction of the gap between grammar and logic. So, for instance, nouns become not types corresponding to distributionally defined syntactic objects but rather open lexical constants used for reference such that the semantic clause only needs to involve a universal quantifier and a variable specified in terms of reference. Verbs, on the other hand, are constants which purport to predicate (for more details, see Szabó 2015 and Nefdt 2020)[^nefdt-2020][^szabó-2015]. For Haspelmath (2011)[^haspelmath-2011] a central problem is the concept of wordhood. He identifies ten morphosyntactic criteria for words as the best possible candidates over seemingly inferior semantic or phonological options. He shows all of them to be wanting, with the result among other things being that “the notion of lexical integrity is not well supported and should not be appealed to in explaining grammatical phenomena” (Haspelmath, 2011: 33)[^haspelmath-2011]. The very notion of wordhood, although intuitive and central, is unclear upon further scrutiny. Yet, in linguistics there is continual hope for a resolution, that there is something more than essential inexistence at stake. Haspelmath thinks this is a vain hope, and attributes it to the influence of orthography on the thought of linguist researchers.
 
@@ -446,7 +439,7 @@ The latter intuition seems to characterize most views on the ontology of words. 
 
 > I propose a quite different model according to which utterances and inscriptions are stages of words, which are the continuants made up of these interpersonal stages along with some more mysterious intrapersonal stages. (Kaplan 1990: 98)[^kaplan-1990]
 
-For him, what individuates words is the intention of the user (see Cappelen (1999)[^cappelen-1999] for an objection to intentional accounts tout court). Unfortunately, fascinating as Kaplan’s proposal is, it does not attempt to reflect on linguistic theory directly. In fact, one major criticism of his view, courtesy of Hawthorne and Lepore (2011), is that it fails to account for uninstantiated word-types whose existence is guaranteed by derivational morphology, whether or not they’ve been tokened or baptized in the real world. Other notable accounts are Wetzel’s (2009)[^wetzel-2009] Platonism (see the SEP entry on abstract objects) and Szabó’s (1999)[^szabó-1999] representational/nominalist view.
+For him, what individuates words is the intention of the user (see Cappelen (1999)[^cappelen-1999] for an objection to intentional accounts tout court). Unfortunately, fascinating as Kaplan’s proposal is, it does not attempt to reflect on linguistic theory directly. In fact, one major criticism of his view, courtesy of Hawthorne and Lepore (2011), is that it fails to account for uninstantiated word-types whose existence is guaranteed by derivational morphology, whether or not they’ve been tokened or baptized in the real world. Other notable accounts are Wetzel’s (2009)[^wetzel-2009] Platonism (see the [SEP entry on abstract objects](../a/abstract-objects.md)) and Szabó’s (1999)[^szabó-1999] representational/nominalist view.
 
 The philosophy of words has recently seen a resurgence in interest among philosophers, especially on the ontological issues. Miller (2021)[^miller-2021], for example, attempts to apply a bundle theory to the task of word individuation and identification. Irmak (2019)[^irmak-2019] suggests that words are abstract artifacts (similarly to Katz and Wetzel) but insists that they are more akin to musical scores or works of fiction which have temporal components (“temporal abstracta” as he calls it). Mallory (2020)[^mallory-2020] advocates the position that words are not really objects in the ordinary sense. However, he opts for an action-theoretic approach in which tokens provide instructions for the performance of action-types where our normal understanding of ‘word’ is to be identified with those types. His view is overtly naturalistic and focuses on the concept of words which is drawn from contemporary linguistic theory. Similarly, Nefdt (2019b)[^nefdt-2019b] proffers a mathematical structuralist interpretation of SLEs in which the definition of words is continuous with the ontology of phrases and sentences. Here he follows Jackendoff (2018)[^jackendoff-2018] who uses model-theoretic (Pullum 2013)[^pullum-2013] or constraint-based grammar formalisms to argue for a continuum between words and linguistic rules. In other words, these latter two authors reject the idea that words are somehow sui generis entities in need of discontinuous explanation. Gasparri (2020) suggests pluralism is a more solid foundation for the ontology of words. He evaluates both “bundlistic” views such as Miller’s and causal-historical accounts such as Irmak’s before offering an alternative “view that there is a plurality of epistemically virtuous ways of thinking about the nature of words” (608).
 
@@ -458,9 +451,9 @@ Linguists’ conception of the components of the study of language contrast with
 
 With regard to form, philosophers broadly follow Morris (1938)[^morris-1938], a foundational work in semiotics, and to some extent Peirce (see SEP entry: Peirce, semiotics), in thinking of the theory of language as having three main components:
 
-- *syntax*, which treats of the form of signs;
-- *semantics*, which deals with the relations of signs to their denotations; and
-- *pragmatics*, which concerns the contextualized use of interpreted signs.
+* *syntax*, which treats of the form of signs;
+* *semantics*, which deals with the relations of signs to their denotations; and
+* *pragmatics*, which concerns the contextualized use of interpreted signs.
 
 Linguists, by contrast, following both Sapir (1921)[^sapir-1921] and Bloomfield (1933)[^bloomfield-1933], treat the syntactic component in a more detailed way than Morris or Peirce, and distinguish between at least three kinds of linguistic form: the form of speech sounds (phonology), the form of words (morphology), and the form of sentences. (If syntax is about the form of expressions in general, then each of these would be an element of Morris’s syntax.)
 
@@ -510,9 +503,9 @@ But for the linguist interested in the syntax-semantics interface, there needs t
 
 The strengths and limitations of different data gathering methods began to play an important role in linguistics in the early to mid-20th century. Voegelin and Harris (1951: 323) discuss several methods that had been used to distinguish Amerindian languages and dialects:
 
-- **Informal elicitation**: asking an informant for a metalinguistic judgment on an expression. [E.g., “Is this sentence grammatical?” “Do these two sentences mean the same thing?”]
-- **Corpus collection**: gathering a body of naturally occurring utterances.
-- **Controlled experimentation**: testing informants in some way that directly gauges their linguistic capacities.
+* **Informal elicitation**: asking an informant for a metalinguistic judgment on an expression. [E.g., “Is this sentence grammatical?” “Do these two sentences mean the same thing?”]
+* **Corpus collection**: gathering a body of naturally occurring utterances.
+* **Controlled experimentation**: testing informants in some way that directly gauges their linguistic capacities.
 
 They note that the anthropological linguists Boas and Sapir (who we take to be proto-Emergentists) used the ‘ask the informant’ method of informal elicitation, addressing questions “to the informant’s perception rather than to the data directly” (1951: 324). Bloomfield (the proto-Externalist), on the other hand, worked on Amerindian languages mostly by collecting corpora, with occasional use of monolingual elicitation.
 
@@ -597,14 +590,14 @@ A generative grammar gives a finite specification of a set of expressions. A psy
 Linguists have implicitly worked with a scale of roughly half a dozen levels and types of acceptability, annotating them with prefixed symbols. The most familiar is the asterisk, originally used simply to mark strings of words as ungrammatical, i.e., as not belonging to the language at all. Other prefixed marks have gradually become current:
 
 | prefix | approximate meaning |
-| --- | --- |
+| ------ | ------------------- |
 | # | semantically anomalous: unacceptable in virtue of a bizarre meaning |
 | % | subject to a ‘dialect’ split: judged grammatical only by some speakers |
 
 But other annotations have been used to indicate a gradation in the extent to which some sentences are unacceptable. No scientifically validated or explicitly agreed meanings have been associated with these marks, but a tradition has slowly grown up of assigning prefixes such as those in Table 2 to signify degrees of unacceptability:
 
 | prefix | approximate meaning |
-| --- | --- |
+| ------ | ------------------- |
 | (no prefix) | acceptable and thus presumably grammatical |
 | ? | of dubious acceptability, though probably grammatical |
 | ?? | clearly unacceptable but possibly grammatical |
@@ -658,12 +651,12 @@ The above can be read as sympathetic to the Essentialist preference for elicited
 
 Among the findings of Schütze and Cowart about informal judgment collection methods are these:
 
-- There is really no agreement in linguistics on what counts as an informal method (though note that Sprouse and Almeida 2012 are much more comfortable with the informal method of consulting one’s own intuitions of grammaticality)[^sprouse-2012].
-- The collection of acceptability judgment data is just as vulnerable to the influence of extraneous variables as are other kinds of psychological data.
-- Judgment samples can be biased in informal judgment collection.
-- Experimenter bias is often not controlled for in informal judgment collection.
-- Judgment materials are often not carefully prepared to present a relevant, well-ordered, contrasting set of minimal pairs.
-- The instability of one-off speaker judgments can be controlled for by gathering judgments from a given speaker across time.
+* There is really no agreement in linguistics on what counts as an informal method (though note that Sprouse and Almeida 2012 are much more comfortable with the informal method of consulting one’s own intuitions of grammaticality)[^sprouse-2012].
+* The collection of acceptability judgment data is just as vulnerable to the influence of extraneous variables as are other kinds of psychological data.
+* Judgment samples can be biased in informal judgment collection.
+* Experimenter bias is often not controlled for in informal judgment collection.
+* Judgment materials are often not carefully prepared to present a relevant, well-ordered, contrasting set of minimal pairs.
+* The instability of one-off speaker judgments can be controlled for by gathering judgments from a given speaker across time.
 
 Although Schütze (1996)[^schütze-1996] and Cowart (1997)[^cowart-1997] are both critical of traditional Essentialist informal elicitation methods, their primary concern is to show how the claims of Essentialist linguistics can be made less vulnerable to legitimate complaints about informal data collection methods. Broadly speaking, they are friends of Essentialism. Critics of Essentialism have raised similar concerns in less friendly terms, but it is important to note that the debate over the reliability of informal methods is a debate within Essentialist linguistics as well.
 
@@ -743,7 +736,7 @@ Such a diagram is isomorphic to (and the one shown was computed directly from) a
 
 and this in turn could be represented in a markup language like XML as:
 
-```
+```text
 <clause>
  <nounphrase>
 
@@ -790,7 +783,7 @@ Notice that we have not in any way suggested that our three broad approaches to 
 
 The three approaches to linguistic theorizing have at least something to say about how languages are acquired, or could in principle be acquired. Language acquisition has had a much higher profile since generative Essentialist work of the 1970s and 1980s gave it a central place on the agenda for linguistic theory.
 
-Research into language acquisition falls squarely within the psychology of language; see the entry on language and innateness. In this section we do not aim to deal in detail with any of the voluminous literature on psychological or computational experiments bearing on language acquisition, or with any of the empirical study of language acquisition by developmental linguists, or the ‘stimulus poverty’ argument for the existence of innate knowledge about linguistic structure (Pullum and Scholz 2002)[^pullum-2002][^scholz-2002]. Our goals are merely to define the issue of **linguistic nativism**, set it in context, and draw morals for our three approaches from some of the mathematical work on inductive language learning.
+Research into language acquisition falls squarely within the psychology of language; see the entry on [language and innateness](../i/innateness-language.md). In this section we do not aim to deal in detail with any of the voluminous literature on psychological or computational experiments bearing on language acquisition, or with any of the empirical study of language acquisition by developmental linguists, or the ‘stimulus poverty’ argument for the existence of innate knowledge about linguistic structure (Pullum and Scholz 2002)[^pullum-2002][^scholz-2002]. Our goals are merely to define the issue of **linguistic nativism**, set it in context, and draw morals for our three approaches from some of the mathematical work on inductive language learning.
 
 ### 4.1 Linguistic nativism
 
@@ -799,7 +792,7 @@ The reader with prior acquaintance with the literature of linguistics will notic
 **General nativists** maintain that the prerequisites for language acquisition are just general cognitive abilities and resources. **Linguistic nativists**, by contrast, claim that human infants have access to at least some specifically linguistic information that is not learned from linguistic experience. Table 3 briefly sketches the differences between the two views.
 
 | general nativists | linguistic nativists |
-| --- | --- |
+| ----------------- | -------------------- |
 | Languages are acquired mainly through the exercise of defeasible inductive methods, based on experience of linguistic communication | Language cannot be acquired by defeasible inductive methods; its structural principles must to a very large degree be unlearned |
 | The unlearned capacities that underpin language acquisition constitute a uniquely human complex of non-linguistic dispositions and mechanisms that also subserve other cognitive functions | In addition to various broadly language-relevant cognitive and perceptual capacities, language acquisition draws on an unlearned system of ‘universal grammar’ that constrains language form |
 | Various non-human animal species may well have most or all of the capacities that humans use for language acquisition—though no non-human species seems to have the whole package, so interspecies differences are a matter of degree | There is a special component of the human mind which has the development of language as its key function, and no non-human species has anything of the sort, so there is a difference in kind between the abilities of humans and other animals |
@@ -828,23 +821,23 @@ Gold’s work has interesting similarities with earlier philosophical work on in
 
 Gold’s theorems are founded on certain specific idealizing assumptions about the language learning situation, some of which are intuitively very generous to the learner. The main ones are these:
 
-- **Pre-set grammar class**. A class of grammars from among which to select is fixed ab initio, and the learner’s strategy can be one that only works for that class.
-- **Pre-set vocabulary**. A finite universal vocabulary of elements *V* is fixed ab initio, and the learner can rely on not encountering any other elements (though the learner does not know which subset of *V* is used in the target language).
-- **Unending input**. The input (the evidence presented to the learner) goes on forever—though it may contain arbitrary repetitions, and a successful learner will always reach a point where no future evidence will cause a change of guess.
-- **Exhaustive evidence**. Ultimately every expression in the language will appear in the evidence presented to the learner.
-- **No noise**. Every input example is a grammatical expression of the target language.
-- **No ordering restrictions**. Any expression may appear at any point in the input data stream.
-- **No memory limit**. The learner can remember every expression ever presented.
-- **No time limit**. Learning must be achieved after some finite time, but no fixed bound is set in advance.
-- **Generative grammar target**. What is ultimately learned is a generative grammar.
-- **No statistics**. Frequency of particular expressions in the input plays no role in the learning process.
+* **Pre-set grammar class**. A class of grammars from among which to select is fixed ab initio, and the learner’s strategy can be one that only works for that class.
+* **Pre-set vocabulary**. A finite universal vocabulary of elements *V* is fixed ab initio, and the learner can rely on not encountering any other elements (though the learner does not know which subset of *V* is used in the target language).
+* **Unending input**. The input (the evidence presented to the learner) goes on forever—though it may contain arbitrary repetitions, and a successful learner will always reach a point where no future evidence will cause a change of guess.
+* **Exhaustive evidence**. Ultimately every expression in the language will appear in the evidence presented to the learner.
+* **No noise**. Every input example is a grammatical expression of the target language.
+* **No ordering restrictions**. Any expression may appear at any point in the input data stream.
+* **No memory limit**. The learner can remember every expression ever presented.
+* **No time limit**. Learning must be achieved after some finite time, but no fixed bound is set in advance.
+* **Generative grammar target**. What is ultimately learned is a generative grammar.
+* **No statistics**. Frequency of particular expressions in the input plays no role in the learning process.
 
 The most celebrated of the theorems Gold proved (using some reasoning remarkably similar to that of Putnam 1963)[^putnam-1963] showed that a language learner could be similarly hostage to malign environments. Imagine a learner being exposed to an endless and ultimately exhaustive sequence of presented expressions from some target language—Gold calls such a sequence a ‘text’. Suppose the learner does not know in advance whether the language is infinite, or is one of the infinitely many finite languages over the vocabulary *V*. Gold reasons roughly thus:
 
-- There must be some *n* such that an environment consisting of a sequence of *n* presented expressions all taken from a certain finite language *L*₁ (possibly with many repetitions) will cause the learner to guess the target language is *L*₁. (If there is not, then we already know how to baffle the learner: the learner will be unable to learn *L*₁ from any text.)
-- But if there is such an *n*, then the learner will be baffled by any infinite target language that is a superset of them all: a text consisting of *n* presentations of expressions from *L*₁ followed by *n* presentations of a slightly larger finite language *L*₂, and so on forever (there is no largest finite language, and ex hypothesi the learner will keep trying them all).
+* There must be some *n* such that an environment consisting of a sequence of *n* presented expressions all taken from a certain finite language *L*₁ (possibly with many repetitions) will cause the learner to guess the target language is *L*₁. (If there is not, then we already know how to baffle the learner: the learner will be unable to learn *L*₁ from any text.)
+* But if there is such an *n*, then the learner will be baffled by any infinite target language that is a superset of them all: a text consisting of *n* presentations of expressions from *L*₁ followed by *n* presentations of a slightly larger finite language *L*₂, and so on forever (there is no largest finite language, and ex hypothesi the learner will keep trying them all).
 
-Leaping too soon to the conclusion that the target language is infinite will be disastrous, because there will be no way to retrench: no presented examples from a finite language *L*_{*k*} will ever conflict with the hypothesis that the target is some infinite superset of *L*_{*k*}.
+Leaping too soon to the conclusion that the target language is infinite will be disastrous, because there will be no way to retrench: no presented examples from a finite language *L*<sub>*k*</sub> will ever conflict with the hypothesis that the target is some infinite superset of *L*<sub>*k*</sub>.
 
 The relevance of all this to the philosophy of linguistics is that the theorem just sketched has been interpreted by many linguists, psycholinguists, and philosophers as showing that humans could not learn languages by inductive inference based on examples of language use, because *all* of the well-known families of languages defined by different types of generative grammar have the crucial property of allowing grammars for every finite language and for at least some infinite supersets of them. But Gold’s paper has often been over-interpreted. A few examples of the resultant mistakes follow.
 
@@ -868,9 +861,9 @@ Some generative Essentialists see a kind of paradox in Gold’s results—a redu
 
 All three of these paths have been subsequently explored. Path (1) appealed to generative Essentialists. Chomsky (1981)[^chomsky-1981] suggested an extreme restriction: that universal grammar permitted only finitely many grammars. This claim (for which Chomsky had little basis: see Pullum 1983)[^pullum-1983] would immediately guarantee that not all finite languages are humanly learnable (there are infinitely many finite languages, so for most of them there would be no permissible grammar). Osherson and Weinstein (1984) even proved that under three fairly plausible assumptions about the conditions on learning, finiteness of the class of languages is necessary—that is, a class *must* be finite if it is to be identifiable from text. However, they also proved that this is not sufficient: there are very small finite classes of languages that are *not* identifiable from text, so it is logically possible for text-identification to be impossible even given only a finite number of languages (grammars). These two results show that Chomsky’s approach cannot be the whole answer.
 
-Path (2) proposes investigation of children’s input with an eye to finding covert sources of negative evidence. Various psycholinguists have pursued this idea; see the entry on language and innateness in this encyclopedia, and (to cite one example) the results of Chouinard and Clark (2003) on hitherto unnoticed sources of negative evidence in the infant’s linguistic environment, such as parental corrections.
+Path (2) proposes investigation of children’s input with an eye to finding covert sources of negative evidence. Various psycholinguists have pursued this idea; see the entry on [language and innateness](../i/innateness-language.md) in this encyclopedia, and (to cite one example) the results of Chouinard and Clark (2003) on hitherto unnoticed sources of negative evidence in the infant’s linguistic environment, such as parental corrections.
 
-Path (3) suggests investigating the nature of children’s linguistic environments more generally. Making evidence available to the learner in some fixed order can certainly alter the picture quite radically (Gold proved that if some primitive-recursive generator controls the text it can in effect encode the identity of the target language so that all computably enumerable languages become identifiable from text). It is possible in principle that limitations on texts (or on learners’ uptake) might have positive rather than negative effects on learnability (see Newport 1988; Elman 1993; Rohde and Plaut 1999; and the entry on language and innateness)[^elman-1993][^newport-1988][^rohde-1999].
+Path (3) suggests investigating the nature of children’s linguistic environments more generally. Making evidence available to the learner in some fixed order can certainly alter the picture quite radically (Gold proved that if some primitive-recursive generator controls the text it can in effect encode the identity of the target language so that all computably enumerable languages become identifiable from text). It is possible in principle that limitations on texts (or on learners’ uptake) might have positive rather than negative effects on learnability (see Newport 1988; Elman 1993; Rohde and Plaut 1999; and the entry on [language and innateness](../i/innateness-language.md)).
 
 #### 4.2.3 The claimed link to ‘rationalism’ versus ‘empiricism’
 
@@ -995,21 +988,17 @@ Recent work in Evolutionary Game Theory has also lent credence to the emergence 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=linguistics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/linguistics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=linguistics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/linguistics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=linguistics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/linguistics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=linguistics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/linguistics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Treebank](http://en.wikipedia.org/wiki/Treebank), Wikipedia.
-- [The Switchboard Corpus](http://www.ldc.upenn.edu/Catalog/readme_files/switchboard.readme.html).
-- [The British National Corpus](http://www.natcorp.ox.ac.uk/docs/URG/).
+* [Treebank](http://en.wikipedia.org/wiki/Treebank), Wikipedia.
+* [The Switchboard Corpus](http://www.ldc.upenn.edu/Catalog/readme_files/switchboard.readme.html).
+* [The British National Corpus](http://www.natcorp.ox.ac.uk/docs/URG/).
 
 ## Related Entries
 
-analysis | assertion | compositionality | defaults in semantics and pragmatics | descriptions | empiricism: logical | idiolects | innate/acquired distinction | innateness: and language | language of thought hypothesis | linguistics: computational | logic: intensional | mental representation | pragmatics | propositional attitude reports | reference | relativism | rigid designators
+[analysis](../a/analysis.md) | [assertion](../a/assertion.md) | [compositionality](../c/compositionality.md) | [defaults in semantics and pragmatics](../d/defaults-semantics-pragmatics.md) | [descriptions](../d/descriptions.md) | [empiricism: logical](../l/logical-empiricism.md) | [idiolects](../i/idiolects.md) | [innate/acquired distinction](../i/innate-acquired.md) | [innateness: and language](../i/innateness-language.md) | [language of thought hypothesis](../l/language-thought.md) | [linguistics: computational](../c/computational-linguistics.md) | [logic: intensional](../l/logic-intensional.md) | [mental representation](../m/mental-representation.md) | [pragmatics](../p/pragmatics.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [reference](../r/reference.md) | [relativism](../r/relativism.md) | [rigid designators](../r/rigid-designators.md)
 
 ### Acknowledgments
 

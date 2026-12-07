@@ -2,21 +2,21 @@
 
 > （《locke》词条补充材料，源：plato.stanford.edu/entries/locke/supplement.html）
 
-#### Supplement to John Locke
+## Supplement to John Locke
 
 ## Some issues in Locke’s Philosophy of Mind
 
 In this supplement, we consider some of the most interesting and controversial claims that Locke makes in the Philosophy of Mind. The two most important of these are Locke’s remarks in Book IV, Chapter 3 section 6 of *An Essay Concerning Human Understanding* that for all we know God could just as easily make matter fitly disposed to think as He could add thought to an immaterial substance; the second is the revolutionary theory of personal identity that Locke added in Chapter 27 of Book II of the second edition of the *Essay*. These claims and suggestions, along with a number of others, turn out to be connected in interesting ways and raise important questions about the degree to which Locke is willing to endorse substance dualism and the extent of his commitment to Boylean mechanism.
 
-- Thinking Matter, Immateriality of the Soul and Immortality
-- Superaddition
-- The Upshot
-- Personal Identity
-- The Definition of Man
-- Persons and Consciousness
-- Man and Person
-- Soul and Consciousness
-- Caring for the Self and ‘person’ as a Forensic Term.
+* Thinking Matter, Immateriality of the Soul and Immortality
+* Superaddition
+* The Upshot
+* Personal Identity
+* The Definition of Man
+* Persons and Consciousness
+* Man and Person
+* Soul and Consciousness
+* Caring for the Self and ‘person’ as a Forensic Term.
 
 ### Thinking Matter, Immateriality of the Soul and Immortality
 

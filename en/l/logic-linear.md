@@ -1,4 +1,5 @@
 # Linear Logic
+
 **First published Wed Sep 6, 2006; substantive revision Sat Sep 16, 2023**
 
 *Di Cosmo, Roberto, Miller, Dale*
@@ -13,8 +14,8 @@ Linear logic was introduced by Jean-Yves Girard in his seminal work (Girard 1987
 
 Indeed, one could present a fragment of linear logic, known as *multiplicative additive linear logic* (MALL), as the outcome of two simple observations.
 
-- In the sequent calculus presentation of classical logic, the rules for the connectives “*and*” and “*or*”, as well as the Cut rule and the rule for implication may be presented equivalently in an additive form (the context of the premises are the same) or a multiplicative form (the context of the premises are different). These two presentations are equivalent, in classical logic, because of the availability of a few so-called “structural” rules, namely, contraction and weakening.
-- Gentzen's use of the sequent calculus to capture proofs for both classical and intuitionistic logics demonstrated that non-constructive proofs made use of one or the other of these structural rules in the conclusion (succedent) of sequents.
+* In the sequent calculus presentation of classical logic, the rules for the connectives “*and*” and “*or*”, as well as the Cut rule and the rule for implication may be presented equivalently in an additive form (the context of the premises are the same) or a multiplicative form (the context of the premises are different). These two presentations are equivalent, in classical logic, because of the availability of a few so-called “structural” rules, namely, contraction and weakening.
+* Gentzen's use of the sequent calculus to capture proofs for both classical and intuitionistic logics demonstrated that non-constructive proofs made use of one or the other of these structural rules in the conclusion (succedent) of sequents.
 
 So, if we want to eliminate the non-constructive proofs without destroying the symmetry of the sequent calculus, as is done in intuitionistic logic, we can try to eliminate the contraction and weakening rules instead. In doing so, we are left with two different versions of each connective: an additive version and a multiplicative version of conjunction and of disjunction. These different versions of the same connecitve are now no longer equivalent. These new connectives are & (“with”, additive *and*), $\oplus$ (“plus”, additive *or*), $\otimes$ (“tensor”, multiplicative *and*) and $\lpar$ (“par”, multiplicative *or*).
 
@@ -40,9 +41,9 @@ The computer science exploitation of intuitionistic and constructive logic began
 
 Linear logic provides a further twist in the interpretation of the implication ‘$A \Rightarrow B$ ’: now it can be read as ‘give me *as many* $A$'s as I might need and I will give you *one* $B$’. The notion of *copy* which is so central to the idea of computation is now wired into the logic. This new viewpoint opens up new possibilities, including:
 
-- *new formulas* expressing refined operational properties like ‘give me $A$ once and I will give you $B$’. Applications here range from refined logic programming where the ability of linear logic to represent states is put to use (Hodas & Miller, 1994)[^hodas-1994], to the analysis of classical logic and computational interpretations thereof (Abramsky 1993)[^abramsky-1993], to the specification of exception mechanisms in programming languages (Miller, 1996)[^miller-1996], and to linearity analysis (Wadler, 1991)[^wadler-1991].
-- *new rules* expressing constraints on the use of copies resulting in a fragment of linear logic for polytime computations to mention only the most spectacular application (Baillot & Terui, 2004, Baillot 2015)[^baillot-2015][^baillot-2004].
-- *new ways* of representing proofs (Abramsky & Jagadeesan, 1994, Girard 1987)[^abramsky-1994][^girard-1987].
+* *new formulas* expressing refined operational properties like ‘give me $A$ once and I will give you $B$’. Applications here range from refined logic programming where the ability of linear logic to represent states is put to use (Hodas & Miller, 1994)[^hodas-1994], to the analysis of classical logic and computational interpretations thereof (Abramsky 1993)[^abramsky-1993], to the specification of exception mechanisms in programming languages (Miller, 1996)[^miller-1996], and to linearity analysis (Wadler, 1991)[^wadler-1991].
+* *new rules* expressing constraints on the use of copies resulting in a fragment of linear logic for polytime computations to mention only the most spectacular application (Baillot & Terui, 2004, Baillot 2015)[^baillot-2015][^baillot-2004].
+* *new ways* of representing proofs (Abramsky & Jagadeesan, 1994, Girard 1987)[^abramsky-1994][^girard-1987].
 
 ## 2. Proof Systems
 
@@ -98,10 +99,10 @@ For linear logic, this succinct representation of proofs is given by *proof nets
 
 To each sequent calculus proof in MLL, one can inductively associate a proof net with the same *conclusions* as follows:
 
-- To a proof reduced to the axiom rule, we associate an *axiom link*. ![Axiom net](../assets/logic-linear/Axiom.jpg)
-- For a proof obtained by applying the cut rule to two proofs, we first inductively build the proof nets associated to those two proofs, and then we combine them using a *cut link*. ![Cut net construction](../assets/logic-linear/Cut.jpg)
-- For a proof obtained by applying the tensor rule to two proofs, we first inductively build the proof nets associated to those two proofs, and then we combine them using a *tensor link*. ![Tensor net construction](../assets/logic-linear/Tensor.jpg)
-- For a proof obtained by applying the par rule to a proof, first inductively build the proof net associated to that proof, and then we add a “par link”. ![Par net construction](../assets/logic-linear/Par.jpg)
+* To a proof reduced to the axiom rule, we associate an *axiom link*. ![Axiom net](../assets/logic-linear/Axiom.jpg)
+* For a proof obtained by applying the cut rule to two proofs, we first inductively build the proof nets associated to those two proofs, and then we combine them using a *cut link*. ![Cut net construction](../assets/logic-linear/Cut.jpg)
+* For a proof obtained by applying the tensor rule to two proofs, we first inductively build the proof nets associated to those two proofs, and then we combine them using a *tensor link*. ![Tensor net construction](../assets/logic-linear/Tensor.jpg)
+* For a proof obtained by applying the par rule to a proof, first inductively build the proof net associated to that proof, and then we add a “par link”. ![Par net construction](../assets/logic-linear/Par.jpg)
 
 All this can be properly formalized using hypergraphs (formulas are nodes and “links” are oriented hyperedges with hypotheses and conclusions), and we can formally define as a proof net a hypergraph inductively built out of a sequent calculus derivation of MLL. Notice that there are quite a lot of hypergraphs that are not proof nets.
 
@@ -119,8 +120,8 @@ Another style of correctness criterion for MLL proof nets is given by Retoré (2
 
 On proof nets, one can perform cut elimination in a particularly clean way, because of their parallel nature, cuts can be eliminated locally via two simplification rules:
 
-- Axiom move: ![Axiom move](../assets/logic-linear/Identity.jpg)
-- Multiplicative move: ![Multiplicative move](../assets/logic-linear/Multiplicative.jpg)
+* Axiom move: ![Axiom move](../assets/logic-linear/Identity.jpg)
+* Multiplicative move: ![Multiplicative move](../assets/logic-linear/Multiplicative.jpg)
 
 These are actually computation rules over proof nets, and the correctness criteria allow to verify easily that any such rule preserves correctness, and as a consequence, the reduction of a proof net still comes from a sequent calculus proof of the same sequent.
 
@@ -128,10 +129,10 @@ Hence, cut elimination in MLL proof nets can be performed in linear time and giv
 
 The proof nets approach can be extended to larger subsets of linear logic, but then it is less clear how to obtain the same elegant results as for MLL: the original system proposed in Girard 1987 works for MELL, for example, by associating to the four exponential rules the following hypergraph constructions:
 
-- Contraction ![Contraction construction](../assets/logic-linear/Contraction.jpg)
-- Weakening ![Weakening construction](../assets/logic-linear/Weakening.jpg)
-- Dereliction ![Dereliction construction](../assets/logic-linear/Dereliction.jpg)
-- Promotion, that introduces the notion of “box”, a sequentialization mark around a piece of a proof net materialized in the pictures of the graphs by the rectangle drawn around the proof net of conclusions $A$ and $\quest\Gamma$. ![Promotion construction](../assets/logic-linear/Promotion.jpg)
+* Contraction ![Contraction construction](../assets/logic-linear/Contraction.jpg)
+* Weakening ![Weakening construction](../assets/logic-linear/Weakening.jpg)
+* Dereliction ![Dereliction construction](../assets/logic-linear/Dereliction.jpg)
+* Promotion, that introduces the notion of “box”, a sequentialization mark around a piece of a proof net materialized in the pictures of the graphs by the rectangle drawn around the proof net of conclusions $A$ and $\quest\Gamma$. ![Promotion construction](../assets/logic-linear/Promotion.jpg)
 
 While these constructions and the associated graph reductions bear striking similarity with *λ*-calculus with explicit substitutions, as first remarked by Di Cosmo & Kesner (1997), they are too similar to the corresponding sequent calculus rules. The parallelization effect so elegant for MLL does not properly carry on here, and the graph reduction rules involve boxes and are not local.
 
@@ -167,8 +168,8 @@ The area of semantics that has developed around so-called *game semantics* deser
 
 For any given logic, it is useful to know whether or not there is an effective procedure to determine, for each sentence in the logic, if it is provable or not. A *decidable* logic—i.e., one for which there is an effective procedure for provability—is often described by its *complexity class*, which characterizes how difficult it is to perform the decision procedure. Extensive research work has been dedicated to the study of the complexity and decidability issues for several fragments of propositional linear logic. It is known that
 
-- MLL provability is NP-complete (Kanovich 1992)[^kanovich-1992] and
-- MALL provability is PSPACE-complete (Lincoln *et al*. 1992)[^lincoln-1992].
+* MLL provability is NP-complete (Kanovich 1992)[^kanovich-1992] and
+* MALL provability is PSPACE-complete (Lincoln *et al*. 1992)[^lincoln-1992].
 
 Here, NP and PSPACE are complexity classes such that NP $\subseteq$ PSPACE. Surprisingly, for those that may forget that the novelty in linear logic lies in the way formulas are managed without the structural rules of contraction and weakening, these results stay the same even if we focus on the fragments of the logics where only the constants, and no propositional variables, are allowed (Lincoln & Winkler 1994)[^lincoln-1994]. Indeed, it is possible to encode arbitrary formulas into constant-only formulas preserving provability.
 
@@ -248,20 +249,16 @@ While the MALL logic is an expressive and novel logic, it is also decidable and,
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-linear). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-linear/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-linear&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-linear/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-linear" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-linear/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-linear&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-linear/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- The [linear logic bibliography](http://www.cs.cmu.edu/~carsten/linearbib/llb.html) (up to 1998).
-- Vincent Danos and Roberto Di Cosmo. [The Linear Logic Primer. Course Notes.](http://www.dicosmo.org/CourseNotes/LinLog/) (1992).
+* The [linear logic bibliography](http://www.cs.cmu.edu/~carsten/linearbib/llb.html) (up to 1998).
+* Vincent Danos and Roberto Di Cosmo. [The Linear Logic Primer. Course Notes.](http://www.dicosmo.org/CourseNotes/LinLog/) (1992).
 
 ## Related Entries
 
-logic: and games | logic: classical | logic: dialogical | logic: intuitionistic | logic: substructural | proof theory
+[logic: and games](../l/logic-games.md) | [logic: classical](../l/logic-classical.md) | [logic: dialogical](../l/logic-dialogical.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: substructural](../l/logic-substructural.md) | [proof theory](../p/proof-theory.md)
 
 ### Acknowledgment
 

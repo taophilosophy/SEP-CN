@@ -1,4 +1,5 @@
 # Latinx Philosophy
+
 **First published Thu Dec 13, 2018**
 
 *Vargas, Manuel*
@@ -147,7 +148,7 @@ One might accept a narrower scope for the term “Latinx”, but emphasis that t
 
 However, a source-based characterization of Latinx philosophy remains at odds with current usage. Consider a Latina philosopher who spends her life work on the philosophy of quantum mechanics, or on set theory, or on free will. Suppose she has no interest in social identity and does not think of her work as in any way informed, connected to, or directly relevant to Latinxs. On a source-based account, she would nevertheless count as doing Latinx philosophy. This seems strange. Inverse cases generate infelicitous results as well. Consider a scholar who is not Latinx but who exclusively works on questions of Latinx identity, the politics of Latinx immigration, and topics in Latina feminism. On a source-based conception, such a scholar could not be said to be working on Latinx philosophy, at least not in the sense under consideration.
 
-Current linguistic convention suggests that a subject-based characterization of the field is preferable. Construing the field as defined by subject matter—i.e., *philosophy that is concerned with Latinxs*—gets the right results in the cases mentioned above. That is, non-Latinxs can do Latinx philosophy, and Latinxs can do philosophy that isn’t Latinx philosophy.^{[^note-20]} Moreover, subject-based approaches to defining a field is already familiar from our standard understandings of, for example, ethics, metaphysics, and epistemology. To be sure, the appeal of a subject-based characterization depends in large part on whether it picks out anything of interest. The body of work gestured at in this entry makes the case for that conception.
+Current linguistic convention suggests that a subject-based characterization of the field is preferable. Construing the field as defined by subject matter—i.e., *philosophy that is concerned with Latinxs*—gets the right results in the cases mentioned above. That is, non-Latinxs can do Latinx philosophy, and Latinxs can do philosophy that isn’t Latinx philosophy.<sup>[^note-20]</sup> Moreover, subject-based approaches to defining a field is already familiar from our standard understandings of, for example, ethics, metaphysics, and epistemology. To be sure, the appeal of a subject-based characterization depends in large part on whether it picks out anything of interest. The body of work gestured at in this entry makes the case for that conception.
 
 Why not pluralism, allowing for different construals of the scope and content of Latinx philosophy? In everyday discourse, we are prepared to allow that any number of terms admit of multiple meanings, picking out different, if sometimes overlapping things. In Southern California, “Mexican” can refer to both Mexican nationals and to *n*th-generation US citizens descended from Mexican nationals.[^note-21] Given the fact that many terms have multiple meanings, perhaps there is room for both a source-based and subject-based account of Latinx philosophy? Perhaps there is. Still, there is reason to plump for a single privileged meaning in disciplinary contexts: labels and characterizations of a nascent subject matter are the public face of the field. When a field is more mature and there are plenty of familiar and undisputed exemplars of it, the precise characterizations of a field is less pragmatically significant and more a matter of taxonomical fussiness. In light of this, there seems to be at least some reason to prefer to think of Latinx philosophy in terms of its subject matter, i.e., as philosophy concerned in some substantive way with Latinxs.
 
@@ -173,11 +174,7 @@ Still, there is reason for caution. Philosophical fights about methodology have 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latinx). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/latinx/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=latinx&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/latinx/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latinx" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/latinx/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=latinx&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/latinx/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -185,7 +182,7 @@ Still, there is reason for caution. Philosophical fights about methodology have 
 
 ## Related Entries
 
-feminist philosophy, topics: perspectives on the self | identity politics | Latin American Philosophy | Latin American Philosophy: metaphilosophical foundations | liberation, philosophy of | race
+[feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [identity politics](../i/identity-politics.md) | [Latin American Philosophy](../l/latin-american-philosophy.md) | [Latin American Philosophy: metaphilosophical foundations](../l/latin-american-metaphilosophy.md) | [liberation, philosophy of](../l/liberation.md) | [race](../r/race.md)
 
 ### Acknowledgments
 
@@ -309,7 +306,7 @@ Special thanks to Francisco Gallegos, Eduardo Mendieta, Sofia Ortiz-Hinojosa, Am
 
 [^gracia-2000-2]: Gracia, Jorge J. E and Pablo De Greiff (eds), 2000, *Hispanics/Latinos in the United States: Ethnicity, Race, and Rights*, New York: Routledge.
 
-[^gracia-2018]: Gracia, Jorge and Manuel Vargas, 2018, “Latin American Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2018), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/sum2018/entries/latin-american-philosophy/](https://plato.stanford.edu/archives/sum2018/entries/latin-american-philosophy/)>
+[^gracia-2018]: Gracia, Jorge and Manuel Vargas, 2018, “Latin American Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2018), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/sum2018/entries/latin-american-philosophy/](../l/latin-american-philosophy.md)>
 
 [^gonzález-2013]: González, María Cristina and Nora Stigol, 2013, “Gracia on Latino and Latin American Philosophy”, *The Journal of Speculative Philosophy*, 27(1): 79–90.
 
@@ -347,7 +344,7 @@ Special thanks to Francisco Gallegos, Eduardo Mendieta, Sofia Ortiz-Hinojosa, Am
 
 [^mendieta-2011]: –––, 2011, “La filosofía de los ‘Latinos’ en Estados Unidos”, in Dussel, Mendieta, & Bohórquez 2011: 518–522.
 
-[^mendieta-2016]: –––, 2016, “Philosophy of Liberation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2016/entries/liberation/](https://plato.stanford.edu/archives/win2016/entries/liberation/)>
+[^mendieta-2016]: –––, 2016, “Philosophy of Liberation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2016/entries/liberation/](../l/liberation.md)>
 
 [^mendoza-2016]: Mendoza, José Jorge, 2016, *The Moral and Political Philosophy of Immigration*, Lanham, MD: Lexington Books.
 
@@ -357,7 +354,7 @@ Special thanks to Francisco Gallegos, Eduardo Mendieta, Sofia Ortiz-Hinojosa, Am
 
 [^moraga-1981]: Moraga, Cherríe and Gloria Anzaldúa, 1981, *This Bridge Called my Back: Writings by Radical Women of Color*, Watertown, MA: Persephone Press.
 
-[^nuccetelli-2017]: Nuccetelli, Susana, 2017, “Latin American Philosophy: Metaphilosophical Foundations”, *The Stanford Encyclopedia of Philosophy* (Fall 2017), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/fall2017/entries/latin-american-metaphilosophy/](https://plato.stanford.edu/archives/fall2017/entries/latin-american-metaphilosophy/)>
+[^nuccetelli-2017]: Nuccetelli, Susana, 2017, “Latin American Philosophy: Metaphilosophical Foundations”, *The Stanford Encyclopedia of Philosophy* (Fall 2017), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/fall2017/entries/latin-american-metaphilosophy/](../l/latin-american-metaphilosophy.md)>
 
 [^nuccetelli-2009]: Nuccetelli, Susana, Ofelia Schutte, and Otvio Bueno (eds.), 2009, *A Companion to Latin American Philosophy*, Oxford, UK: Wiley-Blackwell. doi:10.1002/9781444314847
 

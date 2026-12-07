@@ -2,14 +2,14 @@
 
 > （《lewis-metaphysics》词条补充材料，源：plato.stanford.edu/entries/lewis-metaphysics/reduction.html）
 
-#### Supplement to David Lewis’s Metaphysics
+## Supplement to David Lewis’s Metaphysics
 
 ## Reduction
 
 Consider a pair of reductive claims, one scientific, the other more philosophical:
 
-- Facts about whether a physical object is *alive* reduce to facts about its chemical structure.
-- Facts about *what causes what* reduce to facts about what happens, together with facts about the fundamental laws of nature that govern what happens.
+* Facts about whether a physical object is *alive* reduce to facts about its chemical structure.
+* Facts about *what causes what* reduce to facts about what happens, together with facts about the fundamental laws of nature that govern what happens.
 
 Both claims are plausible (the first overwhelmingly so). But that pesky verb “reduce” might prompt concern. You might worry that, left unanalyzed, the notion of “reduction” is too unclear and slippery to be put to serious philosophical work. And if you are Lewis, you will have an additional worry, since you wish to see no unanalyzed *modal* notions appear as primitives in your system (and you have the reasonable suspicion that “reduction” is a modal notion). So we should consider whether there is a way to analyze “the *X*-facts reduce to the *Y*-facts” that will dispel these worries.
 
@@ -36,7 +36,6 @@ We should hold out no hope for an analysis of reduction *purely* in terms of sup
 That’s an attractive idea, but how successful it is will turn squarely on how illuminating an account can be given of the “more natural than” ordering on properties and relations. There is some room for doubt here: couldn’t it turn out that our grasp of this ordering derives from our *prior* grasp of such notions as “reduce to”, “holds in virtue of”, “is grounded in”, etc.? (Thus, properties and relations of one kind are more natural than properties and relations of another if the facts about how the latter are instantiated reduce to the facts about how the former are instantiated.) A provisional verdict, then: if Lewis wishes to do without a primitive notion of reduction, then his best bet is to complete a bit of unfinished business, producing an explicit account of the “more natural than” ordering on properties and relations. (See the supplement on uses for the natural/non-natural distinction for more discussion.)
 
 One final comment. As noted, Lewis is a reductionist about modal facts themselves. For example, he holds that facts about which propositions are *contingent* and which *non-contingent* reduce to facts about the truth or falsity of propositions at different worlds—where the question of what worlds *are*, and what it comes to for a proposition to be *true at* a world, can both be answered in non-modal terms. But if we say that modal facts reduce to non-modal facts, then we cannot mean merely that modal facts supervene on non-modal facts more “natural” than those modal facts. The worry is not one of circularity: for Lewis can define the apparently modal expression “supervene on” in non-modal terms. It is rather that supervenience, in this case, is utterly trivial. Consider the modal facts about which propositions are contingent. For Lewis, no two possible worlds differ with respect to whether a given proposition *P* is contingent. A fortiori, no two worlds differ in this respect without differing in… *any other respect you care to mention*. So it is quite empty to say that the modal facts about which propositions are contingent supervene on some more natural, non-modal facts. Thus, for Lewis’s reductionist claim about modality to be genuinely informative, it must be understood in some other way. (See Lewis 1986e, esp. pp. 86ff.)
-
 
 ## Notes（原文脚注，引自主文）
 

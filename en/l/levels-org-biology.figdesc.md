@@ -2,7 +2,7 @@
 
 > （《levels-org-biology》词条补充材料，源：plato.stanford.edu/entries/levels-org-biology/figdesc.html）
 
-#### Supplement to Levels of Organization in Biology
+## Supplement to Levels of Organization in Biology
 
 ## Long descriptions for some figures in Levels of Organization in Biology
 

@@ -2,7 +2,7 @@
 
 > （《logic-inductive》词条补充材料，源：plato.stanford.edu/entries/logic-inductive/appendix2.html）
 
-#### Supplement to Inductive Logic
+## Supplement to Inductive Logic
 
 ## Appendix 2
 
@@ -26,10 +26,10 @@ For all statements $A$, $B$, and $C$ in $L$:
 
 Here are the theorems stated in the main text, together with their derivations.
 
-- $P[\neg A \mid C] = 1 - P[A \mid C]$, unless $P[D \mid C] = 1$ for every statement $D$. *Proof*: From axioms 3 and 5 we have $1 = P[A \vee \neg A \mid C] = P[A \mid C] + P[\neg A \mid C]$, so $1 - P[A \mid C] = P[\neg A \mid C]$, *unless* $P[D \mid C] = 1$ for all statements $D$.
-- If $(C \cdot B) \vDash A$, then $P[A \mid C] \ge P[B \mid C]$. *Proof*: Suppose that $(C \cdot B) \vDash A$. Then (it’s a theorem of deductive logic that) $C \vDash \neg (B \cdot \neg A)$. So, from axioms 2 and 5 we have, *unless* $P[D \mid C] = 1$ for all statements $D$, $1 \ge P[B \vee \neg A \mid C] =$ $P[B \mid C] + P[\neg A \mid C] =$ $P[B \mid C] + 1 - P[A \mid C]$, so $0 \ge P[B \mid C] - P[A \mid C]$, so $P[A \mid C] \ge P[B \mid C]$.
-- If $(C \cdot B) \vDash A$ and $(C \cdot A) \vDash B$, then $P[A \mid C] = P[B \mid C]$. *Proof*: Follows directly from Theorem 2.
-- Let $A_1$, $A_2$, …, $A_n$ be $n$ statements such that, for each pair of them $A_i$ and $A_j$, $C \vDash \neg(A_i \cdot A_j)$. Then $P[(A_1 \vee (A_2 \vee (A_3 \vee (\ldots \vee (A_{n-1} \vee A_n)\ldots)))) \mid C] =$ $P[A_1 \mid C] + P[A_2 \mid C] + \ldots + P[A_n \mid C]$, unless $P[D \mid C] = 1$ for every statement $D$. *Proof*: Follows by mathematical induction on the number $n$ of disjuncts. Axiom 5 is the basis case, where $n = 2$. The induction hypothesis is to suppose it holds for $n = k$ disjuncts. Then show that it holds for $n = k+1$ disjuncts. By the induction hypothesis it holds for the $k$ disjuncts $A_2$, …, $A_{k+1}$. And it holds for the two disjuncts consisting of $A_1$ and the sentence $(A_2 \vee (A_3 \vee (\ldots \vee (A_{k} \vee A_{k+1}) \ldots)))$. So it holds for all $k+1$ disjuncts.
+* $P[\neg A \mid C] = 1 - P[A \mid C]$, unless $P[D \mid C] = 1$ for every statement $D$. *Proof*: From axioms 3 and 5 we have $1 = P[A \vee \neg A \mid C] = P[A \mid C] + P[\neg A \mid C]$, so $1 - P[A \mid C] = P[\neg A \mid C]$, *unless* $P[D \mid C] = 1$ for all statements $D$.
+* If $(C \cdot B) \vDash A$, then $P[A \mid C] \ge P[B \mid C]$. *Proof*: Suppose that $(C \cdot B) \vDash A$. Then (it’s a theorem of deductive logic that) $C \vDash \neg (B \cdot \neg A)$. So, from axioms 2 and 5 we have, *unless* $P[D \mid C] = 1$ for all statements $D$, $1 \ge P[B \vee \neg A \mid C] =$ $P[B \mid C] + P[\neg A \mid C] =$ $P[B \mid C] + 1 - P[A \mid C]$, so $0 \ge P[B \mid C] - P[A \mid C]$, so $P[A \mid C] \ge P[B \mid C]$.
+* If $(C \cdot B) \vDash A$ and $(C \cdot A) \vDash B$, then $P[A \mid C] = P[B \mid C]$. *Proof*: Follows directly from Theorem 2.
+* Let $A_1$, $A_2$, …, $A_n$ be $n$ statements such that, for each pair of them $A_i$ and $A_j$, $C \vDash \neg(A_i \cdot A_j)$. Then $P[(A_1 \vee (A_2 \vee (A_3 \vee (\ldots \vee (A_{n-1} \vee A_n)\ldots)))) \mid C] =$ $P[A_1 \mid C] + P[A_2 \mid C] + \ldots + P[A_n \mid C]$, unless $P[D \mid C] = 1$ for every statement $D$. *Proof*: Follows by mathematical induction on the number $n$ of disjuncts. Axiom 5 is the basis case, where $n = 2$. The induction hypothesis is to suppose it holds for $n = k$ disjuncts. Then show that it holds for $n = k+1$ disjuncts. By the induction hypothesis it holds for the $k$ disjuncts $A_2$, …, $A_{k+1}$. And it holds for the two disjuncts consisting of $A_1$ and the sentence $(A_2 \vee (A_3 \vee (\ldots \vee (A_{k} \vee A_{k+1}) \ldots)))$. So it holds for all $k+1$ disjuncts.
 
 Here is an alternative, weaker-looking collection of axioms for conditional probability. This axiomatzation does not even assume that the probability values lie between 0 and 1. Rather, that can be proved from these axioms. Indeed, all of the above standard axioms (and theorems) can be proved from these axioms.
 

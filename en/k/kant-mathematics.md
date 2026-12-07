@@ -1,4 +1,5 @@
 # Kant’s Philosophy of Mathematics
+
 **First published Fri Jul 19, 2013; substantive revision Wed Aug 11, 2021**
 
 *Shabel, Lisa*
@@ -87,21 +88,17 @@ References to Kant’s texts follow the pagination of the Academy edition (*Gesa
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-mathematics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-mathematics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-mathematics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-mathematics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Kant: Overview of the Academy Edition](https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/AcadEd.htm), full description of *Kant*’*s Gesammelte Schriften*.
-- [Kant on the Web](http://staffweb.hkbu.edu.hk/ppp/Kant.html)
-- [North American Kant Society](https://northamericankantsociety.org)
+* [Kant: Overview of the Academy Edition](https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/AcadEd.htm), full description of *Kant*’*s Gesammelte Schriften*.
+* [Kant on the Web](http://staffweb.hkbu.edu.hk/ppp/Kant.html)
+* [North American Kant Society](https://northamericankantsociety.org)
 
 ## Related Entries
 
-analysis | analytic/synthetic distinction | *a priori* justification and knowledge | Kant, Immanuel: critique of metaphysics | Kant, Immanuel: philosophical development | Kant, Immanuel: philosophy of science | Kant, Immanuel: transcendental arguments | Kant, Immanuel: views on space and time | mathematics, philosophy of
+[analysis](../a/analysis.md) | [analytic/synthetic distinction](../a/analytic-synthetic.md) | [*a priori* justification and knowledge](../a/apriori.md) | [Kant, Immanuel: critique of metaphysics](../k/kant-metaphysics.md) | [Kant, Immanuel: philosophical development](../k/kant-development.md) | [Kant, Immanuel: philosophy of science](../k/kant-science.md) | [Kant, Immanuel: transcendental arguments](../k/kant-transcendental.md) | [Kant, Immanuel: views on space and time](../k/kant-spacetime.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md)
 
 ## Notes（原文脚注）
 

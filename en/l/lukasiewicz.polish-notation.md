@@ -2,7 +2,7 @@
 
 > （《lukasiewicz》词条补充材料，源：plato.stanford.edu/entries/lukasiewicz/polish-notation.html）
 
-#### Supplement to Jan Łukasiewicz
+## Supplement to Jan Łukasiewicz
 
 ## Łukasiewicz's Parenthesis-Free or Polish Notation
 
@@ -29,7 +29,7 @@ which have different truth-conditions: the former is true and the latter false w
 The most frequently employed connectives in this notation, with their infix counterparts, are given with their simplest formulas:
 
 > | Name | Letter | Polish | Infix |
-> | --- | --- | --- | --- |
+> | ---- | ------ | ------ | ----- |
 > | Implication | $C$ | $Cpq$ | $(p \rightarrow q)$ |
 > | Conjunction | $K$ | $Kpq$ | $(p \wedge q)$ |
 > | Disjunction | $A$ | $Apq$ | $(p \vee q)$ |

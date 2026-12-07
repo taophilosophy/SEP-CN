@@ -1,4 +1,5 @@
 # Lady Damaris Masham
+
 **First published Tue Jan 14, 2003; substantive revision Wed Nov 25, 2020**
 
 *Hutton, Sarah*
@@ -55,19 +56,15 @@ Her correspondence with Jean Le Clerc gives some insight into her views on relig
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lady-masham). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lady-masham/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lady-masham&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lady-masham/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lady-masham" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lady-masham/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lady-masham&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lady-masham/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Project Vox](http://projectvox.org/masham-1659-1708/)
+* [Project Vox](http://projectvox.org/masham-1659-1708/)
 
 ## Related Entries
 
-Astell, Mary | Cambridge Platonists | Leibniz, Gottfried Wilhelm | Locke, John | Malebranche, Nicolas
+[Astell, Mary](../a/astell.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Locke, John](../l/locke.md) | [Malebranche, Nicolas](../m/malebranche.md)
 
 [^astell-1705]: Astell, Mary, 1705, *The Christian Religion as Professed by a Daughter of the Church*, London: R. Wilkin.
 

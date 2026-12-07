@@ -1,4 +1,5 @@
 # Justus Lipsius
+
 **First published Mon Aug 23, 2004; substantive revision Fri Mar 1, 2019**
 
 *Papy, Jan*
@@ -133,20 +134,16 @@ It should be emphasized that Lipsius did not seek to develop a new philosophy bu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justus-lipsius). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justus-lipsius/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justus-lipsius&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/justus-lipsius/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justus-lipsius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justus-lipsius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justus-lipsius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/justus-lipsius/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Justus Lipsius](http://www.iep.utm.edu/l/lipsius.htm), by John Sellars, in *The Internet Encyclopedia of Philosophy*.
-- [Neostoicism](http://www.iep.utm.edu/n/neostoic.htm), by John Sellars, in *The Internet Encyclopedia of Philosophy*.
+* [Justus Lipsius](http://www.iep.utm.edu/l/lipsius.htm), by John Sellars, in *The Internet Encyclopedia of Philosophy*.
+* [Neostoicism](http://www.iep.utm.edu/n/neostoic.htm), by John Sellars, in *The Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Montaigne, Michel de
+[Montaigne, Michel de](../m/montaigne.md)
 
 [^opera-1613]: *Opera omnia*, published in two folio volumes at Lyons by Horace Cardon in 1613. Unofficial edition published in Antwerp in 1614 in seven quarto volumes. Official edition published by Balthasar Moretus in Antwerp in 1637 in four folio volumes, the last of which contains a detailed index compiled by Franciscus Raphelengius. A fourth edition, published in Wesel by André van Hoogenhuysen in 1675. This edition, in 8 octavo volumes, was reprinted by Olms Verlag in Hildesheim in 2003. (For a full bibliographical description of all editions of Lipsius’s works, see Ferdinand Vander Haeghen and Marie-Thérèse Lenger, *Bibliotheca Belgica: bibliographie générale des Pays-Bas,* 5 vols (Brussels: Culture et Civilisation, 1964), III: 883–1125).
 

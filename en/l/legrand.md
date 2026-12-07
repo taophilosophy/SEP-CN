@@ -1,4 +1,5 @@
 # Antoine Le Grand
+
 **First published Fri Sep 14, 2001; substantive revision Wed Jul 26, 2023**
 
 *Easton, Patricia*
@@ -59,11 +60,7 @@ In summary, Le Grand is worthy of study for his contribution to the reception an
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legrand). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/legrand/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=legrand&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/legrand/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legrand" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/legrand/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=legrand&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/legrand/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -71,7 +68,7 @@ In summary, Le Grand is worthy of study for his contribution to the reception an
 
 ## Related Entries
 
-Descartes, René | Descartes, René: epistemology | Descartes, René: physics | Malebranche, Nicolas
+[Descartes, René](../d/descartes.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: physics](../d/descartes-physics.md) | [Malebranche, Nicolas](../m/malebranche.md)
 
 [^clarke-1738]: Clarke, Samuel, 1738. *The Works*, 4 vols. Edited by B. Hoadly, London.
 

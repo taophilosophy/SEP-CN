@@ -1,26 +1,27 @@
 # Deontic Logic
+
 **First published Tue Feb 7, 2006; substantive revision Mon Nov 23, 2026**
 
 *McNamara, Paul, Van De Putte, Frederik*
 
 Deontic logic[^note-1] is a branch of logic that has been the most concerned with the contribution that the following sorts of notions make to what follows from what (or what supports what, more generally):[^note-2]
 
-- permissible (permitted)
-- impermissible (forbidden, prohibited)
-- obligatory (duty, required)
-- omissible (non-obligatory)
-- optional
-- non-optional
-- must
-- ought
-- supererogatory (beyond the call)
-- indifferent / significant
-- the least one can do
-- better than / best / good / bad
-- claim / liberty / power / immunity
-- responsibility
-- blame / praise
-- agency / action
+* permissible (permitted)
+* impermissible (forbidden, prohibited)
+* obligatory (duty, required)
+* omissible (non-obligatory)
+* optional
+* non-optional
+* must
+* ought
+* supererogatory (beyond the call)
+* indifferent / significant
+* the least one can do
+* better than / best / good / bad
+* claim / liberty / power / immunity
+* responsibility
+* blame / praise
+* agency / action
 
 Consider
 
@@ -28,7 +29,7 @@ Consider
 
 Various things seem to follow: It is impermissible to not return your friend’s car by noon; it is obligatory to return your friend's car, it is optional to return it with a full charge, and doing the least you can do precludes buying dinner. For deontic logic, the aim is to develop accounts of the logical contribution made by the key concepts listed above.[^note-3]
 
-As a branch of logic, deontic logic is of *theoretical* interest for some of the same reasons that modal logic (the logic of necessity and possibility), is of theoretical interest. Also, although we need to be cautious about making too easy a link between deontic logic and practicality, many of the notions listed above *are* typically employed in attempting to regulate and coordinate our lives.[^note-4] For these reasons, deontic logics often directly involve topics of considerable practical significance such as morality, law, social and business organizations (their norms, as well as their normative constitution), and security systems. To that extent, studying the logic of notions with such *practical* significance adds practical significance to deontic logic itself. However, in this entry we will focus on deontic logic itself, rather than its applications and practical relevance.
+As a branch of logic, deontic logic is of *theoretical* interest for some of the same reasons that [modal logic](../l/logic-modal.md) (the logic of necessity and possibility), is of theoretical interest. Also, although we need to be cautious about making too easy a link between deontic logic and practicality, many of the notions listed above *are* typically employed in attempting to regulate and coordinate our lives.[^note-4] For these reasons, deontic logics often directly involve topics of considerable practical significance such as morality, law, social and business organizations (their norms, as well as their normative constitution), and security systems. To that extent, studying the logic of notions with such *practical* significance adds practical significance to deontic logic itself. However, in this entry we will focus on deontic logic itself, rather than its applications and practical relevance.
 
 In Section 1 of this entry, we note certain simple formal relationships between the first six concepts in our initial list above, following the many-centuries old tradition of comparing (and contrasting) basic deontic notions (e.g., obligation, permission) with modal notions (e.g., necessity and possibility). In Section 2, we turn to a benchmark system of symbolic deontic logic, one that quickly became a reference point. In Section 3, we examine a closely related approach that reframes deontic notions by “reducing” them to pure modal notions coupled with a so-called “deontic constant”. In a sense, the approaches discussed in Sections 2 and 3 might be said to stand in the shadow of modal logic. In Section 4, we turn to developments in deontic logic that emerged in the attempt to grapple with conditionalized deontic claims, and here deontic logic comes more fully into its own. In Sections 5 and 6 we turn to a variety of perceived inadequacies of the benchmark systems introduced in Sections 1–4. Section 5 focuses primarily on arguing for and specifying expansions of the limited expressive resources in the benchmark systems.[^note-5] Finally, Section 6, rather than expanding on the benchmark approaches, instead raises putative fundamental shortcomings in their modelling of the ideas they purport to represent, thereby seeking to dismantle some of the principles of the systems and/or construct new systems in their place.
 
@@ -79,7 +80,7 @@ Furthermore it is generally assumed that the following hold:
 >
 > If $p$, then $\Diamond p$ (if $p$ is true, then it is possible).
 
-These indicate that the idea of necessity here is alethic or truth-implicating. Many of the ideas above were noted in medieval times. (See, e.g., the entry on medieval theories of modality.)
+These indicate that the idea of necessity here is alethic or truth-implicating. Many of the ideas above were noted in medieval times. (See, e.g., the entry on [medieval theories of modality](../m/modality-medieval.md).)
 
 ### 1.2 The Traditional Scheme and the Modal Analogies
 
@@ -132,11 +133,11 @@ We will revisit the Traditional Scheme in a more precise and unifying way in the
 Assume again that we have a language of classical propositional logic (PC) with an infinite set of propositional variables, the truth functional operators $\neg$ and $\rightarrow$ (and perhaps any of &, $\vee$ and $\leftrightarrow$ as well), and the operator, $\OB$. SDL is then often axiomatized as follows:[^note-17]
 
 | SDL: | All tautologous formulas of the language | (TAUT) |
-| --- | --- | --- |
-|   | $\OB (p \rightarrow q) \rightarrow(\OB p \rightarrow \OB q)$ | ($\OB$-K) |
-|   | $\OB p \rightarrow \neg \OB \neg p$ | (NC) |
-|   | If $\vdash p$ and $\vdash p \rightarrow q$ then $\vdash q$ | (MP) |
-|   | If $\vdash p$ then $\vdash \OB p$ | ($\OB$-NEC) |
+| ---- | ---------------------------------------- | ------ |
+| | $\OB (p \rightarrow q) \rightarrow(\OB p \rightarrow \OB q)$ | ($\OB$-K) |
+| | $\OB p \rightarrow \neg \OB \neg p$ | (NC) |
+| | If $\vdash p$ and $\vdash p \rightarrow q$ then $\vdash q$ | (MP) |
+| | If $\vdash p$ then $\vdash \OB p$ | ($\OB$-NEC) |
 
 TAUT combined with modus ponens (MP) gives us the full inferential power of PC. $\OB$-K, which is the K-axiom common to all normal modal logics, tells us that if a material conditional is obligatory, and its antecedent is too, then so is its consequent.[^note-18] NC tells us that $p$ is obligatory only if its negation isn’t. The rule $\OB$-NEC tells us that if anything is a theorem, then the claim that that thing is obligatory is also a theorem. Note that this guarantees that something is always obligatory (even if only logical truths).[^note-19]
 
@@ -147,7 +148,7 @@ SDL can be seen as a normalized version of von Wright’s original proposal in v
 Below we list some theorems and two important derived rules of SDL.[^note-21]
 
 | $\neg \OB \bot$ | ($\OB$-OD) |
-| --- | --- |
+| --------------- | ---------- |
 | $\OB (p \amp q) \rightarrow(\OB p \amp \OB q)$ | ($\OB$-M) |
 | $\OB p \vee \OP p \vee \IM p$ | ($\OB$-Exhaustion) |
 | $\OB \top$ | ($\OB$-N) |
@@ -156,11 +157,11 @@ Below we list some theorems and two important derived rules of SDL.[^note-21]
 
 We will be discussing virtually all of these subsequently. For now, let’s indicate a few derivations. We show that $\OB$-RM is a derived rule of SDL, and note three corollaries.[^note-22]
 
-- **Show:** If $\vdash p \rightarrow q$, then $\vdash \OB p \rightarrow \OB q$. ($\OB$-RM)
-- **Proof:** Suppose $\vdash p \rightarrow q$. Then by OB-NEC, $\vdash \OB (p \rightarrow q)$, and then by $\OB$-K, $\vdash \OB p \rightarrow \OB q$.
-- **Corollary 1:** $\vdash \OB p \rightarrow \OB (p \vee q)$. (Weakening)
-- **Corollary 2:** If $\vdash p \leftrightarrow q$ then $\vdash \OB p \leftrightarrow \OB q$ ($\OB$-RE)
-- **Corollary 3:** $\vdash \OB (p \amp q) \rightarrow(\OB p \amp \OB q)$. ($\OB$-M)
+* **Show:** If $\vdash p \rightarrow q$, then $\vdash \OB p \rightarrow \OB q$. ($\OB$-RM)
+* **Proof:** Suppose $\vdash p \rightarrow q$. Then by OB-NEC, $\vdash \OB (p \rightarrow q)$, and then by $\OB$-K, $\vdash \OB p \rightarrow \OB q$.
+* **Corollary 1:** $\vdash \OB p \rightarrow \OB (p \vee q)$. (Weakening)
+* **Corollary 2:** If $\vdash p \leftrightarrow q$ then $\vdash \OB p \leftrightarrow \OB q$ ($\OB$-RE)
+* **Corollary 3:** $\vdash \OB (p \amp q) \rightarrow(\OB p \amp \OB q)$. ($\OB$-M)
 
 An alternative formulation of SDL can be found in supplement C on Alternative Axiomatization of SDL.
 
@@ -239,11 +240,11 @@ Assume that we have a language of classical modal propositional logic, with a di
 Now consider the following axiom system, “K*d*”:
 
 | K*d*: | All Tautologies | (TAUT) |
-| --- | --- | --- |
-|   | $\Box(p \rightarrow q) \rightarrow(\Box p \rightarrow \Box q)$ | (K) |
-|   | $\Diamond d$ | $(\Diamond d)$ |
-|   | If $\vdash p$ and $\vdash p \rightarrow q$ then $\vdash q$ | (MP) |
-|   | If $\vdash p$ then $\vdash \Box p$ | (NEC) |
+| ----- | --------------- | ------ |
+| | $\Box(p \rightarrow q) \rightarrow(\Box p \rightarrow \Box q)$ | (K) |
+| | $\Diamond d$ | $(\Diamond d)$ |
+| | If $\vdash p$ and $\vdash p \rightarrow q$ then $\vdash q$ | (MP) |
+| | If $\vdash p$ then $\vdash \Box p$ | (NEC) |
 
 K*d* is just the normal modal logic K with $\Diamond d$ added.[^note-34] $\Diamond d$ is interpreted as telling us that it is possible that all normative demands are met. In import when added to system K, it is similar to (though stronger than) the “No Conflicts” axiom of SDL. *All* of the Traditional Scheme’s deontic operators are easily defined derivatively once we provide “the reductive clause” for $\OB$:
 
@@ -254,7 +255,7 @@ So in K*d*, $p$ is *obligatory* if $p$ is necessitated by all normative demands 
 Proofs of SDL-ish formulas are then just K-proofs of the corresponding modal formulae involving “$d$”.[^note-35] It is well-known that all theorems of SDL are derivable in K*d* and conversely, that if some formula in the language of SDL is not a theorem of SDL, then its translation following the Kangerian reduction is also not a theorem of K*d*.[^note-36] In addition to containing all theorems of SDL, we note a few theorems that are specific to K*d* because of the non-overlapping syntactic ingredients, $d, \Box$, and $\Diamond$:
 
 | $\vdash \OB d $ | $(\OB d)$ |
-| --- | --- |
+| --------------- | --------- |
 | $\vdash \Box(p \rightarrow q) \rightarrow(\OB p \rightarrow \OB q)$ | (RM’) |
 | $\vdash \Box p \rightarrow \OB p$ | (Nec’) |
 | $\vdash \OB p \rightarrow \Diamond p$ | (“Kant’s Law”)[^note-37] |
@@ -363,7 +364,7 @@ $\neg g$.
 One obvious answer would be: just apply SDL to (1′)–(4′) above. The following table displays the difficulties in trying in to interpret the reasoning in SDL:
 
 | **First Path** | **Second Path** | **Third Path** |
-| --- | --- | --- |
+| -------------- | --------------- | -------------- |
 | (1′) $\OB g$ | (1′) $\OB g $ | (1′) $\OB g$ |
 | (2′) $\OB(g \rightarrow t)$ | (2′) $\OB(g \rightarrow t)$ | (2″) $g \rightarrow \OB t$ |
 | (3′) $\neg g \rightarrow \OB \neg t $ | (3″ ) $\OB (\neg g \rightarrow \neg t) $ | (3′) $\neg g \rightarrow \OB \neg t$ |
@@ -384,8 +385,8 @@ This analysis has been widely employed.[^note-45]
 
 With this in mind, we distinguish between two relevant types of“detachment principles” (Greenspan 1975)[^greenspan-1975] that we might ascribe to these iffy-‘*ought*’s (and *must*s):
 
-- *Factual Detachment* (FD): $p \amp \OB (q\mid p) \vdash \OB q$
-- *Deontic Detachment* (DD): $\OB p \amp \OB (q\mid p) \vdash \OB q$.[^note-46]
+* *Factual Detachment* (FD): $p \amp \OB (q\mid p) \vdash \OB q$
+* *Deontic Detachment* (DD): $\OB p \amp \OB (q\mid p) \vdash \OB q$.[^note-46]
 
 *Factual detachment* tells us that from $p$, and a deontic conditional to the effect that if $p$ then it ought to be that $q$, we can conclude that it ought to be that $q$. *Deontic Detachment* in contrast tells us that from it ought to be that $p$ and if $p$, then it ought to be that $q$, we can conclude that it ought to be that $q$. If we interpret a deontic conditional as a material conditional with an obligatory consequent (as in (3′) above), FD, but not DD is supported. Conversely, if we interpret deontic conditionals as obligatory material conditionals (as in (2′) above), DD, but not FD is supported. Although we have argued earlier that neither of these interpretations is acceptable, the contrast reveals a general problem. Unrestricted endorsement of both types of detachment is not tenable, since it leads implausibly to the conclusion that Jones is both obligated to tell (the neighbor he is coming) and obligated to not tell. Thus researchers tended to part company over which principle of the two to endorse (Loewer and Belzer 1983)[^loewer-1983].
 
@@ -403,7 +404,7 @@ One early semantic picture for the latter camp was that a sentence of the form $
 
 But one is compelled to ask those in the Deontic Detachment camp: what then is the point of such apparent conditionals if we can’t ever detach them from their apparent antecedents, and how are these conditionals related to regular ones? This seems to be the central challenge for this camp. Thus they often endorse a restricted form of factual detachment, of which the following is a representative instance:
 
-- *Restricted Factual Detachment*: $\Box p \amp \OB (q\mid p) \rightarrow \OB q$.
+* *Restricted Factual Detachment*: $\Box p \amp \OB (q\mid p) \rightarrow \OB q$.
 
 Here $\Box p$ might mean various things, for example that $p$ is physically unalterable or necessary as of this moment in history.[^note-54] Only if $p$ is settled true in some sense, can we conclude from $\OB (q\mid p)$ that $\OB q$. This certainly helps, but it still leaves us with a bit of a puzzle about why this apparent composite of a conditional and a deontic operator is actually some sort of primitive idiom.
 
@@ -469,14 +470,14 @@ We routinely talk about both what *ought to be* and what people *ought to do*. T
 
 Let us start by introducing some basics from the logical study of agency.[^note-60] Here, the idea is that we treat expressions of the type “x brings it about that” or “x sees to it that” as agent-indexed modal operators. Focusing, as we will do here, on the case of a single agent called Jane Doe, let us introduce the following notation:
 
-- $\BA$: Jane Doe brings it about that.[^note-61]
+* $\BA$: Jane Doe brings it about that.[^note-61]
 
 Then the following claims expressing Jane Doe’s agency with respect to a proposition p are to be distinguished:
 
-- $\BA p$: Jane Doe brings it about that $p$
-- $\BA \neg p$: Jane Doe brings it about that $\neg p$
-- $\neg \BA p$: Jane Doe does not bring it about that $p$
-- $\neg \BA \neg p$: Jane Doe does not bring it about that $\neg p$.
+* $\BA p$: Jane Doe brings it about that $p$
+* $\BA \neg p$: Jane Doe brings it about that $\neg p$
+* $\neg \BA p$: Jane Doe does not bring it about that $p$
+* $\neg \BA \neg p$: Jane Doe does not bring it about that $\neg p$.
 
 Plainly, if neither of the first two hold, then the conjunction of the last two holds. In such a case we might say that Jane Doe is *passive* with respect to $p$, or more adequately, passive about determining *p*’s truth value.[^note-62] Let’s introduce $\PV$ as an abbreviation for this:[^note-63]
 
@@ -495,7 +496,7 @@ $\BA p \rightarrow p$ ($\BA$-T).[^note-64]
 Taken together, these principles entail that, relative to a fixed proposition $p$ and an agent, a threefold partition emerges:
 
 | $\BA p$ | $\PV p$ | $\BA {\neg p}$ |
-| --- | --- | --- |
+| ------- | ------- | -------------- |
 
 *Fig. 13*
 
@@ -558,14 +559,14 @@ Logics that combine operators for (impersonal) obligation and agency have been v
 One way in which agency operators have been fruitfully employed is in the study of what are called *normative positions*.[^note-68] A set of normative positions is intended to describe the set of mutually exclusive and jointly exhaustive positions that a person or set of persons may be in regarding a proposition and with respect to a logic governing a set of selected primitive normative statuses and agency operators. Recall the partition regarding how Jane Doe may be positioned agentially with respect to $p$: she may either bring about $p$, bring about its negation, or be passive with respect to $p$. Now also recall our partition with respect obligation from Section 1:
 
 | $\OB p$ | $\PE p \amp \PE {\neg p}$ | $\IM {p}$ |
-| --- | --- | --- |
+| ------- | ------------------------- | --------- |
 
 *Fig. 14*
 
 We might consider “merging” these two partitions, as it were, and try to get a representation of the possible ways Jane Doe may be positioned normatively with respect to her agency regarding $p$. Given certain choices of logic for $\BA$ and for $\OB$, we obtain a set of mutually exclusive and exhaustive “normative positions”:
 
 | $\OB \BA p$ | $\OB \BA \neg p$ | $\OB \PV p$ | $\PE \BA p$ $\PE \BA \neg p$ $\PE \PV p$ | $\PE \BA p$ $\PE \BA \neg p$ $\OB \neg \PV p$ | $\PE \BA p$ $\OB \neg \BA \neg p$ $\PE \PV p$ | $\OB \neg \BA p$ $\PE \BA \neg p$ $\PE \PV p$ |
-| --- | --- | --- | --- | --- | --- | --- |
+| ----------- | ---------------- | ----------- | ---------------------------------------- | --------------------------------------------- | --------------------------------------------- | --------------------------------------------- |
 
 #### 5.2.4 Challenges to the Meinong-Chisholm Analysis
 
@@ -639,7 +640,7 @@ The I/O-logic framework has proven useful in a number of respects: it puts factu
 
 We often apply terms such as “must”, “ought”, and “can” to actions rather than to states of affairs. For instance, we would say that “Jimmy must tie his shoelaces”, rather than “it is obligatory (for Jimmy) that Jimmy’s shoelaces are tied”. Likewise, we make claims such as “Jack must get the groceries” and “you can turn left here”. In each of these three examples, it seems we signal the deontic status of a certain action— *an agent-initiated way of changing* the current world, or bringing it into a different state. However, the by now common reading of SDL—deviating from von Wright’s original interpretation (recall supplement B, von Wright’s 1951a System and SDL)[^wright-1951a], has it that we can always apply the deontic modals to propositions instead.
 
-Various semantics have been developed in which deontic terms are applied directly to actions, conceived as transitions between states in a Kripke-model. For instance, following the reduction of SDL to alethic modal logic (cf. Section 3), Meyer 1988 adds an Andersonian “violation” constant V to propositional dynamic logic (PDL). In this framework, [*α*]V expresses that executing the action *α* necessarily leads to a violation, hence, “*α* is forbidden”. Where $-\alpha$ denotes the negation of action *α*, [$-\alpha$]V then represents that *α* is obligatory.[^note-81] Note that intuitively, this formula can be read as: “whenever *α* is not carried out, a violation occurs”. Alternatively, one may define a notion of *strong* permissibility of an action *α*, by introducing a Kangerian constant “OK” and expressing that *α* is strongly permissible by [*α*]OK. This means, intuitively, that whenever one executes the action *α*, then one is guaranteed to end up in a world that is deontically acceptable (no violation occurs).[^note-82]
+Various semantics have been developed in which deontic terms are applied directly to actions, conceived as transitions between states in a Kripke-model. For instance, following the reduction of SDL to alethic modal logic (cf. Section 3), Meyer 1988 adds an Andersonian “violation” constant V to [propositional dynamic logic](../l/logic-dynamic.md) (PDL). In this framework, [*α*]V expresses that executing the action *α* necessarily leads to a violation, hence, “*α* is forbidden”. Where $-\alpha$ denotes the negation of action *α*, [$-\alpha$]V then represents that *α* is obligatory.[^note-81] Note that intuitively, this formula can be read as: “whenever *α* is not carried out, a violation occurs”. Alternatively, one may define a notion of *strong* permissibility of an action *α*, by introducing a Kangerian constant “OK” and expressing that *α* is strongly permissible by [*α*]OK. This means, intuitively, that whenever one executes the action *α*, then one is guaranteed to end up in a world that is deontically acceptable (no violation occurs).[^note-82]
 
 Meyer’s analysis reduces the deontic status of a given action (at a given state w) to the occurrence of violations in its terminal states (reachable from w through that action), giving rise to so-called “goal norms”. In contrast, one may also consider “process norms” that concern all the intermediate states that are “passed by” when carrying out a given action at a state. Deontic logics of the latter type have been proposed in van der Meyden 1996; see Broersen 2004, Kulicki and Trypuz 2017, Canavotto and Giordani 2019 for discussions of this distinction.
 
@@ -723,9 +724,9 @@ In effect this means that once one has conflicting obligations, everything is ob
 
 As for $\OB$-N and $\OB$-RM, this problem can be tackled in various ways. Let us start with those who develop conflict-tolerant deontic logics, by giving up one or more of the aforementioned principles. This gives rise to three distinct classes of such logics:
 
-- *Non-aggregative deontic logics*, which invalidate $\OB$-C (aka the Aggregation rule for OB). Here, the classical example is the logic $\bP$ (see, e.g., Goble 2003)[^goble-2003], which is characterized by various semantics that weaken specific features of SDL’s possible worlds-semantics.
-- *Inheritance-free deontic logics*, or logics that only satisfy a weakened form of $\OB$-RM. Here, Goble’s DPM-systems (Goble 2005)[^goble-2005] are particularly well-studied.
-- *Paraconsistent (and possibly relevant) deontic logics*, which refute the *Ex Falso Quodlibet* principle that underlies deontic explosion. These logics preserve the full “modal part” of SDL, at the cost of giving up on classicality for negation. Semantically, such logics can be obtained by allowing for non-classical (or so-called “impossible”) worlds in which, e.g., both $p$ and $\neg p$ can be true.
+* *Non-aggregative deontic logics*, which invalidate $\OB$-C (aka the Aggregation rule for OB). Here, the classical example is the logic $\bP$ (see, e.g., Goble 2003)[^goble-2003], which is characterized by various semantics that weaken specific features of SDL’s possible worlds-semantics.
+* *Inheritance-free deontic logics*, or logics that only satisfy a weakened form of $\OB$-RM. Here, Goble’s DPM-systems (Goble 2005)[^goble-2005] are particularly well-studied.
+* *Paraconsistent (and possibly relevant) deontic logics*, which refute the *Ex Falso Quodlibet* principle that underlies deontic explosion. These logics preserve the full “modal part” of SDL, at the cost of giving up on classicality for negation. Semantically, such logics can be obtained by allowing for non-classical (or so-called “impossible”) worlds in which, e.g., both $p$ and $\neg p$ can be true.
 
 However, giving up on any of these three principles may be too drastic. Suppose, e.g., that, apart from the obligations (1) and (2) mentioned above, I also face the obligation to visit Tom ($t$), and in case I visit Tom, to hand him over a letter from Jane ($l$). So we have as premises $\OB j$, $\OB \neg j$, $\OB t$, $\OB (t \rightarrow l)$. Suppose moreover that $t$ and $l$ are perfectly compatible with either of $j$ or $\neg j$. Then any of the three above-mentioned strategies would still invalidate the inference to $\OB l$: we can no longer infer that I ought to hand over the letter.
 
@@ -768,21 +769,17 @@ Although there are notable accomplishments in deontic logic, and some problems c
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-deontic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-deontic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-deontic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-deontic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-deontic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-deontic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-deontic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-deontic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Parfit, Derek, 1988, “What We Together Do”, unpublished but widely distributed typescript. [[Parfit unpublished available online](https://philpapers-org.stanford.idm.oclc.org/rec/PARWWT-3)]
-- [DeonticLogic.Org](https://icr.uni.lu/deonticlogic/index.html),
-- [FormalEthics.Org](https://formalethics.org/)
+* Parfit, Derek, 1988, “What We Together Do”, unpublished but widely distributed typescript. [[Parfit unpublished available online](https://philpapers-org.stanford.idm.oclc.org/rec/PARWWT-3)]
+* [DeonticLogic.Org](https://icr.uni.lu/deonticlogic/index.html),
+* [FormalEthics.Org](https://formalethics.org/)
 
 ## Related Entries
 
-actualism and possibilism in ethics | logic: conditionals | logic: modal | logic: normative status of | logic: preference | logic: propositional dynamic | logic: relevance | Mally, Ernst: deontic logic | moral dilemmas | reasoning: moral | square of opposition | value: incommensurable
+[actualism and possibilism in ethics](../a/actualism-possibilism-ethics.md) | [logic: conditionals](../l/logic-conditionals.md) | [logic: modal](../l/logic-modal.md) | [logic: normative status of](../l/logic-normative.md) | [logic: preference](../l/logic-preference.md) | [logic: propositional dynamic](../l/logic-dynamic.md) | [logic: relevance](../l/logic-relevance.md) | [Mally, Ernst: deontic logic](../m/mally-deontic.md) | [moral dilemmas](../m/moral-dilemmas.md) | [reasoning: moral](../r/reasoning-moral.md) | [square of opposition](../s/square.md) | [value: incommensurable](../v/value-incommensurable.md)
 
 ### Acknowledgments
 
@@ -818,7 +815,7 @@ Various people have helped with this and prior renditions. We thank Ruth Barcan 
 
 [^note-14]: Likewise for adding contingency and non-contingency to the modal square. For important new work on developing theories generalizing squares of opposition and oppositional relations, see for example Moretti 2004 and Béziau & Payette 2012, Béziau 2012, and the many references there, as well as the conference series [World Congress on the Square of Opposition](https://www.square-of-opposition.org/).
 
-[^note-15]: The logic of Mally 1926 endorsed the first formula above. Mally reluctantly embraced it since it followed from premises that seemed faultless to him. See the entry on Mally’s deontic logic.
+[^note-15]: The logic of Mally 1926 endorsed the first formula above. Mally reluctantly embraced it since it followed from premises that seemed faultless to him. See the entry on [Mally’s deontic logic](../m/mally-deontic.md).
 
 [^note-16]: In a monadic system one can easily *define* dyadic deontic operators *of sorts* Hintikka 1971. For example, we might define “deontic implication” as $\OB (p \rightarrow q)$ . We will consider non-monadic systems in Section 4.
 
@@ -858,7 +855,7 @@ and although the exhaustiveness clause is tautological, as are the last two conj
 
 [^note-29]: Von Wright 1951b and Prior 1955 [1962] (already in 1ˢᵗ ed., 1955). The first person known to informally endorse a simplified version of the possible world semantics we are about to describe was Leibniz. See Lenzen 2004.
 
-[^note-30]: A cluster of others also devised similar semantic frameworks around the same time. See Wolenski 1990, Copeland 2002, and Goldblatt 2006 for excellent overviews, as well as the entry on modern origins of modal logic.
+[^note-30]: A cluster of others also devised similar semantic frameworks around the same time. See Wolenski 1990, Copeland 2002, and Goldblatt 2006 for excellent overviews, as well as the entry on [modern origins of modal logic](../l/logic-modal-origins.md).
 
 [^note-31]: The worlds related to $i$ by $A$ are also often called “ideal worlds”. We will return to this terminology later.
 
@@ -866,7 +863,7 @@ and although the exhaustiveness clause is tautological, as are the last two conj
 
 [^note-33]: Kanger 1957 [1971] (circulating in 1950 as a manuscript) and Anderson 1958, 1967.
 
-[^note-34]: K is the basic (weakest) normal modal logic. (See Chellas 1980, or the entry modal logic.)[^chellas-1980] Traditionally, and in keeping with the intended interpretation of modal operators when employed for the reduction, the underlying modal logic had T as a theorem, indicating that necessity is here truth-implicating. We begin with K instead because T generates a system *stronger* than SDL. We will look at the addition of T shortly. Åqvist 2002 is an excellent source on the meta-theory of the relationship between SDL-ish deontic logics and corresponding Andersonian-Kangerian modal logics, as well as the main dyadic (primitive conditional operator) versions of these logics. Smiley 1963 is a landmark in the comparative study of such deontic systems.
+[^note-34]: K is the basic (weakest) normal modal logic. (See Chellas 1980, or the entry [modal logic](../l/logic-modal.md).) Traditionally, and in keeping with the intended interpretation of modal operators when employed for the reduction, the underlying modal logic had T as a theorem, indicating that necessity is here truth-implicating. We begin with K instead because T generates a system *stronger* than SDL. We will look at the addition of T shortly. Åqvist 2002 is an excellent source on the meta-theory of the relationship between SDL-ish deontic logics and corresponding Andersonian-Kangerian modal logics, as well as the main dyadic (primitive conditional operator) versions of these logics. Smiley 1963 is a landmark in the comparative study of such deontic systems.
 
 [^note-35]: First consider the very simple proof of a mixed formula $\OB d$: By PC, we have $d \rightarrow d$ as a theorem. Then by NEC, it follows that $\Box(d \rightarrow d)$, that is, $\OB d$. Next consider a proof of a key formula of SDL, NC, $\OB p \rightarrow \neg \OB \neg p$. As usual, in proofs with deontic operators, we make free use of the rules and theorems that carry over from the normal modal logic K. For reductio, assume $\neg(\OB p \rightarrow \neg \OB \neg p)$, that is,
 
@@ -886,9 +883,9 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-39]: By T, $\vdash \Box(d \rightarrow p) \rightarrow(d \rightarrow p)$. Then by PC, we get $\vdash d \rightarrow[\Box(d \rightarrow p) \rightarrow p]$. From this, by NEC, we have $\vdash \Box(d \rightarrow[\Box(d \rightarrow p) \rightarrow p])$, that is, $\OB (\OB p \rightarrow p)$, by definition of $\OB$.
 
-[^note-40]: Anderson was famous as a founding figure in relevance logic (Anderson 1967)[^anderson-1967], and along with using strict implication, $\Box(p \rightarrow q)$, he also explored the use of a relevant (and thus neither material nor strict) implication, $\Rightarrow$, to express the reduction as: $\OB p \eqdf \neg p \Rightarrow s$. (See Anderson 1967 , where a system called “R” of “relevant implication” is favored. A bit more on this can be found within the entry on Mally’s deontic logic. See further references there.)[^anderson-1967] These alternatives reﬂect the fact that there is an issue in both Kanger’s and Anderson’s strict necessitation (or entailment) approaches of just what notion of “necessity” is involved in claiming that meetings all normative demands (or avoiding the sanction) in some sense *necessitates* p.
+[^note-40]: Anderson was famous as a founding figure in [relevance logic](../l/logic-relevance.md) (Anderson 1967)[^anderson-1967], and along with using strict implication, $\Box(p \rightarrow q)$, he also explored the use of a relevant (and thus neither material nor strict) implication, $\Rightarrow$, to express the reduction as: $\OB p \eqdf \neg p \Rightarrow s$. (See Anderson 1967 , where a system called “R” of “relevant implication” is favored. A bit more on this can be found within the entry on [Mally’s deontic logic](../m/mally-deontic.md). See further references there.) These alternatives reﬂect the fact that there is an issue in both Kanger’s and Anderson’s strict necessitation (or entailment) approaches of just what notion of “necessity” is involved in claiming that meetings all normative demands (or avoiding the sanction) in some sense *necessitates* p.
 
-[^note-41]: Note that this means that, for generality, we assume that what is possible may vary from one world to another. This is standard in this sort of semantics for modal logics. For example, if we wanted to model physical possibility and necessity, what is physically possible for our world, may not be so for some other logically possible world with different fundamental physical laws than ours. By adding certain constraints, we can generate a picture where what is possible does not vary at all from one world to another. See the entry on modal logic.
+[^note-41]: Note that this means that, for generality, we assume that what is possible may vary from one world to another. This is standard in this sort of semantics for modal logics. For example, if we wanted to model physical possibility and necessity, what is physically possible for our world, may not be so for some other logically possible world with different fundamental physical laws than ours. By adding certain constraints, we can generate a picture where what is possible does not vary at all from one world to another. See the entry on [modal logic](../l/logic-modal.md).
 
 [^note-42]: More explicitly, since $\OB p \eqdf \Box(d \rightarrow p)$, we need only look at $\Box(d \rightarrow p)$. The latter will be true at a world $i$, iff $(d \rightarrow p)$ is true at all the $i$-accessible worlds. But given the truth-conditions for the material conditional “$\rightarrow$“, that just amounts to saying $p$ is true at all those $i$-accessible worlds (if any) where $d$ is true, which in turn holds iff $p$ is true at all the $i$-accessible worlds falling within DEM, i.e., at their intersection (which is non-empty by strong seriality). Similarly for the other deontic operators.
 
@@ -912,7 +909,7 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-52]: As Makinson 1993 notes, it was also a forerunner of semantics for defeasible conditionals generally (cf. “if $p$, normally $q$”).
 
-[^note-53]: In Benthem, Grossi, & Liu 2014, it is shown how Hansson-style deontic operators are definable in a richer language featuring normal modal operators that talk about “what is true at all worlds at least as good as the present one”. There, detachment is modeled as a dynamic operation: the formula $\OB (p\mid q) \rightarrow[!q]\OB p$ expresses that, if $p$ is obligatory conditional on $q$, then a public announcement of $q$ makes $p$ obligatory simpliciter. Liu 2011 provides an impressively systematic exploration of these and related ideas. See the entry on dynamic epistemic logic for an introduction to dynamic operations (including public announcements) on possible worlds models.
+[^note-53]: In Benthem, Grossi, & Liu 2014, it is shown how Hansson-style deontic operators are definable in a richer language featuring normal modal operators that talk about “what is true at all worlds at least as good as the present one”. There, detachment is modeled as a dynamic operation: the formula $\OB (p\mid q) \rightarrow[!q]\OB p$ expresses that, if $p$ is obligatory conditional on $q$, then a public announcement of $q$ makes $p$ obligatory simpliciter. Liu 2011 provides an impressively systematic exploration of these and related ideas. See the entry on [dynamic epistemic logic](../d/dynamic-epistemic.md) for an introduction to dynamic operations (including public announcements) on possible worlds models.
 
 [^note-54]: The idea is perhaps implicit in B. Hansson 1969 [1971]; it is argued for explicitly in Greenspan 1975, and adopted by many since.
 
@@ -982,7 +979,7 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-87]: Jackson 1985 argues for an approach to “ought to be” that links it to counterfactuals, and he informally explores its semantics and logic; Goble 1990a makes a similar case for “good” and “bad” (as well as “ought”), formally tying these to logical features of counterfactuals explicitly. Goble 1990b contains the main technical details and axiomatization of this approach.
 
-[^note-88]: Interestingly, the debate on the validity of RM also intersects with the issue of “actualism” and “possibilism” as these terms are used in ethical theory. Roughly, *possibilism* is the view that I ought to bring about $p$ if $p$ is part of the best overall outcome I *could* bring about, even if the goodness of this overall outcome, depends on all sorts of other things that I *would* not in fact bring about, were I to bring about $p$. In contrast, *actualism* is the view that I ought to bring about $p$ if doing so *would* in fact be better than not doing so, and this of course can crucially depend on what else I would do (ideally or not) were I to bring about $p$. (For more, see the entry on actualism and possibilism in ethics.)
+[^note-88]: Interestingly, the debate on the validity of RM also intersects with the issue of “actualism” and “possibilism” as these terms are used in ethical theory. Roughly, *possibilism* is the view that I ought to bring about $p$ if $p$ is part of the best overall outcome I *could* bring about, even if the goodness of this overall outcome, depends on all sorts of other things that I *would* not in fact bring about, were I to bring about $p$. In contrast, *actualism* is the view that I ought to bring about $p$ if doing so *would* in fact be better than not doing so, and this of course can crucially depend on what else I would do (ideally or not) were I to bring about $p$. (For more, see the entry on [actualism and possibilism in ethics](../a/actualism-possibilism-ethics.md).)
 
 [^note-89]: Segerberg 1971 is seminal, and the second part of Chellas 1980 is a widely cited accessible overview, with explicit ties to deontic logic. Pacuit 2017 is a more recent overview with a focus on various applications of the neighborhood semantic framework. See also Anglberger et al. 2015 and Van De Putte 2016 for recent use of neighbourhood semantics (invalidating **O**B-RM) in the context of deontic logic.
 

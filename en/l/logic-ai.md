@@ -1,4 +1,5 @@
 # Logic-Based Artificial Intelligence
+
 **First published Wed Aug 27, 2003; substantive revision Tue Feb 27, 2024**
 
 *Thomason, Richmond*
@@ -179,9 +180,9 @@ Of these theorems, we mention one in particular, which will be used in Section 4
 
 We define a default proof process $T_0,T_1,\ldots$ for $\langle W,D\rangle$, relative to $T^*$, as follows.
 
-- Let $T_0 = W$.
-- If no default rule in $D$ is nonvacuously applicable to $T_i$ relative to $T^*$, then $T_{i+1} = \text{Th}_{\text{\small{FOL}}}(T_i)$, the logical closure in FOL of $T_i$.
-- Otherwise, choose some default rule $A$ ; $B_1 ,\ldots ,B_m\leadsto C$ that is nonvacuously applicable to $T_i$ relative to $T^*$, and let $T_{i+1} = \text{Th}_{\text{\small{FOL}}}(T_i\cup \{C\})$.
+* Let $T_0 = W$.
+* If no default rule in $D$ is nonvacuously applicable to $T_i$ relative to $T^*$, then $T_{i+1} = \text{Th}_{\text{\small{FOL}}}(T_i)$, the logical closure in FOL of $T_i$.
+* Otherwise, choose some default rule $A$ ; $B_1 ,\ldots ,B_m\leadsto C$ that is nonvacuously applicable to $T_i$ relative to $T^*$, and let $T_{i+1} = \text{Th}_{\text{\small{FOL}}}(T_i\cup \{C\})$.
 
 In other words, as long as we can nonvacuously close the stage we are working on under an applicable default, we do so; otherwise, we do nothing. A theorem of Reiter’s says that, under these circumstances:
 
@@ -335,7 +336,7 @@ The Yale Shooting Anomaly involves three actions: load, shoot, and wait. A propo
 Causal information regarding the axioms is formalized as follows.
 
 | **Load:** | $\forall s(\Holds(\Loaded, \ttResult(\load, s))$ |
-| --- | --- |
+| --------- | ------------------------------------------------ |
 | **Shoot 1:** | $\forall s (\Holds(\Loaded, s)\ \rightarrow$ $\Holds(\lnot \Alive, \ttResult(\shoot, s)))$ |
 | **Shoot 2:** | $\forall s (\Holds(\Loaded, s)\ \rightarrow$ $\Holds(\lnot \Loaded, \ttResult(\shoot, s)))$ |
 
@@ -344,7 +345,7 @@ There is no Wait Axiom.
 We will formalize the inertial reasoning in this scenario using Reiter’s default logic. The set $D$ of defaults for this theory consists of all instances of the inertial schema $\mathbf{IR}$. In the initial situation, Fred is alive and the pistol is unloaded.
 
 | **IC1:** | $\Holds(\Alive, s_0)$ |
-| --- | --- |
+| -------- | --------------------- |
 | **IC2:** | $\lnot\Holds(\Loaded, s_0)$ |
 
 The monotonic theory $W$ of the scenario consists of: (1) the action axioms **Load**, **Shoot 1** and **Shoot 2** and (2) the initial conditions $\mathbf{IC1}$ and $\mathbf{IC2}$.
@@ -354,12 +355,12 @@ Let $s_1=\ttResult(\load, s_0),$ $s_2=\ttResult(\mathsf{wait}, s_1)$, and $s_3=\
 The Yale Shooting Anomaly involves the action sequence load; wait; shoot, passing from $\rs_0$ to $\rs_3$, as follows.
 
 | $\rs_0$ | $\ttload$ $\rightarrow$ | $\rs_1$ | $\ttwait$ $\rightarrow$ | $\rs_2$ | $\ttshoot$ $\rightarrow$ | $\rs_3$ |
-| --- | --- | --- | --- | --- | --- | --- |
+| ------- | ----------------------- | ------- | ----------------------- | ------- | ------------------------ | ------- |
 
 It is an anomaly—a challenge to a naive theory of inertia—because default logic allows an extension according to which the pistol is unloaded and Fred is alive in the final situation $s_3$. The anomalous extension is pictured as follows.
 
 | $\ttAlive$ $\lnot\ttLoaded$ $\rs_0$ | $\ttload$ $\rightarrow$ | $\ttAlive$ $\ttLoaded$ $\rs_1$ | $\ttwait$ $\rightarrow$ | $\ttAlive$ $\lnot\ttLoaded$ $\rs_2$ | $\ttshoot$ $\rightarrow$ | $\ttAlive$ $\lnot\ttLoaded$ $\rs_3$ |
-| --- | --- | --- | --- | --- | --- | --- |
+| ----------------------------------- | ----------------------- | ------------------------------ | ----------------------- | ----------------------------------- | ------------------------ | ----------------------------------- |
 
 In narrative form, what happens in this extension is this. At first, Fred is alive and the pistol is unloaded. After loading, the pistol is loaded and Fred remains alive. After waiting, the pistol becomes unloaded and Fred remains alive. Shooting is then vacuous because the pistol is unloaded. So finally, after shooting, Fred remains alive and the pistol remains unloaded.
 
@@ -424,7 +425,7 @@ Although it is not evident, Turner’s account of preferred models turns out to 
 The axioms that specify the effects of actions treat these effects as caused; for instance, the axiom schema for loading would read as follows:
 
 > | **Causal-Load:** | $[c]\Holds(\Loaded, \ttResult(\load, s))$[^note-25] |
-> | --- | --- |
+> | ---------------- | --------------------------------------------------- |
 
 Ramifications of the immediate effects of actions are also treated as caused. And there are two nonmonotonic inertial axiom schemata:
 
@@ -529,7 +530,7 @@ Research in computer science is almost entirely driven by the availability of fu
 Borrowing the idea from other areas of computer science, the commonsense community has sought to develop suites of “benchmark problems”: to publicize problems that are difficult but not impossibly difficult and to encourage the creation of solutions and their comparison. Probably the best-documented problem to date is Ernest Davis’ “egg-cracking problem.” This is formulated as follows in [the Common Sense Problem Page](http://www-formal.stanford.edu/leora/commonsense/).
 
 > A cook is cracking a raw egg against a glass bowl. Properly performed, the impact of the egg against the edge of the bowl will crack the eggshell in half. Holding the egg over the bowl, the cook will separate the two halves of the shell with his fingers, enlarging the crack, and the contents of the egg will fall gently into the bowl. The end result is that the entire contents of the egg will be in the bowl, with the egg unbroken, and that the two halves of the shell are in the cook’s fingers.
-
+>
 > *Variants:* What happens if: The cook brings the egg to impact very quickly? Very slowly? The cook lays the egg in the bowl and exerts steady pressure with his hand? The cook, having cracked the egg, attempts to peel it off its contents like a hard-boiled egg? The bowl is made of looseleaf paper? Of soft clay? The bowl is smaller than the egg? The bowl is upside down? The cook tries this procedure with a hard-boiled egg? With a coconut? With an M&M?
 
 Along with the problem itself three solutions are posted: Shanahan 2004, Lifschitz 1998a, and a version of Morgenstern 2001. Comparing the solutions is instructive—similarities outweigh differences. All the authors think of this as a planning problem, and use versions of the Situation Calculus or the Event Calculus in the formalization. Each axiomatization is modular, with, for instance, separate modules devoted to the relevant geometrical and material properties. Each author provides a “proof of concept” for the formalization by showing that the axioms support a proof of the correctness of a plan to crack the egg in the simple case. None of the authors considers all of Davis’ elaborations of the problem, but the axioms are framed with elaboration in mind and some elaborations are considered. It isn’t clear whether any of the authors actually implemented their formalization (for instance, using a theorem prover, an animation, or a robot controller).
@@ -598,23 +599,19 @@ The proceedings of the Knowledge Representation and Reasoning conferences provid
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-ai). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-ai/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-ai&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-ai/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-ai" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-ai/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-ai&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-ai/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Stanford Formal Reasoning Group, [Formal Reasoning Group Web Pages](http://www-formal.stanford.edu).
-- John McCarthy, [John McCarthy’s Web Pages](http://www-formal.stanford.edu/jmc/).
-- Stanford Computer Science, [John McCarthy’s Posthumous Stanford Pages](http://jmc.stanford.edu/).
-- Leora Morgenstern, [Common Sense Problem Page](http://www-formal.stanford.edu/leora/commonsense/).
-- Toronto Cognitive Robotics Group, [Toronto Cognitive Robotics Pages](http://www.cs.toronto.edu/cogrobo/main/).
+* Stanford Formal Reasoning Group, [Formal Reasoning Group Web Pages](http://www-formal.stanford.edu).
+* John McCarthy, [John McCarthy’s Web Pages](http://www-formal.stanford.edu/jmc/).
+* Stanford Computer Science, [John McCarthy’s Posthumous Stanford Pages](http://jmc.stanford.edu/).
+* Leora Morgenstern, [Common Sense Problem Page](http://www-formal.stanford.edu/leora/commonsense/).
+* Toronto Cognitive Robotics Group, [Toronto Cognitive Robotics Pages](http://www.cs.toronto.edu/cogrobo/main/).
 
 ## Related Entries
 
-conditionals | frame problem | logic: non-monotonic | reasoning: automated
+[conditionals](../c/conditionals.md) | [frame problem](../f/frame-problem.md) | [logic: non-monotonic](../l/logic-nonmonotonic.md) | [reasoning: automated](../r/reasoning-automated.md)
 
 ### Acknowledgments
 
@@ -1090,7 +1087,7 @@ I am grateful to John McCarthy, who read an early draft of this article and prov
 
 [^reiter-2001]: Reiter, Raymond, 2001, *Knowledge in Action: Logical Foundations for Specifying and Implementing Dynamical Systems*, Cambridge, Massachusetts: The MIT Press.
 
-[^rendsvig-2022]: Rendsvig, Rasmus and Symons,John 2022, “Epistemic logic”, in *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward M. Zalta (ed.), URL =[https://plato.stanford.edu/archives/spr2022/entries/logic-epistemic/“](https://plato.stanford.edu/archives/spr2022/entries/logic-epistemic/).
+[^rendsvig-2022]: Rendsvig, Rasmus and Symons,John 2022, “Epistemic logic”, in *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward M. Zalta (ed.), URL =[https://plato.stanford.edu/archives/spr2022/entries/logic-epistemic/“](../l/logic-epistemic.md).
 
 [^renz-1999]: Renz, Jochen and Nebel, Bernhard, 1999, ”On the complexity of qualitative spatial reasoning: A maximal tractable fragment of the region connection calculus“, *Artificial Intelligence*, 108(1–2): 69–123.
 
@@ -1120,7 +1117,7 @@ I am grateful to John McCarthy, who read an early draft of this article and prov
 
 [^shanahan-2004]: Shanahan, Murray, 2004, ”An attempt to formalise a non-trivial benchmark problem in common sense reasoning“, *Artificial Intelligence*, 153(1–2): 141–165.
 
-[^shanahan-2009]: Shanahan, Murray, 2009, ”The Frame Problem“, *The Stanford Encyclopedia of Philosophy* (Winter 2009 Edition), Edward N. Zalta (ed.), URL $= \langle$[https://plato.stanford.edu/archives/win2009/entries/frame-problem/](https://plato.stanford.edu/archives/win2009/entries/frame-problem/)$\rangle$.
+[^shanahan-2009]: Shanahan, Murray, 2009, ”The Frame Problem“, *The Stanford Encyclopedia of Philosophy* (Winter 2009 Edition), Edward N. Zalta (ed.), URL $= \langle$[https://plato.stanford.edu/archives/win2009/entries/frame-problem/](../f/frame-problem.md)$\rangle$.
 
 [^shoham-1988]: Shoham, Yoav, 1988, *Reasoning About Change: Time and Causation From the Standpoint of Artificial Intelligence*, Cambridge, Massachusetts: The MIT Press.
 
@@ -1148,7 +1145,7 @@ I am grateful to John McCarthy, who read an early draft of this article and prov
 
 [^straßer-2014]: Straßer, Christian, 2014, *Adaptive Logic and Defeasible Reasoning: Applications in Argumentation, Normative Reasoning and Default Reasoning*, Berlin: Springer Verlag.
 
-[^straßer-2019]: Straßer, Christian, and Antonelli, G. Aldo, 2019, ”Non-Monotonic Logic“, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL $= \langle$[https://plato.stanford.edu/archives/win2012/entries/logic-nonmonotonic/](https://plato.stanford.edu/archives/win2012/entries/logic-nonmonotonic/)$\rangle$.
+[^straßer-2019]: Straßer, Christian, and Antonelli, G. Aldo, 2019, ”Non-Monotonic Logic“, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL $= \langle$[https://plato.stanford.edu/archives/win2012/entries/logic-nonmonotonic/](../l/logic-nonmonotonic.md)$\rangle$.
 
 [^thielscher-1989]: Thielscher, Michael, 1989, ”Ramification and causality“, *Artificial Intelligence*, 89(1–2): 317–364.
 

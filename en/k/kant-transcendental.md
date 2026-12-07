@@ -1,4 +1,5 @@
 # Kant’s Transcendental Arguments
+
 **First published Fri Aug 21, 2009; substantive revision Sat Oct 24, 2026**
 
 *Pereboom, Derk*
@@ -283,7 +284,7 @@ Despite these sorts of challenges, the aspiration to forge transcendental argume
 
 ## 4. Contemporary Practical Transcendental Arguments
 
-Kant ethical writings (1785, 1788) feature several widely and intensely discussed transcendental arguments (see the entry Kant’s moral philosophy). As in metaphysics and epistemology, in recent times anti-skeptical transcendental arguments have also been developed in the practical sphere.
+Kant ethical writings (1785, 1788) feature several widely and intensely discussed transcendental arguments (see the entry [Kant’s moral philosophy](../k/kant-moral.md)). As in metaphysics and epistemology, in recent times anti-skeptical transcendental arguments have also been developed in the practical sphere.
 
 One of P. F. Strawson’s most influential works is his essay on moral responsibility, “Freedom and Resentment” (Strawson 1962)[^strawson-1962]. The reasoning in this article has not traditionally been interpreted as a transcendental argument, but recently Justin Coates has made a strong case for such a reading (Coates 2017; cf. Pereboom 2016)[^coates-2017][^pereboom-2016]. In Coates’s account, the argument begins with the premise to which the moral responsibility skeptic would agree, that meaningful adult interpersonal relationships are possible for us. It continues by pointing out that relationships of this sort require that the participants show each other good will and respect, and that they be justified in expecting this of one another. Expectations for good will and respect in turn require susceptibility to the reactive attitudes, such as moral resentment, indignation, and gratitude, and in particular, justified expectations for good will and respect presuppose that the participants are apt recipients of these reactive attitudes. But to be an apt target of the reactive attitudes is just what it is to be a morally responsible agent. Consequently, that we are morally responsible agents is a necessary condition of the possibility for us of meaningful adult interpersonal relationships.
 
@@ -318,19 +319,15 @@ The legacy of the arguments such as the Transcendental Deduction and the Refutat
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-transcendental). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-transcendental/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-transcendental&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-transcendental/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-transcendental" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-transcendental/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-transcendental&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-transcendental/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), including many links to other sites and e-texts, maintained by Stephen Palmquist.
+* [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), including many links to other sites and e-texts, maintained by Stephen Palmquist.
 
 ## Related Entries
 
-Kant, Immanuel | Kant, Immanuel: account of reason | Kant, Immanuel: aesthetics and teleology | Kant, Immanuel: and Hume on causality | Kant, Immanuel: and Hume on morality | Kant, Immanuel: and Leibniz | Kant, Immanuel: conceptualism/nonconceptualism | Kant, Immanuel: critique of metaphysics | Kant, Immanuel: moral philosophy | Kant, Immanuel: philosophical development | Kant, Immanuel: philosophy of religion | Kant, Immanuel: philosophy of science | Kant, Immanuel: social and political philosophy | Kant, Immanuel: theory of judgment | Kant, Immanuel: transcendental idealism | Kant, Immanuel: view of mind and consciousness of self | Kant, Immanuel: views on space and time | transcendental arguments
+[Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: account of reason](../k/kant-reason.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Kant, Immanuel: and Hume on causality](../k/kant-hume-causality.md) | [Kant, Immanuel: and Hume on morality](../k/kant-hume-morality.md) | [Kant, Immanuel: and Leibniz](../k/kant-leibniz.md) | [Kant, Immanuel: conceptualism/nonconceptualism](../k/kant-conceptualism.md) | [Kant, Immanuel: critique of metaphysics](../k/kant-metaphysics.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Kant, Immanuel: philosophical development](../k/kant-development.md) | [Kant, Immanuel: philosophy of religion](../k/kant-religion.md) | [Kant, Immanuel: philosophy of science](../k/kant-science.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [Kant, Immanuel: theory of judgment](../k/kant-judgment.md) | [Kant, Immanuel: transcendental idealism](../k/kant-transcendental-idealism.md) | [Kant, Immanuel: view of mind and consciousness of self](../k/kant-mind.md) | [Kant, Immanuel: views on space and time](../k/kant-spacetime.md) | [transcendental arguments](../t/transcendental-arguments.md)
 
 [^gesammelte-1902]: *Gesammelte Schriften*, *Koniglichen Preussischen Academie der Wissenschaften* (ed.), 29 Volumes, Berlin: Walter de Gruyter *et al.*, 1902–
 
@@ -492,7 +489,7 @@ Kant, Immanuel | Kant, Immanuel: account of reason | Kant, Immanuel: aesthetics 
 
 [^mclear-2015]: –––, 2015. “Two Kinds of Unity in the Critique of Pure Reason,” *Journal of the History of Philosophy*, 53(1), pp. 79–110.
 
-[^mclear-2025]: –––, 2025. “Kantian Conceptualism/Nonconceptualism,” *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/entries/kant-conceptualism/](https://plato.stanford.edu/entries/kant-conceptualism/)>
+[^mclear-2025]: –––, 2025. “Kantian Conceptualism/Nonconceptualism,” *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/entries/kant-conceptualism/](../k/kant-conceptualism.md)>
 
 [^melnick-1973]: Melnick, A., 1973., *Kant’s Analogies of Experience*, Chicago: University of Chicago Press.
 
@@ -558,7 +555,7 @@ Kant, Immanuel | Kant, Immanuel: account of reason | Kant, Immanuel: aesthetics 
 
 [^stern-2000]: –––, 2000. *Transcendental Arguments and Scepticism: Answering the Question of Justification*, Oxford: Oxford University Press.
 
-[^stern-2023]: Stern R., and T. Cheng, 2023. “Transcendental Arguments,” *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta, (ed.), URL = <[https://plato.stanford.edu/entries/transcendental-arguments/](https://plato.stanford.edu/entries/transcendental-arguments/)>
+[^stern-2023]: Stern R., and T. Cheng, 2023. “Transcendental Arguments,” *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta, (ed.), URL = <[https://plato.stanford.edu/entries/transcendental-arguments/](../t/transcendental-arguments.md)>
 
 [^stern-1999a]: Stern, R. (ed.), 1999a. *Transcendental Arguments*, Oxford: Oxford University Press.
 

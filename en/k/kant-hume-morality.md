@@ -1,4 +1,5 @@
 # Kant and Hume on Morality
+
 **First published Wed Mar 26, 2008; substantive revision Fri Aug 19, 2022**
 
 *Wilson, Eric Entrican, Denis, Lara*
@@ -219,22 +220,18 @@ Many other works are also relevant to Kant’s moral philosophy. We cite or disc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-hume-morality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-hume-morality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-hume-morality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-hume-morality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-hume-morality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-hume-morality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-hume-morality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-hume-morality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Wood, Allen W., 2005b, “[Kant’s History of Ethics](http://web.stanford.edu/~allenw/webpapers/KantsHistory.doc)”, available from the author’s Stanford University homepage (Word doc).
-- [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), maintained by Steve Palmquist.
-- [Immanuel Kant Links](http://comp.uark.edu/~rlee/semiau96/kantlink.html), maintained by Richard Lee.
-- [David Hume Links](http://comp.uark.edu/~rlee/semiau98/humelink.html), maintained by Richard Lee.
+* Wood, Allen W., 2005b, “[Kant’s History of Ethics](http://web.stanford.edu/~allenw/webpapers/KantsHistory.doc)”, available from the author’s Stanford University homepage (Word doc).
+* [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), maintained by Steve Palmquist.
+* [Immanuel Kant Links](http://comp.uark.edu/~rlee/semiau96/kantlink.html), maintained by Richard Lee.
+* [David Hume Links](http://comp.uark.edu/~rlee/semiau98/humelink.html), maintained by Richard Lee.
 
 ## Related Entries
 
-Hume, David: moral philosophy | Hume, David: on religion | Hutcheson, Francis | justice: as a virtue | Kant, Immanuel: moral philosophy | Kant, Immanuel: philosophical development | Kant, Immanuel: philosophy of religion | Kant, Immanuel: social and political philosophy | Scottish Philosophy: in the 18th Century Scottish Philosophy: in the 18th Century |
+[Hume, David: moral philosophy](../h/hume-moral.md) | [Hume, David: on religion](../h/hume-religion.md) | [Hutcheson, Francis](../h/hutcheson.md) | [justice: as a virtue](../j/justice-virtue.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Kant, Immanuel: philosophical development](../k/kant-development.md) | [Kant, Immanuel: philosophy of religion](../k/kant-religion.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) |
 
 [^an-1998]: *An Enquiry concerning the Principles of Morals*, Tom L. Beauchamp (ed.), Oxford: Oxford University Press, 1998. [Originally published in 1751.] (Cited as according to section, part [if any], and paragraph number.)
 

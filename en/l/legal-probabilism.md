@@ -1,4 +1,5 @@
 # Legal Probabilism
+
 **First published Tue Jun 8, 2021**
 
 *Urbaniak, Rafal, Di Bello, Marcello*
@@ -28,7 +29,7 @@ Standard probability theory consists of three axioms:
 *Table 1*
 
 | Axiom | In words | In symbols |
-| --- | --- | --- |
+| ----- | -------- | ---------- |
 | Non-negativity | The probability of any proposition $A$ is greater than or equal to 0. | $\Pr(A)\geq 0$ |
 | Normality | The probability of any logical tautology is 1. | If $\models A$, then $\Pr(A)=1$ |
 | Additivity | The probability of the disjunction of two propositions $A$ and $B$ is the sum of their respective probabilities, provided the two propositions are logically incompatible. | If $\models \neg (A \wedge B)$, then $\Pr(A\vee B)=\Pr(A)+\Pr(B)$ |
@@ -39,7 +40,7 @@ $$\Pr(A \pmid B)= \frac{\Pr(A \wedge B)}{\Pr(B)}\quad \text{ assuming \(\Pr(B)\n
 
 This notion is crucial in legal applications. The fact-finders at trial might want to know the probability of “The defendant was at the scene when the crime was committed” conditional on “Mrs. Dale asserts she saw the defendant run away from the scene”. Or they might want to know the probability of “The defendant is the source of the traces found at the crime scene” conditional on “The DNA expert asserts that the defendant’s DNA matches the traces at the scene.” In general, the fact-finders are interested in the probability of a given hypothesis $H$ about what happened conditional on the available evidence $E$, in symbols, $\Pr(H \pmid E)$.
 
-Most legal probabilists agree that the probabilities ascribed to statements that are disputed in a trial—such as “The defendant is the source of the crime traces” or “The defendant was at the crime scene when the crime was committed”—should be understood as evidence-based degrees of belief (see, for example, Cullison 1969; Kaye 1979b; Nance 2016)[^cullison-1969][^kaye-1979b][^nance-2016]. This interpretation addresses the worry that since past events did or did not happen, their probabilities should be 1 or 0. Even if the objective chances are 1 or 0, statements about past events could still be assigned different degrees of belief given the evidence available. In addition, degrees of belief are better suited than frequencies for applications to unrepeatable events, such as actions of individuals, which are often the focus of trial disputes Further engagement with these issues lies beyond the scope of this entry (for a more extensive discussion, see the entry on the interpretations of probability as well as Childers 2013; Gillies 2000; Mellor 2004; Skyrms 1966)[^childers-2013][^gillies-2000][^mellor-2004][^skyrms-1966].
+Most legal probabilists agree that the probabilities ascribed to statements that are disputed in a trial—such as “The defendant is the source of the crime traces” or “The defendant was at the crime scene when the crime was committed”—should be understood as evidence-based degrees of belief (see, for example, Cullison 1969; Kaye 1979b; Nance 2016)[^cullison-1969][^kaye-1979b][^nance-2016]. This interpretation addresses the worry that since past events did or did not happen, their probabilities should be 1 or 0. Even if the objective chances are 1 or 0, statements about past events could still be assigned different degrees of belief given the evidence available. In addition, degrees of belief are better suited than frequencies for applications to unrepeatable events, such as actions of individuals, which are often the focus of trial disputes Further engagement with these issues lies beyond the scope of this entry (for a more extensive discussion, see the entry on the [interpretations of probability](../p/probability-interpret.md) as well as Childers 2013; Gillies 2000; Mellor 2004; Skyrms 1966).
 
 Some worry that, except for obeying the axioms of probability, degrees of belief are in the end assigned in a subjective and arbitrary manner (Allen and Pardo 2019)[^allen-2019][^pardo-2019]. This worry can be alleviated by noting that degrees of belief should reflect a conscientious assessment of the evidence available which may also include empirical frequencies (see §1.2 below and the examples in ENFSI 2015)[^european-2015]. In some cases, however, the relevant empirical frequencies will not be available. When this happens, degrees of belief can still be assessed by relying on common sense and experience. Sometimes there will be no need to assign exact probabilities to every statement about the past. In such cases, the relevant probabilities can be expressed approximately with sets of probability measures (Shafer 1976; Walley 1991)[^shafer-1976][^walley-1991], probability distributions over parameter values, or intervals (see later in §1.4).
 
@@ -217,7 +218,7 @@ The posterior probability of a hypothesis given the evidence should not be confu
 
 ### 2.1 Bayes factor v. likelihood ratio
 
-The notion of strength of evidence—as distinct from prior and posterior probability—can be captured formally in a number of different ways (for a comprehensive discussion, see the entry on confirmation theory). One measure of the strength of evidence is the Bayes factor
+The notion of strength of evidence—as distinct from prior and posterior probability—can be captured formally in a number of different ways (for a comprehensive discussion, see the entry on [confirmation theory](../c/confirmation.md)). One measure of the strength of evidence is the Bayes factor
 
 $$\frac{\Pr(E \pmid H)}{\Pr(E)}$$
 
@@ -358,7 +359,7 @@ Consider now a more complex two-stain scenario. Suppose a crime was committed by
 *Table 2*
 
 | $H_p$ | $H_d$ | LR |
-| --- | --- | --- |
+| ----- | ----- | -- |
 | Smith was one of the crime scene donors. | Smith was not one of the crime scene donors. | $\frac{R}{2}$ |
 | Smith was the pillow stain donor. | Smith was not one of the crime scene donors. | $R$ |
 | Smith was the pillow stain donor. | Smith was not the pillow stain donor. | $\frac{R(2-\delta)}{2(1-\delta)}$ |
@@ -387,48 +388,27 @@ The *ancestors* of a node $X$ are all those nodes from which we can reach $X$ by
 
 The variables, which are represented by nodes and are connected by arrows, stand in relation of probabilistic dependence. To describe these relations, the graphical model is accompanied by conditional probability tables. For parentless nodes such as $H$, the tables specify the prior probabilities of all their possible states. Assuming $H$ stands for a binary random variable, with two possible states, the prior probabilities could be:
 
-*Table 3*
-
-|   | Prior |
-| --- | --- |
-| $H=\text{murderer}$ | .01 |
-| $H=\text{not.murderer}$ | .99 |
+<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"></colgroup> <caption>Table 3</caption> <thead> <tr class="header"> <td></td> <th scope="col">Prior</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black">$H=\text{murderer}$</th> <td>.01</td> </tr> <tr> <th scope="row">$H=\text{not.murderer}$</th> <td>.99</td> </tr> </tbody> </table>
 
 The .01 figure for $H=\text{murderer}$ rests on the assumption that, absent any incriminating evidence, the defendant is unlikely to be guilty. For children nodes, the tables specify their conditional probability given combinations of their parents’ states. If the variables are binary, an assignment of values for them could be:
 
-*Table 4*
+<table> <caption>Table 4</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> <th scope="col">$H=\text{not.murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$W=\text{seen}$</th> <td>.7</td> <td>.4</td> </tr> <tr> <th scope="row" style="text-align:right">$W=\text{not.seen}$</th> <td>.3</td> <td>.6</td> </tr> </tbody> </table>
 
-|   | $H=\text{murderer}$ | $H=\text{not.murderer}$ |
-| --- | --- | --- |
-| $W=\text{seen}$ | .7 | .4 |
-| $W=\text{not.seen}$ | .3 | .6 |
-
-*Table 5*
-
-|   | $H=\text{murderer}$ | $H=\text{not.murderer}$ |
-| --- | --- | --- |
-| $\BT=\text{match}$ | 1 | .063 |
-| $\BT=\text{no.match}$ | 0 | .937 |
+<table> <caption>Table 5</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> <th scope="col">$H=\text{not.murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\BT=\text{match}$</th> <td>1</td> <td>.063</td> </tr> <tr> <th scope="row" style="text-align:right">$\BT=\text{no.match}$</th> <td>0</td> <td>.937</td> </tr> </tbody> </table>
 
 According to the tables above, even if the defendant is not the culprit, the eyewitness testimony would still incriminate him with probability of .4, while the blood evidence with probability equal to only .063. The blood type frequency estimate is realistic (Lucy 2013: 141)[^lucy-2013], and so are the conditional probabilities for the eyewitness identification. As expected, eyewitness testimony is assumed to be less trustworthy than blood match evidence (but for complications about assessing eyewitness testimony, see Wixted and Wells 2017; Urbaniak et al. 2020)[^urbaniak-2020][^urbaniak-2020-2][^wixted-2017].
 
-The three probability tables above are all that is needed to define the probability distribution. The tables do not specify probabilistic dependencies between nodes that are not in a relation of child/parent, such as *BT* and $W$. Since there is no arrow between them, nodes *BT* and $W$ are assumed to be independent conditional on $H$, that is, $\Pr(W \pmid H)=\Pr(W \pmid H \wedge \BT)$. This fact represents, as part of the structure of the network, the independence between eyewitness testimony and blood evidence. A generalization of this fact is the so-called Markov condition (see the textbook by Neapolitan [2004] and the supplement on Bayesian networks of the entry on artificial intelligence.)
+The three probability tables above are all that is needed to define the probability distribution. The tables do not specify probabilistic dependencies between nodes that are not in a relation of child/parent, such as *BT* and $W$. Since there is no arrow between them, nodes *BT* and $W$ are assumed to be independent conditional on $H$, that is, $\Pr(W \pmid H)=\Pr(W \pmid H \wedge \BT)$. This fact represents, as part of the structure of the network, the independence between eyewitness testimony and blood evidence. A generalization of this fact is the so-called Markov condition (see the textbook by Neapolitan [2004] and the supplement on Bayesian networks of the entry on [artificial intelligence](../a/artificial-intelligence.md).)
 
 While the Bayesian network above—comprising a directed acyclic graph along with probability tables—is simple, a correct intuitive assessment of the probability of the hypothesis given the evidence is already challenging. Try to guess the probability that the defendant committed the murder ($H=\text{murderer}$) given the following states of the evidence:
 
-- The suspect’s blood type matches the crime stain but information about the witness is unavailable.
-- The suspect’s blood type matches the crime stain but the witness says they did not see the suspect near the crime scene.
-- The suspect’s blood type matches the crime stain and the witness says they saw the suspect near the crime scene.
+* The suspect’s blood type matches the crime stain but information about the witness is unavailable.
+* The suspect’s blood type matches the crime stain but the witness says they did not see the suspect near the crime scene.
+* The suspect’s blood type matches the crime stain and the witness says they saw the suspect near the crime scene.
 
 Already at this level of complexity, calculations by hand become cumbersome. In contrast, software for Bayesian networks (see, for example, the $\textsf{R}$ package $\textsf{bnlearn}$ developed by Marco Scutari and described in Scutari and Denis 2015)[^scutari-2015] will easily give the following results:
 
-*Table 6*
-
-|   | $H=\text{murderer}$ |
-| --- | --- |
-| $\BT=\text{match},W=?$ | .138 |
-| $\BT=\text{match},W=\text{not.seen}$ | .074 |
-| $\BT=\text{match}, W=\text{seen}$ | .219 |
+<table> <caption>Table 6</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\BT=\text{match},W=?$</th> <td>.138</td> </tr> <tr> <th scope="row" style="text-align:right">$\BT=\text{match},W=\text{not.seen}$</th> <td>.074</td> </tr> <tr> <th scope="row" style="text-align:right">$\BT=\text{match}, W=\text{seen}$</th> <td>.219</td> </tr> </tbody> </table>
 
 Perhaps surprisingly the posterior probability of $H$ = murderer is about .22 even when both pieces of evidence are incriminating ($\BT=\text{match}, W=\text{seen}$).
 
@@ -457,7 +437,7 @@ When multiple items of evidence depend on one another—as may happen in many le
 ![four nodes labeled H, D, C1, and C2. An arrow goes from D to C2; another arrow from H to C2; a third from H to C1; and a fourth from C1 to C2.](../assets/legal-probabilism/fig5.svg)
 
 | Node | Proposition |
-| --- | --- |
+| ---- | ----------- |
 | H | Defendant present at the scene |
 | C1 | Camera 1 captures image of a matching person |
 | C2 | Camera 2 captures image of a matching person |
@@ -492,7 +472,7 @@ According to the calculation by Fenton and Neil (2013 [2018]) (see their paper f
 *Table 8*
 
 | Evidence (cumulative) | $\Pr(\textrm{Clark guilty})$ |
-| --- | --- |
+| --------------------- | ---------------------------- |
 | A bruising | .2887 |
 | A no signs of disease | .3093 |
 | B bruising | .6913 |
@@ -578,7 +558,7 @@ This inequality serves to identify the probability threshold that should be met 
 
 *Figure 8* [An extended description of figure 8 is in the supplement.]
 
-This analysis only considers the costs of mistaken decisions, but leaves out the benefits associated with correct decisions. More comprehensive analyses would consider both (Lillquist 2002; Laudan and Saunders 2009)[^laudan-2009][^lillquist-2002], but the basic insight would remain the same. Trial decision-making is viewed as one instrument among others for maximizing overall social welfare (Posner 1973)[^posner-1973]. On this account of proof standards, the stringency of the threshold depends on costs and benefits, and thus different cases may require different thresholds. Cases in which the charge is more serious than others—say, murder compared to petty theft—may require higher thresholds so long as the cost of a mistaken decision against the defendant is more significant. Whether or not standards of proof should vary in this way is debated (Kaplow 2012; Picinali 2013; see also the entry on the legal concept of evidence)[^kaplow-2012][^picinali-2013].
+This analysis only considers the costs of mistaken decisions, but leaves out the benefits associated with correct decisions. More comprehensive analyses would consider both (Lillquist 2002; Laudan and Saunders 2009)[^laudan-2009][^lillquist-2002], but the basic insight would remain the same. Trial decision-making is viewed as one instrument among others for maximizing overall social welfare (Posner 1973)[^posner-1973]. On this account of proof standards, the stringency of the threshold depends on costs and benefits, and thus different cases may require different thresholds. Cases in which the charge is more serious than others—say, murder compared to petty theft—may require higher thresholds so long as the cost of a mistaken decision against the defendant is more significant. Whether or not standards of proof should vary in this way is debated (Kaplow 2012; Picinali 2013; see also the entry on [the legal concept of evidence](../e/evidence-legal.md)).
 
 The standard “proof beyond a reasonable doubt” is often paired with the Blackstone ratio, the principle that it is better that ten guilty defendants go free rather than even just one innocent be convicted. The exact ratio is in fact a matter of controversy (Volokh 1997)[^volokh-1997]. It is tempting to think that, say, the .9 threshold guarantees a 1:9 ratio between false convictions and false acquittals. But this would be hasty for at least two reasons. First, probabilistic thresholds affect the expected rate of mistaken decisions. The actual rate may deviate from its expected value (Kaye 1999)[^kaye-1999]. Second, if the threshold is .9, *at most* 10% of decision against defendants are expected to be mistaken (false convictions) and *at most* 90% of the decisions in favor of the defendant are expected to be mistaken (false acquittals). The exact ratio will depend on the probabilities assigned to defendants and how they are distributed (Allen 2014)[^allen-2014]. What can be said, in general, is that the threshold that minimizes the expected rate of incorrect decisions overall, no matter the underlying distribution, lies at .5 (see Kaye 1982, 1999; Cheng & Pardo 2015 for a proof)[^cheng-2015][^kaye-1982][^kaye-1999].
 
@@ -646,7 +626,7 @@ Finally, legal probabilists can reformulate probabilistic standards of proof usi
 
 ## 7. Further Objections
 
-Aside from the paradoxes of naked statistical evidence, the conjunction paradox is one of the most widely discussed objections against legal probabilism. This section examines this paradox together with a few other objections. Many of these objections can be traced back to the seminal work of Cohen (1977)[^cohen-1977] who also leveled criticisms against Bayesian epistemology more generally (for further discussion, see Earman 1992; Bovens and Hartmann 2004; Bradley 2015 and the entry on Bayesian epistemology)[^bovens-2004][^bradley-2015][^earman-1992].
+Aside from the paradoxes of naked statistical evidence, the conjunction paradox is one of the most widely discussed objections against legal probabilism. This section examines this paradox together with a few other objections. Many of these objections can be traced back to the seminal work of Cohen (1977)[^cohen-1977] who also leveled criticisms against Bayesian epistemology more generally (for further discussion, see Earman 1992; Bovens and Hartmann 2004; Bradley 2015 and the entry on [Bayesian epistemology](../e/epistemology-bayesian.md)).
 
 ### 7.1 The difficulty about conjunction
 
@@ -670,9 +650,9 @@ $$\frac{\Pr(b \pmid B)}{\Pr(b \pmid \neg B)}.$$
 
 Cheng (2012)[^cheng-2012] provides another probability-based solution to the conjunction paradox. He argues that the standard of proof in civil cases should require that the plaintiff’s hypothesis be comparatively more probable on the evidence than the defendant’s hypothesis. On this account, the probability of $A\wedge B$ given the overall evidence in a case should be compared with the probability of the alternative hypotheses given the same evidence. The alternatives to be considered are as follows:
 
-- $A\wedge \neg B$,
-- $\neg A \wedge B$, and
-- $\neg A \wedge \neg B$.
+* $A\wedge \neg B$,
+* $\neg A \wedge B$, and
+* $\neg A \wedge \neg B$.
 
 Given suitable assumptions, the probabilities of these alternatives will fall below the probability of $A\wedge B$ provided $A$ and $B$, individually, are supported by the evidence. So whenever the standard of proof is met for individual claims $A$ and $B$, the standard should also be met for the composite claim $A \wedge B$. Kaplow (2014)[^kaplow-2014] advances a similar argument. Urbaniak (2019)[^urbaniak-2019] points out that Cheng splits the defense hypothesis into three sub-cases, $A\wedge \neg B$, $\neg A \wedge B$, and $\neg A \wedge \neg B$, but does not consider the alternative $\neg (A \wedge B)$. The probability of $\neg (A \wedge B)$ may actually exceed that of $A\wedge B$. If $\neg (A \wedge B)$ is the alternative hypothesis, the standard might not be met for the composite claim $A \wedge B$, even when the standard is met for individual claims $A$ and $B$ (for another critique of Cheng’s approach, see Allen & Stein 2013)[^allen-2013][^allen-2013-2].
 
@@ -754,9 +734,9 @@ Statistical analyses of the evidence in Shonubi were published after the case wa
 
 Besides Shonubi, many other cases raise the reference class or model selection in their own way. Just to list a few:
 
-- *Vuyanich v. Republic National Bank* involved race and sex discrimination allegation. The case involved nine different expert witnesses deploying various statistical analyses. The case ended with a 127-page opinion.
-- *E.E.O.C. v. Federal Reserve Bank of Richmond* was a similar case, where the appropriateness of various methods for group comparisons and the choice of level of aggregation for the analysis of employment data was at play.
-- *Gulf South Insulation v. U.S. Consumer Product Safety Commission* was related to banning the use of urea-formaldehyde foam insulation. The difficulty lied in the choice of a risk assessment model to calculate the risk of increased incidence of cancer.
+* *Vuyanich v. Republic National Bank* involved race and sex discrimination allegation. The case involved nine different expert witnesses deploying various statistical analyses. The case ended with a 127-page opinion.
+* *E.E.O.C. v. Federal Reserve Bank of Richmond* was a similar case, where the appropriateness of various methods for group comparisons and the choice of level of aggregation for the analysis of employment data was at play.
+* *Gulf South Insulation v. U.S. Consumer Product Safety Commission* was related to banning the use of urea-formaldehyde foam insulation. The difficulty lied in the choice of a risk assessment model to calculate the risk of increased incidence of cancer.
 
 These cases are interesting as well as complicated. They are discussed in some detail in Fienberg (1989)[^fienberg-1989].
 
@@ -766,29 +746,25 @@ These cases are interesting as well as complicated. They are discussed in some d
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-probabilism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/legal-probabilism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=legal-probabilism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/legal-probabilism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-probabilism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/legal-probabilism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=legal-probabilism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/legal-probabilism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Journals that publish widely on law and probability
 
-- [*Law, Probability and Risk*](https://academic.oup.com/lpr)
-- [*Jurimetrics*](https://www.americanbar.org/groups/science_technology/publications/jurimetrics/)
-- [*The International Journal of Evidence & Proof*](https://journals.sagepub.com/home/epj)
-- [*Artificial Intelligence and Law*](https://www.springer.com/journal/10506)
+* [*Law, Probability and Risk*](https://academic.oup.com/lpr)
+* [*Jurimetrics*](https://www.americanbar.org/groups/science_technology/publications/jurimetrics/)
+* [*The International Journal of Evidence & Proof*](https://journals.sagepub.com/home/epj)
+* [*Artificial Intelligence and Law*](https://www.springer.com/journal/10506)
 
 ### Other Resources
 
-- [Bayes and the Law](https://sites.google.com/site/bayeslegal/home), a site containing a list of cases involving the use of probability, not currently maintained.
-- [Legal Probabilism with Bayesian Networks and R](https://rfl-urbaniak.github.io/LegalProbabilismBNs/), a website that describes the R code used to generate the Bayesian networks in this entry as well as more mathematical details.
+* [Bayes and the Law](https://sites.google.com/site/bayeslegal/home), a site containing a list of cases involving the use of probability, not currently maintained.
+* [Legal Probabilism with Bayesian Networks and R](https://rfl-urbaniak.github.io/LegalProbabilismBNs/), a website that describes the R code used to generate the Bayesian networks in this entry as well as more mathematical details.
 
 ## Related Entries
 
-abduction | Bayes’ Theorem | confirmation | epistemology, formal | epistemology: Bayesian | evidence: the legal concept of | legal reasoning: interpretation and coherence in
+[abduction](../a/abduction.md) | [Bayes’ Theorem](../b/bayes-theorem.md) | [confirmation](../c/confirmation.md) | [epistemology, formal](../f/formal-epistemology.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [evidence: the legal concept of](../e/evidence-legal.md) | [legal reasoning: interpretation and coherence in](../l/legal-reas-interpret.md)
 
 ### Acknowledgments
 

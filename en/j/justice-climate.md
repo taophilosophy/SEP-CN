@@ -1,17 +1,18 @@
 # Climate Justice
+
 **First published Thu Jun 4, 2020**
 
 *Caney, Simon*
 
 There is overwhelming evidence that human activities are changing the climate system.[^note-1] The emission of greenhouse gases is resulting in increased temperatures, rising sea-levels, and severe weather events (such as storm surges). These climatic changes raise a number of issues of justice. These include (but are not limited to) the following
 
-- How do we assess the impacts of climate change?
-- What climate responsibilities do current generations have to future generations?
-- How should political actors take into account the risks and uncertainties involved in climate projections?
-- Who has what responsibilities to address climate change?
-- Given that there is a limited “greenhouse gas budget” how should it be distributed?
-- What constraints should regulate and constrain climate policies?
-- Given high levels of noncompliance with climate responsibilities how should we make trade-offs between competing principles of climate justice?
+* How do we assess the impacts of climate change?
+* What climate responsibilities do current generations have to future generations?
+* How should political actors take into account the risks and uncertainties involved in climate projections?
+* Who has what responsibilities to address climate change?
+* Given that there is a limited “greenhouse gas budget” how should it be distributed?
+* What constraints should regulate and constrain climate policies?
+* Given high levels of noncompliance with climate responsibilities how should we make trade-offs between competing principles of climate justice?
 
 Before considering these normative issues, it is important to introduce some scientific terms. Climate scientists often refer to “mitigation” and “adaptation”. *Mitigation* involves either reducing the emission of greenhouse gases or creating greenhouse gas sinks (which absorb greenhouse gases), or both. *Adaptation* involves making changes to people’s context so that they can cope better with a world undergoing climatic changes. Examples of adaptation might be constructing buildings that can cope better with extreme heat, or building seawalls that can cope with storm surges. It is arguable that this typology is incomplete. Suppose that humans do not mitigate by enough so the climate system continues to change; and suppose that human societies also fail to implement the necessary adaptation policies and so people are unable to enjoy the kinds of lives to which they are entitled. Then, many would argue, they are entitled to compensation.
 
@@ -41,7 +42,7 @@ One question of justice that arises is “What account of persons” interests s
 
 Others, by contrast, have argued that higher temperatures are permissible. For example, William Nordhaus, a leading climate economist, has argued that if we implement what he deems to be the “optimal” climate policy the temperature increase would be 3.5°C in 2100 (when compared to a 1900 baseline) (Nordhaus 2018: 348 Fig 4)[^nordhaus-2018].
 
-Theories of distributive justice concern the just distribution of burdens and benefits. We therefore need to know how we should conceive of “burdens” and “benefits”. Different theories of distributive justice have put forward different accounts of what it is that persons should have fair shares of (the *distribuendum*) (see entries on distributive justice and egalitarianism).
+Theories of distributive justice concern the just distribution of burdens and benefits. We therefore need to know how we should conceive of “burdens” and “benefits”. Different theories of distributive justice have put forward different accounts of what it is that persons should have fair shares of (the *distribuendum*) (see entries on [distributive justice](../j/justice-distributive.md) and [egalitarianism](../e/egalitarianism.md)).
 
 When we consider climate change, different accounts of the *distribuendum* are highly likely to converge in very many cases. Climate change results in many dying (because of severe weather events, such as extreme heatwaves, flooding, and storm surges). It leads to droughts and crop failure and thus threatens people’s interests in food and water. It leads to an increase in certain diseases. These impacts—threats to life, food and water, and to health—would be condemned by many, if not all, theories of distributive justice. (For a detailed discussion of the implications of different accounts of the *distribuenda* of distributive justice for the evaluation of climatic impacts see Page [2006: 50–77].)
 
@@ -57,7 +58,7 @@ To put the point in other words, the key concern is about “substitutability”
 
 Four further points are in order.
 
-First, it would be a mistake simply to employ an account of the *distribuendum* and then apply that to evaluate climatic impacts without considering whether that account adequately reflects the values and ethical orientations of affected communities. See, in this context, Krushil Watene’s (2016)[^watene-2016] evaluation of the extent to which the “capability” approach can accommodate the insights of Maori philosophy concerning the value of nature. (See entry on capability approach for information on the capability approach and relevant sources.)
+First, it would be a mistake simply to employ an account of the *distribuendum* and then apply that to evaluate climatic impacts without considering whether that account adequately reflects the values and ethical orientations of affected communities. See, in this context, Krushil Watene’s (2016)[^watene-2016] evaluation of the extent to which the “capability” approach can accommodate the insights of Maori philosophy concerning the value of nature. (See entry on [capability approach](../c/capability-approach.md) for information on the capability approach and relevant sources.)
 
 Second, it is worth noting that once one has an account of the relevant interests a further question is how one incorporates them into a theory of justice. For example, some have argued that many of the adverse impacts described above can accurately be described as threatening people’s human rights (Caney 2010b)[^caney-2010b]. This view maintains that persons have certain human rights—to life, health, water, food, not to be displaced—and that climate change is unjust because it violates these human rights. Others are sceptical of the applicability of human rights, arguing that they are too inflexible and are unable to provide guidance when trade-offs are necessary (Moellendorf 2014: 24–26 & 230–235)[^moellendorf-2014].
 
@@ -95,7 +96,7 @@ There is one other aspect that bears mentioning. So far the focus has been on wh
 
 ### 3.2 Intertemporal Discounting
 
-The focus of the previous subsection was on principles of intergenerational justice. Much of the literature on intergenerational justice and climate change has, however, engaged with economic analyses of the impacts of climate change, and economic analyses tend to employ the concept of a social discount rate to specify how people should treat future generations. Given this a comprehensive treatment of climate justice and future generations needs to discuss the concept of discounting (see entry on Frank Ramsey and intergenerational welfare economics).
+The focus of the previous subsection was on principles of intergenerational justice. Much of the literature on intergenerational justice and climate change has, however, engaged with economic analyses of the impacts of climate change, and economic analyses tend to employ the concept of a social discount rate to specify how people should treat future generations. Given this a comprehensive treatment of climate justice and future generations needs to discuss the concept of discounting (see entry on [Frank Ramsey and intergenerational welfare economics](../r/ramsey-economics.md)).
 
 Roughly stated, social discount rates specify the extent to which persons should “discount” the future and should allocate resources to the current time as opposed to the future. The social discount rate has several component parts.
 
@@ -109,11 +110,11 @@ Clearly what position one takes on this will depend on whether one adopts a broa
 
 ### 3.3 Objections and Concerns
 
-The previous subsections proceeded on the basis that there are duties of justice to future generations. It is worth noting here then that some dispute that. The reasons they do so are not peculiar to the case of climate change, and are familiar from general debates about intergenerational justice (see entry on intergenerational justice).
+The previous subsections proceeded on the basis that there are duties of justice to future generations. It is worth noting here then that some dispute that. The reasons they do so are not peculiar to the case of climate change, and are familiar from general debates about intergenerational justice (see entry on [intergenerational justice](../j/justice-intergenerational.md)).
 
 For example, some have invoked Derek Parfit’s Non Identity Problem (Parfit 1984: chapter 16)[^parfit-1984] to call into question claims that there are duties of justice to (remote) future generations (Broome 2012: 61–64)[^broome-2012]. They argue that since the decisions made now affect who gets born in the future they do not harm future generations for they do not make them worse off than they would otherwise be (Broome 2012: 61–64; Parfit 1984: chapter 16)[^broome-2012][^parfit-1984].
 
-This is not the place to discuss the Non Identity Problem in depth (see entry on nonidentity problem). It is, however, perhaps worth noting that many are not persuaded that this argument shows that current generations lack duties of (climate) justice to future people. The nub of the issue is whether theories of justice are committed to a “narrow person-affecting” point of view (Parfit 1984: 393–395)[^parfit-1984]. Broome appears to assume that they are. However, many others maintain that justice to future generations should not be conceived of in such narrow person-affecting terms (e.g., Reiman 2007: esp. 83–86 & 88–92)[^reiman-2007]. Consider, for example, sufficientarian accounts of our responsibilities to the future. They maintain that there is a duty of justice to act in such a way that the standard of living of those who live in the future is above a certain threshold. They are *not* committed to the thought that persons act unjustly *only* if they render someone (future or present) worse off than they would otherwise have been. Their claim is simply that persons of one generation act unjustly if, other things being equal, the outcome of their actions is that those who are alive in the future have a lower-than-sufficiency standard of living (see the entry on intergenerational justice, sections 3 & 4). The same point could be made about other accounts, whether egalitarian, prioritarian or Llavador et al.’s view.
+This is not the place to discuss the Non Identity Problem in depth (see entry on [nonidentity problem](../n/nonidentity-problem.md)). It is, however, perhaps worth noting that many are not persuaded that this argument shows that current generations lack duties of (climate) justice to future people. The nub of the issue is whether theories of justice are committed to a “narrow person-affecting” point of view (Parfit 1984: 393–395)[^parfit-1984]. Broome appears to assume that they are. However, many others maintain that justice to future generations should not be conceived of in such narrow person-affecting terms (e.g., Reiman 2007: esp. 83–86 & 88–92)[^reiman-2007]. Consider, for example, sufficientarian accounts of our responsibilities to the future. They maintain that there is a duty of justice to act in such a way that the standard of living of those who live in the future is above a certain threshold. They are *not* committed to the thought that persons act unjustly *only* if they render someone (future or present) worse off than they would otherwise have been. Their claim is simply that persons of one generation act unjustly if, other things being equal, the outcome of their actions is that those who are alive in the future have a lower-than-sufficiency standard of living (see the entry on [intergenerational justice](../j/justice-intergenerational.md), sections 3 & 4). The same point could be made about other accounts, whether egalitarian, prioritarian or Llavador et al.’s view.
 
 ## 4. Risk and Uncertainty
 
@@ -329,20 +330,16 @@ Second, it is also worth noting that taking climate justice seriously may have m
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-climate). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justice-climate/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justice-climate&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/justice-climate/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-climate" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/justice-climate/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=justice-climate&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/justice-climate/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Intergovernmental Panel on Climate Change (IPCC)](https://www.ipcc.ch/); see in particular the [IPCC reports](https://www.ipcc.ch/reports/)
-- [The Paris Agreement (2015)](http://unfccc.int/files/essential_background/convention/application/pdf/english_paris_agreement.pdf)
+* [The Intergovernmental Panel on Climate Change (IPCC)](https://www.ipcc.ch/); see in particular the [IPCC reports](https://www.ipcc.ch/reports/)
+* [The Paris Agreement (2015)](http://unfccc.int/files/essential_background/convention/application/pdf/english_paris_agreement.pdf)
 
 ## Related Entries
 
-capability approach | climate science | egalitarianism | ethics: environmental | justice | justice: distributive | justice: global | justice: intergenerational | justice: international distributive | nonidentity problem | Ramsey, Frank: and intergenerational welfare economics | rights: human
+[capability approach](../c/capability-approach.md) | [climate science](../c/climate-science.md) | [egalitarianism](../e/egalitarianism.md) | [ethics: environmental](../e/ethics-environmental.md) | [justice](../j/justice.md) | [justice: distributive](../j/justice-distributive.md) | [justice: global](../j/justice-global.md) | [justice: intergenerational](../j/justice-intergenerational.md) | [justice: international distributive](../i/international-justice.md) | [nonidentity problem](../n/nonidentity-problem.md) | [Ramsey, Frank: and intergenerational welfare economics](../r/ramsey-economics.md) | [rights: human](../r/rights-human.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Lucrezia Marinella
+
 **First published Fri Nov 2, 2012; substantive revision Tue Feb 27, 2024**
 
 *Deslauriers, Marguerite*
@@ -187,20 +188,16 @@ Some evidence that Marinella’s methods are not entirely transparent lies in he
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lucrezia-marinella). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lucrezia-marinella/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lucrezia-marinella&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lucrezia-marinella/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lucrezia-marinella" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lucrezia-marinella/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lucrezia-marinella&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lucrezia-marinella/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Querelle.ca](http://querelle.ca/), [Biographical information](http://querelle.ca/lucrezia-marinella/) and [texts](http://querelle.ca/all_texts/) by Marinella.
-- [Lucrezia Marinella Vacca](http://www.litencyc.com/php/speople.php?rec=true&UID=12525), entry in the Literary Encyclopedia, www.litencyc.com.
+* [Querelle.ca](http://querelle.ca/), [Biographical information](http://querelle.ca/lucrezia-marinella/) and [texts](http://querelle.ca/all_texts/) by Marinella.
+* [Lucrezia Marinella Vacca](http://www.litencyc.com/php/speople.php?rec=true&UID=12525), entry in the Literary Encyclopedia, www.litencyc.com.
 
 ## Related Entries
 
-Agrippa von Nettesheim, Heinrich Cornelius | Aristotle, Special Topics: causality | feminist philosophy, interventions: history of philosophy | Ficino, Marsilio | Platonism: in metaphysics
+[Agrippa von Nettesheim, Heinrich Cornelius](../a/agrippa-nettesheim.md) | [Aristotle, Special Topics: causality](../a/aristotle-causality.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [Ficino, Marsilio](../f/ficino.md) | [Platonism: in metaphysics](../p/platonism.md)
 
 ## Notes（原文脚注）
 

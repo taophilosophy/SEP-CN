@@ -2,7 +2,7 @@
 
 > （《location-mereology》词条补充材料，源：plato.stanford.edu/entries/location-mereology/figdesc.html）
 
-#### Supplement to Location and Mereology
+## Supplement to Location and Mereology
 
 ## Long descriptions for some figures in Location and Mereology
 
@@ -10,10 +10,10 @@
 
 The diagram consistes of six regions each of which is labelled
 
-- $r_3$ is a dashed lined rectangular region. It is divided evenly by another dashed line into two more rectangular regions which are $r_1$ on the left and $r_2$ on the right.
-- $r_4$ is a dashed line triangular region overlapping part of rectangular region $r_1$
-- $r_5$ is a dashed line pentagonal region totally inside of rectangular region $r_1$
-- $r_6$ is a large dashed line rectangular region that totally encloses all of the above regions
+* $r_3$ is a dashed lined rectangular region. It is divided evenly by another dashed line into two more rectangular regions which are $r_1$ on the left and $r_2$ on the right.
+* $r_4$ is a dashed line triangular region overlapping part of rectangular region $r_1$
+* $r_5$ is a dashed line pentagonal region totally inside of rectangular region $r_1$
+* $r_6$ is a large dashed line rectangular region that totally encloses all of the above regions
 
 The interior of rectangular region $r_3$ is shaded pink (and there so are regions $r_1$, $r_2$, $r_5$, and part of regions $r_4$ and $r_6$. The shaded pink area of $r_1$ is object $o_1$. The shaded pink area of $r_2$ is object $o_2$. The shaded pink area of $r_3$ is object $o_3$.
 
@@ -37,10 +37,7 @@ Figure 5b consistes in the upper tier of a single shaded circle labelled $o_2$. 
 
 This is a complex diagram in a two by two table. Each of the body cells in the table has a caption and a diagram.
 
-|   | *Locational Perdurance* | *Locational Endurance* |
-| --- | --- | --- |
-| *Mereological Perdurance* | Cell 1: caption is “A singly located persisting thing with instantaneous temporal parts” | Cell 2: caption is “A multilocated persisting thing with instantaneous temporal parts” |
-| *Mereological endurance* | Cell 3: caption is “A singly located persisting thing without temporal parts” | Cell 4: caption is “A multilocated persisting thing without temporal parts” |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Locational Perdurance</em></th> <th><em>Locational Endurance</em></th> </tr> </thead> <tbody> <tr> <th><em>Mereological Perdurance</em></th> <td>Cell 1: caption is &ldquo;A singly located persisting thing with instantaneous temporal parts&rdquo;</td> <td>Cell 2: caption is &ldquo;A multilocated persisting thing with instantaneous temporal parts&rdquo;</td> </tr> <tr> <th><em>Mereological endurance</em></th> <td>Cell 3: caption is &ldquo;A singly located persisting thing without temporal parts&rdquo;</td> <td>Cell 4: caption is &ldquo;A multilocated persisting thing without temporal parts&rdquo;</td> </tr> </tbody> </table>
 
 ### Figure 7 description
 

@@ -2,7 +2,7 @@
 
 > （《kant-transcendental-idealism》词条补充材料，源：plato.stanford.edu/entries/kant-transcendental-idealism/supplement3.html）
 
-#### Supplement to Kant’s Transcendental Idealism
+## Supplement to Kant’s Transcendental Idealism
 
 ## Phenomenalist Identity Readings and the Problem of Illusion
 
@@ -10,18 +10,18 @@ While the combination of an Identity view (appearances and things in themselves 
 
 However, this objection is not nearly as damaging as is sometimes thought. For, drawing on the distinction between perception and universal experience from section 3, the phenomenalist identity reader can distinguish two different ways in which a representation can be illusory:
 
-- (1) *x* is perceived as *F* but is not *F*
-- (2) *x* is represented in universal experience as *F* but is not *F*
+* (1) *x* is perceived as *F* but is not *F*
+* (2) *x* is represented in universal experience as *F* but is not *F*
 
 The phenomenalist then has two options: she can either argue that (2) is impossible, or she can argue that (2) is not a case of illusion, i.e., that
 
-- (3) An illusion is a case in which an object *x* is perceived to be *F* but represented in universal experience as being *F*.
+* (3) An illusion is a case in which an object *x* is perceived to be *F* but represented in universal experience as being *F*.
 
 In other words, the phenomenalist can draw a distinction between illusion and veridical perception in terms of the content of perception and universal experience itself. We consider the first strategy first.
 
 In denying the possibility of (2), the phenomenalist is denying that, for the range of properties that can appear in the content of experience, it is possible for an object to lack those properties if it is experienced as having them. The most natural ways of explaining this is to claim that the possession of such properties by empirical objects is grounded in our universal experience of them as possessing such properties, i.e.,
 
-- (4) For any experienceable property *F* and any object *x*, if *x* has *F*, then this is so in virtue of the fact that universal experience represents *x* as *F*.
+* (4) For any experienceable property *F* and any object *x*, if *x* has *F*, then this is so in virtue of the fact that universal experience represents *x* as *F*.
 
 Two points need to be made about this. One, it requires the phenomenalist to alter slightly their view from my initial formulation. The distinction between the appearance and the thing in itself is not a distinction between the properties the object appears to have and those it has; it is the distinction between the properties of the object, the possession of which are grounded in experience of the object, and those which are not. In contemporary terms, it is a distinction between the mind-dependent and the mind-independent properties. Secondly, the phenomenalist needs to explain what universal experience is, and what its contents are. Section 3 explored one such interpretation of “universal experience”.
 

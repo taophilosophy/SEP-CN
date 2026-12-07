@@ -2,7 +2,7 @@
 
 > （《logic-inductive》词条补充材料，源：plato.stanford.edu/entries/logic-inductive/sup-uncertain-inf.html）
 
-#### Supplement to Inductive Logic
+## Supplement to Inductive Logic
 
 ## Some Prominent Approaches to the Representation of Uncertain Inference
 

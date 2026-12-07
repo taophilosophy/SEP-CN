@@ -1,4 +1,5 @@
 # Johann Sturm
+
 **First published Thu Mar 5, 2020; substantive revision Wed Jan 31, 2024**
 
 *Sangiacomo, Andrea, Henkel, Christian*
@@ -61,7 +62,7 @@ The clash of fundamental philosophical intuitions that surfaces in the exchange 
 
 Despite Leibniz opposing Sturm’s metaphysics and natural philosophy, he was appreciative of and influenced by Sturm’s (and Weigel’s) developments in logic (Lemanski 2018)[^lemanski-2018]. Furthermore, Leibniz’s major philosophical ally in Germany, Christian Wolff, was very much fond of Sturm himself. So much so that it was Wolff who supported the publication of the *pars specialis* of Sturm’s PE and provided a preface to it. Wolff was probably familiar with Sturm due to Wolff’s former teacher, Georg Albrecht Hamberger (1662–1716), who in turn had studied with Sturm (Gaab, in Gaab et al. 2004: 48f)[^gaab-2004].
 
-In his preface, Wolff is full of praise for Sturm, especially because he believes to find in Sturm’s method an anticipation of his own tripartite division of knowledge into historical knowledge or knowledge of facts, philosophical knowledge or knowledge of causes, and mathematical knowledge or knowledge of the quantities of things put down in the first chapter of the *Philosophia Rationalis* (see SEP entry on Christian Wolff, sects. 3 and 7). However, Wolff is aware that mathematical quantification does not figure in Sturm’s method as prominently as the other two types of knowledge. Besides, Wolff compliments Sturm for establishing experimental teaching (*collegia*) — an academic novelty. Moreover, he looks very favorably on Sturm’s three physics, praising Sturm’s scientific method (sect. 2), and pointing out the very positive reception of the first part of the PE. He laments the absence of a third part (the *pars specialissima*) of the PE, which was supposed to deal with living beings. Sturm’s death prevented its termination and successive publication. However, in order to close this gap, Wolff directs the reader to the lecture of Honoré Fabri’s works on plants, animals and human beings. Indeed, Sturm himself had allegedly recommended to the editor to join Fabri’s writings on these matters with the two completed parts of the PE to provide a complete physics. Besides Fabri, in the preliminaries, Wolff directs the reader to the works of Gassendi, Clauberg, Du Hamel, La Forge, Cordemoy, Harvey, Perrault, Malpighi, Grew, and Ray to obtain knowledge about plants, animals, and especially the connection of the mind and the body in the human case.
+In his preface, Wolff is full of praise for Sturm, especially because he believes to find in Sturm’s method an anticipation of his own tripartite division of knowledge into historical knowledge or knowledge of facts, philosophical knowledge or knowledge of causes, and mathematical knowledge or knowledge of the quantities of things put down in the first chapter of the *Philosophia Rationalis* (see [SEP entry on Christian Wolff](../w/wolff-christian.md), sects. 3 and 7). However, Wolff is aware that mathematical quantification does not figure in Sturm’s method as prominently as the other two types of knowledge. Besides, Wolff compliments Sturm for establishing experimental teaching (*collegia*) — an academic novelty. Moreover, he looks very favorably on Sturm’s three physics, praising Sturm’s scientific method (sect. 2), and pointing out the very positive reception of the first part of the PE. He laments the absence of a third part (the *pars specialissima*) of the PE, which was supposed to deal with living beings. Sturm’s death prevented its termination and successive publication. However, in order to close this gap, Wolff directs the reader to the lecture of Honoré Fabri’s works on plants, animals and human beings. Indeed, Sturm himself had allegedly recommended to the editor to join Fabri’s writings on these matters with the two completed parts of the PE to provide a complete physics. Besides Fabri, in the preliminaries, Wolff directs the reader to the works of Gassendi, Clauberg, Du Hamel, La Forge, Cordemoy, Harvey, Perrault, Malpighi, Grew, and Ray to obtain knowledge about plants, animals, and especially the connection of the mind and the body in the human case.
 
 ## 2. The scientific method: experimental, hypothetical, eclectic
 
@@ -165,11 +166,7 @@ Sturm’s emphasis on forms has its counterpart in his marginalization of the ro
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=johann-sturm). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/johann-sturm/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=johann-sturm&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/johann-sturm/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=johann-sturm" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/johann-sturm/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=johann-sturm&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/johann-sturm/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -177,7 +174,7 @@ Sturm’s emphasis on forms has its counterpart in his marginalization of the ro
 
 ## Related Entries
 
-Boyle, Robert | Cordemoy, Géraud de | Descartes, René | La Forge, Louis de | Leibniz, Gottfried Wilhelm | Malebranche, Nicolas | occasionalism | Wolff, Christian
+[Boyle, Robert](../b/boyle.md) | [Cordemoy, Géraud de](../c/cordemoy.md) | [Descartes, René](../d/descartes.md) | [La Forge, Louis de](../l/la-forge.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Malebranche, Nicolas](../m/malebranche.md) | [occasionalism](../o/occasionalism.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 ## Notes（原文脚注）
 

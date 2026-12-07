@@ -2,7 +2,7 @@
 
 > （《kant-judgment》词条补充材料，源：plato.stanford.edu/entries/kant-judgment/supplement2.html）
 
-#### Supplement to Kant’s Theory of Judgment
+## Supplement to Kant’s Theory of Judgment
 
 ## Judging, Believing, and Scientific Knowing
 

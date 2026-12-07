@@ -1,4 +1,5 @@
 # Epistemic Logic
+
 **First published Fri Jun 7, 2019; substantive revision Fri Dec 1, 2023**
 
 *Rendsvig, Rasmus, Symons, John, Wang, Yanjing*
@@ -15,7 +16,7 @@ Discussions of epistemic logic during the medieval period share a similar set of
 
 Modern treatments of the logic of knowledge and belief grew out of the work of philosophers and logicians writing from 1948 through the 1950s. Rudolf Carnap, Jerzy Łoś, Arthur Prior, Nicholas Rescher, G.H. von Wright, and others recognized that our discourse concerning knowledge and belief admits of an axiomatic-deductive treatment. Among the many important papers that appeared in the 1950s, von Wright’s seminal work (1951) is widely acknowledged as having initiated the formal study of epistemic logic as we know it today. Von Wright’s insights were extended by Jaakko Hintikka in his book *Knowledge and Belief: An Introduction to the Logic of the Two Notions* (1962). Hintikka provided a way of interpreting epistemic concepts in terms of possible world semantics and as such it has served as the foundational text for the study of epistemic logic ever since.
 
-In the 1980s and 1990s, epistemic logicians focused on the logical properties of systems containing groups of knowers and later still on the epistemic features of so-called “multi-modal” contexts. Since the 1990s work in dynamic epistemic logic has extended traditional epistemic logic by modeling the dynamic process of knowledge acquisition and belief revision. In the past two decades, epistemic logic has come to comprise a broad set of formal approaches to the interdisciplinary study of knowledge and belief.
+In the 1980s and 1990s, epistemic logicians focused on the logical properties of systems containing groups of knowers and later still on the epistemic features of so-called “multi-modal” contexts. Since the 1990s work in [dynamic epistemic logic](../d/dynamic-epistemic.md) has extended traditional epistemic logic by modeling the dynamic process of knowledge acquisition and belief revision. In the past two decades, epistemic logic has come to comprise a broad set of formal approaches to the interdisciplinary study of knowledge and belief.
 
 Interest in epistemic logic extends well beyond philosophers. Recent decades have seen a great deal of interdisciplinary attention to epistemic logic with economists and computer scientists actively developing the field together with logicians and philosophers. In 1995 two important books signaled the fertile interplay between computer science and epistemic logic: Fagin, Halpern, Moses, and Vardi (1995) and Meyer and van der Hoek (1995). Work by computer scientists has become increasingly central to epistemic logic in the intervening years.
 
@@ -53,9 +54,9 @@ It should be noted that the Greek letter *φ* stands for the *syntactic category
 
 We will call this basic language that includes both a *K*nowledge and a *B*elief operator, $\mathcal{L}_{KB}$. As in propositional logic, additional connectives are defined from $\neg$ and $\wedge$: Typical notation is ‘$\vee$’ for ‘or’, ‘$\rightarrow$’ for ‘if…, then …’ and ‘$\leftrightarrow$’ for ‘… if, and only if, …’. Also typically $\top$ (‘top’) and $\bot$ (‘bottom’) is used to denote the constantly true proposition and the constantly false proposition, respectively.
 
-As we shall see below, $K_{a}\varphi$ is read as stating that *φ* holds in *all* of the worlds accessible to *a*. In this sense, *K* can be regarded as behaving similarly to the ‘box’ operator, $\square$, often used to denote necessity. In evaluating $K_{a}\varphi$ at a possible world *w*, one is in effect evaluating a *universal quantification* over all the worlds accessible from *w*. The universal quantifier $\forall$ in first-order logic has the existential quantifier $\exists$ as its *dual*: This means that the quantifiers are mutually definable by taking either $\forall$ as primitive and defining $\exists x\varphi$ as short for $\neg\forall x\neg\varphi$ or by taking $\exists$ as primitive and defining $\forall x\varphi$ as $\neg\exists x\neg\varphi$. In the case of $K_{a}$, it may be seen that the formula $\neg K_{a}\neg\varphi$ makes an *existential quantification*: It says that there *exists* an accessible world that satisfies *φ*. In the literature, a dual operator for $K_{a}$ is often introduced. The typical notation for $\neg K_{a}\neg$ includes $\langle K_{a}\rangle$ and $\widehat{K}_{a}$. This notation mimics the diamond-shape $\lozenge$, which is the standard dual operator to the box $\square$, which in turn is standard notation for the universally quantifying modal operator (see the entry on modal logic).
+As we shall see below, $K_{a}\varphi$ is read as stating that *φ* holds in *all* of the worlds accessible to *a*. In this sense, *K* can be regarded as behaving similarly to the ‘box’ operator, $\square$, often used to denote necessity. In evaluating $K_{a}\varphi$ at a possible world *w*, one is in effect evaluating a *universal quantification* over all the worlds accessible from *w*. The universal quantifier $\forall$ in first-order logic has the existential quantifier $\exists$ as its *dual*: This means that the quantifiers are mutually definable by taking either $\forall$ as primitive and defining $\exists x\varphi$ as short for $\neg\forall x\neg\varphi$ or by taking $\exists$ as primitive and defining $\forall x\varphi$ as $\neg\exists x\neg\varphi$. In the case of $K_{a}$, it may be seen that the formula $\neg K_{a}\neg\varphi$ makes an *existential quantification*: It says that there *exists* an accessible world that satisfies *φ*. In the literature, a dual operator for $K_{a}$ is often introduced. The typical notation for $\neg K_{a}\neg$ includes $\langle K_{a}\rangle$ and $\widehat{K}_{a}$. This notation mimics the diamond-shape $\lozenge$, which is the standard dual operator to the box $\square$, which in turn is standard notation for the universally quantifying modal operator (see the entry on [modal logic](../l/logic-modal.md)).
 
-More expressive languages in epistemic logic involve the addition of operators for various notions of group knowledge (see Section 3). For example, as we discuss below, the *common knowledge* operator and so-called *dynamic* operators are important additions to the language of epistemic logic. Dynamic operators can indicate for example the *truthful public announcement* of *φ*: $[\varphi!]$. A formula $[\varphi!]\psi$ is read “if *φ* is truthfully announced to everybody, then after the announcement, *ψ* is the case”. The question of what kinds of expressive power is added with the addition of operators is a research topic that is actively being investigated in dynamic epistemic logic. So, for example, adding $[\varphi!]$ by itself to $\mathcal{L}_{KB}$ does *not* add expressive power, but in a language that also includes common knowledge, it does (e.g., van Ditmarsch, van der Hoek, & Kooi 2007)[^ditmarsch-2007][^kooi-2007].
+More expressive languages in epistemic logic involve the addition of operators for various notions of group knowledge (see Section 3). For example, as we discuss below, the *common knowledge* operator and so-called *dynamic* operators are important additions to the language of epistemic logic. Dynamic operators can indicate for example the *truthful public announcement* of *φ*: $[\varphi!]$. A formula $[\varphi!]\psi$ is read “if *φ* is truthfully announced to everybody, then after the announcement, *ψ* is the case”. The question of what kinds of expressive power is added with the addition of operators is a research topic that is actively being investigated in [dynamic epistemic logic](../d/dynamic-epistemic.md). So, for example, adding $[\varphi!]$ by itself to $\mathcal{L}_{KB}$ does *not* add expressive power, but in a language that also includes common knowledge, it does (e.g., van Ditmarsch, van der Hoek, & Kooi 2007)[^ditmarsch-2007][^kooi-2007].
 
 ### 2.2 Higher-Order Attitudes
 
@@ -175,9 +176,9 @@ With all the components in place, let us now define the Kripke model:
 
 **Definition:** A ***Kripke model*** for $\mathcal{L}_{K}$ is a tuple $M=(W,R,V)$ where
 
-- *W* is a non-empty set of possible worlds,
-- *R* is a binary relation on *W*, and
-- $V\colon \Atom \longrightarrow\mathcal{P}(W)$ is a valuation.
+* *W* is a non-empty set of possible worlds,
+* *R* is a binary relation on *W*, and
+* $V\colon \Atom \longrightarrow\mathcal{P}(W)$ is a valuation.
 
 In the definition, ‘$\mathcal{P}(W)$’ denotes the *powerset* of *W*: It consists of all the subsets of *W*. Hence $V(p)$, the valuation of atom *p* in the model *M*, is some subset of the possible worlds: Those where *p* is true. In this general definition, *R* can be any relation on *W*.
 
@@ -185,8 +186,8 @@ To specify which world is actual, one last parameter is added to the model. When
 
 **Definition:** A ***pointed Kripke model*** for $\mathcal{L}_{K}$ is a pair $(M,w)$ where
 
-- $M=(W,R,V)$ is a Kripke model, and
-- $w\in W$.
+* $M=(W,R,V)$ is a Kripke model, and
+* $w\in W$.
 
 Finally, we may formally define the semantics that was somewhat loosely expressed above. This is done by defining a relation between pointed Kripke models and the formulas of the formal language. The relation is denoted ‘$\vDash$’ and is often called the ***satisfaction relation***.
 
@@ -200,7 +201,7 @@ The formula *φ* is ***satisfied*** in the pointed model $(M,w)$ iff $(M,w)\vDas
 
 In full generality, the indistinguishability interpretation holds that for $K_{a}$ to capture knowledge, the relation $R_{a}$ must be an equivalence relation. A pointed Kripke model for which this is satisfied is often referred to as an ***epistemic state***. In epistemic states, the relation is denoted by a tilde with a subscript: $\sim_{a}$.
 
-Given pointed Kripke models and the indistinguishability interpretation, we have a semantic specification of one concept of knowledge. With this approach, we can build models of situations involving knowledge as we did with the toy example of Zoe and the hens. We can use these models to determine what the agent does or does not know. We also have the formal foundations in place to begin asking questions concerning how the agent’s knowledge or uncertainty develops when it receives *new information*, a topic studied in dynamic epistemic logic.
+Given pointed Kripke models and the indistinguishability interpretation, we have a semantic specification of one concept of knowledge. With this approach, we can build models of situations involving knowledge as we did with the toy example of Zoe and the hens. We can use these models to determine what the agent does or does not know. We also have the formal foundations in place to begin asking questions concerning how the agent’s knowledge or uncertainty develops when it receives *new information*, a topic studied in [dynamic epistemic logic](../d/dynamic-epistemic.md).
 
 We may also ask more general questions concerning the concept of knowledge modeled using pointed Kripke models with indistinguishability relations: Instead of looking at a particular model at the time and asking which formulas the model makes true, we can ask which general principles all such models agree on.
 
@@ -267,10 +268,10 @@ In discussing principles for knowledge, it may be that some of the four above se
 
 **Theorem 2:** Let $F=(W,R)$ be a frame. Then:
 
-- All modal instances of K are valid in *F*.
-- All modal instances of T are valid in *F* iff *R* is reflexive.
-- All modal instances of B are valid in *F* iff *R* is symmetric.
-- All modal instances of 4 are valid in *F* iff *R* is transitive.
+* All modal instances of K are valid in *F*.
+* All modal instances of T are valid in *F* iff *R* is reflexive.
+* All modal instances of B are valid in *F* iff *R* is symmetric.
+* All modal instances of 4 are valid in *F* iff *R* is transitive.
 
 There are a number of insights to gain from Theorem 2. First, if one wants to use *any* type of Kripke model to capture knowledge, then one must accept K. Skipping some details, one must in fact accept the full logic **K** as this is the logic of the class of *all* Kripke models (see, e.g., Blackburn, de Rijke, & Venema 2001)[^blackburn-2001].
 
@@ -281,7 +282,7 @@ Several normal modal logical systems weaker than **S5** have been suggested in t
 In Table 1, the subscript on $R_{a}$ is omitted to ease readability, and so is the domain of quantification *W* over which the worlds variables $x,y,z$ range.
 
 | K | $K_{a}(\varphi\rightarrow\psi)\rightarrow(K_{a}\varphi\rightarrow K_{a}\psi)$ None: *Not applicable* |
-| --- | --- |
+| - | ---------------------------------------------------------------------------------------------------- |
 | D | $K_{a}\varphi\rightarrow\widehat{K}_{a}\varphi$ Serial: $\forall x\exists y,xRy$. |
 | T | $K_{a}\varphi\rightarrow\varphi$ Reflexive: $\forall x,xRx$. |
 | 4 | $K_{a}\varphi\rightarrow K_{a}K_{a}\varphi$ Transitive: $\forall x,y,z,\text{if }xRy\text{ and }yRz\text{, then }xRz$. |
@@ -297,7 +298,7 @@ In Table 1, the subscript on $R_{a}$ is omitted to ease readability, and so is t
 Adding epistemic principles as axioms to the basic minimal normal modal logic **K** yields new, normal modal logics. A selection is:
 
 | **K** | $\{\text{K}\}$ |
-| --- | --- |
+| ----- | -------------- |
 | **T** | $\{\text{K},\text{T}\}$ |
 | **D** | $\{\text{K},\text{D}\}$ |
 | **KD4** | $\{\text{K},\text{D},\text{4}\}$ |
@@ -310,7 +311,7 @@ Adding epistemic principles as axioms to the basic minimal normal modal logic **
 
 *Table 2.* Logic names and axioms
 
-Different axiomatic specifications may produce the same logic. Notice, e.g., that the table’s axiomatic specification $\{\text{K},\text{T},\text{5}\}$ of **S5** does not match that given in the definition preceding Theorem 1, $\{\text{K},\text{T},\text{B},\text{4}\}$. Note also, there is more than one axiomatization of **S5**: the axioms $\{\text{K},\text{T},\text{5}\}$, $\{\text{K},\text{T},\text{B},\text{4}\}$, $\{\text{K},\text{D},\text{B},\text{4}\}$ and $\{\text{K},\text{D},\text{B},\text{5}\}$ all give the **S5** logic (e.g., Chellas 1980)[^chellas-1980]. An often seen variant is $\{\text{K},\text{T},\text{4},\text{5}\}$. However, it is redundant to add it as all its instances can be proven from K, T and 5. But as both 4 and 5 capture important epistemic principles (see Section 2.6), 4 is often sometimes included for the sake of philosophical transparency. For more equivalences between modal logics, see, e.g., the entry on modal logic or Chellas (1980)[^chellas-1980] or Blackburn, de Rijke, and Venema (2001).
+Different axiomatic specifications may produce the same logic. Notice, e.g., that the table’s axiomatic specification $\{\text{K},\text{T},\text{5}\}$ of **S5** does not match that given in the definition preceding Theorem 1, $\{\text{K},\text{T},\text{B},\text{4}\}$. Note also, there is more than one axiomatization of **S5**: the axioms $\{\text{K},\text{T},\text{5}\}$, $\{\text{K},\text{T},\text{B},\text{4}\}$, $\{\text{K},\text{D},\text{B},\text{4}\}$ and $\{\text{K},\text{D},\text{B},\text{5}\}$ all give the **S5** logic (e.g., Chellas 1980)[^chellas-1980]. An often seen variant is $\{\text{K},\text{T},\text{4},\text{5}\}$. However, it is redundant to add it as all its instances can be proven from K, T and 5. But as both 4 and 5 capture important epistemic principles (see Section 2.6), 4 is often sometimes included for the sake of philosophical transparency. For more equivalences between modal logics, see, e.g., the entry on [modal logic](../l/logic-modal.md) or Chellas (1980)[^chellas-1980] or Blackburn, de Rijke, and Venema (2001).
 
 Logics may be stronger or weaker than each other, and knowing the frame properties of their axioms may help us to understand their relationship. For example, as 4 is derivable from $\{\text{K},\text{T},\text{5}\}$, all the theorems of **S4** are derivable in **S5**. **S5** is thus *at least as strong* as **S4**. In fact, **S5** is also *strictly stronger*: It can prove things which **S4** cannot.
 
@@ -326,10 +327,10 @@ To interpret knowledge and belief formulas together in pointed Kripke models, al
 
 **Definition:** A ***pointed Kripke model*** for $\mathcal{L}_{KB}$ is a tuple $(M,w)=(W,R_{K},R_{B},V,w)$ where
 
-- *W* is a non-empty set of possible worlds,
-- $R_{K}$ and $R_{B}$ are a binary relations on *W*,
-- $V\colon \Atom\longrightarrow\mathcal{P}(W)$ is a valuation, and
-- $w\in W$.
+* *W* is a non-empty set of possible worlds,
+* $R_{K}$ and $R_{B}$ are a binary relations on *W*,
+* $V\colon \Atom\longrightarrow\mathcal{P}(W)$ is a valuation, and
+* $w\in W$.
 
 $R_{K}$ is the relation for the knowledge operator and $R_{B}$ the relation for the belief operator. The definition makes no further assumptions about their properties. In the figure below we provide an illustration, where the arrows are labeled in accordance with the relation they correspond to. The reflexive loop at $w_{3}$ is a label indicating that it belongs to both relations, i.e., $(w_{3},w_{3})\in R_{K}$ and $(w_{3},w_{3})\in R_{B}$.
 
@@ -411,7 +412,7 @@ And so on.
 
 Epistemic logic can reveal interesting epistemic features of systems involving groups of agents. In some cases, for example, emergent social phenomena depend on agents reasoning in particular ways about the knowledge and beliefs of other agents. As we have seen, traditional systems of epistemic logic applied only to single-agent cases. However, they can be extended to groups or multi-agent systems in a relatively straightforward manner.
 
-As David Lewis noted in his book *Convention* (1969) many prominent features of social life depend on agents assuming that the rules of some practice are matters of *common knowledge*. For example, drivers know that a red traffic light indicates that they should stop at an intersection. However, for the convention of traffic lights to be in place at all, it is first necessary that drivers must also know that other drivers know that *red* means *stop*. In addition, drivers must also know that everyone knows that everyone knows that …. The conventional role of traffic lights relies on all drivers knowing that all drivers know the rule, that the rule is a piece of common knowledge.
+As David Lewis noted in his book *Convention* (1969) many prominent features of social life depend on agents assuming that the rules of some practice are matters of *common knowledge*. For example, drivers know that a red traffic light indicates that they should stop at an intersection. However, for the convention of traffic lights to be in place at all, it is first necessary that drivers must also know that other drivers know that *red* means *stop*. In addition, drivers must also know that everyone knows that everyone knows that …. The conventional role of traffic lights relies on all drivers knowing that all drivers know the rule, that the rule is a piece of [common knowledge](../c/common-knowledge.md).
 
 A variety of norms, social and linguistic practices, agent interactions and games presuppose common knowledge, first formalized by Aumann (1976)[^aumann-1976] and with earliest epistemic logical treatments by Lehmann (1984)[^lehmann-1984] and by Halpern and Moses (1984). In order to see how epistemic logic sheds light on these phenomena, it is necessary to introduce a little more formalism. Following the standard treatment (see, e.g., Fagin et al. 1995)[^fagin-1995], we can syntactically augment the language of propositional logic with *n* knowledge operators, one for each agent involved in the group of agents under consideration. The primary difference between the semantics given for a mono-agent and a multi-agent semantics is roughly that *n* accessibility relations are introduced. A modal system for *n* agents is obtained by joining together *n* modal logics where for simplicity it may be assumed that the agents are homogenous in the sense that they may all be described by the same logical system. The epistemic logical system for *n* agents consists of *n* copies of a certain modal system. In such an extended epistemic logic it is possible to express that some agent in the group knows a certain fact that an agent knows that another agent knows a fact etc. It is possible to develop the logic even further: Not only may an agent know that another agent knows a fact, but they may all know this fact simultaneously.
 
@@ -425,10 +426,10 @@ To represent knowledge for all *n* agents jointly in pointed Kripke models, all 
 
 **Definition:** A ***pointed Kripke model*** for $\mathcal{L}_{Kn}$ is a tuple $(M,w)=(W,\{R_{i}\}_{i\in\mathcal{A}},V,w)$ where
 
-- *W* is a non-empty set of possible worlds,
-- For every $i\in\mathcal{A}$, $R_{i}$ is a binary relation on *W*,
-- $V\colon \Atom\longrightarrow\mathcal{P}(W)$ is a valuation, and
-- $w\in W$.
+* *W* is a non-empty set of possible worlds,
+* For every $i\in\mathcal{A}$, $R_{i}$ is a binary relation on *W*,
+* $V\colon \Atom\longrightarrow\mathcal{P}(W)$ is a valuation, and
+* $w\in W$.
 
 To also incorporate beliefs, simply apply the same move as in the single agent case: augment the language and let there be two relations for each agent.
 
@@ -488,16 +489,16 @@ to make $C_{G}\varphi$ a well-formed formula. Evaluate such formulas by the sema
 
 $$(M,w)\vDash C_{G}\varphi\text{ iff }(M,w')\vDash\varphi\text{ for all }w'\in W\text{ such that }wR_{G}^{C}w'.$$
 
-Varying the properties of the accessibility relations $R_{1},R_{2},\ldots,R_{n}$, as described above results in different epistemic logics. For instance, system **K** with common knowledge is determined by all frames, while system **S4** with common knowledge is determined by all reflexive and transitive frames. Similar results can be obtained for the remaining epistemic logics (Fagin et al. 1995, van Ditmarsch et al. 2007)[^ditmarsch-2007][^fagin-1995]. For an informal discussion, consult the entry on common knowledge.
+Varying the properties of the accessibility relations $R_{1},R_{2},\ldots,R_{n}$, as described above results in different epistemic logics. For instance, system **K** with common knowledge is determined by all frames, while system **S4** with common knowledge is determined by all reflexive and transitive frames. Similar results can be obtained for the remaining epistemic logics (Fagin et al. 1995, van Ditmarsch et al. 2007)[^ditmarsch-2007][^fagin-1995]. For an informal discussion, consult [the entry on common knowledge](../c/common-knowledge.md).
 
 ## 4. Beyond Knowing That
 
 So far, we have focused on *know-that*, the standard notion analyzed in epistemic logic. However, as mentioned earlier, in natural language, we also express knowledge in terms of know-wh, i.e., the verb “know” followed by an embedded question, such as:
 
-- Alice *knows whether* the claim is true.
-- Bob *knows what* the password is.
-- Charlie *knows how* to prove the theorem.
-- Dave *knows why* Charlie *knows how* to prove the theorem.
+* Alice *knows whether* the claim is true.
+* Bob *knows what* the password is.
+* Charlie *knows how* to prove the theorem.
+* Dave *knows why* Charlie *knows how* to prove the theorem.
 
 Logical research on know-wh also dates back to Hintikka (1962)[^hintikka-1962], who dedicated a chapter to the formal account of *know-who*, and proposed to formalize other *know-wh* alike. According to Hintikka, to know “who Mary is” is to know the answer to the corresponding question “Who is Mary?”. Essentially, one must be able to identify the person denoted by the name *Mary* (supposing it is a proper name). Therefore, it is a piece of *de re* knowledge, i.e., the knowledge of an *object*. To render it formally, Hintikka treats “Bob knows who Mary is” as “there is a person such that Bob *knows that* this person is Mary”, which connects know-that with know-wh by using quantification over objects. To express Hintikka’s formalization, we need to extend our basic language of propositional modal logic to *first-order modal logic*, the modal logic with quantifiers and predicates. As another example, “Bob knows who murdered Dave” can be formalized in first-order epistemic logic as $\exists x K_{\Bob} \Murder(x, \Dave)$. Note that the order of the quantifier and the know-that modality is crucial to capture *de re* knowledge. The swapped *de dicto* version $K_{\Bob} \exists x\Murder(x, \Dave)$ merely says “Bob knows that Dave is murdered”. For Hintikka, it is also important how the agent is identified, cf. (Hintikka & Symons 2003)[^hintikka-2003][^hintikka-2003-2].
 
@@ -520,7 +521,7 @@ $$\varphi::=p\mid\neg\varphi\mid (\varphi\land\varphi)\mid K_i\varphi\mid K\!h_i
 The semantics is given over a type of Kripke models with both epistemic relations $\sim_i, i \in \mathcal{A}$ and labeled action relations $\stackrel{a}{\rightarrow}, a \in \Act$, where $\Act=\cup_{i\in \mathcal{A}}\Act_i$ is the union of the sets of actions of each agent, which do not explicitly described in the formal language. Such a model takes the form $\mathcal{M}= (W,\{\sim_i\}_{i \in \mathcal{A}}, \{\stackrel{a}{\rightarrow}\}_{a \in \Act},V)$. The satisfaction relation between a pointed Kripke model $\mathcal{M},w$ and a $K\!h_i\varphi$ formula is given by the following $\exists x K$-style schema:
 
 | $\mathcal{M},w\vDash K\!h_i\varphi$ | $\iff$ | *there is* a plan *π* such that *for all* $w' \sim_i w$: 1. *π* is *strongly executable* by $i$ on $w'$; 2. $\mathcal{M},v\vDash\varphi$ for each final state $v$ reachable by executing *π*. |
-| --- | --- | --- |
+| ----------------------------------- | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 A plan *π* can have different forms, such as a finite linear sequence of actions, a conditional strategy given the knowledge of agents, or even a program with loops (cf., Li & Wang 2021b). A plan is *strongly executable* intuitively means the plan will never get stuck and always terminates successfully.
 
@@ -533,7 +534,7 @@ Intuitively, Doctor 1 knows how to let Doctor 2 know how to cure the patient ($\
 Finally, logics of know-how may be obtained for this framework. The axioms depend on the specific assumptions made of the Kripke models, as in standard epistemic logic. For example, if we allow *conditional knowledge-based plans* and consider agents with *perfect recall* (as in Fervari, Herzig, Li, & Wang 2017)[^fervari-2017][^wang-2017], then the following axioms and rules on top of the S5 proof system for $K_i$ are complete:
 
 | $\mathtt{EMP}$ | $K_i p \to K\!h_i p$ | $\mathtt{KhK}$ | $K\!h_i p \to K\!h_i K_i p$ |
-| --- | --- | --- | --- |
+| -------------- | -------------------- | -------------- | --------------------------- |
 | $\mathtt{KKh}$ | $K\!h_i p \to K_iK\!h_i p$ | $\mathtt{KhKh}$ | $K\!h_i K\!h_i p \to K\!h_i p$ |
 | $\mathtt{Khbot}$ | $\neg K\!h_i \bot$ | $\mathtt{MONOKh}$ | $\dfrac{\vdash\varphi\to\psi}{K\!h_i\varphi\to K\!h_i\psi}$ |
 
@@ -563,8 +564,8 @@ Whenever an agent *c* knows all of the formulas in a set *Γ* and *A* follows lo
 
 In particular,
 
-- *c* knows all theorems of their epistemic logic $\Lambda$: if *φ* is a theorem in $\Lambda$ (i.e., a logical consequence of $\Gamma=\emptyset$), then so is $K_i \varphi $ by the inference rule *generalization*, and
-- *c* knows all the logical consequences of any formula that the agent knows (letting *Γ* consist of a single formula): Assume the agent knows *φ*, i.e $K_c \varphi$, and that $\varphi \rightarrow \psi$ is a theorem. By the latter and *generalization*, also $K_c (\varphi \rightarrow \psi)$ is a theorem. Hence we have $K_c (\varphi \rightarrow \psi)$ and $K_c \varphi$. By the axiom *K* $ ((K_c (\varphi \rightarrow \psi) \rightarrow (K_c \varphi \rightarrow K_c \psi))$, we thus also have $K_c \psi$.
+* *c* knows all theorems of their epistemic logic $\Lambda$: if *φ* is a theorem in $\Lambda$ (i.e., a logical consequence of $\Gamma=\emptyset$), then so is $K_i \varphi $ by the inference rule *generalization*, and
+* *c* knows all the logical consequences of any formula that the agent knows (letting *Γ* consist of a single formula): Assume the agent knows *φ*, i.e $K_c \varphi$, and that $\varphi \rightarrow \psi$ is a theorem. By the latter and *generalization*, also $K_c (\varphi \rightarrow \psi)$ is a theorem. Hence we have $K_c (\varphi \rightarrow \psi)$ and $K_c \varphi$. By the axiom *K* $ ((K_c (\varphi \rightarrow \psi) \rightarrow (K_c \varphi \rightarrow K_c \psi))$, we thus also have $K_c \psi$.
 
 The concern here is that finite agents are constrained by limits on their cognitive capacities and reasoning abilities. The account of knowledge and belief that epistemic logic seems committed to involves superhuman abilities like knowing all the tautologies. Thus, the concern is that epistemic logic is simply unsuited to capturing actual knowledge and belief as these notions figure in ordinary human life.
 
@@ -576,7 +577,7 @@ Hintikka’s first reaction to what came to be called the problem of logical omn
 
 Hintikka’s early epistemic logic can be understood as a way of reasoning about what is implicit in an agent’s knowledge even in cases where the agent itself is unable to determine what is implicit. Such an approach risks being excessively idealized and its relevance for understanding human epistemic circumstances can be challenged on these grounds.
 
-Few philosophers were satisfied with Hintikka’s attempt to revise our ordinary use of the term “consistent” as he presented it in *Knowledge and Belief*. However, he and others soon provided more popular ways of dealing with logical omniscience. In the 1970s responses to the problem of logical omniscience introduced semantical entities that explain why the agent appears to be, but in fact is not really guilty of logical omniscience. Hintikka (1978)[^hintikka-1978] called these entities “impossible possible worlds” (see also the entry on impossible worlds and Jago 2014)[^jago-2014]. The basic idea is that an agent may mistakenly count among the worlds consistent with its knowledge, some worlds containing logical contradictions. The mistake is simply a product of the agent’s limited resources; the agent may not be in a position to detect the contradiction and may erroneously count them as genuine possibilities. In some respects, this approach can be understood as an extension of the aforementioned response to logical omniscience that Hintikka had already outlined in *Knowledge and Belief.*
+Few philosophers were satisfied with Hintikka’s attempt to revise our ordinary use of the term “consistent” as he presented it in *Knowledge and Belief*. However, he and others soon provided more popular ways of dealing with logical omniscience. In the 1970s responses to the problem of logical omniscience introduced semantical entities that explain why the agent appears to be, but in fact is not really guilty of logical omniscience. Hintikka (1978)[^hintikka-1978] called these entities “impossible possible worlds” (see also the entry on [impossible worlds](../i/impossible-worlds.md) and Jago 2014). The basic idea is that an agent may mistakenly count among the worlds consistent with its knowledge, some worlds containing logical contradictions. The mistake is simply a product of the agent’s limited resources; the agent may not be in a position to detect the contradiction and may erroneously count them as genuine possibilities. In some respects, this approach can be understood as an extension of the aforementioned response to logical omniscience that Hintikka had already outlined in *Knowledge and Belief.*
 
 In the same spirit, entities called “seemingly possible” worlds are introduced by Rantala (1975)[^rantala-1975] in his urn-model analysis of logical omniscience. Allowing impossible possible worlds or seemingly possible worlds in which the semantic valuation of the formulas is arbitrary to a certain extent provides a way of making the appearance of logical omniscience less threatening. After all, on any realistic account of epistemic agency, the agent is likely to consider (albeit inadvertently) worlds in which the laws of logic do not hold. Since no real epistemic principles hold broadly enough to encompass impossible and seemingly possible worlds, some conditions must be applied to epistemic models such that they cohere with epistemic principles (for criticism of this approach see Jago 2007: 336–337)[^jago-2007].
 
@@ -590,21 +591,17 @@ Debates about the various kinds of idealization involved in epistemic logic are 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-epistemic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-epistemic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-epistemic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-epistemic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-epistemic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-epistemic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-epistemic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-epistemic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Fan, Jie, Davide Grossi, Barteld Kooi, Xingchi Su, and Rineke Verbrugge, 2020, “[Commonly Knowingly Whether](https://export.arxiv.org/abs/2001.03945)”, manuscript.
-- [Hintikka’s World](http://hintikkasworld.irisa.fr/), a graphical, pedagogical tool for learning about epistemic logic, higher-order reasoning and knowledge dynamics.
-- [Modal Logic Playground](https://github.com/rkirsling/modallogic), a graphical interface for drawing and evaluating formulas of modal propositional logic.
+* Fan, Jie, Davide Grossi, Barteld Kooi, Xingchi Su, and Rineke Verbrugge, 2020, “[Commonly Knowingly Whether](https://export.arxiv.org/abs/2001.03945)”, manuscript.
+* [Hintikka’s World](http://hintikkasworld.irisa.fr/), a graphical, pedagogical tool for learning about epistemic logic, higher-order reasoning and knowledge dynamics.
+* [Modal Logic Playground](https://github.com/rkirsling/modallogic), a graphical interface for drawing and evaluating formulas of modal propositional logic.
 
 ## Related Entries
 
-common knowledge | Heytesbury, William | impossible worlds | logic: and information | logic: dynamic epistemic | logic: justification | logic: modal | logic: of belief revision | multi-modal logic, philosophical aspects of
+[common knowledge](../c/common-knowledge.md) | [Heytesbury, William](../h/heytesbury.md) | [impossible worlds](../i/impossible-worlds.md) | [logic: and information](../l/logic-information.md) | [logic: dynamic epistemic](../d/dynamic-epistemic.md) | [logic: justification](../l/logic-justification.md) | [logic: modal](../l/logic-modal.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [multi-modal logic, philosophical aspects of](../p/phil-multimodallogic.md)
 
 ## Notes（原文脚注）
 
@@ -618,7 +615,7 @@ A similar view was held throughout his authorship, echoed in 2007 by
 
 [^note-2]: In the literature, the valuation is sometimes defined the other way around, i.e., defined not by it assigning to each atom a set of worlds, but by it assigning to each world a set of atoms. In the example, we would thus look at $V(w_{1})$the valuation of the world rather than $V(p)$the valuation of the atom. $V(w_{1})$ would be $\{p,q\}$. The two approaches are equivalent.
 
-A second alternative used, e.g., in the entry on modal logic is to let the valuation be a function from the set of pairs of worlds and atoms $W\times Atom$ to the set truth values for *true* and *false*, $\{T,F\}$. Then $V(w_{1},p)=T$ while $V(w_{2},q)=F$. Again, this approach is equivalent to the one used here.
+A second alternative used, e.g., in the [entry on modal logic](../l/logic-modal.md) is to let the valuation be a function from the set of pairs of worlds and atoms $W\times Atom$ to the set truth values for *true* and *false*, $\{T,F\}$. Then $V(w_{1},p)=T$ while $V(w_{2},q)=F$. Again, this approach is equivalent to the one used here.
 
 [^note-3]: This paragraph refers to *weak* completeness*.* For the difference between weak and *strong completeness*, and for general meta-theoretical results for modal logic, see, e.g., Blackburn, de Rijke, and Venema 2001.
 
@@ -818,7 +815,7 @@ A second alternative used, e.g., in the entry on modal logic is to let the valua
 
 [^padmanabha-2019b]: –––, 2019b, “Two Variable Fragment of Term Modal Logic”. in *44th International Symposium on Mathematical Foundations of Computer Science* (MFCS 2019), Peter Rossmanith, Pinar Heggernes, and Joost-Pieter Katoen (eds.), Leibniz International Proceedings in Informatics 138, article 30. doi:10.4230/LIPIcs.MFCS.2019.30
 
-[^pavese-2021]: Pavese, Carlotta, 2021 [2022], “Knowledge How”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/knowledge-how/](https://plato.stanford.edu/archives/fall2022/entries/knowledge-how/)>.
+[^pavese-2021]: Pavese, Carlotta, 2021 [2022], “Knowledge How”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/knowledge-how/](../k/knowledge-how.md)>.
 
 [^plaza-1989]: Plaza, Jan A., 1989, “Logics of Public Communications”, in *Proceedings of the Fourth International Symposium on Methodologies for Intelligent Systems: Poster Session Program*, M. L. Emrich, S. Pfeifer, M. Hadzikadic, and Z. W. Ras (eds.), Oak Ridge National Laboratory, 201–216; reprinted, 2007, “Logics of Public Communications”, *Synthese*, 158(2): 165–179. doi:10.1007/s11229-007-9168-7
 

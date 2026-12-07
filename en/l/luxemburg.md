@@ -1,4 +1,5 @@
 # Rosa Luxemburg
+
 **First published Wed Apr 13, 2022**
 
 *Ypi, Lea*
@@ -127,19 +128,15 @@ The main sources for Luxemburg's work are as follows, where the abbreviations us
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=luxemburg). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/luxemburg/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=luxemburg&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/luxemburg/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=luxemburg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/luxemburg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=luxemburg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/luxemburg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Rosa Luxemburg’s Life and Legacy](https://www.rosalux.de/en/dossiers/rosa-luxemburgs-life-and-legacy), website of the Rosa Luxemburg Stiftung.
+* [Rosa Luxemburg’s Life and Legacy](https://www.rosalux.de/en/dossiers/rosa-luxemburgs-life-and-legacy), website of the Rosa Luxemburg Stiftung.
 
 ## Related Entries
 
-capitalism | colonialism | democracy | exploitation | feminist philosophy, topics: perspectives on class and work | markets | Marx, Karl | Marxism, analytical | nationalism | revolution | social democracy | socialism
+[capitalism](../c/capitalism.md) | [colonialism](../c/colonialism.md) | [democracy](../d/democracy.md) | [exploitation](../e/exploitation.md) | [feminist philosophy, topics: perspectives on class and work](../f/feminism-class.md) | [markets](../m/markets.md) | [Marx, Karl](../m/marx.md) | [Marxism, analytical](../m/marxism-analytical.md) | [nationalism](../n/nationalism.md) | [revolution](../r/revolution.md) | social democracy | [socialism](../s/socialism.md)
 
 [^luxemburg-1913]: 1913, *Die Akkumulation des Kapitals*, Berlin: Paul Singer; translated as *The Accumulation of Capital*, Agnes Schwarzschild (trans.), London: Routledge, 2003 [1951].
 

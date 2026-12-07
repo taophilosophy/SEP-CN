@@ -1,4 +1,5 @@
 # Analytic Philosophy in Latin America
+
 **First published Mon Oct 8, 2018; substantive revision Wed May 24, 2023**
 
 *Perez, Diana Ines, Echeverri, Santiago*
@@ -27,7 +28,7 @@ The early reception of analytic philosophy took place from the mid-1940s to the 
 
 A few years later, analytic philosophy formally entered various universities and other public institutions. In 1954, Carlos Cossio organized a seminar on von Wright’s *An Essay in Modal Logic* in the Faculty of Law and Social Sciences at the Universidad de Buenos Aires. Familiarity with Tarski’s *Introduction to Logic and the Methodology of Deductive Sciences* was a requirement for attending that seminar (Rabossi 1984)[^rabossi-1984]. In 1956, Bunge took up the chair in philosophy of science in the Philosophy Department at the Universidad de Buenos Aires. In 1957, Gregorio Klimovsky took up the chair in logic.
 
-During his almost ten years at the Universidad de Buenos Aires, Bunge exerted firm opposition to the metaphysical trends emanating from European philosophy and created *Cuadernos de Epistemología*, a collection of translations of important articles for students (Rabossi 1984)[^rabossi-1984]. He also published *Antología semántica*, a comprehensive collection of translations into Spanish of seminal texts from the analytic canon. In 1965, Bunge decided to pursue his career abroad. Nevertheless, his more than twenty years of intellectual activity in Argentina were key to the development of analytic philosophy in the country (for further information about Bunge’s role in Latin American philosophy of science, see the entry Philosophy of Science in Latin America).
+During his almost ten years at the Universidad de Buenos Aires, Bunge exerted firm opposition to the metaphysical trends emanating from European philosophy and created *Cuadernos de Epistemología*, a collection of translations of important articles for students (Rabossi 1984)[^rabossi-1984]. He also published *Antología semántica*, a comprehensive collection of translations into Spanish of seminal texts from the analytic canon. In 1965, Bunge decided to pursue his career abroad. Nevertheless, his more than twenty years of intellectual activity in Argentina were key to the development of analytic philosophy in the country (for further information about Bunge’s role in Latin American philosophy of science, see the entry [Philosophy of Science in Latin America](../p/phil-science-latin-america.md)).
 
 Klimovsky introduced axiomatic set theory and the debates concerning the foundations of mathematics. Though Klimovsky published few papers, his deep knowledge and enthusiasm for logic, the foundations of mathematics, the methodology of natural sciences, the foundations of psychoanalysis, and the history of science left a deep impression on his students.[^note-4] Some of them became the first generation of Argentinian analytic philosophers. Two of them were crucial for the development of analytic philosophy in the country: Thomas Moro Simpson and Félix Schuster.
 
@@ -37,7 +38,7 @@ Schuster made significant contributions to social philosophy. His book *Explicac
 
 As indicated above, Cossio from the Faculty of Law at the Universidad de Buenos Aires had organized a seminar on modal logic in 1954. In the following years, he and his successor, Ambrosio Gioja continued those developments.[^note-10] Some of their students became the founders of the analytic tradition in the country.[^note-11] Particularly relevant are Genaro Carrió[^note-12] and Eduardo Rabossi, who were interested in the analysis of ordinary language. Rabossi had wide-ranging interests. In *Análisis filosófico, lenguaje y metafísica* (1975), he introduced basic ideas from the analytic tradition into the Spanish-speaking world. In ethics, his most influential book is *La justificación moral del castigo* (1976). One of his most important works, *En el comienzo Dios creó el canon*, was published posthumously (2008) (See Section 3.3).[^note-13]
 
-Among the first analytic philosophers trained in law school, there was an alternative approach that applied formal tools to elucidate the language of law. Especially noteworthy is Carlos Alchourrón and Eugenio Bulygin’s *Normative Systems* (1971), a pioneering book on deontic logic. The authors presented legal systems as deductive systems and studied the logical asymmetries between the processes of promulgation and abolition of laws.[^note-14] Alchourrón’s aim was to develop a formal system that avoided the introduction of inconsistencies in legal bodies. The analogy with belief systems led him to focus on belief change, producing the first formal paper on the dynamics of belief (Alchourrón et al. 1985)[^alchourrón-1985]. The theory, known as AGM (by the initials of the last names of its creators: Carlos Alchourrón, Peter Gärdenfors, and David Makinson), has had a major impact worldwide (for a presentation of Alchourrón and collaborators’ work, see Arló-Costa and Fermé (2009) and the entry Logic of Belief Revision).[^note-15]
+Among the first analytic philosophers trained in law school, there was an alternative approach that applied formal tools to elucidate the language of law. Especially noteworthy is Carlos Alchourrón and Eugenio Bulygin’s *Normative Systems* (1971), a pioneering book on deontic logic. The authors presented legal systems as deductive systems and studied the logical asymmetries between the processes of promulgation and abolition of laws.[^note-14] Alchourrón’s aim was to develop a formal system that avoided the introduction of inconsistencies in legal bodies. The analogy with belief systems led him to focus on belief change, producing the first formal paper on the dynamics of belief (Alchourrón et al. 1985)[^alchourrón-1985]. The theory, known as AGM (by the initials of the last names of its creators: Carlos Alchourrón, Peter Gärdenfors, and David Makinson), has had a major impact worldwide (for a presentation of Alchourrón and collaborators’ work, see Arló-Costa and Fermé (2009) and the entry [Logic of Belief Revision](../l/logic-belief-revision.md)).[^note-15]
 
 One of the youngest members of this generation, Carlos Nino, played an influential role in both philosophy and the institutional history of Argentina. He made contributions to ethics, philosophy of law, and constitutional theory.[^note-16] Nino is also remembered for his political commitment to the recovery of democracy in Argentina in the 1980s (Section 3.2 introduces Nino’s work).
 
@@ -207,7 +208,7 @@ There are almost no visible traces of analytic philosophy in Latin American cou
 
 Section 2 approached Latin American analytic philosophy from a historical perspective. This section presents some original contributions by analytic philosophers working in the region regardless of any diachronic considerations. It discusses three types of original contributions: novel contributions to academic debates, novel contributions to the public sphere, and autochthonous research avenues. Novel contributions to academic debates include either uncommon but interesting claims that challenge entrenched views in international scholarship, or defenses of more traditional claims from unusual perspectives. Section 3.1 presents some instances from the philosophies of language and mind. Novel contributions to the public sphere comprise applications of analytic tools to address moral and political issues that are tied to the sociopolitical circumstances of Latin American countries. Applied ethics, bioethics, and philosophy of law are three areas where this form of originality can be found (Section 3.2). Finally, autochthonous research avenues refer to debates that originated in Latin America and could have a significant impact worldwide. Section 3.3 offers some examples from metaphilosophy.
 
-For reasons of space, the following discussion is limited in three ways. First, it does not cover some areas of analytic philosophy that either are insufficiently represented in the region (metaphysics) or are already covered by other entries (epistemology, logic, philosophy of science, political philosophy) (see the entries Philosophy of Science in Latin America, Epistemology in Latin America, Skepticism in Latin America, and Liberalism in Latin America). Second, it does not offer an exhaustive selection of contributions. The aim is to present a small but representative sample. The interested reader can find references to other significant contributions in the footnotes. Third, it does not critically assess the merits of each contribution. Instead, it provides sufficient information to show why each contribution is worthy of consideration.
+For reasons of space, the following discussion is limited in three ways. First, it does not cover some areas of analytic philosophy that either are insufficiently represented in the region (metaphysics) or are already covered by other entries (epistemology, logic, philosophy of science, political philosophy) (see the entries [Philosophy of Science in Latin America](../p/phil-science-latin-america.md), [Epistemology in Latin America](../e/epistemology-latin-america.md), [Skepticism in Latin America](../s/skepticism-latin-america.md), and [Liberalism in Latin America](../l/liberalism-latin-america.md)). Second, it does not offer an exhaustive selection of contributions. The aim is to present a small but representative sample. The interested reader can find references to other significant contributions in the footnotes. Third, it does not critically assess the merits of each contribution. Instead, it provides sufficient information to show why each contribution is worthy of consideration.
 
 ### 3.1 Philosophy of Language and Mind
 
@@ -235,11 +236,11 @@ In many everyday conversations, a hearer can automatically, fluently, and direct
 
 What are the most distinctive features of human languages? Scotto (2017, 2019a, 2019b, 2020)[^scotto-2017][^scotto-2019a][^scotto-2019b][^scotto-2020] thinks that human languages are *multimodal* and *semiotically heterogeneous* systems. A long-standing view thinks of speech as linked to a single modality: sound production in speakers and audition in hearers. Building on findings from cognitive science and an original reading of Wittgenstein’s remarks on meaning experiences, Scotto argues that the unimodal view overlooks the key role of vision and hands in the use of facial expressions and gestures in everyday communication, bodily posture, and speakers’ proprioception of the muscles, tongue, and lips they use in the production of speech. Her focus on the multimodal character of human languages casts doubts on some entrenched views of language. Consider one such view. If one thinks of language production and interpretation as unimodal, it is tempting to endorse the view that words are linked to their contents by convention (as did Hockett 1960, Locke 1690, and de Saussure 1983)[^hockett-1960][^locke-1690]. But, if languages exploit many other modalities with higher iconic potential, it is more plausible to think of large portions of languages as connecting with their referents and the emotions they express through various forms of similarity between signs, referents, and the users of those signs.[^note-102] [^note-103]
 
-Since Premack and Woodroff (1978), many philosophers, ethologists, cognitive scientists, and neuroscientists have investigated the human abilities involved in the way we understand each other in everyday life. During the boom of cognitivism, the Theory-Theory and the Simulation Theory monopolized the discussion (Davies and Stone 1995; Carruthers and Smith 1996)[^carruthers-1996][^davies-1995]. From a post-cognitivist perspective, Pérez (2005a, 2005b, 2013)[^pérez-2005a][^pérez-2005b] defends a Wittgensteinian approach to psychological concepts and supplements it with a pre-linguistic understanding of the mental in second-person interactions. Her analysis of those interactions gives a pride of place to psychological states other than belief and insists on the diversity of mental states. This account has some important consequences. Consider Jackson’s (1982)[^jackson-1982] case of Mary, the brilliant scientist who apparently learns something new when she leaves her black-and-white room and sees a red apple (see the entry Qualia: The Knowledge Argument). A popular response says that Mary acquires a phenomenal concept she previously lacked (Alter and Walter 2006)[^alter-2006]. Pérez (2011)[^pérez-2011] offers an account of the possession conditions of phenomenal concepts that explains why Mary lacked the relevant phenomenal concept before she left the room. In joint work with Gomila (Pérez and Gomila 2022)[^pérez-2022], Pérez offers a post-cognitivist, empirically informed account of the second-person perspective as fundamental to the development of mental concepts where emotions and direct perception play a key role.[^note-104] [^note-105]
+Since Premack and Woodroff (1978), many philosophers, ethologists, cognitive scientists, and neuroscientists have investigated the human abilities involved in the way we understand each other in everyday life. During the boom of cognitivism, the Theory-Theory and the Simulation Theory monopolized the discussion (Davies and Stone 1995; Carruthers and Smith 1996)[^carruthers-1996][^davies-1995]. From a post-cognitivist perspective, Pérez (2005a, 2005b, 2013)[^pérez-2005a][^pérez-2005b] defends a Wittgensteinian approach to psychological concepts and supplements it with a pre-linguistic understanding of the mental in second-person interactions. Her analysis of those interactions gives a pride of place to psychological states other than belief and insists on the diversity of mental states. This account has some important consequences. Consider Jackson’s (1982)[^jackson-1982] case of Mary, the brilliant scientist who apparently learns something new when she leaves her black-and-white room and sees a red apple (see the entry [Qualia: The Knowledge Argument](../q/qualia-knowledge.md)). A popular response says that Mary acquires a phenomenal concept she previously lacked (Alter and Walter 2006)[^alter-2006]. Pérez (2011)[^pérez-2011] offers an account of the possession conditions of phenomenal concepts that explains why Mary lacked the relevant phenomenal concept before she left the room. In joint work with Gomila (Pérez and Gomila 2022)[^pérez-2022], Pérez offers a post-cognitivist, empirically informed account of the second-person perspective as fundamental to the development of mental concepts where emotions and direct perception play a key role.[^note-104] [^note-105]
 
 Many analytic philosophers active in Latin America have joined the debate on the nature of phenomenal consciousness.
 
-When you see a red patch, there is something it is like for you to undergo that experience (Nagel 1974)[^nagel-1974]. Many theories of phenomenal consciousness have focused on the problem of qualities, which consists in characterizing the qualitative character that distinguishes an experience as of a red patch from—let us say—an experience as of listening to a birdsong. Sebastián (2012, 2020, forthcoming) has focused on an equally important but less discussed issue, namely, the fact that experiences have subjective character. He has put forward two hypotheses. First, if one unpacks the subjectivity of experience in representational terms, one will be able to use conceptual tools from teleosemantic theories of content to offer a naturalistic explanation of subjective character (see the entry Teleological Theories of Mental Content). Second, if one analyzes the representational content of subjective character as a perspectival *de se* representation analogous to that put forward by Lewis (1979)[^lewis-1979], one will be able to offer an accurate characterization of altered states of consciousness and draw a boundary between conscious and unconscious processes.
+When you see a red patch, there is something it is like for you to undergo that experience (Nagel 1974)[^nagel-1974]. Many theories of phenomenal consciousness have focused on the problem of qualities, which consists in characterizing the qualitative character that distinguishes an experience as of a red patch from—let us say—an experience as of listening to a birdsong. Sebastián (2012, 2020, forthcoming) has focused on an equally important but less discussed issue, namely, the fact that experiences have subjective character. He has put forward two hypotheses. First, if one unpacks the subjectivity of experience in representational terms, one will be able to use conceptual tools from teleosemantic theories of content to offer a naturalistic explanation of subjective character (see the entry [Teleological Theories of Mental Content](../c/content-teleological.md)). Second, if one analyzes the representational content of subjective character as a perspectival *de se* representation analogous to that put forward by Lewis (1979)[^lewis-1979], one will be able to offer an accurate characterization of altered states of consciousness and draw a boundary between conscious and unconscious processes.
 
 Another topic of interest has been metacognition. Consider the following example. Just after the host of a TV show asks, “What’s the capital of Bolivia?”, Anna rushes to press the button before she has even retrieved the answer. Her action was motivated by a “feeling of knowing”. This and other “metacognitive feelings” have been studied in cognitive science for decades. However, philosophers only started to systematically examine them in the 2000s (Dokic 2012; Proust 2012)[^dokic-2012][^proust-2012]. Arango-Muñoz (2014a) has contributed to this research program by offering a unified account of metacognitive feelings that synthetizes earlier work. On his view, metacognitive feelings are intentional experiences whose object is not transparent to the subject, they come in non-conceptual and conceptual forms, and they are underwritten by heuristic mechanisms. His work has opened up new research avenues. For example, given the opacity of their intentional object, metacognitive feelings challenge intentionalist views according to which the phenomenal character of experiences supervenes on their representational contents (Dretske 2006; Tye 2000)[^dretske-2006][^tye-2000]. Metacognitive feelings can also explain how one manages to efficiently employ external cognitive devices. To illustrate, when one is asked what the capital of Bolivia is, one must decide whether one retrieves the information from memory or does a Google search. Arango-Muñoz (2013)[^arango-muñoz-2013] thinks that this decision is modulated by the presence or absence of the feeling of knowing.[^note-106] [^note-107]
 
@@ -247,7 +248,7 @@ In philosophy of action, rationalists hold that agency consists in acting for re
 
 ### 3.2 Applied Ethics, Bioethics, and Philosophy of Law
 
-Latin American analytic philosophers have made important contributions to ethics, political philosophy, and philosophy of law (for overviews, see Rivera López 2010; Navarro 2010; Vásquez 2012; and the entry Liberalism in Latin America)[^navarro-2010][^rivera-2010]. This section presents a few contributions that apply analytic tools to address moral and political issues that are tied to the sociopolitical circumstances of Latin American countries.
+Latin American analytic philosophers have made important contributions to ethics, political philosophy, and philosophy of law (for overviews, see Rivera López 2010; Navarro 2010; Vásquez 2012; and the entry [Liberalism in Latin America](../l/liberalism-latin-america.md)). This section presents a few contributions that apply analytic tools to address moral and political issues that are tied to the sociopolitical circumstances of Latin American countries.
 
 Abortion is not legal in most Latin American countries. Indeed, many women have died or been imprisoned due to this fact. However, abortion was legalized in Mexico City in 2007 and decriminalized by the National Supreme Court of Justice in 2021. Some analytic philosophers have played a role in this change. Valdés (2002)[^valdés-2002] critically examines the arguments of the Catholic Church against abortion. In Valdés (2001)[^valdés-2001], she calls the public’s attention to the problems that arise from child and adolescent pregnancy and pregnancy that results from rape. She also offers a critical assessment of the main arguments for and against the legalization of abortion. She distinguishes three concepts of a person (a biological concept, a concept related to a potential person, and a moral concept of a person), and argues that the concept of a person implicit in pro-life views—namely, that a person is present at the very moment of conception—is not the moral concept that matters to this debate.[^note-109]
 
@@ -285,91 +286,87 @@ In the early days, Latin American analytic philosophers were mostly interested i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latin-american-analytic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/latin-american-analytic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=latin-american-analytic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/latin-american-analytic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latin-american-analytic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/latin-american-analytic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=latin-american-analytic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/latin-american-analytic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Works Relevant to this Entry
 
-- Beuchot, Mauricio, n. d., “Adolfo García Díaz”, in *Enciclopedia Electrónica de la Filosofía Mexicana*. Retrieved 5 Mar. 2023, from [https://divcsh.izt.uam.mx/cefilibe/wp-content/uploads/2013/12/Garcia_Diaz_Adolfo.pdf](https://divcsh.izt.uam.mx/cefilibe/wp-content/uploads/2013/12/Garcia_Diaz_Adolfo.pdf)
-- Brito, Adriano Naves, 2008, “Sociedade Brasileira de Filosofia Analítica – SBFA: uma obra em curso”. Retrieved 5 Mar. 2023, from [https://sites.google.com/view/sbfa-sbpha/mais](https://sites.google.com/view/sbfa-sbpha/mais)
-- *Enciclopedia Electrónica de Filosofía Mexicana*, Universidad Autónoma Metropolitana-Iztapalapa, Retrieved 5 Mar. 2023, from [https://divcsh.izt.uam.mx/cefilibe/index.php/eefm/](https://divcsh.izt.uam.mx/cefilibe/index.php/eefm/)
-- Kaplan, David, 1999, *The Meaning of ‘Ouch’ and ‘Oops’: Explorations in the Theory of Meaning as Use*, Ms., Los Angeles: UCLA.
-- Moraes, Carlos Roberto de, 2007, *Uma História da Lógica no Brasil*, PhD thesis, Rio Claro.
-- Sasso, Javier, 1994, “Carta a Mario H. Otero”, July 27th, 1994. Retrieved 6 Mar. 2023, from [http://galileo.fcien.edu.uy/sasso.pdf](http://galileo.fcien.edu.uy/sasso.pdf)
+* Beuchot, Mauricio, n. d., “Adolfo García Díaz”, in *Enciclopedia Electrónica de la Filosofía Mexicana*. Retrieved 5 Mar. 2023, from [https://divcsh.izt.uam.mx/cefilibe/wp-content/uploads/2013/12/Garcia_Diaz_Adolfo.pdf](https://divcsh.izt.uam.mx/cefilibe/wp-content/uploads/2013/12/Garcia_Diaz_Adolfo.pdf)
+* Brito, Adriano Naves, 2008, “Sociedade Brasileira de Filosofia Analítica – SBFA: uma obra em curso”. Retrieved 5 Mar. 2023, from [https://sites.google.com/view/sbfa-sbpha/mais](https://sites.google.com/view/sbfa-sbpha/mais)
+* *Enciclopedia Electrónica de Filosofía Mexicana*, Universidad Autónoma Metropolitana-Iztapalapa, Retrieved 5 Mar. 2023, from [https://divcsh.izt.uam.mx/cefilibe/index.php/eefm/](https://divcsh.izt.uam.mx/cefilibe/index.php/eefm/)
+* Kaplan, David, 1999, *The Meaning of ‘Ouch’ and ‘Oops’: Explorations in the Theory of Meaning as Use*, Ms., Los Angeles: UCLA.
+* Moraes, Carlos Roberto de, 2007, *Uma História da Lógica no Brasil*, PhD thesis, Rio Claro.
+* Sasso, Javier, 1994, “Carta a Mario H. Otero”, July 27th, 1994. Retrieved 6 Mar. 2023, from [http://galileo.fcien.edu.uy/sasso.pdf](http://galileo.fcien.edu.uy/sasso.pdf)
 
 ### Associations for Analytic Philosophy in Latin America
 
-- [Asociación Latinoamericana de Filosofía Analítica](http://alfa-n.org/) (ALFA).
-- [Asociación de Filosofía e Historia de la Ciencia del Cono Sur](http://www.afhic.com/es/) (AFHIC).
-- [Sociedad Argentina de Análisis Filosófico](http://www.sadaf.org.ar/es/) (SADAF).
-- [Sociedade Brasileira de Filosofia Analítica](https://sites.google.com/view/sbfa-sbpha/in%C3%ADcio?authuser=0) (SBFA).
+* [Asociación Latinoamericana de Filosofía Analítica](http://alfa-n.org/) (ALFA).
+* [Asociación de Filosofía e Historia de la Ciencia del Cono Sur](http://www.afhic.com/es/) (AFHIC).
+* [Sociedad Argentina de Análisis Filosófico](http://www.sadaf.org.ar/es/) (SADAF).
+* [Sociedade Brasileira de Filosofia Analítica](https://sites.google.com/view/sbfa-sbpha/in%C3%ADcio?authuser=0) (SBFA).
 
 ### Other Latin American Institutions connected to Analytic Philosophy
 
-- [Asociación Chilena de Filosofía](http://www.achif.cl) (ACHF).
-- [Asociación Filosófica de la República Argentina](https://www.afra.org.ar) (AFRA).
-- [Associação Nacional de Pós-Graduação em Filosofia](http://www.anpof.org/portal/index.php/es-ES/) (ANPOF).
-- [Centro de Investigaciones Filosóficas](http://cifnet.org.ar) (CIF).
-- [Centro de Lógica, Epistemologia e História da Ciência](http://www.cle.unicamp.br/) (CLE-Unicamp).
-- [Instituto de Investigaciones Filosóficas](http://www.filosoficas.unam.mx) (IIFs-UNAM).
-- [Instituto de Investigaciones Filosóficas](https://iif.conicet.gov.ar) (IIF-SADAF-CONICET).
-- [Sociedad Colombiana de Filosofía](https://socolfil.org) (SCF).
-- [Asociación Filosófica de México](https://asociacionfilosoficamx.com/) (AFM).
-- [Sociedad Filosófica del Uruguay](http://sfu.org.uy) (SFU).
-- [Sociedad Venezolana de Filosofía](https://www.svfilosofia.org) (SVF).
+* [Asociación Chilena de Filosofía](http://www.achif.cl) (ACHF).
+* [Asociación Filosófica de la República Argentina](https://www.afra.org.ar) (AFRA).
+* [Associação Nacional de Pós-Graduação em Filosofia](http://www.anpof.org/portal/index.php/es-ES/) (ANPOF).
+* [Centro de Investigaciones Filosóficas](http://cifnet.org.ar) (CIF).
+* [Centro de Lógica, Epistemologia e História da Ciência](http://www.cle.unicamp.br/) (CLE-Unicamp).
+* [Instituto de Investigaciones Filosóficas](http://www.filosoficas.unam.mx) (IIFs-UNAM).
+* [Instituto de Investigaciones Filosóficas](https://iif.conicet.gov.ar) (IIF-SADAF-CONICET).
+* [Sociedad Colombiana de Filosofía](https://socolfil.org) (SCF).
+* [Asociación Filosófica de México](https://asociacionfilosoficamx.com/) (AFM).
+* [Sociedad Filosófica del Uruguay](http://sfu.org.uy) (SFU).
+* [Sociedad Venezolana de Filosofía](https://www.svfilosofia.org) (SVF).
 
 ### Research Groups in Analytic Philosophy (in alphabetical order)
 
-- [A List of Groups for Analytic Philosophy in Brazil](https://sites.google.com/view/sbfa-sbpha/grupos-no-br?authuser=0) (SBFA).
-- [Buenos Aires Linguistics and Philosophy of Language Group](https://sites.google.com/view/ba-lingphil/home) (BA-LingPhil) (Argentina).
-- [Buenos Aires Logic Group (BA-logic)](https://ba-logic.com) (Argentina).
-- [Círculo Wittgensteiniano](https://circulowittgensteineano.wordpress.com/about/) (Venezuela).
-- [Conocimiento, filosofía, ciencia, historia y sociedad](https://estudiosciencia.wordpress.com) (Colombia).
-- [Grupo Círculo de Investigación en Filosofía Analítica](https://investigacion.pucp.edu.pe/grupos/cifa/) (CIFA) (Peru).
-- [Grupo Conceptos y Percepción](http://blogs.ffyh.unc.edu.ar/cyp/) (CyP) (Argentina).
-- [Grupo de Análisis Filosófico de la Biología](http://www.anfibio.com.ar) (ANFIBIO) (Argentina).
-- [Grupo de Estudios Sociales de la Ciencia y la Tecnología](https://fic.edu.uy/grupo/estudios-sociales-de-la-ciencia-y-la-tecnologia) (GESCyT) (Uruguay).
-- [Grupo de Investigación en Filosofía de las Ciencias Cognitivas](https://gificc.wordpress.com) (GIFICC) (Argentina).
-- [Grupo de Investigación en Lógica, Epistemología y Filosofía de la Ciencia](https://philogica.uniandes.edu.co/) (PHILOGICA) (Colombia).
-- [Grupo de Investigación en Inteligencia Artificial, Filosofía y Tecnología](https://grupo.gift/) (GIFT) (Argentina).
-- [Grupo Interdisciplinario de Investigación Mente y Lenguaje](http://menteylenguaje.pucp.edu.pe/) (Peru).
-- [Núcleo de Epistemologia e Lógica](https://www.nel.ufsc.br/) (NEL) (Brazil).
-- [Theorema: Sociedad Peruana de Investigación Filosófica](https://theorema.pe/) (Peru).
+* [A List of Groups for Analytic Philosophy in Brazil](https://sites.google.com/view/sbfa-sbpha/grupos-no-br?authuser=0) (SBFA).
+* [Buenos Aires Linguistics and Philosophy of Language Group](https://sites.google.com/view/ba-lingphil/home) (BA-LingPhil) (Argentina).
+* [Buenos Aires Logic Group (BA-logic)](https://ba-logic.com) (Argentina).
+* [Círculo Wittgensteiniano](https://circulowittgensteineano.wordpress.com/about/) (Venezuela).
+* [Conocimiento, filosofía, ciencia, historia y sociedad](https://estudiosciencia.wordpress.com) (Colombia).
+* [Grupo Círculo de Investigación en Filosofía Analítica](https://investigacion.pucp.edu.pe/grupos/cifa/) (CIFA) (Peru).
+* [Grupo Conceptos y Percepción](http://blogs.ffyh.unc.edu.ar/cyp/) (CyP) (Argentina).
+* [Grupo de Análisis Filosófico de la Biología](http://www.anfibio.com.ar) (ANFIBIO) (Argentina).
+* [Grupo de Estudios Sociales de la Ciencia y la Tecnología](https://fic.edu.uy/grupo/estudios-sociales-de-la-ciencia-y-la-tecnologia) (GESCyT) (Uruguay).
+* [Grupo de Investigación en Filosofía de las Ciencias Cognitivas](https://gificc.wordpress.com) (GIFICC) (Argentina).
+* [Grupo de Investigación en Lógica, Epistemología y Filosofía de la Ciencia](https://philogica.uniandes.edu.co/) (PHILOGICA) (Colombia).
+* [Grupo de Investigación en Inteligencia Artificial, Filosofía y Tecnología](https://grupo.gift/) (GIFT) (Argentina).
+* [Grupo Interdisciplinario de Investigación Mente y Lenguaje](http://menteylenguaje.pucp.edu.pe/) (Peru).
+* [Núcleo de Epistemologia e Lógica](https://www.nel.ufsc.br/) (NEL) (Brazil).
+* [Theorema: Sociedad Peruana de Investigación Filosófica](https://theorema.pe/) (Peru).
 
 ### Journals Devoted to or Open to Analytic Philosophy in Latin America
 
-- [Abstracta](https://abstracta.journals.hhu.de/index)
-- [Análisis Filosófico](http://www.scielo.org.ar/scielo.php?script=sci_serial&pid=1851-9636)
-- [Analytica](https://revistas.ufrj.br/index.php/analytica/)
-- [Areté](http://revistas.pucp.edu.pe/index.php/arete)
-- [Cognitio: Revista de Filosofía](https://revistas.pucsp.br/cognitiofilosofia)
-- [Crítica: Revista Hispanoamericana de Filosofía](http://critica.filosoficas.unam.mx)
-- [Diánoia](http://dianoia.filosoficas.unam.mx)
-- [Estudios de Filosofía](https://revistas.udea.edu.co/index.php/estudios_de_filosofia)
-- [Filosofia Unisinos](https://revistas.unisinos.br/index.php/filosofia)
-- [Ideas y Valores](http://www.revistas.unal.edu.co/index.php/idval)
-- [Isonomía. Revista de teoría y filosofía del derecho](http://www.isonomia.itam.mx)
-- [Kriterion](https://periodicos.ufmg.br/index.php/kriterion/index)
-- [Manuscrito](http://www.scielo.br/scielo.php?script=sci_serial&pid=0100-6045&lng=en&nrm=iso)
-- [O Que Nos Faz Pensar](http://oquenosfazpensar.fil.puc-rio.br/index.php/oqnfp)
-- [Páginas de Filosofía](https://revele.uncoma.edu.ar/index.php/filosofia/index)
-- [Praxis Filosófica](https://praxisfilosofica.univalle.edu.co)
-- [Principia](http://pt.principia.ufsc.br/)
-- [Revista Mexicana de Lógica](https://amlogica.webnode.mx/revista-mexicana-de-logica/)
-- [Scientiae Studia](http://www.revistas.usp.br/ss)
-- [Tópicos](https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/Topicos/index) (Argentina)
-- [Tópicos](https://www.scielo.org.mx/scielo.php?script=sci_serial&pid=0188-6649) (Mexico)
-- [Trans/Form/Ação](https://revistas.marilia.unesp.br/index.php/transformacao)
-- [Veritas](https://revistaseletronicas.pucrs.br/ojs/index.php/veritas)
+* [Abstracta](https://abstracta.journals.hhu.de/index)
+* [Análisis Filosófico](http://www.scielo.org.ar/scielo.php?script=sci_serial&pid=1851-9636)
+* [Analytica](https://revistas.ufrj.br/index.php/analytica/)
+* [Areté](http://revistas.pucp.edu.pe/index.php/arete)
+* [Cognitio: Revista de Filosofía](https://revistas.pucsp.br/cognitiofilosofia)
+* [Crítica: Revista Hispanoamericana de Filosofía](http://critica.filosoficas.unam.mx)
+* [Diánoia](http://dianoia.filosoficas.unam.mx)
+* [Estudios de Filosofía](https://revistas.udea.edu.co/index.php/estudios_de_filosofia)
+* [Filosofia Unisinos](https://revistas.unisinos.br/index.php/filosofia)
+* [Ideas y Valores](http://www.revistas.unal.edu.co/index.php/idval)
+* [Isonomía. Revista de teoría y filosofía del derecho](http://www.isonomia.itam.mx)
+* [Kriterion](https://periodicos.ufmg.br/index.php/kriterion/index)
+* [Manuscrito](http://www.scielo.br/scielo.php?script=sci_serial&pid=0100-6045&lng=en&nrm=iso)
+* [O Que Nos Faz Pensar](http://oquenosfazpensar.fil.puc-rio.br/index.php/oqnfp)
+* [Páginas de Filosofía](https://revele.uncoma.edu.ar/index.php/filosofia/index)
+* [Praxis Filosófica](https://praxisfilosofica.univalle.edu.co)
+* [Principia](http://pt.principia.ufsc.br/)
+* [Revista Mexicana de Lógica](https://amlogica.webnode.mx/revista-mexicana-de-logica/)
+* [Scientiae Studia](http://www.revistas.usp.br/ss)
+* [Tópicos](https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/Topicos/index) (Argentina)
+* [Tópicos](https://www.scielo.org.mx/scielo.php?script=sci_serial&pid=0188-6649) (Mexico)
+* [Trans/Form/Ação](https://revistas.marilia.unesp.br/index.php/transformacao)
+* [Veritas](https://revistaseletronicas.pucrs.br/ojs/index.php/veritas)
 
 ## Related Entries
 
-Chile: philosophy in | epistemology, formal | epistemology: in Latin America | feminist philosophy, approaches: Latin American feminism | hate speech | Latin American Philosophy | Latin American Philosophy: metaphilosophical foundations | liberalism: in Latin America | liberation, philosophy of | logic: of belief revision | logic: paraconsistent | Mexico: philosophy in | philosophy of science: in Latin America | skepticism: in Latin America
+[Chile: philosophy in](../p/philosophy-chile.md) | [epistemology, formal](../f/formal-epistemology.md) | [epistemology: in Latin America](../e/epistemology-latin-america.md) | [feminist philosophy, approaches: Latin American feminism](../f/feminism-latin-america.md) | [hate speech](../h/hate-speech.md) | [Latin American Philosophy](../l/latin-american-philosophy.md) | [Latin American Philosophy: metaphilosophical foundations](../l/latin-american-metaphilosophy.md) | [liberalism: in Latin America](../l/liberalism-latin-america.md) | [liberation, philosophy of](../l/liberation.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [Mexico: philosophy in](../p/philosophy-mexico.md) | [philosophy of science: in Latin America](../p/phil-science-latin-america.md) | [skepticism: in Latin America](../s/skepticism-latin-america.md)
 
 ### Acknowledgments
 
@@ -455,15 +452,15 @@ This entry has benefited greatly from the feedback and information we received f
 
 [^note-38]: Da Costa had read Quine’s 1944 logic book, and the writings of Descartes, Poincaré, Carnap, and Russell (Moraes 2007).
 
-[^note-39]: A deductive system is *inconsistent* just in case it has a formula and its negation as theorems. A deductive system is *trivial* just in case every formula of that system is a theorem, i.e., if all its formulae are demonstrable within that system. A deductive system is *paraconsistent* just in case it includes inconsistencies, but it is not trivial. In classical logic, whenever there is a contradiction in a language, one can derive any formula of that language as a theorem. This triviality result follows from an inference rule known as *ex contradictione quodlibet*. Paraconsistent logics reject that inference rule and avoid triviality by introducing restrictions elsewhere. For further details, see the entry Paraconsistent Logic. The Peruvian philosopher Miró Quesada coined the term “paraconsistent logics”. He also offered one of the first philosophical interpretations of paraconsistent logic (Dussel et al. 2009)[^dussel-2009]. See Miró Quesada (1982).
+[^note-39]: A deductive system is *inconsistent* just in case it has a formula and its negation as theorems. A deductive system is *trivial* just in case every formula of that system is a theorem, i.e., if all its formulae are demonstrable within that system. A deductive system is *paraconsistent* just in case it includes inconsistencies, but it is not trivial. In classical logic, whenever there is a contradiction in a language, one can derive any formula of that language as a theorem. This triviality result follows from an inference rule known as *ex contradictione quodlibet*. Paraconsistent logics reject that inference rule and avoid triviality by introducing restrictions elsewhere. For further details, see the entry [Paraconsistent Logic](../l/logic-paraconsistent.md). The Peruvian philosopher Miró Quesada coined the term “paraconsistent logics”. He also offered one of the first philosophical interpretations of paraconsistent logic (Dussel et al. 2009)[^dussel-2009]. See Miró Quesada (1982).
 
-[^note-40]: Da Costa previously published two papers that discussed the philosophical motivations to develop paraconsistent systems: *Nota sobre o conceito de contradição* (1958) and *Observações sobre o conceito de existência em matemática* (1959) (Arruda 1989)[^arruda-1989]. Before him, the Polish logician Jaškowski and the Argentinian logician Asenjo developed paraconsistent systems. Da Costa was not initially acquainted with those works. For the history of paraconsistent logics, see Arruda (1989)[^arruda-1989], Carnielli and Coniglio (2016), D’Ottaviano (1990)[^d’ottaviano-1990], D’Ottaviano and Gomes (2011), and the entry Paraconsistent Logic.
+[^note-40]: Da Costa previously published two papers that discussed the philosophical motivations to develop paraconsistent systems: *Nota sobre o conceito de contradição* (1958) and *Observações sobre o conceito de existência em matemática* (1959) (Arruda 1989)[^arruda-1989]. Before him, the Polish logician Jaškowski and the Argentinian logician Asenjo developed paraconsistent systems. Da Costa was not initially acquainted with those works. For the history of paraconsistent logics, see Arruda (1989)[^arruda-1989], Carnielli and Coniglio (2016), D’Ottaviano (1990)[^d’ottaviano-1990], D’Ottaviano and Gomes (2011), and the entry [Paraconsistent Logic](../l/logic-paraconsistent.md).
 
 [^note-41]: Since this is not an entry on logic in Latin America, it cannot present the specific contributions of various members of da Costa’s group. But see Arruda (1989)[^arruda-1989], Carnielli and Coniglio (2016), Moraes (2007), and D’Ottaviano and Gomes (2011). Arruda was perhaps da Costa’s brightest student. She worked for twenty years with him on the development of paraconsistent systems. She was also the first logician to formalize Vasili’ev’s systems and obtain paraconsistent systems. For an analysis of Arruda’s role in the development of logic in Brazil, see Secco and Álvarez (2022).
 
 [^note-42]: Since then, many Brazilian and foreign researchers have obtained results on the semantics and decidability of those calculi, their associated algebraic structures, the theories of paraconsistent sets, higher-order logics, model theory, differential paraconsistent calculi, and many applications to computer science, engineering, medicine, and technology (D’Ottaviano and Gomes 2012)[^d’ottaviano-2012]. In philosophy, there have been numerous applications to ethics, doxastic, epistemic, and deontic logics, probability theory, the foundations of quantum mechanics, AI, cognitive science, the foundations of infinitesimal calculus, and the foundations of science (Arruda 1989; D’Ottaviano 1990)[^arruda-1989][^d’ottaviano-1990].
 
-[^note-43]: There have been many special issues on da Costa’s work. See *Studia Logica* (vol. 97, no. 1, 2011), *Manuscrito* (vol. 34, no. 1, 2011), *Principia* (vol. 15, no. 1-2, 2011), and *Synthese* (vol. 125, no. 2, 2000). For other special issues and volumes devoted to paraconsistent logic, see D’Ottaviano and Gomes (2011, 2012) and the entry Paraconsistent Logic.
+[^note-43]: There have been many special issues on da Costa’s work. See *Studia Logica* (vol. 97, no. 1, 2011), *Manuscrito* (vol. 34, no. 1, 2011), *Principia* (vol. 15, no. 1-2, 2011), and *Synthese* (vol. 125, no. 2, 2000). For other special issues and volumes devoted to paraconsistent logic, see D’Ottaviano and Gomes (2011, 2012) and the entry [Paraconsistent Logic](../l/logic-paraconsistent.md).
 
 [^note-44]: From 1993 onwards, the Unicamp group created by Arruda (who passed in 1983) joined da Costa and his collaborators, consolidating a research area in logic and the foundations of formal sciences at the USP Philosophy Department.
 
@@ -473,7 +470,7 @@ This entry has benefited greatly from the feedback and information we received f
 
 Besides them, João Paulo Monteiro contributed to the dissemination of Hume’s work through several translations and texts. In the 1970s, he was interested in Popper and the problem of induction. Monteiro founded *Ciência e Filosofia* in 1979 (Dascal 1984)[^dascal-1984], an interdisciplinary journal devoted to the theory of knowledge, philosophy of science, history, sociology, and the methodology of science. Some articles in that journal discussed problems of logic and philosophy of language.
 
-[^note-47]: See Smith (2018)[^smith-2018] for further discussion of Porchat’s role in the development of Brazilian analytic philosophy. The entry Skepticism in Latin America discusses Porchat’s neo-Pyrrhonism.
+[^note-47]: See Smith (2018)[^smith-2018] for further discussion of Porchat’s role in the development of Brazilian analytic philosophy. The entry [Skepticism in Latin America](../s/skepticism-latin-america.md) discusses Porchat’s neo-Pyrrhonism.
 
 [^note-48]: Two members of CLE deserve a special mention. Balthazar Barbosa Filho published some fine works on the first Wittgenstein (Barbosa Filho 1981, 1995)[^barbosa-1981][^barbosa-1995] and the second Wittgenstein (Barbosa Filho 1972)[^barbosa-1972]. Faria et al. (2004) is dedicated to his work. Luiz Henrique Lopes dos Santos taught mostly philosophy of logic and philosophy of language, but also theory of knowledge and philosophy of science. He supervised many students.
 
@@ -525,7 +522,7 @@ Maria Clara Dias joined UFRJ in 1997. She works in philosophy of mind and enviro
 
 [^note-61]: Alfonso Monsalve wrote a PhD thesis on argumentation theory under Gómez’ supervision (Monsalve 1994)[^monsalve-1994]. However, he switched to political philosophy in subsequent work. Pedro José Posada pursued argumentation theory and analytic philosophy in Cali. He created *Analítica: Mente, lenguaje y cognición*, a group that gathers students interested in philosophy of language, philosophy of mind, and argumentation theory.
 
-Mauricio Zuluaga has also promoted work in analytic philosophy in Cali from the early 2000s. He has written several texts in analytic epistemology. See the entry Skepticism in Latin America.
+Mauricio Zuluaga has also promoted work in analytic philosophy in Cali from the early 2000s. He has written several texts in analytic epistemology. See the entry [Skepticism in Latin America](../s/skepticism-latin-america.md).
 
 [^note-62]: This seminal work was followed by papers on the naturalization of intentionality (Botero 2001)[^botero-2001] and psychopathology from an enactivist perspective (Botero 2018)[^botero-2018]. Botero has trained many analytic philosophers.
 
@@ -537,7 +534,7 @@ Mauricio Zuluaga has also promoted work in analytic philosophy in Cali from the 
 
 [^note-66]: All of the above-mentioned philosophers have trained younger generations, many of whom currently work at several Colombian universities.
 
-[^note-67]: In addition to Páez, this group is currently integrated by Santiago Amaya, Tomás Barrero, and Manuela Fernández. It also includes professors from other universities. Some of their contributions are discussed in the entries Epistemology in Latin America and Philosophy of Science in Latin America.
+[^note-67]: In addition to Páez, this group is currently integrated by Santiago Amaya, Tomás Barrero, and Manuela Fernández. It also includes professors from other universities. Some of their contributions are discussed in the entries [Epistemology in Latin America](../e/epistemology-latin-america.md) and [Philosophy of Science in Latin America](../p/phil-science-latin-america.md).
 
 [^note-68]: Santiago Arango joined Universidad de Antioquia as a faculty member in 2014. He has trained several students in philosophy of mind and cognitive science. Section 3.1 presents some of his ideas. Other analytic philosophers have recently joined him. Their activities are organized around the group *Conocimiento, filosofía, ciencia, historia y sociedad.*
 
@@ -605,7 +602,7 @@ There has been some work on context-dependence. Perini-Santos (2023)[^perini-san
 
 [^note-98]: This view entails that competence with slurs comes in degrees (depending on how many of the constituent concepts of stereotypes a speaker knows), and different speakers may grasp different subsets of those concepts. Orlando and Saab (2019, 2020a) offer a pragmatic account of uses of slurs in insults.
 
-[^note-99]: Other Argentinian analytic philosophers have investigated dualistic accounts of slurs. See the texts included in Orlando and Saab (2020c). For further discussion of this topic, see the entry Hate Speech. From the same group, Lo Guercio and Caso (2022) offer a novel analysis of what they call “overt intentional dogwhistling”, i.e., a communication strategy used by politicians to send, along with the explicit content of their speech, concealed messages that seek to secure the approval of some groups without alienating the rest of the electorate.
+[^note-99]: Other Argentinian analytic philosophers have investigated dualistic accounts of slurs. See the texts included in Orlando and Saab (2020c). For further discussion of this topic, see the entry [Hate Speech](../h/hate-speech.md). From the same group, Lo Guercio and Caso (2022) offer a novel analysis of what they call “overt intentional dogwhistling”, i.e., a communication strategy used by politicians to send, along with the explicit content of their speech, concealed messages that seek to secure the approval of some groups without alienating the rest of the electorate.
 
 [^note-100]: This category comes from Black (1993)[^black-1993]. Fermandois (2010)[^fermandois-2010] modifies Black’s taxonomy.
 
@@ -615,7 +612,7 @@ There has been some work on context-dependence. Perini-Santos (2023)[^perini-san
 
 [^note-103]: Other Latin American philosophers have challenged the orthodox view of language. García-Ramírez (2019)[^garcía-ramírez-2019] develops a new account of compositionality that reflects a conception of natural languages as highly interactive capacities that allow humans to engage in complex forms of cognition.
 
-Skidelsky (2009)[^skidelsky-2009] criticizes certain defenses of the hypothesis that humans use natural languages as vehicles of thought. Skidelsky (2013)[^skidelsky-2013] defends the claim that Chomsky’s faculty of language can be conceived as a causal mechanism. Skidelsky’s work in the philosophy of cognitive science is discussed in the entry Philosophy of Science in Latin America.
+Skidelsky (2009)[^skidelsky-2009] criticizes certain defenses of the hypothesis that humans use natural languages as vehicles of thought. Skidelsky (2013)[^skidelsky-2013] defends the claim that Chomsky’s faculty of language can be conceived as a causal mechanism. Skidelsky’s work in the philosophy of cognitive science is discussed in the entry [Philosophy of Science in Latin America](../p/phil-science-latin-america.md).
 
 Building on empirical findings from ethology, Danón (2013, 2022)[^danón-2013][^danón-2022] argues that Evans’ (1982) generality constraint for conceptual thought is not an all-or-nothing affair but comes in various degrees of complexity throughout the animal kingdom. Aguilera (2016)[^aguilera-2016] challenges the widespread view according to which a linguistic format is necessary for inference. She also submits that many cognitive processes involve representations with different formats (Aguilera 2021)[^aguilera-2021]. In a similar vein, Barceló (2022)[^barceló-2022] explores the iconicity of images, diagrams, pictures, and maps. Barceló (2012)[^barceló-2012] argues that images play a substantial role in argumentation.
 

@@ -1,4 +1,5 @@
 # Justice and Bad Luck
+
 **First published Mon Jun 20, 2005; substantive revision Thu Feb 2, 2023**
 
 *Lippert-Rasmussen, Kasper*
@@ -151,27 +152,13 @@ For a further discussion of the notion of bad and good luck, see the following s
 
 A number of luck egalitarian accounts suggest that how much talent people have is a matter of luck, whereas their levels of effort are not. Metaphorically speaking, the first is a matter of the cards one has been dealt, whereas the latter is a matter of how one chooses to play them. To be sure, it will often be plausible to say that one’s present level of talent reflects past effort, and that one’s level of effort is a matter of good or bad luck (Rawls 1971, 74). Partly for the sake of simplicity, and partly because the problem about separability will arise whichever way we make the cut between luck and non-luck with regard to talents and efforts, let us initially assume that while talents are wholly a matter of luck, one’s levels of effort are wholly a matter of non-luck. Accordingly, people who have different levels of talent, but the same level of effort should end up equally well off if we neutralize the effects of luck, whereas people who have the same levels of talent but different levels of effort should end unequally well off. More generally, differences in effort should be reflected in differences in reward, but differences in talent should not. Under these assumptions we can easily identify a luck-neutralizing distribution under the assumption of a constant sum of rewards in the following four-person case:
 
-*Table 1.*
-
-|   | Actual level of talents | Actual level of efforts | Actual distribution of rewards | Luck-neutralizing distribution of rewards |
-| --- | --- | --- | --- | --- |
-| Adam | Low | Low | 10 | 17.5 |
-| Beatrice | High | High | 30 | 22.5 |
-| Claude | Low | High | 20 | 22.5 |
-| Dorothy | High | Low | 20 | 17.5 |
+<table> <caption>Table 1.</caption> <tr> <td></td> <td>Actual level of talents</td> <td>Actual level of efforts</td> <td>Actual distribution of rewards</td> <td>Luck-neutralizing distribution of rewards</td> </tr> <tr> <td>Adam</td> <td>Low</td> <td>Low</td> <td>10</td> <td>17.5</td> </tr> <tr> <td>Beatrice</td> <td>High</td> <td>High</td> <td>30</td> <td>22.5</td> </tr> <tr> <td>Claude</td> <td>Low</td> <td>High</td> <td>20</td> <td>22.5</td> </tr> <tr> <td>Dorothy</td> <td>High</td> <td>Low</td> <td>20</td> <td>17.5</td> </tr> </table>
 
 This distribution neutralizes luck (not necessarily uniquely: there may be other luck-neutralizing distributions). Adam and Dorothy, who despite different levels of talent put in the same amount of effort, get the same level of reward. The same is true of Beatrice and Claude. Beatrice and Claude’s levels of reward are higher than Adam and Dorothy’s, reflecting their higher level of effort.
 
 Assume next that level of effort is non-separable from level of talent. That is, assume that if a group of people’s levels of talent had been different from what they actually are, so would their levels of effort. Assume that in our four-person case above the facts are as follows:
 
-*Table 2.*
-
-|   | Actual level of talents | Actual level of efforts | Counter- factual level of talents | Counter- factual level of efforts | Actual distri- bution of rewards | Luck-neutral- izing distri- bution of rewards |
-| --- | --- | --- | --- | --- | --- | --- |
-| Adam | Low | Low | High | High | 10 | ? |
-| Beatrice | High | High | Low | Low | 30 | ? |
-| Claude | Low | High | High | High | 20 | ? |
-| Dorothy | High | Low | Low | Low | 20 | ? |
+<table> <caption>Table 2.</caption> <tr> <td></td> <td>Actual level of talents</td> <td>Actual level of efforts</td> <td>Counter- <br /> factual level of talents</td> <td>Counter- <br /> factual level of efforts</td> <td>Actual distri- <br /> bution of rewards</td> <td>Luck-neutral- <br /> izing distri- <br /> bution of rewards</td> </tr> <tr> <td>Adam</td> <td>Low</td> <td>Low</td> <td>High</td> <td>High</td> <td>10</td> <td>?</td> </tr> <tr> <td>Beatrice</td> <td>High</td> <td>High</td> <td>Low</td> <td>Low</td> <td>30</td> <td>?</td> </tr> <tr> <td>Claude</td> <td>Low</td> <td>High</td> <td>High</td> <td>High</td> <td>20</td> <td>?</td> </tr> <tr> <td>Dorothy</td> <td>High</td> <td>Low</td> <td>Low</td> <td>Low</td> <td>20</td> <td>?</td> </tr> </table>
 
 It no longer is clear which distribution neutralizes luck. Two responses seem possible, both of which may have unattractive implications.
 
@@ -197,19 +184,15 @@ Luck-egalitarians, inter alia, question whether this picture is correct (Barry 2
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-bad-luck). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justice-bad-luck/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justice-bad-luck&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/justice-bad-luck/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-bad-luck" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justice-bad-luck/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justice-bad-luck&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justice-bad-luck/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Anderson, E., “[What is the Point of Equality?](http://www.brown.edu/Departments/Philosophy/bears/9912ande.html),” *Ethics*, 109(2): 287–337; replies to Richard Arneson, Thomas Christiano, and David Sobel.
+* Anderson, E., “[What is the Point of Equality?](http://www.brown.edu/Departments/Philosophy/bears/9912ande.html),” *Ethics*, 109(2): 287–337; replies to Richard Arneson, Thomas Christiano, and David Sobel.
 
 ## Related Entries
 
-desert | equality | equality: of opportunity | justice | justice: distributive | luck: moral | moral responsibility
+[desert](../d/desert.md) | [equality](../e/equality.md) | [equality: of opportunity](../e/equal-opportunity.md) | [justice](../j/justice.md) | [justice: distributive](../j/justice-distributive.md) | [luck: moral](../m/moral-luck.md) | [moral responsibility](../m/moral-responsibility.md)
 
 ### Acknowledgments
 
@@ -473,7 +456,7 @@ I wish to thank the editors of The Stanford Encyclopedia of Philosophy, the anon
 
 [^strawson-1994]: Strawson, G., 1994, “The Impossibility of Moral Responsibility”, *Philosophical Studies*, 75: 5–24.
 
-[^talbert-2019]: Talbert, M., 2019, “Moral Responsibility”, *Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/moral-responsibility/](https://plato.stanford.edu/archives/win2019/entries/moral-responsibility/)>.
+[^talbert-2019]: Talbert, M., 2019, “Moral Responsibility”, *Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/moral-responsibility/](../m/moral-responsibility.md)>.
 
 [^tan-2008]: Tan, K.–C., 2008, “A Defense of Luck Egalitarianism”, *Journal of Philosophy*, 105: 665–690.
 

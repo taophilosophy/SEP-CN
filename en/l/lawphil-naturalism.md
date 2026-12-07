@@ -1,4 +1,5 @@
 # Naturalism in Legal Philosophy
+
 **First published Mon Jul 15, 2002; substantive revision Wed Jun 23, 2021**
 
 *Leiter, Brian, Etchemendy, Matthew X.*
@@ -177,11 +178,7 @@ Of course, even if the new theory of reference gives the correct account of the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lawphil-naturalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lawphil-naturalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lawphil-naturalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lawphil-naturalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lawphil-naturalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lawphil-naturalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lawphil-naturalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lawphil-naturalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -189,7 +186,7 @@ Of course, even if the new theory of reference gives the correct account of the 
 
 ## Related Entries
 
-atheism and agnosticism | epistemology: naturalism in | ethics: natural law tradition | jurisprudence, experimental | naturalism | nature of law: legal positivism
+[atheism and agnosticism](../a/atheism-agnosticism.md) | [epistemology: naturalism in](../e/epistemology-naturalized.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [jurisprudence, experimental](../e/experimental-jurisprudence.md) | [naturalism](../n/naturalism.md) | [nature of law: legal positivism](../l/legal-positivism.md)
 
 [^allen-2001]: Allen, Ronald J. and Brian Leiter (2001). “Naturalized Epistemology and the Law of Evidence,” *Virginia Law Review*, 87: 1491–1550.
 
@@ -235,7 +232,7 @@ atheism and agnosticism | epistemology: naturalism in | ethics: natural law trad
 
 [^goldman-1999]: ––– (1999). *Knowledge in a Social World*, Oxford: Oxford University Press.
 
-[^green-2009]: Green, Leslie (2009). “Legal Positivism,” *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/legal-positivism/](https://plato.stanford.edu/archives/fall2009/entries/legal-positivism/)>
+[^green-2009]: Green, Leslie (2009). “Legal Positivism,” *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/legal-positivism/](../l/legal-positivism.md)>
 
 [^greenberg-2011]: Greenberg, Mark (2011). “Naturalism in Epistemology and the Philosophy of Law, Parts I and II,” *Law and Philosophy*, 30: 419–476
 

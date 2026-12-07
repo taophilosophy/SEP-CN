@@ -1,4 +1,5 @@
 # Distributive Justice and Empirical Moral Psychology
+
 **First published Fri Dec 18, 2015; substantive revision Fri May 30, 2025**
 
 *Miller, Christian B.*
@@ -83,12 +84,7 @@ If the same trend holds that we saw in the previous section, then we know to exp
 >
 > b. In the baseline condition of John List’s influential study (2007), both people in the dictator game setup were given \$5 to start with. Then the dictator received another \$5 and was given the chance to allocate anywhere from \$0 to all \$5 to the other person. Three additional conditions had interesting twists. In the Take (\$1) condition, the setup was the same including the chance to allocate money, but now instead there was an option to take \$1 from the other person. The Take (\$5) condition, as its name suggests, allowed up to \$5 to be taken from the other person (or \$5 allocated, or nothing taken or allocated). Finally, in the Earnings condition, everything was the same as Take (\$5) except the dictator earned the \$10 for performing a 30-minute task beforehand. Here were the results (List 2007: 487)[^list-2007]:
 >
-> |   | Giving a Positive Amount | Mean Offer |
-> | --- | --- | --- |
-> | Baseline | 71% | \$1.33 |
-> | Take (\$1) | 35% | \$0.33 |
-> | Take (\$5) | 10% | −\$2.48 |
-> | Earnings | 6% | −\$1.00 |
+> <table> <tbody> <tr> <td> </td> <td class="smaller">Giving a <br /> Positive Amount</td> <td class="smaller">Mean Offer</td> </tr> <tr> <td>Baseline</td> <td>71%</td> <td>$1.33</td> </tr> <tr> <td>Take ($1)</td> <td>35%</td> <td>$0.33</td> </tr> <tr> <td>Take ($5)</td> <td>10%</td> <td>&minus;$2.48</td> </tr> <tr> <td>Earnings</td> <td>6%</td> <td>&minus;$1.00</td> </tr> </tbody> </table>
 >
 > Strikingly, when given the chance to take money from a stranger, dictators would less frequently allocate money to the stranger, and their average allocation would be smaller. Plus if they felt like they earned the money as opposed to just being given it by the experimenter, then almost none of the dictators would be willing to part with their money, being more inclined to take rather than to give (for another influential “take” study, see Bardsley 2008; for a replication of List 2007 and extension to the case of the recipient being a charity rather than an anonymous partner, see Livingston and Rasulmukhamedov 2023)[^bardsley-2008][^list-2007][^livingston-2023].
 >
@@ -125,7 +121,7 @@ We can see that one of the differences between Batson’s setup and a typical di
 What ends up happening when participants are placed into this situation? Well, they tend to assign themselves the positive task. Out of twenty participants, Batson found (Batson et al. 1997: 1340)[^batson-1997]:
 
 | Assigned self to positive consequences task | 16 |
-| --- | --- |
+| ------------------------------------------- | -- |
 | Assigned other to positive consequences task | 4 |
 
 Furthermore, only 1 out of the 16 said that assigning oneself to the positive task was morally correct. Yet even these 16 participants rated the morality of their assignment in the middle of the 9-point scale (4.38), which was significantly lower than the 8.25 rating for the 4 participants who assigned the other participant to the positive consequences task (Batson et al. 1997: 1340)[^batson-1997].
@@ -137,7 +133,7 @@ From here Batson performed many additional studies which were variations of this
 10 participants flipped and 10 did not. 8 out of 10 in the first group said flipping was the morally right procedure, and 6 out of 10 said so in the second group. Most importantly, Batson found (Batson et al. 1997: 1342)[^batson-1997]:
 
 | Assigned self to positive consequences task out of 10 who did not flip | 9 |
-| --- | --- |
+| ---------------------------------------------------------------------- | - |
 | Assigned self to positive consequences task out of 10 who *did* flip | 9 |
 
 This second result is grossly out of line with what the random flipping of a coin would have predicted. At least some of the participants in the second group must have flipped in a way that went in favor of the *other* person, but still assigned themselves the positive task. Self-interest seemed to have crept into their decision making process in a significant way. Yet, and perhaps most surprisingly, those who flipped rated what they had done much more morally right (7.30 on a 1–9 scale) than those who did not flip (4.00) (Batson et al. 1997: 1341)[^batson-1997].
@@ -145,7 +141,7 @@ This second result is grossly out of line with what the random flipping of a coi
 Here is another wrinkle—suppose participants are now given the option to have the experimenter assign them one of the two tasks, while also knowing what that assignment is going to be ahead of time. We get the following (Batson et al. 1997: 1343)[^batson-1997]:
 
 | Accepted experimenter’s assignment if it would be the positive consequences task | 17 out of 20 |
-| --- | --- |
+| -------------------------------------------------------------------------------- | ------------ |
 | Accepted experimenter’s assignment if it would be the neutral consequences task | 11 out of 20 |
 | Remaining participants who assigned themselves to the positive consequences task (whether flipped or not) | 12 out of 12 |
 
@@ -158,7 +154,7 @@ How is it really possible for these participants to pull off this combination? I
 But the results already cited above cast doubt on these hypotheses as well (see in particular Batson et al. 1999: 526; this is not to say that these hypotheses are not accurate in other cases, but the focus here is only on understanding the data generated by Batson’s studies)[^batson-1999]. Batson also introduced another variety of the setup whereby the moral principle is made salient, a coin is provided, and the coin is clearly marked on one side with “SELF to POS[ITIVE]” and “OTHER to POS” for the opposite side (Batson et al. 1999: 527)[^batson-1999]. In those cases when the coin lands on OTHER, it seems very hard to think, in spite of what the moral principle and the coin both say, that a person who still assigns himself to the positive consequences task would take that to be morally acceptable. Furthermore, only 2 out of 40 participants reported afterwards that the most morally right thing to do is to assign themselves to the positive consequences task (Batson et al. 1999: 529)[^batson-1999]. Yet of the 28 who chose to flip, Batson found (Batson et al. 1999: 528)[^batson-1999]:
 
 | Assigned self to positive consequences task | 24 |
-| --- | --- |
+| ------------------------------------------- | -- |
 | Assigned other to positive consequences task | 4 |
 
 Furthermore, those who assigned themselves to the positive consequences task after flipping the coin again thought that they were being highly moral (7.42 on a 9-point scale), while those who made the same assignment without flipping the coin did not (3.90) (Batson et al. 1999: 529)[^batson-1999]. So marking the coin and thereby reducing the ambiguity as to what the fair assignment should have been, did nothing to undermine moral hypocrisy. We are still without an explanation for how it seems to work—more on that in a moment.
@@ -173,12 +169,7 @@ To summarize, the studies mentioned above suggest that participants could have h
 
 But all is not lost for fairness norms. Batson was able to discover two variables which separately helped to ensure that motivation to be fair did win out. The first variable was the introduction of a mirror. The setup was as usual with no labeling of the coin, but now a mirror was propped up against a wall on the only table where participants could fill out their forms. For one group of participants, the mirror was facing them; for the other, it was turned to the wall. This ended up making a significant difference (Batson et al. 1999: 530)[^batson-1999]:
 
-*Assigned Self to Positive Consequences Task*
-
-|   | No Facing Mirror | Facing Mirror |
-| --- | --- | --- |
-| Did Not Flip Coin (29) | 85% | 62% |
-| Flipped Coin (23) | 85% | 50% |
+<table> <caption>Assigned Self to Positive Consequences Task</caption> <tbody> <tr> <td> </td> <td>No Facing Mirror</td> <td>Facing Mirror</td> </tr> <tr> <td>Did Not Flip Coin (29)</td> <td>85%</td> <td>62%</td> </tr> <tr> <td>Flipped Coin (23)</td> <td>85%</td> <td>50%</td> </tr> </tbody> </table>
 
 Here for the first time we see results in line with what fairness requires—for those who flipped the coin and were facing the mirror, the overall results were as chance would predict.
 
@@ -244,10 +235,10 @@ This might be too strong a characterization of an unfair person in an ordinary s
 
 So one could argue Batson’s results do not sit comfortably either with the widespread possession of the virtue of fairness or the vice of unfairness. Instead they suggest that we have beliefs and desires like these:
 
-- Beliefs about what is fair and what is not fair, and the importance of being fair.
-- Beliefs about the relationship between not complying with certain fairness norms and various personal benefits such as increased time, money, alternative activities, and so forth.
-- Desires in favor of being fair when doing so will contribute towards complying with the relevant fairness norms, provided the benefits of doing so are not (significantly) outweighed by the costs.
-- Desires in favor of not being fair when the benefits of complying with the relevant fairness norms are (significantly) outweighed by the costs, while also desiring to as much as possible still appear to be fair both to others and to oneself.
+* Beliefs about what is fair and what is not fair, and the importance of being fair.
+* Beliefs about the relationship between not complying with certain fairness norms and various personal benefits such as increased time, money, alternative activities, and so forth.
+* Desires in favor of being fair when doing so will contribute towards complying with the relevant fairness norms, provided the benefits of doing so are not (significantly) outweighed by the costs.
+* Desires in favor of not being fair when the benefits of complying with the relevant fairness norms are (significantly) outweighed by the costs, while also desiring to as much as possible still appear to be fair both to others and to oneself.
 
 While certainly not an exhaustive list, these mental states do seem like a mixed bag, morally speaking. Some of them are quite morally admirable, such as those in the first set, and by themselves could give rise to positive moral behavior. Others, of course, are not morally admirable, and they can help to explain the unfair behavior we see in Batson’s studies (For the development of a Mixed Trait approach to character along these lines, see Miller 2013, 2014, 2015)[^miller-2013][^miller-2014][^miller-2015].
 
@@ -261,21 +252,21 @@ It turns out that there is in fact some evidence linking certain personality tra
 
 *The Big Five*. The Big Five personality traits (or Five-Factor model) have come to dominate the field of personality, with thousands of relevant papers appearing in the past few decades (for an overview, see John et al. 2008)[^john-2008]. Results from these studies have repeatedly pointed in the direction of five basic dimensions of personality with the following most commonly used labels:
 
-- Extraversion (also labeled Surgency, Energy, Enthusiasm)
-- Agreeableness (also labeled Altruism, Affection)
-- Conscientiousness (also labeled Constraint, Control of Impulse)
-- Neuroticism (also labeled Emotional Instability, Negative Emotionality, Nervousness)
-- Openness (also labeled Intellect, Culture, Originality, Open-Mindedness)
+* Extraversion (also labeled Surgency, Energy, Enthusiasm)
+* Agreeableness (also labeled Altruism, Affection)
+* Conscientiousness (also labeled Constraint, Control of Impulse)
+* Neuroticism (also labeled Emotional Instability, Negative Emotionality, Nervousness)
+* Openness (also labeled Intellect, Culture, Originality, Open-Mindedness)
 
 The idea, then, is that in a typical group there will be people who differ in their ratings on each of these five dimensions. Some, for instance, might be high on extraversion, which can be interpreted as involving an energetic approach towards social interaction manifested in, for instance, the behavior of attending more parties and introducing themselves to strangers (John et al. 2008: 120)[^john-2008]. Others might be quite introverted instead.
 
 Advocates of this approach typically have hierarchical models of personality traits in mind, where the Big Five are subdivided into different “facets” that are less broad and so are claimed to have increased accuracy (for details, see Paunonen 1998)[^paunonen-1998]. To cite one example, here are the 30 facets from Robert McCrae and Paul Costa’s version of the Five-Factor Model (Costa and McCrae 1995: 28)[^costa-1995]:
 
-- Neuroticism: Anxiety, Angry Hostility, Depression, Self-Consciousness, Impulsiveness, Vulnerability
-- Extraversion: Warmth, Gregariousness, Assertiveness, Activity, Excitement Seeking, Positive Emotions
-- Openness to Experience: Fantasy, Aesthetics, Feelings, Actions, Ideas, Values
-- Agreeableness: Trust, Straightforwardness, Altruism, Compliance, Modesty, Tender-Mindedness
-- Conscientiousness: Competence, Order, Dutifulness, Achievement Striving, Self-Discipline, Deliberation
+* Neuroticism: Anxiety, Angry Hostility, Depression, Self-Consciousness, Impulsiveness, Vulnerability
+* Extraversion: Warmth, Gregariousness, Assertiveness, Activity, Excitement Seeking, Positive Emotions
+* Openness to Experience: Fantasy, Aesthetics, Feelings, Actions, Ideas, Values
+* Agreeableness: Trust, Straightforwardness, Altruism, Compliance, Modesty, Tender-Mindedness
+* Conscientiousness: Competence, Order, Dutifulness, Achievement Striving, Self-Discipline, Deliberation
 
 In their 240 item survey instrument, the NEO-PI-R, 8 items are designed to measure each of these facets. For instance, “I keep my belongings neat and clean” and “I like to keep everything in its place so I know just where it is” are two items for the consciousness facet of order (Costa and McCrae 1992: 73)[^costa-1992].
 
@@ -313,13 +304,13 @@ Kun Zhao and his colleagues (2016) used Big Five and HEXACO personality measures
 
 *Justice Sensitivity*. A relatively new and particularly exciting development in personality psychology has been the study of what is being called “justice sensitivity”. The basic idea is that individuals differ in general on this trait, which can be understood at its heart as a motive for justice (Stavrova and Schlösser 2015: 3)[^stavrova-2015]. After several refinements, consensus seems to be emerging around four facets for this trait (Schmitt et al. 2010; Stavrova and Schlösser 2015)[^schmitt-2010][^stavrova-2015]:
 
-JS_{Victim}: Sensitivity to becoming a victim of injustice.
+JS<sub>Victim</sub>: Sensitivity to becoming a victim of injustice.
 
-JS_{Observer}: Sensitivity to witnessing injustice.
+JS<sub>Observer</sub>: Sensitivity to witnessing injustice.
 
-JS_{Beneficiary}: Sensitivity to passively benefiting from injustice.
+JS<sub>Beneficiary</sub>: Sensitivity to passively benefiting from injustice.
 
-JS_{Perpetrator}: Sensitivity to actively committing injustice.
+JS<sub>Perpetrator</sub>: Sensitivity to actively committing injustice.
 
 (Stavrova and Schlösser 2015: 3)[^stavrova-2015]
 
@@ -329,23 +320,23 @@ But all four of these facets are indeed statistically related to each other, and
 
 A well validated measure of justice sensitivity has been developed by Manfred Schmitt and his colleagues, with 10 items for each of the four facets (Schmitt et al. 2010)[^schmitt-2010]. For instance, here are the items for beneficiary sensitivity:
 
-- It disturbs me when I receive what others ought to have.
-- I have a bad conscience when I receive a reward that someone else has earned.
-- I cannot easily bear it to unilaterally profit from others.
-- It takes me a long time to forget when others have to fix my carelessness.
-- It disturbs me when I receive more opportunities than others to develop my skills.
-- I feel guilty when I am better off than others for no reason.
-- It bothers me when things come easily to me that others have to work hard for.
-- I ruminate for a long time about being treated nicer than others for no reason.
-- It bothers me when someone tolerates things with me that other people are being criticized for.
-- I feel guilty when I receive better treatment than others.
-- (Schmitt et al. 2010: 234)[^schmitt-2010]
+* It disturbs me when I receive what others ought to have.
+* I have a bad conscience when I receive a reward that someone else has earned.
+* I cannot easily bear it to unilaterally profit from others.
+* It takes me a long time to forget when others have to fix my carelessness.
+* It disturbs me when I receive more opportunities than others to develop my skills.
+* I feel guilty when I am better off than others for no reason.
+* It bothers me when things come easily to me that others have to work hard for.
+* I ruminate for a long time about being treated nicer than others for no reason.
+* It bothers me when someone tolerates things with me that other people are being criticized for.
+* I feel guilty when I receive better treatment than others.
+* (Schmitt et al. 2010: 234)[^schmitt-2010]
 
 Participants complete these items using a scale which ranges from 0 (not at all) to 5 (exactly).
 
 Using this measure of justice sensitivity, some interesting work is being done. For instance, Gollwitzer and his colleagues (2005) examined the willingness of West Germans to contribute to East Germany to help improve living conditions, as there is a large disparity even years after the wall came down. Some particular proposals included an automatic deduction from the salaries of West Germans that would be used for job creation in East Germany, and the implementation of affirmative action hiring policies which would favor East over West Germans for new positions. It turned out that beneficiary sensitivity, for instance, was found to predict solidarity with East Germans, whereas victim sensitivity did not (Gollwitzer et al. 2005: 191)[^gollwitzer-2005].
 
-In another study, Thomas Schlösser and his colleagues (2018) examined whether justice sensitivity predicts wealth distribution. They used a version of the welfare state game in which participants were assigned to be an upper, middle, or lower class subject in a hypothetical society which they got to help shape. Specifically they chose between a society with lower inequality (person A received €5, B received €4, and C received €3) versus higher overall wealth but greater inequality (A received €10, B received €6, and C received €1). As expected, participants who were high on JS_{Victim} (sensitivity to becoming a victim of injustice) were more likely to go with greater inequality if they were A or B, but greater equality if they were C. Participants who were high on the other three dimensions of justice sensitivity were more likely to choose less inequality regardless of whether they were A, B, or C (Schlösser et al. 2018: 79)[^schlösser-2018].
+In another study, Thomas Schlösser and his colleagues (2018) examined whether justice sensitivity predicts wealth distribution. They used a version of the welfare state game in which participants were assigned to be an upper, middle, or lower class subject in a hypothetical society which they got to help shape. Specifically they chose between a society with lower inequality (person A received €5, B received €4, and C received €3) versus higher overall wealth but greater inequality (A received €10, B received €6, and C received €1). As expected, participants who were high on JS<sub>Victim</sub> (sensitivity to becoming a victim of injustice) were more likely to go with greater inequality if they were A or B, but greater equality if they were C. Participants who were high on the other three dimensions of justice sensitivity were more likely to choose less inequality regardless of whether they were A, B, or C (Schlösser et al. 2018: 79)[^schlösser-2018].
 
 Turning to cheating behavior, Alexander Götmann and his colleagues (2021) found that those higher in victim sensitivity cheated at a higher rate on a laboratory task, whereas when it came to perpetrator sensitivity those high on this dimension were less likely to cheat. The task involved solving matrices, seeing what your overall score was, and then having to manually type the score into a computer.
 
@@ -369,20 +360,16 @@ Of course, allocation decisions in real life tend to be much more complicated th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-moral-psych). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justice-moral-psych/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justice-moral-psych&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/justice-moral-psych/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-moral-psych" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justice-moral-psych/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justice-moral-psych&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justice-moral-psych/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Lee, K., and M. Ashton, 2015, “Scale Descriptions” in [The Hexaco Personality Inventory – Revised](http://hexaco.org/scaledescriptions) (A Measure of the Six Major Dimensions of Personality).
-- [Measuring the Big Five Personality Domains](http://pages.uoregon.edu/sanjay/bigfive.html), Personality and Social Dynamics Lab, S. Srivastava, U. Oregon.
+* Lee, K., and M. Ashton, 2015, “Scale Descriptions” in [The Hexaco Personality Inventory – Revised](http://hexaco.org/scaledescriptions) (A Measure of the Six Major Dimensions of Personality).
+* [Measuring the Big Five Personality Domains](http://pages.uoregon.edu/sanjay/bigfive.html), Personality and Social Dynamics Lab, S. Srivastava, U. Oregon.
 
 ## Related Entries
 
-economics [normative] and economic justice | justice: as a virtue | justice: distributive | justice: international distributive
+[economics \[normative\] and economic justice](../e/economic-justice.md) | [justice: as a virtue](../j/justice-virtue.md) | [justice: distributive](../j/justice-distributive.md) | [justice: international distributive](../i/international-justice.md)
 
 ### Acknowledgments
 
@@ -470,9 +457,9 @@ I am grateful to Holly Smith, Walter Sinnott-Armstrong, and an anonymous reviewe
 
 [^kahneman-1986]: Kahneman, D., J. Knetsch, and R. Thaler, 1986, “Fairness and the Assumptions of Economics”, *Journal of Business*, 59: S285–S300.
 
-[^lamont-2014]: Lamont, Julian and Christi Favor, 2014, “Distributive Justice”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2014/entries/justice-distributive/](https://plato.stanford.edu/archives/fall2014/entries/justice-distributive/)>.
+[^lamont-2014]: Lamont, Julian and Christi Favor, 2014, “Distributive Justice”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2014/entries/justice-distributive/](../j/justice-distributive.md)>.
 
-[^lebar-2020]: LeBar, M., 2020, “Justice as a Virtue”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/entries/justice-virtue/](https://plato.stanford.edu/entries/justice-virtue/)>
+[^lebar-2020]: LeBar, M., 2020, “Justice as a Virtue”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/entries/justice-virtue/](../j/justice-virtue.md)>
 
 [^lee-2004]: Lee, K. and M. Ashton, 2004, “Psychometric Properties of the HEXACO Personality Inventory”, *Multivariate Behavioral Research*, 39: 329–358.
 

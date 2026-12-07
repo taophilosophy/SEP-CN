@@ -1,4 +1,5 @@
 # Immanuel Kant
+
 **First published Thu May 20, 2010; substantive revision Wed Jul 31, 2024**
 
 *Rohlf, Michael*
@@ -87,10 +88,10 @@ Perhaps the central and most controversial thesis of the *Critique of Pure Reaso
 
 Kant introduces transcendental idealism in the part of the *Critique* called the Transcendental Aesthetic, and scholars generally agree that for Kant transcendental idealism encompasses at least the following claims:
 
-- In some sense, human beings experience only appearances, not things in themselves.
-- Space and time are not things in themselves, or determinations of things in themselves that would remain if one abstracted from all subjective conditions of human intuition. [Kant labels this conclusion a) at A26/B42 and again at A32–33/B49. It is at least a crucial part of what he means by calling space and time transcendentally ideal (A28/B44, A35–36/B52)].
-- Space and time are nothing other than the subjective forms of human sensible intuition. [Kant labels this conclusion b) at A26/B42 and again at A33/B49–50].
-- Space and time are empirically real, which means that “everything that can come before us externally as an object” is in both space and time, and that our internal intuitions of ourselves are in time (A28/B44, A34–35/B51–51).
+* In some sense, human beings experience only appearances, not things in themselves.
+* Space and time are not things in themselves, or determinations of things in themselves that would remain if one abstracted from all subjective conditions of human intuition. [Kant labels this conclusion a) at A26/B42 and again at A32–33/B49. It is at least a crucial part of what he means by calling space and time transcendentally ideal (A28/B44, A35–36/B52)].
+* Space and time are nothing other than the subjective forms of human sensible intuition. [Kant labels this conclusion b) at A26/B42 and again at A33/B49–50].
+* Space and time are empirically real, which means that “everything that can come before us externally as an object” is in both space and time, and that our internal intuitions of ourselves are in time (A28/B44, A34–35/B51–51).
 
 But scholars disagree widely on how to interpret these claims, and there is no such thing as the standard interpretation of Kant’s transcendental idealism. Two general types of interpretation have been especially influential, however. This section provides an overview of these two interpretations, although it should be emphasized that much important scholarship on transcendental idealism does not fall neatly into either of these two camps.
 
@@ -178,8 +179,8 @@ The fundamental idea of Kant’s philosophy is human autonomy. So far we have se
 
 Kant’s moral philosophy is also based on the idea of autonomy. He holds that there is a single fundamental principle of morality, on which all specific moral duties are based. He calls this moral law (as it is manifested to us) the categorical imperative (see 5.4). The moral law is a product of reason, for Kant, while the basic laws of nature are products of our understanding. There are important differences between the senses in which we are autonomous in constructing our experience and in morality. For example, Kant regards understanding and reason as different cognitive faculties, although he sometimes uses “reason” in a wide sense to cover both.[^note-19] The categories and therefore the laws of nature are dependent on our specifically human forms of intuition, while reason is not. The moral law does not depend on any qualities that are peculiar to human nature but only on the nature of reason as such, although its manifestation to us as a categorical imperative (as a law of duty) reflects the fact that the human will is not necessarily determined by pure reason but is also influenced by other incentives rooted in our needs and inclinations; and our specific duties deriving from the categorical imperative do reflect human nature and the contingencies of human life. Despite these differences, however, Kant holds that we give the moral law to ourselves, as we also give the general laws of nature to ourselves, though in a different sense. Moreover, we each necessarily give the same moral law to ourselves, just as we each construct our experience in accordance with the same categories. To summarize:
 
-- Theoretical philosophy is about how the world is (A633/B661). Its highest principle is self-consciousness, on which our knowledge of the basic laws of nature is based. Given sensory data, our understanding constructs experience according to these a priori laws.
-- Practical philosophy is about how the world ought to be (ibid., A800–801/B828–829). Its highest principle is the moral law, from which we derive duties that command how we ought to act in specific situations. Kant also claims that reflection on our moral duties and our need for happiness leads to the thought of an ideal world, which he calls the highest good (see section 6). Given how the world is (theoretical philosophy) and how it ought to be (practical philosophy), we aim to make the world better by constructing or realizing the highest good.
+* Theoretical philosophy is about how the world is (A633/B661). Its highest principle is self-consciousness, on which our knowledge of the basic laws of nature is based. Given sensory data, our understanding constructs experience according to these a priori laws.
+* Practical philosophy is about how the world ought to be (ibid., A800–801/B828–829). Its highest principle is the moral law, from which we derive duties that command how we ought to act in specific situations. Kant also claims that reflection on our moral duties and our need for happiness leads to the thought of an ideal world, which he calls the highest good (see section 6). Given how the world is (theoretical philosophy) and how it ought to be (practical philosophy), we aim to make the world better by constructing or realizing the highest good.
 
 So both parts of Kant’s philosophy are about autonomously constructing a world, but in different senses. In theoretical philosophy, we use our categories and forms of intuition to construct a world of experience or nature. In practical philosophy, we use the moral law to construct the idea of a moral world or a realm of ends that guides our conduct (4:433), and ultimately to transform the natural world into the highest good. Finally, transcendental idealism is the framework within which these two parts of Kant’s philosophy fit together (20:311). Theoretical philosophy deals with appearances, to which our knowledge is strictly limited; and practical philosophy deals with things in themselves, although it does not give us knowledge about things in themselves but only provides rational justification for certain beliefs about them for practical purposes.
 
@@ -301,21 +302,17 @@ Individual works by Kant mentioned in this article (with their original publicat
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bonner Kant-Korpus](https://search.library.wisc.edu/database/UWI12154)
-- [Kantpapers.org](http://kantpapers.org/)
-- [North American Kant Society](https://northamericankantsociety.org)
+* [Bonner Kant-Korpus](https://search.library.wisc.edu/database/UWI12154)
+* [Kantpapers.org](http://kantpapers.org/)
+* [North American Kant Society](https://northamericankantsociety.org)
 
 ## Related Entries
 
-aesthetics: German, in the 18th century | categories | Fichte, Johann Gottlieb | Kant, Immanuel: account of reason | Kant, Immanuel: aesthetics and teleology | Kant, Immanuel: and Hume on causality | Kant, Immanuel: and Hume on morality | Kant, Immanuel: and Leibniz | Kant, Immanuel: critique of metaphysics | Kant, Immanuel: moral philosophy | Kant, Immanuel: philosophical development | Kant, Immanuel: philosophy of mathematics | Kant, Immanuel: philosophy of religion | Kant, Immanuel: philosophy of science | Kant, Immanuel: social and political philosophy | Kant, Immanuel: theory of judgment | Kant, Immanuel: transcendental arguments | Kant, Immanuel: transcendental idealism | Kant, Immanuel: view of mind and consciousness of self | Kant, Immanuel: views on space and time | Leibniz, Gottfried Wilhelm | metaphysics | Reinhold, Karl Leonhard | Wolff, Christian
+[aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [categories](../c/categories.md) | [Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Kant, Immanuel: account of reason](../k/kant-reason.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Kant, Immanuel: and Hume on causality](../k/kant-hume-causality.md) | [Kant, Immanuel: and Hume on morality](../k/kant-hume-morality.md) | [Kant, Immanuel: and Leibniz](../k/kant-leibniz.md) | [Kant, Immanuel: critique of metaphysics](../k/kant-metaphysics.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Kant, Immanuel: philosophical development](../k/kant-development.md) | [Kant, Immanuel: philosophy of mathematics](../k/kant-mathematics.md) | [Kant, Immanuel: philosophy of religion](../k/kant-religion.md) | [Kant, Immanuel: philosophy of science](../k/kant-science.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [Kant, Immanuel: theory of judgment](../k/kant-judgment.md) | [Kant, Immanuel: transcendental arguments](../k/kant-transcendental.md) | [Kant, Immanuel: transcendental idealism](../k/kant-transcendental-idealism.md) | [Kant, Immanuel: view of mind and consciousness of self](../k/kant-mind.md) | [Kant, Immanuel: views on space and time](../k/kant-spacetime.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [metaphysics](../m/metaphysics.md) | [Reinhold, Karl Leonhard](../k/karl-reinhold.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 ## Notes（原文脚注）
 
@@ -323,7 +320,7 @@ aesthetics: German, in the 18th century | categories | Fichte, Johann Gottlieb |
 
 [^note-2]: Kuehn 2001, 38, 44. See also 54.
 
-[^note-3]: On Kant’s intellectual development and pre-critical thought, see Walford and Meerbote 1992, Beiser 1992, Laywine 1993, Schönfeld 2000, Kanterian 2018, Allison 2020, and Kant, Immanuel: philosophical development.
+[^note-3]: On Kant’s intellectual development and pre-critical thought, see Walford and Meerbote 1992, Beiser 1992, Laywine 1993, Schönfeld 2000, Kanterian 2018, Allison 2020, and [Kant, Immanuel: philosophical development](../k/kant-development.md).
 
 [^note-4]: Citations from Kant’s texts refer to volume and page numbers in the Akademie edition (see bibliography), except for references to the *Critique of Pure Reason*, which is cited by page numbers in the original first (A) and second (B) editions. All quotations from Kant follow, with some minor alterations, the English translations in The Cambridge Edition of the Works of Immanuel Kant (see bibliography).
 
@@ -333,19 +330,19 @@ aesthetics: German, in the 18th century | categories | Fichte, Johann Gottlieb |
 
 [^note-7]: In the *Prolegomena*, Kant renames it “critical idealism,” but this name did not stick (4:293).
 
-[^note-8]: See also A369, which however occurs only in the first edition. For further discussion, see Kant, Immanuel: views on space and time.
+[^note-8]: See also A369, which however occurs only in the first edition. For further discussion, see [Kant, Immanuel: views on space and time](../k/kant-spacetime.md).
 
 [^note-9]: Garve’s original review was drastically shortened, heavily edited, and published anonymously by Feder in January, 1782. Kant replied directly in the *Prolegomena* (4:372ff.). Both Garve’s original review and the version edited by Feder are translated and discussed in Sassen 2000.
 
-[^note-10]: Recent proponents of the two-objects interpretation include Strawson 1966, Aquila 1983, Guyer 1987, Van Cleve 1999, and Jankowiak 2017. For further discussion, see [Kant's Transcendental Idealism](https://plato.stanford.edu/entries/kant-transcendental-idealism/).
+[^note-10]: Recent proponents of the two-objects interpretation include Strawson 1966, Aquila 1983, Guyer 1987, Van Cleve 1999, and Jankowiak 2017. For further discussion, see [Kant's Transcendental Idealism](../k/kant-transcendental-idealism.md).
 
-[^note-11]: Recent proponents of the two-aspects interpretation include Bird 1962, Bird 2006, Prauss 1974, Langton 1998, Allison 2004, and Allais 2015. For further discussion, see [Kant's Transcendental Idealism](https://plato.stanford.edu/entries/kant-transcendental-idealism/).
+[^note-11]: Recent proponents of the two-aspects interpretation include Bird 1962, Bird 2006, Prauss 1974, Langton 1998, Allison 2004, and Allais 2015. For further discussion, see [Kant's Transcendental Idealism](../k/kant-transcendental-idealism.md).
 
 [^note-12]: For example, Bxviii–xix, A38–39/B55–56, A42/B59, A247/B303, A490–491/B518–519, and passages about the problematic boundary concept of noumena in the chapter on Phenomena and Noumena and at the end of the Amphiboly.
 
 [^note-13]: For examples and discussion, see Robinson 1994 and Ameriks 1992. See also Allison’s replies in Allison 1996, chapter 1.
 
-[^note-14]: For example, see Henrich 1969; Henrich 1976; Ameriks 1978; Guyer 1987, part II; Guyer 1992; Kitcher 2011; Longuenesse 1998; Longuenesse 2005, part I; Allison 2004, chapter 7;  Bird 2006, chapters 13–16; and Allison 2015. See also Kant, Immanuel: theory of judgment, Kant, Immanuel: transcendental arguments, and Kant, Immanuel: view of mind and consciousness of self.
+[^note-14]: For example, see Henrich 1969; Henrich 1976; Ameriks 1978; Guyer 1987, part II; Guyer 1992; Kitcher 2011; Longuenesse 1998; Longuenesse 2005, part I; Allison 2004, chapter 7;  Bird 2006, chapters 13–16; and Allison 2015. See also [Kant, Immanuel: theory of judgment](../k/kant-judgment.md), [Kant, Immanuel: transcendental arguments](../k/kant-transcendental.md), and [Kant, Immanuel: view of mind and consciousness of self](../k/kant-mind.md).
 
 [^note-15]: See also A116 and Guyer 1987, 132–139.
 
@@ -355,13 +352,13 @@ aesthetics: German, in the 18th century | categories | Fichte, Johann Gottlieb |
 
 [^note-18]: Kant calls space, in particular, an “ens imaginarium” or being of the imagination to emphasize that on his view we are not somehow conscious of the whole of space, which he also describes as “an infinite given magnitude” (292/B348–349, A25/B39). Rather, we are conscious of space only to the extent that we represent objects in it, but we must represent objects in a single space and cannot represent any boundaries of space. See Longuenesse 2005, chapter 3.
 
-[^note-19]: See Kemp Smith 1923, 2; and Kant, Immanuel: account of reason.
+[^note-19]: See Kemp Smith 1923, 2; and [Kant, Immanuel: account of reason](../k/kant-reason.md).
 
-[^note-20]: See Grier 2001, Rohlf 2010, Willaschek 2018, and Kant, Immanuel: critique of metaphysics.
+[^note-20]: See Grier 2001, Rohlf 2010, Willaschek 2018, and [Kant, Immanuel: critique of metaphysics](../k/kant-metaphysics.md).
 
 [^note-21]: See Wood 1984, Allison 1990, and Allison 2020. Kant’s important discussions of freedom include not only the texts cited here from the *Critique of Practical Reason*, but also the third antinomy and its resolution in the *Critique of Pure Reason* and section III of the *Groundwork*.
 
-[^note-22]: For further discussion of Kant’s practical philosophy, see Kant, Immanuel: moral philosophy, Kant, Immanuel: and Hume on morality, and Kant, Immanuel: social and political philosophy.
+[^note-22]: For further discussion of Kant’s practical philosophy, see [Kant, Immanuel: moral philosophy](../k/kant-moral.md), [Kant, Immanuel: and Hume on morality](../k/kant-hume-morality.md), and [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md).
 
 [^note-23]: See Rohlf 2010.
 
@@ -369,11 +366,11 @@ aesthetics: German, in the 18th century | categories | Fichte, Johann Gottlieb |
 
 [^note-25]: See Silber 1959; Wood 1970, 94–95; Reath 1988; and Engstrom 1992, 776–777.
 
-[^note-26]: See Wood 1970, chapter 4; Guyer 2000, chapter 10; and Kant, Immanuel: philosophy of religion.
+[^note-26]: See Wood 1970, chapter 4; Guyer 2000, chapter 10; and [Kant, Immanuel: philosophy of religion](../k/kant-religion.md).
 
 [^note-27]: Rohlf 2008 develops another way of understanding this problem that emphasizes its moral significance for Kant. More recently, Ostaric 2023 and Sweet 2023 have characterized this problem in ways that emphasize the unity of the *Critique of the Power of Judgment*.
 
-[^note-28]: See Ginsborg 1990, Guyer 1997; Allison 2001; Zuckert 2007; and Kant, Immanuel: aesthetics and teleology.
+[^note-28]: See Ginsborg 1990, Guyer 1997; Allison 2001; Zuckert 2007; and [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md).
 
 [^german-1900]: The standard German edition of Kant’s works is: Königlichen Preußischen (later Deutschen) Akademie der Wissenschaften (ed.), 1900–, Kants gesammelte Schriften, Berlin: Georg Reimer (later Walter De Gruyter).
 

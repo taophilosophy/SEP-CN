@@ -2,12 +2,12 @@
 
 > （《logic-many-sorted》词条补充材料，源：plato.stanford.edu/entries/logic-many-sorted/early-history.html）
 
-#### Supplement to Many-Sorted Logic
+## Supplement to Many-Sorted Logic
 
 ## Early History of Many-Sorted Logic
 
-- A. Hao Wang
-- B. Solomon Feferman
+* A. Hao Wang
+* B. Solomon Feferman
 
 ### A. Hao Wang
 
@@ -96,7 +96,6 @@ Several years later, in Feferman (1974), he developed some applications of this 
 In 2016, Feferman gave a talk at the *AMS/ASL session on applications of Logic, Model Theory, and Theoretical Computer Science to System Biology* at Seattle where he proposed the use of many-sorted first-order structures for biology studies. He suggested the biological system of *Homo Sapiens* can be defined in terms of the sorts, subsorts, functions, and relations among them. He said that, due to the fact that many-sorted logic is complete,
 
 > In principle, then, that could be used to pursue Woodger’s ideal of rigorous reasoning about biological processes. (2016: 10)
-
 
 ## Notes（原文脚注，引自主文）
 

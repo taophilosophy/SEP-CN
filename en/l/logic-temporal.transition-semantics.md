@@ -2,7 +2,7 @@
 
 > （《logic-temporal》词条补充材料，源：plato.stanford.edu/entries/logic-temporal/transition-semantics.html）
 
-#### Supplement to Temporal Logic
+## Supplement to Temporal Logic
 
 ## Supplement: Transition Semantics
 
@@ -16,14 +16,14 @@ $$\varphi := p \in {PROP} \mid \neg\varphi \mid (\varphi \wedge \varphi) \mid P\
 
 In transition semantics, these formulae will be evaluated in a model on a tree $\mathcal{T} = \langle T,\prec\rangle$ at pairs $(t,C)$ consisting of a time instant $t\in T$ and a possible course of events $C$ compatible with that instant, i.e. $\mathcal{H}(C) \cap \mathcal{H}(t) \neq \emptyset$. A *transition tree model* is a triple $\mathcal{M} = \langle T,\prec,V\rangle$ where $\mathcal{T} = \langle T,\prec\rangle$ is a tree and $V$ is a valuation that assigns to every atomic proposition $p \in {PROP}$ the set of admissible pairs $(t,C)$ at which $p$ is considered true. The *truth of an arbitrary formula \(\varphi\) at a pair $(t,C)$ in a transition tree model $\mathcal{M}$* is defined inductively as follows:
 
-- $\mathcal{M},(t,C) \vDash p$   iff   $(t,C) \in V(p)$, for $p\in {PROP}$;
-- $\mathcal{M},(t,C) \vDash \neg\varphi$   iff   $\mathcal{M},(t,C)\not\vDash\varphi$;
-- $\mathcal{M},(t,C) \vDash \varphi \wedge \psi$   iff   $\mathcal{M},(t,C) \vDash \varphi$ and $\mathcal{M},(t,C) \vDash \psi$;
-- $\mathcal{M},(t,C) \vDash P\varphi$   iff   $\mathcal{M},(t',C) \vDash\varphi$ for some time instant $t'$ such that $t'\prec t$;
-- $\mathcal{M},(t,C) \vDash F\varphi$   iff   for all histories $h\in \mathcal{H}(C) \cap \mathcal{H}(t)$, there is some time instant $t' \in h$ such that $t \prec t'$ and $\mathcal{M},(t',C) \vDash \varphi$;
-- $\mathcal{M},(t,C) \vDash G\varphi$   iff   for all histories $h\in \mathcal{H}(C) \cap \mathcal{H}(t)$ and for all time instants $t' \in h$ such that $t \prec t'$, $\mathcal{M},(t',C) \vDash \varphi$;
-- $\mathcal{M},(t,C) \vDash \Diamond\varphi$   iff   $\mathcal{M},(t,C') \vDash \varphi$ for some possible course of events $C'$ such that $\mathcal{H}(C') \cap \mathcal{H}(t) \neq \emptyset$;
-- $\mathcal{M},(t,C) \vDash S\varphi$   iff   $\mathcal{M},(t,C') \vDash \varphi$ for all possible courses of events $C' \supseteq C$ such that $\mathcal{H}(C') \cap \mathcal{H}(t) \neq \emptyset$.
+* $\mathcal{M},(t,C) \vDash p$   iff   $(t,C) \in V(p)$, for $p\in {PROP}$;
+* $\mathcal{M},(t,C) \vDash \neg\varphi$   iff   $\mathcal{M},(t,C)\not\vDash\varphi$;
+* $\mathcal{M},(t,C) \vDash \varphi \wedge \psi$   iff   $\mathcal{M},(t,C) \vDash \varphi$ and $\mathcal{M},(t,C) \vDash \psi$;
+* $\mathcal{M},(t,C) \vDash P\varphi$   iff   $\mathcal{M},(t',C) \vDash\varphi$ for some time instant $t'$ such that $t'\prec t$;
+* $\mathcal{M},(t,C) \vDash F\varphi$   iff   for all histories $h\in \mathcal{H}(C) \cap \mathcal{H}(t)$, there is some time instant $t' \in h$ such that $t \prec t'$ and $\mathcal{M},(t',C) \vDash \varphi$;
+* $\mathcal{M},(t,C) \vDash G\varphi$   iff   for all histories $h\in \mathcal{H}(C) \cap \mathcal{H}(t)$ and for all time instants $t' \in h$ such that $t \prec t'$, $\mathcal{M},(t',C) \vDash \varphi$;
+* $\mathcal{M},(t,C) \vDash \Diamond\varphi$   iff   $\mathcal{M},(t,C') \vDash \varphi$ for some possible course of events $C'$ such that $\mathcal{H}(C') \cap \mathcal{H}(t) \neq \emptyset$;
+* $\mathcal{M},(t,C) \vDash S\varphi$   iff   $\mathcal{M},(t,C') \vDash \varphi$ for all possible courses of events $C' \supseteq C$ such that $\mathcal{H}(C') \cap \mathcal{H}(t) \neq \emptyset$.
 
 Thus, a formula of the form $F\varphi$ is true at an instant $t$ with respect to a possible course of events $C$ iff every history that passes through $t$ and is allowed by $C$ contains some later instant $t'$ at which *φ* is true relative to $C$. The truth values of formulae about the future at an instant can change under extensions of the given transition set, and the stability operator $S$ captures this behavior. A formula *φ* is said to be *stably true* (*stably false*) at $(t,C)$ if it remains true (false) at $t$ with respect to all possible extensions of $C$. Formulae that are neither stably true nor stably false are *contingent*.
 

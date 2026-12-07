@@ -1,4 +1,5 @@
 # John Norris
+
 **First published Tue Feb 13, 2007; substantive revision Tue Aug 11, 2026**
 
 *Yang, June*
@@ -176,19 +177,15 @@ Norris integrates the thought of his predecessors—Descartes, Malebranche, Suar
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=john-norris). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/john-norris/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=john-norris&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/john-norris/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=john-norris" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/john-norris/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=john-norris&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/john-norris/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bryson, James, 2018, “[Henry More and John Norris Talk Sensuality and Peter’s Denial of Christ](https://cprg.hypotheses.org/564),” post on the blog of *The Cambridge Platonist Research Group*.
+* Bryson, James, 2018, “[Henry More and John Norris Talk Sensuality and Peter’s Denial of Christ](https://cprg.hypotheses.org/564),” post on the blog of *The Cambridge Platonist Research Group*.
 
 ## Related Entries
 
-Astell, Mary | Descartes, René | dualism | God: and other ultimates | Locke, John | Malebranche, Nicolas | occasionalism | Platonism: in metaphysics | rationalism vs. empiricism | Spinoza, Baruch | Suárez, Francisco | substance
+[Astell, Mary](../a/astell.md) | [Descartes, René](../d/descartes.md) | [dualism](../d/dualism.md) | [God: and other ultimates](../g/god-ultimates.md) | [Locke, John](../l/locke.md) | [Malebranche, Nicolas](../m/malebranche.md) | [occasionalism](../o/occasionalism.md) | [Platonism: in metaphysics](../p/platonism.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [Spinoza, Baruch](../s/spinoza.md) | [Suárez, Francisco](../s/suarez.md) | [substance](../s/substance.md)
 
 [^astell-1705]: Astell, Mary, 1705, *The Christian Religion, as profes’d by a Daughter of the Church of England*, London: S. H. for R. Witkin.
 

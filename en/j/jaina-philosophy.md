@@ -1,4 +1,5 @@
 # Jaina Philosophy
+
 **First published Mon Feb 13, 2023**
 
 *Gorisse, Marie-Hélène*
@@ -122,17 +123,17 @@ As for matter (*pudgala*), it is the material cause of body, speech, mind and br
 
 Furthermore, Jaina thinkers develop a complex system, with calculations, to explain the practical effects of karma, for example the precise mass of material particles assimilated after a given act, or the duration and intensity of this assimilation. This resembles physics, and one specificity of Jaina philosophy is to focus on developing this complex system of the mechanisms of karma, as seen in the *Essence of [the teachings of] Mahāvīra* (*Gommaṭasāra* [GS]) of Nemicandra (10ᵗʰ century CE). There are eight types of karmic matter (see TS 8.5), divided in four harming (*ghātiyā*) and four non-harming (*aghātiyā*) types (Jaini 1979)[^jaini-1979]. The harming types of karmic matter are:
 
-- delusory karma (*mohanīya*), which reduces one’s innate bliss and brings about attachment to incorrect views. It notably distorts one’s appreciation of the categories of reality;
-- knowledge-obstructing karma (*jñāna-avaraṇīya*), which covers the self, the mind and the senses, therefore impedes their natural abilities;
-- perception-obstructing karma (*darśanāvaraṇīya*), which impedes one’s intuitions;
-- obstacle karma (*antarāya*), which reduces one’s innate energy.
+* delusory karma (*mohanīya*), which reduces one’s innate bliss and brings about attachment to incorrect views. It notably distorts one’s appreciation of the categories of reality;
+* knowledge-obstructing karma (*jñāna-avaraṇīya*), which covers the self, the mind and the senses, therefore impedes their natural abilities;
+* perception-obstructing karma (*darśanāvaraṇīya*), which impedes one’s intuitions;
+* obstacle karma (*antarāya*), which reduces one’s innate energy.
 
 And the four non-harming types of karmic matter are:
 
-- feeling karma (*vedanīya*), which determines whether the experiences of the self are pleasant or not;
-- name karma (*nāman*), which determines what sort of rebirth is attained;
-- life karma (*āyus*), which decides the duration of one’s life;
-- clan karma (*gotra*), which determines one’s status within a species (Wiley 2011)[^wiley-2011].
+* feeling karma (*vedanīya*), which determines whether the experiences of the self are pleasant or not;
+* name karma (*nāman*), which determines what sort of rebirth is attained;
+* life karma (*āyus*), which decides the duration of one’s life;
+* clan karma (*gotra*), which determines one’s status within a species (Wiley 2011)[^wiley-2011].
 
 Finally, time is what accounts for becoming. Time is not treated with other substances, because it has no extension. From this, it is not considered as a substance properly speaking, only in some aspects. Especially, its existence can only be extrapolated from our awareness of phenomena. There is an absolute time (*kāla*), which is eternal, and a relative time (*samaya*), with a beginning and variations, determined by the motion in things. Time is called the destroyer, because all things are liable to dissolution of form in the cyclic course of time.
 
@@ -274,8 +275,8 @@ This complexity of the object of knowledge in Jaina philosophy has a deeply rami
 
 So in this example, the Jaina teacher insists on the fact that:
 
-- with respect to its substance, the self is eternal, like atoms are.
-- but with respect to its modes, the self is non-eternal, like combinations of atoms.
+* with respect to its substance, the self is eternal, like atoms are.
+* but with respect to its modes, the self is non-eternal, like combinations of atoms.
 
 Here, Mahāvīra does not make contradictory predications, but he refutes extremes views, which are considered as wrong, by making explicit the parameters of the different predications. It is interesting to notice that at the same period, the Buddha, who also uses distinctions of the sort in his speech, is known to refuse to answer questions of the sort (Matilal 1981)[^matilal-1981].
 
@@ -285,10 +286,10 @@ Now, this way of making distinctions in predication should be thought of in clos
 
 To explain, it is not so obvious that we are legitimate in considering ourselves as being the same individual in time, since after all, the cells in our body are continuously replaced, none of the cells that currently constitute me will exist in seven years, each will have been renewed. Conversely, how are we to account for change? Any mechanical explanation of it fails, like Zeno’s arrow that has to travel half the way before it meets its target, but before it meets the half, it has to travel half the half, and before that, half of the half of the half, and so, *ad infinitum*, without being able to even start the movement. There is a problem with our way of accounting for change. Noticing this state of affair, South Asian philosophers engaged in raging debates around the paradoxes of causality at the turn of the CE. In a nutshell, if someone says “the potter makes the pot”, there are several types of possible stance on this:
 
-- one can say that the effect “pot” already exists prior to the fruition of its immediate cause;
-- one can say that it does not, hence the relevance of the causation process;
-- some that it is neither existent, nor non-existent before the causation process;
-- and one can also say that it both exists and does not exist prior to that.
+* one can say that the effect “pot” already exists prior to the fruition of its immediate cause;
+* one can say that it does not, hence the relevance of the causation process;
+* some that it is neither existent, nor non-existent before the causation process;
+* and one can also say that it both exists and does not exist prior to that.
 
 While philosophers from different lineages have been variously depicted as holding one or the other of these alternatives, Jainas are consistently depicted as holding the last one and it is regularly considered as a Jaina specificity to hold that something both exists and does not exist prior to the causation process. But of course, Jains are far from being the only ones to claim so. Besides, they claim more precisely that what exists is at once originating, decaying and persisting in an essential and simultaneous way:
 
@@ -296,8 +297,8 @@ While philosophers from different lineages have been variously depicted as holdi
 
 Indeed, any existing entity is both made of permanent atoms, sometimes including a permanent self; and partaking to the manifold and changing world we experience (Soni 1991)[^soni-1991]. Here, while it is produced:
 
-- the pot is already existent with respect to its substance (*dravya*), the clay;
-- yet formerly non-existent with respect to its particular modes (*paryāya*; *guṇa*): shape, function, etc.
+* the pot is already existent with respect to its substance (*dravya*), the clay;
+* yet formerly non-existent with respect to its particular modes (*paryāya*; *guṇa*): shape, function, etc.
 
 Jaina philosophers insist on the fact that none of these aspects is more important than the other one. This means that substance and mode co-exist not *in*, but *as* a single discrete entity in Jainism. This single discrete entity is called a many-sided object of knowledge (*prameya*, *vastu*). This is the famous doctrine of the many-sidedness of things (*anekāntavāda*). It notably goes against the Vaiśeṣika conception, according to which qualities, like “being ochre”, exist independently of substances like “pots”, and are linked with them thanks to a relation of inherence. It also goes against the Buddhist conception, according to which only what is a non-complex unity is real (Gorisse 2022b)[^gorisse-2022b]. By the way, Jainas are realist philosophers who consider that human beings know a world that exists in its particularity independently of their knowledge of it, in such a way that the fact that our assertions can be specified following many perspectives can only come from the fact that the known object itself has many aspects.
 
@@ -330,9 +331,9 @@ In his *Establishment of all objects* (*Sarvārthasiddhi* [SAS]), Pūjyapāda (5
 
 To conclude, philosophy within Jainism is mainly the means to come to know the categories that are the selves and karmic matter, which are especially relevant for our liberation. Many tools help us within this effort:
 
-- the Scriptures—the teaching of beings experiencing absolute knowledge—which, in turn, can be fully understood only by beings with a similar mind. Here, the more advanced on the path, the more senior the member of the monastic community, the better her understanding. This explains the huge number of hermeneutics techniques come from this faith in the Scriptures, which are considered by some Jains as scientific treatises.
-- our faculties of knowledge like perception, inference and the art of debate, up to a range of super-natural faculties of knowledge. Here too, a knowledge claim is to be analyzed through different types of perspectives.
-- an openness to this higher order of being within ourselves, notably through meditation.
+* the Scriptures—the teaching of beings experiencing absolute knowledge—which, in turn, can be fully understood only by beings with a similar mind. Here, the more advanced on the path, the more senior the member of the monastic community, the better her understanding. This explains the huge number of hermeneutics techniques come from this faith in the Scriptures, which are considered by some Jains as scientific treatises.
+* our faculties of knowledge like perception, inference and the art of debate, up to a range of super-natural faculties of knowledge. Here too, a knowledge claim is to be analyzed through different types of perspectives.
+* an openness to this higher order of being within ourselves, notably through meditation.
 
 ## References（引用注释）
 
@@ -346,20 +347,16 @@ To conclude, philosophy within Jainism is mainly the means to come to know the c
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jaina-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/jaina-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=jaina-philosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/jaina-philosophy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jaina-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/jaina-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=jaina-philosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/jaina-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Jainpedia](https://Jainpedia.org/)
-- [Jain e-library](https://Jainelibrary.org/)
+* [Jainpedia](https://Jainpedia.org/)
+* [Jain e-library](https://Jainelibrary.org/)
 
 ## Related Entries
 
-ethics: in Indian Buddhism | Indian Philosophy (Classical): language and testimony | Indian Philosophy (Classical): literal-nonliteral distinction | Indian Philosophy (Classical): naturalism | Indian Philosophy (Classical): personhood
+[ethics: in Indian Buddhism](../e/ethics-indian-buddhism.md) | [Indian Philosophy (Classical): language and testimony](../l/language-india.md) | [Indian Philosophy (Classical): literal-nonliteral distinction](../l/literal-nonliteral-india.md) | [Indian Philosophy (Classical): naturalism](../n/naturalism-india.md) | [Indian Philosophy (Classical): personhood](../p/personhood-india.md)
 
 [^dundas-2002]: Dundas, Paul, 2002, *The Jainas*, London and New-York: Routledge.
 

@@ -1,4 +1,5 @@
 # The Lambda Calculus
+
 **First published Wed Dec 12, 2012; substantive revision Tue Jul 25, 2023**
 
 *Alama, Jesse, Korbmacher, Johannes*
@@ -120,7 +121,7 @@ The syntax of *λ*-calculus is quite flexible. One can form all sorts of terms, 
 As defined earlier, a ***combinator*** is a *λ*-term with no free variables. One can intuitively understand combinators as ‘completely specified’ operations, since they have no free variables. There are a handful of combinators that have proven useful in the history of *λ*-calculus; the next table highlights some of these special combinators. Many more could be given (and obviously there are infinitely many combinators), but the following have concise definitions and have proved their utility. Below is a table of some standard *λ*-terms and combinators.
 
 | Name | Definition & Comments |
-| --- | --- |
+| ---- | --------------------- |
 | $\bS$ | $\lambda x[\lambda y[\lambda z[xz(yz)]]]$ Keep in mind that ‘$xz(yz)$’ is to be understood as the application $(xz)(yz)$ of $xz$ to $yz. \bS$ can thus be understood as a substitute-and-apply operator: $z$ ‘intervenes’ between $x$ and $y$: instead of applying $x$ to $y$, we apply $xz$ to $yz$. |
 | $\mathbf{K}$ | $\lambda x[\lambda y[x]]$ The value of $\mathbf{K}M$ is the constant function whose value for any argument is simply $M.$ |
 | $\mathbf{I}$ | $\lambda x[x]$ The identity function. |
@@ -136,7 +137,7 @@ As defined earlier, a ***combinator*** is a *λ*-term with no free variables. On
 Below is a table of notational conventions employed in this entry.
 
 | Notation | Reading & Comments |
-| --- | --- |
+| -------- | ------------------ |
 | $MN$ | The application of the function $M$ to the argument $N$. Usually, parentheses are used to separate the function from the argument, like so: ‘$M(N)$’. However, in *λ*-calculus and kindred subjects the parentheses are used as grouping symbols. Thus, it is safe to write the function and the argument adjacent to one other. |
 | $PQR$ | The application of the function $PQ$—which is itself the application of the function $P$ to the argument $Q$—to $R$. If we do not use parentheses to separate function and argument, how are we to disambiguate expressions that involve three or more terms, such as ‘$PQR$’? Recall our convention that we are to understand such officially illegal expressions by working from left to right, always putting parentheses around adjacent terms. Thus, ‘$PQR$’ is to be understood as $(PQ)R$. ‘$PQRS$’ is $((PQ)R)S$. The expression ‘$(PQ)R$’ is disambiguated; by our convention, it is identical to $PQR$. The expression ‘$P(QR)$’ is also explicitly disambiguated; it is distinct from $PQR$ because it is the application of $P$ to the argument $QR$ (which is itself the application of the function $Q$ to the argument $R)$. |
 | $(\lambda x[M])$ | The *λ* term that ***binds*** the variable $x$ in the $\boldsymbol{body}$ term $M$. The official vocabulary of the *λ*-calculus consists of the symbol ‘*λ*’, left ‘(’and right ‘)’ parentheses, and a set of variables (assumed to be distinct from the three symbols ‘*λ*’, ‘(’, and ‘)’ lest we have syntactic chaos). **Alternative notation**. It is not necessary to include two kinds of grouping symbols (parentheses and square brackets) in the syntax. Parentheses or square brackets alone would obviously suffice. The two kinds of brackets are employed in this entry for the sake of readability. Given the two kinds of grouping symbols, we could economize further and omit the parentheses from abstraction terms, so that ‘$(\lambda x[M]$)’ would be written as ‘$\lambda x[M]$’. Some authors write ‘$\lambda x.M$’ or ‘$\lambda x\cdot M$’, with a full stop or a centered dot separating the bound variable from the body of the abstraction term. As with the square brackets, these devices are intended to assist reading *λ*-terms; they are usually not part of the official syntax. (One sees this device used in earlier works of logic, such as *Principia Mathematica*, where the function of the symbol **.** in expressions such as ‘$\forall x$**.**\(\phi\)’ is to get us to read the whole of the formula *φ* as under the scope of the $\forall x$.) Some authors write abstraction terms without any device separating the bound variable from the body: such terms are crisply written as, e.g., ‘$\lambda xx$’, ‘$\lambda yx$’. The practice is not without its merits: it is about as concise as one can ask for, and permits an even simpler official syntax of the *λ*-calculus. But this practice is not flawless. In ‘$\lambda xyz$’, is the bound variable $x$ or is it $xy$? Usually the names of variables are single letters, and theoretically this is clearly sufficient. But it seems unduly restrictive to forbid the practice of giving longer names to variables; indeed, such constructions arise naturally in computer programming languages. For the sake of uniformity, we will adopt the square bracket notation in this entry. (Incidentally, this notation is used in (Turing, 1937)[^turing-1937].) |
@@ -149,9 +150,9 @@ Below is a table of notational conventions employed in this entry.
 
 **Theorem** For every term $M$ made up of $\mathbf{K}$ and $\bS$ and the variable $x$, there exists a term $F$ (built only from $\mathbf{K}$ and $\bS)$ such that we can derive $Fx = M$.
 
-(The proof that these two suffice to represent all functions is beyond the scope of this entry. For further discussion, see the entry on combinatory logic.) One can prove the theorem constructively: there is an algorithm that, given $M$, produces the required $F$. Church called this $F$ ‘$\lambda x[M]$’ (Church, 1932)[^church-1932].[^note-3] From this perspective, the *β*-rule can be justified: if ‘$\lambda x[M]$’ is to be a function $F$ satisfying $Fx = M$, then $\lambda x[M]$x should transform to $M$. This is just a special case of the more general principle that for all $N, (\lambda x[M])N$ should transform to $M[x := N]$.
+(The proof that these two suffice to represent all functions is beyond the scope of this entry. For further discussion, see the entry on [combinatory logic](../l/logic-combinatory.md).) One can prove the theorem constructively: there is an algorithm that, given $M$, produces the required $F$. Church called this $F$ ‘$\lambda x[M]$’ (Church, 1932)[^church-1932].[^note-3] From this perspective, the *β*-rule can be justified: if ‘$\lambda x[M]$’ is to be a function $F$ satisfying $Fx = M$, then $\lambda x[M]$x should transform to $M$. This is just a special case of the more general principle that for all $N, (\lambda x[M])N$ should transform to $M[x := N]$.
 
-Although today we have more clearly delimited systems of abstraction and rewriting, in its early days *λ*-calculus and combinatory logic (à la Schönfinkel) were bound up with investigations of foundations of mathematics. In the hands of Curry, Church, Kleene, and Rosser (some of the pioneers in the subject) the focus was on defining mathematical objects and carrying out logical reasoning inside the these new systems. It turned out that these early attempts at so-called illative *λ*-calculus and combinatory logic were inconsistent. Curry isolated and polished the inconsistency; the result is now known as Curry’s paradox. See the entry on Curry’s paradox and appendix B of (Barendregt, 1985)[^barendregt-1985].
+Although today we have more clearly delimited systems of abstraction and rewriting, in its early days *λ*-calculus and combinatory logic (à la Schönfinkel) were bound up with investigations of foundations of mathematics. In the hands of Curry, Church, Kleene, and Rosser (some of the pioneers in the subject) the focus was on defining mathematical objects and carrying out logical reasoning inside the these new systems. It turned out that these early attempts at so-called illative *λ*-calculus and combinatory logic were inconsistent. Curry isolated and polished the inconsistency; the result is now known as Curry’s paradox. See the entry on [Curry’s paradox](../c/curry-paradox.md) and appendix B of (Barendregt, 1985)[^barendregt-1985].
 
 The *λ*-calculus earns a special place in the history of logic because it was the source of the first undecidable problem. The problem is: given *λ*-terms $M$ and $N$, determine whether $M = N$. (A theory of equational reasoning about *λ*-terms has not yet been defined; the definition will come later.) This problem was shown to be undecidable.
 
@@ -172,12 +173,7 @@ Here are some examples of *β*-reduction:
 3. If $x$ and $y$ are distinct variables, then $(\lambda x[y])a \rhd_{\beta ,1} y$.
 4. The *λ*-term $(\lambda x[(\lambda y[xy])a])b]$ *β*-reduces in one step to two different *λ*-terms: $$ (\lambda x[(\lambda y[xy])a])b \rhd_{\beta ,1} (\lambda y[by])a $$ and $$ (\lambda x[(\lambda y[xy])a])b \rhd_{\beta ,1} (\lambda x[xa])b $$ Moreover, one can check that these two terms *β*-reduce in one step to a common term: $ba$. We thus have:
 
-   |   |   | $(\lambda y[by])a$ |   |   |
-   | --- | --- | --- | --- | --- |
-   |   | $\nearrow$ |   | $\searrow$ |   |
-   | $(\lambda x[(\lambda y[xy])a])b$ |   |   |   | $ba$ |
-   |   | $\searrow$ |   | $\nearrow$ |   |
-   |   |   | $(\lambda x[xa])b$ |   |   |
+   <table class="centered"> <tr> <td></td> <td></td> <td>$(\lambda y[by])a$</td> <td></td> <td></td> </tr> <tr> <td></td> <td>$\nearrow$</td> <td></td> <td>$\searrow$</td> <td></td> </tr> <tr> <td>$(\lambda x[(\lambda y[xy])a])b$</td> <td></td> <td></td> <td></td> <td>$ba$</td> </tr> <tr> <td></td> <td>$\searrow$</td> <td></td> <td>$\nearrow$</td> <td></td> </tr> <tr> <td></td> <td></td> <td>$(\lambda x[xa])b$</td> <td></td> <td></td> </tr> </table>
 
 As with any binary relation, one can ask many questions about the relation $\rhd_{\beta ,1}$ holding between *λ*-terms, and one can define various derived notions in terms of $\rhd_{\beta ,1}$.
 
@@ -246,8 +242,8 @@ A *β*-reduction strategy may or may not have the property that adhering to the 
 
 Some *β*-reduction strategies are normalizing, but others are not.
 
-- The ***rightmost strategy***, whereby we always choose to reduce the rightmost *β*-redex (if there are any *β*-redexes) is not normalizing. Consider, for example, the term **KI$\Omega$**. This term has two *β*-redexes: itself, and **$\Omega$** (which, recall, is the term $\omega\omega\equiv(\lambda$x[$xx])(\lambda$x[$xx]$)). By working with left-hand *β*-redexes, we can *β*-reduce **KI$\Omega$** to $\mathbf{I}$ in two steps. If we insist on working with the rightmost *β*-redex **$\Omega$** we reduce **KI($\Omega$)** to $\mathbf{KI}$(**$\Omega $**), then $\mathbf{KI}$(**$\Omega$**), ….
-- The ***leftmost strategy***, whereby we always choose to reduce the leftmost *β*-redex (if there are any *β*-redexes) is normalizing. The proof of this fact is beyond the scope of this entry; see (Barendregt, 1985, section 13.2)[^barendregt-1985] for details.
+* The ***rightmost strategy***, whereby we always choose to reduce the rightmost *β*-redex (if there are any *β*-redexes) is not normalizing. Consider, for example, the term **KI$\Omega$**. This term has two *β*-redexes: itself, and **$\Omega$** (which, recall, is the term $\omega\omega\equiv(\lambda$x[$xx])(\lambda$x[$xx]$)). By working with left-hand *β*-redexes, we can *β*-reduce **KI$\Omega$** to $\mathbf{I}$ in two steps. If we insist on working with the rightmost *β*-redex **$\Omega$** we reduce **KI($\Omega$)** to $\mathbf{KI}$(**$\Omega $**), then $\mathbf{KI}$(**$\Omega$**), ….
+* The ***leftmost strategy***, whereby we always choose to reduce the leftmost *β*-redex (if there are any *β*-redexes) is normalizing. The proof of this fact is beyond the scope of this entry; see (Barendregt, 1985, section 13.2)[^barendregt-1985] for details.
 
 Once we have defined a reduction strategy, it is natural to ask whether one can improve it. If a term has a *β*-normal form, then a strategy will discover a normal form; but might there be a shorter *β*-reduction sequence that reaches the same normal form (or a term that is *α*-convertible to that normal form)? This is the question of *optimality*. Defining optimal strategies and showing that they are optimal is generally considerably more difficult than simply defining a strategy. For more discussion, see (Barendregt, 1984 chapter 10).
 
@@ -333,8 +329,8 @@ But this would make $f_x$ a non-well-founded object: defining $f_x$ would involv
 
 But the problem runs even deeper than that. Even when we use a non-extensional notion of a function, such as the functions-as-rules conception (see again section 1.2), we run into difficulties. In the untyped *λ*-calculus, everything can both be function and an argument to functions. Correspondingly, we should want our domain $D$ to include, in some sense, the function space $D^D$, which contains all and only the functions with both arguments and values from $D$. To see this:
 
-- Every element of $D$ can be a function that applies to elements of $D$, and what’s returned can then be again be an argument for elements of $D$. So, every element of $D$ intuitively corresponds to a member of $D^D$.
-- If, in turn, we take a member of $D^D$, i.e., a function with arguments and values from $D$, this is precisely the kind of thing we want to include in our domain $D$. So, intuitively, we want every member of $D^D$ to correspond to a member of $D$.
+* Every element of $D$ can be a function that applies to elements of $D$, and what’s returned can then be again be an argument for elements of $D$. So, every element of $D$ intuitively corresponds to a member of $D^D$.
+* If, in turn, we take a member of $D^D$, i.e., a function with arguments and values from $D$, this is precisely the kind of thing we want to include in our domain $D$. So, intuitively, we want every member of $D^D$ to correspond to a member of $D$.
 
 In short, we want there to be a *one-to-one correspondence* between our domain and its own function space, i.e., we want them to satisfy the ‘equation’ $X\cong X^X$. But this is impossible since it contradicts Cantor’s theorem.
 
@@ -342,7 +338,7 @@ Given these difficulties, the question arises whether it’s possible to give a 
 
 ### 7.1 *λ*-Models
 
-It turns out that there are multiple, essentially equivalent, ways of defining the notion of a model for the *λ*-calculus; see (Barendregt, 1985, chapter 5)[^barendregt-1985] or (Hindley and Seldin, 2008, chapter 15)[^hindley-2008]. In the following, we’ll discuss what we consider the most palatable notion for philosophers familiar with the standard semantics for first-order logic (see, e.g., the entry on Classical Logic ), the so-called ***syntactical \(\lambda\)-models***. These models first appear in the work of (Hindley and Longo, 1980)[^hindley-1980], (Koymans, 1982)[^koymans-1982], and (Meyer 1982)[^meyer-1982]. They derive their name from the fact that their clauses closely correspond to the syntactic rules of the calculus $\boldsymbol{\lambda}$. This is somewhat unsatisfactory and motivates ‘syntax-free’ definitions (see below). At the same time, the syntactical *λ*-models provide a fairly transparent and accessible route into the world of *λ*-models. In addition, despite their conceptual shortcomings, syntactical models have proven a technically useful tool in the semantical study of the *λ*-calculus.
+It turns out that there are multiple, essentially equivalent, ways of defining the notion of a model for the *λ*-calculus; see (Barendregt, 1985, chapter 5)[^barendregt-1985] or (Hindley and Seldin, 2008, chapter 15)[^hindley-2008]. In the following, we’ll discuss what we consider the most palatable notion for philosophers familiar with the standard semantics for first-order logic (see, e.g., the entry on [Classical Logic ](../l/logic-classical.md)), the so-called ***syntactical \(\lambda\)-models***. These models first appear in the work of (Hindley and Longo, 1980)[^hindley-1980], (Koymans, 1982)[^koymans-1982], and (Meyer 1982)[^meyer-1982]. They derive their name from the fact that their clauses closely correspond to the syntactic rules of the calculus $\boldsymbol{\lambda}$. This is somewhat unsatisfactory and motivates ‘syntax-free’ definitions (see below). At the same time, the syntactical *λ*-models provide a fairly transparent and accessible route into the world of *λ*-models. In addition, despite their conceptual shortcomings, syntactical models have proven a technically useful tool in the semantical study of the *λ*-calculus.
 
 In order to avoid the set-theoretic problems mentioned above, most definitions of *λ*-models use so-called ***applicative structures***. The idea is to treat the denotations of *λ*-terms not as set-theoretic functions, but as unanalyzed, first-order ‘function-objects’, instead. Correspondingly, then, we treat function application as an unanalyzed binary operation on these function-objects:
 
@@ -386,9 +382,9 @@ $$ [M]_{\boldsymbol{\lambda}}=\{N:\boldsymbol{\lambda}\text{ proves }M=N\} $$
 
 We then define the ***term model*** for $\boldsymbol{\lambda}$, $\mathfrak{T}$, by setting:
 
-- $D=\{[M]_\boldsymbol{\lambda}:M\text{ is a }\lambda\text{-term}\}$
-- $[M]_\boldsymbol{\lambda}\cdot [N]_\boldsymbol{\lambda}=[MN]_\boldsymbol{\lambda}$
-- $\llbracket M\rrbracket_\rho=[M[x_1:=N_1]\ldots[x_n:=N_n]]_\boldsymbol{\lambda}$, where $\mathbf{FV}(M)=\{x_1,\ldots,x_n\}$ and $\rho(x_1)=N_1, \ldots,\rho(x_n)=N_n$
+* $D=\{[M]_\boldsymbol{\lambda}:M\text{ is a }\lambda\text{-term}\}$
+* $[M]_\boldsymbol{\lambda}\cdot [N]_\boldsymbol{\lambda}=[MN]_\boldsymbol{\lambda}$
+* $\llbracket M\rrbracket_\rho=[M[x_1:=N_1]\ldots[x_n:=N_n]]_\boldsymbol{\lambda}$, where $\mathbf{FV}(M)=\{x_1,\ldots,x_n\}$ and $\rho(x_1)=N_1, \ldots,\rho(x_n)=N_n$
 
 It is easily seen that this indeed defines a syntactical *λ*-model. In fact, it is easily checked that in the term model for $\boldsymbol{\lambda}$, we have that:
 
@@ -408,7 +404,7 @@ These worries are taken care of in the development of ***syntax-free \(\lambda\)
 
 It is worth noting, however, that syntactical *λ*-models and the syntax-free *λ*-models are, in a certain sense, equivalent: every syntactical *λ*-model defines a syntax-free *λ*-model and vice versa; see (Barendregt, 1985, theorem 5.3.6)[^barendregt-1985] and (Hinley and Seldin, 2008, theorem 15.20) for the details. From a technical perspective, this result allows us to freely move between the different presentations of *λ*-models and to use, in a given context, the notion of a model that is most expedient. At the same time, there may be *philosophical* reasons to prefer one presentation over the other, such as the semantic worries about syntactical *λ*-models mentioned above.
 
-Before moving to model constructions, let us briefly mention that there are various ways of approaching *λ*-models. One particularly interesting approach we’ve neglected so far is from the perspective of category theory and categorical logic. There are well-known model descriptions using so-called ‘Cartesian closed categories’; see (Koymans, 1982)[^koymans-1982]. Covering these model descriptions goes beyond the scope of the present entry since it requires a familiarity with a wide range of concepts from category theory; see the entry Category Theory for a sense of the machinery involved. For the details of these model descriptions, instead, (Barendregt, 1985, sections 5.4–6)[^barendregt-1985]. In recent years, there has been a renewed interest in categorical approaches to the *λ*-calculus, which have mainly focused on typed versions of the *λ*-calculus (see sections 8.2 and 9.1.2 below) but also include the untyped *λ*-calculus discussed in this article. See, for example, (Hyland, 2017)[^hyland-2017] for a recent discussion.
+Before moving to model constructions, let us briefly mention that there are various ways of approaching *λ*-models. One particularly interesting approach we’ve neglected so far is from the perspective of category theory and categorical logic. There are well-known model descriptions using so-called ‘Cartesian closed categories’; see (Koymans, 1982)[^koymans-1982]. Covering these model descriptions goes beyond the scope of the present entry since it requires a familiarity with a wide range of concepts from category theory; see the entry [Category Theory](../c/category-theory.md) for a sense of the machinery involved. For the details of these model descriptions, instead, (Barendregt, 1985, sections 5.4–6)[^barendregt-1985]. In recent years, there has been a renewed interest in categorical approaches to the *λ*-calculus, which have mainly focused on typed versions of the *λ*-calculus (see sections 8.2 and 9.1.2 below) but also include the untyped *λ*-calculus discussed in this article. See, for example, (Hyland, 2017)[^hyland-2017] for a recent discussion.
 
 ### 7.2 Model Constructions
 
@@ -429,7 +425,7 @@ The language of combinatory logic is built up from ***combinators*** and variabl
 As with the *λ*-calculus, with combinatory logic one is interested in *reducibility* and *provability*. The principal reduction relations are:
 
 | Combinator | Reduction Axiom |
-| --- | --- |
+| ---------- | --------------- |
 | $\bI$ | $\bI x = x$ |
 | $\bK$ | $\bK xy = x$ |
 | $\bS$ | $\bS xyz = xz(yz)$ |
@@ -439,7 +435,7 @@ As with the *λ*-calculus, with combinatory logic one is interested in *reducibi
 There is a passage from *λ*-calculus to combinatory logic via translation. It turns out that although combinatory logic lacks a notion of abstraction, one can define such a notion and thereby simulate the *λ*-calculus in combinatory logic. Here is one translation; it is defined recursively.
 
 | Rule | Expression | Translation | Condition |
-| --- | --- | --- | --- |
+| ---- | ---------- | ----------- | --------- |
 | 1 | $x$ | $x$ | (unconditional) |
 | 2 | $MN$ | M$^*$N$^*$ | (unconditional) |
 | 3 | $\lambda x[M]$ | $\bK$M | $x$ does not occur freely in M |
@@ -455,13 +451,13 @@ This translation works inside-out, rather than outside-in. To illustrate:
 2. The *λ*-term $\lambda x[\lambda y[x]]$ that we have been calling ‘$\bK$’is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[x]] &\equiv \lambda x[\bK x] &\langle \text{Rule 1}\rangle \\ &\equiv \bK &\langle \text{Rule 3} \rangle \end{align}$$
 3. The *λ*-term $\lambda x[\lambda y[yx]]$ that switches its two arguments is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[yx]] &\equiv \lambda x[\bC(\lambda y[y])^* x] &\langle\text{Rule 8}\rangle \\ &\equiv \lambda x[\bC\bI x] &\langle\lambda y[y] \equiv \bI,\text{ by Rule 4}\rangle \\ &\equiv \bB\bC\bI)(\lambda x[x])^* &\langle\text{Rule 7}\rangle \\ &\equiv \bB(\bC\bI)\bI &\langle(\lambda x[x])^* \equiv \bI,\text{ by Rule 4}\rangle \end{align}$$ We can confirm that the *λ*-term $\lambda x[\lambda y[yx]]$ and the translated combinatory logic term $\bB(\bC\bI)\bI$ have analogous applicative behavior: for all *λ*-terms $P$ and $Q$ we have $$ (\lambda x[\lambda y[yx]])PQ \rhd (\lambda y[yP]) \rhd QP; $$ likewise, for all combinatory logic terms $P$ and $Q$ we have $$ \bB(\bC\bI)\bI PQ \rhd (\bC\bI)(\bI P)Q \rhd \bI Q(\bI P) \rhd Q(\bI P) \rhd QP $$
 
-We can give but a glimpse of combinatory logic; for more on the subject, consult the entry on combinatory logic. Many of the issues discussed here for *λ*-calculus have analogues in combinatory logic, and vice versa.
+We can give but a glimpse of combinatory logic; for more on the subject, consult the entry on [combinatory logic](../l/logic-combinatory.md). Many of the issues discussed here for *λ*-calculus have analogues in combinatory logic, and vice versa.
 
 ### 8.2 Adding types
 
 In many contexts of reasoning and computing it is natural to distinguish between different kinds of objects. The way this distinction is introduced is by requiring that certain formulas, functions, or relations accept arguments or permit substitution only of some kinds of objects rather than others. We might require, for example, that addition + take numbers as arguments. The effect of this restriction is to forbid, say, the addition of 5 and the identity function $\lambda x.x$.[^note-4] Regimenting objects into types is also the idea behind the passage from (unsorted, or one-sorted) first-order logic to *many-sorted* first-order logic. (See (Enderton, 2001)[^enderton-2001] and (Manzano, 2005)[^manzano-2005] for more about many-sorted first-order logic.) As it stands, the *λ*-calculus does not support this kind of discrimination; any term can be applied to any other term.
 
-It is straightforward to extend the untyped *λ*-calculus so that it discriminates between different kinds of objects. This entry limits itself to the *type-free* *λ*-calculus. See the entries on type theory and Church’s type theory for a detailed discussion of the extensions of *λ*-calculus that we get when we add types, and see (Barendregt, Dekkers, Statman, 2013)[^barendregt-2013] for a book length treatment of the subject.
+It is straightforward to extend the untyped *λ*-calculus so that it discriminates between different kinds of objects. This entry limits itself to the *type-free* *λ*-calculus. See the entries on [type theory](../t/type-theory.md) and [Church’s type theory](../t/type-theory-church.md) for a detailed discussion of the extensions of *λ*-calculus that we get when we add types, and see (Barendregt, Dekkers, Statman, 2013)[^barendregt-2013] for a book length treatment of the subject.
 
 From a model-theoretic perspective, it’s interesting to add that (Scott, 1980)[^scott-1980] uses the semantic fact that categorical models for the *un*typed *λ*-calculus (see section 7.1) derive from the categorical models of the typed *λ*-calculus to argue for a conceptual priority of the typed over the untyped calculus.
 
@@ -489,7 +485,7 @@ The encoding we’ve just sketched of some of the familiar truth values and logi
 
 #### 9.1.2 Typed *λ*-calculus and the Curry-Howard-de Bruijn correspondence
 
-The correspondence to be descried here between logic and the *λ*-calculus is seen with the help of an apparatus known as *types*. This section sketches the beginnings of the development of the subject known as ***type theory***. We are interested in developing type theory only so far as to make the so-called Curry-Howard-de Bruijn correspondence visible. A more detailed treatment can be found in the entry on type theory; see also (Hindley, 1997)[^hindley-1997] and (Barendregt, Dekkers, Statman, 2013)[^barendregt-2013].
+The correspondence to be descried here between logic and the *λ*-calculus is seen with the help of an apparatus known as *types*. This section sketches the beginnings of the development of the subject known as ***type theory***. We are interested in developing type theory only so far as to make the so-called Curry-Howard-de Bruijn correspondence visible. A more detailed treatment can be found in the entry on [type theory](../t/type-theory.md); see also (Hindley, 1997)[^hindley-1997] and (Barendregt, Dekkers, Statman, 2013)[^barendregt-2013].
 
 Type theory enriches the untyped *λ*-calculus by requiring that terms be given ***types***. In the untyped *λ*-calculus, the application $MN$ is a legal term regardless of what $M$ and $N$ are. Such freedom permits one to form such suspicious terms as $xx$, and thence terms such as the paradoxical combinator $\mathbf{Y}$. One might wish to exclude terms like $xx$ on the grounds that $x$ is serving both as a function (on the left-hand side of the application) and as an argument (on the right-hand side of the application). Type theory gives us the resources for making this intuitive argument more precise.
 
@@ -508,7 +504,7 @@ The above definition of the set of terms of type theory is sufficient to rule ou
 As a leading example, consider the types that are assigned to the combinators $\bI$, $\bK$, and $\bS$:
 
 | Combinator | Type[^note-5] |
-| --- | --- |
+| ---------- | ------------- |
 | $\bI$ | $a \rightarrow a$ |
 | $\bK$ | $a \rightarrow(b \rightarrow a)$ |
 | $\bS$ | $ (a \rightarrow(b \rightarrow c)) \rightarrow ((a \rightarrow b) \rightarrow(a \rightarrow c))$ |
@@ -583,15 +579,15 @@ One can ‘internalize’ this functional approach. This is done in the case of 
 
 To give an illustration of how *λ* is used in this setting, let us inspect the grammar of a typical application (McMichael and Zalta, 1980)[^mcmichael-1980]. One typically has a *predication operator* (or, more precisely, a family of predication operators) $p_k (k \ge 0)$. In a language where we have terms $\mary$ and $\john$ and a binary relation loves, we can formally express:
 
-- John loves Mary: $\loves(\john ,\mary)$
-- The property that John loves Mary: $\lambda[\loves(\john ,\mary)]$ (note that the *λ* is binding no variables; we might call this ‘vacuous binding’. Such properties can be understood as propositions.)
-- The property of an object $x$ that John loves it: $\lambda x [\loves(\john,x)]$.
-- The property that Mary is loved by something: $\lambda[\exists x(\loves(x,\mary))]$ (another instance of vacuous binding, viz., proposition)
-- The predication of the property of $x$ that John loves $x$ to Mary: $p_1 (\lambda x[\loves(\john,x)],\mary)$.
-- The (0-ary) predication of the property that John loves Mary: $p_0 (\lambda x[\loves(\john,\mary)])$.
-- The property of objects $x$ and $y$ that $x$ loves $y$: $\lambda xy[\loves(x,y)]$.
-- The property of an objects $x$ that $x$ loves itself: $\lambda x[\loves(x,x)]$.
-- The predication of the property of objects $x$ and $y$ that $x$ loves $y$ to John and Mary (in that order): $p_2 (\lambda xy[\loves(x,y)],\john,\mary)$.
+* John loves Mary: $\loves(\john ,\mary)$
+* The property that John loves Mary: $\lambda[\loves(\john ,\mary)]$ (note that the *λ* is binding no variables; we might call this ‘vacuous binding’. Such properties can be understood as propositions.)
+* The property of an object $x$ that John loves it: $\lambda x [\loves(\john,x)]$.
+* The property that Mary is loved by something: $\lambda[\exists x(\loves(x,\mary))]$ (another instance of vacuous binding, viz., proposition)
+* The predication of the property of $x$ that John loves $x$ to Mary: $p_1 (\lambda x[\loves(\john,x)],\mary)$.
+* The (0-ary) predication of the property that John loves Mary: $p_0 (\lambda x[\loves(\john,\mary)])$.
+* The property of objects $x$ and $y$ that $x$ loves $y$: $\lambda xy[\loves(x,y)]$.
+* The property of an objects $x$ that $x$ loves itself: $\lambda x[\loves(x,x)]$.
+* The predication of the property of objects $x$ and $y$ that $x$ loves $y$ to John and Mary (in that order): $p_2 (\lambda xy[\loves(x,y)],\john,\mary)$.
 
 We reason with these *λ*-terms using a *β*-conversion principle such as:
 
@@ -611,23 +607,19 @@ In the context of the foundations of mathematics, Zalta and Oppenheimer (2011) a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lambda-calculus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lambda-calculus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lambda-calculus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lambda-calculus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lambda-calculus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lambda-calculus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lambda-calculus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lambda-calculus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Lambda Calculator](http://lambdacalculator.com/), a tool for working with *λ*-terms with an eye toward their use in formal semantics of natural language.
-- [Lambda calculus reduction workbench](http://www.itu.dk/people/sestoft/lamreduce/index.html), for visualizing reduction strategies.
-- [“*λ*-Calculus: Then and Now,”](http://turing100.acm.org/lambda_calculus_timeline.pdf) useful handout on the milestones in, contributors to, and bibliography on the *λ*-calculus, presented at the several Turing Centennial conferences. There also exists a [video recording](https://www.youtube.com/watch?v=7cPtCpyBPNI) of the lecture given on the occasion of Princeton University’s celebration of the Turing Centennial in 2012.
+* [The Lambda Calculator](http://lambdacalculator.com/), a tool for working with *λ*-terms with an eye toward their use in formal semantics of natural language.
+* [Lambda calculus reduction workbench](http://www.itu.dk/people/sestoft/lamreduce/index.html), for visualizing reduction strategies.
+* [“*λ*-Calculus: Then and Now,”](http://turing100.acm.org/lambda_calculus_timeline.pdf) useful handout on the milestones in, contributors to, and bibliography on the *λ*-calculus, presented at the several Turing Centennial conferences. There also exists a [video recording](https://www.youtube.com/watch?v=7cPtCpyBPNI) of the lecture given on the occasion of Princeton University’s celebration of the Turing Centennial in 2012.
 
 In addition, see the very helpful discussion in (Zerpa 2021)[^zerpa-2021] on the use of e-learning tools for teaching and learning the untyped *λ*-calculus.
 
 ## Related Entries
 
-computer science, philosophy of | Curry’s paradox | logic: combinatory | logic: intensional | logic: intuitionistic | logic: second-order and higher-order | properties | semantics: Montague | type theory | type theory: Church’s type theory
+[computer science, philosophy of](../c/computer-science.md) | [Curry’s paradox](../c/curry-paradox.md) | [logic: combinatory](../l/logic-combinatory.md) | [logic: intensional](../l/logic-intensional.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: second-order and higher-order](../l/logic-higher-order.md) | [properties](../p/properties.md) | [semantics: Montague](../m/montague-semantics.md) | [type theory](../t/type-theory.md) | [type theory: Church’s type theory](../t/type-theory-church.md)
 
 ### Acknowledgments
 

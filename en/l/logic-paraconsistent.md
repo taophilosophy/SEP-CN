@@ -1,4 +1,5 @@
 # Paraconsistent Logic
+
 **First published Tue Sep 24, 1996; substantive revision Fri Apr 17, 2026**
 
 *Priest, Graham, Tanaka, Koji, Weber, Zach*
@@ -21,7 +22,7 @@ Beyond the basic, definitional requirement that a paraconsistent consequence rel
 
 ### 1.1 Dialetheism
 
-In the literature, especially in the part of it that contains objections to paraconsistent logic, there has been some tendency to confuse paraconsistency with *dialetheism*, the view that there are true contradictions (see the entry on dialetheism). The view that a consequence relation should be paraconsistent does not entail the view that there are true contradictions. Paraconsistency is a property of a consequence relation whereas dialetheism is a view about truth. The fact that one can define a non-explosive consequence relation does not mean that some sentences are true. The fact that one can construct a model where a contradiction holds but not every sentence of the language holds (or where this is the case at some world) does not mean that the contradiction is true per se. Hence paraconsistency must be distinguished from dialetheism. This has been argued by Barrio and Da Ré (2018), and an explicitly non-dialetheic interpretation of paraconsistency is given by Carnielli and Rodrigues (2021). For reasons that paraconsistency may lead to dialetheism after all, see Asmus (2012)[^asmus-2012].
+In the literature, especially in the part of it that contains objections to paraconsistent logic, there has been some tendency to confuse paraconsistency with *dialetheism*, the view that there are true contradictions (see the entry on [dialetheism](../d/dialetheism.md)). The view that a consequence relation should be paraconsistent does not entail the view that there are true contradictions. Paraconsistency is a property of a consequence relation whereas dialetheism is a view about truth. The fact that one can define a non-explosive consequence relation does not mean that some sentences are true. The fact that one can construct a model where a contradiction holds but not every sentence of the language holds (or where this is the case at some world) does not mean that the contradiction is true per se. Hence paraconsistency must be distinguished from dialetheism. This has been argued by Barrio and Da Ré (2018), and an explicitly non-dialetheic interpretation of paraconsistency is given by Carnielli and Rodrigues (2021). For reasons that paraconsistency may lead to dialetheism after all, see Asmus (2012)[^asmus-2012].
 
 Dialetheism is the view that some contradiction is true, which is a distinct thesis from ‘trivialism’, the view that everything whatsoever (including every contradiction) is true; if dialetheism is to be coherent, then it seems a dialethiest’s preferred logic must be paraconsistent (though even this has been challenged by Barrio and Da Ré, based on work by Ripley and others e.g. Ripley 2012)[^ripley-2012]. A paraconsistent logician may feel some pull towards dialetheism, but most paraconsistent logics are not dialetheic. In a discussion of paraconsistent logic, the primary focus is not the obtainability of contradictions but the explosive nature of a consequence relation.
 
@@ -29,11 +30,11 @@ Dialetheism is the view that some contradiction is true, which is a distinct the
 
 It is now standard to view *ex contradictione quodlibet* as valid. This contemporary view, however, should be put in a historical perspective. It was towards the end of the nineteenth century, when the study of logic achieved mathematical articulation, that an explosive logical theory became the standard. With the work of logicians such as Boole, Frege, Russell and Hilbert, classical logic became the orthodox logical account.
 
-In antiquity, however, no one seems to have endorsed the validity of ECQ. Aristotle presented what is sometimes called the *connexive principle*: “it is impossible that the same thing should be necessitated by the being and by the not-being of the same thing” (*Prior Analytic* II 4 57b3). (Connexive logic has recently been reinvigorated by Wansing, e.g. Omori and Wansing (2019); see the entry on connexive logic that has been developed based on this principle.) This principle became a topic of debates in the Middle Ages or Medieval time. Though the medieval debates seem to have been carried out in the context of conditionals, we can also see it as debates about consequences. The principle was taken up by Boethius (480–524 or 525) and Abelard (1079–1142), who considered two accounts of consequences. The first one is a familiar one: it is impossible for the premises to be true but the conclusion false. The first account is thus similar to the contemporary notion of truth-preservation. The second one is less accepted recently: the sense of the premises contains that of the conclusion. This account, as in some relevant logics (like Brady’s logic of meaning containment (Brady 2006)[^brady-2006]), does not permit an inference whose conclusion is arbitrary. Abelard held that the first account fails to meet the connexive principle and that the second account (the account of containment) captured Aristotle’s principle.
+In antiquity, however, no one seems to have endorsed the validity of ECQ. Aristotle presented what is sometimes called the *connexive principle*: “it is impossible that the same thing should be necessitated by the being and by the not-being of the same thing” (*Prior Analytic* II 4 57b3). (Connexive logic has recently been reinvigorated by Wansing, e.g. Omori and Wansing (2019); see the entry on [connexive logic](../l/logic-connexive.md) that has been developed based on this principle.) This principle became a topic of debates in the Middle Ages or Medieval time. Though the medieval debates seem to have been carried out in the context of conditionals, we can also see it as debates about consequences. The principle was taken up by [Boethius](../b/boethius.md) (480–524 or 525) and [Abelard](../a/abelard.md) (1079–1142), who considered two accounts of consequences. The first one is a familiar one: it is impossible for the premises to be true but the conclusion false. The first account is thus similar to the contemporary notion of truth-preservation. The second one is less accepted recently: the sense of the premises contains that of the conclusion. This account, as in some [relevant logics](../l/logic-relevance.md) (like Brady’s logic of meaning containment (Brady 2006)[^brady-2006]), does not permit an inference whose conclusion is arbitrary. Abelard held that the first account fails to meet the connexive principle and that the second account (the account of containment) captured Aristotle’s principle.
 
 Abelard’s position was shown to face a difficulty by Alberic of Paris in the 1130s. Most medieval logicians didn’t, however, abandon the account of validity based on containment or something similar (see, for example, Martin 1987)[^martin-1987]. But one way to handle the difficulty is to reject the connexive principle. This approach, which has become most influential, was accepted by the followers of Adam Balsham or Parvipontanus (or sometimes known as Adam of The Little Bridge [12ᵗʰ century]). The Parvipontanians embraced the truth-preservation account of consequences and the paradoxes that are associated with it. In fact, it was a member of the Parvipontanians, William of Soissons, who discovered in the twelfth century what we now call the C.I. Lewis (independent) argument for ECQ (see Martin 1986)[^martin-1986].
 
-The containment account, however, did not disappear. John Duns Scotus (1266–1308) and his followers accepted the containment account (see Martin 1996)[^martin-1996]. The Cologne School of the late fifteenth century argued against ECQ by rejecting *disjunctive syllogism* (see Sylvan 2000)[^sylvan-2000].
+The containment account, however, did not disappear. [John Duns Scotus](../d/duns-scotus.md) (1266–1308) and his followers accepted the containment account (see Martin 1996)[^martin-1996]. The Cologne School of the late fifteenth century argued against ECQ by rejecting *disjunctive syllogism* (see Sylvan 2000)[^sylvan-2000].
 
 In the history of logic in Asia, we can discern the beginnings of a formalisation of argumentative moves in Tibetan debate logic; see Tillemans (2022)[^tillemans-2022]. Logics developed by Dignāga (5ᵗʰ century) and Dharmakīrti (7ᵗʰ century) do not embrace ECQ. But it is difficult to make categorical statements about formal principles such as ECQ in this context. In general, logical studies in Asia are conducted in relation to argumentation or reasoning, especially in China, India, and the regions influenced by their cultural and intellectual traditions. Contradictions may need to be avoided; yet arguing or reasoning to an arbitrary conclusion from a contradiction does not seem to have received endorsement.
 
@@ -63,7 +64,7 @@ Examples of apparently inconsistent but non-trivial theories are easy to produce
 
 #### 2.1.2 True Contradictions
 
-Despite the fact that dialetheism and paraconsistency must be distinguished, dialetheism can be a motivation for paraconsistent logic. One candidate for a dialetheia (a true contradiction) is the *liar paradox*. Consider the sentence: ‘This sentence is not true’. There are two options: either the sentence is true or it is not. Suppose it is true. Then what it says is the case. Hence the sentence is not true. Suppose, on the other hand, it is not true. This is what it says. Hence the sentence is true. In either case it is both true and not true. (See the entry on dialetheism.)
+Despite the fact that dialetheism and paraconsistency must be distinguished, dialetheism can be a motivation for paraconsistent logic. One candidate for a dialetheia (a true contradiction) is the *[liar paradox](../l/liar-paradox.md)*. Consider the sentence: ‘This sentence is not true’. There are two options: either the sentence is true or it is not. Suppose it is true. Then what it says is the case. Hence the sentence is not true. Suppose, on the other hand, it is not true. This is what it says. Hence the sentence is true. In either case it is both true and not true. (See the entry on [dialetheism](../d/dialetheism.md).)
 
 #### 2.1.3 Linguistics
 
@@ -85,11 +86,11 @@ Nelson’s paraconsistent (four-valued) logic N4 has been specifically studied f
 
 #### 2.2.2 Belief Revision
 
-*Belief revision* is the study of rationally revising bodies of belief in the light of new evidence. Notoriously, people have inconsistent beliefs. They may even be rational in doing so. For example, there may be apparently overwhelming evidence for both something and its negation. There may even be cases where it is in principle impossible to eliminate such inconsistency. For example, consider the ‘paradox of the preface’. A rational person, after thorough research, writes a book in which they claim $A_1$,…, $A_n$. But they are also aware that no book of any complexity contains only truths. So they rationally believe $\neg(A_1 \wedge \ldots \wedge A_n)$ too. Hence, principles of rational belief revision must work on inconsistent sets of beliefs. Standard accounts of belief revision, e.g. the AGM theory (see the logic of belief revision), all fail to do this, since they are based on classical logic (Tanaka 2005)[^tanaka-2005]. A more adequate account may be based on a paraconsistent logic; see Girard and Tanaka 2016.
+[*Belief revision*](../l/logic-belief-revision.md) is the study of rationally revising bodies of belief in the light of new evidence. Notoriously, people have inconsistent beliefs. They may even be rational in doing so. For example, there may be apparently overwhelming evidence for both something and its negation. There may even be cases where it is in principle impossible to eliminate such inconsistency. For example, consider the ‘paradox of the preface’. A rational person, after thorough research, writes a book in which they claim $A_1$,…, $A_n$. But they are also aware that no book of any complexity contains only truths. So they rationally believe $\neg(A_1 \wedge \ldots \wedge A_n)$ too. Hence, principles of rational belief revision must work on inconsistent sets of beliefs. Standard accounts of belief revision, e.g. the AGM theory (see [the logic of belief revision](../l/logic-belief-revision.md)), all fail to do this, since they are based on classical logic (Tanaka 2005)[^tanaka-2005]. A more adequate account may be based on a paraconsistent logic; see Girard and Tanaka 2016.
 
 ### 2.3 Formal Semantics and Set Theory
 
-Paraconsistency can be taken as a response to *logical paradoxes* in formal semantics and set theory.
+Paraconsistency can be taken as a response to [*logical paradoxes*](../p/paradoxes-contemporary-logic.md) in formal semantics and set theory.
 
 #### 2.3.1 Truth Theory
 
@@ -97,7 +98,7 @@ Semantics is the study that aims to spell out a theoretical understanding of mea
 
 $$ T(\boldsymbol{A}) \leftrightarrow A $$
 
-where $A$ is a sentence and $\boldsymbol{A}$ is its name. But given any standard means of self-reference, e.g., arithmetisation, one can construct a sentence, $B$, which says that $\neg T(\boldsymbol{B})$. The T-scheme gives that $T(\boldsymbol{B}) \leftrightarrow \neg T(\boldsymbol{B})$. It then follows that $T(\boldsymbol{B}) \wedge \neg T(\boldsymbol{B})$. (This is, of course, just the liar paradox.) A full development of a theory of truth in paraconsistent logic is given by Beall (2009)[^beall-2009]; for more general details see Beall et al. (2018).
+where $A$ is a sentence and $\boldsymbol{A}$ is its name. But given any standard means of self-reference, e.g., arithmetisation, one can construct a sentence, $B$, which says that $\neg T(\boldsymbol{B})$. The T-scheme gives that $T(\boldsymbol{B}) \leftrightarrow \neg T(\boldsymbol{B})$. It then follows that $T(\boldsymbol{B}) \wedge \neg T(\boldsymbol{B})$. (This is, of course, just the [liar paradox](../l/liar-paradox.md).) A full development of a theory of truth in paraconsistent logic is given by Beall (2009)[^beall-2009]; for more general details see Beall et al. (2018).
 
 #### 2.3.2 Set Theory
 
@@ -127,7 +128,7 @@ According to da Costa (1974: 498)[^costa-1974],
 
 > It would be as interesting to study the inconsistent systems as, for instance, the non-euclidean geometries: we would obtain a better idea of the nature of paradoxes, could have a better insight on the connections amongst the various logical principles necessary to obtain determinate results, etc. … It is not our aim to eliminate the inconsistencies, but to analyze and study them.
 
-A recent step in this direction is in Weber (2021)[^weber-2021]. For further developments of mathematics in paraconsistent logics, see entry on *inconsistent mathematics*.
+A recent step in this direction is in Weber (2021)[^weber-2021]. For further developments of mathematics in paraconsistent logics, see entry on [*inconsistent mathematics*](../m/mathematics-inconsistent.md).
 
 ### 2.4 Arithmetic and Gödel’s Theorem
 
@@ -141,7 +142,7 @@ One version of Gödel’s first incompleteness theorem states that for any consi
 
 ### 2.5 Vagueness
 
-From the start, paraconsistent logics were intended in part to deal with problems of vagueness and the Sorites paradox (Jaśkowski 1948 [1969])[^jaśkowski-1948]. Some empirical evidence suggest that vagueness in natural language is a good candidate for paraconsistent treatment (Ripley 2011)[^ripley-2011].
+From the start, paraconsistent logics were intended in part to deal with problems of vagueness and the [Sorites paradox](../s/sorites-paradox.md) (Jaśkowski 1948 [1969])[^jaśkowski-1948]. Some empirical evidence suggest that vagueness in natural language is a good candidate for paraconsistent treatment (Ripley 2011)[^ripley-2011].
 
 A few different paraconsistent approaches to vagueness have been suggested. *Subvaluationism* is the logical dual to supervaluationism: if a claim is true on *some* acceptable sharpening of a vague predicate, then it is true. Where the supervaluationist sees indeterminacy, or truth-value gaps, the subvaluationist sees overdeterminacy, truth-value gluts. A subvaluation logic will, like its supervaluational dual, preserve all classical tautologies, as long as the definition of validity is restricted to the non-glutty cases. Because it is so structurally similar to supervaluationism, subvaluationism is also subject to most of the same criticisms (Hyde 1997)[^hyde-1997].
 
@@ -239,20 +240,16 @@ The LFIs are a powerful expansion of these ideas. A comprehensive overview and f
 
 Perhaps the simplest way of generating a paraconsistent logic, first proposed by Asenjo in his PhD dissertation, is to use a many-valued logic. Classically, there are exactly two truth values. The many-valued approach is to drop this classical assumption and allow more than two truth values. The simplest strategy is to use three truth values: *true (only)*, *false (only)* and *both (true and false)* for the evaluations of formulas. The truth tables for logical connectives, except conditional, can be given as follows:
 
-| $\neg$ |   |
-| --- | --- |
-| $t$ | $f$ |
-| $b$ | $b$ |
-| $f$ | $t$ |
+<table> <colgroup class="colhead" span="1"></colgroup> <colgroup span="1"></colgroup> <thead> <tr> <th scope="col">$\neg$</th> <td></td> </tr> </thead> <tbody> <tr> <th scope="row">$t$</th> <td>$f$</td> </tr> <tr> <th scope="row">$b$</th> <td>$b$</td> </tr> <tr> <th scope="row">$f$</th> <td>$t$</td> </tr> </tbody> </table>
 
 | $\wedge$ | $t$ | $b$ | $f$ |
-| --- | --- | --- | --- |
+| -------- | --- | --- | --- |
 | $t$ | $t$ | $b$ | $f$ |
 | $b$ | $b$ | $b$ | $f$ |
 | $f$ | $f$ | $f$ | $f$ |
 
 | $\vee$ | $t$ | $b$ | $f$ |
-| --- | --- | --- | --- |
+| ------ | --- | --- | --- |
 | $t$ | $t$ | $t$ | $t$ |
 | $b$ | $t$ | $b$ | $b$ |
 | $f$ | $t$ | $b$ | $f$ |
@@ -262,7 +259,7 @@ These tables are essentially those of Łukasiewicz’s and Kleene’s strong thr
 For a conditional $\supset$, following Kleene’s strong three valued logic, we might specify a truth table as follows:
 
 | $\supset$ | $t$ | $b$ | $f$ |
-| --- | --- | --- | --- |
+| --------- | --- | --- | --- |
 | $t$ | $t$ | $b$ | $f$ |
 | $b$ | $t$ | $b$ | $b$ |
 | $f$ | $t$ | $t$ | $t$ |
@@ -283,7 +280,7 @@ If we define validity in terms of truth preservation under all relational evalua
 
 The approaches to paraconsistency we have examined above all focus on the inevitable presence or the truth of some contradictions. A rejection of ECQ, in these approaches, depends on an analysis of the premises containing a contradiction. One might think that the real problem with ECQ is not to do with the contradictory premises but to do with the lack of connection between the premises and the conclusion. The thought is that the conclusion must be *relevant* to the premises in a valid inference.
 
-Relevant logics were pioneered in order to study the relevance of the conclusion with respect to the premises by Anderson and Belnap (1975) in Pittsburgh, following work by Ackermann in 1956. Anderson and Belnap motivated the development of relevant logics using natural deduction systems; yet they developed a family of relevant logics in axiomatic systems. As development proceeded and was carried out also in Australia, more focus was given to the semantics.
+[Relevant logics](../l/logic-relevance.md) were pioneered in order to study the relevance of the conclusion with respect to the premises by Anderson and Belnap (1975) in Pittsburgh, following work by Ackermann in 1956. Anderson and Belnap motivated the development of relevant logics using natural deduction systems; yet they developed a family of relevant logics in axiomatic systems. As development proceeded and was carried out also in Australia, more focus was given to the semantics.
 
 The semantics for relevant logics were developed by Routley and Routley (1972)[^routley-1972][^routley-1972-2], Routley and Meyer (1972), Urquhart (1972)[^urquhart-1972], Maksimova (1973)[^maksimova-1973], and Fine (1974)[^fine-1974]. (There are also algebraic semantics; see for example Dunn & Restall 2002: 48ff and references therein.)[^dunn-2002] Routley-Meyer semantics is based on possible-world semantics, which is the most studied semantics for relevant logics, especially in Australasia. In this semantics, conjunction and disjunction behave in the usual way. But each world, $w$, has an associate world, $w^*$, and negation is evaluated in terms of $w^*: \neg A$ is true at $w$ iff $A$ is false, not at $w$, but at $w^*$. Thus, if $A$ is true at $w$, but false at $w^*$, then $A \wedge \neg A$ is true at $w$. To obtain the standard relevant logics, one needs to add the constraint that $w^{**} = w$. As is clear, negation in these semantics is an intensional operator.
 
@@ -291,7 +288,7 @@ The primary concern with relevant logics is not so much with negation as with re
 
 Semantics for the relevant conditional are obtained by furnishing each Routley-Meyer model with a *ternary* relation. In the simplified semantics of Priest and Sylvan (1992) and Restall (1993, 1995)[^restall-1993][^restall-1995][^restall-1995-2], worlds are divided into normal and non-normal. If $w$ is a normal world, $A \rightarrow B$ is true at $w$ iff at all worlds where $A$ is true, $B$ is true. If $w$ is non-normal, $A \rightarrow B$ is true at $w$ iff for all $x, y$, such that $Rwxy$, if $A$ is true at $x, B$ is true at $y$. If $B$ is true at $x$ but not at $y$ where $Rwxy$, then $B \rightarrow B$ is not true at $w$. Then one can show that $A \rightarrow (B \rightarrow B)$ is not a logical truth. (Validity is defined as truth preservation over *normal* worlds.) This gives the basic relevant logic, $B$. Stronger logics, such as the logic $R$, are obtained by adding constraints on the ternary relation.
 
-There are also versions of world-semantics for relevant logics based on Dunn’s relational semantics for *FDE*. Then negation is extensional. A conditional connective now needs to be given both truth and falsity conditions. So we have: $A \rightarrow B$ is true at $w$ iff for all $x, y$, such that $Rwxy$, if $A$ is true at $x, B$ is true at $y$; and $A \rightarrow B$ is false at $w$ iff for some $x, y$, such that $Rwxy$, if $A$ is true at $x, B$ is false at $y$. Adding various constraints on the ternary relation provides stronger logics. However, these logics are not the standard relevant logics developed by Anderson and Belnap. To obtain the standard family of relevant logics, one needs neighbourhood frames (see Mares 2004)[^mares-2004]. Further details can be found in the entry on relevant logics.
+There are also versions of world-semantics for relevant logics based on Dunn’s relational semantics for *FDE*. Then negation is extensional. A conditional connective now needs to be given both truth and falsity conditions. So we have: $A \rightarrow B$ is true at $w$ iff for all $x, y$, such that $Rwxy$, if $A$ is true at $x, B$ is true at $y$; and $A \rightarrow B$ is false at $w$ iff for some $x, y$, such that $Rwxy$, if $A$ is true at $x, B$ is false at $y$. Adding various constraints on the ternary relation provides stronger logics. However, these logics are not the standard relevant logics developed by Anderson and Belnap. To obtain the standard family of relevant logics, one needs neighbourhood frames (see Mares 2004)[^mares-2004]. Further details can be found in the entry on [relevant logics](../l/logic-relevance.md).
 
 ## 4. Further Work
 
@@ -299,7 +296,7 @@ Work on paraconsistent logic in the 21st century continues to develop and spread
 
 *Contradictory Logics.* Recent research projects have focused on systems with inconsistencies at the level of logic. For example, a connexive logic with Boethius’ Thesis $(A \rightarrow B) \rightarrow \neg(A \rightarrow \neg B)$ and conjunctive simplification $(A \wedge B) \rightarrow A $, $(A \wedge B) \rightarrow B $ will yield a contradiction: $$ \begin{align*} & (A \wedge \neg A) \rightarrow \neg A \\ & \neg((A \wedge \neg A) \rightarrow \neg A) \\ \end{align*} $$ where the first line is an instance of simplification, and the second line is from applying Boetheius to another instance of simplification, $ (A \wedge \neg A) \rightarrow A $. Such a logic will have contradictory tautologies. These systems are often studied in tandem with connexive logics but there are other examples too. This has been developed especially by the Bochum Logic Group; see Wansing et al. (2025) and Wansing (2026)[^wansing-2026].
 
-*Metainferences.* From substructural logics (see entry on substructural logic) comes the thought that logics are made up of distinct entities: standard inferences, and then inferences between inferences. And then (perhaps) there are distinct inferences between metainferences, and so on, leading to investigations of a hierarchy of metainferences, with some potentially arresting philosophical implications about how to characterize a logic. Many of the logics studied in this work are paraconsistent, connecting back to ideas from Ripley (2012)[^ripley-2012]. This has been developed especially by the Buenos Aires Logic Group; see Teijeiro and Barrio (2026).
+*Metainferences.* From substructural logics (see entry on [substructural logic](../l/logic-substructural.md)) comes the thought that logics are made up of distinct entities: standard inferences, and then inferences between inferences. And then (perhaps) there are distinct inferences between metainferences, and so on, leading to investigations of a hierarchy of metainferences, with some potentially arresting philosophical implications about how to characterize a logic. Many of the logics studied in this work are paraconsistent, connecting back to ideas from Ripley (2012)[^ripley-2012]. This has been developed especially by the Buenos Aires Logic Group; see Teijeiro and Barrio (2026).
 
 *Natural language indicative conditionals.* Research by Égré, Rossi, and Sprenger on the natural language indicative conditional has led to fruitful developments of trivalent semantics, with natural links to probabilistic reasoning and connexive logic; see for example Égré et al. (2025).
 
@@ -317,25 +314,21 @@ Further work is actively underway.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-paraconsistent). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-paraconsistent/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-paraconsistent&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-paraconsistent/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-paraconsistent" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-paraconsistent/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-paraconsistent&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-paraconsistent/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [First World Congress on Paraconsistency](http://logica.ugent.be/centrum/events/WCP97/)
-- [Second World Congress on Paraconsistency](http://www.cle.unicamp.br/index.php/?q=node/335)
-- [Third World Congress on Paraconsistency](http://www.cle.unicamp.br/wcp3/index.htm)
-- [Fourth World Congress on Paraconsistency](http://citeseerx.ist.psu.edu/viewdoc/download?rep=rep1&type=pdf&doi=10.1.1.183.3575)
-- [Fifth World Congress on Paraconsistency](http://www.paraconsistency.org/wcp5.html)
-- [Sixth World Congress of Paraconsistency](http://wcp6.umk.pl)
-- [Seventh World Congress of Paraconsistency](https://sites.google.com/view/wcp7)
+* [First World Congress on Paraconsistency](http://logica.ugent.be/centrum/events/WCP97/)
+* [Second World Congress on Paraconsistency](http://www.cle.unicamp.br/index.php/?q=node/335)
+* [Third World Congress on Paraconsistency](http://www.cle.unicamp.br/wcp3/index.htm)
+* [Fourth World Congress on Paraconsistency](http://citeseerx.ist.psu.edu/viewdoc/download?rep=rep1&type=pdf&doi=10.1.1.183.3575)
+* [Fifth World Congress on Paraconsistency](http://www.paraconsistency.org/wcp5.html)
+* [Sixth World Congress of Paraconsistency](http://wcp6.umk.pl)
+* [Seventh World Congress of Paraconsistency](https://sites.google.com/view/wcp7)
 
 ## Related Entries
 
-Abelard [Abailard], Peter | Boethius, Anicius Manlius Severinus | dialetheism | Duns Scotus, John | liar paradox | logic: connexive | logic: many-valued | logic: of belief revision | logic: relevance | logic: substructural | mathematics: inconsistent | paradoxes: and contemporary logic | self-reference | Sorites paradox
+[Abelard \[Abailard\], Peter](../a/abelard.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [dialetheism](../d/dialetheism.md) | [Duns Scotus, John](../d/duns-scotus.md) | [liar paradox](../l/liar-paradox.md) | [logic: connexive](../l/logic-connexive.md) | [logic: many-valued](../l/logic-manyvalued.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [logic: relevance](../l/logic-relevance.md) | [logic: substructural](../l/logic-substructural.md) | [mathematics: inconsistent](../m/mathematics-inconsistent.md) | [paradoxes: and contemporary logic](../p/paradoxes-contemporary-logic.md) | [self-reference](../s/self-reference.md) | [Sorites paradox](../s/sorites-paradox.md)
 
 ### Acknowledgments
 

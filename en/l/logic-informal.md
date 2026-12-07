@@ -1,4 +1,5 @@
 # Informal Logic
+
 **First published Mon Nov 25, 1996; substantive revision Wed Jan 28, 2026**
 
 *Groarke, Leo*
@@ -15,7 +16,7 @@ Contributions to IL logic include many studies of specific kinds of arguing. The
 
 The term “informal logic” was popularized in the 1970s, most notably by Johnson and Blair, who established the *Informal Logic Newsletter* and then the journal *Informal Logic*. The roots of informal logic are much older, making it a sophisticated version of historical attempts to create and disseminate a logic that can be used to explain, systematize, assess, and teach the use of argument for practical purposes.
 
-The roots of informal logic as it is now understood are tied to the history of Western Philosophy, though it is increasingly evident that other philosophical traditions have much to contribute to the study of the issues that are the focus of IL. Five prominent traditions from the past: ancient Greek, classical Indian, classical Chinese, medieval Latin, and medieval Islamicate philosophy are discussed in the “historical supplement” to the article on argument and argumentation in this encyclopedia.
+The roots of informal logic as it is now understood are tied to the history of Western Philosophy, though it is increasingly evident that other philosophical traditions have much to contribute to the study of the issues that are the focus of IL. Five prominent traditions from the past: ancient Greek, classical Indian, classical Chinese, medieval Latin, and medieval Islamicate philosophy are discussed in the “historical supplement” to the article on [argument and argumentation](../a/argument.md) in this encyclopedia.
 
 In the 5th century B.C.E., the First Sophistic is a relevant movement motivated by the notion that one can teach the art of *logos* in a way that can be effectively employed in public argument and debate (see Tindale 2010)[^tindale-2010]. In the century that follows, Aristotle’s logical and rhetorical works — most notably the *Prior Analytics* and the *Rhetoric* — provide a systematic account of logic and argument which can be applied to an impressively broad range of real-life arguments. Groarke (2021) suggests that Aristotle is the “forefather” of today’s informal logic.
 
@@ -63,9 +64,9 @@ Some informal logicians have responded to the formal/informal divide by moving i
 
 In a number of ways, variants of informal logic share some foundational notions with their formal cousins. Most significantly, both formal and informal logic share:
 
-- a premise, inference, and conclusion conception of argument;
-- the notion that a good argument has premises which are true (or epistemically acceptable in some way) and a conclusion which follows from them (making the inference the argument depends on “valid” in some way); and
-- tools of argument assessment that recognize many arguments as instances of more generalized “schemes of argument” (which include standard deductive patterns of reasoning).
+* a premise, inference, and conclusion conception of argument;
+* the notion that a good argument has premises which are true (or epistemically acceptable in some way) and a conclusion which follows from them (making the inference the argument depends on “valid” in some way); and
+* tools of argument assessment that recognize many arguments as instances of more generalized “schemes of argument” (which include standard deductive patterns of reasoning).
 
 IL is informal rather than formal in two ways. First, because it focuses on arguments as they occur in natural language discourse rather than formal languages of the sort that characterize formal logic. The latter are notable for rigorously defined syntax, semantics, and grammar, and argumentation governed by precise proof procedures. In contrast, the arguments informal logic studies are notable for their use of everyday language; for the many complex norms that govern them in different contexts; and for diverse ways of making meaning (with pictures, facial expressions, non-verbal sounds, music, etc.) that they constantly employ. Today, the advent of AI is bridging the gap between these two kinds of language by creating formal models of argument that can more fully capture, replicate, and present arguing in ways that mimic natural language discourse.
 
@@ -217,11 +218,11 @@ The study of IL still focuses on the study of particular systems of informal log
 
 Groarke 2020 has outlined a “BLAST” approach to the identification and definition of systems of IL. It defines a specific informal logic system IL, as I = {B,L,A,S,T} where:
 
-- B = the theoretical background that informs IL,
-- L = the language used to express arguments,
-- A = a concept of argument,
-- S = a way to “standardize” arguments, and
-- T = tools and methods for testing the strength of arguments.
+* B = the theoretical background that informs IL,
+* L = the language used to express arguments,
+* A = a concept of argument,
+* S = a way to “standardize” arguments, and
+* T = tools and methods for testing the strength of arguments.
 
 A particular IL can be defined by outlining and explaining each of its five BLAST elements. Once defined, different systems of informal logic and the elements they contain can be compared, contrasted, and evaluated. Historical precursors of IL, formal logics, and other systems of reasoning can be included in a review of systems of this sort.
 
@@ -239,10 +240,10 @@ The ultimate aim of informal logic is normative: i.e. logics that provide us wit
 
 This can be a complex process that must untangle issues that obscure the structure and content of a real-life argument. Standardizing clarifies the structure of an argument in ordinary discourse by:
 
-- discarding irrelevant and distracting digressions, repetition, and remarks (“noise”) which do not play a role in the reasoning the argument contains;
-- restating the content of rhetorical questions (“Can anyone seriously believe...?” “Could the defendant have been in two places at once?”)and other stylistic devices that may obscure the meaning of the argument’s components;
-- clarifying incomplete, vague or ambiguous claims and utterances; and/or
-- recognizing components of the argument which are not explicitly expressed.
+* discarding irrelevant and distracting digressions, repetition, and remarks (“noise”) which do not play a role in the reasoning the argument contains;
+* restating the content of rhetorical questions (“Can anyone seriously believe...?” “Could the defendant have been in two places at once?”)and other stylistic devices that may obscure the meaning of the argument’s components;
+* clarifying incomplete, vague or ambiguous claims and utterances; and/or
+* recognizing components of the argument which are not explicitly expressed.
 
 Different systems of IL may standardize arguments in different ways. In its simplest form, a standardized argument is a list of premises and a conclusion (the argument’s inference is the implied move from the premises to the conclusion). EXAMPLE 6 can be standardized as follows.
 
@@ -356,7 +357,7 @@ Walton and Krabbe 1995 and Walton 2007 accommodate some of the central goals ass
 The seven basic types of dialogue Walton and Krabbe distinguish can be summarized as follows.
 
 | **Type** | **Situation** | **Arguers’ Goal** | **Dialogue Goal** |
-| --- | --- | --- | --- |
+| -------- | ------------- | ----------------- | ----------------- |
 | Persuasion | Conflict of Opinion | Persuade Other Party | Resolve Issue |
 | Inquiry | Need to Have Proof | Verify Evidence | Prove Hypothesis |
 | Discovery | Need for Explanation | Find a Hypothesis | Support Hypothesis |
@@ -421,7 +422,7 @@ Strong “abductive” arguments are convincing instances of “inference to the
 
 Systems of informal logic that rely on fallacies test arguments by asking whether their proponents are guilty of fallacious reasoning. While there is no agreed-upon taxonomy of fallacies, many standard fallacies play a role in systems of IL. They include formal fallacies like affirming the consequent and denying the antecedent (but see Burke 1994)[^burke-1994]; and informal fallacies like *ad hominem* (“against the person”), slippery slope, *ad baculum* (“appeal to threat or force”), *ad misericordiam* (“appeal to pity”), “hasty generalization,” and “two wrongs” reasoning (as in the maxim: “two wrongs don’t make a right”). Textbooks often elaborate fallacies in ways that add more specialized variants of the standard list of fallacies (“misleading vividness” designating the misuse of vivid anecdotal evidence in a hasty generalizations, and so on.)
 
-Woods and Walton 1982, Hansen and Pinto 1995, and the entry on fallacies provide detaileds accounts of fallacies. In argumentation theory more broadly, van Eemeren and Grootendorst 1992 understand fallacies as violations of the pragma-dialectical rules that govern critical discussions. In an attempt to explain why ordinary arguers are attracted to fallacies, Battersby and Bailin 2011 view them as patterns of argument that have more persuasive (rhetorical) power than their probative value merits.
+Woods and Walton 1982, Hansen and Pinto 1995, and the entry on [fallacies](../f/fallacies.md) provide detaileds accounts of fallacies. In argumentation theory more broadly, van Eemeren and Grootendorst 1992 understand fallacies as violations of the pragma-dialectical rules that govern critical discussions. In an attempt to explain why ordinary arguers are attracted to fallacies, Battersby and Bailin 2011 view them as patterns of argument that have more persuasive (rhetorical) power than their probative value merits.
 
 Some fallacies — e.g., equivocation and begging the question (circular reasoning) — highlight important logical issues that arise in real-life arguing, but fallacy theory raises a number of issues when it is adopted as a general account of argument. They include its unsystematic nature, disagreements about the definition and nature of specific fallacies, and the emphasis that it places on faulty reasoning rather than good argument. Hitchcock (1995, 324)[^hitchcock-1995] writes that the idea that we should teach reasoning by fallacies is “like saying that the best way to teach somebody to play tennis without making the common mistakes is to demonstrate these faults in action and get him to label and respond to them” (see Feldman 2009).
 
@@ -493,7 +494,7 @@ The most common approach to argument schemes combines a pattern of argument with
 > A says that T is true.
 > T is within D.
 > (Therefore) T is true.
-
+>
 > *Critical questions*:
 > 1. How credible is A?
 > 2. Is A an authority in domain D?
@@ -548,7 +549,7 @@ Informal logic’s attempt to understand and assess argument as it occurs in a b
 
 ### 5.1 IL and “Argumentation Theory”
 
-Today’s informal logic is part of a broader “argumentation theory” that embraces the interdisciplinary study of real-life arguing. The issues and approaches it includes are well outlined in the argument and argumentation entry in this encyclopedia. In many ways, it consolidates the insights of formal and informal logic, pragma-dialectics (developed by van Eemeren and Grootendorst), the Critical Thinking Movement, American speech communication, rhetoric, pragmatics, AI and computational modeling, and the Polish School of Argument (which has published a relevant [manifesto](https://link.springer.com/article/10.1007/s10503-014-9320-8) that reflects the goals of argumentation theory). In attempts to understand argument, argumentation theorists do not hesitate to include the findings of other related disciplines–among them, cognitive psychology, semiotics, linguistics, marketing, discourse analysis, the history of art, and so on.
+Today’s informal logic is part of a broader “argumentation theory” that embraces the interdisciplinary study of real-life arguing. The issues and approaches it includes are well outlined in the [argument and argumentation](../a/argument.md) entry in this encyclopedia. In many ways, it consolidates the insights of formal and informal logic, pragma-dialectics (developed by van Eemeren and Grootendorst), the Critical Thinking Movement, American speech communication, rhetoric, pragmatics, AI and computational modeling, and the Polish School of Argument (which has published a relevant [manifesto](https://link.springer.com/article/10.1007/s10503-014-9320-8) that reflects the goals of argumentation theory). In attempts to understand argument, argumentation theorists do not hesitate to include the findings of other related disciplines–among them, cognitive psychology, semiotics, linguistics, marketing, discourse analysis, the history of art, and so on.
 
 Within argumentation theory, informal logic is tied to studies of particular aspects of arguing (e.g., onus, burden of proof, or the norms that govern arguments in specific contexts); the analysis of arguments from historical, social, political or feminist points of view; the study of particular kinds of argument (e.g., those expressed in political works of art, those that arise in specific legal contexts); and the discussion of the assumptions, conditions (philosophical, epistemological, social, political, institutional, psychological, educational, etc.) which give rise to disagreement and argumentation in the first place.
 
@@ -576,7 +577,7 @@ The connections between IL and philosophy run in both directions. Philosophy nee
 
 At the same time, the most notable feature of the development of informal logic has been an ever broadening account of real-life arguing. It shows that the richness of real-life arguments cannot be adequately captured by classical logic so long as it clings to the once assumed suggestion that arguments are collections of propositions (“bearers of truth value”) that are correlates of statements of fact. For real-life arguing constantly invokes moral, aesthetic, and political claims, commands and imperatives, emotions, gestures, facial expressions, images, sounds, and other non-verbal carriers of meaning that cannot be reduced to propositions of this sort. This is not a problem so much as an opportunity that invites a broader epistemology that can inform the development of IL in a way that recognizes the full complexity of truth, justification, reasoning and argument as they occur in real-life contexts.
 
-Discussions of informal logic have influenced the discussion of core philosophical issues, most notably in the case of epistemology and philosophy of mind (evident in the work of Goldman 1999, Crosswhite 2013, Thagard 2011, Preyer and Mans 1999, and others)[^crosswhite-2013][^goldman-1999][^preyer-1999][^thagard-2011]. Recent discussions emphasize the epistemic significance of arguments and their use as epistemic tools (see the essays in Aikin, Casey and Stevens, 2025, and the Bondy contribution in particular)[^aikin-2025]. Another locus of discussion within informal logic addresses the social aspects of argument and their relationship to issues of justice (epistemic and otherwise) and power. Feminist responses to these issues are discussed in another entry in this encyclopedia (feminist perspectives on argumenation).
+Discussions of informal logic have influenced the discussion of core philosophical issues, most notably in the case of epistemology and philosophy of mind (evident in the work of Goldman 1999, Crosswhite 2013, Thagard 2011, Preyer and Mans 1999, and others)[^crosswhite-2013][^goldman-1999][^preyer-1999][^thagard-2011]. Recent discussions emphasize the epistemic significance of arguments and their use as epistemic tools (see the essays in Aikin, Casey and Stevens, 2025, and the Bondy contribution in particular)[^aikin-2025]. Another locus of discussion within informal logic addresses the social aspects of argument and their relationship to issues of justice (epistemic and otherwise) and power. Feminist responses to these issues are discussed in another entry in this encyclopedia ([feminist perspectives on argumenation](../f/feminism-argumentation.md)).
 
 In 2000 Woods speculated on the reasons why IL has not played a larger role in contemporary philosophy. In part, its position within philosophy reflects the broader fragmentation of philosophy within North America, Rescher 2005 (p. 4) writing that: “The most striking aspect of contemporary American philosophy is its fragmentation. The scale and complexity of the enterprise is such that if one seeks in contemporary American philosophy for a consensus on the problem agenda, let alone for agreement on the substantive issues, then one is predestined to look in vain. ”
 
@@ -594,43 +595,39 @@ In this context, it can best be said that informal logic, like applied ethics, h
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-informal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-informal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-informal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-informal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-informal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-informal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-informal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-informal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [ARGDIAP: A Polish initiative dedicated to the issues of argumentation, dialogue and persuasion](https://argdiap.pl/)
-- [ARG-tech: Centre for Argument Technology](http://arg.tech/)
-- [*Argument and Computation*](http://www.tandfonline.com/toc/tarc20/current)
-- [Argument Technology Centre](https://arg-tech.org/)
-- [ The listserv ARGTHRY: Argument Theory](http://www.yorku.ca/gilbert/argthry/argthry/listserv.html)
-- [*The Arguer’s Lexicon*, A lexicon of the names of informal logicians and other argumentation theorists.](http://web.colby.edu/arguerslexicon/)
-- [*Argumentation et Analyse du Discours*](http://aad.revues.org/)
-- [Argumentation Network of the Americas](https://www.argnet.org/)
-- [Automated Argument Assistance](http://www.ai.rug.nl/~verheij/aaa/index.htm)
-- [Association for Informal Logic and Critical Thinking: AILACT](http://ailact.mcmaster.ca)
-- [Centre for Research in Reasoning, Argumentation & Rhetoric](http://www.uwindsor.ca/crrar)
-- [*Cogency: Journal of Reasoning and Argumentation*](http://cogency.udp.cl/index.php/cogency)
-- [COMMA: Computational Models of Argument](http://comma.csc.liv.ac.uk/)
-- [Critical Thinking and Citizen Engagement Lab, University of Lethbridge](https://sites.ulethbridge.ca/ctce-lab/network/)
-- [ECA (European Conference on Argumentation)](https://ecargument.org/)
-- [Fallacies, *Internet Encyclopedia of Philosophy*, J. Fieser (ed.)](https://www.iep.utm.edu/fallacy/)
-- [Fallacies: The Nizkor Project](http://www.nizkor.org/features/fallacies/)
-- [Foundation for Critical Thinking](http://www.criticalthinking.org/)
-- [*Informal Logic*](http://informallogic.ca/index.php/informal_logic)
-- [Ontario Society for the Study of Argumentation (OSSA)](http://scholar.uwindsor.ca/ossaarchive/)
-- [The Periodic Table of Arguments ](http://periodic-table-of-arguments.org)
-- [Silva Rhetoricae: The Forest of Rhetoric](http://rhetoric.byu.edu/)
-- [Studies in Logic, Grammar and Rhetoric](http://content.sciendo.com/view/journals/slgr/slgr-overview.xml?language=en)
-- [Virtues and Arguments: A Bibliography](http://philarchive.org/archive/ABEVAA-2)
-- [Windsor Studies in Argumentation](http://windsor.scholarsportal.info/omp/index.php/wsia/index)
+* [ARGDIAP: A Polish initiative dedicated to the issues of argumentation, dialogue and persuasion](https://argdiap.pl/)
+* [ARG-tech: Centre for Argument Technology](http://arg.tech/)
+* [*Argument and Computation*](http://www.tandfonline.com/toc/tarc20/current)
+* [Argument Technology Centre](https://arg-tech.org/)
+* [ The listserv ARGTHRY: Argument Theory](http://www.yorku.ca/gilbert/argthry/argthry/listserv.html)
+* [*The Arguer’s Lexicon*, A lexicon of the names of informal logicians and other argumentation theorists.](http://web.colby.edu/arguerslexicon/)
+* [*Argumentation et Analyse du Discours*](http://aad.revues.org/)
+* [Argumentation Network of the Americas](https://www.argnet.org/)
+* [Automated Argument Assistance](http://www.ai.rug.nl/~verheij/aaa/index.htm)
+* [Association for Informal Logic and Critical Thinking: AILACT](http://ailact.mcmaster.ca)
+* [Centre for Research in Reasoning, Argumentation & Rhetoric](http://www.uwindsor.ca/crrar)
+* [*Cogency: Journal of Reasoning and Argumentation*](http://cogency.udp.cl/index.php/cogency)
+* [COMMA: Computational Models of Argument](http://comma.csc.liv.ac.uk/)
+* [Critical Thinking and Citizen Engagement Lab, University of Lethbridge](https://sites.ulethbridge.ca/ctce-lab/network/)
+* [ECA (European Conference on Argumentation)](https://ecargument.org/)
+* [Fallacies, *Internet Encyclopedia of Philosophy*, J. Fieser (ed.)](https://www.iep.utm.edu/fallacy/)
+* [Fallacies: The Nizkor Project](http://www.nizkor.org/features/fallacies/)
+* [Foundation for Critical Thinking](http://www.criticalthinking.org/)
+* [*Informal Logic*](http://informallogic.ca/index.php/informal_logic)
+* [Ontario Society for the Study of Argumentation (OSSA)](http://scholar.uwindsor.ca/ossaarchive/)
+* [The Periodic Table of Arguments ](http://periodic-table-of-arguments.org)
+* [Silva Rhetoricae: The Forest of Rhetoric](http://rhetoric.byu.edu/)
+* [Studies in Logic, Grammar and Rhetoric](http://content.sciendo.com/view/journals/slgr/slgr-overview.xml?language=en)
+* [Virtues and Arguments: A Bibliography](http://philarchive.org/archive/ABEVAA-2)
+* [Windsor Studies in Argumentation](http://windsor.scholarsportal.info/omp/index.php/wsia/index)
 
 ## Related Entries
 
-abduction | argument and argumentation | Aristotle, General Topics: rhetoric | children, philosophy for | fallacies | feminist philosophy, topics: perspectives on argumentation | logic: and games | logic: classical | logic: inductive | logical consequence | Port Royal Logic | science: and pseudo-science
+[abduction](../a/abduction.md) | [argument and argumentation](../a/argument.md) | [Aristotle, General Topics: rhetoric](../a/aristotle-rhetoric.md) | [children, philosophy for](../c/children.md) | [fallacies](../f/fallacies.md) | [feminist philosophy, topics: perspectives on argumentation](../f/feminism-argumentation.md) | [logic: and games](../l/logic-games.md) | [logic: classical](../l/logic-classical.md) | [logic: inductive](../l/logic-inductive.md) | [logical consequence](../l/logical-consequence.md) | [Port Royal Logic](../p/port-royal-logic.md) | [science: and pseudo-science](../p/pseudo-science.md)
 
 ### Acknowledgments
 

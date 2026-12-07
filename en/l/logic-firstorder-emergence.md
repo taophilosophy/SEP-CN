@@ -1,4 +1,5 @@
 # The Emergence of First-Order Logic
+
 **First published Sat Nov 17, 2018**
 
 *Ewald, William*
@@ -127,9 +128,9 @@ Let us now try to draw some lessons, and in particular ask whether the emergence
 
 Let us now consider the question: *When was first-order logic discovered?* That question is too general. It needs to be broken down into three subsidiary questions:
 
-- $(\alpha)$ *When was first-order logic first explicitly identified as a distinct logical system?* This question has a relatively straightforward answer. First-order logic was explicitly identified by Peirce in 1885, but then forgotten. It was independently re-discovered in Hilbert’s 1917/18 lectures, and given wide currency in the 1928 monograph, Hilbert & Ackermann. Peirce was the first to identify it: but it was Hilbert who put the system on the map.
-- $(\beta)$ *When was first-order logic recognized as being importantly different from higher-order systems?* This is a more complicated question. Although Hilbert isolated first-order logic, he did not treat it as especially significant, and he himself continued to work in type theory. An awareness of the fundamental metalogical differences between first-order and higher-order logic only began to emerge in the early 1930s, mostly, though not exclusively, at the hands of Gödel.
-- $(\gamma)$ *How did first-order logic come to be regarded as a privileged logical system—that is, as (in some sense) the “correct” logic for investigations in foundations of mathematics?* That question, too, is highly complicated. Even after the Gödel results were widely understood, logicians continued to work in type theory, and it took years before first-order logic attained canonical status. The transition was gradual, and cannot be given a specific date.
+* $(\alpha)$ *When was first-order logic first explicitly identified as a distinct logical system?* This question has a relatively straightforward answer. First-order logic was explicitly identified by Peirce in 1885, but then forgotten. It was independently re-discovered in Hilbert’s 1917/18 lectures, and given wide currency in the 1928 monograph, Hilbert & Ackermann. Peirce was the first to identify it: but it was Hilbert who put the system on the map.
+* $(\beta)$ *When was first-order logic recognized as being importantly different from higher-order systems?* This is a more complicated question. Although Hilbert isolated first-order logic, he did not treat it as especially significant, and he himself continued to work in type theory. An awareness of the fundamental metalogical differences between first-order and higher-order logic only began to emerge in the early 1930s, mostly, though not exclusively, at the hands of Gödel.
+* $(\gamma)$ *How did first-order logic come to be regarded as a privileged logical system—that is, as (in some sense) the “correct” logic for investigations in foundations of mathematics?* That question, too, is highly complicated. Even after the Gödel results were widely understood, logicians continued to work in type theory, and it took years before first-order logic attained canonical status. The transition was gradual, and cannot be given a specific date.
 
 Equipped with these distinctions, let us now ask: *Why was first-order logic not discovered earlier?*
 
@@ -167,11 +168,7 @@ It is worthwhile to observe that, as the philosophical concerns of the *Grundlag
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-firstorder-emergence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-firstorder-emergence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-firstorder-emergence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-firstorder-emergence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-firstorder-emergence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-firstorder-emergence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-firstorder-emergence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-firstorder-emergence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -179,7 +176,7 @@ It is worthwhile to observe that, as the philosophical concerns of the *Grundlag
 
 ## Related Entries
 
-epsilon calculus | Frege, Gottlob | Gödel, Kurt: incompleteness theorems | logic: second-order and higher-order | logical pluralism | model theory: first-order | paradox: Skolem’s | Peirce, Benjamin | Peirce, Charles Sanders | Peirce, Charles Sanders: logic | proof theory: development of | Russell, Bertrand | Russell’s paradox | set theory: Zermelo’s axiomatization of | type theory | Whitehead, Alfred North
+[epsilon calculus](../e/epsilon-calculus.md) | [Frege, Gottlob](../f/frege.md) | [Gödel, Kurt: incompleteness theorems](../g/goedel-incompleteness.md) | [logic: second-order and higher-order](../l/logic-higher-order.md) | [logical pluralism](../l/logical-pluralism.md) | [model theory: first-order](../m/modeltheory-fo.md) | [paradox: Skolem’s](../p/paradox-skolem.md) | [Peirce, Benjamin](../p/peirce-benjamin.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Peirce, Charles Sanders: logic](../p/peirce-logic.md) | [proof theory: development of](../p/proof-theory-development.md) | [Russell, Bertrand](../r/russell.md) | [Russell’s paradox](../r/russell-paradox.md) | [set theory: Zermelo’s axiomatization of](../z/zermelo-set-theory.md) | [type theory](../t/type-theory.md) | [Whitehead, Alfred North](../w/whitehead.md)
 
 ### Acknowledgments
 

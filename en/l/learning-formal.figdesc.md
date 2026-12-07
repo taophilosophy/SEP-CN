@@ -2,7 +2,7 @@
 
 > （《learning-formal》词条补充材料，源：plato.stanford.edu/entries/learning-formal/figdesc.html）
 
-#### Supplement to Formal Learning Theory
+## Supplement to Formal Learning Theory
 
 ## Long descriptions for some figures in Formal Learning Theory
 
@@ -30,9 +30,9 @@ Also from each dot on the vertical arrow, a horizontal arrow points right with a
 
 The legend has
 
-- “all grue$(t)$” = “all emeralds are grue$(t)$”
-- “all green” = “all emeralds are green”
-- a dot with to the left and slight above an outlined green emerald and with to the right and slightly below a solid blue emerald. The explanation is “At this stage, either a green or blue emerald may be observed”
+* “all grue$(t)$” = “all emeralds are grue$(t)$”
+* “all green” = “all emeralds are green”
+* a dot with to the left and slight above an outlined green emerald and with to the right and slightly below a solid blue emerald. The explanation is “At this stage, either a green or blue emerald may be observed”
 
 ### Figure 4 description
 
@@ -68,9 +68,9 @@ Also from each dot on the vertical arrow, a horizontal arrow points right with a
 
 The legend has the explanation “The conjectures of a reliable projection rule that fails to minimize mind changes.” In addition the legend repeats the information from figure 3 as follows.
 
-- “all grue$(t)$” = “all emeralds are grue$(t)$”
-- “all green” = “all emeralds are green”
-- a dot with to the left and slight above an outlined green emerald and with to the right and slightly below a solid blue emerald. The explanation is “At this stage, either a green or blue emerald may be observed”
+* “all grue$(t)$” = “all emeralds are grue$(t)$”
+* “all green” = “all emeralds are green”
+* a dot with to the left and slight above an outlined green emerald and with to the right and slightly below a solid blue emerald. The explanation is “At this stage, either a green or blue emerald may be observed”
 
 ### Figure 8 description
 

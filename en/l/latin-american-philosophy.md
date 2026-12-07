@@ -1,4 +1,5 @@
 # Latin American Philosophy
+
 **First published Wed Aug 14, 2013; substantive revision Mon Apr 2, 2018**
 
 *Gracia, Jorge, Vargas, Manuel*
@@ -45,7 +46,7 @@ The adoption of ideas from France, and later from Germany, was instrumental in f
 
 One of the main preoccupations of the founders and the generation that followed them was the absorption of European ideas; they wanted to be philosophically up to date. In contrast with the objectives of the philosophers that preceded them, which were for the most part religious (during the colonial period), political (during the period of independence), or economic (during the nationalist period), the concern of these thinkers was more systematically philosophical in motivation. This was a significant change in Latin American philosophy, insofar as scholasticism, Enlightenment liberalism, and positivism were typically undertaken (at least in Latin American) for purposes frequently disconnected from a conception of philosophy in which the discipline was pursued for its own sake. For scholastics, the primary objective was the apologetic defense of the faith; for liberals, the end was political emancipation; and for positivists, the goal was national integration and economic and social progress. In all three cases, European ideas were typically adopted with pre-established ends in mind. As a consequence, philosophical movements were not obviously the products of philosophical concerns as such.
 
-In contrast to prior generations, the founders and those who followed them did not tend to adopt European ideas with a view to the defense of a body of doctrine, or in order to achieve certain practical ends of political liberation or of national unity and economic and social progress. Their ideas arose from philosophical dissatisfactions with positivism. Thus, we find in the writings of Caso, Deústua, and the other founders who rebelled against positivism, purely philosophical criticisms of that perspective. They were concerned, for example, with freedom and the fact that determinism, which they considered undesirable, was a necessary corollary of positivism.^{ } Still, their attitude toward the ideas they adopted was seldom critical. They saw the defects of positivism, but too often they still accepted uncritically the solutions they borrowed from non-positivist European philosophers to fight it.
+In contrast to prior generations, the founders and those who followed them did not tend to adopt European ideas with a view to the defense of a body of doctrine, or in order to achieve certain practical ends of political liberation or of national unity and economic and social progress. Their ideas arose from philosophical dissatisfactions with positivism. Thus, we find in the writings of Caso, Deústua, and the other founders who rebelled against positivism, purely philosophical criticisms of that perspective. They were concerned, for example, with freedom and the fact that determinism, which they considered undesirable, was a necessary corollary of positivism.<sup> </sup> Still, their attitude toward the ideas they adopted was seldom critical. They saw the defects of positivism, but too often they still accepted uncritically the solutions they borrowed from non-positivist European philosophers to fight it.
 
 Although the founders and some of their immediate successors had attained some emancipation in the philosophical enterprise, full maturity remained elusive. Still, the sophistication of some thinkers, such as Korn, was considerable and planted the critical seeds that germinated in the following period.
 
@@ -179,19 +180,15 @@ Although the future of feminist philosophy in Latin America remains unclear, it 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latin-american-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/latin-american-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=latin-american-philosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/latin-american-philosophy/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latin-american-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/latin-american-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=latin-american-philosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/latin-american-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Latin American Philosophy Homepage](http://vargasphilosophy.com/lsmphil.htm), maintained by Manuel Vargas.
+* [Latin American Philosophy Homepage](http://vargasphilosophy.com/lsmphil.htm), maintained by Manuel Vargas.
 
 ## Related Entries
 
-Chile: philosophy in | Comte, Auguste | Enlightenment | Latin American Philosophy: metaphilosophical foundations | liberalism: in Latin America | Marxism, analytical | Mexico: philosophy in | Ortega y Gasset, José | phenomenology | philosophy of science: in Latin America | race | skepticism: in Latin America
+[Chile: philosophy in](../p/philosophy-chile.md) | [Comte, Auguste](../c/comte.md) | [Enlightenment](../e/enlightenment.md) | [Latin American Philosophy: metaphilosophical foundations](../l/latin-american-metaphilosophy.md) | [liberalism: in Latin America](../l/liberalism-latin-america.md) | [Marxism, analytical](../m/marxism-analytical.md) | [Mexico: philosophy in](../p/philosophy-mexico.md) | [Ortega y Gasset, José](../g/gasset.md) | [phenomenology](../p/phenomenology.md) | [philosophy of science: in Latin America](../p/phil-science-latin-america.md) | [race](../r/race.md) | [skepticism: in Latin America](../s/skepticism-latin-america.md)
 
 ### Acknowledgments
 

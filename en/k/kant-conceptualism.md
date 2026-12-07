@@ -1,4 +1,5 @@
 # Kantian Conceptualism/Nonconceptualism
+
 **First published Wed May 27, 2020; substantive revision Sat Jan 25, 2025**
 
 *McLear, Colin*
@@ -57,7 +58,7 @@ Conceptualist readings of Kant thus claim that there is a relevant sense in whic
 
 **Nonconceptualism:** The ‘content’ of an intuition is at least partly nonconceptual, and is sufficient to constitute a cognitive relation to a (putatively) mind-independent object
 
-One caveat worth noting: the qualification concerning “putatively” mind-independent objects is meant to allow for hallucination and illusion (see Allais 2010, 2011a; Roche 2011; Stephenson 2015, 2017; Grüne 2017a; McLear 2017)[^allais-2010][^allais-2011a][^grüne-2017a][^mclear-2017][^roche-2011][^stephenson-2015][^stephenson-2017]. This qualification also provides leeway concerning exactly what is meant by “mind-independent”, especially since Kant’s articulation of Transcendental Idealism entails that finite beings intuit (in some sense) mind-dependent appearances and not (in some sense) mind-independent things as they are in themselves (Allais 2015; see also the entry on Kant’s transcendental idealism)[^allais-2015].
+One caveat worth noting: the qualification concerning “putatively” mind-independent objects is meant to allow for hallucination and illusion (see Allais 2010, 2011a; Roche 2011; Stephenson 2015, 2017; Grüne 2017a; McLear 2017)[^allais-2010][^allais-2011a][^grüne-2017a][^mclear-2017][^roche-2011][^stephenson-2015][^stephenson-2017]. This qualification also provides leeway concerning exactly what is meant by “mind-independent”, especially since Kant’s articulation of Transcendental Idealism entails that finite beings intuit (in some sense) mind-dependent appearances and not (in some sense) mind-independent things as they are in themselves (Allais 2015; see also the entry on Kant’s [transcendental idealism](../k/kant-transcendental-idealism.md)).
 
 One might argue that Kant articulates an endorsement of Conceptualism in §17 of B-Deduction of the first *Critique*, where he says that
 
@@ -409,22 +410,18 @@ Johann Gottfried von Herder’s work cited in this entry (in translation):
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-conceptualism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-conceptualism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-conceptualism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-conceptualism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-conceptualism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-conceptualism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-conceptualism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-conceptualism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [KantPapers.org](http://kantpapers.org)
-- [Kant in the Classroom](https://users.manchester.edu/FacStaff/SSNaragon/Kant/Home/), Steve Naragon, Manchester University
-- [Kant on the Web](https://staffweb.hkbu.edu.hk/ppp/Kant.html), Steve Palmquist
-- [Kant-Forschungsstelle](https://www.philosophie.fb05.uni-mainz.de/forschungsstellen-und-weitere-einrichtungen/fs_kant/)
+* [KantPapers.org](http://kantpapers.org)
+* [Kant in the Classroom](https://users.manchester.edu/FacStaff/SSNaragon/Kant/Home/), Steve Naragon, Manchester University
+* [Kant on the Web](https://staffweb.hkbu.edu.hk/ppp/Kant.html), Steve Palmquist
+* [Kant-Forschungsstelle](https://www.philosophie.fb05.uni-mainz.de/forschungsstellen-und-weitere-einrichtungen/fs_kant/)
 
 ## Related Entries
 
-Kant, Immanuel | Kant, Immanuel: philosophy of mathematics | Kant, Immanuel: transcendental idealism | Kant, Immanuel: view of mind and consciousness of self | Kant, Immanuel: views on space and time | mental content: nonconceptual | perception: experience and justification | perception: the contents of
+[Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: philosophy of mathematics](../k/kant-mathematics.md) | [Kant, Immanuel: transcendental idealism](../k/kant-transcendental-idealism.md) | [Kant, Immanuel: view of mind and consciousness of self](../k/kant-mind.md) | [Kant, Immanuel: views on space and time](../k/kant-spacetime.md) | [mental content: nonconceptual](../c/content-nonconceptual.md) | [perception: experience and justification](../p/perception-justification.md) | [perception: the contents of](../p/perception-contents.md)
 
 ### Acknowledgments
 
@@ -752,7 +749,7 @@ Thanks to Lucy Allais, Anil Gomes, Lisa Shabel, Nick Stang, Andrew Stephenson, C
 
 [^janaway-1997]: Janaway, Christopher, 1997, “Kant’s Aesthetics and the ‘Empty Cognitive Stock’”, *The Philosophical Quarterly*, 47(189): 459–476.
 
-[^janiak-2012]: Janiak, Andrew, 2012, “Kant’s Views on Space and Time”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/kant-spacetime/](https://plato.stanford.edu/archives/win2021/entries/kant-spacetime/)>.
+[^janiak-2012]: Janiak, Andrew, 2012, “Kant’s Views on Space and Time”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/kant-spacetime/](../k/kant-spacetime.md)>.
 
 [^jankowiak-2014]: Jankowiak, Tim, 2014, “Sensations as Representations in Kant”, *British Journal for the History of Philosophy*, 22(3): 492–513. doi:10.1080/09608788.2014.913550
 
@@ -846,7 +843,7 @@ Thanks to Lucy Allais, Anil Gomes, Lisa Shabel, Nick Stang, Andrew Stephenson, C
 
 [^mcginn-1982]: McGinn, Colin, 1982, “The Structure of Content”, in *Thought and Object*, edited by Andrew Woodfield, Oxford: Oxford University Press, 207–258.
 
-[^mcgrath-2005]: McGrath, Matthew, 2005 [2014], “Propositions”, *Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.). url = <[https://plato.stanford.edu/archives/spr2014/entries/propositions/](https://plato.stanford.edu/archives/spr2014/entries/propositions/)>
+[^mcgrath-2005]: McGrath, Matthew, 2005 [2014], “Propositions”, *Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.). url = <[https://plato.stanford.edu/archives/spr2014/entries/propositions/](../p/propositions.md)>
 
 [^mclear-2011]: McLear, Colin, 2011, “Kant on Animal Consciousness”, *Philosophers’ Imprint*, 11(15): 1–16.
 
@@ -932,7 +929,7 @@ Thanks to Lucy Allais, Anil Gomes, Lisa Shabel, Nick Stang, Andrew Stephenson, C
 
 [^pereboom-2006]: –––, 2006, “Kant’s Metaphysical and Transcendental Deductions”, in *A Companion to Kant*, Graham Bird (ed.), Oxford: Blackwell Publishing, 154–168.
 
-[^pereboom-2009]: –––, 2009 [2019], “Kant’s Transcendental Arguments”, *Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2019/entries/kant-transcendental/](https://plato.stanford.edu/archives/spr2019/entries/kant-transcendental/)>
+[^pereboom-2009]: –––, 2009 [2019], “Kant’s Transcendental Arguments”, *Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2019/entries/kant-transcendental/](../k/kant-transcendental.md)>
 
 [^pippin-1982]: Pippin, Robert B., 1982, *Kant’s Theory of Form: An Essay on the Critique of Pure Reason*, New Haven: Yale University Press.
 
@@ -1006,13 +1003,13 @@ Thanks to Lucy Allais, Anil Gomes, Lisa Shabel, Nick Stang, Andrew Stephenson, C
 
 [^shabel-2010]: –––, 2010, “The Transcendental Aesthetic”, in Guyer 2010b: 93–117.
 
-[^shabel-2013]: –––, 2013, “Kant’s Philosophy of Mathematics”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/kant-mathematics/](https://plato.stanford.edu/archives/fall2013/entries/kant-mathematics/)>.
+[^shabel-2013]: –––, 2013, “Kant’s Philosophy of Mathematics”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/kant-mathematics/](../k/kant-mathematics.md)>.
 
 [^shabel-2017]: –––, 2017, “Kant’s Mathematical Principles of Pure Understanding”, in O’Shea 2017: 163–183.
 
 [^shaddock-2014]: Shaddock, Justin B., 2014, “Kant and the Most Difficult Thing That Could Ever Be Undertaken on Behalf of Metaphysics”, *History of Philosophy Quarterly*, 31(1): 41–58.
 
-[^siegel-2005]: Siegel, Susanna, 2005 [2010], “The Contents of Perception”, in *The Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.). url = <[https://plato.stanford.edu/archives/fall2010/entries/perception-contents/](https://plato.stanford.edu/archives/fall2010/entries/perception-contents/)>
+[^siegel-2005]: Siegel, Susanna, 2005 [2010], “The Contents of Perception”, in *The Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.). url = <[https://plato.stanford.edu/archives/fall2010/entries/perception-contents/](../p/perception-contents.md)>
 
 [^siegel-2011]: –––, 2011, *The Contents of Visual Experience*, Oxford: Oxford University Press.
 
@@ -1022,7 +1019,7 @@ Thanks to Lucy Allais, Anil Gomes, Lisa Shabel, Nick Stang, Andrew Stephenson, C
 
 [^stang-2016a]: Stang, Nicholas F., 2016a, *Kant’s Modal Metaphysics*, New York: Oxford University Press.
 
-[^stang-2016b]: –––, 2016b, “Kant’s Transcendental Idealism”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/kant-transcendental-idealism](https://plato.stanford.edu/archives/spr2016/entries/kant-transcendental-idealism/)>.
+[^stang-2016b]: –––, 2016b, “Kant’s Transcendental Idealism”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/kant-transcendental-idealism](../k/kant-transcendental-idealism.md)>.
 
 [^stephenson-2015]: Stephenson, Andrew, 2015, “Kant on the Object-Dependence of Intuition and Hallucination”, *The Philosophical Quarterly*, 65(260): 486–508.
 

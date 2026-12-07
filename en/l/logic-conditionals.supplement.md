@@ -2,7 +2,7 @@
 
 > （《logic-conditionals》词条补充材料，源：plato.stanford.edu/entries/logic-conditionals/supplement.html）
 
-#### Supplement to The Logic of Conditionals
+## Supplement to The Logic of Conditionals
 
 ## Appendix: Proof of condition $(*)$ in Section 4 of Logic of Conditionals
 

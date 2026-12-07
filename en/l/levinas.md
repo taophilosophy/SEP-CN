@@ -1,4 +1,5 @@
 # Emmanuel Levinas
+
 **First published Sun Jul 23, 2006; substantive revision Mon Sep 29, 2025**
 
 *Bergo, Bettina*
@@ -514,11 +515,7 @@ Above all, we do *not choose* to be responsible. Responsibility arises as if eli
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=levinas). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/levinas/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=levinas&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/levinas/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=levinas" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/levinas/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=levinas&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/levinas/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ### A. Works by Levinas
 
@@ -604,43 +601,43 @@ Above all, we do *not choose* to be responsible. Responsibility arises as if eli
 
 *Levinas Œuvres II: Parole et silence et autres conférences inédites au Collège philosophique*, Rodolphe Calin (ed.) Paris: Grasset, 2009.
 
-- Levinas, Emmanuel, 1935, “L’actualité de Maïmonide”, *Paix et Droit* (journal of the Alliance Israëlite Universelle), 1935(4/April): 6–7. Republished in *Cahiers de l’Herne: Levinas*, Catherine Chalier and Miguel Abensour (eds), Paris: Éditions de l’Herne, 1991.
-- –––, 1964 [1987], “La signification et le sens”, *Revue de Métaphysique et de Morale*, 69(2): 125–156. Republished in *Humanisme de l’autre homme*.Translated as *Meaning and Sense* in Lingis 1987: 75-108.
-- –––, 1973, “Antihumanisme et éducation”, *Bulletin intérieur du Consistoire Central des Israélites de France*, 1973(2): 17–28. Translated as “Antihumanism and Education”, in DF 277–288.
-- –––, 1979, “Les villes-refuges”. Translated as “Cities of Refuge”. Collected in BTV 51–70 [34–52].
-- –––, 1984 [1996], “Paix et proximité” in *Les cahiers de la nuit surveillée*, 1984(3): 339–346. Translated as “Peace and Proximity”, Peter Atterton and Simon Critchley (trans), in Peperzak, Critchley, and Bernasconi 1996: 162–169 (ch. 10).
-- –––, 2008, “The Contemporary Relevance of Maimonides (1935)”, Michael Fagenblat (trans.), *The Journal of Jewish Thought and Philosophy*, 16(1): 91–94. doi:10.1163/105369908785822142
+* Levinas, Emmanuel, 1935, “L’actualité de Maïmonide”, *Paix et Droit* (journal of the Alliance Israëlite Universelle), 1935(4/April): 6–7. Republished in *Cahiers de l’Herne: Levinas*, Catherine Chalier and Miguel Abensour (eds), Paris: Éditions de l’Herne, 1991.
+* –––, 1964 [1987], “La signification et le sens”, *Revue de Métaphysique et de Morale*, 69(2): 125–156. Republished in *Humanisme de l’autre homme*.Translated as *Meaning and Sense* in Lingis 1987: 75-108.
+* –––, 1973, “Antihumanisme et éducation”, *Bulletin intérieur du Consistoire Central des Israélites de France*, 1973(2): 17–28. Translated as “Antihumanism and Education”, in DF 277–288.
+* –––, 1979, “Les villes-refuges”. Translated as “Cities of Refuge”. Collected in BTV 51–70 [34–52].
+* –––, 1984 [1996], “Paix et proximité” in *Les cahiers de la nuit surveillée*, 1984(3): 339–346. Translated as “Peace and Proximity”, Peter Atterton and Simon Critchley (trans), in Peperzak, Critchley, and Bernasconi 1996: 162–169 (ch. 10).
+* –––, 2008, “The Contemporary Relevance of Maimonides (1935)”, Michael Fagenblat (trans.), *The Journal of Jewish Thought and Philosophy*, 16(1): 91–94. doi:10.1163/105369908785822142
 
 #### A.2 Other Philosophical Works by Levinas
 
-- *Sur Maurice Blanchot*. Montpellier: Fata Morgana, 1976. Translated in *Proper Names*, Michael B. Smith (trans.), London: Athlone Press, 1996.
-- *Levinas Œuvres III: Éros, littérature et philosophie*, Jean-Luc Nancy et Danielle Cohen-Levinas (eds), Paris: Grasset, 2013.
-- *Levinas Œuvres IV: Dossier* Totalité et infini *inédits*, Dan Arbib et Danielle Cohen-Levinas (eds), Paris: Grasset, 2024.
+* *Sur Maurice Blanchot*. Montpellier: Fata Morgana, 1976. Translated in *Proper Names*, Michael B. Smith (trans.), London: Athlone Press, 1996.
+* *Levinas Œuvres III: Éros, littérature et philosophie*, Jean-Luc Nancy et Danielle Cohen-Levinas (eds), Paris: Grasset, 2013.
+* *Levinas Œuvres IV: Dossier* Totalité et infini *inédits*, Dan Arbib et Danielle Cohen-Levinas (eds), Paris: Grasset, 2024.
 
 #### A.3 Collections of Philosophical Essays and Lectures
 
-- *Humanisme de l’autre Homme* (Essais 6), Montpellier: Fata Morgana, 1972. Translated as *Humanism of the Other*, Nidra Poller (trans.), introduction by Richard A. Cohen, Urbana, IL: University of Illinois Press, 2003.
-- “Jean Wahl sans avoir ni être”, in *Jean Wahl et Gabriel Marcel* (Bibliotheque des Archives de philosophie, nouv. ser., 21), by Emmanuel Lévinas, Xavier Tilliette, and Paul Ricœur, Paris: Beauchesne, 1976.
-- *Noms Propres: Agnon, Buber, Celan, Delhomme, Derrida, Jabès, Kierkegaard, Lacroix, Laporte, Picard, Proust, Van Breda, Wahl* (Essais), Montpellier: Fata Morgana, 1976. Translated as *Proper Names*, Michael B. Smith (trans.), London: Athlone Press, 1996.
-- *Hors Sujet*, Paris: Fata Morgana, 1987a. Translated as *Outside the Subject*, Michael B. Smith (trans.), London: Athlone Press, 1993.
-- *De l’oblitération: entretien avec Françoise Armengaud à propos de l’œuvre de Sosno* (Le Miroir oblique), Paris: Editions de la Différence, 1990. Republished in 1998. Translated as *On Obliteration: An Interview with Françoise Armengaud Concerning the Work of Sacha Sosno* (Think Art), Richard A. Cohen (trans.), Zurich/Berlin: DIAPHANES, 2019.
-- *La mort et le temps*, Paris: Éditions de l’Herne, 1991. Lectures presented 1975–76.
-- *Dieu, La Mort et Le Temps*, Jacques Rolland (ed.), Paris: Bernard Grasset, 1993. Translated as *God, Death, and Time* (Meridian), Bettina Bergo (trans.), preface by Jacques Rolland, Stanford, CA: Stanford University Press, 2000.
-- *Les imprévus de l’histoire*, preface by Pierre Hayat, Saint-Clément-la-Rivière: Fata Morgana, 1994. Translated as *Unforeseen History*, Nidra Poller (trans.), introduction by Richard A. Cohen, foreword by Don Ihde, Urbana, IL: University of Illinois Press, 2004.
-- *Liberté et commandement*, preface by Pierre Hayat, Montpellier: Fata Morgana, 1994.
-- *Ethique comme philosophie première* (Rivages poche/petite bibliothèque 254), Jacques Rolland (ed.), Paris: Payot & Rivages, 1998.
+* *Humanisme de l’autre Homme* (Essais 6), Montpellier: Fata Morgana, 1972. Translated as *Humanism of the Other*, Nidra Poller (trans.), introduction by Richard A. Cohen, Urbana, IL: University of Illinois Press, 2003.
+* “Jean Wahl sans avoir ni être”, in *Jean Wahl et Gabriel Marcel* (Bibliotheque des Archives de philosophie, nouv. ser., 21), by Emmanuel Lévinas, Xavier Tilliette, and Paul Ricœur, Paris: Beauchesne, 1976.
+* *Noms Propres: Agnon, Buber, Celan, Delhomme, Derrida, Jabès, Kierkegaard, Lacroix, Laporte, Picard, Proust, Van Breda, Wahl* (Essais), Montpellier: Fata Morgana, 1976. Translated as *Proper Names*, Michael B. Smith (trans.), London: Athlone Press, 1996.
+* *Hors Sujet*, Paris: Fata Morgana, 1987a. Translated as *Outside the Subject*, Michael B. Smith (trans.), London: Athlone Press, 1993.
+* *De l’oblitération: entretien avec Françoise Armengaud à propos de l’œuvre de Sosno* (Le Miroir oblique), Paris: Editions de la Différence, 1990. Republished in 1998. Translated as *On Obliteration: An Interview with Françoise Armengaud Concerning the Work of Sacha Sosno* (Think Art), Richard A. Cohen (trans.), Zurich/Berlin: DIAPHANES, 2019.
+* *La mort et le temps*, Paris: Éditions de l’Herne, 1991. Lectures presented 1975–76.
+* *Dieu, La Mort et Le Temps*, Jacques Rolland (ed.), Paris: Bernard Grasset, 1993. Translated as *God, Death, and Time* (Meridian), Bettina Bergo (trans.), preface by Jacques Rolland, Stanford, CA: Stanford University Press, 2000.
+* *Les imprévus de l’histoire*, preface by Pierre Hayat, Saint-Clément-la-Rivière: Fata Morgana, 1994. Translated as *Unforeseen History*, Nidra Poller (trans.), introduction by Richard A. Cohen, foreword by Don Ihde, Urbana, IL: University of Illinois Press, 2004.
+* *Liberté et commandement*, preface by Pierre Hayat, Montpellier: Fata Morgana, 1994.
+* *Ethique comme philosophie première* (Rivages poche/petite bibliothèque 254), Jacques Rolland (ed.), Paris: Payot & Rivages, 1998.
 
 #### A.4 Other Talmudic Writings and Studies on Judaism by Levinas
 
-- *Nouvelles lectures talmudiques*, Paris: Les Éditions de Minuit, 1995. *New Talmudic Readings*, Richard A. Cohen (trans.), Pittsburgh, PA: Duquesne University Press, 1999.
-- *L’au-delà du verset: lectures et discours talmudiques* (Collection Critique), Paris: Éditions de minuit, 1982. *Beyond the Verse: Talmudic Readings and Lectures*, Gary D. Mole (trans.), London: Athlone Press, 1994.
+* *Nouvelles lectures talmudiques*, Paris: Les Éditions de Minuit, 1995. *New Talmudic Readings*, Richard A. Cohen (trans.), Pittsburgh, PA: Duquesne University Press, 1999.
+* *L’au-delà du verset: lectures et discours talmudiques* (Collection Critique), Paris: Éditions de minuit, 1982. *Beyond the Verse: Talmudic Readings and Lectures*, Gary D. Mole (trans.), London: Athlone Press, 1994.
 
 #### A.5 Other Collections of Works by Levinas in English
 
-- Hand, Seán (ed.), 1989, *The Levinas Reader*, Oxford/Cambridge, MA: B. Blackwell.
-- Lingis, Alphonso (trans.), 1987b, *Collected Philosophical Papers* (Phaenomenologica 100), Dordrecht/Boston: Martinus Nijhoff.
-- Peperzak, Adriaan Theodoor, Simon Critchley, and Robert Bernasconi (eds), 1996, *Emmanuel Levinas: Basic Philosophical Writings* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
-- Robbins, Jill (ed.), 2001, *Is It Righteous to Be? Interviews with Emmanuel Lévinas* (Meridian), Stanford, CA: Stanford University Press.
+* Hand, Seán (ed.), 1989, *The Levinas Reader*, Oxford/Cambridge, MA: B. Blackwell.
+* Lingis, Alphonso (trans.), 1987b, *Collected Philosophical Papers* (Phaenomenologica 100), Dordrecht/Boston: Martinus Nijhoff.
+* Peperzak, Adriaan Theodoor, Simon Critchley, and Robert Bernasconi (eds), 1996, *Emmanuel Levinas: Basic Philosophical Writings* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
+* Robbins, Jill (ed.), 2001, *Is It Righteous to Be? Interviews with Emmanuel Lévinas* (Meridian), Stanford, CA: Stanford University Press.
 
 ### B. Cited Works by Major Philosophical Influences
 
@@ -700,368 +697,368 @@ Sartre, Jean-Paul, 1943 [1992], *L’être et le néant: essai d’ontologie ph�
 
 #### C.1 Monographs on Levinas
 
-- Ajzenstat [Eisenstadt], Oona, 2001, *Driven Back to the Text: The Premodern Sources of Levinas’ Postmodernism*, Pittsburgh, PA: Duquesne University Press.
-- Alford, C. Fred, 2002, *Levinas, the Frankfurt School, and Psychoanalysis* (Disseminations), Middletown, CT: Wesleyan University Press.
-- Allen, Sarah, 2009, *The Philosophical Sense of Transcendence: Levinas and Plato on Loving beyond Being*, Pittsburgh, PA: Duquesne University Press.
-- Arnett, Ronald C., 2017, *Levinas’s Rhetorical Demand: The Unending Obligation of Communication Ethics*, Carbondale, IL: Southern Illinois University Press.
-- Awerkamp, Don, 1977, *Emmanuel Levinas: Ethics and Politics* (Studies in Modern Philosophy), New York: Revisionist Press.
-- Bailhache, Gérard, 1994, *Le sujet chez Emmanuel Levinas: fragilité et subjectivité* (Philosophie d’aujourd’hui), Paris: Presses universitaires de France.
-- Banon, David, 2022, *De l’être à la lettre: philosophie et judaïsme dans l’œuvre d’Emmanuel Levinas* (Collection “Le bel aujourd’hui”), Paris: Hermann.
-- Basterra, Gabriela, 2015, *The Subject of Freedom: Kant, Levinas*, New York: Fordham University Press. doi:10.5422/fordham/9780823265145.001.0001
-- Batnitzky, Leora, 2006, *Leo Strauss and Emmanuel Levinas: Philosophy and the Politics of Revelation*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511499050
-- Bauman, Zygmunt, 1993, *Postmodern Ethics*, Oxford/Cambridge, MA: Blackwell Publishers.
-- Benso, Silvia, 2000, *The Face of Things: A Different Side of Ethics* (SUNY Series in Contemporary Continental Philosophy), Albany, NY: State University of New York Press.
-- Bensussan, Gérard, 2008, *Éthique et expérience: Levinas politique* (Philosophie, d’autre part), Strasbourg: Phocide.
-- Bergo, Bettina, 1999, *Levinas between Ethics and Politics: For the Beauty That Adorns the Earth* (Phaenomenologica 152), Dordrecht/Boston: Kluwer Academic. doi:10.1007/978-94-017-2077-9
-- –––, 2025, *Emmanual Levinas: Essays on Phenomenology, Hermeneutics, and Jewish Thought* (Supplements to *The Journal of Jewish Thought and Philosophy*, 40), Leiden: Brill Publishers.
-- Bloechl, Jeffrey, 2000, *Liturgy of the Neighbor: Emmanuel Levinas and the Religion of Responsibility*, Pittsburgh, PA: Duquesne University Press.
-- –––, 2022, *Levinas and the Primacy of the Ethical: Philosophy as Prophecy*, Evanston, IL: Northwestern University Press.
-- Botwinick, Aryeh, 2014, *Emmanuel Lévinas and the Limits to Ethics: A Critique and a Re-Appropriation* (Routledge Jewish Studies Series), London/New York: Routledge. doi:10.4324/9781315879918
-- Brezis, David, 2012, *Levinas et le tournant sacrificiel* (Le Bel aujourd’hui), Paris: Hermann.
-- Burggraeve, Roger, 1985, *From Self-Development to Solidarity: An Ethical Reading of Human Desire in Its Socio-Political Relevance According to Emmanuel Levinas*, Leuven: Peeters.
-- –––, 1990 [2002], *Levinas over vrede en mensenrechten: met vier essays van Emmanuel Levinas vertaald door Gertrude Schellens*, Leuven: Acco. Translated as *The Wisdom of Love in the Service of Love: Emmanuel Levinas on Justice, Peace, and Human Rights* (Marquette Studies in Philosophy 29), Jeffrey Bloechl (trans.), Milwaukee: Marquette University Press, 2002.
-- Calin, Rodolphe and François-David Sebbah, 2002, *Le vocabulaire de Lévinas*, Paris: Ellipses.
-- Caputo, John D., 1993, *Against Ethics: Contributions to a Poetics of Obligation with Constant Reference to Deconstruction* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
-- Caygill, Howard, 2002, *Levinas and the Political* (Thinking the Political), London/New York: Routledge. doi:10.4324/9780203994573
-- Cederberg, Carl, 2010, *Resaying the Human: Levinas beyond Humanism and Antihumanism*, PhD thesis, Södertörn, (Sweden): Södertörns högskola.
-- Chalier, Catherine, 1982, *Judaïsme et Altérité* (Collection “Les Dix Paroles”), Lagrasse: Verdier.
-- –––, 1987, *La persévérance du mal* (Nuit surveillée), Paris: Editions du Cerf.
-- –––, 1993, *Lévinas: l’utopie de l’humain* (Présence du judaïsme), Paris: Éditions Albin Michel.
-- –––, 1998 [2002], *Pour une morale au-delà du savoir: Kant et Levinas* (Bibliothèque Albin Michel idées), Paris: Albin Michel. Translated as *What Ought I to Do? Morality in Kant and Levinas*, Jane Marie Todd (trans.), Ithaca, NY: Cornell University Press, 2002.
-- –––, 2002, *La trace de l’infini: Emmanuel Levinas et la source hébraïque* (Philosophie & théologie), Paris: Cerf.
-- Champagne, Roland A., 1998, *The Ethics of Reading According to Emmanuel Levinas* (Chiasma 7), Amsterdam: Rodopi.
-- Chanter, Tina, 2001, *Time, Death, and the Feminine: Levinas with Heidegger*, Stanford, CA: Stanford University Press.
-- Ciaramelli, Fabio, 1989, *Transcendance et éthique: essai sur Lévinas*, Brussels: Éditions Ousia.
-- Coe, Cynthia D., 2018, *Levinas and the Trauma of Responsibility: The Ethical Significance of Time* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
-- Cohen, Richard A., 1994, *Elevations: The Height of the Good in Rosenzweig and Lévinas* (Chicago Studies in the History of Judaism), Chicago: University of Chicago Press.
-- –––, 2001, *Ethics, Exegesis, and Philosophy: Interpretation after Levinas*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511488238
-- –––, 2016, *Out of Control: Confrontations between Spinoza and Levinas* (SUNY Series in Contemporary Jewish Thought), New York: State University of New York Press.
-- Craig, Megan, 2010, *Levinas and James: Toward a Pragmatic Phenomenology* (American Philosophy), Bloomington, IN: Indiana University Press.
-- Critchley, Simon, 1992, *The Ethics of Deconstruction: Derrida and Levinas*, Oxford/Cambridge, MA: Blackwell. Second edition, Edinburgh: Edinburgh University Press, 1999.
-- –––, 1999a, *Ethics, Politics, Subjectivity: Essays on Derrida, Levinas and Contemporary French Thought*, London/New York: Verso.
-- –––, 2015, *The Problem with Levinas*, Alexis Dianda (ed.), Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780198738763.001.0001
-- Davis, Colin, 1996, *Levinas: An Introduction*, Notre Dame, IN: University of Notre Dame Press.
-- De Bauw, Christine, 1997, *L’envers du sujet: Lire autrement Emmanuel Levinas*, Paris: Vrin, Éditions Ousia.
-- De Boer, Theo, 1997, *The Rationality of Transcendence: Studies in the Philosophy of Emmanuel Levinas* (Amsterdam Studies in Jewish Thought 4), Amsterdam: J.C. Gieben.
-- De Vries, Hent, 1989 [2005], *Theologie im pianissimo: Zur Aktualität der Denkfiguren Adornos und Levinas* (Studies in philosophical theology), Kampen: J.H. Kok. Translated as *Minimal Theologies: Critiques of Secular Reason in Adorno and Levinas*, Geoffrey Hale (trans.), Baltimore: Johns Hopkins University Press, 2005. doi:10.1353/book.72145
-- Derrida, Jacques, 1997 [1999], *Adieu à Emmanuel Lévinas* (Incises), Paris: Galilée. Translated as *Adieu to Emmanuel Levinas* (Meridian, Crossing Aesthetics), Pascale-Anne Brault and Michael Naas (trans), Stanford, CA: Stanford University Press, 1999.
-- Diprose, Rosalyn, 2002, *Corporeal Generosity: On Giving with Nietzsche, Merleau-Ponty, and Levinas* (SUNY Series in Gender Theory), Albany, NY: State University of New York Press.
-- Drabinski, John E., 2001, *Sensibility and Singularity: The Problem of Phenomenology in Levinas* (SUNY Series in Contemporary Continental Philosophy), Albany, NY: State University of New York Press.
-- –––, 2011, *Levinas and the Postcolonial: Race, Nation, Other*, Edinburgh: Edinburgh University Press.
-- Dudiak, Jeffrey, 2001, *The Intrigue of Ethics: A Reading of the Idea of Discourse in the Thought of Emmanuel Lévinas* (Perspectives in Continental Philosophy, 18), New York: Fordham University Press. doi:10.5422/fso/9780823220922.001.0001
-- Duncan, Diane Moira, 2001, *The Pre-Text of Ethics: On Derrida and Levinas* (Studies in Theoretical and Applied Ethics 4), New York: Peter Lang.
-- Eaglestone, Robert, 1997, *Ethical Criticism: Reading after Levinas*, Edinburgh: Edinburgh University Press.
-- Eskin, Michael, 2000, *Ethics and Dialogue: In the Works of Levinas, Bakhtin, Mandel’shtam, and Celan*, New York: Oxford University Press. doi:10.1093/oso/9780198159926.001.0001
-- Faessler, Marc, 2021, *L’anarchie de Dieu: dans les pas d’Emmanuel Levinas* (Collection “Le bel aujourd’hui”), Paris: Hermann.
-- Fagenblat, Michael, 2010, *A Covenant of Creatures: Levinas’s Philosophy of Judaism* (Cultural Memory in the Present), Stanford, CA: Stanford University Press.
-- Feron, Etienne, 1992, *De l’idée de transcendance à la question du langage: l’itinéraire philosophique de Levinas* (Collection Krisis), Grenoble: Éditions Jérôme Millon.
-- Finkielkraut, Alain, 1984, *La sagesse de l’amour: essai*, Paris: Gallimard.
-- Forthomme, Bernard, 1979, *Une philosophie de la transcendance: la métaphysique d’Emmanuel Lévinas*, Paris: Pensée universelle.
-- Forthomme, Bernard and Jad Hatem, 1996, *Affectivité et altérité selon Lévinas et Henry*, Paris: Cariscript.
-- Franck, Didier, 2008, *L’un-pour-l’autre: Levinas et la signification* (Epiméthée), Paris: Presses universitaires de France.
-- Frost, Tom, 2022, *Law, Relationality and the Ethical Life: Agamben and Levinas* (Law and Politics: Continental Perspectives), Abingdon/New York: Routledge. doi:10.4324/9781315191447
-- Fryer, David Ross, 2020, *Intervention of the Other*, New York: Other Press.
-- Gaston, Sean, 2005, *Derrida and Disinterest* (Continuum Studies in Continental Philosophy), London/New York: Continuum. doi:10.5040/9781472546364
-- Gauthier, David J., 2011, *Martin Heidegger, Emmanuel Levinas, and the Politics of Dwelling*, Lanham, MD: Lexington Books.
-- Gibbs, Robert, 1992, *Correlations in Rosenzweig and Levinas*, Princeton, NJ: Princeton University Press.
-- –––, 2000, *Why Ethics? Signs of Responsibilities*, Princeton, NJ: Princeton University Press.
-- Goldwyn, Elisabeth, 2011 [2015], *Reṿaḥ Ben Ha-Otiyot: Shiʻuraṿ Ha-Talmudiyim Shel Leṿinas, Hatʼamah Ben Tsurah Ṿe-Tokhen* (Sifriyat “Helal Ben-Ḥayim”. Le-Madaʻe Ha-Yahadut), Bene Beraḳ: ha-Ḳibuts ha-meʼuḥad. Translated as *Reading between the Lines: Form and Content in Levinas’s Talmudic Readings*, Rachel Kessel (trans.), Pittsburgh, PA: Duquesne University Press, 2015.
-- Guenther, Lisa, 2006, *The Gift of the Other: Levinas and the Politics of Reproduction* (SUNY Series in Gender Theory), Albany, NY: State University of New York Press.
-- Guibal, Francis and Stanislas Breton (eds), 1986, *Altérités: Jacques Derrida et Pierre-Jean Labarrière*, Paris: Éditions Osiris.
-- Habib, Stéphane, 1998, *La responsabilité chez Sartre et Lévinas* (Collection L’ouverture philosophique), Paris: L’Harmattan.
-- –––, 2005, *Levinas et Rosenzweig: philosophies de la révélation* (Philosophie d’aujourd’hui), Paris: Presses universitaires de France.
-- Hammerschlag, Sarah, 2010, *The Figural Jew: Politics and Identity in Postwar French Thought* (Religion and Postmodernism), Chicago: University of Chicago Press.
-- –––, 2016, *Broken Tablets: Levinas, Derrida, and the Literary Afterlife of Religion*, New York: Columbia University Press.
-- Hand, Seán, 2009, *Emmanuel Levinas* (Routledge Critical Thinkers), London/New York: Routledge. doi:10.4324/9780203888056
-- Handelman, Susan A., 1991, *Fragments of Redemption: Jewish Thought and Literary Theory in Benjamin, Scholem, and Levinas* (Jewish Literature and Culture), Bloomington, IN: Indiana University Press.
-- Hayat, Pierre, 1995, *Emmanuel Levinas, éthique et société* (Collection Philosophie, épistémologie), Paris: Editions Kimé.
-- –––, 1997, *Individualisme éthique et philosophie chez Levinas* (Collection Philosophie, épistémologie), Paris: Editions Kimé.
-- Hendley, Steve, 2000, *From Communicative Action to the Face of the Other: Levinas and Habermas on Language, Obligation, and Community*, Lanham, MD: Lexington Books.
-- Herzog, Annabel, 2020, *Levinas’s Politics: Justice, Mercy, Universality* (Haney Foundation Series), Philadelphia: University of Pennsylvania Press. doi:10.9783/9780812296808
-- Hutchens, Benjamin C., 2004, *Levinas: A Guide for the Perplexed*, New York/London: Continuum.
-- Hyde, Michael J., 2001, *The Call of Conscience: Heidegger and Levinas: Rhetoric and the Euthanasia Debate* (Studies in Rhetoric/Communication), Columbia, SC: University of South Carolina Press.
-- Katz, Claire Elise, 2003, *Levinas, Judaism, and the Feminine: The Silent Footsteps of Rebecca* (Indiana Series in the Philosophy of Religion), Bloomington, IN: Indiana University Press.
-- Kavka, Martin, 2004, *Jewish Messianism and the History of Philosophy*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511499098
-- Kayser, Paulette, 2000, *Emmanuel Levinas: la trace du féminin* (Philosophie d’aujourd’hui), Paris: Presses universitaires de France.
-- Kearney, Richard, 1984, *Dialogues with Contemporary Continental Thinkers: The Phenomenological Heritage: Paul Ricoeur, Emmanuel Levinas, Herbert Marcuse, Stanislas Breton, Jacques Derrida*, Manchester, UK/Dover, NH: Manchester University Press.
-- Keenan, Dennis King, 1999, *Death and Responsibility: The “Work” of Levinas* (SUNY Series in Contemporary Continental Philosophy), Albany, NY: State University of New York Press.
-- Kenaan, Hagi, 2012, *Visage(s): une autre éthique du regard après Levinas* (Philosophie imaginaire), Colette Salem (trans.), Paris: Éditions de l’Éclat.
-- Kleinberg, Ethan, 2021, *Emmanuel Levinas’s Talmudic Turn: Philosophy and Jewish Thought* (Cultural Memory in the Present), Stanford, CA: Stanford University Press.
-- Kosky, Jeffrey L., 2001, *Levinas and the Philosophy of Religion* (Indiana Series in the Philosophy of Religion), Bloomington, IN: Indiana University Press.
-- Krewani, Wolfgang Nikolaus, 1992, *Emmanuel Lévinas: Denker des Anderen* (Kolleg Philosophie), Freiburg (Breisgau): Alber.
-- Kunz, George, 1998, *The Paradox of Power and Weakness: Levinas and an Alternative Paradigm for Psychology* (SUNY Series, Alternatives in Psychology), Albany, NY: State University of New York Press.
-- Large, William, 2015, *Levinas’ ‘Totality and Infinity’* (Reader’s Guides), London: Bloomsbury Academic.
-- Laruelle, François, 1986, *Les philosophies de la diffʹerence: introduction critique* (Philosophie d’aujourd’hui), Paris: Presses Universitaires de France.
-- Lazaroff, Alan, 2002, *Nietzsche, Buber, Levinas: Judaism as Relational Religion* (Occasional Papers in Jewish History and Thought, 23),, New York: Hunter College of the City University of New York / Temple Israel.
-- Lescourret, Marie-Anne, 1994, *Emmanuel Levinas*, Paris: Flammarion.
-- Llewelyn, John, 1991, *The Middle Voice of Ecological Conscience: A Chiasmic Reading of Responsibility in the Neighbourhood of Levinas, Heidegger, and Others*, New York: St. Martin’s Press.
-- –––, 1995, *Emmanuel Levinas: The Genealogy of Ethics* (Warwick Studies in European Philosophy), New York: Routledge. doi:10.4324/9780203426821
-- –––, 2000, *The Hypocritical Imagination: Between Kant and Levinas* (Warwick Studies in European Philosophy), New York: Routledge. doi:10.4324/9780203187777
-- –––, 2002, *Appositions of Jacques Derrida and Emmanuel Levinas* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
-- Libertson, Joseph, 1982, *Proximity, Levinas, Blanchot, Bataille, and Communication* (Phaenomenologica 87), The Hague/Boston: M. Nijhoff.
-- Malka, Salomon, 2002, *Emmanuel Lévinas: la vie et la trace*, Paris: JC Lattès.
-- Manning, Robert John Sheffler, 1993, *Interpreting Otherwise than Heidegger: Emmanuel Levinas’s Ethics as First Philosophy*, Pittsburgh, PA: Duquesne University Press.
-- Marcus, Paul, 2008, *Being for the Other: Emmanuel Levinas, Ethical Living and Psychoanalysis* (Marquette Studies in Philosophy, 65), Milwaukee, WI: Marquette University Press.
-- Marion, Jean-Luc, 1986, *Prolégomènes à la charité*, second edition, Paris: Éditions la Différence. Translated as *Prolegomena to Charity* (Perspectives in Continental Philosophy 24), Stephen E. Lewis (trans.), New York: Fordham University Press, 2002.
-- –––, 1989, *Réduction et donation: recherches sur Husserl, Heidegger et la phénoménologie*, Paris: Presses universitaires de France. Translated as *Reduction and Givenness: Investigations of Husserl, Heidegger, and Phenomenology* (Northwestern University Studies in Phenomenology and Existential Philosophy), Thomas A. Carlson (trans.), Evanston, IL: Northwestern University Press, 1998.
-- Mensch, James R., 2015, *Levinas’s Existential Analytic: A Commentary on Totality and Infinity* (Studies in Phenomenology and Existential Philosophy), Chicago: Northwestern University Press.
-- Messina, Aïcha Liviana, 2018, *L’anarchie de la paix: Levinas et la philosophie politique* (CNRS philosophie), Paris: CNRS éditions.
-- Moati, Raoul, 2012 [2017], *Evénements nocturnes: essai sur Totalité et Infini* (Le bel aujourd’hui), Paris: Hermann. Translated as *Levinas and the Night of Being: A Guide to Totality and Infinity*, Daniel Wyche (trans.), New York: Fordham University Press, 2017.
-- Mole, Gary D., 1997, *Lévinas, Blanchot, Jabès: Figures of Estrangement* (Crosscurrents : Comparative Studies in European Literature and Philosophy), Gainesville, FL: University Press of Florida.
-- Morgan, Michael L., 2007, *Discovering Levinas*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511805240
-- –––, 2011, *The Cambridge Introduction to Emmanuel Levinas*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511921551
-- –––, 2016, *Levinas’s Ethical Politics* (The Helen and Martin Schwartz Lectures in Jewish Studies), Bloomington, IN: Indiana University Press.
-- Morrison, Glenn, 2013, *A Theology of Alterity: Levinas, Von Balthasar, and Trinitarian Praxis*, Pittsburgh, PA: Duquesne University Press.
-- Moten, Fred, 2018, *The Universal Machine* (Consent Not to Be a Single Being 3), Durham, NC: Duke University Press.
-- Murray, Jeffrey W., 2003, *Face to Face in Dialogue: Emmanuel Leninas and (the) Communication (of) Ethics*, Lanham, MD: University Press of America.
-- Ndayizigiye, Thaddée, 1997, *Réexamen éthique des droits de l’homme sous l’éclairage de la pensée d’Emmanuel Levinas* (Europäische Hochschulschriften Reihe 23, Theologie = Théologie = Theology 607), Bern: Lang.
-- Neendoor, Thomas, 1998, *Communion: An Ecclesiological Analysis of the Concept of Communion of the Thomas Christians in the Light of the Idea of Self in Emmanuel Levinas* (Pontifical Oriental Institute of Religious Studies 205), Kattayam, Kerala, India: Pontifical Oriental Institute of religious studies.
-- Newton, Adam Zachary, 2001, *The Fence and the Neighbor: Emmanuel Levinas, Yeshayahu Leibowitz, and Israel among the Nations* (SUNY Series in Jewish Philosophy), Albany, NY: State University of New York Press.
-- Nordmann, Sophie, 2017, *Levinas et la philosophie judéo-allemande* (Bibliothèque d’histoire de la philosophie. Nouvelle série), Paris: Librairie philosophique J. Vrin.
-- Oppenheim, Michael D., 1997, *Speaking/Writing of God: Jewish Philosophical Reflections on the Life with Others* (SUNY Series in Jewish Philosophy), Albany, NY: State University of New York Press.
-- Peperzak, Adriaan Theodoor, 1993, *To the Other: An Introduction to the Philosophy of Emmanuel Levinas* (Purdue University Series in the History of Philosophy), West Lafayette, IN: Purdue University Press.
-- –––, 1997, *Beyond: The Philosophy of Emmanuel Levinas* (Northwestern University Studies in Phenomenology & Existential Philosophy), Evanston, IL: Northwestern University Press.
-- Perez, Félix, 2016, *Apprendre à philosopher avec Levinas* (Apprendre à philosopher avec), Paris: Ellipses.
-- Perpich, Diane, 2008, *The Ethics of Emmanuel Levinas* (Cultural Memory in the Present), Stanford, CA: Stanford University Press.
-- Petrosino, Silvano and Jacques Rolland, 1984, *La vérité nomade: introduction à Emmanuel Lévinas* (Armillaire), Paris: Découverte.
-- Plant, Bob, 2005, *Wittgenstein and Levinas: Ethical and Religious Thought*, London/New York: Routledge. doi:10.4324/9780203023112
-- Plourde, Simonne, 1996, *Emmanuel Lévinas, altérité et responsabilité: guide de lecture* (La Nuit surveillée), Paris: Cerf.
-- Poirié, François, 1992,, *Emmanuel Lévinas* (Qui êtes-vous? 20), Lyon: La Manufacture.
-- Ponzio, Augusto, 1996, *Sujet et altérité sur Emmanuel Lévinas: suivi de deux dialogues avec Emmanuel Lévinas* (Philosophie en commun), Paris: L’Harmattan.
-- Puntel, Lorenz B., 2010 [2011], *Sein und Gott: ein systematischer Ansatz in Auseinandersetzung mit M. Heidegger, E. Lévinas und J.-L. Marion* (Philosophische Untersuchungen 26), Tübingen: Mohr Siebeck. Translated as *Being and God: A Systematic Approach in Confrontation with Martin Heidegger, Emmanuel Levinas, and Jean-Luc Marion*, Alan White (trans.), Evanston, IL: Northwestern University Press, 2011.
-- Purcell, Michael, 1998, *Mystery and Method: The Other in Rahner and Levinas*, Milwaukee, WI: Marquette University Press.
-- Putnam, Hilary, 2008, *Jewish Philosophy as a Guide to Life: Rosenzweig, Buber, Levinas, Wittgenstein* (The Helen and Martin Schwartz Lectures in Jewish Studies), Bloomington, IN: Indiana University Press.
-- Rabinovich, Silvana, 2003, *La trace dans le palimpseste: lectures de Levinas* (La philosophie en commun), Paris: L’Harmattan.
-- Rae, Gavin, 2016, *The Problem of Political Foundations in Carl Schmitt and Emmanuel Levinas*, London: Palgrave Macmillan UK. doi:10.1057/978-1-137-59168-5
-- Ricœur, Paul, 1990 [1992], *Soi-même comme un autre* (Ordre philosophique), Paris: Seuil. Translated as *Oneself as Another*, Kathleen Blamey (trans.), Chicago: University of Chicago Press, 1992.
-- –––, 1997, *Autrement: lecture d’Autrement qu’être, ou, au-delà de l’essence d’Emmanuel Levinas* (Collection Les essais du Collège international de philosophie), Paris: Presses universitaires de France.
-- Robbins, Jill, 1991, *Prodigal Son/Elder Brother: Interpretation and Alterity in Augustine, Petrarch, Kafka, Levinas* (Religion and Postmodernism), Chicago: University of Chicago Press.
-- –––, 1999, *Altered Reading: Levinas and Literature*, Chicago: University of Chicago Press.
-- Rolland, Jacques, 2000, *Parcours de l’autrement: lecture d’Emmanuel Lévinas* (Epiméthée), Paris: Presses universitaires de France.
-- Rose, Gillian, 1992, *The Broken Middle: Out of Our Ancient Society*, Oxford/Cambridge, MA: Blackwell.
-- –––, 1993, *Judaism and Modernity: Philosophical Essays*, Cambridge, MA: Blackwell.
-- Rychter, Ewa, 2004, *(Un)Saying the Other: Allegory and Irony in Emmanuel Levinas’s Ethical Language* (Literary and Cultural Theory 17), New York: Lang.
-- Saint-Cheron, Michaël de, 2006 [2010], *Entretiens avec Emmanuel Levinas, 1992–1994: suivis de, Levinas entre philosophie et pensée juive*, Paris, France: Livre de poche. Translated as *Conversations with Emmanuel Levinas, 1983–1994*, Gary D. Mole (trans.), Pittsburgh, PA: Duquesne University Press, 2010.
-- Salanskis, Jean-Michel, 2006, *Levinas vivant* (L’arbre de Judée 13), Paris: Belles lettres.
-- Saracino, Michele, 2003, *On Being Human: A Conversation with Lonergan and Levinas* (Marquette Studies in Theology 35), Milwaukee, WI: Marquette University Press.
-- Schroeder, Brian, 1996, *Altared Ground: : Levinas, History, and Violence*, 0 edition, New York/London: Routledge. doi:10.4324/9780203760529
-- Sealey, Kris, 2013, *Moments of Disruption: Levinas, Sartre, and the Question of Transcendence*, Albany, NY: State University of New York Press.
-- Sebbah, François-David, 2000, *Lévinas: ambiguïtés de l’altérité* (Figures du savoir 28), Paris: Les Belles Lettres.
-- –––, 2001 [2012], *L’épreuve de la limite: Derrida, Henry, Levinas et la phénoménologie* (Bibliothèque du Collège international de philosophie), Paris: Presses universitaires de France. Translated as *Testing the Limit: Derrida, Henry, Levinas, and the Phenomenological Tradition* (Cultural Memory in the Present), Stephen Barker (trans.), Stanford, CA: Stanford University Press.
-- –––, 2009, *Lévinas et le contemporain: les préoccupations de l’heure*, Besançon: Solitaires intempestifs.
-- –––, 2018a, *L’éthique du survivant: Levinas, une philosophie de la débâcle* (Collection Humanités-hominités), Nanterre: Presses universitaires de Paris Nanterre. [[Sebbah 2018 available online](https://books.openedition.org/pupo/9703)]
-- –––, 2018b, “L’éthique comme culpabilité du survivant”, in Sebbah 2018a: 39–57 (ch. 2).
-- Seong, ShinHyung, 2018, *Otherness and Ethics: An Ethical Discourse of Levinas and Confucius (Kongzi)*, Eugene, OR: Wipf & Stock.
-- Severson, Eric R., 2013, *Levinas’s Philosophy of Time: Gift, Responsibility, Diachrony, Hope*, Pittsburgh, PA: Duquesne University Press.
-- Shepherd, Andrew, 2014, *The Gift of the Other: Levinas, Derrida, and a Theology of Hospitality* (Princeton Theological Monographs Series 207), Eugene, OR: Pickwick Publications.
-- Simmons, William Paul, 2003, *An-Archy and Justice: An Introduction to Emmanuel Levinas’s Political Thought*, Lanham, MD: Lexington Books.
-- Smith, Michael B., 2005, *Toward the Outside: Concepts and Themes in Emmanuel Levinas*, Pittsburgh, PA: Duquesne University Press.
-- Smith, Steven G., 1983, *The Argument to the Other: Reason beyond Reason in the Thought of Karl Barth and Emmanuel Levinas* (American Academy of Religion Academy Series 42), Chico, CA: Scholars Press.
-- Sparrow, Tom, 2013, *Levinas Unhinged*, Alresford, Hants: Zero Books/John Hunt Publishing.
-- Srajek, Martin C., 1998, *In the Margins of Deconstruction: Jewish Conceptions of Ethics in Emmanuel Levinas and Jacques Derrida* (Contributions to Phenomenology 32), Dordrecht/Boston: Kluwer Academic Publishers. doi:10.1007/978-94-011-5198-6
-- Sandford, Stella, 2000, *The Metaphysics of Love: Gender and Transcendence in Levinas*, New Brunswick, NJ: Athlone Press.
-- Stone, Ira F., 1998, *Reading Levinas/Reading Talmud: An Introduction*, Philadelphia: Jewish Publication Society.
-- Stone, Matthew, 2016, *Levinas, Ethics and Law*, Edinburgh: Edinburgh University Press.
-- Strasser, Stephan, 1978, *Jenseits von Sein und Zeit: eine Einführung in Emmanuel Levinas’ Philosophie* (Phaenomenologica 78), Den Haag: M. Nijhoff.
-- Strasser, Stephan, 1983, “Emmanuel Levinas: Ethik als erste Philosophie”, in Bernhard Waldenfels’ *Phänomenologie in Frankreich* (Suhrkamp taschenbuch wissenschaft 644), Berlin: Suhrkamp, 218–265 (ch. 4).
-- Theunissen, Michael, 1965 [1984], *Der Andere: Studien zur Sozialontologie der Gegenwart*, Berlin: de Gruyter. Second edition 1977. Translated as *The Other: Studies in the Social Ontology of Husserl, Heidegger, Sartre, and Buber* (Studies in Contemporary German Social Thought), Christopher Macann (trans.), Cambridge, MA: MIT Press, 1984.
-- Tahmasebi-Birgani, Victoria, 2014, *Emmanuel Levinas and the Politics of Non-Violence*, Toronto: University of Toronto Press.
-- Thomas, Elisabeth Louise, 2004, *Emmanuel Levinas: Ethics, Justice, and the Human beyond Being* (Studies in Philosophy), London/New York: Routledge. doi:10.4324/9780203504970
-- Todd, Sharon, 2003, *Learning from the Other: Levinas, Psychoanalysis, and Ethical Possibilities in Education* (SUNY Series, Second Thoughts), Albany, NY: State University of New York Press.
-- Topolski, Anya, 2015, *Arendt, Levinas and a Politics of Relationality* (Reframing the Boundaries), London: Rowman & Littlefield International. doi:10.5040/9798881809720
-- Toumayan, Alain P., 2004, *Encountering the Other: The Artwork and the Problem of Difference in Blanchot and Levinas*, Pittsburgh, PA: Duquesne University Press.
-- Vasseleu, Cathryn, 1998, *Textures of Light: Vision and Touch in Irigaray, Levinas, and Merleau-Ponty* (Warwick Studies in European Philosophy), London/New York: Routledge. doi:10.4324/9780203047705
-- Veling, Terry A., 2014, *For You Alone: Emmanuel Levinas and the Answerable Life*, Eugene, OR: Cascade Books.
-- Wall, Thomas Carl, 1999, *Radical Passivity: Lévinas, Blanchot, and Agamben*, New York: State University of New York Press.
-- Wehrs, Donald R., 2013, *Levinas and Twentieth-Century Literature: Ethics and the Reconstitution of Subjectivity*, Newark, NJ: University of Delaware Press.
-- Westphal, Merold, 2008, *Levinas and Kierkegaard in Dialogue* (Indiana Series in the Philosophy of Religion), Bloomington, IN: Indiana University Press.
-- Winkler, Rafael, 2018, *Philosophy of Finitude: Heidegger, Levinas, and Nietzsche*, London: Bloomsbury Academic.
-- Wolff, Ernst, 2007, *De l’ethique à la justice: langage et politique dans la philosophie de Lévinas* (Phaenomenologica 183), Dordrecht: Springer. doi:10.1007/978-1-4020-6122-6
-- Wolfson, Elliot R., 2014, *Giving beyond the Gift: Apophasis and Overcoming Theomania*, New York: Fordham University Press. doi:10.5422/fordham/9780823255702.001.0001
-- –––, 2025, *Nocturnal Seeing: Hopelessness of Hope and Philosophical Gnosis in Susan Taubes, Gillian Rose, and Edith Wyschogrod* (Cultural Memory in the Present book series), Stanford, California: Stanford University Press. doi:10.1515/9781503640979
-- Wyschogrod, Edith, 1974 [2000], *Emmanuel Levinas: The Problem of Ethical Metaphysics*, The Hague: Nijhoff. Second edition, New York: Fordham University Press, 2000.
-- Zielinski, Agata, 2002, *Lecture de Merleau-Ponty et Levinas: le corps, le monde, l’autre* (Philosophie d’aujourd’hui), Paris: Presses universitaires de France.
-- Zimmermann, Nigel, 2013, *Levinas and Theology* (Philosophy and Theology Series), London ; New York: Bloomsbury.
+* Ajzenstat [Eisenstadt], Oona, 2001, *Driven Back to the Text: The Premodern Sources of Levinas’ Postmodernism*, Pittsburgh, PA: Duquesne University Press.
+* Alford, C. Fred, 2002, *Levinas, the Frankfurt School, and Psychoanalysis* (Disseminations), Middletown, CT: Wesleyan University Press.
+* Allen, Sarah, 2009, *The Philosophical Sense of Transcendence: Levinas and Plato on Loving beyond Being*, Pittsburgh, PA: Duquesne University Press.
+* Arnett, Ronald C., 2017, *Levinas’s Rhetorical Demand: The Unending Obligation of Communication Ethics*, Carbondale, IL: Southern Illinois University Press.
+* Awerkamp, Don, 1977, *Emmanuel Levinas: Ethics and Politics* (Studies in Modern Philosophy), New York: Revisionist Press.
+* Bailhache, Gérard, 1994, *Le sujet chez Emmanuel Levinas: fragilité et subjectivité* (Philosophie d’aujourd’hui), Paris: Presses universitaires de France.
+* Banon, David, 2022, *De l’être à la lettre: philosophie et judaïsme dans l’œuvre d’Emmanuel Levinas* (Collection “Le bel aujourd’hui”), Paris: Hermann.
+* Basterra, Gabriela, 2015, *The Subject of Freedom: Kant, Levinas*, New York: Fordham University Press. doi:10.5422/fordham/9780823265145.001.0001
+* Batnitzky, Leora, 2006, *Leo Strauss and Emmanuel Levinas: Philosophy and the Politics of Revelation*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511499050
+* Bauman, Zygmunt, 1993, *Postmodern Ethics*, Oxford/Cambridge, MA: Blackwell Publishers.
+* Benso, Silvia, 2000, *The Face of Things: A Different Side of Ethics* (SUNY Series in Contemporary Continental Philosophy), Albany, NY: State University of New York Press.
+* Bensussan, Gérard, 2008, *Éthique et expérience: Levinas politique* (Philosophie, d’autre part), Strasbourg: Phocide.
+* Bergo, Bettina, 1999, *Levinas between Ethics and Politics: For the Beauty That Adorns the Earth* (Phaenomenologica 152), Dordrecht/Boston: Kluwer Academic. doi:10.1007/978-94-017-2077-9
+* –––, 2025, *Emmanual Levinas: Essays on Phenomenology, Hermeneutics, and Jewish Thought* (Supplements to *The Journal of Jewish Thought and Philosophy*, 40), Leiden: Brill Publishers.
+* Bloechl, Jeffrey, 2000, *Liturgy of the Neighbor: Emmanuel Levinas and the Religion of Responsibility*, Pittsburgh, PA: Duquesne University Press.
+* –––, 2022, *Levinas and the Primacy of the Ethical: Philosophy as Prophecy*, Evanston, IL: Northwestern University Press.
+* Botwinick, Aryeh, 2014, *Emmanuel Lévinas and the Limits to Ethics: A Critique and a Re-Appropriation* (Routledge Jewish Studies Series), London/New York: Routledge. doi:10.4324/9781315879918
+* Brezis, David, 2012, *Levinas et le tournant sacrificiel* (Le Bel aujourd’hui), Paris: Hermann.
+* Burggraeve, Roger, 1985, *From Self-Development to Solidarity: An Ethical Reading of Human Desire in Its Socio-Political Relevance According to Emmanuel Levinas*, Leuven: Peeters.
+* –––, 1990 [2002], *Levinas over vrede en mensenrechten: met vier essays van Emmanuel Levinas vertaald door Gertrude Schellens*, Leuven: Acco. Translated as *The Wisdom of Love in the Service of Love: Emmanuel Levinas on Justice, Peace, and Human Rights* (Marquette Studies in Philosophy 29), Jeffrey Bloechl (trans.), Milwaukee: Marquette University Press, 2002.
+* Calin, Rodolphe and François-David Sebbah, 2002, *Le vocabulaire de Lévinas*, Paris: Ellipses.
+* Caputo, John D., 1993, *Against Ethics: Contributions to a Poetics of Obligation with Constant Reference to Deconstruction* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
+* Caygill, Howard, 2002, *Levinas and the Political* (Thinking the Political), London/New York: Routledge. doi:10.4324/9780203994573
+* Cederberg, Carl, 2010, *Resaying the Human: Levinas beyond Humanism and Antihumanism*, PhD thesis, Södertörn, (Sweden): Södertörns högskola.
+* Chalier, Catherine, 1982, *Judaïsme et Altérité* (Collection “Les Dix Paroles”), Lagrasse: Verdier.
+* –––, 1987, *La persévérance du mal* (Nuit surveillée), Paris: Editions du Cerf.
+* –––, 1993, *Lévinas: l’utopie de l’humain* (Présence du judaïsme), Paris: Éditions Albin Michel.
+* –––, 1998 [2002], *Pour une morale au-delà du savoir: Kant et Levinas* (Bibliothèque Albin Michel idées), Paris: Albin Michel. Translated as *What Ought I to Do? Morality in Kant and Levinas*, Jane Marie Todd (trans.), Ithaca, NY: Cornell University Press, 2002.
+* –––, 2002, *La trace de l’infini: Emmanuel Levinas et la source hébraïque* (Philosophie & théologie), Paris: Cerf.
+* Champagne, Roland A., 1998, *The Ethics of Reading According to Emmanuel Levinas* (Chiasma 7), Amsterdam: Rodopi.
+* Chanter, Tina, 2001, *Time, Death, and the Feminine: Levinas with Heidegger*, Stanford, CA: Stanford University Press.
+* Ciaramelli, Fabio, 1989, *Transcendance et éthique: essai sur Lévinas*, Brussels: Éditions Ousia.
+* Coe, Cynthia D., 2018, *Levinas and the Trauma of Responsibility: The Ethical Significance of Time* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
+* Cohen, Richard A., 1994, *Elevations: The Height of the Good in Rosenzweig and Lévinas* (Chicago Studies in the History of Judaism), Chicago: University of Chicago Press.
+* –––, 2001, *Ethics, Exegesis, and Philosophy: Interpretation after Levinas*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511488238
+* –––, 2016, *Out of Control: Confrontations between Spinoza and Levinas* (SUNY Series in Contemporary Jewish Thought), New York: State University of New York Press.
+* Craig, Megan, 2010, *Levinas and James: Toward a Pragmatic Phenomenology* (American Philosophy), Bloomington, IN: Indiana University Press.
+* Critchley, Simon, 1992, *The Ethics of Deconstruction: Derrida and Levinas*, Oxford/Cambridge, MA: Blackwell. Second edition, Edinburgh: Edinburgh University Press, 1999.
+* –––, 1999a, *Ethics, Politics, Subjectivity: Essays on Derrida, Levinas and Contemporary French Thought*, London/New York: Verso.
+* –––, 2015, *The Problem with Levinas*, Alexis Dianda (ed.), Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780198738763.001.0001
+* Davis, Colin, 1996, *Levinas: An Introduction*, Notre Dame, IN: University of Notre Dame Press.
+* De Bauw, Christine, 1997, *L’envers du sujet: Lire autrement Emmanuel Levinas*, Paris: Vrin, Éditions Ousia.
+* De Boer, Theo, 1997, *The Rationality of Transcendence: Studies in the Philosophy of Emmanuel Levinas* (Amsterdam Studies in Jewish Thought 4), Amsterdam: J.C. Gieben.
+* De Vries, Hent, 1989 [2005], *Theologie im pianissimo: Zur Aktualität der Denkfiguren Adornos und Levinas* (Studies in philosophical theology), Kampen: J.H. Kok. Translated as *Minimal Theologies: Critiques of Secular Reason in Adorno and Levinas*, Geoffrey Hale (trans.), Baltimore: Johns Hopkins University Press, 2005. doi:10.1353/book.72145
+* Derrida, Jacques, 1997 [1999], *Adieu à Emmanuel Lévinas* (Incises), Paris: Galilée. Translated as *Adieu to Emmanuel Levinas* (Meridian, Crossing Aesthetics), Pascale-Anne Brault and Michael Naas (trans), Stanford, CA: Stanford University Press, 1999.
+* Diprose, Rosalyn, 2002, *Corporeal Generosity: On Giving with Nietzsche, Merleau-Ponty, and Levinas* (SUNY Series in Gender Theory), Albany, NY: State University of New York Press.
+* Drabinski, John E., 2001, *Sensibility and Singularity: The Problem of Phenomenology in Levinas* (SUNY Series in Contemporary Continental Philosophy), Albany, NY: State University of New York Press.
+* –––, 2011, *Levinas and the Postcolonial: Race, Nation, Other*, Edinburgh: Edinburgh University Press.
+* Dudiak, Jeffrey, 2001, *The Intrigue of Ethics: A Reading of the Idea of Discourse in the Thought of Emmanuel Lévinas* (Perspectives in Continental Philosophy, 18), New York: Fordham University Press. doi:10.5422/fso/9780823220922.001.0001
+* Duncan, Diane Moira, 2001, *The Pre-Text of Ethics: On Derrida and Levinas* (Studies in Theoretical and Applied Ethics 4), New York: Peter Lang.
+* Eaglestone, Robert, 1997, *Ethical Criticism: Reading after Levinas*, Edinburgh: Edinburgh University Press.
+* Eskin, Michael, 2000, *Ethics and Dialogue: In the Works of Levinas, Bakhtin, Mandel’shtam, and Celan*, New York: Oxford University Press. doi:10.1093/oso/9780198159926.001.0001
+* Faessler, Marc, 2021, *L’anarchie de Dieu: dans les pas d’Emmanuel Levinas* (Collection “Le bel aujourd’hui”), Paris: Hermann.
+* Fagenblat, Michael, 2010, *A Covenant of Creatures: Levinas’s Philosophy of Judaism* (Cultural Memory in the Present), Stanford, CA: Stanford University Press.
+* Feron, Etienne, 1992, *De l’idée de transcendance à la question du langage: l’itinéraire philosophique de Levinas* (Collection Krisis), Grenoble: Éditions Jérôme Millon.
+* Finkielkraut, Alain, 1984, *La sagesse de l’amour: essai*, Paris: Gallimard.
+* Forthomme, Bernard, 1979, *Une philosophie de la transcendance: la métaphysique d’Emmanuel Lévinas*, Paris: Pensée universelle.
+* Forthomme, Bernard and Jad Hatem, 1996, *Affectivité et altérité selon Lévinas et Henry*, Paris: Cariscript.
+* Franck, Didier, 2008, *L’un-pour-l’autre: Levinas et la signification* (Epiméthée), Paris: Presses universitaires de France.
+* Frost, Tom, 2022, *Law, Relationality and the Ethical Life: Agamben and Levinas* (Law and Politics: Continental Perspectives), Abingdon/New York: Routledge. doi:10.4324/9781315191447
+* Fryer, David Ross, 2020, *Intervention of the Other*, New York: Other Press.
+* Gaston, Sean, 2005, *Derrida and Disinterest* (Continuum Studies in Continental Philosophy), London/New York: Continuum. doi:10.5040/9781472546364
+* Gauthier, David J., 2011, *Martin Heidegger, Emmanuel Levinas, and the Politics of Dwelling*, Lanham, MD: Lexington Books.
+* Gibbs, Robert, 1992, *Correlations in Rosenzweig and Levinas*, Princeton, NJ: Princeton University Press.
+* –––, 2000, *Why Ethics? Signs of Responsibilities*, Princeton, NJ: Princeton University Press.
+* Goldwyn, Elisabeth, 2011 [2015], *Reṿaḥ Ben Ha-Otiyot: Shiʻuraṿ Ha-Talmudiyim Shel Leṿinas, Hatʼamah Ben Tsurah Ṿe-Tokhen* (Sifriyat “Helal Ben-Ḥayim”. Le-Madaʻe Ha-Yahadut), Bene Beraḳ: ha-Ḳibuts ha-meʼuḥad. Translated as *Reading between the Lines: Form and Content in Levinas’s Talmudic Readings*, Rachel Kessel (trans.), Pittsburgh, PA: Duquesne University Press, 2015.
+* Guenther, Lisa, 2006, *The Gift of the Other: Levinas and the Politics of Reproduction* (SUNY Series in Gender Theory), Albany, NY: State University of New York Press.
+* Guibal, Francis and Stanislas Breton (eds), 1986, *Altérités: Jacques Derrida et Pierre-Jean Labarrière*, Paris: Éditions Osiris.
+* Habib, Stéphane, 1998, *La responsabilité chez Sartre et Lévinas* (Collection L’ouverture philosophique), Paris: L’Harmattan.
+* –––, 2005, *Levinas et Rosenzweig: philosophies de la révélation* (Philosophie d’aujourd’hui), Paris: Presses universitaires de France.
+* Hammerschlag, Sarah, 2010, *The Figural Jew: Politics and Identity in Postwar French Thought* (Religion and Postmodernism), Chicago: University of Chicago Press.
+* –––, 2016, *Broken Tablets: Levinas, Derrida, and the Literary Afterlife of Religion*, New York: Columbia University Press.
+* Hand, Seán, 2009, *Emmanuel Levinas* (Routledge Critical Thinkers), London/New York: Routledge. doi:10.4324/9780203888056
+* Handelman, Susan A., 1991, *Fragments of Redemption: Jewish Thought and Literary Theory in Benjamin, Scholem, and Levinas* (Jewish Literature and Culture), Bloomington, IN: Indiana University Press.
+* Hayat, Pierre, 1995, *Emmanuel Levinas, éthique et société* (Collection Philosophie, épistémologie), Paris: Editions Kimé.
+* –––, 1997, *Individualisme éthique et philosophie chez Levinas* (Collection Philosophie, épistémologie), Paris: Editions Kimé.
+* Hendley, Steve, 2000, *From Communicative Action to the Face of the Other: Levinas and Habermas on Language, Obligation, and Community*, Lanham, MD: Lexington Books.
+* Herzog, Annabel, 2020, *Levinas’s Politics: Justice, Mercy, Universality* (Haney Foundation Series), Philadelphia: University of Pennsylvania Press. doi:10.9783/9780812296808
+* Hutchens, Benjamin C., 2004, *Levinas: A Guide for the Perplexed*, New York/London: Continuum.
+* Hyde, Michael J., 2001, *The Call of Conscience: Heidegger and Levinas: Rhetoric and the Euthanasia Debate* (Studies in Rhetoric/Communication), Columbia, SC: University of South Carolina Press.
+* Katz, Claire Elise, 2003, *Levinas, Judaism, and the Feminine: The Silent Footsteps of Rebecca* (Indiana Series in the Philosophy of Religion), Bloomington, IN: Indiana University Press.
+* Kavka, Martin, 2004, *Jewish Messianism and the History of Philosophy*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511499098
+* Kayser, Paulette, 2000, *Emmanuel Levinas: la trace du féminin* (Philosophie d’aujourd’hui), Paris: Presses universitaires de France.
+* Kearney, Richard, 1984, *Dialogues with Contemporary Continental Thinkers: The Phenomenological Heritage: Paul Ricoeur, Emmanuel Levinas, Herbert Marcuse, Stanislas Breton, Jacques Derrida*, Manchester, UK/Dover, NH: Manchester University Press.
+* Keenan, Dennis King, 1999, *Death and Responsibility: The “Work” of Levinas* (SUNY Series in Contemporary Continental Philosophy), Albany, NY: State University of New York Press.
+* Kenaan, Hagi, 2012, *Visage(s): une autre éthique du regard après Levinas* (Philosophie imaginaire), Colette Salem (trans.), Paris: Éditions de l’Éclat.
+* Kleinberg, Ethan, 2021, *Emmanuel Levinas’s Talmudic Turn: Philosophy and Jewish Thought* (Cultural Memory in the Present), Stanford, CA: Stanford University Press.
+* Kosky, Jeffrey L., 2001, *Levinas and the Philosophy of Religion* (Indiana Series in the Philosophy of Religion), Bloomington, IN: Indiana University Press.
+* Krewani, Wolfgang Nikolaus, 1992, *Emmanuel Lévinas: Denker des Anderen* (Kolleg Philosophie), Freiburg (Breisgau): Alber.
+* Kunz, George, 1998, *The Paradox of Power and Weakness: Levinas and an Alternative Paradigm for Psychology* (SUNY Series, Alternatives in Psychology), Albany, NY: State University of New York Press.
+* Large, William, 2015, *Levinas’ ‘Totality and Infinity’* (Reader’s Guides), London: Bloomsbury Academic.
+* Laruelle, François, 1986, *Les philosophies de la diffʹerence: introduction critique* (Philosophie d’aujourd’hui), Paris: Presses Universitaires de France.
+* Lazaroff, Alan, 2002, *Nietzsche, Buber, Levinas: Judaism as Relational Religion* (Occasional Papers in Jewish History and Thought, 23),, New York: Hunter College of the City University of New York / Temple Israel.
+* Lescourret, Marie-Anne, 1994, *Emmanuel Levinas*, Paris: Flammarion.
+* Llewelyn, John, 1991, *The Middle Voice of Ecological Conscience: A Chiasmic Reading of Responsibility in the Neighbourhood of Levinas, Heidegger, and Others*, New York: St. Martin’s Press.
+* –––, 1995, *Emmanuel Levinas: The Genealogy of Ethics* (Warwick Studies in European Philosophy), New York: Routledge. doi:10.4324/9780203426821
+* –––, 2000, *The Hypocritical Imagination: Between Kant and Levinas* (Warwick Studies in European Philosophy), New York: Routledge. doi:10.4324/9780203187777
+* –––, 2002, *Appositions of Jacques Derrida and Emmanuel Levinas* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
+* Libertson, Joseph, 1982, *Proximity, Levinas, Blanchot, Bataille, and Communication* (Phaenomenologica 87), The Hague/Boston: M. Nijhoff.
+* Malka, Salomon, 2002, *Emmanuel Lévinas: la vie et la trace*, Paris: JC Lattès.
+* Manning, Robert John Sheffler, 1993, *Interpreting Otherwise than Heidegger: Emmanuel Levinas’s Ethics as First Philosophy*, Pittsburgh, PA: Duquesne University Press.
+* Marcus, Paul, 2008, *Being for the Other: Emmanuel Levinas, Ethical Living and Psychoanalysis* (Marquette Studies in Philosophy, 65), Milwaukee, WI: Marquette University Press.
+* Marion, Jean-Luc, 1986, *Prolégomènes à la charité*, second edition, Paris: Éditions la Différence. Translated as *Prolegomena to Charity* (Perspectives in Continental Philosophy 24), Stephen E. Lewis (trans.), New York: Fordham University Press, 2002.
+* –––, 1989, *Réduction et donation: recherches sur Husserl, Heidegger et la phénoménologie*, Paris: Presses universitaires de France. Translated as *Reduction and Givenness: Investigations of Husserl, Heidegger, and Phenomenology* (Northwestern University Studies in Phenomenology and Existential Philosophy), Thomas A. Carlson (trans.), Evanston, IL: Northwestern University Press, 1998.
+* Mensch, James R., 2015, *Levinas’s Existential Analytic: A Commentary on Totality and Infinity* (Studies in Phenomenology and Existential Philosophy), Chicago: Northwestern University Press.
+* Messina, Aïcha Liviana, 2018, *L’anarchie de la paix: Levinas et la philosophie politique* (CNRS philosophie), Paris: CNRS éditions.
+* Moati, Raoul, 2012 [2017], *Evénements nocturnes: essai sur Totalité et Infini* (Le bel aujourd’hui), Paris: Hermann. Translated as *Levinas and the Night of Being: A Guide to Totality and Infinity*, Daniel Wyche (trans.), New York: Fordham University Press, 2017.
+* Mole, Gary D., 1997, *Lévinas, Blanchot, Jabès: Figures of Estrangement* (Crosscurrents : Comparative Studies in European Literature and Philosophy), Gainesville, FL: University Press of Florida.
+* Morgan, Michael L., 2007, *Discovering Levinas*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511805240
+* –––, 2011, *The Cambridge Introduction to Emmanuel Levinas*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511921551
+* –––, 2016, *Levinas’s Ethical Politics* (The Helen and Martin Schwartz Lectures in Jewish Studies), Bloomington, IN: Indiana University Press.
+* Morrison, Glenn, 2013, *A Theology of Alterity: Levinas, Von Balthasar, and Trinitarian Praxis*, Pittsburgh, PA: Duquesne University Press.
+* Moten, Fred, 2018, *The Universal Machine* (Consent Not to Be a Single Being 3), Durham, NC: Duke University Press.
+* Murray, Jeffrey W., 2003, *Face to Face in Dialogue: Emmanuel Leninas and (the) Communication (of) Ethics*, Lanham, MD: University Press of America.
+* Ndayizigiye, Thaddée, 1997, *Réexamen éthique des droits de l’homme sous l’éclairage de la pensée d’Emmanuel Levinas* (Europäische Hochschulschriften Reihe 23, Theologie = Théologie = Theology 607), Bern: Lang.
+* Neendoor, Thomas, 1998, *Communion: An Ecclesiological Analysis of the Concept of Communion of the Thomas Christians in the Light of the Idea of Self in Emmanuel Levinas* (Pontifical Oriental Institute of Religious Studies 205), Kattayam, Kerala, India: Pontifical Oriental Institute of religious studies.
+* Newton, Adam Zachary, 2001, *The Fence and the Neighbor: Emmanuel Levinas, Yeshayahu Leibowitz, and Israel among the Nations* (SUNY Series in Jewish Philosophy), Albany, NY: State University of New York Press.
+* Nordmann, Sophie, 2017, *Levinas et la philosophie judéo-allemande* (Bibliothèque d’histoire de la philosophie. Nouvelle série), Paris: Librairie philosophique J. Vrin.
+* Oppenheim, Michael D., 1997, *Speaking/Writing of God: Jewish Philosophical Reflections on the Life with Others* (SUNY Series in Jewish Philosophy), Albany, NY: State University of New York Press.
+* Peperzak, Adriaan Theodoor, 1993, *To the Other: An Introduction to the Philosophy of Emmanuel Levinas* (Purdue University Series in the History of Philosophy), West Lafayette, IN: Purdue University Press.
+* –––, 1997, *Beyond: The Philosophy of Emmanuel Levinas* (Northwestern University Studies in Phenomenology & Existential Philosophy), Evanston, IL: Northwestern University Press.
+* Perez, Félix, 2016, *Apprendre à philosopher avec Levinas* (Apprendre à philosopher avec), Paris: Ellipses.
+* Perpich, Diane, 2008, *The Ethics of Emmanuel Levinas* (Cultural Memory in the Present), Stanford, CA: Stanford University Press.
+* Petrosino, Silvano and Jacques Rolland, 1984, *La vérité nomade: introduction à Emmanuel Lévinas* (Armillaire), Paris: Découverte.
+* Plant, Bob, 2005, *Wittgenstein and Levinas: Ethical and Religious Thought*, London/New York: Routledge. doi:10.4324/9780203023112
+* Plourde, Simonne, 1996, *Emmanuel Lévinas, altérité et responsabilité: guide de lecture* (La Nuit surveillée), Paris: Cerf.
+* Poirié, François, 1992,, *Emmanuel Lévinas* (Qui êtes-vous? 20), Lyon: La Manufacture.
+* Ponzio, Augusto, 1996, *Sujet et altérité sur Emmanuel Lévinas: suivi de deux dialogues avec Emmanuel Lévinas* (Philosophie en commun), Paris: L’Harmattan.
+* Puntel, Lorenz B., 2010 [2011], *Sein und Gott: ein systematischer Ansatz in Auseinandersetzung mit M. Heidegger, E. Lévinas und J.-L. Marion* (Philosophische Untersuchungen 26), Tübingen: Mohr Siebeck. Translated as *Being and God: A Systematic Approach in Confrontation with Martin Heidegger, Emmanuel Levinas, and Jean-Luc Marion*, Alan White (trans.), Evanston, IL: Northwestern University Press, 2011.
+* Purcell, Michael, 1998, *Mystery and Method: The Other in Rahner and Levinas*, Milwaukee, WI: Marquette University Press.
+* Putnam, Hilary, 2008, *Jewish Philosophy as a Guide to Life: Rosenzweig, Buber, Levinas, Wittgenstein* (The Helen and Martin Schwartz Lectures in Jewish Studies), Bloomington, IN: Indiana University Press.
+* Rabinovich, Silvana, 2003, *La trace dans le palimpseste: lectures de Levinas* (La philosophie en commun), Paris: L’Harmattan.
+* Rae, Gavin, 2016, *The Problem of Political Foundations in Carl Schmitt and Emmanuel Levinas*, London: Palgrave Macmillan UK. doi:10.1057/978-1-137-59168-5
+* Ricœur, Paul, 1990 [1992], *Soi-même comme un autre* (Ordre philosophique), Paris: Seuil. Translated as *Oneself as Another*, Kathleen Blamey (trans.), Chicago: University of Chicago Press, 1992.
+* –––, 1997, *Autrement: lecture d’Autrement qu’être, ou, au-delà de l’essence d’Emmanuel Levinas* (Collection Les essais du Collège international de philosophie), Paris: Presses universitaires de France.
+* Robbins, Jill, 1991, *Prodigal Son/Elder Brother: Interpretation and Alterity in Augustine, Petrarch, Kafka, Levinas* (Religion and Postmodernism), Chicago: University of Chicago Press.
+* –––, 1999, *Altered Reading: Levinas and Literature*, Chicago: University of Chicago Press.
+* Rolland, Jacques, 2000, *Parcours de l’autrement: lecture d’Emmanuel Lévinas* (Epiméthée), Paris: Presses universitaires de France.
+* Rose, Gillian, 1992, *The Broken Middle: Out of Our Ancient Society*, Oxford/Cambridge, MA: Blackwell.
+* –––, 1993, *Judaism and Modernity: Philosophical Essays*, Cambridge, MA: Blackwell.
+* Rychter, Ewa, 2004, *(Un)Saying the Other: Allegory and Irony in Emmanuel Levinas’s Ethical Language* (Literary and Cultural Theory 17), New York: Lang.
+* Saint-Cheron, Michaël de, 2006 [2010], *Entretiens avec Emmanuel Levinas, 1992–1994: suivis de, Levinas entre philosophie et pensée juive*, Paris, France: Livre de poche. Translated as *Conversations with Emmanuel Levinas, 1983–1994*, Gary D. Mole (trans.), Pittsburgh, PA: Duquesne University Press, 2010.
+* Salanskis, Jean-Michel, 2006, *Levinas vivant* (L’arbre de Judée 13), Paris: Belles lettres.
+* Saracino, Michele, 2003, *On Being Human: A Conversation with Lonergan and Levinas* (Marquette Studies in Theology 35), Milwaukee, WI: Marquette University Press.
+* Schroeder, Brian, 1996, *Altared Ground: : Levinas, History, and Violence*, 0 edition, New York/London: Routledge. doi:10.4324/9780203760529
+* Sealey, Kris, 2013, *Moments of Disruption: Levinas, Sartre, and the Question of Transcendence*, Albany, NY: State University of New York Press.
+* Sebbah, François-David, 2000, *Lévinas: ambiguïtés de l’altérité* (Figures du savoir 28), Paris: Les Belles Lettres.
+* –––, 2001 [2012], *L’épreuve de la limite: Derrida, Henry, Levinas et la phénoménologie* (Bibliothèque du Collège international de philosophie), Paris: Presses universitaires de France. Translated as *Testing the Limit: Derrida, Henry, Levinas, and the Phenomenological Tradition* (Cultural Memory in the Present), Stephen Barker (trans.), Stanford, CA: Stanford University Press.
+* –––, 2009, *Lévinas et le contemporain: les préoccupations de l’heure*, Besançon: Solitaires intempestifs.
+* –––, 2018a, *L’éthique du survivant: Levinas, une philosophie de la débâcle* (Collection Humanités-hominités), Nanterre: Presses universitaires de Paris Nanterre. [[Sebbah 2018 available online](https://books.openedition.org/pupo/9703)]
+* –––, 2018b, “L’éthique comme culpabilité du survivant”, in Sebbah 2018a: 39–57 (ch. 2).
+* Seong, ShinHyung, 2018, *Otherness and Ethics: An Ethical Discourse of Levinas and Confucius (Kongzi)*, Eugene, OR: Wipf & Stock.
+* Severson, Eric R., 2013, *Levinas’s Philosophy of Time: Gift, Responsibility, Diachrony, Hope*, Pittsburgh, PA: Duquesne University Press.
+* Shepherd, Andrew, 2014, *The Gift of the Other: Levinas, Derrida, and a Theology of Hospitality* (Princeton Theological Monographs Series 207), Eugene, OR: Pickwick Publications.
+* Simmons, William Paul, 2003, *An-Archy and Justice: An Introduction to Emmanuel Levinas’s Political Thought*, Lanham, MD: Lexington Books.
+* Smith, Michael B., 2005, *Toward the Outside: Concepts and Themes in Emmanuel Levinas*, Pittsburgh, PA: Duquesne University Press.
+* Smith, Steven G., 1983, *The Argument to the Other: Reason beyond Reason in the Thought of Karl Barth and Emmanuel Levinas* (American Academy of Religion Academy Series 42), Chico, CA: Scholars Press.
+* Sparrow, Tom, 2013, *Levinas Unhinged*, Alresford, Hants: Zero Books/John Hunt Publishing.
+* Srajek, Martin C., 1998, *In the Margins of Deconstruction: Jewish Conceptions of Ethics in Emmanuel Levinas and Jacques Derrida* (Contributions to Phenomenology 32), Dordrecht/Boston: Kluwer Academic Publishers. doi:10.1007/978-94-011-5198-6
+* Sandford, Stella, 2000, *The Metaphysics of Love: Gender and Transcendence in Levinas*, New Brunswick, NJ: Athlone Press.
+* Stone, Ira F., 1998, *Reading Levinas/Reading Talmud: An Introduction*, Philadelphia: Jewish Publication Society.
+* Stone, Matthew, 2016, *Levinas, Ethics and Law*, Edinburgh: Edinburgh University Press.
+* Strasser, Stephan, 1978, *Jenseits von Sein und Zeit: eine Einführung in Emmanuel Levinas’ Philosophie* (Phaenomenologica 78), Den Haag: M. Nijhoff.
+* Strasser, Stephan, 1983, “Emmanuel Levinas: Ethik als erste Philosophie”, in Bernhard Waldenfels’ *Phänomenologie in Frankreich* (Suhrkamp taschenbuch wissenschaft 644), Berlin: Suhrkamp, 218–265 (ch. 4).
+* Theunissen, Michael, 1965 [1984], *Der Andere: Studien zur Sozialontologie der Gegenwart*, Berlin: de Gruyter. Second edition 1977. Translated as *The Other: Studies in the Social Ontology of Husserl, Heidegger, Sartre, and Buber* (Studies in Contemporary German Social Thought), Christopher Macann (trans.), Cambridge, MA: MIT Press, 1984.
+* Tahmasebi-Birgani, Victoria, 2014, *Emmanuel Levinas and the Politics of Non-Violence*, Toronto: University of Toronto Press.
+* Thomas, Elisabeth Louise, 2004, *Emmanuel Levinas: Ethics, Justice, and the Human beyond Being* (Studies in Philosophy), London/New York: Routledge. doi:10.4324/9780203504970
+* Todd, Sharon, 2003, *Learning from the Other: Levinas, Psychoanalysis, and Ethical Possibilities in Education* (SUNY Series, Second Thoughts), Albany, NY: State University of New York Press.
+* Topolski, Anya, 2015, *Arendt, Levinas and a Politics of Relationality* (Reframing the Boundaries), London: Rowman & Littlefield International. doi:10.5040/9798881809720
+* Toumayan, Alain P., 2004, *Encountering the Other: The Artwork and the Problem of Difference in Blanchot and Levinas*, Pittsburgh, PA: Duquesne University Press.
+* Vasseleu, Cathryn, 1998, *Textures of Light: Vision and Touch in Irigaray, Levinas, and Merleau-Ponty* (Warwick Studies in European Philosophy), London/New York: Routledge. doi:10.4324/9780203047705
+* Veling, Terry A., 2014, *For You Alone: Emmanuel Levinas and the Answerable Life*, Eugene, OR: Cascade Books.
+* Wall, Thomas Carl, 1999, *Radical Passivity: Lévinas, Blanchot, and Agamben*, New York: State University of New York Press.
+* Wehrs, Donald R., 2013, *Levinas and Twentieth-Century Literature: Ethics and the Reconstitution of Subjectivity*, Newark, NJ: University of Delaware Press.
+* Westphal, Merold, 2008, *Levinas and Kierkegaard in Dialogue* (Indiana Series in the Philosophy of Religion), Bloomington, IN: Indiana University Press.
+* Winkler, Rafael, 2018, *Philosophy of Finitude: Heidegger, Levinas, and Nietzsche*, London: Bloomsbury Academic.
+* Wolff, Ernst, 2007, *De l’ethique à la justice: langage et politique dans la philosophie de Lévinas* (Phaenomenologica 183), Dordrecht: Springer. doi:10.1007/978-1-4020-6122-6
+* Wolfson, Elliot R., 2014, *Giving beyond the Gift: Apophasis and Overcoming Theomania*, New York: Fordham University Press. doi:10.5422/fordham/9780823255702.001.0001
+* –––, 2025, *Nocturnal Seeing: Hopelessness of Hope and Philosophical Gnosis in Susan Taubes, Gillian Rose, and Edith Wyschogrod* (Cultural Memory in the Present book series), Stanford, California: Stanford University Press. doi:10.1515/9781503640979
+* Wyschogrod, Edith, 1974 [2000], *Emmanuel Levinas: The Problem of Ethical Metaphysics*, The Hague: Nijhoff. Second edition, New York: Fordham University Press, 2000.
+* Zielinski, Agata, 2002, *Lecture de Merleau-Ponty et Levinas: le corps, le monde, l’autre* (Philosophie d’aujourd’hui), Paris: Presses universitaires de France.
+* Zimmermann, Nigel, 2013, *Levinas and Theology* (Philosophy and Theology Series), London ; New York: Bloomsbury.
 
 #### C.2 Articles, Journals and Edited Volumes on Levinas
 
-- Aeschlimann, Jean-Christophe (ed.), 1989, *Répondre d’autrui. Emmanuel Lévinas* (Langages), Neuchâtel: à la Baconnière.
-- Alexander, Hanan, 2014, “Education in Nonviolence: Levinas’ Talmudic Readings and the Study of Sacred Texts”, *Ethics and Education*, 9(1): 58–68. doi:10.1080/17449642.2014.890273
-- Altonji, Alexander, 2023, “Must Skepticism Remain Refuted? Inheriting Skepticism with Cavell and Levinas”, *Topoi*, 42(1): 61–72. doi:10.1007/s11245-022-09849-3
-- Anckaert, Luc, 2020, “Ethics of Responsibility and Ambiguity of Politics in Levinas’s Philosophy”, *Problemos*, 97: 61–74. doi:10.15388/Problemos.97.5
-- Atterton, Peter, Matthew Calarco, and Maurice S. Friedman (eds), 2004, *Levinas & Buber: Dialogue & Difference*, Pittsburgh, PA: Duquesne University Press.
-- Atterton, Peter and Matthew Calarco (eds), 2010, *Radicalizing Levinas* (SUNY Series in Radical Social and Political Theory), Albany, NY: SUNY Press.
-- Bernasconi, Robert, 1982, “Levinas Face to Face—with Hegel”, *Journal of the British Society for Phenomenology*, 13(3): 267–276. doi:10.1080/00071773.1982.11007593
-- –––, 1986, “Hegel and Levinas: The Possibility of Reconciliation and Forgiveness”, *Archivio di filosofia*, 54: 325–346.
-- –––, 1987, “Deconstruction and the Possibility of Ethics”, in *Deconstruction and Philosophy: The Texts of Jacques Derrida*, John Sallis (ed.), Chicago: University of Chicago Press, 122–139 (ch. 10).
-- –––, 1988, “Levinas: Philosophy and Beyond”, in *Philosophy and Non-Philosophy since Merleau-Ponty* (Continental Philosophy 1), Hugh J. Silverman (ed.), New York: Routledge, 232–258.
-- –––, 1988, “The Silent Anarchic World of the Evil Genius”, in *The Collegium Phaenomenologicum, The First Ten Years* (Phaenomenologica 105), John C. Sallis, Giuseppina Moneta, and Jacques Taminiaux (eds), Dordrecht/Boston: Kluwer, 257–272. doi:10.1007/978-94-009-2805-3_14
-- –––, 2002, “What Is the Question to Which ‘substitution’ Is the Answer?”, in Critchley and Bernasconi 2002: 234–251 (ch. 11). doi:10.1017/CCOL0521662060.011
-- Bernasconi, Robert and Simon Critchley (eds), 1991, *Re-Reading Levinas* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
-- Bernasconi, Robert and David Wood (eds), 1988, *The Provocation of Levinas: Rethinking the Other* (Warwick Studies in Philosophy and Literature), London/New York: Routledge. doi:10.4324/9780203402047
-- Bernet, Rudolf, 2002, “Levinas’s Critique of Husserl”, in Critchley and Bernasconi 2002: 82–99 (ch. 4). doi:10.1017/CCOL0521662060.004
-- Bloechl, Jeffrey (ed.), 2000, *The Face of the Other and the Trace of God: Essays on the Philosophy of Emmanuel Levinas* (Perspectives in Continental Philosophy 10). New York: Fordham University Press.
-- Burggraeve, Roger (ed.), 2008, *The Awakening to the Other: A Provocative Dialogue with Emmanuel Levinas*, Leuven/Dudley, MA: Peeters.
-- Butler, Judith, 2020, *The Force of Nonviolence: An Ethico-Political Bind*, London/New York: Verso.
-- *Cahiers d’études lévinassiennes*, 2002-present, an annual book series, Arcueil (originally Jerusalem): Institut d’études lévinassiennes.
-- Cai, Wenjing, 2021, “Freedom, Normativity and Finitude: Between Heidegger and Levinas”, *Human Studies: A Journal for Philosophy and the Social Sciences*, 44(3): 397–411. doi:10.1007/s10746-021-09580-9
-- Chalier, Catherine and Miguel Abensour (eds), 1991, *Emmanuel Lévinas* (Cahier de L’Herne 60), Paris: Editions de l’Herne.
-- Chanter, Tina (ed.), 2001, *Feminist Interpretations of Emmanuel Levinas* (Re-Reading the Canon), University Park, PA: Pennsylvania State University Press.
-- Cohen, Richard A. (ed.), 1986, *Face to Face with Levinas* (SUNY Series in Philosophy), Albany, NY: State University of New York Press.
-- ––– (ed.), 2009, *Cahiers d’études lévinassiennes No. 8: Lévinas-Rosenzweig*, Arcueil: Institut d’Études Lévinassiennes.
-- Cohen-Levinas, Danielle (ed.), 1998, *Emmanuel Levinas* (Rue Descartes 19), Paris: Presses Universitaires de France.
-- –––, 2006, *Levinas*, Paris: Bayard.
-- –––, 2010, *Le souci de l’art chez Emmanuel Levinas* (Le marteau sans maître), Houilles: Manucius.
-- –––, 2011, *Lire “Totalité et infini” d’Emmanuel Levinas: Études et interprétations* (Rue de la Sorbonne), Paris: Hermann.
-- ––– (ed.), 2015, *Emmanuel Levinas:  “Être juif” suivi d’une Lettre à Maurice Blanchot* (Rivages poche), Paris: Éditions Payot & Rivages.
-- Cohen-Lévinas, Danielle and Marc Crépon (eds), 2015, *Lévinas, Derrida: Lire Ensemble* (Rue de La Sorbonne), Paris: Hermann.
-- Cohen-Levinas, Danielle and Alexander Schnell (eds), 2015, *Relire “Totalité et infini” d’Emmanuel Levinas* (Problèmes et controverses), Paris: Vrin.
-- ––– (eds), 2016, *Relire “Autrement qu’être, ou, au-delà de l’essence” d’Emmanuel Levinas* (Problèmes et controverses), Paris: J. Vrin.
-- ––– (eds), 2021, *Levinas lecteur de Heidegger* (Problèmes & controverses), Paris: Librairie philosophique J. Vrin.
-- Cohen-Levinas, Danielle and Shmuel Trigano (eds), 2002, *Emmanuel Levinas, philosophie et judaïsme* (Collection Lettres promises), Paris: In press.
-- ––– (eds), 2007, *Emmanuel Lévinas et les théologies* (Pardès : études et cultures juives 42), Paris: In press.
-- Critchley, Simon, 1999b, “The Original Traumatism: Levinas and Psychoanalysis”, in Critchley 1999a: 183–197 (ch. 8).
-- –––, 2004, “Five Problems in Levinas’s View of Politics and the Sketch of a Solution to Them”, *Political Theory*, 32(2): 172–185. doi:10.1177/0090591703261771
-- Critchley, Simon and Robert Bernasconi (eds), 2002, *The Cambridge Companion to Levinas*, Cambridge/New York: Cambridge University Press. doi:10.1017/CCOL0521662060
-- Crowell, Steven, 2015, “Why Is Ethics First Philosophy? Levinas in Phenomenological Context: Why Is Ethics First Philosophy?”, *European Journal of Philosophy*, 23(3): 564–588. doi:10.1111/j.1468-0378.2012.00550.x
-- De Vries, Hent, 1998, “Levinas”, in *A Companion to Continental Philosophy*, Simon Critchley and William R. Schroeder (eds), Malden, MA/Oxford: Blackwell, 245–255 (ch. 20). doi:10.1002/9781405164542.ch20
-- Derrida, Jacques, 1964 [1978], “Violence et métaphysique: essai sur la pensée d’Emmanuel Levinas”, in two parts in the *Revue de Métaphysique et de Morale*, 69(3): 322–354 and 69(4): 425–473. Collected in *L’Écriture et la différence* (Collection Tel quel), Paris: Éditions du Seuil, 1967, ch. 4. Translated “Violence and Metaphysics: An Essay on the Thought of Emmanuel Levinas”, in *Writing and Difference*, Alan Bass (trans.), Chicago: University of Chicago Press, 1978, 79–153 (ch. 4).
-- –––, 1980 [1991], “En ce moment même dans cet ouvrage me voici”, in *Textes pour Emmanuel Lévinas* (Collection Surfaces 2), François Laruelle (ed.), Paris: Jean-Michel Place, 21–60. Translated as “At This Very Moment in This Work Here I Am”, Ruben Berezdivin (trans.), in *Re-Reading Levinas* (Studies in Continental Thought), Robert Bernasconi and Simon Critchley (eds), Bloomington, IN: Indiana University Press, 11–49 (ch. 2).
-- Desmond, William, 1994, “Philosophies of Religion: Marcel, Jaspers, Levinas”, in *Routledge History of Philosophy Volume VIII: Twentieth-Century Continental Philosophy*, Richard Kearney (ed.), London/New York: Routledge, 131-174 (ch. 5).
-- Dimitrova, Maria (ed.), 2011, *In Levinas’ Trace*, Newcastle upon Tyne: Cambridge Scholars Publishing.
-- Drabinski, John E. and Eric Sean Nelson (eds), 2014, *Between Levinas and Heidegger* (SUNY Series in Contemporary Continental Philosophy), Albany, NY: State University of New York Press.
-- Dupuis, Michel (ed.), 1994, *Levinas en contrastes* (Point philosophique), Bruxelles: De Boeck-Wesmael.
-- Edelglass, William, James Hatley, and Christian Diehm (eds), 2012, *Facing Nature: Levinas and Environmental Thought*, Pittsburgh, PA: Duquesne University Press.
-- Eisenstadt, Oona, 2003, “The Problem of the Promise: Derrida on Levinas on the Cities of Refuge”, *CrossCurrents*, 52(4): 474–482.
-- –––, 2019, “Rhetorical Subterfuge: A Reading of Levinas’s ‘Promised Land or Permitted Land’”, *Levinas Studies*, 13: 27–42. doi:10.5840/levinas20207146
-- Eisenstadt, Oona and Claire Elise Katz, 2016, “The Faceless Palestinian: A History of an Error”, *Telos*, 174: 9–32. doi:10.3817/0316174009
-- Eskenazi, Tamara Cohn, Gary A. Philips, and David Jobling (eds), 2003, *Levinas and Biblical Studies* (Society of Biblical Literature Semeia Studies 43), Atlanta, GA: Society of Biblical Literature.
-- Fagenblat, Michael, 2015, “‘The Passion of Israel’: The True Israel According to Levinas, or Judaism ‘as a Category of Being’”, *Sophia*, 54(3): 297–320. doi:10.1007/s11841-015-0463-3
-- Faulconer, James, 2004, “Emmanuel Lévinas (1906–1995)”, in *Twentieth-Century European Cultural Theorists. Second Series* (Dictionary of Literary Biography 296), Paul Hansom (ed.), Detroit, MI: Gale, 285–295.
-- Feron, Étienne (ed.), 1990, *Emmanuel Lévinas*, issue of *Études phénoménologiques*, 6(12).
-- Froese, Robert, 2020, “Levinas and the Question of Politics”, *Contemporary Political Theory*, 19(1): 1–19. doi:10.1057/s41296-019-00320-4
-- Frogneux, Nathalie and Françoise Mies (eds), 1998, *Emmanuel Lévinas et l’histoire: actes du colloque international des Facultés Universitaires Notre-Dame de la Paix (20 – 21 – 22 mai 1997)* (Collection “Philosophie” 5), Paris: Cerf/Presses universitaires de Namur.
-- Gantt, Edwin E. and Richard N. Williams (eds), 2002, *Psychology for the Other: Levinas, Ethics and the Practice of Psychology*, Pittsburgh, PA: Duquesne University Press.
-- Glass, Jordan, 2018, “Education as Ethics: Emmanuel Levinas on Jewish Schooling”, *Continental Philosophy Review*, 51(4): 481–505. doi:10.1007/s11007-018-9440-1
-- Gold, Moshe and Sandor Goodhart (eds), 2018, *Of Levinas and Shakespeare: “To See Another Thus”*, West Lafayette, IN: Purdue University Press.
-- Greisch, Jean and Jacques Rolland (eds), 1993, *Emmanuel Lévinas: l’éthique comme philosophie première: actes du colloque de Cerisy-la-Salle, 23 août-2 septembre 1986* (Nuit surveillée), Paris: Cerf.
-- Guenther, Lisa, 2018, “Dwelling in Carceral Space”, *Levinas Studies*, 12: 61–82. doi:10.5840/levinas20197101
-- Gutting, Gary, 2001, “Fin-de-Siècle Again: ‘Le Temps Retrouvé’? Levinas”, in his *French Philosophy in the Twentieth Century*, Cambridge: Cambridge University Press, 353–363. doi:10.1017/CBO9780511806902.014
-- Haar, Michel, 1991, “L’obsession de l’autre: l’éthique comme traumatisme”, in Chalier and Abensour 1991: 525–538.
-- Halpérin, Jean and Nelly Hansson (eds), 1998, *Difficile justice: dans la trace d’Emmanuel Lévinas: actes du XXXVIe Colloque des intellectuels juifs de langue française* (Présences du judaïsme), Paris: A. Michel.
-- Hammerschlag, Sarah, 2012, “‘A Splinter in the Flesh’: Levinas and the Resignification of Jewish Suffering, 1928–1947”, *International Journal of Philosophical Studies*, 20(3): 389–419. doi:10.1080/09672559.2012.699273
-- Hand, Seán (ed.), 1996, *Facing the Other: The Ethics of Emmanuel Lévinas* (Curzon Jewish Philosophy Series), Richmond, Surrey: Curzon.
-- Harasym, Sarah (ed.), 1998, *Levinas and Lacan: The Missed Encounter* (SUNY Series in Psychoanalysis and Culture), Albany, NY: State University of New York Press.
-- Highlen, Jared, 2021, “Levinas and the Political Problem of Original Peace”, *Continental Philosophy Review*, 54(3): 319–330. doi:10.1007/s11007-021-09536-x
-- Horowitz, Asher and Gad Horowitz (eds), 2006, *Difficult Justice: Commentaries on Levinas and Politics*, Toronto: University of Toronto Press.
-- Janicaud, Dominique (ed.), 2000, *La métaphysique d’Emmanuel Levinas*, special issue of *Noesis*, 3. [[Janicaud 2000 available online](https://journals.openedition.org/noesis/39)]
-- Jospe, Raphael (ed.), 1997, *Paradigms in Jewish Philosophy*, London: Associated University Presses.
-- Kalmanson, Leah, Frank Garrett, and Sarah A. Mattice (eds), 2013, *Levinas and Asian Thought*, Pittsburgh, PA: Duquesne University Press.
-- Katz, Claire Elise, 2012, *Levinas and the Crisis of Humanism*, Bloomington, IN: Indiana University Press.
-- Katz, Claire Elise with Lara Trout (eds), 2005, *Emmanuel Levinas* (Critical Assessments of Leading Philosophers), 4 vols., London: Routledge.
-- Kavka, Martin, 2010, “Screening the Canon: Levinas and Medieval Jewish Philosophy”, in *New Directions in Jewish Philosophy*, Aaron W. Hughes and Elliot R. Wolfson (eds), Bloomington, IN: Indiana University Press, 19–51 (ch. 1).
-- Kranz, Mendel, 2019, “Postcolonial Zionism: Theological-Political Paradigms in Levinas and Memmi”, *Hebrew Studies*, 60(1): 293–321. doi:10.1353/hbr.2019.0011
-- Lapidot, Elad, 2021, “Heidegger as Levinas’s Guide to Judaism beyond Philosophy”, *Religions*, 12(7): article 477. doi:10.3390/rel12070477
-- Laruelle, François (ed.), 1980, *Textes pour Emmanuel Lévinas* (Collection Surfaces 2), Paris: Jean-Michel Place.
-- *Levinas Studies: An Annual Review*, Robert Bernasconi (ed.), started 2005, Pittsburgh: Duquesne University Press (17 volumes to date).
-- Llewelyn, John, 2002, “Levinas and Language”, in Critchley and Bernasconi 2002: 119–138 (ch. 6). doi:10.1017/CCOL0521662060.006
-- Lin, Yael (ed.), 2014, *Levinas Faces Biblical Figures*, Lanham, MD: Lexington Books.
-- Lissa, Giuseppe, 2002, “Phénoménologie et/ou herméneutique chez Emmanuel Levinas”, in Cohen-Levinas and Trigano 2002: 195–234.
-- Marion, Jean-Luc (ed.), 2000, *Positivité et transcendance: suivi de Lévinas et la phénoménologie* (Epiméthée), Paris: Presses universitaires de France.
-- Matthews, Eric, 1996, “After Structuralism: Lévinas, Derrida, and Lyotard”, in his *Twentieth-Century French Philosophy*, Oxford/New York: Oxford University Press, 157–186 (ch. 8).
-- McGettigan, Andrew, 2006, “The Philosopher’s Fear of Alterity: Levinas, Europe and Humanities ‘without Sacred History’”, *Radical Philosophy*, 140: 15–25. [[McGettigan 2006 available online](https://www.radicalphilosophyarchive.com/article/the-philosophere28099s-fear-of-alterity/)]
-- Meir, Ephraim, 2021, “A Virtual Dialogue between Gandhi and Levinas”, *Religions*, 12(6): article 422. doi:10.3390/rel12060422
-- Métais, Fabrice and Mario Villalobos, 2021, “Embodied Ethics: Levinas’ Gift for Enactivism”, *Phenomenology and the Cognitive Sciences*, 20(1): 169–190. doi:10.1007/s11097-020-09692-0
-- –––, 2022, “Levinas’ Otherness: An Ethical Dimension for Enactive Sociality”, *Topoi*, 41(2): 327–339. doi:10.1007/s11245-021-09772-z
-- Mongin, Olivier (ed.), 1997, *Lectures d’Emmanuel Levinas*, several articles in *Esprit*, 234(7): 112–172.
-- New, Melvyn, Robert Bernasconi, and Richard A. Cohen (eds), 2001, *In Proximity: Emmanuel Levinas and the Eighteenth Century*, Lubbock, TX: Texas Tech University Press.
-- Ouaknin, Marc-Alain, 1993 [1995], *Le livre brûlé: philospie du Talmud* (Points Sagesses 52), Nouv. éd. rev. et corr, Paris: Lieu Commun. Translated as *The Burnt Book: Reading the Talmud*, Llewellyn Brown (trans.), Princeton, NJ: Princeton University Press, 1995.
-- Pawlett-Jackson, Sarah, 2021, “Many Faces, Plural Looks: Enactive Intersubjectivity Contra Sartre and Levinas”, *Phenomenology and the Cognitive Sciences*, 21(4): 903–925. doi:10.1007/s11097-021-09766-7
-- Peperzak, Adriaan Theodoor (ed.), 1995, *Ethics as First Philosophy: The Significance of Emmanuel Levinas for Philosophy, Literature, and Religion*, New York: Routledge. doi:10.4324/9781315822228
-- Podolsky, Robin, 2019, “Sumud Freedom Camp: Levinas’ Face-to-Face in Praxis”, *Religions*, 10(4): article 256. doi:10.3390/rel10040256
-- Rolland, Jacques (ed.), 1984, *Emmanuel Lévinas* (Les Cahiers de La nuit surveillée 3), Lagrasse: Verdier. Annual, special issue devoted to Levinas.
-- Sallis, John, Giuseppina Moneta, and Jacques Taminiaux (ed.), 1988, *The Collegium Phaenomenologicum: The First Ten Years*, Berlin: Springer.
-- Shankman, Steven and Massimo Lollini (eds), 2002, *Who, Exactly, Is The Other? Western and Transcultural Perspectives*, Eugene, OR: University of Oregon Books.
-- Simmons, J. Aaron and David Wood (eds), 2008, *Kierkegaard and Levinas: Ethics, Politics, and Religion* (Indiana Series in the Philosophy of Religion), Bloomington, IN: Indiana University Press.
-- Trigano, Shmuel (ed.), 1997, *L’école de pensée juive de Paris* (Pardès 23), Paris: In Press.
-- –––, 2002, “Levinas et le projet de la philosophie juive”, Cohen-Levinas and Trigano 2002: 145–178.
-- Veulemans, Sophie, 2008, “On Time: Levinas’ Appropriation of Bergson”, in Burggraeve (ed.) 2008, 279–302.
-- Villevieille, Laurent, 2021, “La déformalisation selon Heidegger et Levinas”, in Cohen-Lévinas and Schnell 2021, 167–182.
-- Włodarczyk, Rafał, 2021, “Hospitality, Asylum and Education: Around Emmanuel Levinas’s Talmudic Readings”, *Ethics and Education*, 16(3): 355–374. doi:10.1080/17449642.2021.1927318
-- Wolosky, Shira, 2017, “Two Types of Negative Theology; Or, What Does Negative Theology Negate?”, in *Negative Theology as Jewish Modernity* (New Jewish Philosophy and Thought), Michael Fagenblat (ed.), Bloomington, IN: Indiana University Press, 161–179 (ch. 7).
-- Wood, David and Robert Bernasconi (eds), 1982, *Time and Metaphysics: A Collection of Original Papers*, Coventry, UK: Parousia Press, University of Warwick.,
-- ––– (eds), 1985, *Derrida and “Différance”*, Coventry, UK: Parousia Press, University of Warwick. Reprinted Evanston, IL: Northwestern University Press, 1988.
+* Aeschlimann, Jean-Christophe (ed.), 1989, *Répondre d’autrui. Emmanuel Lévinas* (Langages), Neuchâtel: à la Baconnière.
+* Alexander, Hanan, 2014, “Education in Nonviolence: Levinas’ Talmudic Readings and the Study of Sacred Texts”, *Ethics and Education*, 9(1): 58–68. doi:10.1080/17449642.2014.890273
+* Altonji, Alexander, 2023, “Must Skepticism Remain Refuted? Inheriting Skepticism with Cavell and Levinas”, *Topoi*, 42(1): 61–72. doi:10.1007/s11245-022-09849-3
+* Anckaert, Luc, 2020, “Ethics of Responsibility and Ambiguity of Politics in Levinas’s Philosophy”, *Problemos*, 97: 61–74. doi:10.15388/Problemos.97.5
+* Atterton, Peter, Matthew Calarco, and Maurice S. Friedman (eds), 2004, *Levinas & Buber: Dialogue & Difference*, Pittsburgh, PA: Duquesne University Press.
+* Atterton, Peter and Matthew Calarco (eds), 2010, *Radicalizing Levinas* (SUNY Series in Radical Social and Political Theory), Albany, NY: SUNY Press.
+* Bernasconi, Robert, 1982, “Levinas Face to Face—with Hegel”, *Journal of the British Society for Phenomenology*, 13(3): 267–276. doi:10.1080/00071773.1982.11007593
+* –––, 1986, “Hegel and Levinas: The Possibility of Reconciliation and Forgiveness”, *Archivio di filosofia*, 54: 325–346.
+* –––, 1987, “Deconstruction and the Possibility of Ethics”, in *Deconstruction and Philosophy: The Texts of Jacques Derrida*, John Sallis (ed.), Chicago: University of Chicago Press, 122–139 (ch. 10).
+* –––, 1988, “Levinas: Philosophy and Beyond”, in *Philosophy and Non-Philosophy since Merleau-Ponty* (Continental Philosophy 1), Hugh J. Silverman (ed.), New York: Routledge, 232–258.
+* –––, 1988, “The Silent Anarchic World of the Evil Genius”, in *The Collegium Phaenomenologicum, The First Ten Years* (Phaenomenologica 105), John C. Sallis, Giuseppina Moneta, and Jacques Taminiaux (eds), Dordrecht/Boston: Kluwer, 257–272. doi:10.1007/978-94-009-2805-3_14
+* –––, 2002, “What Is the Question to Which ‘substitution’ Is the Answer?”, in Critchley and Bernasconi 2002: 234–251 (ch. 11). doi:10.1017/CCOL0521662060.011
+* Bernasconi, Robert and Simon Critchley (eds), 1991, *Re-Reading Levinas* (Studies in Continental Thought), Bloomington, IN: Indiana University Press.
+* Bernasconi, Robert and David Wood (eds), 1988, *The Provocation of Levinas: Rethinking the Other* (Warwick Studies in Philosophy and Literature), London/New York: Routledge. doi:10.4324/9780203402047
+* Bernet, Rudolf, 2002, “Levinas’s Critique of Husserl”, in Critchley and Bernasconi 2002: 82–99 (ch. 4). doi:10.1017/CCOL0521662060.004
+* Bloechl, Jeffrey (ed.), 2000, *The Face of the Other and the Trace of God: Essays on the Philosophy of Emmanuel Levinas* (Perspectives in Continental Philosophy 10). New York: Fordham University Press.
+* Burggraeve, Roger (ed.), 2008, *The Awakening to the Other: A Provocative Dialogue with Emmanuel Levinas*, Leuven/Dudley, MA: Peeters.
+* Butler, Judith, 2020, *The Force of Nonviolence: An Ethico-Political Bind*, London/New York: Verso.
+* *Cahiers d’études lévinassiennes*, 2002-present, an annual book series, Arcueil (originally Jerusalem): Institut d’études lévinassiennes.
+* Cai, Wenjing, 2021, “Freedom, Normativity and Finitude: Between Heidegger and Levinas”, *Human Studies: A Journal for Philosophy and the Social Sciences*, 44(3): 397–411. doi:10.1007/s10746-021-09580-9
+* Chalier, Catherine and Miguel Abensour (eds), 1991, *Emmanuel Lévinas* (Cahier de L’Herne 60), Paris: Editions de l’Herne.
+* Chanter, Tina (ed.), 2001, *Feminist Interpretations of Emmanuel Levinas* (Re-Reading the Canon), University Park, PA: Pennsylvania State University Press.
+* Cohen, Richard A. (ed.), 1986, *Face to Face with Levinas* (SUNY Series in Philosophy), Albany, NY: State University of New York Press.
+* ––– (ed.), 2009, *Cahiers d’études lévinassiennes No. 8: Lévinas-Rosenzweig*, Arcueil: Institut d’Études Lévinassiennes.
+* Cohen-Levinas, Danielle (ed.), 1998, *Emmanuel Levinas* (Rue Descartes 19), Paris: Presses Universitaires de France.
+* –––, 2006, *Levinas*, Paris: Bayard.
+* –––, 2010, *Le souci de l’art chez Emmanuel Levinas* (Le marteau sans maître), Houilles: Manucius.
+* –––, 2011, *Lire “Totalité et infini” d’Emmanuel Levinas: Études et interprétations* (Rue de la Sorbonne), Paris: Hermann.
+* ––– (ed.), 2015, *Emmanuel Levinas:  “Être juif” suivi d’une Lettre à Maurice Blanchot* (Rivages poche), Paris: Éditions Payot & Rivages.
+* Cohen-Lévinas, Danielle and Marc Crépon (eds), 2015, *Lévinas, Derrida: Lire Ensemble* (Rue de La Sorbonne), Paris: Hermann.
+* Cohen-Levinas, Danielle and Alexander Schnell (eds), 2015, *Relire “Totalité et infini” d’Emmanuel Levinas* (Problèmes et controverses), Paris: Vrin.
+* ––– (eds), 2016, *Relire “Autrement qu’être, ou, au-delà de l’essence” d’Emmanuel Levinas* (Problèmes et controverses), Paris: J. Vrin.
+* ––– (eds), 2021, *Levinas lecteur de Heidegger* (Problèmes & controverses), Paris: Librairie philosophique J. Vrin.
+* Cohen-Levinas, Danielle and Shmuel Trigano (eds), 2002, *Emmanuel Levinas, philosophie et judaïsme* (Collection Lettres promises), Paris: In press.
+* ––– (eds), 2007, *Emmanuel Lévinas et les théologies* (Pardès : études et cultures juives 42), Paris: In press.
+* Critchley, Simon, 1999b, “The Original Traumatism: Levinas and Psychoanalysis”, in Critchley 1999a: 183–197 (ch. 8).
+* –––, 2004, “Five Problems in Levinas’s View of Politics and the Sketch of a Solution to Them”, *Political Theory*, 32(2): 172–185. doi:10.1177/0090591703261771
+* Critchley, Simon and Robert Bernasconi (eds), 2002, *The Cambridge Companion to Levinas*, Cambridge/New York: Cambridge University Press. doi:10.1017/CCOL0521662060
+* Crowell, Steven, 2015, “Why Is Ethics First Philosophy? Levinas in Phenomenological Context: Why Is Ethics First Philosophy?”, *European Journal of Philosophy*, 23(3): 564–588. doi:10.1111/j.1468-0378.2012.00550.x
+* De Vries, Hent, 1998, “Levinas”, in *A Companion to Continental Philosophy*, Simon Critchley and William R. Schroeder (eds), Malden, MA/Oxford: Blackwell, 245–255 (ch. 20). doi:10.1002/9781405164542.ch20
+* Derrida, Jacques, 1964 [1978], “Violence et métaphysique: essai sur la pensée d’Emmanuel Levinas”, in two parts in the *Revue de Métaphysique et de Morale*, 69(3): 322–354 and 69(4): 425–473. Collected in *L’Écriture et la différence* (Collection Tel quel), Paris: Éditions du Seuil, 1967, ch. 4. Translated “Violence and Metaphysics: An Essay on the Thought of Emmanuel Levinas”, in *Writing and Difference*, Alan Bass (trans.), Chicago: University of Chicago Press, 1978, 79–153 (ch. 4).
+* –––, 1980 [1991], “En ce moment même dans cet ouvrage me voici”, in *Textes pour Emmanuel Lévinas* (Collection Surfaces 2), François Laruelle (ed.), Paris: Jean-Michel Place, 21–60. Translated as “At This Very Moment in This Work Here I Am”, Ruben Berezdivin (trans.), in *Re-Reading Levinas* (Studies in Continental Thought), Robert Bernasconi and Simon Critchley (eds), Bloomington, IN: Indiana University Press, 11–49 (ch. 2).
+* Desmond, William, 1994, “Philosophies of Religion: Marcel, Jaspers, Levinas”, in *Routledge History of Philosophy Volume VIII: Twentieth-Century Continental Philosophy*, Richard Kearney (ed.), London/New York: Routledge, 131-174 (ch. 5).
+* Dimitrova, Maria (ed.), 2011, *In Levinas’ Trace*, Newcastle upon Tyne: Cambridge Scholars Publishing.
+* Drabinski, John E. and Eric Sean Nelson (eds), 2014, *Between Levinas and Heidegger* (SUNY Series in Contemporary Continental Philosophy), Albany, NY: State University of New York Press.
+* Dupuis, Michel (ed.), 1994, *Levinas en contrastes* (Point philosophique), Bruxelles: De Boeck-Wesmael.
+* Edelglass, William, James Hatley, and Christian Diehm (eds), 2012, *Facing Nature: Levinas and Environmental Thought*, Pittsburgh, PA: Duquesne University Press.
+* Eisenstadt, Oona, 2003, “The Problem of the Promise: Derrida on Levinas on the Cities of Refuge”, *CrossCurrents*, 52(4): 474–482.
+* –––, 2019, “Rhetorical Subterfuge: A Reading of Levinas’s ‘Promised Land or Permitted Land’”, *Levinas Studies*, 13: 27–42. doi:10.5840/levinas20207146
+* Eisenstadt, Oona and Claire Elise Katz, 2016, “The Faceless Palestinian: A History of an Error”, *Telos*, 174: 9–32. doi:10.3817/0316174009
+* Eskenazi, Tamara Cohn, Gary A. Philips, and David Jobling (eds), 2003, *Levinas and Biblical Studies* (Society of Biblical Literature Semeia Studies 43), Atlanta, GA: Society of Biblical Literature.
+* Fagenblat, Michael, 2015, “‘The Passion of Israel’: The True Israel According to Levinas, or Judaism ‘as a Category of Being’”, *Sophia*, 54(3): 297–320. doi:10.1007/s11841-015-0463-3
+* Faulconer, James, 2004, “Emmanuel Lévinas (1906–1995)”, in *Twentieth-Century European Cultural Theorists. Second Series* (Dictionary of Literary Biography 296), Paul Hansom (ed.), Detroit, MI: Gale, 285–295.
+* Feron, Étienne (ed.), 1990, *Emmanuel Lévinas*, issue of *Études phénoménologiques*, 6(12).
+* Froese, Robert, 2020, “Levinas and the Question of Politics”, *Contemporary Political Theory*, 19(1): 1–19. doi:10.1057/s41296-019-00320-4
+* Frogneux, Nathalie and Françoise Mies (eds), 1998, *Emmanuel Lévinas et l’histoire: actes du colloque international des Facultés Universitaires Notre-Dame de la Paix (20 – 21 – 22 mai 1997)* (Collection “Philosophie” 5), Paris: Cerf/Presses universitaires de Namur.
+* Gantt, Edwin E. and Richard N. Williams (eds), 2002, *Psychology for the Other: Levinas, Ethics and the Practice of Psychology*, Pittsburgh, PA: Duquesne University Press.
+* Glass, Jordan, 2018, “Education as Ethics: Emmanuel Levinas on Jewish Schooling”, *Continental Philosophy Review*, 51(4): 481–505. doi:10.1007/s11007-018-9440-1
+* Gold, Moshe and Sandor Goodhart (eds), 2018, *Of Levinas and Shakespeare: “To See Another Thus”*, West Lafayette, IN: Purdue University Press.
+* Greisch, Jean and Jacques Rolland (eds), 1993, *Emmanuel Lévinas: l’éthique comme philosophie première: actes du colloque de Cerisy-la-Salle, 23 août-2 septembre 1986* (Nuit surveillée), Paris: Cerf.
+* Guenther, Lisa, 2018, “Dwelling in Carceral Space”, *Levinas Studies*, 12: 61–82. doi:10.5840/levinas20197101
+* Gutting, Gary, 2001, “Fin-de-Siècle Again: ‘Le Temps Retrouvé’? Levinas”, in his *French Philosophy in the Twentieth Century*, Cambridge: Cambridge University Press, 353–363. doi:10.1017/CBO9780511806902.014
+* Haar, Michel, 1991, “L’obsession de l’autre: l’éthique comme traumatisme”, in Chalier and Abensour 1991: 525–538.
+* Halpérin, Jean and Nelly Hansson (eds), 1998, *Difficile justice: dans la trace d’Emmanuel Lévinas: actes du XXXVIe Colloque des intellectuels juifs de langue française* (Présences du judaïsme), Paris: A. Michel.
+* Hammerschlag, Sarah, 2012, “‘A Splinter in the Flesh’: Levinas and the Resignification of Jewish Suffering, 1928–1947”, *International Journal of Philosophical Studies*, 20(3): 389–419. doi:10.1080/09672559.2012.699273
+* Hand, Seán (ed.), 1996, *Facing the Other: The Ethics of Emmanuel Lévinas* (Curzon Jewish Philosophy Series), Richmond, Surrey: Curzon.
+* Harasym, Sarah (ed.), 1998, *Levinas and Lacan: The Missed Encounter* (SUNY Series in Psychoanalysis and Culture), Albany, NY: State University of New York Press.
+* Highlen, Jared, 2021, “Levinas and the Political Problem of Original Peace”, *Continental Philosophy Review*, 54(3): 319–330. doi:10.1007/s11007-021-09536-x
+* Horowitz, Asher and Gad Horowitz (eds), 2006, *Difficult Justice: Commentaries on Levinas and Politics*, Toronto: University of Toronto Press.
+* Janicaud, Dominique (ed.), 2000, *La métaphysique d’Emmanuel Levinas*, special issue of *Noesis*, 3. [[Janicaud 2000 available online](https://journals.openedition.org/noesis/39)]
+* Jospe, Raphael (ed.), 1997, *Paradigms in Jewish Philosophy*, London: Associated University Presses.
+* Kalmanson, Leah, Frank Garrett, and Sarah A. Mattice (eds), 2013, *Levinas and Asian Thought*, Pittsburgh, PA: Duquesne University Press.
+* Katz, Claire Elise, 2012, *Levinas and the Crisis of Humanism*, Bloomington, IN: Indiana University Press.
+* Katz, Claire Elise with Lara Trout (eds), 2005, *Emmanuel Levinas* (Critical Assessments of Leading Philosophers), 4 vols., London: Routledge.
+* Kavka, Martin, 2010, “Screening the Canon: Levinas and Medieval Jewish Philosophy”, in *New Directions in Jewish Philosophy*, Aaron W. Hughes and Elliot R. Wolfson (eds), Bloomington, IN: Indiana University Press, 19–51 (ch. 1).
+* Kranz, Mendel, 2019, “Postcolonial Zionism: Theological-Political Paradigms in Levinas and Memmi”, *Hebrew Studies*, 60(1): 293–321. doi:10.1353/hbr.2019.0011
+* Lapidot, Elad, 2021, “Heidegger as Levinas’s Guide to Judaism beyond Philosophy”, *Religions*, 12(7): article 477. doi:10.3390/rel12070477
+* Laruelle, François (ed.), 1980, *Textes pour Emmanuel Lévinas* (Collection Surfaces 2), Paris: Jean-Michel Place.
+* *Levinas Studies: An Annual Review*, Robert Bernasconi (ed.), started 2005, Pittsburgh: Duquesne University Press (17 volumes to date).
+* Llewelyn, John, 2002, “Levinas and Language”, in Critchley and Bernasconi 2002: 119–138 (ch. 6). doi:10.1017/CCOL0521662060.006
+* Lin, Yael (ed.), 2014, *Levinas Faces Biblical Figures*, Lanham, MD: Lexington Books.
+* Lissa, Giuseppe, 2002, “Phénoménologie et/ou herméneutique chez Emmanuel Levinas”, in Cohen-Levinas and Trigano 2002: 195–234.
+* Marion, Jean-Luc (ed.), 2000, *Positivité et transcendance: suivi de Lévinas et la phénoménologie* (Epiméthée), Paris: Presses universitaires de France.
+* Matthews, Eric, 1996, “After Structuralism: Lévinas, Derrida, and Lyotard”, in his *Twentieth-Century French Philosophy*, Oxford/New York: Oxford University Press, 157–186 (ch. 8).
+* McGettigan, Andrew, 2006, “The Philosopher’s Fear of Alterity: Levinas, Europe and Humanities ‘without Sacred History’”, *Radical Philosophy*, 140: 15–25. [[McGettigan 2006 available online](https://www.radicalphilosophyarchive.com/article/the-philosophere28099s-fear-of-alterity/)]
+* Meir, Ephraim, 2021, “A Virtual Dialogue between Gandhi and Levinas”, *Religions*, 12(6): article 422. doi:10.3390/rel12060422
+* Métais, Fabrice and Mario Villalobos, 2021, “Embodied Ethics: Levinas’ Gift for Enactivism”, *Phenomenology and the Cognitive Sciences*, 20(1): 169–190. doi:10.1007/s11097-020-09692-0
+* –––, 2022, “Levinas’ Otherness: An Ethical Dimension for Enactive Sociality”, *Topoi*, 41(2): 327–339. doi:10.1007/s11245-021-09772-z
+* Mongin, Olivier (ed.), 1997, *Lectures d’Emmanuel Levinas*, several articles in *Esprit*, 234(7): 112–172.
+* New, Melvyn, Robert Bernasconi, and Richard A. Cohen (eds), 2001, *In Proximity: Emmanuel Levinas and the Eighteenth Century*, Lubbock, TX: Texas Tech University Press.
+* Ouaknin, Marc-Alain, 1993 [1995], *Le livre brûlé: philospie du Talmud* (Points Sagesses 52), Nouv. éd. rev. et corr, Paris: Lieu Commun. Translated as *The Burnt Book: Reading the Talmud*, Llewellyn Brown (trans.), Princeton, NJ: Princeton University Press, 1995.
+* Pawlett-Jackson, Sarah, 2021, “Many Faces, Plural Looks: Enactive Intersubjectivity Contra Sartre and Levinas”, *Phenomenology and the Cognitive Sciences*, 21(4): 903–925. doi:10.1007/s11097-021-09766-7
+* Peperzak, Adriaan Theodoor (ed.), 1995, *Ethics as First Philosophy: The Significance of Emmanuel Levinas for Philosophy, Literature, and Religion*, New York: Routledge. doi:10.4324/9781315822228
+* Podolsky, Robin, 2019, “Sumud Freedom Camp: Levinas’ Face-to-Face in Praxis”, *Religions*, 10(4): article 256. doi:10.3390/rel10040256
+* Rolland, Jacques (ed.), 1984, *Emmanuel Lévinas* (Les Cahiers de La nuit surveillée 3), Lagrasse: Verdier. Annual, special issue devoted to Levinas.
+* Sallis, John, Giuseppina Moneta, and Jacques Taminiaux (ed.), 1988, *The Collegium Phaenomenologicum: The First Ten Years*, Berlin: Springer.
+* Shankman, Steven and Massimo Lollini (eds), 2002, *Who, Exactly, Is The Other? Western and Transcultural Perspectives*, Eugene, OR: University of Oregon Books.
+* Simmons, J. Aaron and David Wood (eds), 2008, *Kierkegaard and Levinas: Ethics, Politics, and Religion* (Indiana Series in the Philosophy of Religion), Bloomington, IN: Indiana University Press.
+* Trigano, Shmuel (ed.), 1997, *L’école de pensée juive de Paris* (Pardès 23), Paris: In Press.
+* –––, 2002, “Levinas et le projet de la philosophie juive”, Cohen-Levinas and Trigano 2002: 145–178.
+* Veulemans, Sophie, 2008, “On Time: Levinas’ Appropriation of Bergson”, in Burggraeve (ed.) 2008, 279–302.
+* Villevieille, Laurent, 2021, “La déformalisation selon Heidegger et Levinas”, in Cohen-Lévinas and Schnell 2021, 167–182.
+* Włodarczyk, Rafał, 2021, “Hospitality, Asylum and Education: Around Emmanuel Levinas’s Talmudic Readings”, *Ethics and Education*, 16(3): 355–374. doi:10.1080/17449642.2021.1927318
+* Wolosky, Shira, 2017, “Two Types of Negative Theology; Or, What Does Negative Theology Negate?”, in *Negative Theology as Jewish Modernity* (New Jewish Philosophy and Thought), Michael Fagenblat (ed.), Bloomington, IN: Indiana University Press, 161–179 (ch. 7).
+* Wood, David and Robert Bernasconi (eds), 1982, *Time and Metaphysics: A Collection of Original Papers*, Coventry, UK: Parousia Press, University of Warwick.,
+* ––– (eds), 1985, *Derrida and “Différance”*, Coventry, UK: Parousia Press, University of Warwick. Reprinted Evanston, IL: Northwestern University Press, 1988.
 
 #### C.3 Other Works Cited
 
-- Aristotle, *Nicomachean Ethics*, Terence Irwin (trans.), second revised edition, Indianapolis: Hackett Publishing, 2000.
-- Banon, David, 1987, *La lecture infinie: les voies de l’interprétation midrachique*, Paris: Seuil. Preface by Emmanuel Levinas.
-- –––, 2008, *Entrelacs: la lettre et le sens dans l’exégèse juive* (La nuit surveillée), Paris: Cerf.
-- Broch, Hermann, 1979, *Massenwahntheorie*, Frankfurt: Suhrkamp Verlag. Translated into French as *Théorie de la folie des masses*, Pierre Rusch and Didier Renault (trans.), Paris: Éditions de l’éclat, 2008.
-- Butler, Judith, 2005, *Giving an Account of Oneself*, New York: Fordham University Press.
-- Cohen, Hermann, 1915, *Der Begriff der Religion im System der Philosophie* (Philosophische Arbeiten, 10. Bd., 1. Heft), Giessen: A. Töpelmann.
-- Critchley, Simon, 2007, *Infinitely Demanding: Ethics of Commitment, Politics of Resistance*, London/New York: Verso.
-- Di Paolo, Ezequiel A., Elena Clare Cuffari, and Hanne De Jaegher, 2018, *Linguistic Bodies: The Continuity between Life and Language*, Cambridge, MA: The MIT Press.
-- Doyon, Maxime and Thiemo Breyer (eds), 2015, *Normativity in Perception*, London: Palgrave Macmillan. doi:10.1057/9781137377920
-- Eagleton, Terry, 2009, *Trouble with Strangers: A Study of Ethics*, Chichester, UK/Malden, MA: Wiley-Blackwell. doi:10.1002/9781444304633
-- Franck, Didier, 1981 [2013], *Chair et corps: sur la phénoménologie de Husserl* (Arguments), Paris: Editions de Minuit. Translated as *Flesh and Body: On the Phenomenology of Husserl*, Joseph Rivera and Scott Davidson (trans), New York: Bloomsbury, 2013.
-- Froese, Tom and Ezequiel Di Paolo, 2009, “Sociality and the Life-Mind Continuity Thesis”, *Phenomenology and the Cognitive Sciences*, 8(4): 439–463. doi:10.1007/s11097-009-9140-8.
-- Gadamer, Hans-Georg, 1960, *Wahrheit und Methode*, Tübingen: J.C.B. Mohr. Translated as *Truth and Method*, Hans-Georg Gadamer (trans.), New York: Continuum, 1980.
-- Gordon, Peter Eli, 2003, *Rosenzweig and Heidegger: Between Judaism and German Philosophy* (Weimar and Now 33), Berkeley, CA: University of California Press.
-- Heidegger, Martin, 1927 [1982], *Die Grundprobleme der Phänomenologie*, lecture series 1927, first published 1975. Translated as *The Basic Problems of Phenomenology*, Albert Hofstadter (trans.), Bloomington, IN: Indiana University Press, 1982.
-- –––, 1929–1930 [1995], *Die Grundbegriffe der Metaphysik: Welt—Endlichkeit—Einsamkeit*, lecture series 1929–1930, published 1983. Translated as *The Fundamental Concepts of Metaphysics: World, Finitude, Solitude*, William McNeill and Nicholas Walker (trans), Bloomington, IN: Indiana University Press, 1995.
-- –––, 1929 [1997], *Kant und das Problem der Metaphysik*, first published 1929. Translated as *Kant and the Problem of Metaphysics*, Richard Taft (trans.), Bloomington, IN: Indiana University Press, 1997.
-- –––, 1923 [1999], *Ontologie, Hermeneutik der Faktizität*, lecture series 1923, published 1988. Translated as *Ontology—The Hermeneutics of Facticity*, John van Buren (trans.), Bloomington, IN: Indiana University Press, 1999.
-- –––, 1936–1968 [2000], *Erläuterungen zu Hölderlins Dichtung*, lectures given between 1936 and 1968, first published between 1936 and 1971, collected 1971. Translated as *Elucidations of Hölderlin’s Poetry*, Keith Hoeller (trans), Amherst, NY: Humanity Books, 2000.
-- –––, 1921–1922 [2001], *Phänomenologische Interpretationen zu Aristoteles: Einführung in die phänomenologische Forschung*, lecture series 1921–1922, published 1985. Translated as *Phenomenological Interpretations of Aristotle: Initiation into Phenomenological Research*, Richard Rojcewicz (trans.), Bloomington, IN: Indiana University Press, 2001.
-- Husserl, Edmund, 1935 [1970], “The Vienna Lecture”. Translated in *The Crisis of European Sciences and Transcendental Phenomenology*, David Carr (trans.), Evanston: Northwestern University Press, 1970, Appendix A.
-- –––, 1973a, *Zur Phänomenologie der Intersubjektivität. Texte aus dem Nachlass. Erster Teil 1905–1920* (Husserliana 13). Iso von Kern (ed.), The Hague: Martinus Nijhoff.
-- –––, 1973b, *Zur Phänomenologie der Intersubjektivität. Texte aus dem Nachlass. Zweiter Teil: 1921–1928* (Husserliana 14), Iso von Kern (ed.), The Hague: Martinus Nijhoff.
-- –––, 1973c, *Zur Phänomenologie der Intersubjektivität. Texte aus dem Nachlass. Dritter Teil: 1929–1935* (Husserliana 15), Iso von Kern (ed.), The Hague: Martinus Nijhoff.
-- Kant, Immanuel, 1797, *Die Metaphysik der Sitten*, Riga: Hartknoch. Akademie Ausgabe [AA] 6. Translated as *The Metaphysics of Morals*, Mary Gregor (trans.), Cambridge: Cambridge University Press, 1996, 139–232.
-- Kavka, Martin, 2015, “Reading Messianically with Gershom Scholem”, in *Rethinking the Messianic Idea in Judaism*, Michael L. Morgan and Steven Weitzman (eds), Bloomington, IN: Indiana University Press, 404–418.
-- Koubová, Alice, 2014, “Invisible Excess of Sense in Social Interaction”, *Frontiers in Psychology*, 5: article 1081. doi:10.3389/fpsyg.2014.01081
-- Liska, Vivian, 2017, *German-Jewish Thought and Its Afterlife: A Tenuous Legacy* (Jewish Literature and Culture), Bloomington, IN: Indiana University Press.
-- McDowell, John, 1998, *Mind, Value, and Reality*, Cambridge, MA: Harvard University Press.
-- Merleau-Ponty, Maurice, 1964 [1968], *Le visible et l’invisible: suivi de notes de travail* (Bibliothèque des idées), Claude Lefort (ed.), Paris: Gallimard. Translated as *The Visible and the Invisible: Followed by Working Notes* (Northwestern University Studies in Phenomenology & Existential Philosophy), Claude Lefort (ed.) Alphonso Lingis (trans.), Evanston, IL: Northwestern University Press, 1968.
-- Nancy, Jean-Luc, 1982, *Le partage des voix* (Débats), Paris: Galilée.
-- –––, 1983 [2003], “Le kategorein de l’excès” in *L’impératif catégorique*, Paris: Flammarion, 5–32. Translated as “The *Kategorein* of Excess”, in his *A Finite Thinking* (Cultural Memory in the Present), Simon Sparks (ed.), Stanford, CA: Stanford University Press, 133–151.
-- O’Neill, Onora, 1996, *Towards Justice and Virtue: A Constructive Account of Practical Reasoning*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511621239
-- Salanskis, Jean-Michel, 2017, *Le fait juif*, Paris: Les Belles Lettres.
-- Shapiro, Lawrence A., 2011, *Embodied Cognition* (New Problems of Philosophy), London/New York: Routledge. Second edition, 2019. doi:10.4324/9781315180380
-- Smit, Houston and Mark Timmons, 2013, “Kant’s Grounding Project in *The Doctrine of Virtue*”, in *Kant on Practical Justification: Interpretive Essays*, Mark Timmons and Sorin Baiasu (eds), Oxford/New York: Oxford University Press, 229–268 (ch. 10). doi:10.1093/acprof:oso/9780195395686.003.0011
-- Stauffer, Jill, 2015, *Ethical Loneliness: The Injustice of Not Being Heard*, New York: Columbia University Press.
-- Thompson, Evan (ed.), 2001, *Between Ourselves:  Second-Person Issues in the Study of Consciousness*, Charlottesville, VA: Imprint Academic.
-- –––, 2007, *Mind in Life: Biology, Phenomenology, and the Sciences of Mind*, Cambridge, MA: Belknap Press of Harvard University Press.
-- Varela, Francisco J., Evan Thompson, and Eleanor Rosch, 1991, *The Embodied Mind: Cognitive Science and Human Experience*, Cambridge, MA: MIT Press. doi:10.7551/mitpress/6730.001.0001
-- Wiggins, David, 1987 [1998], *Needs, Values, Truth: Essays in the Philosophy of Value* (Aristotelian Society Series, 6), Oxford/New York: Blackwell. Second edition Oxford: Oxford University Press, 1998. doi:10.1093/oso/9780198237198.001.0001
-- Žižek, Slavoj, 2005, “Neighbors and Other Monsters: A Plea for Ethical Violence”, in *The Neighbor: Three Inquiries in Political Theology* (Religion and Postmodernism), by Slavoj Žižek, Eric L. Santner, and Kenneth Reinhard, Chicago: University of Chicago Press.
+* Aristotle, *Nicomachean Ethics*, Terence Irwin (trans.), second revised edition, Indianapolis: Hackett Publishing, 2000.
+* Banon, David, 1987, *La lecture infinie: les voies de l’interprétation midrachique*, Paris: Seuil. Preface by Emmanuel Levinas.
+* –––, 2008, *Entrelacs: la lettre et le sens dans l’exégèse juive* (La nuit surveillée), Paris: Cerf.
+* Broch, Hermann, 1979, *Massenwahntheorie*, Frankfurt: Suhrkamp Verlag. Translated into French as *Théorie de la folie des masses*, Pierre Rusch and Didier Renault (trans.), Paris: Éditions de l’éclat, 2008.
+* Butler, Judith, 2005, *Giving an Account of Oneself*, New York: Fordham University Press.
+* Cohen, Hermann, 1915, *Der Begriff der Religion im System der Philosophie* (Philosophische Arbeiten, 10. Bd., 1. Heft), Giessen: A. Töpelmann.
+* Critchley, Simon, 2007, *Infinitely Demanding: Ethics of Commitment, Politics of Resistance*, London/New York: Verso.
+* Di Paolo, Ezequiel A., Elena Clare Cuffari, and Hanne De Jaegher, 2018, *Linguistic Bodies: The Continuity between Life and Language*, Cambridge, MA: The MIT Press.
+* Doyon, Maxime and Thiemo Breyer (eds), 2015, *Normativity in Perception*, London: Palgrave Macmillan. doi:10.1057/9781137377920
+* Eagleton, Terry, 2009, *Trouble with Strangers: A Study of Ethics*, Chichester, UK/Malden, MA: Wiley-Blackwell. doi:10.1002/9781444304633
+* Franck, Didier, 1981 [2013], *Chair et corps: sur la phénoménologie de Husserl* (Arguments), Paris: Editions de Minuit. Translated as *Flesh and Body: On the Phenomenology of Husserl*, Joseph Rivera and Scott Davidson (trans), New York: Bloomsbury, 2013.
+* Froese, Tom and Ezequiel Di Paolo, 2009, “Sociality and the Life-Mind Continuity Thesis”, *Phenomenology and the Cognitive Sciences*, 8(4): 439–463. doi:10.1007/s11097-009-9140-8.
+* Gadamer, Hans-Georg, 1960, *Wahrheit und Methode*, Tübingen: J.C.B. Mohr. Translated as *Truth and Method*, Hans-Georg Gadamer (trans.), New York: Continuum, 1980.
+* Gordon, Peter Eli, 2003, *Rosenzweig and Heidegger: Between Judaism and German Philosophy* (Weimar and Now 33), Berkeley, CA: University of California Press.
+* Heidegger, Martin, 1927 [1982], *Die Grundprobleme der Phänomenologie*, lecture series 1927, first published 1975. Translated as *The Basic Problems of Phenomenology*, Albert Hofstadter (trans.), Bloomington, IN: Indiana University Press, 1982.
+* –––, 1929–1930 [1995], *Die Grundbegriffe der Metaphysik: Welt—Endlichkeit—Einsamkeit*, lecture series 1929–1930, published 1983. Translated as *The Fundamental Concepts of Metaphysics: World, Finitude, Solitude*, William McNeill and Nicholas Walker (trans), Bloomington, IN: Indiana University Press, 1995.
+* –––, 1929 [1997], *Kant und das Problem der Metaphysik*, first published 1929. Translated as *Kant and the Problem of Metaphysics*, Richard Taft (trans.), Bloomington, IN: Indiana University Press, 1997.
+* –––, 1923 [1999], *Ontologie, Hermeneutik der Faktizität*, lecture series 1923, published 1988. Translated as *Ontology—The Hermeneutics of Facticity*, John van Buren (trans.), Bloomington, IN: Indiana University Press, 1999.
+* –––, 1936–1968 [2000], *Erläuterungen zu Hölderlins Dichtung*, lectures given between 1936 and 1968, first published between 1936 and 1971, collected 1971. Translated as *Elucidations of Hölderlin’s Poetry*, Keith Hoeller (trans), Amherst, NY: Humanity Books, 2000.
+* –––, 1921–1922 [2001], *Phänomenologische Interpretationen zu Aristoteles: Einführung in die phänomenologische Forschung*, lecture series 1921–1922, published 1985. Translated as *Phenomenological Interpretations of Aristotle: Initiation into Phenomenological Research*, Richard Rojcewicz (trans.), Bloomington, IN: Indiana University Press, 2001.
+* Husserl, Edmund, 1935 [1970], “The Vienna Lecture”. Translated in *The Crisis of European Sciences and Transcendental Phenomenology*, David Carr (trans.), Evanston: Northwestern University Press, 1970, Appendix A.
+* –––, 1973a, *Zur Phänomenologie der Intersubjektivität. Texte aus dem Nachlass. Erster Teil 1905–1920* (Husserliana 13). Iso von Kern (ed.), The Hague: Martinus Nijhoff.
+* –––, 1973b, *Zur Phänomenologie der Intersubjektivität. Texte aus dem Nachlass. Zweiter Teil: 1921–1928* (Husserliana 14), Iso von Kern (ed.), The Hague: Martinus Nijhoff.
+* –––, 1973c, *Zur Phänomenologie der Intersubjektivität. Texte aus dem Nachlass. Dritter Teil: 1929–1935* (Husserliana 15), Iso von Kern (ed.), The Hague: Martinus Nijhoff.
+* Kant, Immanuel, 1797, *Die Metaphysik der Sitten*, Riga: Hartknoch. Akademie Ausgabe [AA] 6. Translated as *The Metaphysics of Morals*, Mary Gregor (trans.), Cambridge: Cambridge University Press, 1996, 139–232.
+* Kavka, Martin, 2015, “Reading Messianically with Gershom Scholem”, in *Rethinking the Messianic Idea in Judaism*, Michael L. Morgan and Steven Weitzman (eds), Bloomington, IN: Indiana University Press, 404–418.
+* Koubová, Alice, 2014, “Invisible Excess of Sense in Social Interaction”, *Frontiers in Psychology*, 5: article 1081. doi:10.3389/fpsyg.2014.01081
+* Liska, Vivian, 2017, *German-Jewish Thought and Its Afterlife: A Tenuous Legacy* (Jewish Literature and Culture), Bloomington, IN: Indiana University Press.
+* McDowell, John, 1998, *Mind, Value, and Reality*, Cambridge, MA: Harvard University Press.
+* Merleau-Ponty, Maurice, 1964 [1968], *Le visible et l’invisible: suivi de notes de travail* (Bibliothèque des idées), Claude Lefort (ed.), Paris: Gallimard. Translated as *The Visible and the Invisible: Followed by Working Notes* (Northwestern University Studies in Phenomenology & Existential Philosophy), Claude Lefort (ed.) Alphonso Lingis (trans.), Evanston, IL: Northwestern University Press, 1968.
+* Nancy, Jean-Luc, 1982, *Le partage des voix* (Débats), Paris: Galilée.
+* –––, 1983 [2003], “Le kategorein de l’excès” in *L’impératif catégorique*, Paris: Flammarion, 5–32. Translated as “The *Kategorein* of Excess”, in his *A Finite Thinking* (Cultural Memory in the Present), Simon Sparks (ed.), Stanford, CA: Stanford University Press, 133–151.
+* O’Neill, Onora, 1996, *Towards Justice and Virtue: A Constructive Account of Practical Reasoning*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511621239
+* Salanskis, Jean-Michel, 2017, *Le fait juif*, Paris: Les Belles Lettres.
+* Shapiro, Lawrence A., 2011, *Embodied Cognition* (New Problems of Philosophy), London/New York: Routledge. Second edition, 2019. doi:10.4324/9781315180380
+* Smit, Houston and Mark Timmons, 2013, “Kant’s Grounding Project in *The Doctrine of Virtue*”, in *Kant on Practical Justification: Interpretive Essays*, Mark Timmons and Sorin Baiasu (eds), Oxford/New York: Oxford University Press, 229–268 (ch. 10). doi:10.1093/acprof:oso/9780195395686.003.0011
+* Stauffer, Jill, 2015, *Ethical Loneliness: The Injustice of Not Being Heard*, New York: Columbia University Press.
+* Thompson, Evan (ed.), 2001, *Between Ourselves:  Second-Person Issues in the Study of Consciousness*, Charlottesville, VA: Imprint Academic.
+* –––, 2007, *Mind in Life: Biology, Phenomenology, and the Sciences of Mind*, Cambridge, MA: Belknap Press of Harvard University Press.
+* Varela, Francisco J., Evan Thompson, and Eleanor Rosch, 1991, *The Embodied Mind: Cognitive Science and Human Experience*, Cambridge, MA: MIT Press. doi:10.7551/mitpress/6730.001.0001
+* Wiggins, David, 1987 [1998], *Needs, Values, Truth: Essays in the Philosophy of Value* (Aristotelian Society Series, 6), Oxford/New York: Blackwell. Second edition Oxford: Oxford University Press, 1998. doi:10.1093/oso/9780198237198.001.0001
+* Žižek, Slavoj, 2005, “Neighbors and Other Monsters: A Plea for Ethical Violence”, in *The Neighbor: Three Inquiries in Political Theology* (Religion and Postmodernism), by Slavoj Žižek, Eric L. Santner, and Kenneth Reinhard, Chicago: University of Chicago Press.
 
 #### C.4 Bibliographies and Concordance
 
-- Burggraeve, Roger, 1990, *Emmanuel Levinas: Une bibliographie primaire et secondaire*, Leuven: Éditions Peeters. (A comprehensive bibliography of works on Levinas from 1929 to 1989 in several languages.)
-- Ciocan, Cristian and Georges Hansel, 2005, *Levinas Concordance*, Dordrecht: Springer. doi:10.1007/1-4020-4125-X
-- Nordquist, Joan, 1997, *Emmanuel Levinas: A Bibliography*, Santa Cruz: Reference and Research Services.
+* Burggraeve, Roger, 1990, *Emmanuel Levinas: Une bibliographie primaire et secondaire*, Leuven: Éditions Peeters. (A comprehensive bibliography of works on Levinas from 1929 to 1989 in several languages.)
+* Ciocan, Cristian and Georges Hansel, 2005, *Levinas Concordance*, Dordrecht: Springer. doi:10.1007/1-4020-4125-X
+* Nordquist, Joan, 1997, *Emmanuel Levinas: A Bibliography*, Santa Cruz: Reference and Research Services.
 
 ## Other Internet Resources
 
 ### Centers and Sites
 
-- [Levinas Research Center](https://www.levinas.co.il/), Israel: Institut d’études lévinassiennes.
+* [Levinas Research Center](https://www.levinas.co.il/), Israel: Institut d’études lévinassiennes.
 
 ### Personal Websites
 
-- [Mythos and Logos—Levinas](https://www.mythosandlogos.com/Levinas.html), Brent Dean Robbins.
-- [Espacethique: l’aventure éthique de la responsabilité](http://espacethique.free.fr), Gérard Schaefer (In French).
+* [Mythos and Logos—Levinas](https://www.mythosandlogos.com/Levinas.html), Brent Dean Robbins.
+* [Espacethique: l’aventure éthique de la responsabilité](http://espacethique.free.fr), Gérard Schaefer (In French).
 
 ### Video and Sound Documents
 
-- [*Absent God—Emmanuel Levinas and the Humanism of the Other*](https://www.youtube.com/watch?v=qbGaXEqxSvU), Director Yoram Ron. Israel: Noprocess films and Arnavaz Productions, 2015.
-- [*Interview Levinas*](https://www.youtube.com/watch?v=tQPjVT3WU5I). Director Deodaat Visser. Netherlands: IKON/Levinas Studiekring, 1986 (Dutch and French).
+* [*Absent God—Emmanuel Levinas and the Humanism of the Other*](https://www.youtube.com/watch?v=qbGaXEqxSvU), Director Yoram Ron. Israel: Noprocess films and Arnavaz Productions, 2015.
+* [*Interview Levinas*](https://www.youtube.com/watch?v=tQPjVT3WU5I). Director Deodaat Visser. Netherlands: IKON/Levinas Studiekring, 1986 (Dutch and French).
 
 ## Related Entries
 
-Buber, Martin | Cohen, Hermann | Derrida, Jacques | existentialism | Heidegger, Martin | Husserl, Edmund | phenomenology | religion: philosophy of | Rosenzweig, Franz | self-consciousness: phenomenological approaches to
+[Buber, Martin](../b/buber.md) | [Cohen, Hermann](../c/cohen.md) | [Derrida, Jacques](../d/derrida.md) | [existentialism](../e/existentialism.md) | [Heidegger, Martin](../h/heidegger.md) | [Husserl, Edmund](../h/husserl.md) | [phenomenology](../p/phenomenology.md) | [religion: philosophy of](../p/philosophy-religion.md) | [Rosenzweig, Franz](../r/rosenzweig.md) | [self-consciousness: phenomenological approaches to](../s/self-consciousness-phenomenological.md)
 
 ## Notes（原文脚注）
 

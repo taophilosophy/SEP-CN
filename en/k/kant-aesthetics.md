@@ -1,4 +1,5 @@
 # Kant’s Aesthetics and Teleology
+
 **First published Sat Jul 2, 2005; substantive revision Fri Jul 15, 2022**
 
 *Ginsborg, Hannah*
@@ -21,7 +22,7 @@ But reflective judgment is also described as responsible for two specific kinds 
 
 Although reflective judgment is exercised in both aesthetic and teleological judgment, Kant assigns a special role to its exercise in the aesthetic case, and specifically in judgments of beauty (Introduction VIII, 193; FI XI, 243–244). More specifically, he says, it is in judgments of beauty (as opposed to the sublime), and even more specifically, judgments about the beauty of nature (as opposed to art), that “judgment reveals itself as a faculty that has its own special principle” (FI XI, 244). The especially close connection between judgments of beauty and the faculty of judgment is reflected in Kant’s view that the feeling of pleasure in a beautiful object is felt in virtue of an exercise of reflective judgment (Introduction VII, FI VIII).
 
-Much of Kant’s aesthetics and theory of teleology is developed without any explicit reference to the faculty of judgment, and the “Critique of Aesthetic Judgment” makes no mention of reflective judgment as it figures in empirical scientific enquiry (in fact, the term “reflective judgment” does not appear in the “Critique of Aesthetic Judgment” at all). The only suggestion in the “Critique of Aesthetic Judgment” of an important role for the faculty of judgment in Kant’s aesthetics is in the Deduction of Taste, where he describes the principle of taste as the “subjective principle of judgment in general” (§35, 286) and suggests that the relation of aesthetic judgment specifically to the faculty of judgment in general is crucial for the legitimacy of judgments of beauty (§38, 290). Accordingly, much of the secondary literature on Kant’s aesthetics has treated it in isolation from the more general account of judgment in which it is embedded, and the same is true, perhaps to an even greater extent, in the case of Kant’s teleology. Conversely, discussions of Kant’s “theory of judgment” have typically taken little or no account of Kant’s treatment of judgment in the third *Critique*, suggesting thereby that Kant’s views on judgment are exhausted by his account of cognitive (in particular non-aesthetic) judgments in the *Critique of Pure Reason* and the *Logic*. (The article “Kant’s Theory of Judgment” in the present Encyclopedia [Hanna 2004 [2018]] is one example.)[^hanna-2004]
+Much of Kant’s aesthetics and theory of teleology is developed without any explicit reference to the faculty of judgment, and the “Critique of Aesthetic Judgment” makes no mention of reflective judgment as it figures in empirical scientific enquiry (in fact, the term “reflective judgment” does not appear in the “Critique of Aesthetic Judgment” at all). The only suggestion in the “Critique of Aesthetic Judgment” of an important role for the faculty of judgment in Kant’s aesthetics is in the Deduction of Taste, where he describes the principle of taste as the “subjective principle of judgment in general” (§35, 286) and suggests that the relation of aesthetic judgment specifically to the faculty of judgment in general is crucial for the legitimacy of judgments of beauty (§38, 290). Accordingly, much of the secondary literature on Kant’s aesthetics has treated it in isolation from the more general account of judgment in which it is embedded, and the same is true, perhaps to an even greater extent, in the case of Kant’s teleology. Conversely, discussions of Kant’s “theory of judgment” have typically taken little or no account of Kant’s treatment of judgment in the third *Critique*, suggesting thereby that Kant’s views on judgment are exhausted by his account of cognitive (in particular non-aesthetic) judgments in the *Critique of Pure Reason* and the *Logic*. (The article “[Kant’s Theory of Judgment](../k/kant-judgment.md)” in the present Encyclopedia [Hanna 2004 [2018]] is one example.)
 
 However, since the late 1980s philosophers working on Kant have become increasingly interested in the notion of judgment in the third *Critiqu*e. One way in which this interest has been pursued is through an exploration of the relation of Kant’s notion of judgment in the third *Critique* to his account of cognition in the *Critique of Pure Reason* and the *Logic*. Longuenesse (1993 [1998]) maintains that there is a close connection between the “capacity to judge” [*Vermögen zu urteilen*] in that work and the faculty of judgment in the *Critique of Judgment*, a connection which she summarizes by describing the faculty of judgment as the “actualization” of the capacity to judge in relation to sensory perceptions (1993 [1998: 8]). According to Longuenesse, the activity of reflective judgment corresponds to the “comparison, reflection and abstraction” which Kant describes in the *Logic* (§6, 9:94–95) as responsible for the formation of empirical concepts, and which she understands as, in turn, a necessary condition of the application of the pure concepts of understanding to the manifold of sensible intuition (1993 [1998: 163–166 and 195–197]). Longuenesse’s view on this point is endorsed and elaborated in Allison 2001: ch. 1.
 
@@ -419,11 +420,7 @@ The two most recent English-language editions of the *Critique of Judgment* are 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -431,7 +428,7 @@ The two most recent English-language editions of the *Critique of Judgment* are 
 
 ## Related Entries
 
-aesthetics: aesthetic judgment | Kant, Immanuel | Kant, Immanuel: critique of metaphysics | Kant, Immanuel: philosophical development | Kant, Immanuel: philosophy of science | Kant, Immanuel: theory of judgment | teleology: teleological notions in biology
+[aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: critique of metaphysics](../k/kant-metaphysics.md) | [Kant, Immanuel: philosophical development](../k/kant-development.md) | [Kant, Immanuel: philosophy of science](../k/kant-science.md) | [Kant, Immanuel: theory of judgment](../k/kant-judgment.md) | [teleology: teleological notions in biology](../t/teleology-biology.md)
 
 ### Acknowledgments
 
@@ -741,7 +738,7 @@ Work on the original (2005) version of this article was supported by the America
 
 [^halper-2020]: –––, 2020, “Rethinking Kant’s Distinction between the Beauty of Art and the Beauty of Nature”, *European Journal of Philosophy*, 28(4): 857–875. doi:10.1111/ejop.12524
 
-[^hanna-2004]: Hanna, Robert, 2004 [2018], “Kant’s Theory of Judgment”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/kant-judgment/](https://plato.stanford.edu/archives/win2018/entries/kant-judgment/)>.
+[^hanna-2004]: Hanna, Robert, 2004 [2018], “Kant’s Theory of Judgment”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/kant-judgment/](../k/kant-judgment.md)>.
 
 [^harbin-2020]: Harbin, R. Kathleen, 2020, “Universality Without Normativity: Interpreting the Demand of Kantian Judgements of Taste”, *Dialogue*, 59(4): 589–612. doi:10.1017/S0012217319000398
 

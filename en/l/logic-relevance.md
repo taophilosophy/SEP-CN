@@ -1,4 +1,5 @@
 # Relevance Logic
+
 **First published Wed Jun 17, 1998; substantive revision Fri Nov 13, 2020**
 
 *Mares, Edwin*
@@ -85,7 +86,7 @@ There are other semantics for negation. One, due to Dunn, is a four-valued seman
 
 Each formula is given a truth condition and a falsity condition. For example, T is in the value of $\neg A$ if and only if F is in the value of $A$ and F is in the value of $\neg A$ if and only if T is in the value of $A$. With regard to conjunction, T is in the value of $A \amp B$ if and only if T is in the value of $A$ and T is in the value of $B$ and F is in the value of $A \amp B$ if and only if F is the value of $A$ or F is in the value of $B$. Disjunction has very similar truth and falsity conditions.
 
-Dunn put forward his semantics to characterize the logic of First Degree Entailment (FDE), which treats only entailments between implication-free formulas. (For papers on the nature and development of FDE, see Omori & Wansing 2017.)[^omori-2017] Richard Routley (1988) extended the theory to treat some weak relevant logics, and Restall (1995)[^restall-1995] extended the theory to treat logics just weaker than the prominent relevant logics E and R (see sections 4 and 5 below). Mares (2004a)[^mares-2004a] used a neighbourhood semantics, together with four truth-values to give a semantics for R. The four-valued semantics is treated in more detail the entry on paraconsistent logics. Other treatments of negation, some of which have been used for relevance logics, can be found in Wansing (2001)[^wansing-2001] and in the entry on negation.
+Dunn put forward his semantics to characterize the logic of First Degree Entailment (FDE), which treats only entailments between implication-free formulas. (For papers on the nature and development of FDE, see Omori & Wansing 2017.)[^omori-2017] Richard Routley (1988) extended the theory to treat some weak relevant logics, and Restall (1995)[^restall-1995] extended the theory to treat logics just weaker than the prominent relevant logics E and R (see sections 4 and 5 below). Mares (2004a)[^mares-2004a] used a neighbourhood semantics, together with four truth-values to give a semantics for R. The four-valued semantics is treated in more detail the entry on [paraconsistent logics](../l/logic-paraconsistent.md). Other treatments of negation, some of which have been used for relevance logics, can be found in Wansing (2001)[^wansing-2001] and in the entry on [negation](../n/negation.md).
 
 ## 3. Semantics for Quantification
 
@@ -112,14 +113,14 @@ There are now several approaches to the proof theory for $\mathbf{R}$. There is 
 Anderson and Belnap’s natural deduction system is based on Fitch’s natural deduction systems for classical and intuitionistic logic. The easiest way to understand this technique is by looking at an example.
 
 | 1. | $A_{\{1\}}$ | Hyp |
-| --- | --- | --- |
+| -- | ----------- | --- |
 | 2. | $(A \rightarrow B)_{\{2\}}$ | Hyp |
 | 3. | $B_{\{1,2\}}$ | $1,2, \rightarrow$ E |
 
 This is a simple case of modus ponens. The numbers in set brackets indicate the hypotheses used to prove the formula. We will call them ‘indices’. The indices in the conclusion indicate which hypotheses are really used in the derivation of the conclusion. In the following “proof” the second premise is not really used:
 
 | 1. | $A_{\{1\}}$ | Hyp |
-| --- | --- | --- |
+| -- | ----------- | --- |
 | 2. | $B_{\{2\}}$ | Hyp |
 | 3. | $(A \rightarrow B)_{\{3\}}$ | Hyp |
 | 4. | $B_{\{1,3\}}$ | $1,3, \rightarrow$ E |
@@ -129,7 +130,7 @@ This “proof” really just shows that the inference from $A$ and $A \rightarro
 Similarly, when an implication is proven relevantly, the assumption of the antecedent must really be used to prove the conclusion. Here is an example of the proof of an implication:
 
 | 1. | $A_{\{1\}}$ | Hyp |
-| --- | --- | --- |
+| -- | ----------- | --- |
 | 2. | $(A \rightarrow B)_{\{2\}}$ | Hyp |
 | 3. | $B_{\{1,2\}}$ | $1,2, \rightarrow$ E |
 | 4. | $((A \rightarrow B) \rightarrow B)_{\{1\}}$ | $2,3, \rightarrow$ I |
@@ -140,7 +141,7 @@ When we discharge a hypothesis, as in lines 4 and 5 of this proof, the number of
 Now, it might seem that the system of indices allows irrelevant premises to creep in. One way in which it might appear that irrelevances can intrude is through the use of a rule of conjunction introduction. That is, it might seem that we can always add in an irrelevant premise by doing, say, the following:
 
 | 1. | $A_{\{1\}}$ | Hyp |
-| --- | --- | --- |
+| -- | ----------- | --- |
 | 2. | $B_{\{2\}}$ | Hyp |
 | 3. | $(A \amp B)_{\{1,2\}}$ | 1,2, &I |
 | 4. | $B_{\{1,2\}}$ | 3, &E |
@@ -170,7 +171,7 @@ $\exists x\forall y(y \in x \leftrightarrow A(y))$.
 In set theories based on strong relevant logics, like $\mathbf{E}$ and $\mathbf{R}$, as well as in classical set theory, if we add the naïve comprehension axiom, we are able to derive any formula at all. Thus, naïve set theories based on systems such as $\mathbf{E}$ and $\mathbf{R}$ are said to be “trivial”. Here is an intuitive sketch of the proof of the triviality of a naïve set theory using principles of inference from the logic **R.** Let $p$ be an arbitrary proposition:
 
 | 1. | $\exists x\forall y(y \in x \leftrightarrow(y \in y \rightarrow p))$ | Naïve Comprehension |
-| --- | --- | --- |
+| -- | -------------------------------------------------------------------- | ------------------- |
 | 2. | $\forall y(y \in z \leftrightarrow (y \in y \rightarrow p))$ | 1, Existential Instantiation |
 | 3. | $z \in z \leftrightarrow(z \in z \rightarrow p)$ | 2, Universal Instantiation |
 | 4. | $z \in z \rightarrow(z \in z \rightarrow p)$ | 3, df of $\leftrightarrow$ , &-Elimination |
@@ -185,7 +186,7 @@ Thus we show that any arbitrary proposition is derivable in this naïve set theo
 In terms of the natural deduction system, the presence of contraction corresponds to allowing premises to be used more than once. Consider the following proof:
 
 | 1. | $A \rightarrow(A \rightarrow B)_{\{1\}}$ | Hyp |
-| --- | --- | --- |
+| -- | ---------------------------------------- | --- |
 | 2. | $A_{\{2\}}$ | Hyp |
 | 3. | $A \rightarrow B_{\{1,2\}}$ | $1,2, \rightarrow$ E |
 | 4. | $B_{\{1,2\}}$ | $2,3, \rightarrow$ E |
@@ -208,7 +209,7 @@ N$_4$ is a relevant logic. It has the variable-sharing property. And it has a ve
 
 Another very interesting logic is Neil Tennant’s Core Logic. One of the “fallacies” that relevance logic was created to avoid is ex falso quodlibet, or explosion – the inference from a contradiction to any proposition whatsoever. C.I. Lewis justified explosion by means of a little argument. He started with the premise $p \amp \neg p$. By conjunction elimination he derived, $p$, and by disjunction introduction, $p\vee q$. From the premise, he also derived $\neg p$, by conjunction elimination. Thus, he had $p\vee q$ and $\neg p$. From these, by disjunctive syllogism, Lewis derived $q$. Mainstream relevance logicians block this argument by rejecting disjunctive syllogism. The rejection of disjunctive syllogism, however, has become one of the most controversial aspects of relevance logic.
 
-Tennant’s core logic, however, accepts disjunctive syllogism. It also accepts conjunction elimination and disjunction introduction. In fact, Core Logic supports all the standard primitive rules that we find in the proof theory of intuitionist logic. Thus, one could say that the meanings of the connectives in Core logic are just their meanings in intuitionist logic. What is different is its treatment of one of the structural rules of proof -- it rejects the transitivity of logical consequence in its most general form.
+Tennant’s core logic, however, accepts disjunctive syllogism. It also accepts conjunction elimination and disjunction introduction. In fact, Core Logic supports all the standard primitive rules that we find in the proof theory of [intuitionist logic](../l/logic-intuitionistic.md). Thus, one could say that the meanings of the connectives in Core logic are just their meanings in intuitionist logic. What is different is its treatment of one of the structural rules of proof -- it rejects the transitivity of logical consequence in its most general form.
 
 Yet another logical system that is closely related to relevance logic is William Parry’s logic of Analytic Implication. Analytic Implication is motivated by the desire to satisfy a very strong form of variable-sharing. No implication $A\rightarrow B$ is provable in this logic unless $\mathbf{all}$ the variables in $B$ are contained in $A$. In order to satisfy this strong variable-sharing principle, the principle of disjunction introduction needs to be restricted. So, instead of having $A\rightarrow(A\vee B)$ as a theorem for all formulas $A$ and $B$, this schema is valid only when all the propositional variables in $B$ are also in $A$. The principle of contraposition and some transitivity principles for implication also have to be restricted.
 
@@ -230,7 +231,7 @@ Other sorts of modal operators have been added to relevance logic as well. Fuhrm
 
 Routley and Val Plumwood (1989) and Mares and André Fuhrmann (1995) present theories of counterfactual conditionals based on relevant logic. Their semantics adds to the standard Routley-Meyer semantics an accessibility relation that holds between a formula and two worlds. On Routley and Plumwood’s semantics, $A\gt B$ holds at a world $a$ if and only if for all worlds $b$ such that $SAab$, $B$ holds at $b$. Mares and Fuhrmann’s semantics is slightly more complex: $A\gt B$ holds at a world $a$ if and only if for all worlds $b$ such that $SAab$, $A \rightarrow B$ holds at $b$ (also see Brady (ed.) 2002, §10 for details of both semantics). Mares (2004)[^mares-2004] presents a more complex theory of relevant conditionals that includes counterfactual conditionals. All of these theories avoid the analogues of the paradoxes of implication that appear in standard logics of counterfactuals.
 
-Relevant logics have been used in computer science as well as in philosophy. Linear logics — a branch of logic initiated by Jean-Yves Girard — is a logic of computational resources. Linear logicians read an implication $A \rightarrow B$ as saying that having a resource of type $A$ allows us to obtain something of type $B$. If we have $A \rightarrow(A \rightarrow B)$, then, we know that we can obtain a $B$ from two resources of type $A$. But this does not mean that we can get a $B$ from a single resource of type $A$, i.e. we don’t know whether we can obtain $A \rightarrow B$. Hence, contraction fails in linear logic. Linear logics are, in fact, relevant logics that lack contraction and the distribution of conjunction over disjunction $((A \amp(B \vee C)) \rightarrow((A \amp B) \vee(A \amp C)))$. They also include two operators (! and ?) that are known as “exponentials”. Putting an exponential in front of a formula gives that formula the ability to act classically, so to speak. For example, just as in standard relevance logic, we cannot usually merely add an extra premise to a valid inference and have it remain valid. But we can always add a premise of the form $!A$ to a valid inference and have it remain valid. Linear logic also has contraction for formulae of the form $!A$, i.e., it is a theorem of these logics that $(!A \rightarrow(!A \rightarrow B)) \rightarrow(!A \rightarrow B)$ (see Troelstra 1992)[^troelstra-1992]. The use of ! allows for the treatment of resources “that can be duplicated or ignored at will” (Restall 2000, p 56)[^restall-2000]. For more about linear logic, see the entry on substructural logic.
+Relevant logics have been used in computer science as well as in philosophy. Linear logics — a branch of logic initiated by Jean-Yves Girard — is a logic of computational resources. Linear logicians read an implication $A \rightarrow B$ as saying that having a resource of type $A$ allows us to obtain something of type $B$. If we have $A \rightarrow(A \rightarrow B)$, then, we know that we can obtain a $B$ from two resources of type $A$. But this does not mean that we can get a $B$ from a single resource of type $A$, i.e. we don’t know whether we can obtain $A \rightarrow B$. Hence, contraction fails in linear logic. Linear logics are, in fact, relevant logics that lack contraction and the distribution of conjunction over disjunction $((A \amp(B \vee C)) \rightarrow((A \amp B) \vee(A \amp C)))$. They also include two operators (! and ?) that are known as “exponentials”. Putting an exponential in front of a formula gives that formula the ability to act classically, so to speak. For example, just as in standard relevance logic, we cannot usually merely add an extra premise to a valid inference and have it remain valid. But we can always add a premise of the form $!A$ to a valid inference and have it remain valid. Linear logic also has contraction for formulae of the form $!A$, i.e., it is a theorem of these logics that $(!A \rightarrow(!A \rightarrow B)) \rightarrow(!A \rightarrow B)$ (see Troelstra 1992)[^troelstra-1992]. The use of ! allows for the treatment of resources “that can be duplicated or ignored at will” (Restall 2000, p 56)[^restall-2000]. For more about linear logic, see the entry on [substructural logic](../l/logic-substructural.md).
 
 ## References（引用注释）
 
@@ -242,19 +243,15 @@ Relevant logics have been used in computer science as well as in philosophy. Lin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-relevance). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-relevance/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-relevance&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-relevance/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-relevance" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-relevance/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-relevance&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-relevance/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Jago, M., forthcoming, “[Truthmaker Semantics for Relevant Logic](https://link.springer.com/article/10.1007/s10992-019-09533-9)” *Journal of Philosophical Logic*, first online 7 January 2020, doi:10.1007/s10992-019-09533-9 [This paper develops a semantics for relevance logic based on Kit Fine’s theory of truthmakers.]
+* Jago, M., forthcoming, “[Truthmaker Semantics for Relevant Logic](https://link.springer.com/article/10.1007/s10992-019-09533-9)” *Journal of Philosophical Logic*, first online 7 January 2020, doi:10.1007/s10992-019-09533-9 [This paper develops a semantics for relevance logic based on Kit Fine’s theory of truthmakers.]
 
 ## Related Entries
 
-dialetheism | logic: intuitionistic | logic: modal | logic: paraconsistent | logic: substructural | mathematics: inconsistent | negation
+[dialetheism](../d/dialetheism.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: modal](../l/logic-modal.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [logic: substructural](../l/logic-substructural.md) | [mathematics: inconsistent](../m/mathematics-inconsistent.md) | [negation](../n/negation.md)
 
 ### Acknowledgments
 

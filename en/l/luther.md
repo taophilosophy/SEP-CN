@@ -1,11 +1,12 @@
 # Martin Luther
+
 **First published Wed Jul 22, 2020; substantive revision Thu Jan 16, 2025**
 
 *Stern, Robert, Leppin, Volker*
 
 Martin Luther (1483–1546) is the central figure of the Protestant Reformation. Whilst he is primarily seen as a theologian, the philosophical interest and impact of his ideas is also significant, so that he arguably deserves to be ranked as highly within philosophy as other theologians in the Christian tradition, such as Augustine or Aquinas. Nonetheless, in Luther’s case this may seem more problematic, as his attitude to philosophy and indeed reason can be hostile and dismissive. On closer inspection, however, it is clear that his position is more nuanced than that, and requires contextualisation: for his objection is only to reason put to certain theological ends, while his own thought is deeply steeped in the philosophical tradition, and contributed to it. At the same time, Luther’s ideas had a fundamental influence on northern European philosophers who came after him, such as Leibniz, Kant, Hegel, Schelling, Kierkegaard, Nietzsche, Feuerbach, and Heidegger, all of whom worked within a broadly Lutheran context, and against the background of central Lutheran assumptions, often inculcated in them through their upbringing and education.[^note-1]
 
-Several key issues in Luther’s work make him of interest to philosophers and not just theologians or Reformation historians, and will be covered in this entry: his conception of the relation between theology and philosophy, and the place of reason in that relation; his negative conception of Aristotle and the Aristotelian tradition, and his relation to the nominalist alternative; his conception of divine and human freedom; and his conception of ethics and of social and political life. Luther’s influence on subsequent philosophers in the Lutheran tradition is considered in more detail in the separate entry on Luther’s influence on philosophy.
+Several key issues in Luther’s work make him of interest to philosophers and not just theologians or Reformation historians, and will be covered in this entry: his conception of the relation between theology and philosophy, and the place of reason in that relation; his negative conception of Aristotle and the Aristotelian tradition, and his relation to the nominalist alternative; his conception of divine and human freedom; and his conception of ethics and of social and political life. Luther’s influence on subsequent philosophers in the Lutheran tradition is considered in more detail in the separate entry on [Luther’s influence on philosophy](../l/luther-influence.md).
 
 ## 1. Luther’s Life and Works
 
@@ -229,7 +230,7 @@ However, this approach of course gives rise to a further question: namely, under
 
 ## 6. Luther’s Influence
 
-Luther’s thinking exerted a considerable influence not only on his own time and on his immediate contemporaries, but also on those who have come after him. While his most significant impact has of course been in theology, and while it would be wrong to suggest that there is anything like a Lutheran school in philosophy, nonetheless Luther has played an important role for a range of key philosophical figures from Hobbes and Leibniz, to Heidegger. This impact is considered in more detail in a separate entry, as well as his influence on “modernity” more broadly. For a fuller discussion, see the entry on Luther’s influence on philosophy.
+Luther’s thinking exerted a considerable influence not only on his own time and on his immediate contemporaries, but also on those who have come after him. While his most significant impact has of course been in theology, and while it would be wrong to suggest that there is anything like a Lutheran school in philosophy, nonetheless Luther has played an important role for a range of key philosophical figures from Hobbes and Leibniz, to Heidegger. This impact is considered in more detail in a separate entry, as well as his influence on “modernity” more broadly. For a fuller discussion, see the entry on [Luther’s influence on philosophy](../l/luther-influence.md).
 
 ## References（引用注释）
 
@@ -277,20 +278,16 @@ Translations have been modified where necessary.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=luther). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/luther/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=luther&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/luther/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=luther" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/luther/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=luther&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/luther/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Luther’s Werke](http://www.lutherdansk.dk/WA/D.%20Martin%20Luthers%20Werke,%20Weimarer%20Ausgabe%20-%20WA.htm), a site with links to the Weimar edition
-- [Internet Encyclopedia of Philosophy entry on Luther](https://www.iep.utm.edu/luther/)
+* [Luther’s Werke](http://www.lutherdansk.dk/WA/D.%20Martin%20Luthers%20Werke,%20Weimarer%20Ausgabe%20-%20WA.htm), a site with links to the Weimar edition
+* [Internet Encyclopedia of Philosophy entry on Luther](https://www.iep.utm.edu/luther/)
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle | Augustine of Hippo | Christian theology, philosophy and | Duns Scotus, John | Erasmus, Desiderius | free will: divine foreknowledge and | hiddenness of God | Luther, Martin: influence on philosophy | medieval philosophy | mysticism | Ockham [Occam], William | universals: the medieval problem of | voluntarism, theological | Wyclif, John
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Augustine of Hippo](../a/augustine.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Erasmus, Desiderius](../e/erasmus.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [hiddenness of God](../d/divine-hiddenness.md) | [Luther, Martin: influence on philosophy](../l/luther-influence.md) | [medieval philosophy](../m/medieval-philosophy.md) | [mysticism](../m/mysticism.md) | [Ockham \[Occam\], William](../o/ockham.md) | [universals: the medieval problem of](../u/universals-medieval.md) | [voluntarism, theological](../v/voluntarism-theological.md) | [Wyclif, John](../w/wyclif.md)
 
 ### Acknowledgments
 

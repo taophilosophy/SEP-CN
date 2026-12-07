@@ -1,4 +1,5 @@
 # Kant and Hume on Causality
+
 **First published Wed Jun 4, 2008; substantive revision Wed Jul 31, 2024**
 
 *De Pierris, Graciela, Friedman, Michael*
@@ -435,11 +436,7 @@ The relevant secondary literature is vast. We confine ourselves to English-langu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-hume-causality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-hume-causality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-hume-causality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/kant-hume-causality/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-hume-causality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-hume-causality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-hume-causality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/kant-hume-causality/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -447,7 +444,7 @@ The relevant secondary literature is vast. We confine ourselves to English-langu
 
 ## Related Entries
 
-causation: the metaphysics of | Hume, David | Hume, David: Newtonianism and Anti-Newtonianism | Kant, Immanuel | Kant, Immanuel: critique of metaphysics | laws of nature | Newton, Isaac: *Philosophiae Naturalis Principia Mathematica* | Newton, Isaac: views on space, time, and motion
+[causation: the metaphysics of](../c/causation-metaphysics.md) | [Hume, David](../h/hume.md) | [Hume, David: Newtonianism and Anti-Newtonianism](../h/hume-newton.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: critique of metaphysics](../k/kant-metaphysics.md) | [laws of nature](../l/laws-of-nature.md) | [Newton, Isaac: *Philosophiae Naturalis Principia Mathematica*](../n/newton-principia.md) | [Newton, Isaac: views on space, time, and motion](../n/newton-stm.md)
 
 ## Notes（原文脚注）
 

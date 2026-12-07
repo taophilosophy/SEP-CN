@@ -1,4 +1,5 @@
 # James Ward
+
 **First published Sat Jul 18, 2009; substantive revision Thu Sep 2, 2021**
 
 *Basile, Pierfrancesco*
@@ -145,11 +146,7 @@ At a deeper level, Ward’s thought is admirable for his sincere attachment to t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james-ward). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/james-ward/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=james-ward&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/james-ward/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james-ward" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/james-ward/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=james-ward&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/james-ward/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -157,7 +154,7 @@ At a deeper level, Ward’s thought is admirable for his sincere attachment to t
 
 ## Related Entries
 
-Bradley, Francis Herbert | Hartshorne, Charles | Leibniz, Gottfried Wilhelm | Lotze, Hermann | panpsychism | Peirce, Charles Sanders | Russell, Bertrand
+[Bradley, Francis Herbert](../b/bradley.md) | [Hartshorne, Charles](../h/hartshorne.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [panpsychism](../p/panpsychism.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Russell, Bertrand](../r/russell.md)
 
 [^james-ward-1886]: 1886. ‘Psychology’, *Encyclopaedia Britannica*, 9th edition, Vol. 20, Edinburgh: Black, 37–85.
 

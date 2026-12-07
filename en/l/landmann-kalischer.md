@@ -1,4 +1,5 @@
 # Edith Landmann-Kalischer
+
 **First published Tue Mar 18, 2025**
 
 *Dahlstrom, Daniel*
@@ -197,11 +198,7 @@ Landmann-Kalischer concludes with a resounding rejection of the view that beauty
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=landmann-kalischer). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/landmann-kalischer/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=landmann-kalischer&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/landmann-kalischer/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=landmann-kalischer" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/landmann-kalischer/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=landmann-kalischer&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/landmann-kalischer/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -209,7 +206,7 @@ Landmann-Kalischer concludes with a resounding rejection of the view that beauty
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetic experience | aesthetics: aesthetic judgment | beauty | Brentano, Franz | Husserl, Edmund | Kant, Immanuel | Meinong | Schiller, Friedrich | Stumpf, Carl
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetic experience](../a/aesthetic-experience.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [beauty](../b/beauty.md) | [Brentano, Franz](../b/brentano.md) | [Husserl, Edmund](../h/husserl.md) | [Kant, Immanuel](../k/kant.md) | [Meinong](../m/Meinong.md) | [Schiller, Friedrich](../s/schiller.md) | [Stumpf, Carl](../s/stumpf.md)
 
 [^essays-2024]: [*Essays*] *Essays on Art, Aesthetics, and Value* (Oxford New Histories of Philosophy), Samantha Matherne (ed.). Daniel O. Dahlstrom (trans.), New York: Oxford University Press, 2024. doi:10.1093/oso/9780197682043.001.0001
 

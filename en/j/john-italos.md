@@ -1,4 +1,5 @@
 # John Italos
+
 **First published Mon May 13, 2024**
 
 *Kraft, András*
@@ -69,21 +70,17 @@ After the condemnation, Italos disappeared from the public sphere. Yet his legac
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=john-italos). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/john-italos/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=john-italos&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/john-italos/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=john-italos" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/john-italos/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=john-italos&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/john-italos/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ioannes Italos](https://pbw2016.kdl.kcl.ac.uk/person/Ioannes/66/), entry in the *Prosopography of the Byzantine World*
-- [Bibliography of John Italos](https://synteleia.hypotheses.org/italos-bibliography), a periodically revised, annotated bibliography
-- [Italos and the debate over pagan learning](https://www.historyofphilosophy.net/italos), an episode in the *History of Philosophy without any Gaps* podcast series
+* [Ioannes Italos](https://pbw2016.kdl.kcl.ac.uk/person/Ioannes/66/), entry in the *Prosopography of the Byzantine World*
+* [Bibliography of John Italos](https://synteleia.hypotheses.org/italos-bibliography), a periodically revised, annotated bibliography
+* [Italos and the debate over pagan learning](https://www.historyofphilosophy.net/italos), an episode in the *History of Philosophy without any Gaps* podcast series
 
 ## Related Entries
 
-[Plato ](https://plato.stanford.edu/entries/plato/) | Ammonius | Aristotle | Byzantine Philosophy | Neoplatonism | Origen | Petrizi, Joane | Philoponus | Plato: middle period metaphysics and epistemology | Plotinus | Porphyry | Proclus | Pseudo-Dionysius the Areopagite | universals: the medieval problem of
+[Plato ](../p/plato.md) | [Ammonius](../a/ammonius.md) | [Aristotle](../a/aristotle.md) | [Byzantine Philosophy](../b/byzantine-philosophy.md) | [Neoplatonism](../n/neoplatonism.md) | [Origen](../o/origen.md) | [Petrizi, Joane](../j/joane-petrizi.md) | [Philoponus](../p/philoponus.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plotinus](../p/plotinus.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 ### Acknowledgments
 
@@ -183,7 +180,7 @@ The entry was produced within the framework of the European Union’s Horizon 20
 
 [^o’meara-2021]: O’Meara, D. J., 2021, “Aristotelian and Neoplatonic ethics in Michael Psellos sand John Italos”, *Studia Universitatis Babes-Bolyai Theologia Orthodoxa*, 66/1: 135–146.
 
-[^pontikos-1992]: Pontikos, I., 1992, “Η αναβίωση του φυσικού Αριστοτέλη τον 11^{ο} αιώνα στο Βυζάντιο”, *Δωδώνη*, 21/3: 83–99.
+[^pontikos-1992]: Pontikos, I., 1992, “Η αναβίωση του φυσικού Αριστοτέλη τον 11<sup>ο</sup> αιώνα στο Βυζάντιο”, *Δωδώνη*, 21/3: 83–99.
 
 [^rigo-2001]: Rigo, A., 2001, “Giovanni Italo”, in *Dizionario Biografico degli Italiani*, *Vol. 56*, Rome: Istituto dell’Enciclopedia Italiana, 62–67.
 

@@ -1,4 +1,5 @@
 # Liberalism
+
 **First published Thu Nov 28, 1996; substantive revision Wed Feb 25, 2026**
 
 *Courtland, Shane D., Gaus, Gerald, Schmidtz, David*
@@ -165,19 +166,15 @@ Given that liberalism fractures on so many issues — the nature of liberty, the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liberalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/liberalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=liberalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/liberalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liberalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/liberalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=liberalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/liberalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Liberty Fund Online Library of Liberty](http://oll.libertyfund.org/)
+* [Liberty Fund Online Library of Liberty](http://oll.libertyfund.org/)
 
 ## Related Entries
 
-[coercion](https://plato.stanford.edu/entries/coercion/) | [Hayek, Friedrich](https://plato.stanford.edu/entries/friedrich-hayek/) | [justice](https://plato.stanford.edu/entries/justice/) | [limits of law](https://plato.stanford.edu/entries/law-limits/) | Berlin, Isaiah | Bosanquet, Bernard | communitarianism | conservatism | contractarianism | contractualism | cosmopolitanism | domination | Enlightenment | freedom: of association | freedom: of speech | Green, Thomas Hill | Hobbes, Thomas: moral and political philosophy | justice: distributive | justice: international distributive | justification, political: public | Kant, Immanuel: social and political philosophy | legitimacy, political | libertarianism | liberty: positive and negative | Locke, John: political philosophy | markets | Mill, John Stuart: moral and political philosophy | multiculturalism | neoliberalism | Nozick, Robert: political philosophy | perfectionism, in moral and political philosophy | property and ownership | public reason | Rawls, John | religion: and political theory | republicanism | Rousseau, Jean Jacques | toleration
+[coercion](../c/coercion.md) | [Hayek, Friedrich](../f/friedrich-hayek.md) | [justice](../j/justice.md) | [limits of law](../l/law-limits.md) | [Berlin, Isaiah](../b/berlin.md) | [Bosanquet, Bernard](../b/bosanquet.md) | [communitarianism](../c/communitarianism.md) | [conservatism](../c/conservatism.md) | [contractarianism](../c/contractarianism.md) | [contractualism](../c/contractualism.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [domination](../d/domination.md) | [Enlightenment](../e/enlightenment.md) | [freedom: of association](../f/freedom-association.md) | [freedom: of speech](../f/freedom-speech.md) | [Green, Thomas Hill](../g/green.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [justice: distributive](../j/justice-distributive.md) | [justice: international distributive](../i/international-justice.md) | [justification, political: public](../j/justification-public.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [legitimacy, political](../l/legitimacy.md) | [libertarianism](../l/libertarianism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [Locke, John: political philosophy](../l/locke-political.md) | [markets](../m/markets.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [multiculturalism](../m/multiculturalism.md) | [neoliberalism](../n/neoliberalism.md) | [Nozick, Robert: political philosophy](../n/nozick-political.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [property and ownership](../p/property.md) | [public reason](../p/public-reason.md) | [Rawls, John](../r/rawls.md) | [religion: and political theory](../r/religion-politics.md) | [republicanism](../r/republicanism.md) | [Rousseau, Jean Jacques](../r/rousseau.md) | [toleration](../t/toleration.md)
 
 [^agrawal-2025]: Agrawal, Ritwik, and Allen Buchanan, 2025. ‘The Fundamental Wrong of Colonialism,’ *Philosophy & Public Affairs*, 53: 184–196.
 

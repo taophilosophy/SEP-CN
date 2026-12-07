@@ -1,4 +1,5 @@
 # Locke on Medicine
+
 **First published Mon Oct 14, 2024**
 
 *Walmsley, Jonathan Craig*
@@ -371,11 +372,7 @@ Locke’s method in philosophy was to pursue a natural history of the understand
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=locke-on-medicine). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/locke-on-medicine/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=locke-on-medicine&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/locke-on-medicine/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=locke-on-medicine" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/locke-on-medicine/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=locke-on-medicine&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/locke-on-medicine/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -383,7 +380,7 @@ Locke’s method in philosophy was to pursue a natural history of the understand
 
 ## Related Entries
 
-Boyle, Robert | Descartes, René | Galen | health | Locke, John | medicine, philosophy of | rationalism vs. empiricism
+[Boyle, Robert](../b/boyle.md) | [Descartes, René](../d/descartes.md) | [Galen](../g/galen.md) | [health](../h/health-disease.md) | [Locke, John](../l/locke.md) | [medicine, philosophy of](../m/medicine.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md)
 
 ## Notes（原文脚注）
 

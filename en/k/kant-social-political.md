@@ -1,4 +1,5 @@
 # Kant’s Social and Political Philosophy
+
 **First published Tue Jul 24, 2007; substantive revision Mon Jun 8, 2026**
 
 *Rauscher, Frederick*
@@ -135,19 +136,15 @@ English translations of Kant’s primary works are numerous. *The Cambridge Edit
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-social-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-social-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-social-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-social-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-social-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-social-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-social-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-social-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [North American Kant Society](http://www.sandiego.edu/naks/)
+* [North American Kant Society](http://www.sandiego.edu/naks/)
 
 ## Related Entries
 
-contractarianism | cosmopolitanism | democracy | Hobbes, Thomas | Kant, Immanuel | Kant, Immanuel: account of reason | Kant, Immanuel: moral philosophy | liberalism | liberty: positive and negative | Locke, John | nature of law: natural law theories | property and ownership | punishment, legal | Rousseau, Jean Jacques
+[contractarianism](../c/contractarianism.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [democracy](../d/democracy.md) | [Hobbes, Thomas](../h/hobbes.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: account of reason](../k/kant-reason.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [liberalism](../l/liberalism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [Locke, John](../l/locke.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [property and ownership](../p/property.md) | [punishment, legal](../l/legal-punishment.md) | [Rousseau, Jean Jacques](../r/rousseau.md)
 
 [^kant’s-1900]: Kant’s original German and Latin writings are collected in *Kants Gesammelte Schriften*, Berlin: Walter de Gruyter, 1900–. Most translations provide the pagination to this edition in the margins, often using volume and page number. All citations in this article use this method.
 

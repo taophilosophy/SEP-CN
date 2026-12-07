@@ -1,11 +1,12 @@
 # Ancient Logic
+
 **First published Wed Dec 13, 2006; substantive revision Wed Apr 15, 2020**
 
 *Bobzien, Susanne*
 
 Logic as a discipline starts with the transition from the more or less unreflective use of logical methods and argument patterns to the reflection on and inquiry into these methods and patterns and their elements, including the syntax and semantics of sentences. In Greek and Roman antiquity, discussions of some elements of logic and a focus on methods of inference can be traced back to the late 5ᵗʰ century BCE. The Sophists, and later Plato (early 4ᵗʰ c.) displayed an interest in sentence analysis, truth, and fallacies, and Eubulides of Miletus (mid-4ᵗʰ c.) is on record as the inventor of both the Liar and the Sorites paradox. But logic as a fully systematic discipline begins with Aristotle, who systematized much of the logical inquiry of his predecessors. His main achievements were his theory of the logical interrelation of affirmative and negative existential and universal statements and, based on this theory, his syllogistic, which can be interpreted as a system of deductive inference. Aristotle’s logic is known as term-logic, since it is concerned with the logical relations between terms, such as ‘human being’, ‘animal’, ‘white’. It shares elements with both set theory and predicate logic. Aristotle’s successors in his school, the Peripatos, notably Theophrastus and Eudemus, widened the scope of deductive inference and improved some aspects of Aristotle’s logic.
 
-In the Hellenistic period, and apparently independent of Aristotle’s achievements, the logician Diodorus Cronus and his pupil Philo (see the entry Dialectical school) worked out the beginnings of a logic that took propositions, rather than terms, as its basic elements. They influenced the second major theorist of logic in antiquity, the Stoic Chrysippus (mid-3ʳᵈ c.), whose main achievement is the development of a propositional logic, crowned by a deductive system. Regarded by many in antiquity as the greatest logician, he was innovative in a large number of topics that are central to contemporary formal and philosophical logic. The many close similarities between Chrysippus’ philosophical logic and that of Gottlob Frege are especially striking. Chrysippus’ Stoic successors systematized his logic, and made some additions.
+In the Hellenistic period, and apparently independent of Aristotle’s achievements, the logician Diodorus Cronus and his pupil Philo (see the entry [Dialectical school](../d/dialectical-school.md)) worked out the beginnings of a logic that took propositions, rather than terms, as its basic elements. They influenced the second major theorist of logic in antiquity, the Stoic Chrysippus (mid-3ʳᵈ c.), whose main achievement is the development of a propositional logic, crowned by a deductive system. Regarded by many in antiquity as the greatest logician, he was innovative in a large number of topics that are central to contemporary formal and philosophical logic. The many close similarities between Chrysippus’ philosophical logic and that of Gottlob Frege are especially striking. Chrysippus’ Stoic successors systematized his logic, and made some additions.
 
 The development of logic from c. 100 BCE to c. 250 CE remains mostly in the dark, but there can be no doubt that logic was one of the topics regularly studied and researched. At some point Peripatetics and Stoics began taking notice of each other’s logical systems, and we witness some conflation of both terminologies and theories. Aristotelian syllogistic became known as ‘categorical syllogistic’ and the Peripatetic adaptation of Stoic syllogistic as ‘hypothetical syllogistic’. In the 2ⁿᵈ century CE, Galen attempted to synthesize the two traditions; he also professed to have introduced a third kind of syllogism, the ‘relational syllogism’, which apparently was meant to help formalize mathematical reasoning. The attempt of some Middle Platonists (1ˢᵗ c. BCE–2ⁿᵈ c. CE) to claim a specifically Platonic logic failed, and in its stead, the Neo-Platonists (3ʳᵈ–6ᵗʰ c. CE) adopted a scholasticized version of Aristotelian logic as their own. In the monumental—if rarely creative—volumes of the Greek commentators on Aristotle’s logical works we find elements of Stoic and later Peripatetic logic as well as Platonism, and ancient mathematics and rhetoric. Much the same holds for the Latin logical writings by Apuleius (2ⁿᵈ c. CE) and Boethius (6ᵗʰ c. CE), which pave the way for Aristotelian logic, thus supplemented, to enter the Medieval era.
 
@@ -25,7 +26,7 @@ The 5ᵗʰ and early to mid-4ᵗʰ centuries BCE also see great interest in fall
 
 ## 2. Aristotle
 
-(For a more detailed account see the entry on Aristotle’s Logic in this encyclopedia.) Aristotle is the first great logician in the history of logic. His logic was taught by and large without rival from the 4ᵗʰ to the 19ᵗʰ centuries CE. Aristotle’s logical works were collected and put in a systematic order by later Peripatetics, who entitled them the *Organon* or ‘tool’, because they considered logic not a part but rather an instrument of philosophy. The *Organon* contains, in traditional order, the *Categories*, *De Interpretatione*, *Prior Analytics*, *Posterior Analytics*, *Topics* and *Sophistical Refutations*. In addition, *Metaphysics* Γ is a logical treatise that discusses the principle of non-contradiction, and some further logical insights are found scattered throughout Aristotle’s other works, such as the *Poetics*, *Rhetoric*, *De Anima*, *Metaphysics* Δ and Θ, and some of the biological works. Some parts of the *Categories* and *Posterior Analytics* would today be regarded as metaphysics, epistemology or philosophy of science rather than logic. The traditional arrangement of works in the *Organon* is neither chronological nor Aristotle’s own. The original chronology cannot be fully recovered since Aristotle seems often to have inserted supplements into earlier writings at a later time. However, by using logical advances as a criterion, we can conjecture that most of the *Topics*, *Sophistical Refutations*, *Categories* and *Metaphysics* Γ predate the *De Interpretatione*, which in turn predates the *Prior Analytics* and parts of the *Posterior Analytics*.
+(For a more detailed account see the entry on [Aristotle’s Logic](../a/aristotle-logic.md) in this encyclopedia.) Aristotle is the first great logician in the history of logic. His logic was taught by and large without rival from the 4ᵗʰ to the 19ᵗʰ centuries CE. Aristotle’s logical works were collected and put in a systematic order by later Peripatetics, who entitled them the *Organon* or ‘tool’, because they considered logic not a part but rather an instrument of philosophy. The *Organon* contains, in traditional order, the *Categories*, *De Interpretatione*, *Prior Analytics*, *Posterior Analytics*, *Topics* and *Sophistical Refutations*. In addition, *Metaphysics* Γ is a logical treatise that discusses the principle of non-contradiction, and some further logical insights are found scattered throughout Aristotle’s other works, such as the *Poetics*, *Rhetoric*, *De Anima*, *Metaphysics* Δ and Θ, and some of the biological works. Some parts of the *Categories* and *Posterior Analytics* would today be regarded as metaphysics, epistemology or philosophy of science rather than logic. The traditional arrangement of works in the *Organon* is neither chronological nor Aristotle’s own. The original chronology cannot be fully recovered since Aristotle seems often to have inserted supplements into earlier writings at a later time. However, by using logical advances as a criterion, we can conjecture that most of the *Topics*, *Sophistical Refutations*, *Categories* and *Metaphysics* Γ predate the *De Interpretatione*, which in turn predates the *Prior Analytics* and parts of the *Posterior Analytics*.
 
 ### 2.1 Dialectics
 
@@ -40,12 +41,12 @@ Aristotle distinguishes things that have sentential unity through a combination 
 When writing the *De Interpretatione*, Aristotle had worked out the following theory of simple sentences: a (declarative) sentence (*apophantikos logos*) or declaration (*apophansis*) is delimited from other pieces of discourse like prayer, command and question by its having a truth-value. The truth-bearers that feature in Aristotle’s logic are thus linguistic items. They are spoken sentences that directly signify thoughts (shared by all humans) and through these, indirectly, things. Written sentences in turn signify spoken ones. (Simple) sentences are constructed from two signifying expressions which stand in subject-predicate relation to each other: a name and a verb (‘Callias walks’) or two names connected by the copula ‘is’, which co-signifies the connection (‘Pleasure is good’) (*Int*. 3). Names are either singular terms or common nouns (*An. Pr.* I 27). Both can be empty (*Cat.* 10, *Int.* 1). Singular terms can only take subject position. Verbs co-signify time. A name-verb sentence can be rephrased with the copula (‘Callias is (a) walking (thing)’) (*Int.* 12). As to their quality, a (declarative) sentence is either an affirmation or a negation, depending on whether it affirms or negates its predicate of its subject. The negation particle in a negation has wide scope (*Cat*. 10). Aristotle defined truth separately for affirmations and negations: An affirmation is true if it says of that which is that it is; a negation is true if it says of that which is not that it is not (*Met*. Γ.7 1011b25ff). These formulations, or in any case their Greek counterparts, can be interpreted as expressing either a correspondence or a deflationist conception of truth. Either way, truth is a property that belongs to a sentence *at a given time*. As to their quantity, sentences are singular, universal, particular or indefinite. Thus Aristotle obtains eight types of sentences, which are later dubbed ‘categorical sentences’. The following are examples, paired by quality:
 
 | **Singular:** | Callias is just. | Callias is not just. |
-| --- | --- | --- |
+| ------------- | ---------------- | -------------------- |
 | **Universal:** | Every human is just. | No human is just. |
 | **Particular:** | Some human is just. | Some human is not just. |
 | **Indefinite:** | (A) human is just. | (A) human is not just. |
 
-Universal and particular sentences contain a quantifier and both universal and particular affirmatives were taken to have existential import. (See entry The Traditional Square of Opposition). The logical status of the indefinites is ambiguous and controversial (*Int*. 6–7).
+Universal and particular sentences contain a quantifier and both universal and particular affirmatives were taken to have existential import. (See entry [The Traditional Square of Opposition](../s/square.md)). The logical status of the indefinites is ambiguous and controversial (*Int*. 6–7).
 
 Aristotle distinguishes between two types of sentential opposition: contraries and contradictories. A contradictory pair of sentences (an *antiphasis*) consists of an affirmation and its negation (i.e. the negation that negates of the subject what the affirmation affirms of it). Aristotle assumes that—normally—one of these must be true, the other false. Contrary sentences are such that they cannot both be true. The contradictory of a universal affirmative is the corresponding particular negative; that of the universal negative the corresponding particular affirmative. A universal affirmative and its corresponding universal negative are contraries. Aristotle thus has captured the basic logical relations between monadic quantifiers (*Int*. 7).
 
@@ -60,7 +61,7 @@ Aristotle restricts and regiments the types of categorical sentence that may fea
 Another innovation in the syllogistic is Aristotle’s use of letters in place of terms. The letters may originally have served simply as abbreviations for terms (e.g. *An. Post.* A 13); but in the syllogistic they seem mostly to have the function either of schematic term letters or of term variables with universal quantifiers assumed but not stated. Where he uses letters, Aristotle tends to express the four types of categorical sentences in the following way (with common later abbreviations in parentheses):
 
 | ‘*A* holds of (lit., belongs to) every *B*’ | (*A*a*B*) |
-| --- | --- |
+| ------------------------------------------- | --------- |
 | ‘*A* holds of no *B*’ | (*A*e*B*) |
 | ‘*A* holds of some *B*’ | (*A*i*B*) |
 | ‘*A* does not hold of some *B*’ | (*A*o*B*) |
@@ -70,7 +71,7 @@ Instead of ‘holds’ he also uses ‘is predicated’.
 All basic syllogisms consist of three categorical sentences, in which the two premises share exactly one term, called the middle term, and the conclusion contains the other two terms, sometimes called the extremes. Based on the position of the middle term, Aristotle classified all possible premise combinations into three figures (*schêmata*): the first figure has the middle term (*B*) as subject in the first premise and predicated in the second; the second figure has it predicated in both premises, the third has it as subject in both premises:
 
 | **I** | **II** | **III** |
-| --- | --- | --- |
+| ----- | ------ | ------- |
 | *A* holds of *B* | *B* holds of *A* | *A* holds of *B* |
 | *B* holds of *C* | *B* holds of *C* | *C* holds of *B* |
 
@@ -120,7 +121,7 @@ where Φ(*X*) and Ψ(*X*) stand for categorical sentences in which the variable 
 Theophrastus considered such premises to contain three terms, two of which are definite (*A*, *B*), one indefinite (‘that’, or the bound variable *X*). We can represent (1) and (2) as
 
 > ∀*X* (*B*a*X* → *A*a*X*)
-
+>
 > ∀*X* (*X*a*B* → *A*e*X*)
 
 Prosleptic syllogisms then come about as follows: They are composed of a prosleptic premise and the categorical premise obtained by instantiating a term (*C*) in the antecedent ‘open categorical sentence’ as premises, and the categorical sentences one obtains by putting in the same term (*C*) in the consequent ‘open categorical sentence’ as conclusion. For example:
@@ -142,7 +143,7 @@ Either something is *F* or it is *G*    (with exclusive ‘or’)
 They developed arguments with them which they called ‘mixed from a hypothetical premise and a probative premise’ (Theophrastus fr. 112A Fortenbaugh). These arguments were inspired by Aristotle’s syllogisms ‘from a hypothesis’ (*An. Pr.* 1.44); they were forerunners of *modus ponens* and *modus tollens* and had the following forms (Theophrastus frs. 111 and 112 Fortenbaugh), employing the exclusive ‘or’:
 
 | If something is *F*, it is *G*. *a* is *F*. Therefore, *a* is *G*. | If something is *F*, it is *G*. *a* is not *G*. Therefore, *a* is not *F*. |
-| --- | --- |
+| ------------------------------------------------------------------ | -------------------------------------------------------------------------- |
 | Either something is *F* or it is *G*. *a* is *F*. Therefore, *a* is not *G*. | Either something is *F* or it is *G*. *a* is not *F*. Therefore, *a* is *G*. |
 
 Theophrastus also recognized that the connective particle ‘or’ can be inclusive (Theophrastus fr. 82A Fortenbaugh); and he considered relative quantified sentences such as those containing ‘more’, ‘fewer’, and ‘the same’ (Theophrastus fr. 89 Fortenbaugh), and seems to have discussed syllogisms built from such sentences, again following up upon what Aristotle said about syllogisms from a hypothesis (Theophrastus fr. 111E Fortenbaugh).
@@ -235,11 +236,11 @@ In terms of contemporary logic, Stoic syllogistic is best understood as a substr
 
 All basic indemonstrables consist of a non-simple assertible as leading premiss and a simple assertible as co-assumption, and have another simple assertible as conclusion. They were defined by five standardized meta-linguistic descriptions of the forms of the arguments (S. E. *M* 8.224–5; D. L. 7.80–1):
 
-- A first indemonstrable is an argument that concludes from a conditional and its antecedent the consequent <of the conditional>
-- A second indemonstrable is an argument that concludes from a conditional and the contradictory of the consequent the contradictory of the antecedent <of the conditional>.
-- A third indemonstrable is an argument that concludes from the negation of a conjunction and one of the conjuncts the contradictory of the other conjunct.
-- A fourth indemonstrable is an argument that concludes from a disjunction and one of the disjuncts the contradictory of the other disjunct.
-- A fifth indemonstrable is an argument that concludes from a disjunction and the contradictory of one of its disjuncts the other disjunct.
+* A first indemonstrable is an argument that concludes from a conditional and its antecedent the consequent <of the conditional>
+* A second indemonstrable is an argument that concludes from a conditional and the contradictory of the consequent the contradictory of the antecedent <of the conditional>.
+* A third indemonstrable is an argument that concludes from the negation of a conjunction and one of the conjuncts the contradictory of the other conjunct.
+* A fourth indemonstrable is an argument that concludes from a disjunction and one of the disjuncts the contradictory of the other disjunct.
+* A fifth indemonstrable is an argument that concludes from a disjunction and the contradictory of one of its disjuncts the other disjunct.
 
 Whether an argument is an indemonstrable can be tested by comparing it with these meta-linguistic descriptions. For instance,
 
@@ -267,19 +268,19 @@ Although both are covered by the meta-linguistic description, neither could be s
 
 Of the four *themata*, only the first and third are extant. They, too, were meta-linguistically formulated. The first *thema*, in its basic form, was:
 
-- When from two [assertibles] a third follows, then from either of them together with the contradictory of the conclusion the contradictory of the other follows (Apuleius *Int*. 209.9–14).
+* When from two [assertibles] a third follows, then from either of them together with the contradictory of the conclusion the contradictory of the other follows (Apuleius *Int*. 209.9–14).
 
 This is an inference rule of the kind today called antilogism. The third *thema*, in one formulation, was:
 
-- When from two [assertibles] a third follows, and from the one that follows [i.e. the third] together with another, external assumption, another follows, then this other follows from the first two and the externally co-assumed one (Simplicius *Cael*. 237.2–4).
+* When from two [assertibles] a third follows, and from the one that follows [i.e. the third] together with another, external assumption, another follows, then this other follows from the first two and the externally co-assumed one (Simplicius *Cael*. 237.2–4).
 
 This is an inference rule of the kind today called cut-rule. It is used to reduce chain-syllogisms. The second and fourth *themata* were also cut-rules, and reconstructions of them can be provided, since we know what arguments they together with the third *thema* were thought to reduce, and we have some of the arguments said to be reducible by the second *thema*. A possible reconstruction of the second *thema* is:
 
-- When from two assertibles a third follows, and from the third and one (or both) of the two another follows, then this other follows from the first two.
+* When from two assertibles a third follows, and from the third and one (or both) of the two another follows, then this other follows from the first two.
 
 A possible reconstruction of the fourth *thema* is:
 
-- When from two assertibles a third follows, and from the third and one (or both) of the two and one (or more) external assertible(s) another follows, then this other follows from the first two and the external(s). (Cf. Bobzien 1996.)[^bobzien-1996]
+* When from two assertibles a third follows, and from the third and one (or both) of the two and one (or more) external assertible(s) another follows, then this other follows from the first two and the external(s). (Cf. Bobzien 1996.)[^bobzien-1996]
 
 A Stoic reduction shows the formal validity of an argument by applying to it the *themata* in one or more steps in such a way that all resultant arguments are indemonstrables. This can be done either with the arguments or their modes (S. E. *M* 8.230–8). For instance, the argument mode
 
@@ -319,7 +320,7 @@ Epicurus (late 4ᵗʰ–early 3ʳᵈ c. BCE) and the Epicureans are said to have
 Very little is known about the development of logic from c. 100 BCE to c. 250 CE. It is unclear when Peripatetics and Stoics began taking notice of each others’ logical achievements. At some point during that period, the terminological distinction between ‘categorical syllogisms’, used for Aristotelian syllogisms, and ‘hypothetical syllogisms’, used not only for those introduced by Theophrastus and Eudemus, but also for the Stoic propositional-logical syllogisms, gained a foothold. In the first century BCE, the Peripatetics Ariston of Alexandria and Boethus of Sidon wrote about syllogistic. Ariston is said to have introduced the so-called ‘subaltern’ syllogisms (Barbari, Celaront, Cesaro, Camestrop and Camenop) into Aristotelian syllogistic (Apuleius *Int*. 213.5–10), i.e. the syllogisms one gains by applying the subalternation rules (that were acknowledged by Aristotle in his *Topics*)
 
 > From ‘*A* holds of every *B*’ infer ‘*A* holds of some *B*’
-
+>
 > From ‘*A* holds of no *B*’ infer ‘*A* does not hold of some *B*’
 
 to the conclusions of the relevant syllogisms. Boethus suggested substantial modifications to Aristotle’s theories: he claimed that all categorical syllogisms are complete, and that hypothetical syllogistic is prior to categorical (Galen *Inst. Log*. 7.2), although we are not told what this priority was thought to consist in. The Stoic Posidonius (c. 135–c. 51 BCE) defended the possibility of logical or mathematical deduction against the Epicureans and discussed some syllogisms he called ‘conclusive by the force of an axiom’, which apparently included arguments of the type ‘As the 1ˢᵗ is to the 2ⁿᵈ, so the 3ʳᵈ is to the 4ᵗʰ; the ratio of the 1ˢᵗ to the 2ⁿᵈ is double; therefore the ratio of the 3ʳᵈ to the 4ᵗʰ is double’, which was considered conclusive by the force of the axiom ‘things which are in general of the same ratio, are also of the same particular ratio’ (Galen *Inst. Log.* 18.8). At least two Stoics in this period wrote a work on Aristotle’s *Categories*. From his writings we know that Cicero (1ˢᵗ c. BCE) was knowledgeable about both Peripatetic and Stoic logic; and Epictetus’ discourses (late 1ˢᵗ–early 2ⁿᵈ c. CE) prove that he was acquainted with some of the more taxing parts of Chrysippus’ logic. In all likelihood, there existed at least a few creative logicians in this period, but we do not know who they were or what they created.
@@ -358,11 +359,7 @@ The surviving, often voluminous, Greek commentaries on Aristotle’s logical wor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-ancient). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-ancient/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-ancient&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-ancient/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-ancient" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-ancient/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-ancient&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-ancient/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -370,7 +367,7 @@ The surviving, often voluminous, Greek commentaries on Aristotle’s logical wor
 
 ## Related Entries
 
-Alexander of Aphrodisias | Ammonius | Aristotle, commentators on | Aristotle, General Topics: logic | Boethius, Anicius Manlius Severinus | Chrysippus | conditionals | connectives: sentence connectives in formal logic | Dialectical School | Frege, Gottlob | future contingents | Galen | indexicals | liar paradox | logic: classical | logic: inductive | logic: modal | logic: relevance | logic: temporal | Plato | propositions | Sorites paradox | square of opposition | Stoicism | truth: correspondence theory of | truth: deflationism about | Zeno of Elea: Zeno’s paradoxes
+[Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Ammonius](../a/ammonius.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | Chrysippus | [conditionals](../c/conditionals.md) | [connectives: sentence connectives in formal logic](../c/connectives-logic.md) | [Dialectical School](../d/dialectical-school.md) | [Frege, Gottlob](../f/frege.md) | [future contingents](../f/future-contingents.md) | [Galen](../g/galen.md) | [indexicals](../i/indexicals.md) | [liar paradox](../l/liar-paradox.md) | [logic: classical](../l/logic-classical.md) | [logic: inductive](../l/logic-inductive.md) | [logic: modal](../l/logic-modal.md) | [logic: relevance](../l/logic-relevance.md) | [logic: temporal](../l/logic-temporal.md) | [Plato](../p/plato.md) | [propositions](../p/propositions.md) | [Sorites paradox](../s/sorites-paradox.md) | [square of opposition](../s/square.md) | [Stoicism](../s/stoicism.md) | [truth: correspondence theory of](../t/truth-correspondence.md) | [truth: deflationism about](../t/truth-deflationary.md) | [Zeno of Elea: Zeno’s paradoxes](../p/paradox-zeno.md)
 
 ## Notes（原文脚注）
 
@@ -568,7 +565,7 @@ Alexander of Aphrodisias | Ammonius | Aristotle, commentators on | Aristotle, Ge
 
 [^smith-1994]: –––, 1994, “Logic”, in *The Cambridge Companion to Aristotle*, J. Barnes (ed.), Cambridge: Cambridge University Press, 27–65.
 
-[^smith-2004]: –––, “Aristotle’s Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2004 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2004/entries/aristotle-logic/](https://plato.stanford.edu/archives/fall2004/entries/aristotle-logic/)>.
+[^smith-2004]: –––, “Aristotle’s Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2004 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2004/entries/aristotle-logic/](../a/aristotle-logic.md)>.
 
 [^steinkrüger-2015]: Steinkrüger, P., 2015, “Aristotle’s assertoric syllogistic and modern relevance logic”, *Synthese*, 192: 1413–1444.
 

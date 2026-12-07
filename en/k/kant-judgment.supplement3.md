@@ -2,7 +2,7 @@
 
 > （《kant-judgment》词条补充材料，源：plato.stanford.edu/entries/kant-judgment/supplement3.html）
 
-#### Supplement to Kant’s Theory of Judgment
+## Supplement to Kant’s Theory of Judgment
 
 ## Do the Apparent Limitations and Confusions of Kant’s Logic Undermine his Theory of Judgment?
 

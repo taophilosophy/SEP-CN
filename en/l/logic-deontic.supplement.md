@@ -2,22 +2,22 @@
 
 > （《logic-deontic》词条补充材料，源：plato.stanford.edu/entries/logic-deontic/supplement.html）
 
-#### Supplement to Deontic Logic
+## Supplement to Deontic Logic
 
 ## List of Supplements to Deontic Logic
 
-- A. Mally and Symbolic Deontic Logic
-- B. Von Wright’s 1951a System and SDL
-- C. Alternative Axiomatization of SDL
-- D. Two Counter-Models Regarding Additions to SDL
-- E. Non-Performance versus Refraining/Forbearing
-- F. The Paradox of Epistemic Obligation (Åqvist 1967)
-- G. Collapse of Conflicts into Impossible Obligations
-- H. A Puzzle Surrounding Kant’s Law
+* A. Mally and Symbolic Deontic Logic
+* B. Von Wright’s 1951a System and SDL
+* C. Alternative Axiomatization of SDL
+* D. Two Counter-Models Regarding Additions to SDL
+* E. Non-Performance versus Refraining/Forbearing
+* F. The Paradox of Epistemic Obligation (Åqvist 1967)
+* G. Collapse of Conflicts into Impossible Obligations
+* H. A Puzzle Surrounding Kant’s Law
 
 ## A. Mally and Symbolic Deontic Logic
 
-Although it is with von Wright 1951a that symbolic deontic logic takes off as an on-going active academic area of study, we need to note that Mally 1926 was a significant earlier episode that, due at least in part, to serious technical problems, did not serve as a catalyst. Despite the problems with the system he found (notably and notoriously, the collapse of what ought to be into what is the case), Mally was an impressive pioneer of deontic logic. He was apparently uninfluenced by, and thus did not benefit from, early developments of alethic modal logic. This is quite opposed to the later trend in the 1950s when deontic logic reemerged, this time as a full-fledged discipline, deeply influenced by earlier developments in alethic modal logic. Mally was the first to found deontic logic on the syntax of propositional calculus explicitly, a strategy that others quickly returned to after a deviation from this strategy in the very first work of von Wright. Mally was the first in the twentieth century to employ deontic constants in symbolic deontic logic (reminiscent of Kanger and Anderson’s later use of deontic constants, but without their “reduction”; more below). He was also the first to attempt to provide an integrated account of non-conditional and conditional ought statements, one that provided an *analysis* of conditional *oughts* via a monadic deontic operator coupled with a material conditional (reminiscent of similar failed attempts in von Wright 1951a to analyze the dyadic notion of commitment), and allowing for a form of factual detachment (more in Section 4). All in all, this seems to be a remarkable achievement in retrospect. For more information on Mally’s system, including a diagnosis of the source of his main technical mistake, and a sketch of how he might have better avoided it, see the entry on Mally’s deontic logic.
+Although it is with von Wright 1951a that symbolic deontic logic takes off as an on-going active academic area of study, we need to note that Mally 1926 was a significant earlier episode that, due at least in part, to serious technical problems, did not serve as a catalyst. Despite the problems with the system he found (notably and notoriously, the collapse of what ought to be into what is the case), Mally was an impressive pioneer of deontic logic. He was apparently uninfluenced by, and thus did not benefit from, early developments of alethic modal logic. This is quite opposed to the later trend in the 1950s when deontic logic reemerged, this time as a full-fledged discipline, deeply influenced by earlier developments in alethic modal logic. Mally was the first to found deontic logic on the syntax of propositional calculus explicitly, a strategy that others quickly returned to after a deviation from this strategy in the very first work of von Wright. Mally was the first in the twentieth century to employ deontic constants in symbolic deontic logic (reminiscent of Kanger and Anderson’s later use of deontic constants, but without their “reduction”; more below). He was also the first to attempt to provide an integrated account of non-conditional and conditional ought statements, one that provided an *analysis* of conditional *oughts* via a monadic deontic operator coupled with a material conditional (reminiscent of similar failed attempts in von Wright 1951a to analyze the dyadic notion of commitment), and allowing for a form of factual detachment (more in Section 4). All in all, this seems to be a remarkable achievement in retrospect. For more information on Mally’s system, including a diagnosis of the source of his main technical mistake, and a sketch of how he might have better avoided it, see the entry on [Mally’s deontic logic](../m/mally-deontic.md).
 
 ## B. Von Wright’s 1951a System and SDL
 
@@ -32,13 +32,13 @@ Researchers quickly opted for a syntactic approach where the variables and opera
 The following alternative axiom system, which is provably equivalent to SDL, “breaks up” SDL into a larger number of “weaker parts” (SDL *à la carte*, as it were). This has the advantage of facilitating comparisons with other systems that reject one or more of SDL’s theses.[^note-100]
 
 | SDL′ | All tautologous formulae of the language | (TAUT) |
-| --- | --- | --- |
-|   | $\OB (p \amp q) \rightarrow(\OB p \amp \OB q) $ | ($\OB$-M) |
-|   | $(\OB p \amp \OB q) \rightarrow \OB (p \amp q) $ | ($\OB$-C) |
-|   | $\neg \OB \bot $ | ($\OB$-OD) |
-|   | $\OB \top $ | ($\OB$-N) |
-|   | If $\vdash p$ and $\vdash p \rightarrow q$, then $\vdash q$ | (MP) |
-|   | If $\vdash p \leftrightarrow q$, then $\OB p\leftrightarrow \OB q $ | ($\OB$-RE) |
+| ---- | ---------------------------------------- | ------ |
+| | $\OB (p \amp q) \rightarrow(\OB p \amp \OB q) $ | ($\OB$-M) |
+| | $(\OB p \amp \OB q) \rightarrow \OB (p \amp q) $ | ($\OB$-C) |
+| | $\neg \OB \bot $ | ($\OB$-OD) |
+| | $\OB \top $ | ($\OB$-N) |
+| | If $\vdash p$ and $\vdash p \rightarrow q$, then $\vdash q$ | (MP) |
+| | If $\vdash p \leftrightarrow q$, then $\OB p\leftrightarrow \OB q $ | ($\OB$-RE) |
 
 Regarding SDL’s expressive powers, advocates typically endorse the Traditional Definitional Scheme discussed in Section 1.2. So let us note here that given those definitions of the remaining operators, we can derive a variety of theorems and rules governing them, some suggestive of alternative axiomatizations. For example, given $\PE p \eqdf \neg \OB \neg p$, it is easy to show that $\OB$-K is equivalent to
 
@@ -143,7 +143,6 @@ I owe you ten dollars, but I can’t pay you back.
 I’m obligated to pay you ten dollars, but I can’t.
 
 (2) seems to follow from (1), and (1) hardly seems contradictory, since owing money clearly does not entail being able to pay the money owed. Thomason 1981b suggests a distinction between deliberative contexts of evaluation and judgmental contexts, where in the latter context evaluations such as (1) above need not satisfy Kant’s law since, roughly, we go back in time and evaluate the present in terms of where things would now be relative to optimal past options that were accessible but no longer are.
-
 
 ## Notes（原文脚注，引自主文）
 

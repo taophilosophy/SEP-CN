@@ -1,9 +1,10 @@
 # Fuzzy Logic
+
 **First published Tue Nov 15, 2016; substantive revision Thu Nov 11, 2021**
 
 *Cintula, Petr, Fermüller, Christian G., Noguera, Carles*
 
-Fuzzy logic is intended to model logical reasoning with vague or imprecise statements like “Petr is young (rich, tall, hungry, etc.)”. It refers to a family of many-valued logics, where the truth-values are interpreted as degrees of truth. The truth-value of a logically compound proposition, like “Carles is tall and Chris is rich”, is determined by the truth-value of its components. In other words, like in classical logic, one imposes truth-functionality.
+Fuzzy logic is intended to model logical reasoning with vague or imprecise statements like “Petr is young (rich, tall, hungry, etc.)”. It refers to a family of [many-valued logics](../l/logic-manyvalued.md), where the truth-values are interpreted as degrees of truth. The truth-value of a logically compound proposition, like “Carles is tall and Chris is rich”, is determined by the truth-value of its components. In other words, like in classical logic, one imposes truth-functionality.
 
 Fuzzy logic emerged in the context of the theory of fuzzy sets, introduced by Lotfi Zadeh (1965)[^zadeh-1965]. A fuzzy set assigns a degree of membership, typically a real number from the interval $[0,1]$, to elements of a universe. Fuzzy logic arises by assigning degrees of truth to propositions. The standard set of truth-values (degrees) is the real unit interval $[0,1]$, where $0$ represents “totally false”, $1$ represents “totally true”, and the other values refer to partial truth, i.e., intermediate degrees of truth.[^note-1]
 
@@ -13,7 +14,7 @@ Mathematical fuzzy logic focuses on logics based on a truth-functional account o
 
 ## 1. Fuzzy connectives based on t-norms
 
-The standard set of truth-values for fuzzy logics is the real unit interval $[0,1]$ with its natural ordering $\leq$, ranging from total falsity (represented by $0$) to total truth (represented by $1$) through a continuum of intermediate degrees of truth (see Sections 5 and 7 for alternative interpretations of truth constants and alternative sets of truth-values). A fundamental assumption of (mainstream) mathematical fuzzy logic is that connectives are to be interpreted truth-functionally over the set of degrees of truth. Such truth functions are assumed, in the standard setting, to behave classically on the extremal values $0$ and $1$. A very natural behavior of conjunction, disjunction, and negation is achieved by imposing $x \land y = \min\{x,y\}$, $x \lor y = \max\{x,y\}$, and $\neg x = 1 - x$ for each $x,y \in [0,1]$.
+The standard set of truth-values for fuzzy logics is the real unit interval $[0,1]$ with its natural ordering $\leq$, ranging from total falsity (represented by $0$) to total truth (represented by $1$) through a continuum of intermediate degrees of truth (see Sections [5](../l/logic-fuzzy.md) and [7](../l/logic-fuzzy.md) for alternative interpretations of truth constants and alternative sets of truth-values). A fundamental assumption of (mainstream) mathematical fuzzy logic is that connectives are to be interpreted truth-functionally over the set of degrees of truth. Such truth functions are assumed, in the standard setting, to behave classically on the extremal values $0$ and $1$. A very natural behavior of conjunction, disjunction, and negation is achieved by imposing $x \land y = \min\{x,y\}$, $x \lor y = \max\{x,y\}$, and $\neg x = 1 - x$ for each $x,y \in [0,1]$.
 
 These three truth functions yield the original semantics of fuzzy logic proposed by Joseph Goguen (1975), later studied formally by, e.g., Gehrke, Walker, & Walker (1997). Many researchers still refer to it as “the fuzzy logic”. However, it has soon become apparent that this semantic framework is too poor to (1) encode/model numerous interesting aspects of reasoning and (2) to support a fully fledged theory of mathematical logic.
 
@@ -47,7 +48,7 @@ $$ \begin{align} \varphi &\to (\psi \to \varphi)\\ (\varphi \to \psi) &\to ((\ps
 
 ## 4. Gödel–Dummett logic
 
-Gödel–Dummett logic, also known as Dummett’s LC or simply as Gödel logic, is another early example of a many-valued logic with truth-values in $[0,1]$. It was introduced by Michael Dummett (1959)[^dummett-1959] as the extension of intuitionistic logic by the axiom $$(\varphi \to \psi) \lor (\psi \to \varphi).$$ This formula enforces a linear order in the underlying (Kripke-style as well as algebraic) semantics. It also appears in the context of Kurt Gödel’s observation that it is impossible to characterize intuitionistic logic by finite truth tables (Gödel 1932)[^gödel-1932]. In the fuzzy logic setting, Gödel–Dummett logic can alternatively be obtained as an axiomatic extension of MTL by adding the axiom $\varphi \to \varphi \mathbin{\&} \varphi$, which amounts to requiring the idempotence of $\&$, and hence the interpretation of both conjunctions coincides. Semantically, Gödel–Dummett logic can also be defined as the consequence relation given by the minimum t-norm. It is distinguished as the only t-norm based logic where the validity of a formula in a given evaluation does not depend on the specific values assigned to the propositional variables, but only on the relative order of these values. In this sense, Gödel–Dummett logic can be seen as a logic of comparative truth. Like for Łukasiewicz logic, the computational complexity of testing validity remains coNP-complete.
+Gödel–Dummett logic, also known as Dummett’s LC or simply as Gödel logic, is another early example of a many-valued logic with truth-values in $[0,1]$. It was introduced by Michael Dummett (1959)[^dummett-1959] as the extension of [intuitionistic logic](../l/logic-intuitionistic.md) by the axiom $$(\varphi \to \psi) \lor (\psi \to \varphi).$$ This formula enforces a linear order in the underlying (Kripke-style as well as algebraic) semantics. It also appears in the context of Kurt Gödel’s observation that it is impossible to characterize intuitionistic logic by finite truth tables (Gödel 1932)[^gödel-1932]. In the fuzzy logic setting, Gödel–Dummett logic can alternatively be obtained as an axiomatic extension of MTL by adding the axiom $\varphi \to \varphi \mathbin{\&} \varphi$, which amounts to requiring the idempotence of $\&$, and hence the interpretation of both conjunctions coincides. Semantically, Gödel–Dummett logic can also be defined as the consequence relation given by the minimum t-norm. It is distinguished as the only t-norm based logic where the validity of a formula in a given evaluation does not depend on the specific values assigned to the propositional variables, but only on the relative order of these values. In this sense, Gödel–Dummett logic can be seen as a logic of comparative truth. Like for Łukasiewicz logic, the computational complexity of testing validity remains coNP-complete.
 
 ## 5. Other notable fuzzy logics
 
@@ -69,12 +70,12 @@ The first-order logic MTL$\forall$ is then defined as the consequence relation g
 
 MTL$\forall$ can be given a strongly complete Hilbert-style proof system with the following axioms:
 
-- (P) The first-order instances of the axioms of MTL
-- $(\forall1 )$ $\forall x\,\varphi(x)\to\varphi(t)$, where the term $t$ is substitutable for $x$ in *φ*
-- $(\exists1)$ $\varphi(t)\to \exists x\, \varphi(x)$, where the term $t$ is substitutable for $x$ in *φ*
-- $(\forall2)$ $\forall x\,(\chi\to\varphi)\to(\chi\to \forall x\,\varphi)$, where $x$ is not free in *χ*
-- $(\exists2)$ $\forall x\,(\varphi\to\chi)\to(\exists x\,\varphi\to\chi)$, where $x$ is not free in *χ*
-- $(\forall3)$ $\forall x\,(\chi\vee\varphi)\to\chi\vee \forall x\,\varphi$, where $x$ is not free in *χ*.
+* (P) The first-order instances of the axioms of MTL
+* $(\forall1 )$ $\forall x\,\varphi(x)\to\varphi(t)$, where the term $t$ is substitutable for $x$ in *φ*
+* $(\exists1)$ $\varphi(t)\to \exists x\, \varphi(x)$, where the term $t$ is substitutable for $x$ in *φ*
+* $(\forall2)$ $\forall x\,(\chi\to\varphi)\to(\chi\to \forall x\,\varphi)$, where $x$ is not free in *χ*
+* $(\exists2)$ $\forall x\,(\varphi\to\chi)\to(\exists x\,\varphi\to\chi)$, where $x$ is not free in *χ*
+* $(\forall3)$ $\forall x\,(\chi\vee\varphi)\to\chi\vee \forall x\,\varphi$, where $x$ is not free in *χ*.
 
 The deduction rules of MTL$\forall$ are *modus ponens* plus the rule of *generalization:* from *φ* infer $\forall x\,\varphi$.
 
@@ -86,16 +87,16 @@ First-order counterparts of weaker fuzzy logics can be studied in analogous, syn
 
 ## 7. Algebraic semantics
 
-One of the main tools in the study of fuzzy logic is that of algebraic semantics. Roughly speaking, the idea is to replace the real unit interval with an arbitrary set and to interpret the connectives as operations of corresponding arities on that set.
+One of the main tools in the study of fuzzy logic is that of [algebraic semantics](../l/logic-algebraic-propositional.md). Roughly speaking, the idea is to replace the real unit interval with an arbitrary set and to interpret the connectives as operations of corresponding arities on that set.
 
 An MTL-algebra, introduced by Francesc Esteva and Lluís Godo (2001), is a tuple ${\mathbf A} = \langle A, \&, \to, \wedge, \vee, \overline{0}, \overline{1} \rangle$ where
 
-- $\langle A, \wedge, \vee, \overline{0}, \overline{1} \rangle$ is a bounded lattice
-- $\langle A, \&, \overline{1} \rangle$ is a commutative monoid
-- $(x\to y)\vee(y\to x) = \overline{1}$
-- $x\mathbin{\&} y \leq z$ iff $x \leq y\to z$ (where $\leq$ is the lattice order induced by $\wedge$ or $\vee$).
+* $\langle A, \wedge, \vee, \overline{0}, \overline{1} \rangle$ is a bounded lattice
+* $\langle A, \&, \overline{1} \rangle$ is a commutative monoid
+* $(x\to y)\vee(y\to x) = \overline{1}$
+* $x\mathbin{\&} y \leq z$ iff $x \leq y\to z$ (where $\leq$ is the lattice order induced by $\wedge$ or $\vee$).
 
-If the lattice order is total, then ${\mathbf A}$ is called an MTL-chain. It is worth noting that MTL-algebras are a subvariety of residuated lattices which provide the algebraic semantics for substructural logics; the first pointer to the tight connection between these two families of logics.
+If the lattice order is total, then ${\mathbf A}$ is called an MTL-chain. It is worth noting that MTL-algebras are a subvariety of residuated lattices which provide the algebraic semantics for [substructural logics](../l/logic-substructural.md); the first pointer to the tight connection between these two families of logics.
 
 MTL-algebras are a generalization of the t-norm based semantics explained above and provide a sound and complete semantics for MTL.[^note-4]
 
@@ -107,9 +108,9 @@ The algebraic semantics can be used for first-order fuzzy logics in a rather str
 
 ## 8. Proof theory
 
-It has been a considerable challenge to come up with analytic proof systems for fuzzy logics. These are systems that share important features, like the eliminability of cuts and the subformula property, with Gentzen’s sequent calculi for classical and intuitionistic logic (see entry on the development of proof theory). A major breakthrough has been achieved with the introduction of a hypersequent calculus for Gödel–Dummett logic by Arnon Avron (1991)[^avron-1991]. Hypersequent calculi arise from sequent calculi by defining inference rules that refer to finite multisets of sequents, rather than to single sequents. Hypersequents are interpreted, at the meta-level, as disjunctions of sequents. This interpretation implies that it is sound to add additional sequents (external weakening) or to replace multiple copies of the same sequent within a given hypersequent by a single copy of that sequent (external contraction). In the case of Gödel–Dummett logic, the rules for introducing logical connectives arise from the rules of Gentzen’s intuitionistic sequent calculus by simply adding side-hypersequents the upper and lower sequents of the original rule. For example, the sequent rule for introducing conjunction on the right-hand side $$\frac{\Gamma_1 \Rightarrow \phi \hspace{3ex} \Gamma_2 \Rightarrow \psi}{\Gamma_1,\Gamma_2 \Rightarrow \phi \wedge \psi}$$ where $\Gamma_1$ and $\Gamma_2$ are finite sequences of formulas, is turned into the following hypersequent rule: $$\frac{H \mid \Gamma_1 \Rightarrow \phi \hspace{3ex} H' \mid \Gamma_2 \Rightarrow \psi}{H \mid H' \mid \Gamma_1,\Gamma_2 \Rightarrow \phi \wedge \psi }$$ where $H$ and $H'$ denote the side-hypersequents, i.e., finite multisets of sequents added disjunctively to the exhibited sequents. This by itself does not change the corresponding logic (intuitionistic logic, in this case). The crucial additional structural rule is the so-called communication rule: $$\frac{H \mid \Gamma_1,\Pi_1 \Rightarrow \Delta_1 \hspace{3ex} H' \mid \Gamma_2,\Pi_2 \Rightarrow \Delta_2}{H \mid H' \mid \Gamma_1,\Gamma_2 \Rightarrow \Delta_1 \mid \Pi_2,\Pi_2 \Rightarrow \Delta_2}$$ Here $\Gamma_1, \Gamma_2,\Pi_1, \Pi_2$ are finite sequences of formulas; $\Delta_1$ and $\Delta_2$ are either single formulas or remain empty; $H$ and $H'$ denote the side-hypersequents, like above. To understand the impact of the communication rule, we present a derivation of the crucial axiom $(\varphi \to \psi) \lor (\psi \to \varphi)$, which features an application of this rule immediately below the intial (hyper)sequents: $$ \frac{\displaystyle\frac{\displaystyle\frac{\displaystyle\frac{\displaystyle\frac{\displaystyle\frac{\varphi \Rightarrow \varphi \hspace{5ex} \psi \Rightarrow \psi}{\varphi \Rightarrow \psi \mid \psi \Rightarrow \varphi}}{\Rightarrow \varphi \to \psi \mid \psi \Rightarrow \varphi}}{\Rightarrow \varphi \to \psi \mid\, \Rightarrow \psi \to \varphi}}{\Rightarrow (\varphi \to \psi) \vee (\psi \to \varphi) \mid\, \Rightarrow \psi \to \varphi}}{\Rightarrow (\varphi \to \psi) \vee (\psi \to \varphi) \mid\, \Rightarrow (\varphi \to \psi) \vee (\psi \to \varphi)}}{\Rightarrow (\varphi \to \psi) \lor (\psi \to \varphi)} $$
+It has been a considerable challenge to come up with analytic proof systems for fuzzy logics. These are systems that share important features, like the eliminability of cuts and the subformula property, with Gentzen’s sequent calculi for classical and intuitionistic logic (see entry on [the development of proof theory](../p/proof-theory-development.md)). A major breakthrough has been achieved with the introduction of a hypersequent calculus for Gödel–Dummett logic by Arnon Avron (1991)[^avron-1991]. Hypersequent calculi arise from sequent calculi by defining inference rules that refer to finite multisets of sequents, rather than to single sequents. Hypersequents are interpreted, at the meta-level, as disjunctions of sequents. This interpretation implies that it is sound to add additional sequents (external weakening) or to replace multiple copies of the same sequent within a given hypersequent by a single copy of that sequent (external contraction). In the case of Gödel–Dummett logic, the rules for introducing logical connectives arise from the rules of Gentzen’s intuitionistic sequent calculus by simply adding side-hypersequents the upper and lower sequents of the original rule. For example, the sequent rule for introducing conjunction on the right-hand side $$\frac{\Gamma_1 \Rightarrow \phi \hspace{3ex} \Gamma_2 \Rightarrow \psi}{\Gamma_1,\Gamma_2 \Rightarrow \phi \wedge \psi}$$ where $\Gamma_1$ and $\Gamma_2$ are finite sequences of formulas, is turned into the following hypersequent rule: $$\frac{H \mid \Gamma_1 \Rightarrow \phi \hspace{3ex} H' \mid \Gamma_2 \Rightarrow \psi}{H \mid H' \mid \Gamma_1,\Gamma_2 \Rightarrow \phi \wedge \psi }$$ where $H$ and $H'$ denote the side-hypersequents, i.e., finite multisets of sequents added disjunctively to the exhibited sequents. This by itself does not change the corresponding logic (intuitionistic logic, in this case). The crucial additional structural rule is the so-called communication rule: $$\frac{H \mid \Gamma_1,\Pi_1 \Rightarrow \Delta_1 \hspace{3ex} H' \mid \Gamma_2,\Pi_2 \Rightarrow \Delta_2}{H \mid H' \mid \Gamma_1,\Gamma_2 \Rightarrow \Delta_1 \mid \Pi_2,\Pi_2 \Rightarrow \Delta_2}$$ Here $\Gamma_1, \Gamma_2,\Pi_1, \Pi_2$ are finite sequences of formulas; $\Delta_1$ and $\Delta_2$ are either single formulas or remain empty; $H$ and $H'$ denote the side-hypersequents, like above. To understand the impact of the communication rule, we present a derivation of the crucial axiom $(\varphi \to \psi) \lor (\psi \to \varphi)$, which features an application of this rule immediately below the intial (hyper)sequents: $$ \frac{\displaystyle\frac{\displaystyle\frac{\displaystyle\frac{\displaystyle\frac{\displaystyle\frac{\varphi \Rightarrow \varphi \hspace{5ex} \psi \Rightarrow \psi}{\varphi \Rightarrow \psi \mid \psi \Rightarrow \varphi}}{\Rightarrow \varphi \to \psi \mid \psi \Rightarrow \varphi}}{\Rightarrow \varphi \to \psi \mid\, \Rightarrow \psi \to \varphi}}{\Rightarrow (\varphi \to \psi) \vee (\psi \to \varphi) \mid\, \Rightarrow \psi \to \varphi}}{\Rightarrow (\varphi \to \psi) \vee (\psi \to \varphi) \mid\, \Rightarrow (\varphi \to \psi) \vee (\psi \to \varphi)}}{\Rightarrow (\varphi \to \psi) \lor (\psi \to \varphi)} $$
 
-To obtain a hypersequent calculus for the fundamental fuzzy logic MTL one has to add the communication rule to a sequent system for the contraction-free version of intuitionistic logic (a well-studied example of a substructural logic). Analytic proof systems for other fuzzy logics, in particular Łukasiewicz logic, call for a more radical departure from traditional calculi, where the sequent components of hypersequents are interpreted differently than intuitionistic or classical sequents. Also labeled proof systems and various tableau calculi have been suggested. A detailed presentation of the corresponding state of the art can be found in Metcalfe, Olivetti, & Gabbay 2008 and Metcalfe 2011.
+To obtain a hypersequent calculus for the fundamental fuzzy logic MTL one has to add the communication rule to a sequent system for the contraction-free version of intuitionistic logic (a well-studied example of a [substructural logic](../l/logic-substructural.md)). Analytic proof systems for other fuzzy logics, in particular Łukasiewicz logic, call for a more radical departure from traditional calculi, where the sequent components of hypersequents are interpreted differently than intuitionistic or classical sequents. Also labeled proof systems and various tableau calculi have been suggested. A detailed presentation of the corresponding state of the art can be found in Metcalfe, Olivetti, & Gabbay 2008 and Metcalfe 2011.
 
 ## 9. Semantics justifying truth-functionality
 
@@ -119,14 +120,14 @@ Voting semantics is based on the idea that different agents (voters) may coheren
 
 Another intriguing model of reasoning that provides a justification for all propositional connectives of standard Łukasiewicz logic has been introduced by Robin Giles (1974)[^giles-1974]. It consists in a game, where two players, I and you, systematically reduce logically complex assertions (formulas) to simpler ones according to rules like the following:
 
-- If I assert $\varphi \lor \psi$, then I have to assert either *φ* or *ψ*.
-- If I assert $\varphi \land \psi$, then you choose one of the conjuncts and I have to assert either *φ* or *ψ*, accordingly.
-- If I assert $\varphi \to \psi$, then I have to assert *ψ* if you assert *φ*.
+* If I assert $\varphi \lor \psi$, then I have to assert either *φ* or *ψ*.
+* If I assert $\varphi \land \psi$, then you choose one of the conjuncts and I have to assert either *φ* or *ψ*, accordingly.
+* If I assert $\varphi \to \psi$, then I have to assert *ψ* if you assert *φ*.
 
 The rules for quantified statements refer to a fixed domain, assuming that there is a constant symbol for each domain element one stipulates:
 
-- If I assert $\forall x\, \varphi(x)$, then I have to assert $\varphi(c)$, for a constant $c$ chosen by you.
-- If I assert $\exists x\, \varphi(x)$, then I have to assert $\varphi(c)$, for a constant $c$ chosen by myself.
+* If I assert $\forall x\, \varphi(x)$, then I have to assert $\varphi(c)$, for a constant $c$ chosen by you.
+* If I assert $\exists x\, \varphi(x)$, then I have to assert $\varphi(c)$, for a constant $c$ chosen by myself.
 
 The rules for your assertions are dual. At each state of the game an occurrence of a non-atomic formula in either the multiset of current assertions by me or by you is chosen and gets replaced by subformulas, as indicated by these rules, until only atomic assertions remain. A final game state is then evaluated according to the following betting scheme.
 
@@ -138,14 +139,14 @@ Jeff Paris (2000)[^paris-2000] provided an overview over other semantics support
 
 ## 10. Fuzzy logic and vagueness
 
-Modeling reasoning with vague predicates and propositions is often cited as the main motivation for introducing fuzzy logics. There are many alternative theories of vagueness, but there is a general agreement that the susceptibility to the sorites paradox is a main feature of vagueness. Consider the following version of the paradox:
+Modeling reasoning with vague predicates and propositions is often cited as the main motivation for introducing fuzzy logics. There are many alternative theories of [vagueness](../v/vagueness.md), but there is a general agreement that the susceptibility to the [sorites paradox](../s/sorites-paradox.md) is a main feature of vagueness. Consider the following version of the paradox:
 
-- (1)$10^{100}$ is a huge number.
-- (2)If $n$ is a huge number, then $n-1$ is also huge.
+* (1)$10^{100}$ is a huge number.
+* (2)If $n$ is a huge number, then $n-1$ is also huge.
 
 On the face of it, it seems not to be unreasonable to accept these two assumptions. By instantiating $n$ with $10^{100}$ in (2) and applying *modus ponens* with (1) as the other premise we conclude that $10^{100}-1$ is huge. By simply repeating this type of inference we arrive at the unreasonable statement
 
-- (3)$0$ is a huge number.
+* (3)$0$ is a huge number.
 
 Fuzzy logic suggests an analysis of the *sorites paradox* that respects the intuition that statement (2), while arguably not totally true, is almost true.
 
@@ -165,19 +166,15 @@ Supplementary document:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-fuzzy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-fuzzy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-fuzzy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-fuzzy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-fuzzy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-fuzzy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-fuzzy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-fuzzy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hajek, Petr, “Fuzzy Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/logic-fuzzy/](https://plato.stanford.edu/archives/fall2016/entries/logic-fuzzy/)>. [This was the previous entry on fuzzy logic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-fuzzy).]
+* Hajek, Petr, “Fuzzy Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/logic-fuzzy/](../l/logic-fuzzy.md)>. [This was the previous entry on fuzzy logic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-fuzzy).]
 
 ## Related Entries
 
-logic: algebraic propositional | logic: many-valued | logic: substructural | proof theory: development of | vagueness
+[logic: algebraic propositional](../l/logic-algebraic-propositional.md) | [logic: many-valued](../l/logic-manyvalued.md) | [logic: substructural](../l/logic-substructural.md) | [proof theory: development of](../p/proof-theory-development.md) | [vagueness](../v/vagueness.md)
 
 ## Notes（原文脚注）
 

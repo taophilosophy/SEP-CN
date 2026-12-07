@@ -2,7 +2,7 @@
 
 > （《logic-relevance》词条补充材料，源：plato.stanford.edu/entries/logic-relevance/logicr.html）
 
-#### Supplement to Relevance Logic
+## Supplement to Relevance Logic
 
 ## The Logic R
 
@@ -12,21 +12,6 @@ Our language contains propositional variables, parentheses, negation, conjunctio
 
 $$\begin{align} A\vee B &=_{df} \neg(\neg A \amp \neg B) \\ A \leftrightarrow B &=_{df} (A \rightarrow B) \amp(B \rightarrow A) \end{align}$$
 
-|   | *Axiom Scheme* | *Axiom Name* |
-| --- | --- | --- |
-| 1. | $A \rightarrow A$ | Identity |
-| 2. | $(A \rightarrow B) \rightarrow((B \rightarrow C) \rightarrow(A \rightarrow C))$ | Suffixing |
-| 3. | $A \rightarrow((A \rightarrow B) \rightarrow B)$ | Assertion |
-| 4. | $(A \rightarrow(A \rightarrow B)) \rightarrow(A \rightarrow B)$ | Contraction |
-| 5. | $(A \amp B) \rightarrow A,(A \amp B) \rightarrow B$ | & -Elimination |
-| 6. | $A \rightarrow(A\vee B), B \rightarrow(A\vee B)$ | $\vee$-Introduction |
-| 7. | $((A \rightarrow B) \amp(A \rightarrow C)) \rightarrow(A \rightarrow(B \amp C))$ | & -Introduction |
-| 8. | $((A\vee B) \rightarrow C)\leftrightarrow((A \rightarrow C) \amp(B \rightarrow C))$ | $\vee$-Elimination |
-| 9. | $(A \amp(B\vee C)) \rightarrow((A \amp B)\vee(A \amp C))$ | Distribution |
-| 10. | $(A \rightarrow \neg B) \rightarrow(B \rightarrow \neg A)$ | Contraposition |
-| 11. | $\neg \neg A \rightarrow A$ | Double Negation |
+<table> <tr> <td class="wid10"></td> <td class="wid50"><em>Axiom Scheme</em></td> <td><em>Axiom Name</em></td> </tr> <tr> <td>1.</td> <td> $A \rightarrow A$</td> <td>Identity</td> </tr> <tr> <td>2.</td> <td> $(A \rightarrow B) \rightarrow((B \rightarrow C) \rightarrow(A \rightarrow C))$</td> <td>Suffixing</td> </tr> <tr> <td>3.</td> <td>$A \rightarrow((A \rightarrow B) \rightarrow B)$</td> <td>Assertion</td> </tr> <tr> <td>4.</td> <td>$(A \rightarrow(A \rightarrow B)) \rightarrow(A \rightarrow B)$</td> <td>Contraction</td> </tr> <tr> <td>5.</td> <td>$(A \amp B) \rightarrow A,(A \amp B) \rightarrow B$</td> <td> &amp; -Elimination</td> </tr> <tr> <td>6.</td> <td>$A \rightarrow(A\vee B), B \rightarrow(A\vee B)$</td> <td>$\vee$-Introduction</td> </tr> <tr> <td>7.</td> <td>$((A \rightarrow B) \amp(A \rightarrow C)) \rightarrow(A \rightarrow(B \amp C))$</td> <td>&amp; -Introduction</td> </tr> <tr> <td>8.</td> <td>$((A\vee B) \rightarrow C)\leftrightarrow((A \rightarrow C) \amp(B \rightarrow C))$</td> <td>$\vee$-Elimination</td> </tr> <tr> <td>9.</td> <td>$(A \amp(B\vee C)) \rightarrow((A \amp B)\vee(A \amp C))$</td> <td>Distribution</td> </tr> <tr> <td>10.</td> <td>$(A \rightarrow \neg B) \rightarrow(B \rightarrow \neg A)$</td> <td>Contraposition</td> </tr> <tr> <td>11.</td> <td>$\neg \neg A \rightarrow A$</td> <td>Double Negation</td> </tr> </table>
 
-|   | *Rule* | *Name* |
-| --- | --- | --- |
-| 1. | $A \rightarrow B, A\vdash B$ | Modus Ponens |
-| 2. | $A, B\vdash A \amp B$ | Adjunction |
+<table> <tr> <td class="wid10"></td> <td class="wid50"><em>Rule</em></td> <td><em>Name</em></td> </tr> <tr> <td>1.</td> <td>$A \rightarrow B, A\vdash B$</td> <td>Modus Ponens</td> </tr> <tr> <td>2.</td> <td> $A, B\vdash A \amp B$</td> <td>Adjunction</td> </tr> </table>

@@ -1,4 +1,5 @@
 # Jan Łukasiewicz
+
 **First published Thu May 15, 2014; substantive revision Thu Nov 4, 2021**
 
 *Simons, Peter*
@@ -117,8 +118,7 @@ $$ \begin{align} & \tval{EpNp} = \tval{E \tfrac{1}{2} \tfrac{1}{2}} = 1 \end{ali
 
 This is, with minor changes, the way in which Łukasiewicz introduces the third value in his first published paper on the subject, which bears the title “On the Concept of Possibility”. This short paper is based on a talk given on 5 June 1920 in Lwów. Two weeks later a second talk in the same place was more transparently titled “On Three-Valued Logic”. In this, Łukasiewicz sets out principles governing implication and equivalence involving the third value. These in effect determine the truth-tables[^note-2] for these connectives:
 
-| <table class="cellpad-small two-rules"> <tbody> <tr> <td>$C$</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>1</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>&frac12;</td> <td>1</td> <td>1</td> <td>&frac12;</td> </tr> <tr> <td>0</td> <td>1</td> <td>1</td> <td>1</td> </tr> </tbody> </table> |   | <table class="cellpad-small two-rules"> <tbody> <tr> <td>$E$</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>1</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>&frac12;</td> <td>&frac12;</td> <td>1</td> <td>&frac12;</td> </tr> <tr> <td>0</td> <td>0</td> <td>&frac12;</td> <td>1</td> </tr> </tbody> </table> |
-| --- | --- | --- |
+<table> <tbody> <tr> <td> <table class="cellpad-small two-rules"> <tbody> <tr> <td>$C$</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>1</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>&frac12;</td> <td>1</td> <td>1</td> <td>&frac12;</td> </tr> <tr> <td>0</td> <td>1</td> <td>1</td> <td>1</td> </tr> </tbody> </table> </td> <td>&nbsp;&nbsp;&nbsp;</td> <td> <table class="cellpad-small two-rules"> <tbody> <tr> <td>$E$</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>1</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>&frac12;</td> <td>&frac12;</td> <td>1</td> <td>&frac12;</td> </tr> <tr> <td>0</td> <td>0</td> <td>&frac12;</td> <td>1</td> </tr> </tbody> </table> </td> </tr> </tbody> </table>
 
 Together with the assumed definitions of negation, conjunction and disjunction as, respectively
 
@@ -126,8 +126,7 @@ $$ \begin{align} Np & = Cp0 \\ Apq & = CCpqq \\ Kpq & = NANpNq \end{align} $$
 
 this yields truth-tables for these connectives as
 
-| <table class="cellpad-small two-rules"> <tbody> <tr> <td>$N$</td> <td>&nbsp;</td> </tr> <tr> <td>1</td> <td>0</td> </tr> <tr> <td>&frac12;</td> <td>&frac12;</td> </tr> <tr> <td>0</td> <td>1</td> </tr> </tbody> </table> |   | <table class="cellpad-small two-rules"> <tbody> <tr> <td>$A$</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>1</td> <td>1</td> <td>1</td> <td>1</td> </tr> <tr> <td>&frac12;</td> <td>1</td> <td>&frac12;</td> <td>&frac12;</td> </tr> <tr> <td>0</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> </tbody> </table> |   | <table class="cellpad-small two-rules"> <tbody> <tr> <td>$K$</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>1</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>&frac12;</td> <td>&frac12;</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>0</td> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table> |
-| --- | --- | --- | --- | --- |
+<table> <tbody> <tr> <td> <table class="cellpad-small two-rules"> <tbody> <tr> <td>$N$</td> <td>&nbsp;</td> </tr> <tr> <td>1</td> <td>0</td> </tr> <tr> <td>&frac12;</td> <td>&frac12;</td> </tr> <tr> <td>0</td> <td>1</td> </tr> </tbody> </table> </td> <td>&nbsp;&nbsp;&nbsp;</td> <td> <table class="cellpad-small two-rules"> <tbody> <tr> <td>$A$</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>1</td> <td>1</td> <td>1</td> <td>1</td> </tr> <tr> <td>&frac12;</td> <td>1</td> <td>&frac12;</td> <td>&frac12;</td> </tr> <tr> <td>0</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> </tbody> </table> </td> <td>&nbsp;&nbsp;&nbsp;</td> <td> <table class="cellpad-small two-rules"> <tbody> <tr> <td>$K$</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>1</td> <td>1</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>&frac12;</td> <td>&frac12;</td> <td>&frac12;</td> <td>0</td> </tr> <tr> <td>0</td> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table> </td> </tr> </tbody> </table>
 
 Łukasiewicz proudly declares “that three-valued logic has, above all, theoretical significance as the first attempt to create a non-Aristotelian logic” (*PL*, 18; *SW*, 88). What its practical significance is, he thinks awaits to be seen, and for this we need “to compare with experience the consequences of the indeterministic view which is the metaphysical basis of the new logic” (ibid.).
 
@@ -216,7 +215,7 @@ From these he can derive all the desired principles and extensionality.
 This is the logic Ł. Unlike standard modal logics, it has a finite characteristic matrix, as follows, where like Łukasiewicz we now replace ‘$M$’ by a new symbol ‘$\Delta$’, with 1 as the designated (true) value and 4 the antidesignated (false) value:
 
 | $C$ | 1 | 2 | 3 | 4 | $N$ | ${\Delta}$ |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | - | - | - | - | --- | ---------- |
 | 1 | 1 | 2 | 3 | 4 | 4 | 1 |
 | 2 | 1 | 1 | 3 | 3 | 3 | 1 |
 | 3 | 1 | 2 | 1 | 2 | 2 | 3 |
@@ -225,7 +224,7 @@ This is the logic Ł. Unlike standard modal logics, it has a finite characterist
 The matrix was proved characteristic by Smiley in 1961. Functors of necessity (*Γ*) and conjunction are definable in the standard way. More intriguingly, Łukasiewicz notes that there is another possibility operator $\nabla$ with the truth-table also given below:
 
 | $K$ | 1 | 2 | 3 | 4 | *Γ* | ${\nabla}$ |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | - | - | - | - | --- | ---------- |
 | 1 | 1 | 2 | 3 | 4 | 2 | 1 |
 | 2 | 2 | 2 | 4 | 4 | 2 | 2 |
 | 3 | 3 | 4 | 3 | 4 | 4 | 1 |
@@ -264,7 +263,7 @@ The general attitude, present throughout Łukasiewicz’s treatment, is that Ari
 After an exposition of the basics of Aristotle’s treatment of syllogistic, in which he criticises earlier commentators and notes that Aristotle originated the method of rejected forms in order to show not just which are the valid syllogisms but also to prove the invalid forms to be such, Łukasiewicz presents his formalization of categorical syllogistic, based on the following logical expressions
 
 | Expression | Meaning |
-| --- | --- |
+| ---------- | ------- |
 | $Aab$ | All $a$ is $b$ (or $b$ belongs to all $a$) |
 | $Eab$ | No $a$ is $b$ (or $b$ belongs to no $a$) |
 | $Iab$ | Some $a$ is $b$ (or $b$ belongs to some $a$) |
@@ -272,11 +271,7 @@ After an exposition of the basics of Aristotle’s treatment of syllogistic, in 
 
 Taking $A$ and $I$ as primitive and defining $E = NI$ and $O = NA$, the axioms, added to propositional calculus, are
 
-| $\vdash Aaa$ |   |
-| --- | --- |
-| $\vdash Iaa$ |   |
-| $\vdash CKAbcAabAac$ | (Barbara in the first figure) |
-| $\vdash CKAbcIbaIac$ | (Datisi in the second figure) |
+<table> <tbody> <tr> <td>$\vdash Aaa$</td> <td>&nbsp;</td> </tr> <tr> <td>$\vdash Iaa$</td> <td>&nbsp;</td> </tr> <tr> <td>$\vdash CKAbcAabAac$</td> <td>(<span class="sc">Barbara</span> in the first figure)</td> </tr> <tr> <td>$\vdash CKAbcIbaIac$</td> <td>(<span class="sc">Datisi</span> in the second figure)</td> </tr> </tbody> </table>
 
 together with modus ponens and a substitution rule for term variables. This in fact was the system that Łukasiewicz had put forward in his 1929 textbook. As the second axiom indicates, Łukasiewicz is here following Aristotle in assuming that all terms denote. Rejected forms can be added: Łukasiewicz gives from the second figure
 
@@ -340,11 +335,7 @@ Despite such disappointments, Łukasiewicz’s achievements and inventions ensur
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lukasiewicz). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lukasiewicz/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lukasiewicz&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lukasiewicz/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lukasiewicz" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lukasiewicz/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lukasiewicz&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lukasiewicz/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -352,7 +343,7 @@ Despite such disappointments, Łukasiewicz’s achievements and inventions ensur
 
 ## Related Entries
 
-logic: many-valued | Lvov-Warsaw School | Twardowski, Kazimierz
+[logic: many-valued](../l/logic-manyvalued.md) | [Lvov-Warsaw School](../l/lvov-warsaw.md) | [Twardowski, Kazimierz](../t/twardowski.md)
 
 ### Acknowledgments
 
@@ -365,10 +356,10 @@ The author would like to thank John Corcoran and Jan Woleński for corrections a
 [^note-2]: These tables are to be read as follows (where $\bf X$ is a connective):
 
 > | $\bf X$ | $\cdots$ | $\;q\; \cdots$ |
-> | --- | --- | --- |
-> | $\vdots$ |   | $\vdots$ |
+> | ------- | -------- | -------------- |
+> | $\vdots$ | | $\vdots$ |
 > | $p$ | $\cdots$ | ${\bf X}pq$ |
-> | $\vdots$ |   |   |
+> | $\vdots$ | | |
 
 [^titles-1910]: Titles have been given in their original language, followed in the case of pieces originally in Polish by the title of any published English translation where one exists, or by our English translation where none does. The bibliography of Łukasiewicz’s published writings is not complete, since a large number of his published pieces consist of one- or two-page summaries or abstracts of talks given at various venues, as was the Polish practice of the time. Of this kind, only those which are important for Łukasiewicz’s development or the exposition of his views have been included. Translations into languages other than English have not been included, with one exception, the 1910 monograph on Aristotle.
 

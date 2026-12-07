@@ -1,4 +1,5 @@
 # Leibniz’s Philosophy of Mind
+
 **First published Mon Sep 22, 1997; substantive revision Mon Jun 29, 2020**
 
 *Kulstad, Mark, Carlin, Laurence*
@@ -116,7 +117,7 @@ In short, and perhaps oversimplifying to a certain extent, we can say that in th
 ### Works of Leibniz
 
 > | **A** | *Gottfried Wilhelm Leibniz: Sämtliche Schriften und Briefe*. Edited by the German Academy of Science. Darmstadt and Berlin: Berlin Academy, 1923–. Cited by series, volume, and page. |
-> | --- | --- |
+> | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 > | **A&G** | *Philosophical Essays*. Edited and translated by Roger Ariew and Daniel Garber. Indianapolis: Hackett, 1989. |
 > | **C** | *Opuscules et Fragments Inédits de Leibniz*. Edited by Louis Couturat. Paris: Felix Alcan, 1903. |
 > | **G** | *Die Philosophischen Schriften von Gottfried Wilhelm Leibniz*. Edited by C.I. Gerhardt. Berlin: Weidman, 1875–1890. Cited by volume and page. |
@@ -135,24 +136,20 @@ In short, and perhaps oversimplifying to a certain extent, we can say that in th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-mind). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/leibniz-mind/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=leibniz-mind&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/leibniz-mind/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-mind" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/leibniz-mind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=leibniz-mind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/leibniz-mind/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Leibnitiana by Gregory Brown (University of Houston)](http://www.gwleibniz.com/)
-- [Academy Edition Leibniz texts](http://www.leibniz-edition.de/)
-- [G.W. Leibniz: Texts and Translations](http://philosophyfaculty.ucsd.edu/faculty/rutherford/Leibniz/), maintained by Donald Rutherford, University of California, San Diego.
-- [ Garth Kemerling’s Leibniz Page](http://www.philosophypages.com/ph/leib.htm)
-- [Leibniz Resources](https://www.mv.helsinki.fi/home/mroinila/leibniz1.htm), maintained by Markku Roinila, University of Helsinki.
-- [Leibniz - Online Texts](http://philosophyfaculty.ucsd.edu/faculty/ctolley/texts/leibniz.html), maintained by Clinton Tolley, University of California, San Diego.
+* [Leibnitiana by Gregory Brown (University of Houston)](http://www.gwleibniz.com/)
+* [Academy Edition Leibniz texts](http://www.leibniz-edition.de/)
+* [G.W. Leibniz: Texts and Translations](http://philosophyfaculty.ucsd.edu/faculty/rutherford/Leibniz/), maintained by Donald Rutherford, University of California, San Diego.
+* [ Garth Kemerling’s Leibniz Page](http://www.philosophypages.com/ph/leib.htm)
+* [Leibniz Resources](https://www.mv.helsinki.fi/home/mroinila/leibniz1.htm), maintained by Markku Roinila, University of Helsinki.
+* [Leibniz - Online Texts](http://philosophyfaculty.ucsd.edu/faculty/ctolley/texts/leibniz.html), maintained by Clinton Tolley, University of California, San Diego.
 
 ## Related Entries
 
-Leibniz, Gottfried Wilhelm | Leibniz, Gottfried Wilhelm: ethics | Leibniz, Gottfried Wilhelm: Exoteric Philosophy | Leibniz, Gottfried Wilhelm: influence on 19th century logic | Leibniz, Gottfried Wilhelm: modal metaphysics | Leibniz, Gottfried Wilhelm: on causation | Leibniz, Gottfried Wilhelm: on the problem of evil | Leibniz, Gottfried Wilhelm: philosophy of physics
+[Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leibniz, Gottfried Wilhelm: ethics](../l/leibniz-ethics.md) | [Leibniz, Gottfried Wilhelm: Exoteric Philosophy](../l/leibniz-exoteric.md) | [Leibniz, Gottfried Wilhelm: influence on 19th century logic](../l/leibniz-logic-influence.md) | [Leibniz, Gottfried Wilhelm: modal metaphysics](../l/leibniz-modal.md) | [Leibniz, Gottfried Wilhelm: on causation](../l/leibniz-causation.md) | [Leibniz, Gottfried Wilhelm: on the problem of evil](../l/leibniz-evil.md) | [Leibniz, Gottfried Wilhelm: philosophy of physics](../l/leibniz-physics.md)
 
 ### Acknowledgments
 

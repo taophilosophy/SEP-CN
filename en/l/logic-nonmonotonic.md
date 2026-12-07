@@ -1,11 +1,12 @@
 # Non-monotonic Logic
+
 **First published Tue Dec 11, 2001; substantive revision Sat Nov 23, 2024**
 
 *Strasser, Christian, Antonelli, G. Aldo*
 
 *Non-monotonic logic* (*NML*) is a family of formal logics designed to model and better understand *defeasible reasoning*. Reasoners draw conclusions in a defeasible manner when they retain the right to retract these inferences upon the acquisition of further information. Numerous instances can be found, ranging from inductive generalizations to reasoning based on the best explanation, as well as inferences grounded on expert opinion. Defeasible inferences are prevalent in everyday reasoning, expert reasoning such as medical diagnosis, and scientific reasoning.
 
-Defeasible reasoning can follow complex patterns, patterns that elude classical logic (CL), intuitionistic logic (IL), or other monotonic logics that characterize deductive reasoning. Monotonic logics are not designed for and therefore do not allow for a retraction of inferences. A prime objective within the domain of NML is to model defeasible reasoning with a degree of formal precision and a normative grip, comparable to what CL or IL furnish for mathematical reasoning. Alternatively, some work in NML aims at providing descriptively adequate models of defeasible inference. Formal precision is achieved by adopting formal methods, such as proof-theoretic and semantic ones. In the context of monotonic logics, the principle of truth-preservation, according to which true premises lead to true conclusions, provides a normative standard. Due to the possibility of the retraction, this standard is violated in NMLs. Instead, NML aims at obtaining conclusions that, in view of some premises, hold plausibly, likely, probably, or stereotypically. Defeasible inference may follow different reasoning styles, some of which are, for instance, more risk-taking than others. Depending on the reasoning style, different principles for grounding a normative framework for NMLs have been proposed in the literature.
+[Defeasible reasoning](../r/reasoning-defeasible.md) can follow complex patterns, patterns that elude classical logic (CL), intuitionistic logic (IL), or other monotonic logics that characterize deductive reasoning. Monotonic logics are not designed for and therefore do not allow for a retraction of inferences. A prime objective within the domain of NML is to model defeasible reasoning with a degree of formal precision and a normative grip, comparable to what CL or IL furnish for mathematical reasoning. Alternatively, some work in NML aims at providing descriptively adequate models of defeasible inference. Formal precision is achieved by adopting formal methods, such as proof-theoretic and semantic ones. In the context of monotonic logics, the principle of truth-preservation, according to which true premises lead to true conclusions, provides a normative standard. Due to the possibility of the retraction, this standard is violated in NMLs. Instead, NML aims at obtaining conclusions that, in view of some premises, hold plausibly, likely, probably, or stereotypically. Defeasible inference may follow different reasoning styles, some of which are, for instance, more risk-taking than others. Depending on the reasoning style, different principles for grounding a normative framework for NMLs have been proposed in the literature.
 
 ## 1. Dealing with the dynamics of defeasible reasoning
 
@@ -21,14 +22,14 @@ Reasoning may also turn defeasible when applied to an inconsistent stock of info
 
 Let $\Sigma$ be a possibly inconsistent set of formulas and let $\mathrm{MCS}(\Sigma)$ be the set of maximal consistent subsets of $\Sigma$. The set $\mathrm{Free}(\Sigma)$ of *innocent bystanders in $\Sigma$* is obtained by intersecting all members of $\mathrm{MCS}(\Sigma)$.
 
-- **Free consequences**. *φ* is a free consequence of $\Sigma$, denoted by $\Sigma \nc_{\mathrm{free}} \phi$, if and only if it is (classically) entailed by the set of all the innocent bystanders $\mathrm{Free}(\Sigma)$.
-- **Inevitable consequence**. *φ* is an inevitable consequence of $\Sigma$, denoted by $\Sigma \nc_{\mathrm{ie}} \phi$, if and only if it is (classically) entailed by each member of $\mathrm{MCS}(\Sigma)$.
+* **Free consequences**. *φ* is a free consequence of $\Sigma$, denoted by $\Sigma \nc_{\mathrm{free}} \phi$, if and only if it is (classically) entailed by the set of all the innocent bystanders $\mathrm{Free}(\Sigma)$.
+* **Inevitable consequence**. *φ* is an inevitable consequence of $\Sigma$, denoted by $\Sigma \nc_{\mathrm{ie}} \phi$, if and only if it is (classically) entailed by each member of $\mathrm{MCS}(\Sigma)$.
 
 In our example, the innocent bystander $s$ is both a free and inevitable consequence, while $q$ is merely an inevitable consequence. In order to highlight the defeasible character of this type of reasoning, consider the situation in which we obtain additionally the information $\neg s$. We now have the additional two maximal consistent subsets $\Gamma_{3} = \{p \wedge q, \neg s\}$ and $\Gamma_{4} = \{p \wedge \neg q, \neg s\}$ in view of which $s$ is neither a free nor an inevitable consequence. E.g., although $\Gamma \nc_{\mathrm{free}} s$ we have $\Gamma \cup \{\neg s\} \nnc_{\mathrm{free}} s$.
 
-This kind of dynamics is characteristic for non-monotonic logics, in fact it is the reason for their name. They violate the Monotony property, which holds for deductive reasoning, for instance, for the relation of logical consequence $\vDash$ of CL (see the entry on classical logic for details on the relation $\vDash$):
+This kind of dynamics is characteristic for non-monotonic logics, in fact it is the reason for their name. They violate the Monotony property, which holds for deductive reasoning, for instance, for the relation of logical consequence $\vDash$ of CL (see the entry on [classical logic](../l/logic-classical.md) for details on the relation $\vDash$):
 
-- **Monotony**: If $\Sigma \nc \phi$ then also $\Sigma \cup \Sigma' \nc \phi$.
+* **Monotony**: If $\Sigma \nc \phi$ then also $\Sigma \cup \Sigma' \nc \phi$.
 
 Monotony states that consequence sets are robust under the addition of information: If *φ* is a consequence of $\Sigma$ then it is also a consequence of any set containing $\Sigma$ as a subset. Most of scholarly attention has been paid to the type of dynamics underlying defeasible reasoning that results in violations of Montony due to the retraction of inferences in view of conflicting new information. It has been called the *synchronic* (Pollock 2008)[^pollock-2008] or the *external dynamics* (Batens 2004)[^batens-2004] of defeasible reasoning.
 
@@ -38,14 +39,14 @@ In addition to the external dynamic, defeasible reasoning also comes with *diach
 
 Let us return to non-monotonicity as a property of the consequence relation. Given that Monotony is abandoned in NMLs, we are naturally led to the question which formal properties are to replace Monotony and whether some weakened forms of robustness of the consequence set under the addition of new information is also to be expected in the realm of defeasible reasoning. We state here two of the most central properties considered in the literature.
 
-- **Cautious Monotony**: If $\Sigma \nc \psi$ and $\Sigma \nc \phi$, then also $\Sigma \cup \{\phi\} \nc \psi$.
-- **Rational Monotony**: If $\Sigma \nc \psi$ and $\Sigma \nnc \neg \phi$, then also $\Sigma \cup \{\phi\} \nc \psi$.
+* **Cautious Monotony**: If $\Sigma \nc \psi$ and $\Sigma \nc \phi$, then also $\Sigma \cup \{\phi\} \nc \psi$.
+* **Rational Monotony**: If $\Sigma \nc \psi$ and $\Sigma \nnc \neg \phi$, then also $\Sigma \cup \{\phi\} \nc \psi$.
 
 Both Cautious and Rational Monotony are restricted forms of Monotony.
 
 Cautious Monotony is the converse of Cut:
 
-- **Cut**: If $\Sigma \nc \phi$ and $\Sigma \cup \{\phi\} \nc \psi$, then $\Sigma \nc \psi$.
+* **Cut**: If $\Sigma \nc \phi$ and $\Sigma \cup \{\phi\} \nc \psi$, then $\Sigma \nc \psi$.
 
 Cautious Montony (resp. Cut) states that adding a consequence *φ* to the premise set $\Sigma$ does not lead to any *decrease* (resp. *increase*) in inferential power. Taken together, these principles express that inference is a cumulative enterprise: we can keep drawing consequences that can, in turn, be used as additional premises, without affecting the set of conclusions. In Gabbay (1985)[^gabbay-1985] it has been shown that some basic and intuitive assumptions about non-monotonic derivations give rise to consequence relations which satisfy Cautious Monotony, Cut and Reflexivity (If $\phi \in \Sigma$ then $\Sigma \nc \phi$). Consequently, these properties are commonly taken to be central principles of NML.[^note-1]
 
@@ -53,7 +54,7 @@ Rational Monotony states that conclusions of $\Sigma$ are not lost when adding f
 
 Weaker properties than Rational Monotony have been proposed, such as Disjunctive Rationality (Makinson (1994)[^makinson-1994]). It states that $ \psi $ does not follow from $ \Sigma \cup \{ \phi_1 \vee \phi_2 \} $ if it neither follows from $ \Sigma \cup \{ \phi_1 \} $ nor from $ \Sigma \cup \{ \phi_2 \} $. We state the contraposition formally:
 
-- **Disjunctive Rationality**: If $ \Sigma \cup \{ \phi_1 \vee \phi_2 \} \nc \psi $ then $ \Sigma \cup \{ \phi_1 \} \nc \psi $ or $ \Sigma \cup \{ \phi_2 \} \nc \psi $.
+* **Disjunctive Rationality**: If $ \Sigma \cup \{ \phi_1 \vee \phi_2 \} \nc \psi $ then $ \Sigma \cup \{ \phi_1 \} \nc \psi $ or $ \Sigma \cup \{ \phi_2 \} \nc \psi $.
 
 ## 2. Dealing with conflicts
 
@@ -157,7 +158,7 @@ In circumscription, given predicates *P* and *Q*, we abbreviate $\forall x(Px \s
 
 $A^{\star}(P)$ expresses that *P* satisfies *A*, and that no smaller predicate does. Let $Px$ be the predicate “*x* is abnormal,” and let $A(P)$ be the sentence “All birds that are not abnormal fly.” Then the sentence “Tweety is a bird,” together with $A^{\star}(P)$ implies “Tweety flies,” for the circumscription axiom forces the extension of *P* to be empty, so that “Tweety is normal” is automatically true.
 
-In terms of consequence relations, circumscription allows us to define, for each predicate *P*, a non-monotonic relation $A(P) \nc \phi$ that holds precisely when $A^{\star}(P) \vDash \phi$. (This basic form of circumscription has been generalized to minimize a predicate’s extension while allowing others to vary.) From an application perspective, circumscription presents a significant computational limitation, inherent to the nature of the second-order language (SOL) in which it is formulated (see the entry on Second-order and Higher-order Logic for details). The issue with SOL, as opposed to first-order logic (FOL), is the absence of a complete inference procedure: the cost of the enhanced expressive capacity of SOL is the lack of complete axiomatizations available in FOL. Consequently, it is impossible to effectively enumerate all the validities of SOL, rendering the determination of $A(P) \nc \phi$ infeasible.
+In terms of consequence relations, circumscription allows us to define, for each predicate *P*, a non-monotonic relation $A(P) \nc \phi$ that holds precisely when $A^{\star}(P) \vDash \phi$. (This basic form of circumscription has been generalized to minimize a predicate’s extension while allowing others to vary.) From an application perspective, circumscription presents a significant computational limitation, inherent to the nature of the second-order language (SOL) in which it is formulated (see the entry on [Second-order and Higher-order Logic](../l/logic-higher-order.md) for details). The issue with SOL, as opposed to first-order logic (FOL), is the absence of a complete inference procedure: the cost of the enhanced expressive capacity of SOL is the lack of complete axiomatizations available in FOL. Consequently, it is impossible to effectively enumerate all the validities of SOL, rendering the determination of $A(P) \nc \phi$ infeasible.
 
 Another influential mechanism realizing the closed world assumption is *Negation as Failure* (or *Default Negation*). It can nicely be explained if we take a look at *Logic Programming*. A logic program consists of a list of rules such as:
 
@@ -198,8 +199,8 @@ Argument-based approaches are based on the idea of argument *acceptability*. In 
 
 Various *argumentation semantics* have been proposed for argumentation frameworks, specifying criteria for selecting sets of arguments that represent stances of rational agents. Clearly, a selected set of arguments $S \subseteq \mathit{Args}$ should satisfy the following requirements:
 
-- $S$ should be *conflict-free*, i.e., for all $a, b \in \mathit{Args}$, $a$ does not attack $b$.
-- $S$ should be able to defend itself against all attackers. More precisely, $S$ is *admissible* if and only if $S$ is conflict-free and for every $a \in \mathit{Args}$ that attacks some $b \in S$ there is a $c \in S$ that attacks $a$.
+* $S$ should be *conflict-free*, i.e., for all $a, b \in \mathit{Args}$, $a$ does not attack $b$.
+* $S$ should be able to defend itself against all attackers. More precisely, $S$ is *admissible* if and only if $S$ is conflict-free and for every $a \in \mathit{Args}$ that attacks some $b \in S$ there is a $c \in S$ that attacks $a$.
 
 For instance, given the following graph,
 
@@ -209,12 +210,12 @@ $\{a\}$ is admissible, while $\{a,b\}$ is not conflict-free and $\{d\}$ is not a
 
 Given these basic requirements, we can define, for instance, the following semantics that is frequently adopted in the literature:
 
-- A *preferred* set of arguments $S$ is an admissible set of arguments that is maximal in *Args* relative to set-inclusion.
+* A *preferred* set of arguments $S$ is an admissible set of arguments that is maximal in *Args* relative to set-inclusion.
 
 In our example, $\{a,d\}$ and $\{b,d\}$ are the two preferred sets. This shows that the preferred semantics does not determine a unique selection. In order to define a consequence relation, we can proceed either according to the credulous rationale or according to the skeptical rationale. Considering an abstract argumentation framework based on *Γ*, *SRules*, and *DRules*, we give two examples of how a consequence set can be characterized by means of the skeptical approach (Prakken 2010)[^prakken-2010]:
 
-- *τ* is a consequence if in each preferred set $S$ of arguments there is an argument *a* for *τ*.
-- *τ* is a consequence if there is an argument *a* for *τ* that is in every preferred set of arguments $S$.
+* *τ* is a consequence if in each preferred set $S$ of arguments there is an argument *a* for *τ*.
+* *τ* is a consequence if there is an argument *a* for *τ* that is in every preferred set of arguments $S$.
 
 The second approach is more cautious. Intuitively, it demands that there is a specific argument for *τ* contained in each rational stance that a reasoner can take given *Γ*, *DRules*, and *SRules*. The first option does not bind the acceptability of *τ* to a specific argument: it is sufficient if according to each rational stance there is some argument for *τ*.
 
@@ -244,9 +245,9 @@ where $\mathrm{Cn}(\cdot)$ is the consequence relation of CL. It is important to
 
 This circularity can be made explicit by giving an equivalent definition of extension as solution of fixed-point equations. Given a default theory $(\Gamma, \Delta)$, let $\mathsf{S}$ be an operator defined on sets of sentences such that for any such set *Φ*, $\mathsf{S}(\Phi)$ is the smallest set that satisfies the following three requirements:
 
-- it contains *Γ* ($\Gamma \subseteq \mathsf{S}(\Phi)$),
-- it is deductively closed (that is, if $\mathsf{S}(\Phi) \vDash \phi$ then $\phi \in \mathsf{S}(\Phi)$),
-- and it is closed under the default rules in $\Delta$: whenever for a default $(\gamma : \theta) / \tau \in \Delta$ both $\gamma \in \mathsf{S}(\Phi)$ and $\neg\theta \notin \Phi$, then $\tau \in \mathsf{S}(\Phi)$.
+* it contains *Γ* ($\Gamma \subseteq \mathsf{S}(\Phi)$),
+* it is deductively closed (that is, if $\mathsf{S}(\Phi) \vDash \phi$ then $\phi \in \mathsf{S}(\Phi)$),
+* and it is closed under the default rules in $\Delta$: whenever for a default $(\gamma : \theta) / \tau \in \Delta$ both $\gamma \in \mathsf{S}(\Phi)$ and $\neg\theta \notin \Phi$, then $\tau \in \mathsf{S}(\Phi)$.
 
 It can be shown that *Ξ* is an extension of $(\Gamma,\Delta)$ if and only if *Θ* is a fixed-point of $\mathsf{S}$, that is, if $\mathsf{S}(\Xi) = \Xi$.
 
@@ -284,7 +285,7 @@ Now consider the theory $(\{\theta \vee \gamma\}, \Delta)$. It has two extension
 
 In Antonelli (1999)[^antonelli-1999] a notion of *general extension* for default logic is introduced, showing that this notion yields a well-behaved relation of defeasible consequence $\nc$ that satisfies Supraclassicality (if $\Gamma \vDash \phi$ then $\Gamma \nc \phi$) and the three central requirements for NMLs Reflexivity, Cut, and Cautious Monotony from Gabbay (1985)[^gabbay-1985]. The idea behind general extensions can be explained in a particularly simple way in the case of *pre-requisite free* default theories (called “categorical” in *Antonelli (1999)[^antonelli-1999]*). A general extension for such a default theory is a *pair* $(\Gamma^+, \Gamma^-)$ of sets of defaults (or conclusions thereof) that simultaneously satisfies *two* fixed-point equations. The set $\Gamma^+$ comprises (conclusions of) defaults that are explicitly triggered, and the set $\Gamma^-$ comprises (conclusions of) defaults that are explicitly ruled out. The intuition is that defaults that are not ruled out can still prevent other defaults from being triggered (although they might not be triggered themselves). We thus obtain a “3-valued” approach (not unlike that of Kripke’s theory of truth (Kripke 1975)[^kripke-1975]), in virtue of which general extensions are now endowed with a non-trivial (i.e., not “flat”) algebraic structure. It is then possible to pick out, in a principled way, a particular general extension (for instance, the unique least one, which is always guaranteed to exist) on which to base a notion of defeasible consequence.
 
-A different set of issues arises in connection with the behavior of default logic from the point of view of computation. For a given semi-decidable set *Φ* of sentences, the set of all *φ* that are a consequence of *Φ* in FOL is itself semi-decidable (see the entry on computability and complexity). In the case of default logic, to formulate the corresponding problem one extends (in the obvious way) the notion of (semi-)decidability to sets of defaults. The problem, then, is to decide, given a default theory $(\Gamma,\Delta)$ and a sentence φ whether $(\Gamma,\Delta) \nc \phi$, where $\nc$ is defined, say, skeptically. Such a problem is not even semi-decidable, since, in order to determine whether a default is triggered by a pair of sets of sentences, one has to perform a consistency check, and such checks are not computable.
+A different set of issues arises in connection with the behavior of default logic from the point of view of computation. For a given semi-decidable set *Φ* of sentences, the set of all *φ* that are a consequence of *Φ* in FOL is itself semi-decidable (see the entry on [computability and complexity](../c/computability.md)). In the case of default logic, to formulate the corresponding problem one extends (in the obvious way) the notion of (semi-)decidability to sets of defaults. The problem, then, is to decide, given a default theory $(\Gamma,\Delta)$ and a sentence φ whether $(\Gamma,\Delta) \nc \phi$, where $\nc$ is defined, say, skeptically. Such a problem is not even semi-decidable, since, in order to determine whether a default is triggered by a pair of sets of sentences, one has to perform a consistency check, and such checks are not computable.
 
 Default logic as defined above does not prioritize among defaults. In Poole (1985)[^poole-1985] we find an approach in which the Specificity Principle is considered. In Horty (2007)[^horty-2007] defaults are ordered by a strict partial order $\prec$ where $(\gamma : \theta)/\tau \prec (\gamma' : \theta') / \tau'$ means that $(\gamma' : \theta') / \tau'$ has priority over $(\gamma : \theta) / \tau$. The ordering $\prec$ may express —depending on the application— specificity relations, the comparative reliability of the conditional knowledge expressed by defaults, etc. An *ordered default theory* is then a triple $(\Gamma, \Delta, \prec)$ where $(\Gamma, \Delta)$ is a default theory. We give an example, but omit a more technical explanation. Take *Γ* = {*bird*, *penguin*}, $\Delta$ = {*bird* $\rightarrow$ *flies*, *penguin* $\rightarrow$ ¬*flies*} and *bird* $\rightarrow$ *flies* $\prec$ *penguin* $\rightarrow$ ¬*flies*, where $\phi \rightarrow \psi$ represents the normal default $(\phi: \psi) / \psi$. We have two extensions of $(\Gamma,\Delta)$, one in which *bird* $\rightarrow$ *flies* is applied and one in which *penguin* $\rightarrow$ ¬*flies* is applied. Since the latter default is $\prec$-preferred over the former, only the latter extension is an extension of $(\Gamma,\Delta,\prec)$.
 
@@ -294,15 +295,15 @@ An NML closely related to default logic is Moore’s *Autoepistemic Logic* (Moor
 
 An autoepistemic theory consists of the beliefs of an agent including her reflective beliefs about her beliefs. For the latter an autoepistemic belief operator $\mathsf{B}$ is used. In our example such a theory may contain $\neg \mathsf{B} \mathit{brother} \supset \neg \mathit{brother}$. Autoepistemic logic specifies ideal properties of such theories. Following Stalnaker (1993)[^stalnaker-1993], an autoepistemic theory *Γ* should be *stable*:
 
-- *Γ* should be closed under classical logic: if $\Gamma \vDash \phi$ then $\phi \in \Gamma$;
-- *Γ* should be introspectively adequate:
-- if $\phi \in \Gamma$ then $\mathsf{B}\phi \in \Gamma$;
-- if $\phi \notin \Gamma$ then $\neg \mathsf{B} \phi \in \Gamma$.
+* *Γ* should be closed under classical logic: if $\Gamma \vDash \phi$ then $\phi \in \Gamma$;
+* *Γ* should be introspectively adequate:
+* if $\phi \in \Gamma$ then $\mathsf{B}\phi \in \Gamma$;
+* if $\phi \notin \Gamma$ then $\neg \mathsf{B} \phi \in \Gamma$.
 
 If *Γ* is consistent, stability implies that
 
-- $\phi \in \Gamma$ if and only if $\mathsf{B} \phi \in \Gamma$, and
-- $\phi \notin \Gamma$ if and only if $\neg \mathsf{B} \phi \in \Gamma$.
+* $\phi \in \Gamma$ if and only if $\mathsf{B} \phi \in \Gamma$, and
+* $\phi \notin \Gamma$ if and only if $\neg \mathsf{B} \phi \in \Gamma$.
 
 Let us, for instance, consider the two types of consistent stable sets that extend $\Xi_1 = \{ \neg \mathsf{B} \mathit{brother} \supset \neg \mathit{brother} \}$:
 
@@ -311,7 +312,7 @@ Let us, for instance, consider the two types of consistent stable sets that exte
 
 The second option seems more intuitive since given only $\neg \mathsf{B} \mathit{brother} \supset \neg \mathit{brother}$ the belief in $\mathit{brother}$ seems intuitively speaking ungrounded in the context of $\Xi_1$. To make this formally precise, Moore defines
 
-- *Γ* is *grounded in a set of assumptions \(\Xi\)* if for each $\psi \in \Gamma$, $\Xi \cup \{ \mathsf{B}\phi \mid \phi \in \Gamma\} \cup \{\neg \mathsf{B}\phi \mid \phi \notin \Gamma\} \vDash \psi$.
+* *Γ* is *grounded in a set of assumptions \(\Xi\)* if for each $\psi \in \Gamma$, $\Xi \cup \{ \mathsf{B}\phi \mid \phi \in \Gamma\} \cup \{\neg \mathsf{B}\phi \mid \phi \notin \Gamma\} \vDash \psi$.
 
 Stable theories that are grounded in a set of assumptions *Ξ* are called *stable expansions of \(\Xi\)* or *autoepistemic extensions of \(\Xi\)*. Stable expansions *Γ* of *Ξ* can equivalently be characterized as fixed points:
 
@@ -341,7 +342,7 @@ A second link has been established in Konolige (1988)[^konolige-1988] with defau
 
 Especially the latter link is rather remarkable since the subject matter of the given formalisms is quite different. While default logic deals with defeasible rules, i.e. rules that allow for exceptions (such as ‘Birds fly’), the non-monotonicity of autoepistemic logic is rooted in the indexicality of its autoepistemic belief operator (Moore 1984, Konolige 1988)[^konolige-1988][^moore-1984]: it refers to the autoepistemic theory into which it is embeded, and hence its meaning may change when we add beliefs to the theory.
 
-Various modal semantics have been proposed for autoepistemic logic (see the entry on modal logic for more background on modal logics). For instance, Moore (1984)[^moore-1984] proposes an S5-based Kripkean possible world semantics and Lin and Shoham (1990) propose bi-modal preferential semantics (see Section Selection semantics below) for both autoepistemic logic and default logic. In Konolige (1988)[^konolige-1988] it has been observed that the fixed point characterization of stable expansions can be alternatively phrased only on the basis of the set of formulas $\Gamma_0$ in *Γ* that do not contain occurrences of the modal operator $\mathsf{B}$:
+Various modal semantics have been proposed for autoepistemic logic (see the entry on [modal logic](../l/logic-modal.md) for more background on modal logics). For instance, Moore (1984)[^moore-1984] proposes an S5-based Kripkean possible world semantics and Lin and Shoham (1990) propose bi-modal preferential semantics (see Section Selection semantics below) for both autoepistemic logic and default logic. In Konolige (1988)[^konolige-1988] it has been observed that the fixed point characterization of stable expansions can be alternatively phrased only on the basis of the set of formulas $\Gamma_0$ in *Γ* that do not contain occurrences of the modal operator $\mathsf{B}$:
 
 > $ \Gamma = \mathrm{Cn}_{\mathsf{K45}}\bigl( \Xi \cup \{ \mathsf{B}\phi \mid \phi \in \Gamma_0\} \cup \{\neg \mathsf{B}\phi \mid \phi \notin \Gamma_0\}\bigr)$
 
@@ -357,8 +358,8 @@ In CL a formula *φ* is entailed by *Γ* (in signs $\Gamma \vDash \phi$) if and 
 
 In the seminal paper Kraus et al. (1990) this idea is investigated systematically. The authors introduce various semantic structures, among them preferential ones. A *preferential structure* $S$ consists of
 
-- a set $\Omega$ of states
-- and an irreflexive and transitive relation $\prec$ on $\Omega$.
+* a set $\Omega$ of states
+* and an irreflexive and transitive relation $\prec$ on $\Omega$.
 
 In the context of preferential structures one may think of states in terms of labelled models $M_s$ of classical propositional logic, where each label $s$ is attached to a unique model $M$ but a model may occur under various labels in $\Omega$.[^note-5] For the ease of demonstration we will henceforth just talk about ‘models in $\Omega$’ and not anymore refer to states or labelled models.
 
@@ -370,19 +371,19 @@ In order to warrant that there are such minimal states, $\prec$ is considered to
 
 Preferential structures enjoy a central role in NML since they characterize *preferential consequence relations*, i.e., non-monotonic consequence relations $\nc$ that fulfill the following central properties, also referred to as the *core properties* or the *conservative core* of non-monotonic reasoning systems or as the *KLM-properties* (in reference to the authors of Kraus, Lehmann, Magidor 1990)[^kraus-1990][^lehmann-1990]:
 
-- **Reflexivity**: $\phi \nc \phi$.
-- **Cut**: If $\phi \wedge \psi \nc \tau$ and $\phi \nc \psi$, then $\phi \nc \tau$.
-- **Cautious Monotony**: If $\phi \nc \psi$ and $\phi \nc \tau$ then $\phi \wedge \psi \nc \tau$.
-- **Left Logical Equivalence**: If $\vDash \phi \equiv \psi$ and $\phi \nc \tau$, then $\psi \nc \tau$.
-- **Right Weakening**: If $\vDash \phi \supset \psi$ and $\tau \nc \phi$, then $\tau\nc \psi$.
-- **OR**: If $\phi \nc \psi$ and $\tau \nc \psi$, then $\phi \vee \tau \nc \psi$.
+* **Reflexivity**: $\phi \nc \phi$.
+* **Cut**: If $\phi \wedge \psi \nc \tau$ and $\phi \nc \psi$, then $\phi \nc \tau$.
+* **Cautious Monotony**: If $\phi \nc \psi$ and $\phi \nc \tau$ then $\phi \wedge \psi \nc \tau$.
+* **Left Logical Equivalence**: If $\vDash \phi \equiv \psi$ and $\phi \nc \tau$, then $\psi \nc \tau$.
+* **Right Weakening**: If $\vDash \phi \supset \psi$ and $\tau \nc \phi$, then $\tau\nc \psi$.
+* **OR**: If $\phi \nc \psi$ and $\tau \nc \psi$, then $\phi \vee \tau \nc \psi$.
 
 The former three properties are those we have already seen above. According to Left Logical Equivalence, classically equivalent formulas have the same non-monotonic consequences. Where *ψ* is classically entailed by *φ*, Right Weakening expresses that whenever *φ* is a non-monotonic consequence of *τ* then so is *ψ*.
 
 Without further commentary we state two important derived rules:
 
-- **AND**: If $\phi \nc \psi$ and $\phi \nc \tau$ then $\phi \nc \psi \wedge \tau$.
-- **S**: If $\phi \wedge \psi \nc \tau$ then $\phi \nc \psi \supset \tau$.
+* **AND**: If $\phi \nc \psi$ and $\phi \nc \tau$ then $\phi \nc \psi \wedge \tau$.
+* **S**: If $\phi \wedge \psi \nc \tau$ then $\phi \nc \psi \supset \tau$.
 
 In Kraus et al. (1990) it is shown that a consequence relation $\nc$ is preferential if and only if $\nc = \nc^S$ for some preferential structure $S$.
 
@@ -397,21 +398,21 @@ One of the most remarkable facts in the study of NMLs is that various other sema
 Many of these approaches use structures $S = (\Omega, \Pi)$ where $\Omega$ is again a set of classical models and *Π* is a mapping with the domain $\wp(\Omega)$ (the set of subsets of $\Omega$) and an ordered co-domain $(D, <)$. The exact nature of $(D, <)$ depends on the given approach and we give some examples below. The basic common idea is to let $\phi \nc^S \psi$ in case $\Pi([\phi \wedge \psi])$ is preferable to $\Pi([\phi \wedge \neg \psi])$ in view of $<$. The following table lists some proposals which we discuss some more below:
 
 | *Π* | $\phi \nc^S \psi$ iff | Structures |
-| --- | --- | --- |
+| --- | --------------------- | ---------- |
 | possibility measure | $\pi([\phi]) = 0$ or | possibilistic structures |
-| $\pi: \wp(\Omega) \rightarrow [0,1]$ | $\pi([\phi \wedge \psi]) > \pi([\phi \wedge \neg \psi])$ |   |
+| $\pi: \wp(\Omega) \rightarrow [0,1]$ | $\pi([\phi \wedge \psi]) > \pi([\phi \wedge \neg \psi])$ | |
 | ordinal ranking function | $\kappa([\phi]) = \infty$ or | ordinal ranking structures |
-| $\kappa: \wp(\Omega) \rightarrow \{0,1,\dotsc,\infty\}$ | $\kappa([\phi \wedge \psi]) < \kappa([\phi \wedge \neg \psi])$ |   |
+| $\kappa: \wp(\Omega) \rightarrow \{0,1,\dotsc,\infty\}$ | $\kappa([\phi \wedge \psi]) < \kappa([\phi \wedge \neg \psi])$ | |
 | plausibility measure | $\mathrm{Pl}([\phi]) = \bot$ or | plausibility structures |
-| $\mathrm{Pl}: \wp(\Omega) \rightarrow D$ | $\mathrm{Pl}([\phi \wedge \psi]) > \mathrm{Pl}([\phi \wedge \neg \psi])$ |   |
+| $\mathrm{Pl}: \wp(\Omega) \rightarrow D$ | $\mathrm{Pl}([\phi \wedge \psi]) > \mathrm{Pl}([\phi \wedge \neg \psi])$ | |
 
 Possibility measures assign real numbers in the interval [0,1] to propositions to measure their possibility, where 0 corresponds to impossible states and 1 to necessary states (Dubois and Prade 1990)[^dubois-1990]. Ordinal ranking functions rank propositions via natural numbers closed with ∞ (Goldszmidt and Pearl 1992, Spohn 1988)[^goldszmidt-1992][^pearl-1988][^spohn-1988]. We may think of $\kappa([\phi])$ as the level of surprise that we would face if *φ* holds, where ∞ represents maximal surprise. Finally, plausibility measures (Friedman and Halpern 1996, Rott 2013)[^friedman-1996][^rott-2013] associate propositions with elements in a partially ordered domain with the bottom element $\bot$ and the top element $\top$ in order to compare their plausibilities. Given some simple constraints on $\mathrm{Pl}$ (such as: If $\mathrm{Pl}(X) = \mathrm{Pl}(Y) = \bot$ then $\mathrm{Pl}(X \cup Y) = \bot$) we speak of *qualitative plausibility structures*. The following statements are all equivalent, which emphasizes the centrality of the core properties in the study of NMLs:
 
-- $\mathbf{K} \vdash^P \psi$
-- $\phi \nc^S \psi$ for all preferential structures $S$ for which $\nc^S$ extends $\mathbf{K}$
-- $\phi \nc^S \psi$ for all possibilistic structures $S$ for which $\nc^S$ extends $\mathbf{K}$
-- $\phi \nc^S \psi$ for all ordinal ranking structures $S$ for which $\nc^S$ extends $\mathbf{K}$
-- $\phi \nc^S \psi$ for all qualitative plausibility structures $S$ for which $\nc^S$ extends $\mathbf{K}$
+* $\mathbf{K} \vdash^P \psi$
+* $\phi \nc^S \psi$ for all preferential structures $S$ for which $\nc^S$ extends $\mathbf{K}$
+* $\phi \nc^S \psi$ for all possibilistic structures $S$ for which $\nc^S$ extends $\mathbf{K}$
+* $\phi \nc^S \psi$ for all ordinal ranking structures $S$ for which $\nc^S$ extends $\mathbf{K}$
+* $\phi \nc^S \psi$ for all qualitative plausibility structures $S$ for which $\nc^S$ extends $\mathbf{K}$
 
 Yet another well-known semantics that characterizes preferential consequence relations makes use of *conditional probabilities*. The idea is that $\phi \nc \psi$ holds in a structure if the conditional probability $P(\psi \mid \phi)$ is closer to 1 than an arbitrary *ε*, whence the name *ε*-*semantics* (Adams 1975, Pearl 1989)[^adams-1975][^pearl-1989].
 
@@ -429,7 +430,7 @@ In Gilio (2002)[^gilio-2002] an approach, is presented in which conditionals $\a
 
 Preferential consequence relations do not in general validate
 
-- **Rational Monotony**: If $\phi \nc \tau$ and $\phi \nnc \neg \psi$, then $\phi \wedge \psi \nc \tau$.
+* **Rational Monotony**: If $\phi \nc \tau$ and $\phi \nnc \neg \psi$, then $\phi \wedge \psi \nc \tau$.
 
 A preferential consequence relation $\nc$ that satisfies Rational Monotony is called a *rational consequence relation*. These are characterized by *ranked structures* which are preferential structures $S = (\Omega, \prec)$ for which $\prec$ is *modular*, that is, for all $M, M', M'' \in \Omega$, if $M \prec M'$ then $M'' \prec M'$ or $M \prec M''$. One can picture this as follows: models in $\Omega$ are arranged in linearly ordered levels, and the level of a model reflects its degree of normality (its rank).
 
@@ -460,7 +461,7 @@ One may consider it a drawback of Rational Closure that it suffers from the Drow
 We have the following ranks:
 
 | formula | $l$ | $c$ | $r$ | $f$ | $l \wedge f$ | $l \wedge \neg f$ |
-| --- | --- | --- | --- | --- | --- | --- |
+| ------- | --- | --- | --- | --- | ------------ | ----------------- |
 | rank | 1 | 0 | 0 | 0 | 1 | 1 |
 
 Since the ranks of $l \wedge f$ and $l \wedge \neg f$ are equal, $l\nc f$ is not in the rational closure of $\mathbf{KL}$.
@@ -468,7 +469,7 @@ Since the ranks of $l \wedge f$ and $l \wedge \neg f$ are equal, $l\nc f$ is not
 This problem has been tackled in Lehmann (1995)[^lehmann-1995] with the formalism *Lexicographic Closure*. Rougly the idea is to compare models by measuring the severity of violations of assertions in the given conditional knowledge base to which they give rise. $\phi \nc \psi$ is entailed by $\mathbf{K}$ if the best models of $\phi \wedge \psi$ are better than the best models of $\phi \wedge \neg \psi$. A model $M$ violates a conditional assertion $\phi \nc \psi$ if it validates *φ* but not *ψ*. The severity of a violation is proportional to the rank of *φ*. For instance, in our example we have the following models of $l \wedge f$ resp. of $l \wedge \neg f$:
 
 | $l$ | $f$ | $r$ | $c$ | model | violation:rank |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | ----- | -------------- |
 | 1 | 1 | 1 | 1 | $M_1$ | $l \nc \neg r: 1$ |
 | 1 | 1 | 1 | 0 | $M_2$ | $l \nc \neg r : 1$, $l \nc c : 1$ |
 | 1 | 1 | 0 | 1 | $M_3$ | $c \nc r: 0$ |
@@ -482,14 +483,14 @@ The best model of $l \wedge f$ is $M_3$ since it does not violate any conditiona
 
 To highlight the latter, consider a knowledge base $\mathbf{K}$ consisting of
 
-- *Party* $\nc$ *Anne*,
-- *Party* $\nc$ *Phil*, and
-- *Party* $\nc$ *Frank*.
+* *Party* $\nc$ *Anne*,
+* *Party* $\nc$ *Phil*, and
+* *Party* $\nc$ *Frank*.
 
 We expect from each, Anne, Phil, and Frank to come to the party. Suppose, moreover, we know that *Party* $\wedge$ ((¬ *Anne* $\wedge$ ¬ *Phil*) $\vee$ ¬ *Frank*). In view of this fact, not all three assertions are valid. At best, either the former two hold or the latter. If we try to validate as many conditional assertions as possible, we will prefer the situation in which only the latter is violated. This occurs in the Lexicographic Closure of $\mathbf{K}$ which contains
 
-- *Party* $\wedge$ ((¬ *Anne* $\wedge$ ¬ *Phil*) $\vee$ ¬ *Frank*) $\nc$ ¬*Frank* and
-- *Party* $\wedge$ ((¬ *Anne* $\wedge$ ¬ *Phil*) $\vee$ ¬ *Frank*) $\nc$ *Anne* $\wedge$ *Phil*.
+* *Party* $\wedge$ ((¬ *Anne* $\wedge$ ¬ *Phil*) $\vee$ ¬ *Frank*) $\nc$ ¬*Frank* and
+* *Party* $\wedge$ ((¬ *Anne* $\wedge$ ¬ *Phil*) $\vee$ ¬ *Frank*) $\nc$ *Anne* $\wedge$ *Phil*.
 
 Similar quantitative considerations play a role in the *Maximum Entropy Approach* in Goldzsmidt et al. (1993) which is based on *ε*-semantics. The basic idea is similar to Lexicographic Closure: $\phi \nc \psi$ is entailed by $\mathbf{K}$ if $\min(\{\kappa(M) \mid M \models \phi \wedge \psi\}) < \min (\{\kappa(M) \mid M \models \phi \wedge \neg \psi\})$, where $\kappa(M)$ outputs a weigthed sum of violations in $M$ and where weights are attributed to violations in view of specificity considerations. Similar to Lexicographic Closure the violation of more specific conditionals weigh heavier than violations of more general conditionals. As a consequence, just like in Lexicographic Closure, $l \nc f$ is entailed in our example and so the drowning problem is avoided. A difference to Lexicographic Closure is, for instance, that $l \wedge \neg f \nc c$ is not entailed according to the maximal entropy approach. The reason is that the violation of several less specific assertions may in sum counter-balance the violation of a more specific assertion. For instance, while model $M_7$ is preferred over model $M_8$ in the Lexicographic approach, in the Maximum Entropy both models turn out to be equally good and the best models of $l \wedge \neg f$.
 
@@ -503,9 +504,9 @@ expresses that *φ* defeasibly implies *ψ* on the assumption that $\mathsf{as}$
 
 One such approach is offered by *Adaptive Logics* (Batens 2007, Straßer 2014)[^batens-2007][^straßer-2014]. An adaptive logic AL is given by a triple consisting of
 
-- a *lower limit logic* LLL with a consequence relation $\vdash$ that is reflexive, monotonic, satisfies Cut, and is compact (If $\Gamma \vdash \phi$ then there is a finite $\Gamma' \subseteq \Gamma$ such that $\Gamma' \vdash \phi$);
-- a set of *abnormalities* $\Omega$ containing formulas which are to be interpretated “as false as much as possible”; and
-- an *adaptive strategy* in view of which the phrase “as false as much as possible” will be disambiguated.
+* a *lower limit logic* LLL with a consequence relation $\vdash$ that is reflexive, monotonic, satisfies Cut, and is compact (If $\Gamma \vdash \phi$ then there is a finite $\Gamma' \subseteq \Gamma$ such that $\Gamma' \vdash \phi$);
+* a set of *abnormalities* $\Omega$ containing formulas which are to be interpretated “as false as much as possible”; and
+* an *adaptive strategy* in view of which the phrase “as false as much as possible” will be disambiguated.
 
 LLL defines the deductive core of AL: all LLL-valid inferences are AL-valid. AL strengthens LLL by allowing for defeasible inferences by means of the following scheme:
 
@@ -515,14 +516,14 @@ Where $\mathsf{as} = \neg \mathsf{ab}$, the antecedent of [‡] is equivalent to
 
 Examples of concrete classes of adaptive logics are:
 
-- *Inconsistency-Adaptive Logics* (Batens 1980, Batens 1999, Priest 1991)[^batens-1980][^batens-1999][^priest-1991]: In domains in which contradictions may occur it is useful to work with a paraconsistent core logic LLL that has a negation $\sim$ that is non-explosive ($p, {\sim} p \nvdash q$) and for which disjunctive syllogism doesn’t hold ($\phi \vee \psi, {\sim} \phi \nvdash \psi$). Let $\Omega$ consist of $\sim$-contradictions in logical atoms ($p \wedge {\sim} p$). Then we have $p \vee q, {\sim} p \vdash q \vee \mathsf{ab}$ where $\mathsf{ab} = p \wedge {\sim}p$. This means, disjunctive syllogism can be applied on the assumption that there is no $\sim$-contradiction in $p$. This way LLL is significantly strengthened in a non-monotonic way.
-- *Adaptive Logics of Inductive Generalizations*: Let LLL be CL and consider a $\Omega$ that contains, for instance, formulas of the form $\exists x P(x) \wedge \neg \forall x P(x)$. Then we have, for example, $P(a) \vdash \forall x P(x) \vee \mathsf{ab}$ where $\mathsf{ab} = \exists x P(x) \wedge \neg \forall x P(x)$. This means we inductively generalize from $P(a)$ to $\forall x P(x)$ based on the assumption that the abnormality $\mathsf{ab}$ does not hold. (This is a simplified account compared to the more subtle logics presented in Batens (2011)[^batens-2011].)
-- There are numerous adaptive logics for other defeasible reasoning forms such as abductive reasoning, normative reasoning, belief revision, diagnosis, etc.
+* *Inconsistency-Adaptive Logics* (Batens 1980, Batens 1999, Priest 1991)[^batens-1980][^batens-1999][^priest-1991]: In domains in which contradictions may occur it is useful to work with a paraconsistent core logic LLL that has a negation $\sim$ that is non-explosive ($p, {\sim} p \nvdash q$) and for which disjunctive syllogism doesn’t hold ($\phi \vee \psi, {\sim} \phi \nvdash \psi$). Let $\Omega$ consist of $\sim$-contradictions in logical atoms ($p \wedge {\sim} p$). Then we have $p \vee q, {\sim} p \vdash q \vee \mathsf{ab}$ where $\mathsf{ab} = p \wedge {\sim}p$. This means, disjunctive syllogism can be applied on the assumption that there is no $\sim$-contradiction in $p$. This way LLL is significantly strengthened in a non-monotonic way.
+* *Adaptive Logics of Inductive Generalizations*: Let LLL be CL and consider a $\Omega$ that contains, for instance, formulas of the form $\exists x P(x) \wedge \neg \forall x P(x)$. Then we have, for example, $P(a) \vdash \forall x P(x) \vee \mathsf{ab}$ where $\mathsf{ab} = \exists x P(x) \wedge \neg \forall x P(x)$. This means we inductively generalize from $P(a)$ to $\forall x P(x)$ based on the assumption that the abnormality $\mathsf{ab}$ does not hold. (This is a simplified account compared to the more subtle logics presented in Batens (2011)[^batens-2011].)
+* There are numerous adaptive logics for other defeasible reasoning forms such as abductive reasoning, normative reasoning, belief revision, diagnosis, etc.
 
 Adaptive logics implement the idea behind [‡] syntactically in terms of a *dynamic proof theory*. A dynamic proof from the premise set $\{P(a), \neg P(b)\}$ for an adaptive logic of inductive generalizations may look as follows:
 
 | 1. | $P(a)$ | PREM | ∅ |
-| --- | --- | --- | --- |
+| -- | ------ | ---- | - |
 | ✓2. | $\forall x P(x)$ | 1; RC | $\{\exists x P(x) \wedge \neg \forall x P(x)\}$ |
 | 3. | $\neg P(b)$ | PREM | ∅ |
 | 4. | $\exists x P(x) \wedge \neg \forall x P(x)$ | 1,3; RU | ∅ |
@@ -532,7 +533,7 @@ The last column of each line of the proof contains its condition, that is, a set
 Not all cases of retraction are of this straightforward kind. Various *adaptive strategies* come with marking mechanisms to handle more complicated cases, such as the one in the following proof:
 
 | 1. | $P(a)$ | PREM | ∅ |
-| --- | --- | --- | --- |
+| -- | ------ | ---- | - |
 | 2. | $Q(a)$ | PREM | ∅ |
 | 3. | $\neg P(b) \vee \neg Q(c)$ | PREM | ∅ |
 | 4. | $\forall x P(x) \vee \forall x Q(x)$ | 1; RC | $\{\exists x P(x) \wedge \neg \forall x P(x)\}$ |
@@ -553,8 +554,8 @@ If we take *Ξ* to be $\{\neg \mathsf{ab} \mid \mathsf{ab} \in \Omega\}$ then we
 
 *Conditional Entailment* is another assumption-based approach (Geffner and Pearl 1992)[^geffner-1992]. Suppose that we start with a theory $T = (\Delta, \Gamma, \Lambda)$ where $\Delta = \{\phi_i \rightarrow \psi_i \mid i \in I\}$ consists of default rules, *Γ* consists of necessary facts, while $\Lambda$ consists of contingent facts. It is translated into an *assumption-based theory* $T' = (\Delta', \Gamma', \Lambda)$ as follows:
 
-- For each $\phi_i \rightarrow \psi_i \in \Delta$ we introduce a designated assumption constant $\pi_i$ and encode $\phi_i \rightarrow \psi_i$ by $\phi_i \wedge \pi_i \supset \psi_i$. The former is just our scheme [†] while the latter makes sure that assumptions are —by default— considered to hold.
-- The set of defaults $\Delta'$ is $\{\phi_i \rightarrow \pi_i \mid i \in I\}$ and our background knowledge becomes $\Gamma' = \Gamma \cup \{\phi_i \wedge \pi_i \supset \psi_i \mid i \in I\}$.
+* For each $\phi_i \rightarrow \psi_i \in \Delta$ we introduce a designated assumption constant $\pi_i$ and encode $\phi_i \rightarrow \psi_i$ by $\phi_i \wedge \pi_i \supset \psi_i$. The former is just our scheme [†] while the latter makes sure that assumptions are —by default— considered to hold.
+* The set of defaults $\Delta'$ is $\{\phi_i \rightarrow \pi_i \mid i \in I\}$ and our background knowledge becomes $\Gamma' = \Gamma \cup \{\phi_i \wedge \pi_i \supset \psi_i \mid i \in I\}$.
 
 Just as in the adaptive logic approach, models are compared with respect to their abnormal parts. For a classical model $M$ of $\Gamma' \cup \Lambda$, $Ab(M)$ is the set of all $\pi_i$ for which $M \models \neg \pi_i$. One important aspect that distinguishes conditional entailment from adaptive logics and default assumptions is the fact that it implements the Specificity Principle. For this, the assumptions are ordered by means of a (smooth) relation <. The models are then compared as follows:
 
@@ -610,11 +611,7 @@ The complexity issue appears to be the most difficult among the ones that have b
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-nonmonotonic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-nonmonotonic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-nonmonotonic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-nonmonotonic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-nonmonotonic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-nonmonotonic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-nonmonotonic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-nonmonotonic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -622,7 +619,7 @@ The complexity issue appears to be the most difficult among the ones that have b
 
 ## Related Entries
 
-artificial intelligence | artificial intelligence: logic-based | computability and complexity | logic: classical | logic: modal | model theory: first-order | reasoning: defeasible
+[artificial intelligence](../a/artificial-intelligence.md) | [artificial intelligence: logic-based](../l/logic-ai.md) | [computability and complexity](../c/computability.md) | [logic: classical](../l/logic-classical.md) | [logic: modal](../l/logic-modal.md) | [model theory: first-order](../m/modeltheory-fo.md) | [reasoning: defeasible](../r/reasoning-defeasible.md)
 
 ## Notes（原文脚注）
 
@@ -768,7 +765,7 @@ artificial intelligence | artificial intelligence: logic-based | computability a
 
 [^konolige-1988]: Konolige, Kurt, 1988. On the relation between default and autoepistemic logic. *Artifical Intelligence*, 35(3): 343–382.
 
-[^koons-2017]: Koons, Robert, 2017. Defeasible Reasoning. In *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/reasoning-defeasible/](https://plato.stanford.edu/archives/win2017/entries/reasoning-defeasible/)>.
+[^koons-2017]: Koons, Robert, 2017. Defeasible Reasoning. In *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/reasoning-defeasible/](../r/reasoning-defeasible.md)>.
 
 [^kraus-1990]: Kraus, Sarit, Lehmann, Daniel, & Magidor, Menachem, 1990. Nonmonotonic Reasoning, Preferential Models and Cumulative Logics. *Artifical Intelligence*, 44: 167–207.
 

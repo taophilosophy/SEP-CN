@@ -1,11 +1,12 @@
 # Reasoning About Power in Games
+
 **First published Wed Jun 14, 2017; substantive revision Mon Dec 4, 2023**
 
 *Turrini, Paolo, Ågotnes, Thomas*
 
 This entry discusses the use of mathematical languages to express and analyze the formal properties of power in games. The mathematical languages discussed in this entry will be referred to as **logics**, and classified according to their ability to express game-related concepts.
 
-The material in this entry will be limited to the logical analysis of strategies and preferences of (groups of) individuals in cooperative and non-cooperative normal form games. It will not cover the use of game theory to study logical languages nor the role of epistemic concepts in strategic decisions. It will also not cover aspects of sequential decisions-making, typical of strategic reasoning in extensive games. An account of those can be found in the related entries logic and games, epistemic foundations of game theory (see also van Benthem, Pacuit, & Roy 2011 and van Benthem 2014)[^benthem-2014][^benthem-2011].
+The material in this entry will be limited to the logical analysis of strategies and preferences of (groups of) individuals in cooperative and non-cooperative normal form games. It will not cover the use of game theory to study logical languages nor the role of epistemic concepts in strategic decisions. It will also not cover aspects of sequential decisions-making, typical of strategic reasoning in extensive games. An account of those can be found in the related entries [logic and games](../l/logic-games.md), [epistemic foundations of game theory](../e/epistemic-game.md) (see also van Benthem, Pacuit, & Roy 2011 and van Benthem 2014)[^benthem-2014][^benthem-2011].
 
 ## 1. The Logic Underneath Games
 
@@ -15,14 +16,14 @@ Games are used to model all sorts of situations, ranging from animal behavior to
 
 **Example 1 (The treaty of Rome).** The treaty of Rome (1958–1973) established the European Economic Community. According to Article 148 of the Treaty, acts of the Council (one of the main legislative institutions) required for their adoption:
 
-- 12 votes (if the act was proposed by the Commission), or
-- 12 votes by at least 4 member states (if the act was not proposed by the Commission).
+* 12 votes (if the act was proposed by the Commission), or
+* 12 votes by at least 4 member states (if the act was not proposed by the Commission).
 
 The values above refer to the EU-6, the founding member states. The treaty allocated the votes as follows:
 
-- 4 votes: France, Germany, Italy;
-- 2 votes: Belgium, The Netherlands;
-- 1 vote: Luxembourg.
+* 4 votes: France, Germany, Italy;
+* 2 votes: Belgium, The Netherlands;
+* 1 vote: Luxembourg.
 
 This scenario can be described as a game.
 
@@ -46,8 +47,8 @@ Formally, games consist of a finite set of players $N=\{1,2, \ldots, n\}$ and a 
 
 On top of players and outcomes, games come with two more relations:
 
-- a **preference relation**, denoted $\succeq$, describing players’ preferences over outcomes;
-- an **action relation**, denoted $E$, describing the outcomes that players or groups of players are able to impose or, conversely, rule out;
+* a **preference relation**, denoted $\succeq$, describing players’ preferences over outcomes;
+* an **action relation**, denoted $E$, describing the outcomes that players or groups of players are able to impose or, conversely, rule out;
 
 An important relation in games is knowledge, which formally describes what players know of the game and their opponents. This relation is sometimes given explicitly, other times left implicit. The present entry will not make the relation explicit, but will rather incorporate it in the formalization of players’ rationality.
 
@@ -71,7 +72,7 @@ A tuple $(F,V)$ will be referred to as **model**, which will be denoted $M$.
 
 The relations in a game structure, which are relative to individual players (and groups), will formally be described in connection with the main modal logics used to express their properties, at different levels of description and granularity.
 
-The following paragraph collects the background technical notions needed to interpret the modal languages used in this entry. The reader already acquainted with modal logic can skip it. For a more in depth exploration one can consult the related entry on modal logic. Well-known classic textbooks are *Modal Logic: An Introduction* (Chellas 1980)[^chellas-1980], which focuses on non-normal modal logics, and *Modal Logic* (Blackburn *et al*. 2001)[^blackburn-2001], which focuses instead on a more mathematical treatment of normal modal logics.[^note-2]
+The following paragraph collects the background technical notions needed to interpret the modal languages used in this entry. The reader already acquainted with modal logic can skip it. For a more in depth exploration one can consult the related entry on [modal logic](../l/logic-modal.md). Well-known classic textbooks are *Modal Logic: An Introduction* (Chellas 1980)[^chellas-1980], which focuses on non-normal modal logics, and *Modal Logic* (Blackburn *et al*. 2001)[^blackburn-2001], which focuses instead on a more mathematical treatment of normal modal logics.[^note-2]
 
 **Modal Logic: background notions:** The language of a **modal logic** is an extension of the language of propositional logic with a set of modal operators $\Box_1,\ldots , \Box_n, \ldots$, defined on a countable set of atomic propositions $\texttt{Atoms}=\{p_1,p_2, \ldots \}$, over which the set of *well-formed formulas* is inductively built (for a mathematical treatment of logic and induction see for instance Dalen 1980)[^dalen-1980]. Each well-formed formula *φ* of a modal language $\mathcal{L}$, henceforth simply called *formula*, is constructed using the following grammar:
 
@@ -133,9 +134,9 @@ $$ M,w \models \Diamond^{R}_i \varphi\enskip \mbox{ if and only if }\enskip M,w^
 
 The relations in question often come with extra properties. For instance, $\preceq_i$ is usually taken to satisfy the following:
 
-- **reflexivity**: i.e., $\forall w\in W, i \in N,$ we have that: $w \preceq_i w$;
-- **transitivity**: i.e., $\forall w_1, w_2, w_3 \in W, i \in N,$ we have that: ($w_1 \preceq_i w_2$ and $w_2 \preceq_i w_3$) implies that $w_1 \preceq_i w_3$.
-- **connectedness**: i.e., $\forall w_1, w_2 \in W, i \in N,$ we have that: either $w_1 \preceq_1 w_2$ or $w_2 \preceq_i w_1$.
+* **reflexivity**: i.e., $\forall w\in W, i \in N,$ we have that: $w \preceq_i w$;
+* **transitivity**: i.e., $\forall w_1, w_2, w_3 \in W, i \in N,$ we have that: ($w_1 \preceq_i w_2$ and $w_2 \preceq_i w_3$) implies that $w_1 \preceq_i w_3$.
+* **connectedness**: i.e., $\forall w_1, w_2 \in W, i \in N,$ we have that: either $w_1 \preceq_1 w_2$ or $w_2 \preceq_i w_1$.
 
 The first two properties can be characterized by means of the following axioms and validities.
 
@@ -163,7 +164,7 @@ Trichotomy, transitivity and reflexivity of $\preceq_i$ are equivalent to the re
 
 The relation $\prec_i$, i.e., the relation of strict preference, can be defined in terms of $\preceq_i$. But $\prec_i$ satisfies the following property:
 
-- **irreflexivity**: i.e., $\forall w\in W, i \in N,$ we have that: it is not the case that $w \prec_i w$;
+* **irreflexivity**: i.e., $\forall w\in W, i \in N,$ we have that: it is not the case that $w \prec_i w$;
 
 Irreflexivity is not definable in basic modal logic (Blackburn *et al*. 2001)[^blackburn-2001]. However if the atomic propositions are powerful enough to tell each outcome apart, then irreflexivity becomes definable. For instance let $w_k$ be a variable identifying world $w_k$.[^note-4] We have the following.
 
@@ -171,7 +172,7 @@ Irreflexivity is not definable in basic modal logic (Blackburn *et al*. 2001)[^b
 
 Finally, the indifference relation $\sim$ satisfies the properties of reflexivity, transitivity and symmetry. While reflexivity and transitivity are defined analogously to the previous modalities, symmetry is defined as follows.
 
-- **symmetry**: i.e., $\forall w_1, w_2 \in W, i \in N,$ we have that: $w_1 \sim_i w_2$ implies that $w_2 \sim_i w_1$.
+* **symmetry**: i.e., $\forall w_1, w_2 \in W, i \in N,$ we have that: $w_1 \sim_i w_2$ implies that $w_2 \sim_i w_1$.
 
 While the axioms for the first two are similar to the ones for $\preceq_i$, symmetry is characterized as follows
 
@@ -201,7 +202,7 @@ $$w \succeq^*_i w' \enskip\textrm{ if and only if }\enskip u_i(w) \geq u_i(w')$$
 
 Notice how every weak linear order over a finite set of outcomes corresponds to some utility function.
 
-We refer to the related entries on preferences and decision-theory for a more detailed analysis on the role of preferences in philosophy and decision theory.
+We refer to the related entries on [preferences](../p/preferences.md) and [decision-theory](../d/decision-theory.md) for a more detailed analysis on the role of preferences in philosophy and decision theory.
 
 ### 2.2 Choices
 
@@ -245,9 +246,9 @@ Properties of effectivity functions can be expressed in modal logic. To do so it
 
 **Definition 6 [Coalition Models].** A *Coalition Model* is a triple $(W,E, V)$ where:
 
-- $W$ is a nonempty set of states;
-- $E: W \longrightarrow (2^{N} \longrightarrow 2^{2^W})$ is a *dynamic* effectivity function;
-- $V: W \longrightarrow 2^{\texttt{Atoms}}$ is a valuation function.
+* $W$ is a nonempty set of states;
+* $E: W \longrightarrow (2^{N} \longrightarrow 2^{2^W})$ is a *dynamic* effectivity function;
+* $V: W \longrightarrow 2^{\texttt{Atoms}}$ is a valuation function.
 
 A *coalition frame* is a model without the valuation function. Coalition models are, of course, relational game structures in disguise. As the reader will notice, dynamic effectivity functions allow each state to possibly have different power distributions among coalitions. This is *strictu sensu* irrelevant for the treatment of power in games (Section 3), where the effectivity functions associated to outcomes could as well be taken to be equivalent everywhere in the model, but the model is general enough to treat extensive and repeated interaction, where the sequential structure of the interaction is defined explicitly. We will usually abbreviate $E(w)(C)$ as $E_w(C)$ or even $E(C)$ when clear from the context.
 
@@ -271,13 +272,13 @@ Intuitively, if $C$ is able to achieve *φ* and we have that *φ* implies *ψ*, 
 
 **Mathematical properties of power** Apart from outcome monotonicity, many other properties can be deemed necessary to model coalitional power in games. For instance an effectivity function typically has the following properties:
 
-- **liveness**: i.e., $\emptyset \not\in E(C)$, for each $C\subseteq N$;
-- **safety**: i.e., $W \in E(C)$, for each $C\subseteq N$;
-- **regularity**: i.e., $X \in E(C)$ implies that $\overline{X} \not\in E(\overline{C})$, for each $C\subseteq N, X \subseteq W$;
-- ***N*-maximality**: i.e., $\overline{X} \in E(\emptyset)$ implies that ${X} \in E(N)$ and $X \subseteq W$;
-- **superadditivity**: i.e., $X\in E(C)$ and $Y \in E(D)$ implies that $X\cap Y \in E(C \cup D)$, for each $C$, $D \subseteq N$, $C \cap D = \emptyset$, $X,Y \subseteq W$;
-- **coalition monotonicity**: i.e., $X \in E(C)$ implies that $X \in E(D)$, for each $C\subseteq D \subseteq N$, $X \subseteq W$;
-- **well-foundedness**: i.e., $X \in E(N)$ implies that $\{x\} \in E(N)$, for some $x \in X$, for each $X \subseteq W$.
+* **liveness**: i.e., $\emptyset \not\in E(C)$, for each $C\subseteq N$;
+* **safety**: i.e., $W \in E(C)$, for each $C\subseteq N$;
+* **regularity**: i.e., $X \in E(C)$ implies that $\overline{X} \not\in E(\overline{C})$, for each $C\subseteq N, X \subseteq W$;
+* ***N*-maximality**: i.e., $\overline{X} \in E(\emptyset)$ implies that ${X} \in E(N)$ and $X \subseteq W$;
+* **superadditivity**: i.e., $X\in E(C)$ and $Y \in E(D)$ implies that $X\cap Y \in E(C \cup D)$, for each $C$, $D \subseteq N$, $C \cap D = \emptyset$, $X,Y \subseteq W$;
+* **coalition monotonicity**: i.e., $X \in E(C)$ implies that $X \in E(D)$, for each $C\subseteq D \subseteq N$, $X \subseteq W$;
+* **well-foundedness**: i.e., $X \in E(N)$ implies that $\{x\} \in E(N)$, for some $x \in X$, for each $X \subseteq W$.
 
 An effectivity function is called **playable** (Pauly 2001)[^pauly-2001] if it has liveness, safety, *N*-maximality and superadditivity. It is called **truly playable** (Goranko, Jamroga, & Turrini 2013)[^goranko-2013] if it is playable and well-founded. Observe that if $W$ is finite, an effectivity function is playable if and only if it is truly playable (Goranko *et al*. 2013)[^goranko-2013].
 
@@ -291,13 +292,13 @@ Coalition Logic is in fact expressive enough to characterize all the constraints
 
 **Proposition 7.** Let $F=(W,E)$ be a Coalition Frame, and $C,C^{\prime}, C''$ be coalitions, such that $C \cap C'=\emptyset$ and $C \subseteq C''$. The following results hold:
 
-- $\models_F [C] \varphi \to \neg [\overline{C}]\neg \varphi$ if and only if $E$ is regular;
-- $\models_F [C]\top$ if and only if $E$ has safety;
-- $\models_F [C] \varphi \to [C'']\varphi$ if and only if $E$ is coalition monotonic;
-- $\models_F \neg [C] \bot$ if and only if $E$ has liveness;
-- $\models_F \neg [\emptyset] \neg \varphi \to [N]\varphi$ if and only if $E$ is *N*-maximal;
-- $\models_F [C^{\prime}] \varphi \wedge [C]\psi \to [C^{\prime} \cup C](\varphi \wedge \psi)$ if and only if $E$ is superadditive;
-- $\varphi \to \psi \models_F [C]\varphi \to [C]\psi$ if and only if $E$ is outcome monotonic.
+* $\models_F [C] \varphi \to \neg [\overline{C}]\neg \varphi$ if and only if $E$ is regular;
+* $\models_F [C]\top$ if and only if $E$ has safety;
+* $\models_F [C] \varphi \to [C'']\varphi$ if and only if $E$ is coalition monotonic;
+* $\models_F \neg [C] \bot$ if and only if $E$ has liveness;
+* $\models_F \neg [\emptyset] \neg \varphi \to [N]\varphi$ if and only if $E$ is *N*-maximal;
+* $\models_F [C^{\prime}] \varphi \wedge [C]\psi \to [C^{\prime} \cup C](\varphi \wedge \psi)$ if and only if $E$ is superadditive;
+* $\varphi \to \psi \models_F [C]\varphi \to [C]\psi$ if and only if $E$ is outcome monotonic.
 
 In fact, the axioms and deduction rule above are, in addition to propositional logic, sound and complete with respect to the class of all models with playable effectivity functions. For proofs, consult Pauly 2001.
 
@@ -311,7 +312,7 @@ $$\models_\mathcal{P} \varphi \textrm{ if and only if } \models_{\mathcal{P}^{*}
 
 This follows from the fact that Playable Coalition Logic has the finite model property (Pauly 2001)[^pauly-2001] and, in finite models, playable effectivity functions are truly playable.[^note-5]
 
-As pointed out earlier on, this entry will only mention how knowledge is implicit in game structures but will not delve into the study of epistemic preconditions of rational play. Related entries devoted to epistemic logic, dynamic epistemic logic, and in particular epistemic game theory explore in depth the role of knowledge in decision-making. A treatment of modal logics for games which focuses instead on the role of information is Hoek & Pauly 2006.
+As pointed out earlier on, this entry will only mention how knowledge is implicit in game structures but will not delve into the study of epistemic preconditions of rational play. Related entries devoted to [epistemic logic](../l/logic-epistemic.md), [dynamic epistemic logic](../d/dynamic-epistemic.md), and in particular [epistemic game theory](../e/epistemic-game.md) explore in depth the role of knowledge in decision-making. A treatment of modal logics for games which focuses instead on the role of information is Hoek & Pauly 2006.
 
 ## 3. Analyzing Power
 
@@ -414,12 +415,12 @@ The outcome function will take care to associate to each individual player’s v
 
 For instance:
 
-- France vote 0M
-- Belgium vote 2M
-- Italy vote 10M
-- Germany vote 0M
-- The Netherlands vote 0M
-- Luxembourg vote 0M
+* France vote 0M
+* Belgium vote 2M
+* Italy vote 10M
+* Germany vote 0M
+* The Netherlands vote 0M
+* Luxembourg vote 0M
 
 This round results in no decision, because no outcome has collected voting weight of at least 12.
 
@@ -443,11 +444,11 @@ This is a generalization of the result in Peleg 1998 for finite games, starting 
 
 **Proposition 14.** Let $F$ be a relational game structure. Then $E_w$ is the *α*-effectivity function of some non-cooperative game, for each $w \in W$, if and only if the following formulas are valid in $F$ for disjoint $C,C^{\prime}$:
 
-- $\varphi \to \psi \models_F [C]\varphi \to [C]\psi$
-- $\models_F [C] \top$
-- $\models_F \neg [C] \bot$
-- $\models_F \neg [\emptyset] \varphi \to [N]\varphi$
-- $\models_F [C^{\prime}] \varphi \wedge [C]\psi \to [C^{\prime} \cup C](\varphi \wedge \psi)$
+* $\varphi \to \psi \models_F [C]\varphi \to [C]\psi$
+* $\models_F [C] \top$
+* $\models_F \neg [C] \bot$
+* $\models_F \neg [\emptyset] \varphi \to [N]\varphi$
+* $\models_F [C^{\prime}] \varphi \wedge [C]\psi \to [C^{\prime} \cup C](\varphi \wedge \psi)$
 
 In the same way we did for cooperative games, we can ask ourselves whether an outcome is stable, or rational, in a strategic situation.
 
@@ -457,12 +458,12 @@ $$o(\sigma_i,\sigma_{-i}) \succeq_i o(\sigma'_i,\sigma_{-i})$$
 
 **Example 8.** Consider the following vote
 
-- France vote 5M
-- Belgium vote 5M
-- Italy vote 10M
-- Germany vote 1M
-- The Netherlands vote 5M
-- Luxembourg vote 5M
+* France vote 5M
+* Belgium vote 5M
+* Italy vote 10M
+* Germany vote 1M
+* The Netherlands vote 5M
+* Luxembourg vote 5M
 
 In this game there is no consensus on any budget. The situation might look like a deadlock, as everyone has voted according to their preference. However the outcome is disagreement, which no player prefers to any agreement. The only way that players can converge to an agreement is that Italy change their vote to 5M. If this happens 5M is achieved as an outcome.
 
@@ -492,10 +493,10 @@ Recall the *well-foundedness* property of effectivity functions: if $X \in E(N)$
 
 It is, however, for injective games: in addition to the true playability properties, the *α*-effectivity functions of injective games have a complete non-monotonic core for *all coalitions*. In addition, the non-monotonic core has some structural properties. In more detail, we say that an effectivity function $E$ is *injectively playable* (Ågotnes and Alechina 2015)[^ågotnes-2015] iff it is truly playable and has the following additional properties, for all $C, i, j, X, Y$:
 
-- $E(C)$ has a complete non-monotonic core;
-- $E^{nc}(C) = \{\bigcap_{i \in C} X_i : X_i \in E^{nc}(\{i\})\}$ when $C \neq \emptyset$;
-- if $X, Y \in E^{nc}(\{i\})$ and $X \neq Y$ then $X \cap Y = \emptyset$;
-- if $X \in E^{nc}(j)$ and $x \in X$ then $\exists Y \in E^{nc}(i), x \in Y$.
+* $E(C)$ has a complete non-monotonic core;
+* $E^{nc}(C) = \{\bigcap_{i \in C} X_i : X_i \in E^{nc}(\{i\})\}$ when $C \neq \emptyset$;
+* if $X, Y \in E^{nc}(\{i\})$ and $X \neq Y$ then $X \cap Y = \emptyset$;
+* if $X \in E^{nc}(j)$ and $x \in X$ then $\exists Y \in E^{nc}(i), x \in Y$.
 
 It follows that $E(C)$ is completely determined by its non-monotonic core.
 
@@ -517,9 +518,9 @@ Intuitively $E^{*}(i)$ collects what *exactly* the individuals can achieve and a
 
 $E^{*}$ is called **consequentialist** if holds that:
 
-- $E^{*}(C)= \{\bigcap_{i\in C} X_i \mid \mbox{for some } X_i \in E^{*}(i)\}$
-- $\emptyset\not\in E^{*}(C)$ for each $C\neq N$
-- $E^{*}(N) = \{\{x\} \mid x \in W\}^{+}$
+* $E^{*}(C)= \{\bigcap_{i\in C} X_i \mid \mbox{for some } X_i \in E^{*}(i)\}$
+* $\emptyset\not\in E^{*}(C)$ for each $C\neq N$
+* $E^{*}(N) = \{\{x\} \mid x \in W\}^{+}$
 
 Notice that $E^*$ is a truly playable effectivity function.
 
@@ -583,7 +584,7 @@ Coordination is an issue not only between different coalitions, but also between
 
 #### 3.2.6 Dynamic Coalition Logic
 
-Inspired by the model update semantics of dynamic epistemic logic, Coalition Logic has been extended in several ways with dynamic modalities modeling changes in the ability of coalitions in different ways. Broersen, Meyer and Turrini 2009 add expressions of the form $[C \downarrow \psi]\phi$ with the intuitive meaning that after $C$ chooses *ψ*, *φ* holds. Ågotnes and Galimullin 2021 add modalities for adding and removing actions and ability, inspired by arrow update logic: $[(\phi,a,\psi)^+]\gamma$ intuitively means that after the coalition model is updated by, in each *φ*-state, adding a new action for agent $a$ such that no matter what the other agents do that action will guarantee *ψ*, then *γ* holds. There are similar modalities for removing ability. Ågotnes and Galimullin 2023 extend Coalition Logic with more general and expressive modalities for *coalitional action models*, inspired by epistemic action models.
+Inspired by the model update semantics of [dynamic epistemic logic,](../d/dynamic-epistemic.md) Coalition Logic has been extended in several ways with dynamic modalities modeling changes in the ability of coalitions in different ways. Broersen, Meyer and Turrini 2009 add expressions of the form $[C \downarrow \psi]\phi$ with the intuitive meaning that after $C$ chooses *ψ*, *φ* holds. Ågotnes and Galimullin 2021 add modalities for adding and removing actions and ability, inspired by arrow update logic: $[(\phi,a,\psi)^+]\gamma$ intuitively means that after the coalition model is updated by, in each *φ*-state, adding a new action for agent $a$ such that no matter what the other agents do that action will guarantee *ψ*, then *γ* holds. There are similar modalities for removing ability. Ågotnes and Galimullin 2023 extend Coalition Logic with more general and expressive modalities for *coalitional action models*, inspired by epistemic action models.
 
 #### 3.2.7 Logic-Based Games
 
@@ -633,20 +634,16 @@ Going back to our example, some Countries might have preferences over how other 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-power-games). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-power-games/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-power-games&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-power-games/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-power-games" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-power-games/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-power-games&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-power-games/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Apt, Krzysztof, 2009, “[Cooperative Games](http://homepages.cwi.nl/~apt/coop/10.pdf)”, Course Notes, Centrum Wiskunde & Informatica, Amsterdam.
-- [Logic in Action](http://www.logicinaction.org/)
+* Apt, Krzysztof, 2009, “[Cooperative Games](http://homepages.cwi.nl/~apt/coop/10.pdf)”, Course Notes, Centrum Wiskunde & Informatica, Amsterdam.
+* [Logic in Action](http://www.logicinaction.org/)
 
 ## Related Entries
 
-decision theory | game theory: epistemic foundations of | logic: and games | logic: dynamic epistemic | logic: epistemic | logic: modal | preferences
+[decision theory](../d/decision-theory.md) | [game theory: epistemic foundations of](../e/epistemic-game.md) | [logic: and games](../l/logic-games.md) | [logic: dynamic epistemic](../d/dynamic-epistemic.md) | [logic: epistemic](../l/logic-epistemic.md) | [logic: modal](../l/logic-modal.md) | [preferences](../p/preferences.md)
 
 ### Acknowledgments
 
@@ -680,7 +677,7 @@ A **principal filter** is a filter with a least element.
 
 [^alechina-2011]: Alechina, Natasha, Brian Logan, Hoang Nga Nguyen, Abdur Rakib, 2011, “Logic for coalitions with bounded resources”, *Journal of Logic and Computation*, 21(6): 907–937. doi:10.1093/logcom/exq032
 
-[^baltag-2016]: Baltag, Alexandru and Bryan Renne, 2016, “Dynamic Epistemic Logic”, in *Stanford Encyclopedia of Philosophy*, (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic/](https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic/)>
+[^baltag-2016]: Baltag, Alexandru and Bryan Renne, 2016, “Dynamic Epistemic Logic”, in *Stanford Encyclopedia of Philosophy*, (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic/](../d/dynamic-epistemic.md)>
 
 [^belnap-2001]: Belnap, Nuel, Michael Perloff, and Ming Xu, 2001, *Facing the Future: Agents and Choices in Our Indeterminist World*, Oxford: Oxford University Press.
 
@@ -724,7 +721,7 @@ A **principal filter** is a filter with a least element.
 
 [^gargov-1988]: Gargov, G., Passy, S., 1988, “A note on boolean modal logic”, in *Mathematical Logic* (Proceedings of The Summer School and Conference on Mathematical Logic, Heyting’88), New York: Plenum Press, pp. 311–321.
 
-[^garson-2014]: Garson, James, 2014, “Modal Logic”, in *Stanford Encyclopedia of Philosophy*, (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/logic-modal/](https://plato.stanford.edu/archives/spr2016/entries/logic-modal/)>.
+[^garson-2014]: Garson, James, 2014, “Modal Logic”, in *Stanford Encyclopedia of Philosophy*, (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/logic-modal/](../l/logic-modal.md)>.
 
 [^gerbrandy-2006]: Gerbrandy, Jelle, 2006, “Logics of Propositional Control”, in Hideyuki Nakashima, Michael P. Wellman, Gerhard Weiss, & Peter Stone (eds.), *Proceedings of the 5th International Joint Conference on Autonomous Agents and Multiagent Systems*, (AAMAS 2006), Hakodate, Japan, May 8–12, 2006, New York: ACM, pp. 193–200. doi:10.1145/1160633.1160664
 
@@ -744,15 +741,15 @@ A **principal filter** is a filter with a least element.
 
 [^hansen-2009]: Hansen, Helle Hvid, Clemens Kupke, and Eric Pacuit, 2009, “Neighbourhood Structures: Bisimilarity and Basic Model Theory”, *Logical Methods in Computer Science*, 5(2): lmcs:1167. [[Hansen, Kupke, & Pacuit 2009 available online](https://lmcs.episciences.org/1167)]
 
-[^hansson-2011]: Hansson, Sven Ove and Till Grune-Yanoff, 2011, “Preferences”, in *Stanford Encyclopedia of Philosophy*, (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/preferences/](https://plato.stanford.edu/archives/fall2011/entries/preferences/)>
+[^hansson-2011]: Hansson, Sven Ove and Till Grune-Yanoff, 2011, “Preferences”, in *Stanford Encyclopedia of Philosophy*, (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/preferences/](../p/preferences.md)>
 
 [^harrenstein-2001]: Harrenstein, Paul, Wiebe van der Hoek, John-Jules Meyer, and Cees Witteveen, 2001, “Boolean Games”, in Johan van Benthem (ed.), *Proceedings of the 8th Conference on Theoretical Aspects of Rationality and Knowledge*, (Tark ’01), San Francisco: Morgan Kaufmann, pp. 287–298.
 
 [^hawke-2017]: Hawke, Peter, 2017, “The Logic of Joint Ability in Two-Player Tacit Games” *Review of Symbolic Logic*, 10(3): 481–508.
 
-[^hendricks-2006]: Hendricks, Vincent and John Symons, 2006, “Epistemic Logic”, in *Stanford Encyclopedia of Philosophy*, (Spring 2006 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2006/entries/logic-epistemic/](https://plato.stanford.edu/archives/spr2006/entries/logic-epistemic/)>
+[^hendricks-2006]: Hendricks, Vincent and John Symons, 2006, “Epistemic Logic”, in *Stanford Encyclopedia of Philosophy*, (Spring 2006 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2006/entries/logic-epistemic/](../l/logic-epistemic.md)>
 
-[^hodges-2013]: Hodges, Wilfrid, 2013, “Logic and Games”, in *Stanford Encyclopedia of Philosophy*, (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/logic-games/](https://plato.stanford.edu/archives/spr2013/entries/logic-games/)>.
+[^hodges-2013]: Hodges, Wilfrid, 2013, “Logic and Games”, in *Stanford Encyclopedia of Philosophy*, (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/logic-games/](../l/logic-games.md)>.
 
 [^hoek-2006]: Hoek, Wiebe van der and Marc Pauly, 2006, “Modal Logic for Games and Information”, in Patrick Blackburn, Johan van Benthem, & Frank Wolter (eds.), *Handbook of Modal Logic*, pp. 1077–1148, Elsevier.
 
@@ -768,7 +765,7 @@ A **principal filter** is a filter with a least element.
 
 [^osborne-1994]: Osborne, Martin and Ariel Rubinstein, 1994, *A Course in Game Theory*, Cambridge, MA: MIT Press.
 
-[^pacuit-2015]: Pacuit, Eric and Olivier Roy, 2015, “Epistemic Foundations of Game Theory”, in *Stanford Encyclopedia of Philosophy*, (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/epistemic-game/](https://plato.stanford.edu/archives/spr2015/entries/epistemic-game/)>
+[^pacuit-2015]: Pacuit, Eric and Olivier Roy, 2015, “Epistemic Foundations of Game Theory”, in *Stanford Encyclopedia of Philosophy*, (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/epistemic-game/](../e/epistemic-game.md)>
 
 [^pauly-2001]: Pauly, Marc, 2001, *Logic for Social Software*, Ph.D. thesis, University of Amsterdam. [[Pauly 2001 available online](http://hdl.handle.net/11245/1.194561)]
 
@@ -776,7 +773,7 @@ A **principal filter** is a filter with a least element.
 
 [^schelling-1960]: Schelling, T., 1960, *The Strategy of Conflict*, Cambridge, MA: Harvard University Press.
 
-[^steele-2015]: Steele, Katie and Orri Stefansson, 2015, “Decision Theory”, in *Stanford Encyclopedia of Philosophy*, (Winter 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2015/entries/decision-theory/](https://plato.stanford.edu/archives/win2015/entries/decision-theory/)>
+[^steele-2015]: Steele, Katie and Orri Stefansson, 2015, “Decision Theory”, in *Stanford Encyclopedia of Philosophy*, (Winter 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2015/entries/decision-theory/](../d/decision-theory.md)>
 
 [^tamminga-2013]: Tamminga, Allard, 2013, “Deontic Logic for Strategic Games”, *Erkenntnis*, 78(1): 183–200. doi:10.1007/s10670-011-9349-0
 

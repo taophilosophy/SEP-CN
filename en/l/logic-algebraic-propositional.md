@@ -1,4 +1,5 @@
 # Algebraic Propositional Logic
+
 **First published Mon Dec 12, 2016; substantive revision Fri May 20, 2022**
 
 *Jansana, Ramon*
@@ -61,13 +62,13 @@ $$ X \vdash_C a \txtiff a \in C(X) \hspace{3mm} \textrm{ and } \hspace{3mm} a \i
 
 Moreover, if $C$ is finitary, so is $\vdash_C$ and if $\vdash$ is finitary, so is $C_{\vdash}$.
 
-For a general discussion on logical consequence see the entry Logical Consequence.
+For a general discussion on logical consequence see the entry [Logical Consequence](../l/logical-consequence.md).
 
 ## 2. Logics as consequence relations
 
 In this section we define what propositional logics are and explain the basic concepts relating to them. We will call the propositional logics (as defined below) simply *logic systems*.
 
-One of the main traits of the consequence relations we study in logic is their formal character. This roughly means that if a sentence $a$ follows from a set of sentences $X$ and we have another sentence $b$ and another set of sentences $Y$ that share the same form with $a$ and $X$ respectively, then $b$ also follows from $Y$. In propositional logics this boils down to saying that if we uniformly replace basic sub-sentences of the sentences in $X \cup \{a\}$ by other sentences obtaining $Y$ and $b$, then $b$ follows from $Y$. (The reader can find more information on the idea of formality in the entry Logical Consequence.)
+One of the main traits of the consequence relations we study in logic is their formal character. This roughly means that if a sentence $a$ follows from a set of sentences $X$ and we have another sentence $b$ and another set of sentences $Y$ that share the same form with $a$ and $X$ respectively, then $b$ also follows from $Y$. In propositional logics this boils down to saying that if we uniformly replace basic sub-sentences of the sentences in $X \cup \{a\}$ by other sentences obtaining $Y$ and $b$, then $b$ follows from $Y$. (The reader can find more information on the idea of formality in the entry [Logical Consequence](../l/logical-consequence.md).)
 
 To turn the idea of the formal character of logics into a rigorous definition we need to introduce the concept of propositional language and the concept of substitution.
 
@@ -119,7 +120,7 @@ We take the language of Classical propositional logic $\bCPL$ to be the set $L_c
 
 $\Gamma \vdash_{\bCPL } \phi\txtiff$ every truth valuation that assigns true to all $\psi \in \Gamma$ assigns true to *φ*.
 
-The formulas *φ* such that $\varnothing \vdash_{\bCPL } \phi$ are the *tautologies*. Note that using the language $L_c$, the negation of a formula *φ* is defined as $\phi \rightarrow \bot$. For more information, see the entry on classical logic.
+The formulas *φ* such that $\varnothing \vdash_{\bCPL } \phi$ are the *tautologies*. Note that using the language $L_c$, the negation of a formula *φ* is defined as $\phi \rightarrow \bot$. For more information, see the entry on [classical logic](../l/logic-classical.md).
 
 ### 3.2 Intuitionistic propositional logic
 
@@ -173,7 +174,7 @@ $\bot \rightarrow \phi$
 
 $$\phi , \phi \rightarrow \psi / \psi \tag{Modus Ponens}$$
 
-For more information, see the entry on intuitionistic logic.
+For more information, see the entry on [intuitionistic logic](../l/logic-intuitionistic.md).
 
 ### 3.3 Local Normal Modal logics
 
@@ -193,7 +194,7 @@ $\Gamma \vdash_{\blLambda} \phi\txtiff\phi \in \Lambda$ or there are $\phi_1 , \
 
 Another consequence relation is associated naturally with each normal modal logic $\Lambda$, defined by the calculus that has as axioms the formulas of $\Lambda$ and as rules of inference Modus Ponens and Modal Generalization. The logic system given by this consequence relation is called the *global consequence* of $\Lambda$ and will be denoted by $\bgLambda$. It has the same theorems as the local $\blLambda$, namely the elements of $\Lambda$. The difference between $\blLambda$ and $\bgLambda$ lies in the consequences they allow to draw from nonempty sets of premises. For example we have $p \vdash_{\bgK} \Box p$ but $p \not\vdash_{\blK} \Box p$. This difference has an enormous effect on their algebraic behavior.
 
-For more information on modal logic, see the entry on modal logic. The reader can find specific information on modal logics as consequence relations in Kracht 2006.
+For more information on modal logic, see the entry on [modal logic](../l/logic-modal.md). The reader can find specific information on modal logics as consequence relations in Kracht 2006.
 
 ### 3.5 Intuitionistic Linear Logic without exponentials
 
@@ -263,7 +264,7 @@ $$ \begin{align*} \phi , \phi \rightarrow \psi / \psi \tag{Modus Ponens}\\ \phi 
 
 The 0-ary connective 0 is used to define a negation by $\neg \phi := \phi \rightarrow 0$. No specific axiom schema deals with 0.
 
-For more information, see the entry on linear logic.
+For more information, see the entry on [linear logic](../l/logic-linear.md).
 
 ### 3.6 The system $\bR$ of Relevance Logic
 
@@ -274,13 +275,13 @@ The language we consider is the set $\{\wedge , \vee , \rightarrow , \neg \}$, w
 3. $(\phi \wedge(\psi \vee \delta)) \rightarrow((\phi \wedge \psi) \vee \phi \wedge \delta))$
 4. $\neg \neg \phi \rightarrow \phi$
 
-For more information, see the entry on relevance logic.
+For more information, see the entry on [relevance logic](../l/logic-relevance.md).
 
 ## 4. Algebras
 
 The algebraic study of a particular logic has to provide first of all its formal language with an algebraic semantics using a class of algebras whose properties are exploited to understand which properties the logic has. In this section, we present how the formal languages of propositional logics are given an algebraic interpretation. In the next section, we address the question of what is an algebraic semantics for a logic system.
 
-We start by describing the first two steps involved in the algebraic study of propositional logics. Both are needed in order to endow propositional languages with algebraic interpretations. To expound them we will assume knowledge of first-order logic (see the entries on classical logic and first-order model theory) and we will call *algebraic first-order languages*, or simply *algebraic languages*, the first-order languages with equality and without any relational symbols, so that these languages have only operation symbols (also called function symbols), if any, in the set of their non-logical symbols.
+We start by describing the first two steps involved in the algebraic study of propositional logics. Both are needed in order to endow propositional languages with algebraic interpretations. To expound them we will assume knowledge of first-order logic (see the entries on [classical logic](../l/logic-classical.md) and [first-order model theory](../m/modeltheory-fo.md)) and we will call *algebraic first-order languages*, or simply *algebraic languages*, the first-order languages with equality and without any relational symbols, so that these languages have only operation symbols (also called function symbols), if any, in the set of their non-logical symbols.
 
 The two steps we are about to expound can be summarized in the slogan:
 
@@ -304,7 +305,7 @@ A *third* and fundamental *step* in the algebraic study of logics is to turn the
 
 ### 4.1 Some concepts of universal algebra and model theory
 
-Algebras are a particular type of structure or model. An $L$-algebra is a structure or model for the $L$-algebraic first-order language. Therefore the concepts of model theory for the first-order languages apply to them (see the entries on classical logic and first-order model theory). We need some of these concepts. They are also used in universal algebra, a field that to some extent can be considered the model theory of the algebraic languages. We introduce the definitions of the concepts we need.
+Algebras are a particular type of structure or model. An $L$-algebra is a structure or model for the $L$-algebraic first-order language. Therefore the concepts of model theory for the first-order languages apply to them (see the entries on [classical logic](../l/logic-classical.md) and [first-order model theory](../m/modeltheory-fo.md)). We need some of these concepts. They are also used in universal algebra, a field that to some extent can be considered the model theory of the algebraic languages. We introduce the definitions of the concepts we need.
 
 Given an algebra $\bA$ of type $L$, a *congruence* of $\bA$ is an equivalence relation *θ* on the carrier of $\bA$ that satisfies for every $n$-ary connective $* \in L$ the following compatibility property: for every $a_1 , \ldots ,a_n, b_1 , \ldots ,b_n \in A$,
 
@@ -326,7 +327,7 @@ We say that $\bB$ is a *homomorphic image* of $\bA$ if there is a homomorphism f
 
 Let $\bA$ and $\bB$ be $L$-algebras. $\bA$ is a *subalgebra* of $\bB$ if (1) $A \subseteq B$, (2) the interpretations of the 0-ary symbols of $L$ in $\bB$ belong to $A$ and $A$ is closed under the functions of $\bB$ that interpret the non 0-ary symbols, and (3) the interpretations of the 0-ary symbols in $\bA$ coincide with their interpretations in $\bB$ and the interpretations on $\bA$ of the other symbols in $L$ are the restrictions to $\bA$ of their interpretations in $\bB$.
 
-We refer the reader to the entry on first-order model theory for the notions of direct product (called product there) and ultraproduct.
+We refer the reader to the entry on [first-order model theory](../m/modeltheory-fo.md) for the notions of direct product (called product there) and ultraproduct.
 
 ### 4.2 Varieties and quasivarieties
 
@@ -348,7 +349,7 @@ An SP-*class* of $L$-algebras is a class of $L$-algebras that contains a trivial
 
 The term ‘algebraic semantics’ was (and many times still is) used in the literature in a loose way. To provide a logic with an algebraic semantics was to interpret its language in a class of algebras, define a notion of satisfaction of a formula (under a valuation) in an algebra of the class and prove a soundness and completeness theorem, usually for the theorems of the logic only. Nowadays there is a precise concept of algebraic semantics for a logic system. It was introduced by Blok and Pigozzi in Blok & Pigozzi 1989. In this concept we find a general way to state in mathematically precise terms what is common to the many cases of purported algebraic semantics for specific logic systems found in the literature. We expose the notion in this section. To motivate the definition we discuss several examples first, stressing the relevant properties that they share. The reader does not need to know about the classes of algebras that provide algebraic semantics we refer to in the examples. Its existence is what is important.
 
-The prototypical examples of algebraic semantics for propositional logics are the class **BA** of Boolean algebras, which is the algebraic semantics for classical logic, and the class **HA** of Heyting algebras, which is the algebraic semantics for intuitionistic logic. Every Boolean algebra and every Heyting algebra $\bA$ has a greatest element according to their natural order; this element is denoted usually by $1^{\bA}$ and interprets the propositional constant symbol $\top$. It is taken as the distinguished element relative to which the algebraic semantics is given. The algebraic semantics of these two logics works as follows:
+The prototypical examples of algebraic semantics for propositional logics are the class **BA** of [Boolean algebras](../b/boolalg-math.md), which is the algebraic semantics for classical logic, and the class **HA** of Heyting algebras, which is the algebraic semantics for [intuitionistic logic](../l/logic-intuitionistic.md). Every Boolean algebra and every Heyting algebra $\bA$ has a greatest element according to their natural order; this element is denoted usually by $1^{\bA}$ and interprets the propositional constant symbol $\top$. It is taken as the distinguished element relative to which the algebraic semantics is given. The algebraic semantics of these two logics works as follows:
 
 Let $\bL$ be classical or intuitionistic logic and let $\bK(\bL)$ be the corresponding class of algebras **BA** or **HA**. It holds that
 
@@ -390,7 +391,7 @@ If $\bK$ is an $\iEq$-algebraic semantics for a finitary logic $\bL$ and $\iEq$ 
 
 In the best-behaved cases, the typical algebraic semantics of a logic is a variety, for instance in all the examples discussed above. But there are cases in which it is not (see Blok & Pigozzi 1989)[^blok-1989].
 
-A quasivariety can be an $\iEq$-algebraic semantics for a logic and an $\iEq'$-algebraic semantics for another logic (with $\iEq$ and $\iEq'$ different). For example, due to Glivenko’s theorem (see the entry on intuitionistic logic) the class of Heyting algebras is a $\{\neg \neg p \approx 1\}$-algebraic semantics for classical logic and it is the standard $\{p \approx 1\}$-algebraic semantics for intuitionistic logic. Moreover, different quasivarieties of algebras can be an $\iEq$-algebraic semantics for the same logic. It is known that there is a quasivariety that properly includes the variety of Boolean algebras that is also a $\{p \approx 1\}$-algebraic semantics for classical propositional logic. It is also known that for some logics with an algebraic semantics (relative to some set of equations), the natural class of algebras that corresponds to the logic is not an algebraic semantics (for any set of equations) of it. One example where this situation holds is in the local normal modal logic $\blK$. Finally, there are logics that do not have any algebraic semantics.
+A quasivariety can be an $\iEq$-algebraic semantics for a logic and an $\iEq'$-algebraic semantics for another logic (with $\iEq$ and $\iEq'$ different). For example, due to Glivenko’s theorem (see the entry on [intuitionistic logic](../l/logic-intuitionistic.md)) the class of Heyting algebras is a $\{\neg \neg p \approx 1\}$-algebraic semantics for classical logic and it is the standard $\{p \approx 1\}$-algebraic semantics for intuitionistic logic. Moreover, different quasivarieties of algebras can be an $\iEq$-algebraic semantics for the same logic. It is known that there is a quasivariety that properly includes the variety of Boolean algebras that is also a $\{p \approx 1\}$-algebraic semantics for classical propositional logic. It is also known that for some logics with an algebraic semantics (relative to some set of equations), the natural class of algebras that corresponds to the logic is not an algebraic semantics (for any set of equations) of it. One example where this situation holds is in the local normal modal logic $\blK$. Finally, there are logics that do not have any algebraic semantics.
 
 These facts highlight the need for some criteria of the goodness of a pair $(\bK, \iEq)$ to provide a natural algebraic semantics for a logic $\bL$ when some exists. One such criterion would be that $\bL$ is an algebraizable logic with $(\bK, \iEq)$ as an algebraic semantics. Another that $\bK$ is the natural class of algebras associated with the logic $\bL$. The notion of the natural class of algebras of a logic system will be discussed in Section 8 and the concept of algebraizable logic in Section 9.
 
@@ -432,7 +433,7 @@ Logical matrices are also used to define logics semantically. If $\cM = \langle 
 
 $\Gamma \vdash_{\cM } \phi\txtiff$ for every valuation $v$ on $\bA$ if $\bv(\psi) \in D$ for all $\psi \in \Gamma$, then $\bv(\phi) \in D$
 
-is a consequence relation which is substitution-invariant; therefore $\langle L, \vdash_{\cM } \rangle$ is a logic system. Similarly, we can define the logic of a class of matrices $\bM$ by taking condition (\*) as a definition of a consequence relation. In the entry on many-valued logic the reader can find several logics defined in this way.
+is a consequence relation which is substitution-invariant; therefore $\langle L, \vdash_{\cM } \rangle$ is a logic system. Similarly, we can define the logic of a class of matrices $\bM$ by taking condition (\*) as a definition of a consequence relation. In the entry on [many-valued logic](../l/logic-manyvalued.md) the reader can find several logics defined in this way.
 
 Every logic (independently of how it is defined) has a matrix semantics. Moreover, every logic has a matrix semantics whose elements have the property of being reduced in the following sense: A matrix $\langle \bA, D \rangle$ is *reduced* if there are no two different elements of $A$ that behave in the same way. We say that $a, b \in A$ *behave in the same way* in $\langle \bA, D \rangle$ if for every formula $\phi (q, p_1 , \ldots ,p_n)$ and all elements $d_1 , \ldots ,d_n \in A$ $$\phi^{\bA }[a, d_1 , \ldots ,d_n] \in D \txtiff \phi^{\bA }[b, d_1 , \ldots ,d_n] \in D.$$ Thus $a, b \in A$ behave differently if there is a formula $\phi(q, p_1 , \ldots ,p_n)$ and elements $d_1 , \ldots ,d_n \in A$ such that one of $\phi^{\bA }[a, d_1 , \ldots ,d_n]$ and $\phi^{\bA }[b, d_1 , \ldots ,d_n]$ belongs to $D$ but not both. The relation of behaving in the same way in $\langle \bA, D \rangle$ is a congruence relation of $\bA$. This relation is known after Blok & Pigozzi 1986, 1989 as the *Leibniz congruence* of the matrix $\langle \bA, D \rangle$ and is denoted by $\bOmega_{\bA }(D)$. It can be characterized as the greatest congruence relation of $\bA$ that is *compatible* with $D$, that is, that does not relate elements in $D$ with elements not in $D$. The concept of Leibniz congruence plays a fundamental role in the general theory of the algebraization of the logic systems developed during the 1980s by Blok and Pigozzi. The reader is referred to Font, Jansana, & Pigozzi 2003 and Czelakowski 2001 for extensive information on the developments around the concept of Leibniz congruence during this period.
 
@@ -876,19 +877,15 @@ Another recent line of research that extends the framework described in this ent
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-algebraic-propositional). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-algebraic-propositional/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-algebraic-propositional&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-algebraic-propositional/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-algebraic-propositional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-algebraic-propositional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-algebraic-propositional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-algebraic-propositional/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Blok, Willem and Don Pigozzi, 1997, “[Abstract algebraic logic and the deduction theorem](http://orion.math.iastate.edu/dpigozzi/papers/aaldedth.pdf),” (in PDF), unpublished manuscript.
+* Blok, Willem and Don Pigozzi, 1997, “[Abstract algebraic logic and the deduction theorem](http://orion.math.iastate.edu/dpigozzi/papers/aaldedth.pdf),” (in PDF), unpublished manuscript.
 
 ## Related Entries
 
-algebra | Boole, George | Boolean algebra: the mathematics of | logic: classical | logic: intuitionistic | logic: linear | logic: many-valued | logic: modal | logic: relevance | logical consequence | model theory: first-order | Tarski, Alfred
+[algebra](../a/algebra.md) | [Boole, George](../b/boole.md) | [Boolean algebra: the mathematics of](../b/boolalg-math.md) | [logic: classical](../l/logic-classical.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: linear](../l/logic-linear.md) | [logic: many-valued](../l/logic-manyvalued.md) | [logic: modal](../l/logic-modal.md) | [logic: relevance](../l/logic-relevance.md) | [logical consequence](../l/logical-consequence.md) | [model theory: first-order](../m/modeltheory-fo.md) | [Tarski, Alfred](../t/tarski.md)
 
 [^albuquerque-2016]: Albuquerque, Hugo, Josep Maria Font, and Ramon Jansana, 2016, “Compatibility operators in abstract algebraic logic”, *The Journal of Symbolic Logic*, 81(2): 417–462. doi:10.1017/jsl.2015.39
 

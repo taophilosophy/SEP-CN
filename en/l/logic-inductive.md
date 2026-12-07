@@ -1,4 +1,5 @@
 # Inductive Logic
+
 **First published Mon Sep 6, 2004; substantive revision Mon Feb 24, 2025**
 
 *Hawthorne, James*
@@ -431,13 +432,13 @@ The likelihoods for the evidence from the Crommelin group, $(c_2 \cdot e_2)$, ma
 The following table provides the likelihoods due to each hypothesis for each experiment. And it provides the resulting values for the corresponding likelihood ratios.
 
 | $e_k$ | $e_1$ | $e_2$ |
-| --- | --- | --- |
+| ----- | ----- | ----- |
 | $P[e_k \mid h_G \cdot c_k \cdot b]$ | $1.16 \times 10^{-2}$ | $5.30\times 10^{-3}$ |
 | $P[e_k \mid h_N \cdot c_k \cdot b]$ | $7.74 \times 10^{-4}$ | $1.29 \times 10^{-20}$ |
 | $P[e_k \mid h_{N_0} \cdot c_k \cdot b]$ | $1.79 \times 10^{-8}$ | $2.53 \times 10^{-61}$ |
 | $$\frac{P[e_k \mid h_N \cdot c_k \cdot b]}{P[e_k \mid h_G \cdot c_k \cdot b]}$$ | $$6.67 \times 10^{-2}$$ | $$2.43 \times 10^{-18}$$ |
 | $$\frac{P[e_k \mid h_{N_0} \cdot c_k \cdot b]}{P[e_k \mid h_G \cdot c_k \cdot b]}$$ | $$1.54 \times 10^{-6}$$ | $$4.77 \times 10^{-59}$$ |
-|   |   |   |
+| | | |
 | $$\frac{P[e_k \mid h_G \cdot c_k \cdot b]}{P[e_k \mid h_N \cdot c_k \cdot b]}$$ | $$1.50 \times 10^{1}$$ | $$4.11 \times 10^{17}$$ |
 | $$\frac{P[e_k \mid h_G \cdot c_k \cdot b]}{P[e_k \mid h_{N_0} \cdot c_k \cdot b]}$$ | $$6.48 \times 10^{5}$$ | $$2.09 \times 10^{58}$$ |
 
@@ -471,27 +472,7 @@ And similarly for $P[h \mid c \cdot \neg e \cdot b]$.
 
 The table below shows how these posterior probabilities depend on the values of prior probabilities. The columns under “Test Brand 1” shows the posterior probabilities for the test described above, the test that has *sensitivity* = .94 and *specificity* = .98. The columns under “Test Brand 2” shows the posterior probabilities for a different, lower sensitivity test, a test that has *sensitivity* = .84 and *specificity* = .98.
 
-|   | Test Brand 1 Sensitivity = .94 Specificity = .98 | Test Brand 2 Sensitivity = .84 Specificity = .98 |   |   |
-| --- | --- | --- | --- | --- |
-| $P[h \mid c \cdot b]$ | $P[h \mid c \cdot e \cdot b]$ | $P[h \mid c \cdot \neg e \cdot b]$ | $P[h \mid c \cdot e \cdot b]$ | $P[h \mid c \cdot \neg e \cdot b]$ |
-| .01 | .322 | .001 | .298 | .002 |
-| .02 | .490 | .001 | .462 | .003 |
-| .03 | .592 | .002 | .565 | .005 |
-| .04 | .662 | .003 | .636 | .007 |
-| .05 | .712 | .003 | .689 | .009 |
-| .06 | .750 | .004 | .728 | .010 |
-| .07 | .780 | .005 | .760 | .012 |
-| .08 | .803 | .005 | .785 | .014 |
-| .09 | .823 | .006 | .806 | .016 |
-| .10 | .839 | .007 | .824 | .018 |
-| .20 | .922 | .015 | .913 | .039 |
-| .30 | .953 | .026 | .947 | .065 |
-| .40 | .969 | .039 | .966 | .098 |
-| .50 | .979 | .058 | .977 | .140 |
-| .60 | .986 | .084 | .984 | .197 |
-| .70 | .991 | .125 | .990 | .276 |
-| .80 | .995 | .197 | .994 | .395 |
-| .90 | .998 | .355 | .997 | .595 |
+<table> <tr> <th></th> <th colspan="2">Test Brand 1 <br /> Sensitivity = .94 <br /> Specificity = .98 </th> <th colspan="2">Test Brand 2 <br /> Sensitivity = .84 <br /> Specificity = .98 </th> </tr> <tr> <th><small>$P[h \mid c \cdot b]$</small></th> <th><small>$P[h \mid c \cdot e \cdot b]$</small></th> <th><small>$P[h \mid c \cdot \neg e \cdot b]$</small></th> <th><small>$P[h \mid c \cdot e \cdot b]$</small></th> <th><small>$P[h \mid c \cdot \neg e \cdot b]$</small></th> </tr> <tr> <td> .01</td> <td> .322</td> <td> .001</td> <td> .298</td> <td> .002</td> </tr> <tr> <td> .02</td> <td> .490</td> <td> .001</td> <td> .462</td> <td> .003</td> </tr> <tr> <td> .03</td> <td> .592</td> <td> .002</td> <td> .565</td> <td> .005</td> </tr> <tr> <td> .04</td> <td> .662</td> <td> .003</td> <td> .636</td> <td> .007</td> </tr> <tr> <td> .05</td> <td> .712</td> <td> .003</td> <td> .689</td> <td> .009</td> </tr> <tr> <td> .06</td> <td> .750</td> <td> .004</td> <td> .728</td> <td> .010</td> </tr> <tr> <td> .07</td> <td> .780</td> <td> .005</td> <td> .760</td> <td> .012</td> </tr> <tr> <td> .08</td> <td> .803</td> <td> .005</td> <td> .785</td> <td> .014</td> </tr> <tr> <td> .09</td> <td> .823</td> <td> .006</td> <td> .806</td> <td> .016</td> </tr> <tr> <td> .10</td> <td> .839</td> <td> .007</td> <td> .824</td> <td> .018</td> </tr> <tr> <td> .20</td> <td> .922</td> <td> .015</td> <td> .913</td> <td> .039</td> </tr> <tr> <td> .30</td> <td> .953</td> <td> .026</td> <td> .947</td> <td> .065</td> </tr> <tr> <td> .40</td> <td> .969</td> <td> .039</td> <td> .966</td> <td> .098</td> </tr> <tr> <td> .50</td> <td> .979</td> <td> .058</td> <td> .977</td> <td> .140</td> </tr> <tr> <td> .60</td> <td> .986</td> <td> .084</td> <td> .984</td> <td> .197</td> </tr> <tr> <td> .70</td> <td> .991</td> <td> .125</td> <td> .990</td> <td> .276</td> </tr> <tr> <td> .80</td> <td> .995</td> <td> .197</td> <td> .994</td> <td> .395</td> </tr> <tr> <td> .90</td> <td> .998</td> <td> .355</td> <td> .997</td> <td> .595</td> </tr> </table>
 
 Table: Posterior Probabilities for COVID-19 Home Test Results $h$ = *disease present*    $e$ = *test result positive*
 
@@ -561,20 +542,7 @@ $$P[F(A,B)=.62\pm .025\mid c \cdot F(A,S)=m/n=.62 \cdot b]$$
 
 over a range of different samples sizes $n$, and over a wide range of values of $K$.
 
-| Size of sample *S* from *B* $= n$, Number of *A*s in sample *S* $= m$: $m/n = .62$ throughout table |   | Where $\frac{P[F(A,B)=s \mid c \cdot b]}{P[F(A,B)=r \mid c \cdot b]} \: \le \: K$ for all $r$, $s$ such that $.62-q \le r \le .62+q$ *and* either $s \lt .62-q$ or $s \gt .62+q$, $P[F(A,B)=.62\pm q\mid c \cdot F(A,S)=m/n \cdot b] \;\; \ge$ |   |   |   |   |   |   |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prior Ratio *K* $\downarrow$ | *n* $\rightarrow$ (*m*) $\rightarrow$ |   | 400 (248) | 800 (496) | 1600 (992) | 3200 (1984) | 6400 (3968) | 12800 (7936) |
-|   |   |   |   |   |   |   |   |   |
-| 1 | *q* = .05 $\rightarrow$ *q* = .025 $\rightarrow$ |   | 0.9614 0.6982 | 0.9965 0.8554 | 1.0000 0.9608 | 1.0000 0.9964 | 1.0000 1.0000 | 1.0000 1.0000 |
-| 2 | *q* = .05 $\rightarrow$ *q* = .025 $\rightarrow$ |   | 0.9256 0.5364 | 0.9930 0.7474 | 0.9999 0.9246 | 1.0000 0.9929 | 1.0000 0.9999 | 1.0000 1.0000 |
-| 5 | *q* = .05 $\rightarrow$ *q* = .025 $\rightarrow$ |   | 0.8327 0.3163 | 0.9827 0.5420 | 0.9998 0.8306 | 1.0000 0.9825 | 1.0000 0.9998 | 1.0000 1.0000 |
-| 10 | *q* = .05 $\rightarrow$ *q* =.025 $\rightarrow$ |   | 0.7133 0.1879 | 0.9661 0.3717 | 0.9996 0.7103 | 1.0000 0.9656 | 1.0000 0.9996 | 1.0000 1.0000 |
-| 100 | *q* = .05 $\rightarrow$ *q* = .025 $\rightarrow$ |   | 0.1992 0.0226 | 0.7402 0.0559 | 0.9963 0.1969 | 1.0000 0.7371 | 1.0000 0.9962 | 1.0000 1.0000 |
-| 1,000 | *q* = .05 $\rightarrow$ *q* = .025 $\rightarrow$ |   | 0.0243 0.0023 | 0.2217 0.0059 | 0.9639 0.0239 | 1.0000 0.2190 | 1.0000 0.9637 | 1.0000 1.0000 |
-| 10,000 | *q* = .05 $\rightarrow$ *q* = .025 $\rightarrow$ |   | 0.0025 0.0002 | 0.0277 0.0006 | 0.7277 0.0024 | 0.9999 0.0273 | 1.0000 0.7261 | 1.0000 0.9999 |
-| 100,000 | *q* = .05 $\rightarrow$ *q* = .025 $\rightarrow$ |   | 0.0002 0.0000 | 0.0028 0.0001 | 0.2109 0.0002 | 0.9994 0.0028 | 1.0000 0.2096 | 1.0000 0.9994 |
-| 1,000,000 | *q* = .05 $\rightarrow$ *q* = .025 $\rightarrow$ |   | 0.0000 0.0000 | 0.0003 0.0000 | 0.0260 0.0000 | 0.9940 0.0003 | 1.0000 0.0258 | 1.0000 0.9943 |
-| 10,000,000 | *q* = .05 $\rightarrow$ *q* = .025 $\rightarrow$ |   | 0.0000 0.0000 | 0.0000 0.0000 | 0.0027 0.0000 | 0.9433 0.0000 | 1.0000 0.0026 | 1.0000 0.9457 |
+<table> <tr> <td colspan="2">Size of sample <i>S</i> from <i>B</i> $= n$, <br /> Number of <i>A</i>s in sample <i>S</i> $= m$: <br /> $m/n = .62$ throughout table </td> <td></td> <td colspan="6">Where $\frac{P[F(A,B)=s \mid c \cdot b]}{P[F(A,B)=r \mid c \cdot b]} \: \le \: K$ for all $r$, $s$ such that <br /> $.62-q \le r \le .62+q$ <i>and</i> either $s \lt .62-q$ or $s \gt .62+q$, <br /> $P[F(A,B)=.62\pm q\mid c \cdot F(A,S)=m/n \cdot b] \;\; \ge$</td> </tr> <tr> <td>Prior <br /> Ratio <i>K</i> <br /> $\downarrow$</td> <td><i>n</i> $\rightarrow$ <br /> (<i>m</i>) $\rightarrow$ </td> <td> </td> <td>400 <br /> (248)</td> <td>800 <br /> (496)</td> <td>1600 <br /> (992)</td> <td>3200 <br /> (1984)</td> <td>6400 <br /> (3968)</td> <td>12800 <br /> (7936)</td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>1</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> = .025 $\rightarrow$</td> <td></td> <td>0.9614 <br /> 0.6982</td> <td>0.9965 <br /> 0.8554</td> <td>1.0000 <br /> 0.9608</td> <td>1.0000 <br /> 0.9964</td> <td>1.0000 <br /> 1.0000</td> <td>1.0000 <br /> 1.0000</td> </tr> <tr> <td>2</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> = .025 $\rightarrow$</td> <td></td> <td>0.9256 <br /> 0.5364</td> <td>0.9930 <br /> 0.7474</td> <td>0.9999 <br /> 0.9246</td> <td>1.0000 <br /> 0.9929</td> <td>1.0000 <br /> 0.9999</td> <td>1.0000 <br /> 1.0000</td> </tr> <tr> <td>5</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> = .025 $\rightarrow$</td> <td></td> <td>0.8327 <br /> 0.3163</td> <td>0.9827 <br /> 0.5420</td> <td>0.9998 <br /> 0.8306</td> <td>1.0000 <br /> 0.9825</td> <td>1.0000 <br /> 0.9998</td> <td>1.0000 <br /> 1.0000</td> </tr> <tr> <td>10</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> =.025 $\rightarrow$</td> <td></td> <td>0.7133 <br /> 0.1879</td> <td>0.9661 <br /> 0.3717</td> <td>0.9996 <br /> 0.7103</td> <td>1.0000 <br /> 0.9656</td> <td>1.0000 <br /> 0.9996</td> <td>1.0000 <br /> 1.0000</td> </tr> <tr> <td>100</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> = .025 $\rightarrow$</td> <td></td> <td>0.1992 <br /> 0.0226</td> <td>0.7402 <br /> 0.0559</td> <td>0.9963 <br /> 0.1969</td> <td>1.0000 <br /> 0.7371</td> <td>1.0000 <br /> 0.9962</td> <td>1.0000 <br /> 1.0000</td> </tr> <tr> <td>1,000</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> = .025 $\rightarrow$</td> <td></td> <td>0.0243 <br /> 0.0023</td> <td>0.2217 <br /> 0.0059</td> <td>0.9639 <br /> 0.0239</td> <td>1.0000 <br /> 0.2190</td> <td>1.0000 <br /> 0.9637</td> <td>1.0000 <br /> 1.0000</td> </tr> <tr> <td>10,000</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> = .025 $\rightarrow$</td> <td></td> <td>0.0025 <br /> 0.0002</td> <td>0.0277 <br /> 0.0006</td> <td>0.7277 <br /> 0.0024</td> <td>0.9999 <br /> 0.0273</td> <td>1.0000 <br /> 0.7261</td> <td>1.0000 <br /> 0.9999</td> </tr> <tr> <td>100,000</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> = .025 $\rightarrow$</td> <td></td> <td>0.0002 <br /> 0.0000</td> <td>0.0028 <br /> 0.0001</td> <td>0.2109 <br /> 0.0002</td> <td>0.9994 <br /> 0.0028</td> <td>1.0000 <br /> 0.2096</td> <td>1.0000 <br /> 0.9994</td> </tr> <tr> <td>1,000,000</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> = .025 $\rightarrow$</td> <td></td> <td>0.0000 <br /> 0.0000</td> <td>0.0003 <br /> 0.0000</td> <td>0.0260 <br /> 0.0000</td> <td>0.9940 <br /> 0.0003</td> <td>1.0000 <br /> 0.0258</td> <td>1.0000 <br /> 0.9943</td> </tr> <tr> <td>10,000,000</td> <td><i>q</i> = .05 $\rightarrow$ <br /> <i>q</i> = .025 $\rightarrow$</td> <td></td> <td>0.0000 <br /> 0.0000</td> <td>0.0000 <br /> 0.0000</td> <td>0.0027 <br /> 0.0000</td> <td>0.9433 <br /> 0.0000</td> <td>1.0000 <br /> 0.0026</td> <td>1.0000 <br /> 0.9457</td> </tr> </table>
 
 Table: Lower Bounds on Posterior Probability $P[F(A,B)=.62\pm q\mid c \cdot F(A,S)=m/n=.62 \cdot b]$, for Sample *S* of Size *n* Randomly Drawn from *B*.
 
@@ -609,7 +577,7 @@ $$P[h[v,u] \mid c \cdot e \cdot b] \; \; \ge \frac{1}{1 + K\times\left(\frac{1}{
 Here are a few examples calculated via this formula. In each case, the values of $v$ and $u$ have been chosen to lie equal distances below and above .72, which we assume to be the proportion found in the sample, $m/n = .72$. Each of the following posterior probabilities draws on specified values of m and n, and a specified value for $K$.
 
 | $K$ | $n$ | $m$ | *posterior probabilities* |
-| --- | --- | --- | --- |
+| --- | --- | --- | ------------------------- |
 | 1 | 100 | 72 | $P[h[.63,.81] \mid c \cdot e \cdot b] \; \; \gt .956$ $P[h[.60,.84] \mid c \cdot e \cdot b] \; \; \gt .992$ |
 | 10 | 100 | 72 | $P[h[.59,.85] \mid c \cdot e \cdot b] \; \; \gt .959$ $P[h[.56,.88] \mid c \cdot e \cdot b] \; \; \gt .994$ |
 | 100 | 100 | 72 | $P[h[.56,.88] \mid c \cdot e \cdot b] \; \; \gt .946$ $P[h[.53,.91] \mid c \cdot e \cdot b] \; \; \gt .994$ |
@@ -623,26 +591,22 @@ Here are a few examples calculated via this formula. In each case, the values of
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-inductive). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-inductive/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-inductive&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-inductive/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-inductive" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-inductive/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-inductive&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-inductive/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Confirmation and Induction](http://www.iep.utm.edu/c/conf-ind.htm). Really nice overview by Franz Huber in the *Internet Encyclopedia of Philosophy*.
-- [Inductive Logic](http://fitelson.org/il.pdf), (in PDF), by Branden Fitelson, *Philosophy of Science: An Encyclopedia*, (J. Pfeifer and S. Sarkar, eds.), Routledge. An extensive encyclopedia article on inductive logic.
-- [Teaching Theory of Knowledge: Probability and Induction](http://www.ditext.com/clay/armendt2.html). A very extensive outline of issues in Probability and Induction, each topic accompanied by a list of relevant books and articles (without links), compiled by Brad Armendt and Martin Curd.
-- [Probabilistic Confirmation Theory and Bayesian Reasoning](https://timothymcgrew.com/wp-content/uploads/2020/06/ConfirmationTheoryAnnBib.pdf). An annotated bibliography of influential works compiled by Timothy McGrew.
-- [Bayesian Networks Without Tears](http://www.cs.ubc.ca/~murphyk/Bayes/Charniak_91.pdf), (in PDF), by Eugene Charniak (Computer Science and Cognitive Science, Brown University). An introductory article on Bayesian inference.
-- [Miscellany of Works on Probabilistic Thinking](http://www.princeton.edu/~bayesway/). A collection of on-line articles on Subjective Probability and probabilistic reasoning by Richard Jeffrey and by several other philosophers writing on related issues.
-- [Fitelson’s course on Confirmation Theory](http://fitelson.org/confirmation/). Main page of Branden Fitelson’s course on Confirmation Theory. The [Syllabus](http://fitelson.org/confirmation/syllabus.html) provides an extensive list of links to readings. The [Notes, Handouts, & Links](http://fitelson.org/confirmation/notes.html) page has Fitelson’s weekly course notes and some links to useful internet resources on confirmation theory.
-- [Fitelson’s course on Probability and Induction](http://fitelson.org/probability/). Main page of Branden Fitelson’s course on Probability and Induction. The [Syllabus](http://fitelson.org/probability/syllabus.html) provides an extensive list of links to readings on the subject. The [Notes & Handouts](http://fitelson.org/probability/notes.html) page has Fitelson’s powerpoint slides for each of his lectures and some links to handouts for the course. The [Links](http://fitelson.org/probability/links.html) page contains links to some useful internet resources.
+* [Confirmation and Induction](http://www.iep.utm.edu/c/conf-ind.htm). Really nice overview by Franz Huber in the *Internet Encyclopedia of Philosophy*.
+* [Inductive Logic](http://fitelson.org/il.pdf), (in PDF), by Branden Fitelson, *Philosophy of Science: An Encyclopedia*, (J. Pfeifer and S. Sarkar, eds.), Routledge. An extensive encyclopedia article on inductive logic.
+* [Teaching Theory of Knowledge: Probability and Induction](http://www.ditext.com/clay/armendt2.html). A very extensive outline of issues in Probability and Induction, each topic accompanied by a list of relevant books and articles (without links), compiled by Brad Armendt and Martin Curd.
+* [Probabilistic Confirmation Theory and Bayesian Reasoning](https://timothymcgrew.com/wp-content/uploads/2020/06/ConfirmationTheoryAnnBib.pdf). An annotated bibliography of influential works compiled by Timothy McGrew.
+* [Bayesian Networks Without Tears](http://www.cs.ubc.ca/~murphyk/Bayes/Charniak_91.pdf), (in PDF), by Eugene Charniak (Computer Science and Cognitive Science, Brown University). An introductory article on Bayesian inference.
+* [Miscellany of Works on Probabilistic Thinking](http://www.princeton.edu/~bayesway/). A collection of on-line articles on Subjective Probability and probabilistic reasoning by Richard Jeffrey and by several other philosophers writing on related issues.
+* [Fitelson’s course on Confirmation Theory](http://fitelson.org/confirmation/). Main page of Branden Fitelson’s course on Confirmation Theory. The [Syllabus](http://fitelson.org/confirmation/syllabus.html) provides an extensive list of links to readings. The [Notes, Handouts, & Links](http://fitelson.org/confirmation/notes.html) page has Fitelson’s weekly course notes and some links to useful internet resources on confirmation theory.
+* [Fitelson’s course on Probability and Induction](http://fitelson.org/probability/). Main page of Branden Fitelson’s course on Probability and Induction. The [Syllabus](http://fitelson.org/probability/syllabus.html) provides an extensive list of links to readings on the subject. The [Notes & Handouts](http://fitelson.org/probability/notes.html) page has Fitelson’s powerpoint slides for each of his lectures and some links to handouts for the course. The [Links](http://fitelson.org/probability/links.html) page contains links to some useful internet resources.
 
 ## Related Entries
 
-Bayes’ Theorem | belief, formal representations of | Carnap, Rudolf | confirmation | epistemology: Bayesian | probability, interpretations of | statistics, philosophy of
+[Bayes’ Theorem](../b/bayes-theorem.md) | [belief, formal representations of](../f/formal-belief.md) | [Carnap, Rudolf](../c/carnap.md) | [confirmation](../c/confirmation.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [probability, interpretations of](../p/probability-interpret.md) | [statistics, philosophy of](../s/statistics.md)
 
 ### Acknowledgments
 
@@ -722,7 +686,7 @@ Thanks to Alan Hájek, Jim Joyce, and Edward Zalta for many valuable comments an
 
 [^hájek-2003a]: Hájek, Alan, 2003a, “What Conditional Probability Could Not Be”, *Synthese*, 137(3):, 273–323. doi:10.1023/B:SYNT.0000004904.91112.16
 
-[^hájek-2003b]: –––, 2003b, “Interpretations of the Probability Calculus”, in the *Stanford Encyclopedia of Philosophy*, (Summer 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2003/entries/probability-interpret/](https://plato.stanford.edu/archives/sum2003/entries/probability-interpret/)>
+[^hájek-2003b]: –––, 2003b, “Interpretations of the Probability Calculus”, in the *Stanford Encyclopedia of Philosophy*, (Summer 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2003/entries/probability-interpret/](../p/probability-interpret.md)>
 
 [^hájek-2005]: –––, 2005, “Scotching Dutch Books?” *Philosophical Perspectives*, 19 (Epistemology): 139–151. doi:10.1111/j.1520-8583.2005.00057.x
 
@@ -782,7 +746,7 @@ Thanks to Alan Hájek, Jim Joyce, and Edward Zalta for many valuable comments an
 
 [^joyce-1999]: –––, 1999, *The Foundations of Causal Decision Theory*, New York: Cambridge University Press. doi:10.1017/CBO9780511498497
 
-[^joyce-2003]: –––, 2003, “Bayes’ Theorem”, in the *Stanford Encyclopedia of Philosophy*, (Summer 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2003/entries/bayes-theorem/](https://plato.stanford.edu/archives/win2003/entries/bayes-theorem/)>
+[^joyce-2003]: –––, 2003, “Bayes’ Theorem”, in the *Stanford Encyclopedia of Philosophy*, (Summer 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2003/entries/bayes-theorem/](../b/bayes-theorem.md)>
 
 [^joyce-2004]: –––, 2004, “Bayesianism”, in Alfred R. Mele and Piers Rawling (eds.), *The Oxford Handbook of Rationality*, Oxford: Oxford University Press, pp. 132–153. doi:10.1093/0195145399.003.0008
 
@@ -918,7 +882,7 @@ Thanks to Alan Hájek, Jim Joyce, and Edward Zalta for many valuable comments an
 
 [^swinburne-2002]: Swinburne, Richard, 2002, *Bayes’ Theorem*, Oxford: Oxford University Press. doi:10.5871/bacad/9780197263419.001.0001
 
-[^talbot-2001]: Talbot, W., 2001, “Bayesian Epistemology”, in the *Stanford Encyclopedia of Philosophy*, (Fall 2001 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2001/entries/epistemology-bayesian/](https://plato.stanford.edu/archives/fall2001/entries/epistemology-bayesian/)>
+[^talbot-2001]: Talbot, W., 2001, “Bayesian Epistemology”, in the *Stanford Encyclopedia of Philosophy*, (Fall 2001 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2001/entries/epistemology-bayesian/](../e/epistemology-bayesian.md)>
 
 [^teller-1976]: Teller, Paul, 1976, “Conditionalization, Observation, and Change of Preference”, in Harper and Hooker 1976: 205–259. doi:10.1007/978-94-010-1853-1_9
 

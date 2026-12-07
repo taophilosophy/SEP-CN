@@ -1,4 +1,5 @@
 # Logic and Probability
+
 **First published Thu Mar 7, 2013; substantive revision Thu Aug 17, 2023**
 
 *Demey, Lorenz, Kooi, Barteld, Sack, Joshua*
@@ -11,13 +12,13 @@ The very idea of combining logic and probability might look strange at first sig
 
 By integrating the complementary perspectives of qualitative logic and numerical probability theory, probability logics are able to offer highly expressive accounts of inference. It should therefore come as no surprise that they have been applied in all fields that study reasoning mechanisms, such as philosophy, artificial intelligence, cognitive science and mathematics. The downside to this cross-disciplinary popularity is that terms such as ‘probability logic’ are used by different researchers in different, non-equivalent ways. Therefore, before moving on to the actual discussion of the various approaches, we will first delineate the subject matter of this entry.
 
-The most important distinction is that between *probability logic* and *inductive logic*. Classically, an argument is said to be *(deductively) valid* if and only if it is impossible that the premises of $A$ are all true, while its conclusion is false. In other words, deductive validity amounts to *truth preservation*: in a valid argument, the truth of the premises guarantees the truth of the conclusion. In some arguments, however, the truth of the premises does not fully guarantee the truth of the conclusion, but it still renders it highly likely. A typical example is the argument with premises ‘The first swan I saw was white’, …, ‘The 1000th swan I saw was white’, and conclusion ‘All swans are white’. Such arguments are studied in *inductive logic*, which makes extensive use of probabilistic notions, and is therefore considered by some authors to be related to probability logic. There is some discussion about the exact relation between inductive logic and probability logic, which is summarized in the introduction of Kyburg (1994)[^kyburg-1994]. The dominant position (defended by Adams and Levine (1975), among others), which is also adopted here, is that probability logic entirely belongs to deductive logic, and hence should not be concerned with inductive reasoning. Still, most work on inductive logic falls within the ‘probability preservation’ approach, and is thus closely connected to the systems discussed in Section 2. For more on inductive logic, the reader can consult Jaynes (2003)[^jaynes-2003], Fitelson (2006)[^fitelson-2006], Romeijn (2011)[^romeijn-2011], and the entries on the problem of induction and inductive logic of this encyclopedia.
+The most important distinction is that between *probability logic* and *inductive logic*. Classically, an argument is said to be *(deductively) valid* if and only if it is impossible that the premises of $A$ are all true, while its conclusion is false. In other words, deductive validity amounts to *truth preservation*: in a valid argument, the truth of the premises guarantees the truth of the conclusion. In some arguments, however, the truth of the premises does not fully guarantee the truth of the conclusion, but it still renders it highly likely. A typical example is the argument with premises ‘The first swan I saw was white’, …, ‘The 1000th swan I saw was white’, and conclusion ‘All swans are white’. Such arguments are studied in *inductive logic*, which makes extensive use of probabilistic notions, and is therefore considered by some authors to be related to probability logic. There is some discussion about the exact relation between inductive logic and probability logic, which is summarized in the introduction of Kyburg (1994)[^kyburg-1994]. The dominant position (defended by Adams and Levine (1975), among others), which is also adopted here, is that probability logic entirely belongs to deductive logic, and hence should not be concerned with inductive reasoning. Still, most work on inductive logic falls within the ‘probability preservation’ approach, and is thus closely connected to the systems discussed in Section 2. For more on inductive logic, the reader can consult Jaynes (2003)[^jaynes-2003], Fitelson (2006)[^fitelson-2006], Romeijn (2011)[^romeijn-2011], and the entries on [the problem of induction](../i/induction-problem.md) and [inductive logic](../l/logic-inductive.md) of this encyclopedia.
 
-We will also steer clear of the philosophical debate over the exact nature of probability. The formal systems discussed here are compatible with all of the common interpretations of probability, but obviously, in concrete applications, certain interpretations of probability will fit more naturally than others. For example, the modal probability logics discussed in Section 4 are, by themselves, neutral about the nature of probability, but when they are used to describe the behavior of a transition system, their probabilities are typically interpreted in an objective way, whereas modeling multi-agent scenarios is accompanied most naturally by a subjective interpretation of probabilities (as agents’ degrees of belief). This topic is covered in detail in Gillies (2000)[^gillies-2000], Eagle (2010)[^eagle-2010], and the entry on interpretations of probability of this encyclopedia.
+We will also steer clear of the philosophical debate over the exact nature of probability. The formal systems discussed here are compatible with all of the common interpretations of probability, but obviously, in concrete applications, certain interpretations of probability will fit more naturally than others. For example, the modal probability logics discussed in Section 4 are, by themselves, neutral about the nature of probability, but when they are used to describe the behavior of a transition system, their probabilities are typically interpreted in an objective way, whereas modeling multi-agent scenarios is accompanied most naturally by a subjective interpretation of probabilities (as agents’ degrees of belief). This topic is covered in detail in Gillies (2000)[^gillies-2000], Eagle (2010)[^eagle-2010], and the entry on [interpretations of probability](../p/probability-interpret.md) of this encyclopedia.
 
 A recent trend in the literature has been to focus less on integrating or combining logic and probability theory into a single, unified framework, but rather to establish bridges between the two disciplines. This typically involves trying to capture the qualitative notions of logic in the quantitative terms of probability theory, or the other way around. We will not be able to do justice to the wide variety of approaches in this booming area, but interested readers can consult Leitgeb (2013, 2014)[^leitgeb-2013][^leitgeb-2014][^leitgeb-2013-2], Lin and Kelly (2012a, 2012b), Douven and Rott (2018), and Harrison-Trainor, Holliday and Icard (2016, 2018). A ‘contemporary classic’ in this area is Leitgeb (2017)[^leitgeb-2017], while van Benthem (2017)[^benthem-2017] offers a useful survey and some interesting programmatic remarks.
 
-Finally, although the success of probability logic is largely due to its various applications, we will not deal with these applications in any detail. For example, we will not assess the use of probability as a formal representation of belief in philosophy (Bayesian epistemology) or artificial intelligence (knowledge representation), and its advantages and disadvantages with respect to alternative representations, such as generalized probability theory (for quantum theory), $p$-adic probability, and fuzzy logic. For more information about these topics, the reader can consult Gerla (1994)[^gerla-1994], Vennekens et al. (2009), Hájek and Hartmann (2010)[^hartmann-2010], Hartmann and Sprenger (2010), Ilić-Stepić et al. (2012), and the entries on formal representations of belief, Bayesian epistemology, defeasible reasoning, quantum logic and probability theory, and fuzzy logic of this encyclopedia.
+Finally, although the success of probability logic is largely due to its various applications, we will not deal with these applications in any detail. For example, we will not assess the use of probability as a formal representation of belief in philosophy (Bayesian epistemology) or artificial intelligence (knowledge representation), and its advantages and disadvantages with respect to alternative representations, such as generalized probability theory (for quantum theory), $p$-adic probability, and fuzzy logic. For more information about these topics, the reader can consult Gerla (1994)[^gerla-1994], Vennekens et al. (2009), Hájek and Hartmann (2010)[^hartmann-2010], Hartmann and Sprenger (2010), Ilić-Stepić et al. (2012), and the entries on [formal representations of belief](../f/formal-belief.md), [Bayesian epistemology](../e/epistemology-bayesian.md), [defeasible reasoning](../r/reasoning-defeasible.md), [quantum logic and probability theory](../q/qt-quantlog.md), and [fuzzy logic](../l/logic-fuzzy.md) of this encyclopedia.
 
 With these clarifications in place, we are now ready to look at what *will* be discussed in this entry. The most common strategy to obtain a concrete system of probability logic is to start with a classical (propositional/modal/etc.) system of logic and to ‘probabilify’ it in one way or another, by adding probabilistic features to it. There are various ways in which this probabilification can be implemented. One can study probabilistic semantics for classical languages (which do not have any explicit probabilistic operators), in which case the consequence relation itself gets a probabilistic flavor: deductive validity becomes ‘probability preservation’, rather than ‘truth preservation’. This direction will be discussed in Section 2. Alternatively, one can add various kinds of probabilistic operators to the syntax of the logic. In Section 3 we will discuss some initial, rather basic examples of probabilistic operators. The full expressivity of modal probabilistic operators will be explored in Section 4. Finally, languages with first-order probabilistic operators will be discussed in Section 5.
 
@@ -79,7 +80,7 @@ If the probability function $P$ is clear from the context, we will often simply 
 
 $$U(\phi) \leq \sum_{\gamma\in\Gamma}U(\gamma).$$
 
-First of all, note that this theorem subsumes Theorem 1 as a special case: if $P(\gamma) = 1$ for all $\gamma\in\Gamma$, then $U(\gamma)=0$ for all $\gamma\in\Gamma$, so $U(\phi)\leq \sum U(\gamma) = 0$ and thus $P(\phi) = 1$. Furthermore, note that the upper bound on the uncertainty of the conclusion depends on $|\Gamma|$, i.e. on the number of premises. If a valid argument has a small number of premises, each of which only has a small uncertainty (i.e. a high certainty), then its conclusion will also have a reasonably small uncertainty (i.e. a reasonably high certainty). Conversely, if a valid argument has premises with small uncertainties, then its conclusion can only be highly uncertain if the argument has a large number of premises (a famous illustration of this converse principle is Kyburg’s (1965)[^kyburg-1965] *lottery paradox*, which is discussed in the entry on epistemic paradoxes of this encyclopedia). To put the matter more concretely, note that if a valid argument has three premises which each have uncertainty 1/11, then adding a premise which also has uncertainty 1/11 will not influence the argument’s validity, but it *will* raise the upper bound on the conclusion’s uncertainty from 3/11 to 4/11—thus allowing the conclusion to be more uncertain than was originally the case. Finally, the upper bound provided by Theorem 2 is *optimal*, in the sense that (under the right conditions) the uncertainty of the conclusion can coincide with its upper bound $\sum U(\gamma)$:
+First of all, note that this theorem subsumes Theorem 1 as a special case: if $P(\gamma) = 1$ for all $\gamma\in\Gamma$, then $U(\gamma)=0$ for all $\gamma\in\Gamma$, so $U(\phi)\leq \sum U(\gamma) = 0$ and thus $P(\phi) = 1$. Furthermore, note that the upper bound on the uncertainty of the conclusion depends on $|\Gamma|$, i.e. on the number of premises. If a valid argument has a small number of premises, each of which only has a small uncertainty (i.e. a high certainty), then its conclusion will also have a reasonably small uncertainty (i.e. a reasonably high certainty). Conversely, if a valid argument has premises with small uncertainties, then its conclusion can only be highly uncertain if the argument has a large number of premises (a famous illustration of this converse principle is Kyburg’s (1965)[^kyburg-1965] *lottery paradox*, which is discussed in the entry on [epistemic paradoxes](../e/epistemic-paradoxes.md) of this encyclopedia). To put the matter more concretely, note that if a valid argument has three premises which each have uncertainty 1/11, then adding a premise which also has uncertainty 1/11 will not influence the argument’s validity, but it *will* raise the upper bound on the conclusion’s uncertainty from 3/11 to 4/11—thus allowing the conclusion to be more uncertain than was originally the case. Finally, the upper bound provided by Theorem 2 is *optimal*, in the sense that (under the right conditions) the uncertainty of the conclusion can coincide with its upper bound $\sum U(\gamma)$:
 
 **Theorem 3.** Consider a valid argument $(\Gamma,\phi)$, and assume that the premise set *Γ* is consistent, and that every premise $\gamma\in\Gamma$ is relevant (i.e. $\Gamma-\{\gamma\}\not\models\phi$). Then there exists a probability function $P:\mathcal{L}\to[0,1]$ such that
 
@@ -97,7 +98,7 @@ It can be shown that classical propositional logic is (strongly) sound and compl
 
 $$\Gamma \models_a \phi \text{ if and only if } \Gamma \vdash\phi.$$
 
-Adams (1998, 154)[^adams-1998] also defines another logic for which his probabilistic semantics is sound and complete. However, this system involves a non-truth-functional connective (the *probability conditional*), and therefore falls outside the scope of this section. (For more on probabilistic interpretations of conditionals, the reader can consult the entries on conditionals and the logic of conditionals of this encyclopedia.)
+Adams (1998, 154)[^adams-1998] also defines another logic for which his probabilistic semantics is sound and complete. However, this system involves a non-truth-functional connective (the *probability conditional*), and therefore falls outside the scope of this section. (For more on probabilistic interpretations of conditionals, the reader can consult the entries on [conditionals](../c/conditionals.md) and [the logic of conditionals](../l/logic-conditionals.md) of this encyclopedia.)
 
 Consider the following example. The argument $A$ with premises $p,q,r,s$ and conclusion $p\wedge(q\vee r)$ is valid. Assume that $P(p) = 10/11, P(q) = P(r) = 9/11$ and $P(s) = 7/11$. Then Theorem 2 says that
 
@@ -137,8 +138,8 @@ $$P(\phi)\geq 1 - \sum_{\gamma\in\Gamma}E(\gamma)(1 - P(\gamma)).$$
 
 Adams’ results are restricted in at least two ways:
 
-- They only provide a *lower* bound for the probability of the conclusion (given the probabilities of the premises). In a sense this is the most important bound: it represents the conclusion’s probability in the ‘worst-case scenario’, which might be useful information in practical applications. However, in some applications it might also be informative to have an *upper* bound for the conclusion’s probability. For example, if one knows that this probability has an upper bound of 0.4, then one might decide to refrain from certain actions (that one would have performed if this upper bound were (known to be) 0.9).
-- They presuppose that the premises’ exact probabilities are known. In practical applications, however, there might only be partial information about the probability of a premise *γ*: its exact value is not known, but it *is* known to have a lower bound $a$ and an upper bound $b$ (Walley 1991)[^walley-1991]. In such applications it would be useful to have a method to calculate (optimal) lower and upper bounds for the probability of the conclusion in terms of the upper and lower bounds of the probabilities of the premises.
+* They only provide a *lower* bound for the probability of the conclusion (given the probabilities of the premises). In a sense this is the most important bound: it represents the conclusion’s probability in the ‘worst-case scenario’, which might be useful information in practical applications. However, in some applications it might also be informative to have an *upper* bound for the conclusion’s probability. For example, if one knows that this probability has an upper bound of 0.4, then one might decide to refrain from certain actions (that one would have performed if this upper bound were (known to be) 0.9).
+* They presuppose that the premises’ exact probabilities are known. In practical applications, however, there might only be partial information about the probability of a premise *γ*: its exact value is not known, but it *is* known to have a lower bound $a$ and an upper bound $b$ (Walley 1991)[^walley-1991]. In such applications it would be useful to have a method to calculate (optimal) lower and upper bounds for the probability of the conclusion in terms of the upper and lower bounds of the probabilities of the premises.
 
 Hailperin (1965, 1984, 1986, 1996)[^hailperin-1965][^hailperin-1984][^hailperin-1986][^hailperin-1996] and Nilsson (1986)[^nilsson-1986] use methods from linear programming to show that these two restrictions can be overcome. Their most important result is the following:
 
@@ -178,10 +179,10 @@ Propositional probability logics are extensions of propositional logic that expr
 
 Some propositional probability logics include other types of formulas in the object language, such as those involving sums and products of probability terms. The appeal of involving sums can be clarified by the additivity condition of probability functions (see Section 2.1), which can be expressed as $P(\phi \vee \psi) = P(\phi)+P(\psi)$ whenever $\neg (\phi \wedge \psi)$ is a tautology, or equivalently as $P(\phi \wedge \psi) + P(\phi \wedge \neg \psi) = P(\phi)$. Probability logics that explicitly involve sums of probabilities tend to more generally include linear combinations of probability terms, such as in Fagin et al. (1990). Here, propositional logic is extended with formulas of the form $a_1P(\phi_1) + \cdots + a_n P(\phi_n) \ge b$, where $n$ is a positive integer that may differ from formula to formula, and $a_1,\ldots,a_n$, and $b$ are all rational numbers. Here are some examples of what can be expressed.
 
-- $P(\phi) \le q$ by $-P(\phi) \ge -q$,
-- $P(\phi) < q$ by $\neg (P(\phi) \ge q)$,
-- $P(\phi) = q$ by $P(\phi)\ge q \wedge P(\phi) \le q$.
-- $P(\phi) \ge P(\psi)$ by $P(\phi)-P(\psi) \ge 0$.
+* $P(\phi) \le q$ by $-P(\phi) \ge -q$,
+* $P(\phi) < q$ by $\neg (P(\phi) \ge q)$,
+* $P(\phi) = q$ by $P(\phi)\ge q \wedge P(\phi) \le q$.
+* $P(\phi) \ge P(\psi)$ by $P(\phi)-P(\psi) \ge 0$.
 
 **Expressive power with and without linear combinations:** Although linear combinations provide a convenient way of expressing numerous relationships among probability terms, a language without sums of probability terms is still very powerful. Consider the language restricted to formulas of the form $P(\phi) \ge q$ for some propositional formula *φ* and rational $q$. We can define
 
@@ -219,9 +220,9 @@ The first generalization, which is most common in applications of modal probabil
 
 **Example:** Suppose we have an index set $A = \{a, b\}$, and a set $\Phi = \{p,q\}$ of atomic propositions. Consider $(W,\mathcal{P},V)$, where
 
-- $W = \{w,x,y,z\}$
-- $\mathcal{P}_{a,w}$ and $\mathcal{P}_{a,x}$ map $w$ to $1/2$, $x$ to $1/2$, $y$ to $0$, and $z$ to $0$. $\mathcal{P}_{a,y}$ and $\mathcal{P}_{a,z}$ map $y$ to $1/3$, $z$ to $2/3$, $w$ to $0$, and $x$ to $0$. $\mathcal{P}_{b,w}$ and $\mathcal{P}_{b,y}$ map $w$ to $1/2$, $y$ to $1/2$, $x$ to $0$, and $z$ to $0$. $\mathcal{P}_{b,x}$ and $\mathcal{P}_{b,z}$ map $x$ to $1/4$, $z$ to $3/4$, $w$ to $0$, and $y$ to $0$.
-- $V(p) = \{w,x\}$ $V(q) = \{w,y\}$.
+* $W = \{w,x,y,z\}$
+* $\mathcal{P}_{a,w}$ and $\mathcal{P}_{a,x}$ map $w$ to $1/2$, $x$ to $1/2$, $y$ to $0$, and $z$ to $0$. $\mathcal{P}_{a,y}$ and $\mathcal{P}_{a,z}$ map $y$ to $1/3$, $z$ to $2/3$, $w$ to $0$, and $x$ to $0$. $\mathcal{P}_{b,w}$ and $\mathcal{P}_{b,y}$ map $w$ to $1/2$, $y$ to $1/2$, $x$ to $0$, and $z$ to $0$. $\mathcal{P}_{b,x}$ and $\mathcal{P}_{b,z}$ map $x$ to $1/4$, $z$ to $3/4$, $w$ to $0$, and $y$ to $0$.
+* $V(p) = \{w,x\}$ $V(q) = \{w,y\}$.
 
 We depict this example with the following diagram. Inside each circle is a labeling of the truth of each proposition letter for the world whose name is labelled right outside the circle. The arrows indicate the probabilities. For example, an arrow from world $x$ to world $z$ labeled by $(b,3/4)$ indicates that from $x$, the probably of $z$ under label $b$ is $3/4$. Probabilities of 0 are not labelled.
 
@@ -267,17 +268,17 @@ One way to formalize the interaction between probability and qualitative uncerta
 
 Consider the following example:
 
-- $W = \{(0,H),(0,T),(1,H),(1,T)\}$,
-- $\Phi = \{h,t\}$ is the set of atomic propositions,
-- $R = W^2$,
-- $\mathcal{P}$ associates with $(0,H)$ and $(0,T)$ the distribution mapping $(0,H)$ and $(0,T)$ each to $1/2$, and associates with $(1,H)$ and $(1,T)$ the distribution mapping $(1,H)$ to $2/3$ and $(1,T)$ to $1/3$,
-- $V$ maps $h$ to the set $\{(0,H),(1,H)\}$ and $t$ to the set $\{(0,T),(1,T)\}$.
+* $W = \{(0,H),(0,T),(1,H),(1,T)\}$,
+* $\Phi = \{h,t\}$ is the set of atomic propositions,
+* $R = W^2$,
+* $\mathcal{P}$ associates with $(0,H)$ and $(0,T)$ the distribution mapping $(0,H)$ and $(0,T)$ each to $1/2$, and associates with $(1,H)$ and $(1,T)$ the distribution mapping $(1,H)$ to $2/3$ and $(1,T)$ to $1/3$,
+* $V$ maps $h$ to the set $\{(0,H),(1,H)\}$ and $t$ to the set $\{(0,T),(1,T)\}$.
 
 Then the following formula is true at $(0,H)$: $\neg \Box h \wedge (\neg \Box P(h)= 1/2) \wedge (\Diamond P(h) = 1/2)$. This can be read as *it is not known that $h$ is true, and it is not known that the probability of $h$ is $1/2$, but it is possible that the probability of $h$ is $1/2$.*
 
 ### 4.5 Constraints on Quantitative and Qualitative Interaction
 
-We go into more detail about how to relate quantitative and qualitative uncertainties. Much of this is similar to the goal of the entry on formal representations of belief, but here we focus on the connections between the qualitative and quantitative tools, such as epistemic relations $R$ and probability spaces $\mathcal{P}_w = (\Omega_w,\mathcal{A}_w,\mu_w)$, discussed above.
+We go into more detail about how to relate quantitative and qualitative uncertainties. Much of this is similar to the goal of the entry on [formal representations of belief](../f/formal-belief.md), but here we focus on the connections between the qualitative and quantitative tools, such as epistemic relations $R$ and probability spaces $\mathcal{P}_w = (\Omega_w,\mathcal{A}_w,\mu_w)$, discussed above.
 
 Rather than allowing quantitative and qualitative uncertainty interact freely, it may be realistic to involve constraints between the two. Some constraints were proposed in Fagin and Halpern (1994). One constraint, called consistency, ensures that the locally defined sample space $\Omega_w$ is contained in the set of all worlds the agent qualitatively considers possible. Another, called uniformity, ensures that all worlds within a sample space $\Omega_w$ agree on the probability space. These two constraints are satisfied in the example in Section 4.4 concerning qualitative uncertainty about the probability assignment.
 
@@ -287,11 +288,11 @@ $$ (w,v)\in R \text{ if and only if } \mu_w(\{v\})\gt 0. $$
 
 Rather than having the sample space $\Omega_w$ be contained in the set of qualitative possibilities, it is more the other way around; the sample space here is often the set of all possible worlds, and the set an agent considers possible is a subset of that. For the rest of this subsection, we assume all worlds agree on a single probability space $\mathcal{P} = (W,\mathcal{P}, \mu)$.
 
-We may wish to allow for a form of belief to be weaker than having probability 1. For example, someone might ‘believe’ her positive medical test result while acknowledging a non-zero chance of a false positive, and hence falling short of certainty that she has the condition being tested. Such belief, although weaker than probabilistic certainty, may be particularly relevant if it leads to decisions and actions. A natural way to define such a weak belief is the ‘Lockean thesis’ which defines belief in an event $A$ to having $\mu(A)\ge r$, where $r$ some threshold less than 1 (see the entry on formal representations of belief for more details about the Lockean thesis), though it is not always possible for such belief to arise from an epistemic relation. Alternatively, one can define an epistemic relation $R$ from the probability function $\mu$ and a threshold $q$ by
+We may wish to allow for a form of belief to be weaker than having probability 1. For example, someone might ‘believe’ her positive medical test result while acknowledging a non-zero chance of a false positive, and hence falling short of certainty that she has the condition being tested. Such belief, although weaker than probabilistic certainty, may be particularly relevant if it leads to decisions and actions. A natural way to define such a weak belief is the ‘Lockean thesis’ which defines belief in an event $A$ to having $\mu(A)\ge r$, where $r$ some threshold less than 1 (see the entry on [formal representations of belief](../f/formal-belief.md) for more details about the Lockean thesis), though it is not always possible for such belief to arise from an epistemic relation. Alternatively, one can define an epistemic relation $R$ from the probability function $\mu$ and a threshold $q$ by
 
 $$ (w,v) \in R \text{ if and only if } \mu(\{v\})\ge q. $$
 
-As we are assuming every world agrees on the probability space, the relation $R$ satisfies the KD45 axioms of belief (see entry on epistemic logic for KD45 axioms). The threshold $q$ for possibility is typically very small; it is the lowest likelihood for a possibility to be considered reasonably likely and to be incorporated into the epistemic relation $R$. In contrast, the Lockean threshold $r$ is between 0.5 and 1. While a belief operator defined according to the Lockean thesis need not correspond to any epistemic relation, there are special cases where it does. If there is a $q$ such that $K = \{w\mid \mu(\{w\})\gt q\}$ is $P$-stable (where a subset $K$ of $W$ is $P$-stable if for all $w\in K$, $\mu(\{w\})\gt\mu(W\setminus K)$), then the epistemic relation $R$, defined by $(w,v)\in R$ if and only if $v\in K$, gives rise to a modal belief operator that satisfies the Lockean thesis for threshold $r=P(K)$ (See Leitgeb 2013 and Delgrande 2022)[^delgrande-2022][^leitgeb-2013][^leitgeb-2013-2].
+As we are assuming every world agrees on the probability space, the relation $R$ satisfies the KD45 axioms of belief (see entry on [epistemic logic](../l/logic-epistemic.md) for KD45 axioms). The threshold $q$ for possibility is typically very small; it is the lowest likelihood for a possibility to be considered reasonably likely and to be incorporated into the epistemic relation $R$. In contrast, the Lockean threshold $r$ is between 0.5 and 1. While a belief operator defined according to the Lockean thesis need not correspond to any epistemic relation, there are special cases where it does. If there is a $q$ such that $K = \{w\mid \mu(\{w\})\gt q\}$ is $P$-stable (where a subset $K$ of $W$ is $P$-stable if for all $w\in K$, $\mu(\{w\})\gt\mu(W\setminus K)$), then the epistemic relation $R$, defined by $(w,v)\in R$ if and only if $v\in K$, gives rise to a modal belief operator that satisfies the Lockean thesis for threshold $r=P(K)$ (See Leitgeb 2013 and Delgrande 2022)[^delgrande-2022][^leitgeb-2013][^leitgeb-2013-2].
 
 ### 4.6 Dynamics
 
@@ -303,7 +304,7 @@ Using a probability logic with linear combinations, we can abbreviate the condit
 
 $$[!\psi](P(\phi)\ge q) \leftrightarrow (\psi\to P([!\psi]\phi \mid \psi) \ge q).$$
 
-For other overviews of modal probability logics and its dynamics, see Demey and Kooi (2014), Demey and Sack (2015), and appendix L on probabilistic update in dynamic epistemic logic of the entry on dynamic epistemic logic.
+For other overviews of modal probability logics and its dynamics, see Demey and Kooi (2014), Demey and Sack (2015), and appendix L on probabilistic update in dynamic epistemic logic of the entry on [dynamic epistemic logic](../d/dynamic-epistemic.md).
 
 ## 5. First-order Probability Logic
 
@@ -327,15 +328,15 @@ In this subsection we will have a closer look at a particular first-order probab
 
 The language is built on a set of of *individual variables* (denoted by $x, y, z, x_1, x_2, \ldots$), a set of *function symbols* (denoted by $f, g, h, f_1, \ldots$) where an arity is associated with each symbol (nullary function symbols are also called *individual constants*), and a set of *predicate letters* (denoted by $ R, P_1, \ldots$) where an arity is associated with each symbol. The language contains two kinds of syntactical objects, namely *terms* and *formulas*. The terms are defined inductively as follows:
 
-- Every individual variable $x$ is a term.
-- Every function symbol $f$ of arity $n$ followed by an $n$-tuple of terms $(t_1,\ldots,t_n)$ is a term.
+* Every individual variable $x$ is a term.
+* Every function symbol $f$ of arity $n$ followed by an $n$-tuple of terms $(t_1,\ldots,t_n)$ is a term.
 
 Given this definition of terms, the formulas are defined inductively as follows:
 
-- Every predicate letter $R$ of arity $n$ followed by an $n$-tuple of terms $(t_1,\ldots,t_n)$ is a formula.
-- If *φ* is a formula, then so is $\neg \phi$.
-- If *φ* and *ψ* are formulas, then so is $(\phi \wedge \psi)$.
-- If *φ* is a formula and $q$ is a rational number in the interval $[0,1]$, then so is $Px (\phi) \geq q$.
+* Every predicate letter $R$ of arity $n$ followed by an $n$-tuple of terms $(t_1,\ldots,t_n)$ is a formula.
+* If *φ* is a formula, then so is $\neg \phi$.
+* If *φ* and *ψ* are formulas, then so is $(\phi \wedge \psi)$.
+* If *φ* is a formula and $q$ is a rational number in the interval $[0,1]$, then so is $Px (\phi) \geq q$.
 
 Formulas of the form $Px (\phi) \geq q$ should be read as: “the probability of selecting an $x$ such that $x$ satisfies *φ* is at least $q$”. The formula $Px(\phi) \leq q$ is an abbreviation of $Px(\neg \phi) \geq 1-q$ and $Px(\phi)=q$ is an abbreviation of $Px(\phi) \geq q \wedge Px(\phi) \leq q$. Every free occurrence of $x$ in *φ* is bound by the operator.
 
@@ -343,15 +344,15 @@ This language is interpreted on very simple first-order models, which are triple
 
 In order to interpret formulas containing free variables one also needs an *assignment* $g$ which assigns an element of $D$ to every variable. The interpretation $[\![t]\!]_{M,g}$ of a term $t$ given a model $M=(D,I,P)$ and an assignment $g$ is defined inductively as follows:
 
-- $[\![ x ]\!]_{M,g}=g(x)$
-- $[\![ f (t_1,\ldots,t_n)]\!]_{M,g}= I(f) ([\![t_1]\!], \ldots, [\![t_n]\!])$
+* $[\![ x ]\!]_{M,g}=g(x)$
+* $[\![ f (t_1,\ldots,t_n)]\!]_{M,g}= I(f) ([\![t_1]\!], \ldots, [\![t_n]\!])$
 
 Truth is defined as a relation $\models$ between models with assignments and formulas:
 
-- $M,g \models R(t_1,\ldots,t_n)$ iff $([\![t_1]\!], \ldots, [\![t_n]\!]) \in I(R)$
-- $M,g \models \neg \phi$ iff $M,g \not \models \phi$
-- $M,g \models (\phi \wedge \psi)$ iff $M,g \models \phi$ and $M,g \models \psi$
-- $M,g \models Px(\phi) \geq q$ iff $\sum_{d :M,g[x \mapsto d] \models \phi} P(d) \geq q$
+* $M,g \models R(t_1,\ldots,t_n)$ iff $([\![t_1]\!], \ldots, [\![t_n]\!]) \in I(R)$
+* $M,g \models \neg \phi$ iff $M,g \not \models \phi$
+* $M,g \models (\phi \wedge \psi)$ iff $M,g \models \phi$ and $M,g \models \psi$
+* $M,g \models Px(\phi) \geq q$ iff $\sum_{d :M,g[x \mapsto d] \models \phi} P(d) \geq q$
 
 As an example, consider a model of a vase containing nine marbles: five are black and four are white. Let us assume that $P$ assigns a probability of 1/9 to each marble, which captures the idea that one is equally likely to pick any marble. Suppose the language contains a unary predicate $B$ whose interpretation is the set of black marbles. The sentence $Px(B(x)) = 5/9$ is true in this model regardless of the assignment.
 
@@ -361,7 +362,7 @@ The logic that we just presented is too simple to capture many forms of reasonin
 
 First of all one would like to reason about cases where more than one object is selected from the domain. Consider for example the probability of first picking a black marble, putting it back, and then picking a white marble from the vase. This probability is 5/9 $\times$ 4/9 = 20/81, but we cannot express this in the language above. For this we need one operator that deals with multiple variables simultaneously, written as $Px_1,\ldots x_n (\phi) \geq q$. The semantics for such operators will then have to provide a probability measure on subsets of $D^n$. The simplest way to do this is by simply taking the product of the probability function $P$ on $D$, which can be taken as an extension of $P$ to tuples, where $P(d_1,\ldots d_n)= P(d_1) \times \cdots \times P(d_n)$, which yields the following semantics:
 
-- $M,g \models Px_1\ldots x_n (\phi) \geq q$ iff $\sum_{(d_1,\ldots,d_n) :M,g[x_1 \mapsto d_1, \ldots, x_n \mapsto d_n] \models \phi} P(d_1,\ldots,d_n) \geq q$
+* $M,g \models Px_1\ldots x_n (\phi) \geq q$ iff $\sum_{(d_1,\ldots,d_n) :M,g[x_1 \mapsto d_1, \ldots, x_n \mapsto d_n] \models \phi} P(d_1,\ldots,d_n) \geq q$
 
 This approach is taken by Bacchus (1990)[^bacchus-1990] and Halpern (1990)[^halpern-1990], corresponding to the idea that selections are independent and with replacements. With these semantics the example above can be formalized as $Px,y (B(x) \wedge \neg B(y))= 20/81$. There are also more general approaches to extending the measure on the domain to tuples from the domain such as by Hoover (1978)[^hoover-1978] and Keisler (1985)[^keisler-1985].
 
@@ -369,7 +370,7 @@ This approach is taken by Bacchus (1990)[^bacchus-1990] and Halpern (1990)[^halp
 
 When one considers the initial example that more than 75% of all birds fly, one finds that this cannot be adequately captured in a model where the domain contains objects that are not birds. These objects should not matter to what one wishes to express, but the probability quantifiers, quantify over the whole domain. In order to restrict quantification one must add conditional probability operators $Px (\phi | \psi) \geq q$ with the following semantics:
 
-- $M,g \models Px (\phi | \psi) \geq q$ iff if there is a $d \in D$ such that $M,g[x \mapsto d] \models \psi$ then $$ \frac{\sum_{d : M,g[x\mapsto d] \models \phi \wedge \psi} P(d)} {\sum_{d: M,g [x \mapsto d] \models \psi} P(d)} \geq q. $$
+* $M,g \models Px (\phi | \psi) \geq q$ iff if there is a $d \in D$ such that $M,g[x \mapsto d] \models \psi$ then $$ \frac{\sum_{d : M,g[x\mapsto d] \models \phi \wedge \psi} P(d)} {\sum_{d: M,g [x \mapsto d] \models \psi} P(d)} \geq q. $$
 
 With these operators, the formula $Px(F(x) \mid B(x)) > 3/4$ expresses that more than 75% of all birds fly.
 
@@ -385,16 +386,16 @@ The models of FOPL are of the form $M = (W,D,I,P)$, where $W$ is a set of *possi
 
 Similarly to the simple example before, we involve an assignment function $g$ mapping each variable to an element of the domain $D$. To interpret terms, for every model $M$, world $w\in W$, and assignment function $g$, we map each term $t$ to domain elements as follows:
 
-- $[\![ x ]\!]_{M,w,g} =g(x)$
-- $[\![ f (t_1,\ldots,t_n)]\!]_{M,w,g} = I(w)(f) ([\![t_1]\!], \ldots, [\![t_n]\!])$
+* $[\![ x ]\!]_{M,w,g} =g(x)$
+* $[\![ f (t_1,\ldots,t_n)]\!]_{M,w,g} = I(w)(f) ([\![t_1]\!], \ldots, [\![t_n]\!])$
 
 Truth is defined according to a relation $\models$ between pointed models (models with designated worlds) with assignments and formulas as follows:
 
-- $M,w,g \models R(t_1,\ldots,t_n)$ iff $([\![t_1]\!], \ldots, [\![t_n]\!]) \in I(w)(R)$
-- $M,w,g \models \neg \phi$ iff $M,w,g \not \models \phi$
-- $M,w,g \models (\phi \wedge \psi)$ iff $M,w,g \models \phi$ and $M,w,g \models \psi$
-- $M,w,g\models (\forall x)\varphi$ iff $M,w,g[x/d]\models \varphi$ for all $d\in D$, where $g[x/d]$ is the same as $g$ except that it maps $x$ to $d$.
-- $M,w,g\models P(\varphi)\ge q$ iff $P(\{w'\mid (M,w',g)\models \varphi\})\ge q$.
+* $M,w,g \models R(t_1,\ldots,t_n)$ iff $([\![t_1]\!], \ldots, [\![t_n]\!]) \in I(w)(R)$
+* $M,w,g \models \neg \phi$ iff $M,w,g \not \models \phi$
+* $M,w,g \models (\phi \wedge \psi)$ iff $M,w,g \models \phi$ and $M,w,g \models \psi$
+* $M,w,g\models (\forall x)\varphi$ iff $M,w,g[x/d]\models \varphi$ for all $d\in D$, where $g[x/d]$ is the same as $g$ except that it maps $x$ to $d$.
+* $M,w,g\models P(\varphi)\ge q$ iff $P(\{w'\mid (M,w',g)\models \varphi\})\ge q$.
 
 As an example, consider a model where there are two possible vases: 4 white marbles and 4 black marbles were put in both possible vases. But then another marble, called , was placed in the vase, but in one possible vase, was white, and in the other it was black. Thus in the end, there are two possible vases: one with 5 black marbles and 4 white marbles, and the other with 4 black marbles and 5 white marbles. Suppose $P$ assigns $1/2$ probability to the two possible vases. Then $P(B(\mathsf{last})) = 1/2$ is true for this variable assignment, and if any other variable assignment were chosen, the formula $(\exists x) P(B(x)) = 1/2$ would still be true.
 
@@ -410,11 +411,7 @@ Nonetheless there are many results for first-order probability logic. For instan
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-probability). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-probability/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-probability&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/logic-probability/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-probability" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-probability/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-probability&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/logic-probability/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -422,7 +419,7 @@ Nonetheless there are many results for first-order probability logic. For instan
 
 ## Related Entries
 
-Bayes’ Theorem | belief, formal representations of | conditionals | epistemology: Bayesian | induction: problem of | logic: conditionals | logic: fuzzy | logic: inductive | probabilities, imprecise | probability, interpretations of | quantum theory: quantum logic and probability theory | reasoning: defeasible
+[Bayes’ Theorem](../b/bayes-theorem.md) | [belief, formal representations of](../f/formal-belief.md) | [conditionals](../c/conditionals.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [induction: problem of](../i/induction-problem.md) | [logic: conditionals](../l/logic-conditionals.md) | [logic: fuzzy](../l/logic-fuzzy.md) | [logic: inductive](../l/logic-inductive.md) | [probabilities, imprecise](../i/imprecise-probabilities.md) | [probability, interpretations of](../p/probability-interpret.md) | [quantum theory: quantum logic and probability theory](../q/qt-quantlog.md) | [reasoning: defeasible](../r/reasoning-defeasible.md)
 
 ### Acknowledgments
 

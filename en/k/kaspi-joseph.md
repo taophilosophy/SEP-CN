@@ -1,4 +1,5 @@
 # Joseph Kaspi
+
 **First published Tue Jun 6, 2006; substantive revision Mon Apr 10, 2023**
 
 *Kasher, Hannah, Kahan, Moshe*
@@ -107,11 +108,7 @@ Despite his brilliance and original thought, Kaspi has never been considered one
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kaspi-joseph). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kaspi-joseph/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kaspi-joseph&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kaspi-joseph/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kaspi-joseph" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kaspi-joseph/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kaspi-joseph&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kaspi-joseph/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -119,7 +116,7 @@ Despite his brilliance and original thought, Kaspi has never been considered one
 
 ## Related Entries
 
-Maimonides | Spinoza, Baruch | Tibbon, Samuel Ibn
+[Maimonides](../m/maimonides.md) | [Spinoza, Baruch](../s/spinoza.md) | [Tibbon, Samuel Ibn](../t/tibbon.md)
 
 [^adnei-1911]: *Adnei Kesef* or *Sefer ha-Mashal*, Commentary on the Prophetic books, ed. I. H. Last, pt. I, London 1911; pt. II, London 1912. The text is also being published anew in *Mikra’ot Gedolot ‘Haketer*’, ed. Menachem Hacohen, Jerusalem 1992 ff.
 

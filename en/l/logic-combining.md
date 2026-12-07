@@ -1,4 +1,5 @@
 # Combining Logics
+
 **First published Thu Sep 13, 2007; substantive revision Wed Oct 1, 2025**
 
 *Carnielli, Walter, Coniglio, Marcelo Esteban*
@@ -21,19 +22,19 @@ Such a treatment was only possible after the development of general modal logic.
 
 A. Prior (1960)[^prior-1960], using the apparatus of contemporary modal logic, tried to characterize the distinction between *normative* and *non-normative* sentences in formal terms, which enabled him to define senses of ‘descriptive content’ versus ‘normative content’. A problem, however, occurs with mixed sentences, which have both descriptive and normative components, and Prior comes up with a paradox: wherever we draw the distinction between non-normative and normative sentences, unexpected inferences from non-normative premises to normative conclusions may appear by a mere use of laws of classical propositional logic. Consider, for instance, the following two inferences:
 
-- (1) “Tea-drinking is common in England. Therefore: Either tea-drinking is common in England or all New Zealanders ought to learn to speak Latin”,
+* (1) “Tea-drinking is common in England. Therefore: Either tea-drinking is common in England or all New Zealanders ought to learn to speak Latin”,
 
 formalized as:
 
-- (1′) $\texttt{d} \,\vdash\, \texttt{d} \vee \obcirc \texttt{s} $.
+* (1′) $\texttt{d} \,\vdash\, \texttt{d} \vee \obcirc \texttt{s} $.
 
 and
 
-- (2) “Tea-drinking is common in England, or all New Zealanders ought to learn to speak Latin. Tea-drinking is not common in England. Therefore, all New Zealanders ought to learn to speak Latin”,
+* (2) “Tea-drinking is common in England, or all New Zealanders ought to learn to speak Latin. Tea-drinking is not common in England. Therefore, all New Zealanders ought to learn to speak Latin”,
 
 formalized as:
 
-- (2′) $\texttt{d} \vee \obcirc \texttt{s},\, \neg \texttt{d} \,\vdash\, \obcirc \texttt{s}$.
+* (2′) $\texttt{d} \vee \obcirc \texttt{s},\, \neg \texttt{d} \,\vdash\, \obcirc \texttt{s}$.
 
 If the mixed sentence $\texttt{d} \vee \obcirc \texttt{s}$ is considered to be normative, then (1) is an example of an ‘is-ought’ inference, and if it is considered to be non-normative, then (2) is an example of an ‘is-ought’ inference. So, one of them dichotomically represents a violation of Hume’s thesis in Prior’s terms. Prior concluded from this paradox that Hume’s ‘is-ought thesis’ is simply false (see Prior 1960: 206)[^prior-1960]: one *can* simply derive conclusions which are ethical starting from premises which have no ethical character.
 
@@ -51,7 +52,7 @@ The simplest connection between physical necessity and logical necessity that co
 
 The resulting logic **KT**$^{\boxdot}$ is axiomatized by the well-known axioms and rules of **KT** for both modalities in addition to the bridge axiom above, and is semantically characterized by Kripke frames with two accessibility relations, requiring that the accessibility relation for physical necessity is included in the other.
 
-Not only bimodal, but multimodal (also called polymodal) logics, are standard in the literature. A typical case is the logic of knowledge (or epistemic logic), usually endowed with modal operators $K_{1},K_{2},\ldots,K_{m}$ representing the knowledge of $m$ agents (or “knowers”). The formula $K_{i}\alpha$ means “agent $i$ knows *α*”, and the language is able to express, for instance, “$i$ knows that $j$ does not know that $i$ knows $p$” by means of $K_{i}\neg K_{j}K_{i}p$. No additional mixing principles are mandatory for the combined logic of many agents, but bridge axioms may, of course, be added. A detailed discussion about modal systems combining different modalities, as well as their philosophical interpretations, can be found in the entry on philosophical aspects of multi-modal logic.
+Not only bimodal, but multimodal (also called polymodal) logics, are standard in the literature. A typical case is the logic of knowledge (or epistemic logic), usually endowed with modal operators $K_{1},K_{2},\ldots,K_{m}$ representing the knowledge of $m$ agents (or “knowers”). The formula $K_{i}\alpha$ means “agent $i$ knows *α*”, and the language is able to express, for instance, “$i$ knows that $j$ does not know that $i$ knows $p$” by means of $K_{i}\neg K_{j}K_{i}p$. No additional mixing principles are mandatory for the combined logic of many agents, but bridge axioms may, of course, be added. A detailed discussion about modal systems combining different modalities, as well as their philosophical interpretations, can be found in the entry on [philosophical aspects of multi-modal logic](../p/phil-multimodallogic.md).
 
 The interest of studying combinations of logics may thus be seen as a reflection of the pluralist view in contemporary logical research. Indeed, this kind of bridge axioms can, in principle, connect completely distinct logics. Van Benthem (2006)[^benthem-2006][^benthem-2006-2] suggests that combining logics may lead to the emergence of new phenomena, depending on the mode of combination, and moreover, it may work as an inspiration (and perhaps as a model) for the study of combining epistemic notions. He even suggests that the compartmentalization of logic into subfields as ‘modal’, ‘temporal’, ‘epistemic’, ‘doxastic’, ‘erotetic’ or ‘deontic’ logic has been harmful to philosophical logic.
 
@@ -127,16 +128,16 @@ Fusion, even if it is a very natural method for combining modal logics, however,
 
 Another early method for combining (modal) logics is the so-called *product of modal logics*. This mechanism, independently introduced in Segerberg 1973 and in Šehtman 1978, is appropriate to represent time-space information. Given two modal logics ${{\cal L}}_1$ and ${{\cal L}}_2$ as above, the product ${{\cal L}}_1 \times {{\cal L}}_2$ is the bimodal logic over the mixed signature (endowed with two boxes) characterized by the class of Kripke structures of the form $$\langle W_1\times W_2,S_1,S_2,V_1 \times V_2 \rangle$$ defined from Kripke models $\langle W_1,R_1,V_1\rangle$ and $\langle W_2,R_2,V_2\rangle$ for ${{\cal L}}_1$ and ${{\cal L}}_2$, respectively. The accessibility relations $S_1,S_2\subseteq ( W_1 \times W_2) \times (W_1 \times W_2)$ are defined as follows:
 
-- $\langle u_1,u_2\rangle S_1 \langle w_1,w_2 \rangle$ iff $u_1 R_1 w_1$ and $u_2=w_2$;
-- $\langle u_1,u_2\rangle S_2 \langle w_1,w_2 \rangle$ iff $u_2 R_2 w_2$ and $u_1=w_1$;
-- $(V_1 \times V_2)(p)=V_1(p) \times V_2(p)$.
+* $\langle u_1,u_2\rangle S_1 \langle w_1,w_2 \rangle$ iff $u_1 R_1 w_1$ and $u_2=w_2$;
+* $\langle u_1,u_2\rangle S_2 \langle w_1,w_2 \rangle$ iff $u_2 R_2 w_2$ and $u_1=w_1$;
+* $(V_1 \times V_2)(p)=V_1(p) \times V_2(p)$.
 
 A somewhat surprising feature of the product of modal logics is that some new interactions between modalities arise. These new valid formulas are a sort of bridge principles (recall section 1). Using the standard notation $\lozenge_1 \varphi$ for $\neg \square_1 \neg \varphi$ (and analogously for $\lozenge_2$) for the possibility operator, the following bridge principles are always valid in the product logic:
 
-- $(\lozenge_1\lozenge_2 p \to \lozenge_2\lozenge_1 p )$ Commutativity 1;
-- $(\lozenge_2\lozenge_1 p \to \lozenge_1\lozenge_2 p )$ Commutativity 2;
-- $(\lozenge_1\square_2 p \to \square_2\lozenge_1 p )$ Church-Rosser property 1;
-- $(\lozenge_2\square_1 p \to \square_1\lozenge_2 p )$ Church-Rosser property 2.
+* $(\lozenge_1\lozenge_2 p \to \lozenge_2\lozenge_1 p )$ Commutativity 1;
+* $(\lozenge_2\lozenge_1 p \to \lozenge_1\lozenge_2 p )$ Commutativity 2;
+* $(\lozenge_1\square_2 p \to \square_2\lozenge_1 p )$ Church-Rosser property 1;
+* $(\lozenge_2\square_1 p \to \square_1\lozenge_2 p )$ Church-Rosser property 2.
 
 Due to such interactions it is not possible to directly obtain the Hilbert calculus for the product of two modal logics, as in the case of fusion. The bridge principles must be explicitly added to the union of the original axiomatics in order to ensure completeness.
 
@@ -160,8 +161,8 @@ $$h_2:\biguplus_{m \in {{\cal M}}_2} W_m \to \biguplus_{m \in {{\cal M}}_1} \{\l
 
 be a pair of transfer mappings. For simplicity, we assume that the sets of worlds $W_m$ of $m\in {{\cal M}}_1$ are pairwise disjoints, and the same holds for ${{\cal M}}_2.$ Given $m\in {{\cal M}}_1 \cup {{\cal M}}_2$, $w\in W_m$ and a formula *φ* in the fibred language, the satisfaction of *φ* in $\langle h_1,h_2,m,w\rangle$, denoted by $\langle h_1,h_2,m,w\rangle\Vdash \varphi$, is defined recursively as usual whenever the main connective of *φ* is Boolean ($\neg$ or $\to$), or when *φ* is atomic. For the modalities, satisfaction is defined as follows: Suppose (without loss of generality) that $m \in {{\cal M}}_1$, and let $h_1(w)=\langle m_2,w_2\rangle$, with $m=\langle W_m,R_m,V_m\rangle$ and $m_2=\langle W_{m_2},R_{m_2},V_{m_2}\rangle$. Then:
 
-- $\langle h_1,h_2,m,w\rangle\Vdash \square_1\varphi$ iff $\langle h_1,h_2,m,w_1\rangle\Vdash \varphi$, for every $w_1$ such that $w R_m w_1$;
-- $\langle h_1,h_2,m,w\rangle\Vdash \square_2\varphi$ iff $\langle h_1,h_2,m_2,w_2\rangle\Vdash \square_2\varphi$ iff $\langle h_1,h_2,m_2,w_3\rangle\Vdash \varphi$, for every $w_3$ such that $w_2 R_{m_2} w_3$.
+* $\langle h_1,h_2,m,w\rangle\Vdash \square_1\varphi$ iff $\langle h_1,h_2,m,w_1\rangle\Vdash \varphi$, for every $w_1$ such that $w R_m w_1$;
+* $\langle h_1,h_2,m,w\rangle\Vdash \square_2\varphi$ iff $\langle h_1,h_2,m_2,w_2\rangle\Vdash \square_2\varphi$ iff $\langle h_1,h_2,m_2,w_3\rangle\Vdash \varphi$, for every $w_3$ such that $w_2 R_{m_2} w_3$.
 
 The definition of $\langle h_1,h_2,m,w\rangle\Vdash \square_i\varphi$ for $i=1,2$ and $m \in {{\cal M}}_2$ is analogous.
 
@@ -169,13 +170,13 @@ Then, $\langle h_1,h_2\rangle$ satisfies *φ*, denoted by $\langle h_1,h_2\rangl
 
 For instance, given $h_1, h_2$ as above, let $\langle W_2,R_2,V_2\rangle \in {{\cal M}}_2$ and $w_2\in W_2$ such that $h_2(w_2)= \langle \langle W_1,R_1,V_1\rangle,w_1\rangle$. Then:
 
-- $\langle h_1,h_2,\langle W_2,R_2,V_2\rangle,w_2\rangle \Vdash \square_1 \square_2 \neg p$
-- iff $\langle h_1,h_2,\langle W_1,R_1,V_1\rangle,w_1\rangle \Vdash \square_1 \square_2 \neg p$
-- iff $\langle h_1,h_2,\langle W_1,R_1,V_1\rangle,w'_1\rangle \Vdash \square_2 \neg p$, for every $w'_1$ such that $w_1 R_1 w'_1$.
+* $\langle h_1,h_2,\langle W_2,R_2,V_2\rangle,w_2\rangle \Vdash \square_1 \square_2 \neg p$
+* iff $\langle h_1,h_2,\langle W_1,R_1,V_1\rangle,w_1\rangle \Vdash \square_1 \square_2 \neg p$
+* iff $\langle h_1,h_2,\langle W_1,R_1,V_1\rangle,w'_1\rangle \Vdash \square_2 \neg p$, for every $w'_1$ such that $w_1 R_1 w'_1$.
 
 Suppose that $h_1(w'_1)= \langle \langle W'_2,R'_2,V'_2\rangle,w'_2\rangle$. Then, the latter is valid iff
 
-- $\langle h_1,h_2,\langle W'_2,R'_2,V'_2\rangle,w'_2\rangle \Vdash \square_2 \neg p$,
+* $\langle h_1,h_2,\langle W'_2,R'_2,V'_2\rangle,w'_2\rangle \Vdash \square_2 \neg p$,
 
 for every $w'_1$ such that $w_1 R_1 w'_1$; i.e., for every $w'_1$ such that $w_1 R_1 w'_1$ and for every $w''_2$ such that $w'_2 R'_2 w''_2$, $\langle h_1,h_2,\langle W'_2,R'_2,V'_2\rangle,w''_2\rangle \Vdash \neg p$. This is equivalent to saying that, for every $w'_1$ such that $w_1 R_1 w'_1$ and for every $w''_2$ such that $w'_2 R'_2 w''_2$, $w''_2 \not\in V'_2(p)$.
 
@@ -225,11 +226,11 @@ $$\begin{array}{|c|c|c|c|} \hline \wedge & T & t & F \\ \hline T & t & t & F \\ 
 
 Let $\{f_i\}_{i\in I}$ be the family of all the mappings $f:L(C)\to L(C_1)$ satisfying clauses $(tr0)$, $(tr1)$, $(tr2)$, $(tr3)$ and $(tr4)$ below.
 
-- (tr0) $f(p)= p \ \textrm{ for } p \textrm{ a propositional variable;}$
-- (tr1) $f(\neg\varphi) \in \{\neg_1 f(\varphi), \neg_2 f(\varphi)\}$;
-- (tr2) $f(\varphi\#\psi) = (f(\varphi)\#f(\psi)), \textrm{ for } \# \in \{\land,\lor,\rightarrow\}$;
-- (tr3) $f({\circ}\varphi) \in \{{\circ}_1 f(\varphi), {\circ}_2 f(\varphi), {\circ}_3 f(\varphi)\}$;
-- (tr4) if $f(\neg\varphi)=\neg_2 f(\varphi)$ then $f({\circ}\varphi)={\circ}_1 f(\varphi)$.
+* (tr0) $f(p)= p \ \textrm{ for } p \textrm{ a propositional variable;}$
+* (tr1) $f(\neg\varphi) \in \{\neg_1 f(\varphi), \neg_2 f(\varphi)\}$;
+* (tr2) $f(\varphi\#\psi) = (f(\varphi)\#f(\psi)), \textrm{ for } \# \in \{\land,\lor,\rightarrow\}$;
+* (tr3) $f({\circ}\varphi) \in \{{\circ}_1 f(\varphi), {\circ}_2 f(\varphi), {\circ}_3 f(\varphi)\}$;
+* (tr4) if $f(\neg\varphi)=\neg_2 f(\varphi)$ then $f({\circ}\varphi)={\circ}_1 f(\varphi)$.
 
 The family of mappings $\{f_i\}_{i\in I}$ can be shown to define a *PTS* which characterizes **bC** in a decidable way (see Carnielli *et al*. 2008)[^carnielli-2008]. As an example, it can be easily checked that $\varphi\wedge\neg\varphi\to\neg{\circ}\varphi$ is a theorem of **bC**: just consider all its finitely many translations and test that all of them are three-valued tautologies. On the other hand, $(\neg(\varphi\wedge\neg\varphi)\to{\circ}\varphi)$ is not a theorem of **bC**, which can be promptly verified by showing that at least one of its translations is not a tautology using the three-valued tables above. For an alternative *PTS* characterization of **bC** and related logics see Marcos 2008.
 
@@ -341,20 +342,16 @@ These examples illustrate the advantages of using category theory and their tool
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-combining). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-combining/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-combining&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-combining/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-combining" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-combining/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-combining&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-combining/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [FroCoS: Frontiers of Combining Systems](http://combination.cs.uiowa.edu/frocos/)
-- [Combination Methods in Automated Reasoning](http://combination.cs.uiowa.edu/)
+* [FroCoS: Frontiers of Combining Systems](http://combination.cs.uiowa.edu/frocos/)
+* [Combination Methods in Automated Reasoning](http://combination.cs.uiowa.edu/)
 
 ## Related Entries
 
-category theory | God, arguments for the existence of: moral arguments | Hume, David: moral philosophy | logic: algebraic propositional | logic: classical | logic: deontic | logic: intuitionistic | logic: many-valued | logic: modal | logic: paraconsistent | logic: temporal | logical consequence | multi-modal logic, philosophical aspects of
+[category theory](../c/category-theory.md) | [God, arguments for the existence of: moral arguments](../m/moral-arguments-god.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [logic: algebraic propositional](../l/logic-algebraic-propositional.md) | [logic: classical](../l/logic-classical.md) | [logic: deontic](../l/logic-deontic.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: many-valued](../l/logic-manyvalued.md) | [logic: modal](../l/logic-modal.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [logic: temporal](../l/logic-temporal.md) | [logical consequence](../l/logical-consequence.md) | [multi-modal logic, philosophical aspects of](../p/phil-multimodallogic.md)
 
 [^avron-2001]: Avron, A. and I. Lev, 2001, “Canonical propositional Gentzen-type systems”, in R. Goré, A. Leitsch and T. Nipkow (eds), *Proceedings of the 1st International Joint Conference on Automated Reasoning (IJCAR 2001)*, volume 2083 of *Lecture Notes in Artificial Intelligence*, Berlin: Springer Verlag, pp. 529–544.
 

@@ -1,4 +1,5 @@
 # Jean François Lyotard
+
 **First published Fri Sep 21, 2018**
 
 *Gratton, Peter*
@@ -113,11 +114,7 @@ Lyotard’s writings have been seen as paradigmatic of the excesses of “high t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lyotard). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lyotard/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lyotard&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/lyotard/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lyotard" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lyotard/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lyotard&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/lyotard/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -125,7 +122,7 @@ Lyotard’s writings have been seen as paradigmatic of the excesses of “high t
 
 ## Related Entries
 
-Althusser, Louis | Arendt, Hannah | deconstruction | Deleuze, Gilles | Derrida, Jacques | Freud, Sigmund | Heidegger, Martin | Husserl, Edmund | Kant, Immanuel | Levinas, Emmanuel | Marx, Karl | Nietzsche, Friedrich | phenomenology | postmodernism | speech acts | Wittgenstein, Ludwig
+[Althusser, Louis](../a/althusser.md) | [Arendt, Hannah](../a/arendt.md) | deconstruction | [Deleuze, Gilles](../d/deleuze.md) | [Derrida, Jacques](../d/derrida.md) | Freud, Sigmund | [Heidegger, Martin](../h/heidegger.md) | [Husserl, Edmund](../h/husserl.md) | [Kant, Immanuel](../k/kant.md) | [Levinas, Emmanuel](../l/levinas.md) | [Marx, Karl](../m/marx.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [phenomenology](../p/phenomenology.md) | [postmodernism](../p/postmodernism.md) | [speech acts](../s/speech-acts.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 [^la-1954]: *La phénoménologie*, Paris: Presses Universitaires de France, 1954 (*Phenomenology*, translated Brian Beakley, Albany, NY: State University of New York Press, 1991).
 

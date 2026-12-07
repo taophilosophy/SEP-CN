@@ -2,7 +2,7 @@
 
 > （《lewis-metaphysics》词条补充材料，源：plato.stanford.edu/entries/lewis-metaphysics/humean-supervenience.html）
 
-#### Supplement to David Lewis’s Metaphysics
+## Supplement to David Lewis’s Metaphysics
 
 ## The Contingency of Humean Supervenience
 
@@ -41,7 +41,6 @@ And now, finally, it must be remembered that a HS-friendly account of laws of na
 Intuition will rebel, of course. And one can easily imagine words such as the following, aimed at helping the rebellion along: “Look, you agree that there can be a single world—call it $w$—containing both a spinning sphere and a stationary sphere. So now just *remove* the spinning sphere. Along with it, remove anything else (other than the stationary sphere) that might serve as a landmark. That gives you world $w_1$. Go back to $w$, and remove the *stationary* sphere, along with any landmarks; that gives you $w_2$. Since we’ve removed the landmarks, we cannot say that the spheres in $w_1$ and $w_2$ are in different locations (so that we have a difference in the local arrangement of qualities, after all). So, according to HS, they must be exactly the same. But they’re not: in one the sphere is rotating; in the other it isn’t.”
 
 The proper response is to ask whether it has been granted that facts about motion *just are* a certain kind of nomological fact. If not, then the dispute really lies elsewhere—for example, our interlocutor must hold that the defender of HS has *already* made a mistake, in his description of a Newtonian particle world. But if so, then the argument involves a tacit assumption that one can *hold fixed the laws of nature*, while moving from $w$ to $w_1$ and $w_2$. That may be true, on a conception of laws of nature that holds that they are something *more* than mere patterns in the non-modal phenomena. But that is not a conception the defender of HS can endorse. And so again, the real dispute lies elsewhere. The idea that the critic of HS gets some *special* traction from the spinning sphere argument is simply confused. Had Lewis seen this, he could have said that the argument is no stronger than the various direct attacks to be found in the literature on his HS-friendly account of laws of nature. We will leave consideration of those attacks for the companion article; for now, the important lesson is that the only *good* reason we have seen so far to reject HS in its strong form consists in the possibility that nature might admit more perfectly natural relations than the purely spatiotemporal.
-
 
 ## Notes（原文脚注，引自主文）
 

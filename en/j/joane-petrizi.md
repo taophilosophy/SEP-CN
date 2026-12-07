@@ -1,4 +1,5 @@
 # Joane Petrizi
+
 **First published Tue Aug 29, 2006; substantive revision Sat Dec 27, 2025**
 
 *Iremadze, Tengiz*
@@ -75,11 +76,7 @@ The first volume of Petrizi’s Proclus work (*The Elementatio theologica of the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=joane-petrizi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/joane-petrizi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=joane-petrizi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/joane-petrizi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=joane-petrizi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/joane-petrizi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=joane-petrizi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/joane-petrizi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -87,7 +84,7 @@ The first volume of Petrizi’s Proclus work (*The Elementatio theologica of the
 
 ## Related Entries
 
-Neoplatonism | Proclus
+[Neoplatonism](../n/neoplatonism.md) | [Proclus](../p/proclus.md)
 
 [^joane-1937]: Joane Petrizi, *Interpretation of the “Elementatio theologica” of Proclus*, ed. and with a study by Sh. Nutsubidze and S. Kaukhchishvili (Opera II), Tbilisi 1937 (in Old Georgian).
 

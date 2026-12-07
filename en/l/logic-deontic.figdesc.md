@@ -2,7 +2,7 @@
 
 > （《logic-deontic》词条补充材料，源：plato.stanford.edu/entries/logic-deontic/figdesc.html）
 
-#### Supplement to Deontic Logic
+## Supplement to Deontic Logic
 
 ## Long descriptions for some figures in Deontic Logic
 
@@ -10,10 +10,10 @@
 
 A square with the four corners labeled in clockwise order as Necessary, Impossible, Non-Necessary, and Possible. The legend describes four types of lines:
 
-- Implication [arrowed line],
-- Contraries [dotted blue line],
-- Subcontraries [green line],
-- Contradictories [dashed purple lines].
+* Implication [arrowed line],
+* Contraries [dotted blue line],
+* Subcontraries [green line],
+* Contradictories [dashed purple lines].
 
 Implication lines connect Necessary to Possible and Impossible to Non-Necessary. A Contraries line connects Necessary and Impossible. A Subcontraries line connects Possible and Non-Necessary. Contradictories lines connect Necessary and Non-Necessary and also Impossible and Possible.
 
@@ -34,25 +34,25 @@ A hexagon with the corners labeled clockwise as
 
 Using the same legend as figure 2, the following lines connect each corner to all the others
 
-- Implication [arrowed line],
-- $\OB p$ (corner 1) to $\NO p$ (corner 3)
-- $\OB p$ (corner 1) to $\PE p$ (corner 5)
-- $\IM p$ (corner 2) to $\NO p$ (corner 3)
-- $\IM p$ (corner 2) to $\OM p$ (corner 4)
-- $\OP p$ (corner 6) to $\OM p$ (corner 4)
-- $\OP p$ (corner 6) to $\PE p$ (corner 5)
-- Contraries [dotted blue line],
-- $\OB p$ and $\IM p$ (corners 1 and 2)
-- $\OB p$ and $\OP p$ (corners 1 and 6)
-- $\IM p$ and $\OP p$ (corners 2 and 6)
-- Subcontraries [green line],
-- $\NO p$ and $\OM p$ (corners 3 and 4)
-- $\NO p$ and $\PE p$ (corners 3 and 5)
-- $\PE p$ and $\OM p$ (corners 4 and 5)
-- Contradictories [dashed purple lines].
-- $\OB p$ and $\OM p$ (corners 1 and 4)
-- $\IM p$ and $\PE p$ (corners 2 and 5)
-- $\NO p$ and $\OP p$ (corners 3 and 6)
+* Implication [arrowed line],
+* $\OB p$ (corner 1) to $\NO p$ (corner 3)
+* $\OB p$ (corner 1) to $\PE p$ (corner 5)
+* $\IM p$ (corner 2) to $\NO p$ (corner 3)
+* $\IM p$ (corner 2) to $\OM p$ (corner 4)
+* $\OP p$ (corner 6) to $\OM p$ (corner 4)
+* $\OP p$ (corner 6) to $\PE p$ (corner 5)
+* Contraries [dotted blue line],
+* $\OB p$ and $\IM p$ (corners 1 and 2)
+* $\OB p$ and $\OP p$ (corners 1 and 6)
+* $\IM p$ and $\OP p$ (corners 2 and 6)
+* Subcontraries [green line],
+* $\NO p$ and $\OM p$ (corners 3 and 4)
+* $\NO p$ and $\PE p$ (corners 3 and 5)
+* $\PE p$ and $\OM p$ (corners 4 and 5)
+* Contradictories [dashed purple lines].
+* $\OB p$ and $\OM p$ (corners 1 and 4)
+* $\IM p$ and $\PE p$ (corners 2 and 5)
+* $\NO p$ and $\OP p$ (corners 3 and 6)
 
 ### Figure 6 description
 

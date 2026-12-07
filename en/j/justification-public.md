@@ -1,4 +1,5 @@
 # Public Justification
+
 **First published Tue Feb 27, 1996; substantive revision Fri Dec 2, 2022**
 
 *Vallier, Kevin*
@@ -135,10 +136,7 @@ Shareability rules out convergence approaches to public justification, and citiz
 
 Intelligibility, Accessibility, and Shareability are the three core standards of justificatory reasons in the public justification literature. They can be grouped together in a diagram:
 
-|   | *Unshared Standards* | *Shared Standards* |
-| --- | --- | --- |
-| *Unshared Reasons* | Intelligibility | Accessibility |
-| *Shared Reasons* | X | Shareability |
+<table> <thead> <tr> <td>&nbsp;</td> <th class="nw"><em>Unshared Standards</em></th> <th class="nw"><em>Shared Standards</em></th> </tr> </thead> <tbody> <tr> <th class="nw"><em>Unshared Reasons</em></th> <td>Intelligibility</td> <td>Accessibility</td> </tr> <tr> <th><em>Shared Reasons</em></th> <td>X</td> <td>Shareability</td> </tr> </tbody> </table>
 
 The bottom left quadrant is open—public reason liberals never advocate shared reasons and unshared evaluative standards. There are two reasons for this. First, sharing evaluative standards is more common than sharing reasons. So if reasons are shared, evaluative standards should be too. Second, evaluative standards help to individuate and distinguish between reasons. So it’s not clear we could determine which reasons are shared if evaluative standards are not shared.
 
@@ -184,9 +182,9 @@ Public reason liberals share something like the standard conception of reasonabl
 
 ### 2.5 Scope of the Public
 
-The scope of the public determines who to idealize. Public justification theorists typically identify the public with members of a traditional nation-state. Theorists do this to simplify, but also due to an implicit nationalism. Rawls confined his theory of justice to members of a nation, though he later developed an account of public justification for global matters (2002). This matter is left to debates about nationalism and cosmopolitanism (see the entries on nationalism and cosmopolitanism).
+The scope of the public determines who to idealize. Public justification theorists typically identify the public with members of a traditional nation-state. Theorists do this to simplify, but also due to an implicit nationalism. Rawls confined his theory of justice to members of a nation, though he later developed an account of public justification for global matters (2002). This matter is left to debates about nationalism and cosmopolitanism (see the entries on [nationalism](../n/nationalism.md) and [cosmopolitanism](../c/cosmopolitanism.md)).
 
-Public reason liberals tend to leave future generations out of the public (though see the entry on intergenerational justice). Some theorists, like Gauthier, confine public justification to persons capable of cooperation. But most theorists apply public justification to all citizens.
+Public reason liberals tend to leave future generations out of the public (though see the entry on [intergenerational justice](../j/justice-intergenerational.md)). Some theorists, like Gauthier, confine public justification to persons capable of cooperation. But most theorists apply public justification to all citizens.
 
 ### 2.6 Modalities of Public Justification
 
@@ -194,7 +192,7 @@ The PJP can also specify which social processes establish public justification. 
 
 #### 2.6.1 Discursive
 
-Discursive theories understand public justification as generating agreement among disputants through a process of real discourse under just and fair social institutions. Such views divide into Habermasian and pragmatist theories (Talisse 2005; Misak 2000)[^misak-2000][^talisse-2005]. We can outline the discursive view by reviewing Habermas’s account (see the entry on Jürgen Habermas).
+Discursive theories understand public justification as generating agreement among disputants through a process of real discourse under just and fair social institutions. Such views divide into Habermasian and pragmatist theories (Talisse 2005; Misak 2000)[^misak-2000][^talisse-2005]. We can outline the discursive view by reviewing Habermas’s account (see the entry on [Jürgen Habermas](../h/habermas.md)).
 
 Habermas holds (1999, 68) that “the justification of norms and commands requires that a real discourse be carried out.” The only way to achieve public justification is through free argumentation. Such argumentation convinces citizens to recognize the claims others make on them. For $A$ to make a legitimate claim on $B$, $A$ must submit his claim to $B$’s critique. The discursive process forms each individual’s conception of her interests and commitments. Habermas calls this process “will formation.” Personal opinions can change and then produce a rational consensus. Habermas idealizes in this way to define a conception of the reasonable. Citizens take a discursive, moral point of view. Their goal is to reach a rational consensus about the interests of the public. (For details about how idealized discourse proceeds, see Habermas 1999, 65–6.)[^habermas-1999]
 
@@ -240,7 +238,7 @@ Now we inquire into the foundations of the PJP. Why should anyone accept it? The
 
 Watson and Hartley (2018) rest public justification on respect for persons and reciprocity. Vallier (2019, 2020)[^vallier-2019][^vallier-2020] grounds a PJP in the value of social trust or trust between members of society (though see Tahzib 2021)[^tahzib-2021]. Neo-Hobbesian views have seen a revival in the work of Moehler (2018)[^moehler-2018] and Vanderschraaf (2018)[^vanderschraaf-2018]; they have much more developed theories of instrumental rationality as a basis for public justification.
 
-For space purposes, I omit a discussion of these foundations, as it would only recapitulate the argument found in the entry on public reason.
+For space purposes, I omit a discussion of these foundations, as it would only recapitulate the argument found in the entry on [public reason](../p/public-reason.md).
 
 A related foundational question asks who merits a public justification in the first place (this question relates to the question of the scope of public justification, but is logically prior to it). Quong (2011, 137–160)[^quong-2011] applies public justification to an idealized constituency of reasonable people. Gaus (2011, 232–268)[^gaus-2011] directs public justification to actual persons; their justifying reasons are those that survive moderate idealization. Quong calls his view the “internal conception” of political liberalism. He contrasts it with the “external conception.” The external conception directs public justification to natural persons as they are. But few public reason liberals adopt the external view. The Gausian model appeals to a limited idealization, not none. The internal conception has been subject to several criticisms. (Gaus 2012, Billingham 2017a, Vallier 2017)[^billingham-2017a][^gaus-2012][^gaus-2017][^vallier-2017]. But theorists also criticize the Gausian approach (Enoch 2013, Quong 2014)[^enoch-2013][^quong-2014].
 
@@ -258,7 +256,7 @@ The PJP ties itself to two essential concepts: publicity and stability. A law th
 
 ### 5.1 Publicity
 
-For Rawls, “public justification” occurs when a well-ordered society achieves “full publicity.” Full publicity contains three levels (see the entry on publicity). The first level occurs when public principles of justice effectively regulate society. Rawls (2005, 66)[^rawls-2005]: “citizens accept and know that others likewise accept those principles, and this in turn is publicly recognized.” Each person sees society’s basic structure as justified by shared reasoning.
+For Rawls, “public justification” occurs when a well-ordered society achieves “full publicity.” Full publicity contains three levels (see the entry on [publicity](../p/publicity.md)). The first level occurs when public principles of justice effectively regulate society. Rawls (2005, 66)[^rawls-2005]: “citizens accept and know that others likewise accept those principles, and this in turn is publicly recognized.” Each person sees society’s basic structure as justified by shared reasoning.
 
 The second level requires that citizens of a well-ordered society have shared beliefs. In particular, they believe that all can accept the first principles of justice. Their evaluations draw on “general beliefs about human nature” and how institutions work (67).
 
@@ -372,7 +370,7 @@ In recent years, consensus theorists have pushed back against convergence views 
 
 Theorists often use public justification to address important applied questions. Applied questions concern religion in liberal democracies, religious exemptions, feminism, marriage policy, environmental issues, healthy eating policies, and even public reason and Confucianism. Applied issues are the order of the day in much of the literature.
 
-On the religion in politics literature, see the entry on religion and political theory. Also, see literature reviews in March 2013, Vallier 2014, and Bailey and Gentile 2014. While many public reason liberals have moved away from a restraint-based approach to religion in public life (Gaus and Vallier 2009, Laborde 2017, newer work defends such principles (Watson and Hartley 2018)[^watson-2018]. Some even focus public reason on discourse, setting public justification aside (Leland 2019)[^leland-2019]. Still other theorists have focused on developing principles of restraint appropriate for managing partisanship and the conduct of political parties (Bonotti 2017)[^bonotti-2017].
+On the religion in politics literature, see the entry on [religion and political theory](../r/religion-politics.md). Also, see literature reviews in March 2013, Vallier 2014, and Bailey and Gentile 2014. While many public reason liberals have moved away from a restraint-based approach to religion in public life (Gaus and Vallier 2009, Laborde 2017, newer work defends such principles (Watson and Hartley 2018)[^watson-2018]. Some even focus public reason on discourse, setting public justification aside (Leland 2019)[^leland-2019]. Still other theorists have focused on developing principles of restraint appropriate for managing partisanship and the conduct of political parties (Bonotti 2017)[^bonotti-2017].
 
 We have seen the rapid expansion of the literature on public reason and religious exemptions, brought into clear focus in Cecile Laborde’s (2017)[^laborde-2017] work. (Also see Bespalov 2019.)[^bespalov-2019] Some of the exemption literature extends into medical exemptions. See McConnell and Card 2019.
 
@@ -392,19 +390,15 @@ We have also seen the introduction of new formal methods into public reason, suc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justification-public). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justification-public/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justification-public&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/justification-public/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justification-public" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justification-public/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justification-public&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justification-public/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Legal Theory Lexicon: Public Reason](http://lsolum.typepad.com/legaltheory/2008/01/legal-theory-le.html).
+* [Legal Theory Lexicon: Public Reason](http://lsolum.typepad.com/legaltheory/2008/01/legal-theory-le.html).
 
 ## Related Entries
 
-Habermas, Jürgen | legitimacy, political | liberalism | perfectionism, in moral and political philosophy | publicity | public reason | Rawls, John | religion: and political theory | social contract: contemporary approaches to
+[Habermas, Jürgen](../h/habermas.md) | [legitimacy, political](../l/legitimacy.md) | [liberalism](../l/liberalism.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [publicity](../p/publicity.md) | [public reason](../p/public-reason.md) | [Rawls, John](../r/rawls.md) | [religion: and political theory](../r/religion-politics.md) | [social contract: contemporary approaches to](../c/contractarianism-contemporary.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Louis de La Forge
+
 **First published Tue Nov 15, 2011; substantive revision Tue Oct 15, 2019**
 
 *Sangiacomo, Andrea, Clarke, Desmond*
@@ -177,19 +178,15 @@ From a historical point of view, La Forge’s emphasis on the non-transfer argum
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=la-forge). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/la-forge/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=la-forge&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/la-forge/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=la-forge" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/la-forge/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=la-forge&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/la-forge/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Occasionalism](http://www.iep.utm.edu/occasion/), by Jason Jordan (U. Oregon), in the *Internet Encyclopedia of Philosophy*.
+* [Occasionalism](http://www.iep.utm.edu/occasion/), by Jason Jordan (U. Oregon), in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Arnauld, Antoine | Cavendish, Margaret Lucas | Cordemoy, Géraud de | Descartes, René | Descartes, René: modal metaphysics | Le Grand, Antoine | Malebranche, Nicolas | occasionalism | Regius, Henricus | Sturm, Johann
+[Arnauld, Antoine](../a/arnauld.md) | [Cavendish, Margaret Lucas](../m/margaret-cavendish.md) | [Cordemoy, Géraud de](../c/cordemoy.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [Le Grand, Antoine](../l/legrand.md) | [Malebranche, Nicolas](../m/malebranche.md) | [occasionalism](../o/occasionalism.md) | [Regius, Henricus](../h/henricus-regius.md) | [Sturm, Johann](../j/johann-sturm.md)
 
 ### Acknowledgments
 

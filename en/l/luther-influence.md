@@ -1,4 +1,5 @@
 # Luther’s Influence on Philosophy
+
 **First published Wed Jul 22, 2020; substantive revision Thu Jan 16, 2025**
 
 *Stern, Robert, Leppin, Volker*
@@ -129,7 +130,7 @@ In response, however, Feuerbach argues that is a superficial reading, as the rol
 
 from which Feuerbach takes Luther to be agreeing with him, that “God is a word the sole meaning of which is ‘man’” (1844 [1967: 50]), and thus to be foreshadowing Feuerbach’s own anthropological turn.
 
-Turning now to Marx, Engels and others in the broadly Marxist tradition, their central concern was a focus on Luther’s historical impact as a revolutionary and social reformer, which seemed to be compromised by Luther’s role in the Peasants’ Revolt (see sections 1 and 5 of the entry on Luther). In his study of the Revolt, Engels in particular drew parallels with the situation leading up to the German revolutions of 1848–49, casting Luther as a “middle-class” reformer unable to sustain the radicalism he had unleashed, which Engels (and later Bloch) took to be better represented in “plebeian revolutionary” Thomas Müntzer (c. 1489–1525), who Luther had declared to be an instrument of Satan, and who was tortured and executed after the battle of Frankenhausen in 1525. A similar suspicion of Luther can also be found in Marcuse, in an essay from 1936 written after Marcuse’s exile from Germany to the United States, and so this time against the background of the growing authoritarianism of Nazism (which itself often glorified Luther). Without explicitly making the connection, in this context Marcuse accuses Luther of relegating Christian freedom to the inner sphere,[^note-37] leaving the outer world of politics and society as a realm of unfreedom to which the Christian must submit, in deference to worldly authorities which Luther argued could not be challenged—a political quietism which in Marcuse’s context was of course particularly troubling, and which after the war became a source for much criticism (and self-criticism) directed towards the Lutheran Church.
+Turning now to Marx, Engels and others in the broadly Marxist tradition, their central concern was a focus on Luther’s historical impact as a revolutionary and social reformer, which seemed to be compromised by Luther’s role in the Peasants’ Revolt (see sections 1 and 5 of the entry on [Luther](../l/luther.md)). In his study of the Revolt, Engels in particular drew parallels with the situation leading up to the German revolutions of 1848–49, casting Luther as a “middle-class” reformer unable to sustain the radicalism he had unleashed, which Engels (and later Bloch) took to be better represented in “plebeian revolutionary” Thomas Müntzer (c. 1489–1525), who Luther had declared to be an instrument of Satan, and who was tortured and executed after the battle of Frankenhausen in 1525. A similar suspicion of Luther can also be found in Marcuse, in an essay from 1936 written after Marcuse’s exile from Germany to the United States, and so this time against the background of the growing authoritarianism of Nazism (which itself often glorified Luther). Without explicitly making the connection, in this context Marcuse accuses Luther of relegating Christian freedom to the inner sphere,[^note-37] leaving the outer world of politics and society as a realm of unfreedom to which the Christian must submit, in deference to worldly authorities which Luther argued could not be challenged—a political quietism which in Marcuse’s context was of course particularly troubling, and which after the war became a source for much criticism (and self-criticism) directed towards the Lutheran Church.
 
 ## 5. Luther, Heidegger, and Løgstrup
 
@@ -185,11 +186,7 @@ References for Kant are to the Akademie edition given in the margins of most tra
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=luther-influence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/luther-influence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=luther-influence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/luther-influence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=luther-influence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/luther-influence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=luther-influence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/luther-influence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -197,7 +194,7 @@ References for Kant are to the Akademie edition given in the margins of most tra
 
 ## Related Entries
 
-Adorno, Theodor W. | Bayle, Pierre | Feuerbach, Ludwig Andreas | Hamann, Johann Georg | Hegel, Georg Wilhelm Friedrich | Heidegger, Martin | Herder, Johann Gottfried von | Hobbes, Thomas | Jacobi, Friedrich Heinrich | Kant, Immanuel | Kierkegaard, Søren | Leibniz, Gottfried Wilhelm | Luther, Martin | Marcuse, Herbert | Maritain, Jacques | Nietzsche, Friedrich | Novalis [Georg Friedrich Philipp von Hardenberg] | Schelling, Friedrich Wilhelm Joseph von | Wolff, Christian
+[Adorno, Theodor W.](../a/adorno.md) | [Bayle, Pierre](../b/bayle.md) | [Feuerbach, Ludwig Andreas](../l/ludwig-feuerbach.md) | [Hamann, Johann Georg](../h/hamann.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Heidegger, Martin](../h/heidegger.md) | [Herder, Johann Gottfried von](../h/herder.md) | [Hobbes, Thomas](../h/hobbes.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [Kant, Immanuel](../k/kant.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Luther, Martin](../l/luther.md) | [Marcuse, Herbert](../m/marcuse.md) | [Maritain, Jacques](../m/maritain.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Novalis \[Georg Friedrich Philipp von Hardenberg\]](../n/novalis.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 ### Acknowledgments
 

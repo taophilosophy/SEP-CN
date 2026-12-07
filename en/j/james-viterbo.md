@@ -1,4 +1,5 @@
 # James of Viterbo
+
 **First published Thu Aug 18, 2011; substantive revision Wed Jul 22, 2020**
 
 *Côté, Antoine*
@@ -178,11 +179,7 @@ James is dissatisfied with both positions and, as he so often does, endeavors to
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james-viterbo). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/james-viterbo/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=james-viterbo&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/james-viterbo/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james-viterbo" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/james-viterbo/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=james-viterbo&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/james-viterbo/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -190,7 +187,7 @@ James is dissatisfied with both positions and, as he so often does, endeavors to
 
 ## Related Entries
 
-Aquinas, Thomas | Giles of Rome | Godfrey of Fontaines | Henry of Ghent
+[Aquinas, Thomas](../a/aquinas.md) | [Giles of Rome](../g/giles.md) | [Godfrey of Fontaines](../g/godfrey.md) | [Henry of Ghent](../h/henry-ghent.md)
 
 [^abbreviatio-1979]: *Abbreviatio in I Sententiarum Aegidii Romani*, dist. 36. Edited by P. Giustiniani, *Analecta Augustiniana,* 42 (1979): 325–338.
 

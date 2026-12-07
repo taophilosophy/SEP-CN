@@ -1,4 +1,5 @@
 # Justification Logic
+
 **First published Wed Jun 22, 2011; substantive revision Wed Jul 17, 2024**
 
 *Artemov, Sergei, Fitting, Melvin, Studer, Thomas*
@@ -66,10 +67,10 @@ Tracking justifications represents the structure of the Red Barn Example in a wa
 
 According to Brouwer, truth in constructive (intuitionistic) mathematics means the existence of a proof, cf. (Troelstra and van Dalen 1988)[^troelstra-1988]. In 1931–34, Heyting and Kolmogorov gave an informal description of the intended proof-based semantics for intuitionistic logic (Kolmogorov 1932, Heyting 1934)[^heyting-1934][^kolmogorov-1932], which is now referred to as the *Brouwer-Heyting-Kolmogorov (BHK) semantics*. According to the BHK conditions, a formula is ‘true’ if it has a proof. Furthermore, a proof of a compound statement is connected to proofs of its components in the following way:
 
-- a proof of $A \wedge B$ consists of a proof of proposition $A$ and a proof of proposition $B$;
-- a proof of $A \vee B$ is given by presenting either a proof of $A$ or a proof of $B$;
-- a proof of $A \rightarrow B$ is a construction transforming proofs of $A$ into proofs of $B$;
-- falsehood $\bot$ is a proposition which has no proof, $\neg A$ is shorthand for $A \rightarrow \bot$ .
+* a proof of $A \wedge B$ consists of a proof of proposition $A$ and a proof of proposition $B$;
+* a proof of $A \vee B$ is given by presenting either a proof of $A$ or a proof of $B$;
+* a proof of $A \rightarrow B$ is a construction transforming proofs of $A$ into proofs of $B$;
+* falsehood $\bot$ is a proposition which has no proof, $\neg A$ is shorthand for $A \rightarrow \bot$ .
 
 Kolmogorov explicitly suggested that the proof-like objects in his interpretation (“problem solutions”) came from classical mathematics (Kolmogorov 1932)[^kolmogorov-1932]. Indeed, from a foundational point of view it does not make much sense to understand the ‘proofs’ above as proofs in an intuitionistic system which these conditions are supposed to be specifying.
 
@@ -77,11 +78,11 @@ The fundamental value of the BHK semantics is that informally but unambiguously 
 
 In (Gödel 1933)[^gödel-1933], Gödel took the first step towards developing a rigorous proof-based semantics for intuitionism. Gödel considered the classical modal logic $\mathsf{S4}$ to be a calculus describing properties of provability:
 
-- Axioms and rules of classical propositional logic;
-- $\Box ( F \rightarrow G ) \rightarrow ( \Box F \rightarrow \Box G)$;
-- $\Box F \rightarrow F$;
-- $\Box F \rightarrow \Box \Box F$;
-- Rule of necessitation: if $\vdash F$, then $\vdash \Box F$.
+* Axioms and rules of classical propositional logic;
+* $\Box ( F \rightarrow G ) \rightarrow ( \Box F \rightarrow \Box G)$;
+* $\Box F \rightarrow F$;
+* $\Box F \rightarrow \Box \Box F$;
+* Rule of necessitation: if $\vdash F$, then $\vdash \Box F$.
 
 Based on Brouwer’s understanding of logical truth as provability, Gödel defined a translation tr$(F)$ of the propositional formula $F$ in the intuitionistic language into the language of classical modal logic: tr$(F)$ is obtained by prefixing every subformula of $F$ with the provability modality $\Box$. Informally speaking, when the usual procedure of determining classical truth of a formula is applied to tr$(F)$, it will test the provability (not the truth) of each of $F$’s subformulas, in agreement with Brouwer’s ideas. From Gödel’s results and the McKinsey-Tarski work on topological semantics for modal logic, it follows that the translation tr$(F)$ provides a proper embedding of the Intuitionistic Propositional Calculus, $\mathsf{IPC}$, into $\mathsf{S4}$, i.e., an embedding of intuitionistic logic into classical logic extended by the provability operator.
 
@@ -239,8 +240,8 @@ The Factivity Axiom is adopted for justifications that lead to knowledge. Howeve
 
 **Logic of Factive Justifications**:
 
-- $\mathsf{JT}_{0} = \mathsf{J}_{0}$ + Factivity;
-- $\mathsf{JT} = \mathsf{J}$ + Factivity.
+* $\mathsf{JT}_{0} = \mathsf{J}_{0}$ + Factivity;
+* $\mathsf{JT} = \mathsf{J}$ + Factivity.
 
 Systems $\mathsf{JT}_{CS}$ corresponding to Constant Specifications $CS$ are defined as in Section 2.3.
 
@@ -252,8 +253,8 @@ One of the common principles of knowledge is identifying *knowing* and *knowing 
 
 We then define:
 
-- $\mathsf{J4} := \mathsf{J}$ + Positive Introspection;
-- $\mathsf{LP} := \mathsf{JT}$ + Positive Introspection.[^note-3]
+* $\mathsf{J4} := \mathsf{J}$ + Positive Introspection;
+* $\mathsf{LP} := \mathsf{JT}$ + Positive Introspection.[^note-3]
 
 Logics $\mathsf{J4}_{0} , \mathsf{J4}_{CS} , \mathsf{LP}_{0}$, and $\mathsf{LP}_{CS}$ are defined in the natural way (cf. Section 2.3).
 
@@ -267,9 +268,9 @@ In the presence of the Positive Introspection Axiom, one can limit the scope of 
 
 We define the systems:
 
-- $\mathsf{J45} = \mathsf{J4}$ + Negative Introspection;
-- $\mathsf{JD45} = \mathsf{J45}$ + $\neg t : \bot$ ;
-- $\mathsf{JT45} = \mathsf{J45}$ + Factivity
+* $\mathsf{J45} = \mathsf{J4}$ + Negative Introspection;
+* $\mathsf{JD45} = \mathsf{J45}$ + $\neg t : \bot$ ;
+* $\mathsf{JT45} = \mathsf{J45}$ + Factivity
 
 and naturally extend these definitions to $\mathsf{J}45_{CS} , \mathsf{JD}45_{CS}$, and $\mathsf{JT}45_{CS}$.
 
@@ -476,8 +477,8 @@ An $n$-agent possible world justification model is a structure $\langle \mathcal
 
 If $\mathcal{M} = \langle \mathcal{G} , \mathcal{R}_{1}$, …,$\mathcal{R}_{n} , \mathcal{R} , \mathcal{E} , \mathcal{V}\rangle$ is a multi-agent possible world justification model a truth-at-a-world relation, $\mathcal{M} , \Gamma \Vdash X$, is defined with most of the usual clauses. The ones of particular interest are these:
 
-- $\mathcal{M} , \Gamma \Vdash K_{i}X$ if and only if, for every $\Delta \in \mathcal{G}$ with $\Gamma \mathcal{R}_{i} \Delta$, we have that $\mathcal{M} , \Delta \Vdash X$.
-- $\mathcal{M} , \Gamma \Vdash t : X$ if and only if $\Gamma \in \mathcal{E} ( t , X)$ and, for every $\Delta \in \mathcal{G}$ with $\Gamma \mathcal{R} \Delta$, we have that $\mathcal{M} , \Delta \Vdash X$.
+* $\mathcal{M} , \Gamma \Vdash K_{i}X$ if and only if, for every $\Delta \in \mathcal{G}$ with $\Gamma \mathcal{R}_{i} \Delta$, we have that $\mathcal{M} , \Delta \Vdash X$.
+* $\mathcal{M} , \Gamma \Vdash t : X$ if and only if $\Gamma \in \mathcal{E} ( t , X)$ and, for every $\Delta \in \mathcal{G}$ with $\Gamma \mathcal{R} \Delta$, we have that $\mathcal{M} , \Delta \Vdash X$.
 
 The condition $\mathcal{R}_{i} \subseteq \mathcal{R}$ entails the validity of $t : X \rightarrow K_{i}X$, for each agent $i$. If there is only a single agent, and the accessibility relation for that agent is reflexive and transitive, this provides another semantics for $\mathsf{S4LP}$. Whatever the number of agents, each agent accepts explicit reasons as establishing knowledge.
 
@@ -517,11 +518,11 @@ $$ \mathcal{S} = \{w: B, r :B \rightarrow B\} $$
 
 and establish that factivity of $w$, i.e., $w : B \rightarrow B$ is not derivable from $\mathcal{S}$. Here is a possible world justification model $\mathcal{M}$ = $(\mathcal{G} , \mathcal{R} , \mathcal{E} , \mathcal{V})$ in which $\mathcal{S}$ holds but $w : B \rightarrow B$ does not:
 
-- $\mathcal{G} = \{\mathbf{1}\}$,
-- $\mathcal{R} = \varnothing$ ,
-- $\mathcal{V} ( B)$ = $\varnothing$ (and so not-$\mathbf{1} \Vdash B)$,
-- $\mathcal{E} ( t , F)$ = $\{\mathbf{1}\}$ for all pairs $(t , F)$ except $(r , B)$,and
-- $\mathcal{E} ( r , B)$ = $\varnothing$ .
+* $\mathcal{G} = \{\mathbf{1}\}$,
+* $\mathcal{R} = \varnothing$ ,
+* $\mathcal{V} ( B)$ = $\varnothing$ (and so not-$\mathbf{1} \Vdash B)$,
+* $\mathcal{E} ( t , F)$ = $\{\mathbf{1}\}$ for all pairs $(t , F)$ except $(r , B)$,and
+* $\mathcal{E} ( r , B)$ = $\varnothing$ .
 
 It is easy to see that the closure conditions *Application* and *Sum* on $\mathcal{E}$ are fulfilled. At $\mathbf{1} , w : B$ holds, i.e.,
 
@@ -587,19 +588,15 @@ The first two monographs on Justification Logic were published in 2019 (Artemov 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-justification). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-justification/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-justification&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-justification/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-justification" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-justification/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-justification&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-justification/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Justification Logic Bibliography](https://sites.google.com/site/kuznets/justificationlogicbibliography), a complete bibliography of material on justification logic up to February 2014. Maintained by Roman Kuznets.
+* [Justification Logic Bibliography](https://sites.google.com/site/kuznets/justificationlogicbibliography), a complete bibliography of material on justification logic up to February 2014. Maintained by Roman Kuznets.
 
 ## Related Entries
 
-belief, formal representations of | logic: modal | logic: provability
+[belief, formal representations of](../f/formal-belief.md) | [logic: modal](../l/logic-modal.md) | [logic: provability](../l/logic-provability.md)
 
 ### Acknowledgments
 

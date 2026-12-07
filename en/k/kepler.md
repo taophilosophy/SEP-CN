@@ -1,4 +1,5 @@
 # Johannes Kepler
+
 **First published Mon May 2, 2011; substantive revision Sun Sep 14, 2025**
 
 *Di Liscia, Daniel A.*
@@ -143,22 +144,18 @@ Besides psychology and gnoseology, the other main spectrum of questions Kepler d
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kepler). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kepler/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kepler&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kepler/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kepler" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kepler/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kepler&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kepler/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Kepler Biography](https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/), MacTutor, University of St. Andrews.
-- [Biography of Johannes Kepler](http://galileo.rice.edu/sci/kepler.html), The Galileo Project, Rice University.
-- [Kepler’s Planetary Laws](https://mathshistory.st-andrews.ac.uk/HistTopics/Keplers_laws/), by A.E.L. Davis (Imperial College London), in Historical Topics at MacTutor, University of St. Andrews.
-- [Planetary Motion Tackled Kinematically](http://web.archive.org/web/20160515234447/http://www-history.mcs.st-andrews.ac.uk/Extras/Kepler_planetary_motion.html), by A.E.L. Davis (Imperial College London), at MacTutor, University of St. Andrews.
+* [Kepler Biography](https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/), MacTutor, University of St. Andrews.
+* [Biography of Johannes Kepler](http://galileo.rice.edu/sci/kepler.html), The Galileo Project, Rice University.
+* [Kepler’s Planetary Laws](https://mathshistory.st-andrews.ac.uk/HistTopics/Keplers_laws/), by A.E.L. Davis (Imperial College London), in Historical Topics at MacTutor, University of St. Andrews.
+* [Planetary Motion Tackled Kinematically](http://web.archive.org/web/20160515234447/http://www-history.mcs.st-andrews.ac.uk/Extras/Kepler_planetary_motion.html), by A.E.L. Davis (Imperial College London), at MacTutor, University of St. Andrews.
 
 ## Related Entries
 
-Aristotle | Copernicus, Nicolaus | cosmology: and theology | Galileo Galilei | Pythagoreanism
+[Aristotle](../a/aristotle.md) | [Copernicus, Nicolaus](../c/copernicus.md) | [cosmology: and theology](../c/cosmology-theology.md) | [Galileo Galilei](../g/galileo.md) | [Pythagoreanism](../p/pythagoreanism.md)
 
 ### Acknowledgments
 

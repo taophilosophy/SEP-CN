@@ -2,7 +2,7 @@
 
 > （《language-india》词条补充材料，源：plato.stanford.edu/entries/language-india/chronology.html）
 
-#### Supplement to Language and Testimony in Classical Indian Philosophy
+## Supplement to Language and Testimony in Classical Indian Philosophy
 
 ## Approximate Chronology of Indian Philosophers
 
@@ -11,7 +11,7 @@ The chronology is divided into schools of thought.
 ### Grammar
 
 | Fifth century bce | Pāṇini, Yāska |
-| --- | --- |
+| ----------------- | ------------- |
 | Fourth century bce | Vyāḍi, Vājapyāyana |
 | Third century bce | Kātyāyana |
 | Second century bce | Patañjali |
@@ -26,7 +26,7 @@ The chronology is divided into schools of thought.
 ### Mīmāṃsā
 
 | Second century bce | Jaimini |
-| --- | --- |
+| ------------------ | ------- |
 | Fourth century ce | Śabara |
 | Seventh century ce | Kumārila, Prabhākara, Maṇḍanamiśra |
 | Tenth century ce | Pārthasārathi, Vācaspati, Someśvara, Bhavadeva |
@@ -35,7 +35,7 @@ The chronology is divided into schools of thought.
 ### Nyāya-Vaiśeṣika
 
 | Second century bce | Kaṇāda |
-| --- | --- |
+| ------------------ | ------ |
 | Second century ce | Gautama |
 | Fourth century ce | Vātsyāyana |
 | Fifth century ce | Praśastapāda |
@@ -50,17 +50,17 @@ The chronology is divided into schools of thought.
 ### Buddhism
 
 | Fifth century ce | Diṅnāga |
-| --- | --- |
+| ---------------- | ------- |
 | Seventh century ce | Dharmakīrti |
 | Eighth century ce | Śāntarakṣita, Kamalaśīla |
 
 ### Poetics
 
 | Eleventh century ce | Mammaṭa |
-| --- | --- |
+| ------------------- | ------- |
 | Fourteen century ce | Viśvanātha-Kavirāja |
 
 ### Vedānta
 
 | Seventeenth century ce | Dharmarāja-adhvarīndra |
-| --- | --- |
+| ---------------------- | ---------------------- |

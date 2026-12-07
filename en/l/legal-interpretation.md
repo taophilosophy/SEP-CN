@@ -1,4 +1,5 @@
 # Legal Interpretation
+
 **First published Wed Jul 7, 2021**
 
 *Greenberg, Mark*
@@ -85,7 +86,7 @@ On the other hand, as noted, prominent new originalists insist that the term “
 
 Resistance to understanding legal interpretation as the search for a provision’s contribution to the content of the law may be due in some quarters to a tacit assumption that there is no clear line between searching for a provision’s contribution to the law and creating legal norms or finding ways of resolving disputes when there is no applicable first-order law. Although many lawyers and judges seem to be attracted to some version of this assumption, it’s not entirely clear how to make sense of it. On the face of it, the factors and decisions relevant to ascertaining the content of the law are very different from those relevant to fashioning legal norms or to deciding how to resolve disputes not controlled by legal norms.
 
-One possibility is that lawyers and judges have a tendency, encouraged by early 20ᵗʰ century movements like logical empiricism and American legal realism, to confuse uncertainty with indeterminacy. (See the entry on logical empiricism.) There is often uncertainty about how a provision contributes to the content of the law. Any interesting legal interpretation begins from such uncertainty. If one confuses such uncertainty with indeterminacy, then one will conclude that legal interpretation includes cases in which it is indeterminate how the relevant provisions contribute to the content of the law – and therefore that legal interpretation must not be limited to ascertaining the content of the law.
+One possibility is that lawyers and judges have a tendency, encouraged by early 20ᵗʰ century movements like logical empiricism and American legal realism, to confuse uncertainty with indeterminacy. (See the entry on [logical empiricism](../l/logical-empiricism.md).) There is often uncertainty about how a provision contributes to the content of the law. Any interesting legal interpretation begins from such uncertainty. If one confuses such uncertainty with indeterminacy, then one will conclude that legal interpretation includes cases in which it is indeterminate how the relevant provisions contribute to the content of the law – and therefore that legal interpretation must not be limited to ascertaining the content of the law.
 
 A related point is that much legal interpretation seems to involve value judgments. If one assumes a metaphysics of law according to which the content of the law cannot depend on such value judgments – as some legal theorists do – then one will think that legal interpretation must not be merely a search for provisions’ contributions to the law.
 
@@ -135,7 +136,7 @@ Because non-originalism is simply defined as the denial of originalism, it does 
 
 Ronald Dworkin’s influential work yields a distinctive account of legal interpretation. Two points are critical to an understanding of Dworkin’s contribution. First, Dworkin begins from a general theory of creative (as opposed to conversational and scientific) interpretation – one that encompasses, for example, literature, art, and non-legal social practices (1986, 50-51). According to this theory, an interpreter tries to show the object of interpretation in its best light, all things considered, by imposing a point or purpose on it. The best interpretation of an object is the one that makes it the best of its type or genre that it can be. (Dworkin 1986, chapter 2)[^dworkin-1986]. Dworkin uses the term *constructive* *interpretation* for this distinctive type of interpretation (Dworkin, 1986, 52)[^dworkin-1986].
 
-Second, Dworkin’s *law as integrity* theory is primarily a theory of law – of how the content of the law is determined (metaphysically) – rather than a theory of legal interpretation. (See the entry on legal interpretivism.) According to law as integrity, the content of the law is constituted by the best constructive interpretation of the legal system (as well as more specific consequences that follow from those principles) (Dworkin 1986, chap. 7)[^dworkin-1986]. Thus, Dworkinian constructive interpretation figures centrally in his account of what determines the content of the law. Dworkin further argues that the best interpretation of the legal system is the set of principles that best fits and justifies the legal practices, including constitutional provisions, statutes, regulations, and judicial decisions (1986, chaps. 4–10). And he offers a well-known account of the dimensions of fit and justification (1986, especially chapter 7).
+Second, Dworkin’s *law as integrity* theory is primarily a theory of law – of how the content of the law is determined (metaphysically) – rather than a theory of legal interpretation. (See the entry on [legal interpretivism](../l/law-interpretivist.md).) According to law as integrity, the content of the law is constituted by the best constructive interpretation of the legal system (as well as more specific consequences that follow from those principles) (Dworkin 1986, chap. 7)[^dworkin-1986]. Thus, Dworkinian constructive interpretation figures centrally in his account of what determines the content of the law. Dworkin further argues that the best interpretation of the legal system is the set of principles that best fits and justifies the legal practices, including constitutional provisions, statutes, regulations, and judicial decisions (1986, chaps. 4–10). And he offers a well-known account of the dimensions of fit and justification (1986, especially chapter 7).
 
 Thus, despite the importance of interpretation in Dworkin’s work, his focus is on the theory of law, not on legal interpretation as it is understood here. He seems to take for granted that there is little or no space between a theory of law and a theory of legal interpretation. (On the issue of how such theories may come apart, see section 5.2.) Consequently, he assumes that, if he is right that the content of the law is constitutively determined by constructive interpretation, then the best way to *ascertain* a provision’s contribution is to ask which principles best fit and justify the enactment or ratification of the provision.
 
@@ -155,7 +156,7 @@ An obvious question for pluralism is how to resolve conflicts between different 
 
 Pragmatism is most prominently associated with Judge Richard Posner (Posner 1998; 2003; 2008)[^posner-1998].[^note-16] The basic idea is to resolve cases in the way that produces the best results. Constitutional provisions, statutes, judicial decisions, and the like are relevant only to the extent that paying attention to them will yield better results. According to Posner, pragmatism seeks “the best decision having in mind present and future needs, and so does not regard the maintenance of consistency with past decisions as an end in itself, but only as a means for bringing about the best results in the present case” (Posner 1998, 238)[^posner-1998].
 
-Although the pragmatist judge will take into account authoritative texts, he or she does not regard them as binding, but merely as factors that are relevant to what will produce the best results. Given this emphasis on producing the best results going forward, pragmatism gives more weight to empirical matters, including both the specific facts of the controversy and empirical – especially economic – theory than to the authoritative texts (Posner 1998, 238–241)[^posner-1998]. Pragmatism’s attitude towards legal rights and duties thus bears comparison with consequentialist approaches to moral rights and duties. (See the entry on consequentialism.)
+Although the pragmatist judge will take into account authoritative texts, he or she does not regard them as binding, but merely as factors that are relevant to what will produce the best results. Given this emphasis on producing the best results going forward, pragmatism gives more weight to empirical matters, including both the specific facts of the controversy and empirical – especially economic – theory than to the authoritative texts (Posner 1998, 238–241)[^posner-1998]. Pragmatism’s attitude towards legal rights and duties thus bears comparison with consequentialist approaches to moral rights and duties. (See the entry on [consequentialism](../c/consequentialism.md).)
 
 Pragmatism as I have explicated the position is almost never endorsed by judicial opinions and has few advocates among theorists of legal interpretation, though, as Berman (2011, 415)[^berman-2011] notes, some pluralists who emphasize the importance of results, classify themselves as pragmatists (e.g., Eskridge and Frickey 1990)[^eskridge-1990][^eskridge-1990-2].
 
@@ -359,35 +360,31 @@ Although attention to the theory of law is critical to progress in the field of 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-interpretation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/legal-interpretation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=legal-interpretation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/legal-interpretation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-interpretation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/legal-interpretation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=legal-interpretation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/legal-interpretation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Manuscripts
 
-- Greenberg, Mark, 2016, “[Principles of Legal Interpretation](https://philosophy.ucla.edu/wp-content/uploads/2016/08/Principles-of-Legal-Interpretation-2016.pdf),” unpublished manuscript.
-- Neale, Stephen, 2008, “[Textualism with Intent](https://perma.cc/H9NY-5PPV),” unpublished manuscript.
-- –––, 2012, “[Convergentism & the Nature of Law](https://vdocuments.site/nealenature-of-law.html),” paper presented at the Oslo Workshop on the Pragmatics of Legal Language.
+* Greenberg, Mark, 2016, “[Principles of Legal Interpretation](https://philosophy.ucla.edu/wp-content/uploads/2016/08/Principles-of-Legal-Interpretation-2016.pdf),” unpublished manuscript.
+* Neale, Stephen, 2008, “[Textualism with Intent](https://perma.cc/H9NY-5PPV),” unpublished manuscript.
+* –––, 2012, “[Convergentism & the Nature of Law](https://vdocuments.site/nealenature-of-law.html),” paper presented at the Oslo Workshop on the Pragmatics of Legal Language.
 
 ### Court Cases
 
-- [Bond v. United States, 564 U.S. 211 (2011)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep564/usrep564211/usrep564211.pdf)
-- [Bronston v. United States, 409 U.S. 352 (1973)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep409/usrep409352/usrep409352.pdf)
-- [District of Columbia v. Heller, 554 U.S. 570 (2008)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep554/usrep554570/usrep554570.pdf)
-- [Holy Trinity Church v. United States, 143 U.S. 457 (1892)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep143/usrep143457/usrep143457.pdf)
-- [King et al. v. Burwell, 576 U.S. 473 (2015)](https://www.supremecourt.gov/opinions/boundvolumes/576BV.pdf)
-- [Smith v. United States, 508 U.S. 223 (1993)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep508/usrep508223/usrep508223.pdf)
-- [Texas v. United States, 340 F.Supp.3d 579 (N.D. Tex., 2018), argued, No. 19-10011 (5th Cir. July 9, 2019)](https://www.ca5.uscourts.gov/opinions/pub/19/19-10011-CV0.pdf)
-- [United Steelworkers of America v. Weber, 443 U.S. 193 (1979)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep443/usrep443193/usrep443193.pdf)
-- [Yates v. United States, 574 U.S. 528 (2015)](https://www.supremecourt.gov/opinions/boundvolumes/574BV.pdf)
+* [Bond v. United States, 564 U.S. 211 (2011)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep564/usrep564211/usrep564211.pdf)
+* [Bronston v. United States, 409 U.S. 352 (1973)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep409/usrep409352/usrep409352.pdf)
+* [District of Columbia v. Heller, 554 U.S. 570 (2008)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep554/usrep554570/usrep554570.pdf)
+* [Holy Trinity Church v. United States, 143 U.S. 457 (1892)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep143/usrep143457/usrep143457.pdf)
+* [King et al. v. Burwell, 576 U.S. 473 (2015)](https://www.supremecourt.gov/opinions/boundvolumes/576BV.pdf)
+* [Smith v. United States, 508 U.S. 223 (1993)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep508/usrep508223/usrep508223.pdf)
+* [Texas v. United States, 340 F.Supp.3d 579 (N.D. Tex., 2018), argued, No. 19-10011 (5th Cir. July 9, 2019)](https://www.ca5.uscourts.gov/opinions/pub/19/19-10011-CV0.pdf)
+* [United Steelworkers of America v. Weber, 443 U.S. 193 (1979)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep443/usrep443193/usrep443193.pdf)
+* [Yates v. United States, 574 U.S. 528 (2015)](https://www.supremecourt.gov/opinions/boundvolumes/574BV.pdf)
 
 ## Related Entries
 
-assertion | bounded rationality | consequentialism | constitutionalism | empiricism: logical | Grice, Paul | law: and language | legal reasoning: precedent and analogy in | meaning, theories of | naturalism: in legal philosophy | nature of law: interpretivist theories | nature of law: legal positivism | pragmatics
+[assertion](../a/assertion.md) | [bounded rationality](../b/bounded-rationality.md) | [consequentialism](../c/consequentialism.md) | [constitutionalism](../c/constitutionalism.md) | [empiricism: logical](../l/logical-empiricism.md) | [Grice, Paul](../g/grice.md) | [law: and language](../l/law-language.md) | [legal reasoning: precedent and analogy in](../l/legal-reas-prec.md) | [meaning, theories of](../m/meaning.md) | [naturalism: in legal philosophy](../l/lawphil-naturalism.md) | [nature of law: interpretivist theories](../l/law-interpretivist.md) | [nature of law: legal positivism](../l/legal-positivism.md) | [pragmatics](../p/pragmatics.md)
 
 ### Acknowledgments
 

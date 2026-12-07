@@ -1,4 +1,5 @@
 # Laws of Nature
+
 **First published Tue Apr 29, 2003; substantive revision Mon Nov 16, 2020**
 
 *Carroll, John W.*
@@ -167,19 +168,15 @@ How will matters progress? How can philosophy advance beyond the current dispute
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=laws-of-nature). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/laws-of-nature/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=laws-of-nature&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/laws-of-nature/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=laws-of-nature" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/laws-of-nature/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=laws-of-nature&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/laws-of-nature/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Laws of Nature](http://www.utm.edu/research/iep/l/lawofnat.htm), by Norman Swartz (Simon Fraser University), in *The Internet Encyclopedia of Philosophy.*
+* [Laws of Nature](http://www.utm.edu/research/iep/l/lawofnat.htm), by Norman Swartz (Simon Fraser University), in *The Internet Encyclopedia of Philosophy.*
 
 ## Related Entries
 
-causation: counterfactual theories of | causation: the metaphysics of | conditionals | conditionals: counterfactual | determinism: causal | dispositions | Hempel, Carl | Hume, David | induction: problem of | laws of nature: *ceteris paribus* | Lewis, David | Lewis, David: metaphysics | metaphysics | models in science | possible worlds | probability, interpretations of | properties | scientific explanation: 20th century theories | supervenience
+[causation: counterfactual theories of](../c/causation-counterfactual.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [conditionals](../c/conditionals.md) | [conditionals: counterfactual](../c/counterfactuals.md) | [determinism: causal](../d/determinism-causal.md) | [dispositions](../d/dispositions.md) | [Hempel, Carl](../h/hempel.md) | [Hume, David](../h/hume.md) | [induction: problem of](../i/induction-problem.md) | [laws of nature: *ceteris paribus*](../c/ceteris-paribus.md) | [Lewis, David](../d/david-lewis.md) | [Lewis, David: metaphysics](../l/lewis-metaphysics.md) | [metaphysics](../m/metaphysics.md) | [models in science](../m/models-science.md) | [possible worlds](../p/possible-worlds.md) | [probability, interpretations of](../p/probability-interpret.md) | [properties](../p/properties.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [supervenience](../s/supervenience.md)
 
 ### Acknowledgments
 

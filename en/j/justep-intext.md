@@ -1,4 +1,5 @@
 # Internalist vs. Externalist Conceptions of Epistemic Justification
+
 **First published Thu Dec 4, 2025**
 
 *Littlejohn, Clayton*
@@ -339,21 +340,17 @@ To someone convinced that there is a plurality of notions with no interesting co
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justep-intext). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/justep-intext/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=justep-intext&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/justep-intext/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justep-intext" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justep-intext/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justep-intext&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justep-intext/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Internalism and Externalism in Epistemology](https://iep.utm.edu/int-ext/) entry in the *Internet Encyclopedia of Philosophy*.
-- [The New Evil Demon Problem](https://iep.utm.edu/evil-new/) entry in the Internet Encyclopedia of Philosophy.
-- Pappas, George, “Internalist vs. Externalist Conceptions of Epistemic Justification”, *Stanford Encyclopedia of Philosophy* (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2025/entries/justep-intext/](https://plato.stanford.edu/archives/fall2025/entries/justep-intext/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justep-intext).]
+* [Internalism and Externalism in Epistemology](https://iep.utm.edu/int-ext/) entry in the *Internet Encyclopedia of Philosophy*.
+* [The New Evil Demon Problem](https://iep.utm.edu/evil-new/) entry in the Internet Encyclopedia of Philosophy.
+* Pappas, George, “Internalist vs. Externalist Conceptions of Epistemic Justification”, *Stanford Encyclopedia of Philosophy* (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2025/entries/justep-intext/](../j/justep-intext.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justep-intext).]
 
 ## Related Entries
 
-assertion | basing relation, epistemic | doxastic voluntarism | epistemology | epistemology: naturalism in | epistemology: virtue | evidence | evidence, higher-order | justification, epistemic: coherentist theories of | justification, epistemic: foundationalist theories of | knowledge: analysis of | knowledge: by acquaintance vs. description | perception: experience and justification | reliabilist epistemology
+[assertion](../a/assertion.md) | [basing relation, epistemic](../b/basing-epistemic.md) | [doxastic voluntarism](../d/doxastic-voluntarism.md) | [epistemology](../e/epistemology.md) | [epistemology: naturalism in](../e/epistemology-naturalized.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [evidence](../e/evidence.md) | [evidence, higher-order](../h/higher-order-evidence.md) | [justification, epistemic: coherentist theories of](../j/justep-coherence.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [knowledge: by acquaintance vs. description](../k/knowledge-acquaindescrip.md) | [perception: experience and justification](../p/perception-justification.md) | [reliabilist epistemology](../r/reliabilism.md)
 
 ## Notes（原文脚注）
 

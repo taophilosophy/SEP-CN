@@ -1,4 +1,5 @@
 # Free Logic
+
 **First published Mon Apr 5, 2010; substantive revision Thu Jun 19, 2025**
 
 *Gratzl, Norbert, Pavlović, Edi, Nolt, John*
@@ -228,20 +229,20 @@ The approach of utilizing *generalized semantics* was introduced by Pavlović an
 
 **Definition 13** (Negative structure $\mathcal{S}_{n}$). *A negative structure* $\mathcal{S}_{n}$ is a pair $\langle\cD,\varphi\rangle$, where ${\mathcal D}=a_{1},\ldots, b_{1},\ldots$ countable list of free individual variables, and *φ* an *interpretation function* on $\mathcal{L}:$
 
-- $\varphi(t)=t$, where $t \in \cD$ (to emphasize its dual role we will abuse the notation slightly and write ${\mathcal D}$ as $\varphi(\cD)$)
-- $\varphi({E!})\subseteq \cD$
-- $\varphi(=)=Ref \cup Id$, closed under symmetry and transitivity, where:
-- •  $Ref=\{\langle t,t\rangle\ |\ t\in \varphi({E!})\}$
-- •  $Id\subseteq \varphi({E!})\times \varphi({E!})$
-- $\varphi(P^{n})\subseteq \varphi({E!})^{n}$ such that if $\langle s,t\rangle\in \varphi(=)$, then $\langle\ldots, s_{i},\ldots\rangle\in \varphi(P^{n})$ iff $\langle\ldots, t_{i},\ldots\rangle\in \varphi(P^{n})$, for any $n$ and any $1\leq i\leq n$.
+* $\varphi(t)=t$, where $t \in \cD$ (to emphasize its dual role we will abuse the notation slightly and write ${\mathcal D}$ as $\varphi(\cD)$)
+* $\varphi({E!})\subseteq \cD$
+* $\varphi(=)=Ref \cup Id$, closed under symmetry and transitivity, where:
+* •  $Ref=\{\langle t,t\rangle\ |\ t\in \varphi({E!})\}$
+* •  $Id\subseteq \varphi({E!})\times \varphi({E!})$
+* $\varphi(P^{n})\subseteq \varphi({E!})^{n}$ such that if $\langle s,t\rangle\in \varphi(=)$, then $\langle\ldots, s_{i},\ldots\rangle\in \varphi(P^{n})$ iff $\langle\ldots, t_{i},\ldots\rangle\in \varphi(P^{n})$, for any $n$ and any $1\leq i\leq n$.
 
 A positive structure is defined as
 
 **Definition 14** (Positive structure $\mathcal{S}_{p}$). *The positive structure $\mathcal{S}_{p}$ differs from $\mathcal{S}_{n}$ only in that*
 
-- $Ref=\{\langle t,t\rangle\ |\ t\in \varphi({\mathcal D})\}$,
-- $Id\subseteq \varphi(\cD)\times \varphi(\cD)$ and
-- $\varphi(P^{n})\subseteq \varphi(\cD)^{n}$.
+* $Ref=\{\langle t,t\rangle\ |\ t\in \varphi({\mathcal D})\}$,
+* $Id\subseteq \varphi(\cD)\times \varphi(\cD)$ and
+* $\varphi(P^{n})\subseteq \varphi(\cD)^{n}$.
 
 The clause $\varphi({E!})\subseteq \cD$ can be omitted, since ${E!}$ is defined like any other unary predicate by the last clause of the definition, and not specified as a logical predicate. As another consequence of this definition, if $s=t$ then ${E!} s$ iff ${E!} t$.
 
@@ -249,10 +250,10 @@ To create a model we attach to these structures a valuation function, propositio
 
 **Definition 15** (Valuation ${\mathcal V}$). *The truth-value assignment* ${\mathcal V}$ on the structure $\langle\cD,\varphi\rangle$ is defined as
 
-- ${\mathcal V}(P^{n}(t_{1},\ldots,t_{n}))=\top$ iff $\langle t_{1},\ldots,t_{n}\rangle\in \varphi(P^{n})$, and $\bot$ otherwise.
-- Standard for connectives.
-- ${\mathcal V}(\forall x A)=\top$ iff for every $t\in \varphi({E!})$ it holds that ${\mathcal V}(A[t/x])=\top$, and $\bot$ otherwise.
-- ${\mathcal V}(\exists x A)=\top$ iff for some $t\in \varphi({E!})$ it holds that ${\mathcal V}(A[t/x])=\top$, and $\bot$ otherwise.
+* ${\mathcal V}(P^{n}(t_{1},\ldots,t_{n}))=\top$ iff $\langle t_{1},\ldots,t_{n}\rangle\in \varphi(P^{n})$, and $\bot$ otherwise.
+* Standard for connectives.
+* ${\mathcal V}(\forall x A)=\top$ iff for every $t\in \varphi({E!})$ it holds that ${\mathcal V}(A[t/x])=\top$, and $\bot$ otherwise.
+* ${\mathcal V}(\exists x A)=\top$ iff for some $t\in \varphi({E!})$ it holds that ${\mathcal V}(A[t/x])=\top$, and $\bot$ otherwise.
 
 By way of comparison, from these two structures we can likewise define a *classical* structure, namely a structure validating, under the valuation above, precisely all of classical first order logic:
 
@@ -266,9 +267,9 @@ Even though there are multiple possible neutral free logics, there is good reaso
 
 **Definition 17** (Neutral structure $\mathcal{S}_{nt}$). A *neutral structure* $\mathcal{S}_{nt}$ is a pair $\langle\cD,\varphi\rangle$, where ${\mathcal D}=a_{1},\ldots, b_{1},\ldots$ countable list of free individual variables, and *φ* an *interpretation function* on $\mathcal{L}:$
 
-- $\varphi(t)=t$, where $t \in \cD$ (to emphasize its dual role we will abuse the notation slightly and write ${\mathcal D}$ as $\varphi(\cD)$)
-- $\varphi({E!})\subseteq \varphi(\cD)$,
-- $\varphi(P^{n})\subseteq \varphi({E!})^{n}$.
+* $\varphi(t)=t$, where $t \in \cD$ (to emphasize its dual role we will abuse the notation slightly and write ${\mathcal D}$ as $\varphi(\cD)$)
+* $\varphi({E!})\subseteq \varphi(\cD)$,
+* $\varphi(P^{n})\subseteq \varphi({E!})^{n}$.
 
 Notice that the neutral structure here is presented as a negative structure in order to simplify the presentation of the valuations below.
 
@@ -321,7 +322,7 @@ Next is a Hilbert-style calculus for negative free logic, NFL. Compared to the o
 
 $$\begin{align} \tag{N1} &\text{Classical tautologies}\\ \tag{N2} &\forall x (A \to B) \to (\forall x A \to \forall xB)\\ \tag{N3} &A \to \forall x A, x \text{ not free in }A\\ \tag{N4} &\forall xA \to (E!t \to A[t/x])\\ \tag{N5} &s = t \to (A \to A[t//s])\\ \tag{N6} &E!t \to t = t\\ \tag{N7} &\forall xA,\text{ if } A\text{ is tautologous}\\ \tag{N8} &\forall xE! x\\ \tag{N9} &P[t_1, ..., t_n] \to (E!t_1 \wedge ... \wedge E!t_n)\\ \end{align} $$
 
-For definitions of *derivability, provability*, and further syntactic concepts and theorems, e.g. deduction theorem, see the entry on classical logic.
+For definitions of *derivability, provability*, and further syntactic concepts and theorems, e.g. deduction theorem, see the entry on [classical logic](../l/logic-classical.md).
 
 **Some theorems.** We exhibit some interesting theorems of free logic, beginning with with positive free logic and *Hintikka's Law*: $E!s \leftrightarrow \exists x(x = s)$ The proof from left to right is straightforward:
 
@@ -361,7 +362,7 @@ $E!t \to (\forall x A \to A)$ follows from axiom 3 and logic, in the light of NF
 
 ### 3.2 Quantified Sequent Calculi
 
-Most of the recent representations of a proof system for free logics has been in the form of sequent calculi. These approaches are favored for their transparency arising from locality — all the relevant information for evaluating an inference step is contained locally at within the point of application, as well as modularity — extensions do not alter the properties of the base system. For an overview of proof theory in general see the entry on proof theory, and for its history and the modern developments we utilize here see the entry on the development of proof theory.
+Most of the recent representations of a proof system for free logics has been in the form of sequent calculi. These approaches are favored for their transparency arising from locality — all the relevant information for evaluating an inference step is contained locally at within the point of application, as well as modularity — extensions do not alter the properties of the base system. For an overview of proof theory in general see the entry on [proof theory](../p/proof-theory.md), and for its history and the modern developments we utilize here see the entry on [the development of proof theory](../p/proof-theory-development.md).
 
 The basic unit of a sequent calculus is a *sequent* $\Gamma \Rightarrow \Delta$, where *Γ* and $\Delta$ are finite multisets of (closed) formulas, intuitively understood as ``if everything left of the arrow holds, then something on the right of the arrow holds''. All the formulas except *Γ* and $\Delta$ in the schematic presentation below are called *active* formulas of the rule if they occur only in the upper sequent(s) and *principal* if they occur in the lower sequent of the rule.
 
@@ -547,10 +548,7 @@ Those who wish to retain (2) may be consoled by the following observation: thoug
 
 ‘Whatever thinks exists,’ ‘Any necessary being exists’, ‘That which is immediately known exists’: such statements of sufficient conditions for existence are prominent in metaphysical debates. But, somewhat surprisingly, they are not expressible in free logic. Their apparent form is $\forall x(A \rightarrow \rE!x)$. But because the universal quantifier ranges just over $\bD$, which is also the extension of E!, this form is valid in free logic—as it is in classical logic with $\rE!x$ expressed as $\exists y\,y=x$. No statement of this form—not even ‘all impossible things exist’—can be false. Hence on free logic all such statements are equally devoid of content. Argument evaluation suffers as a result. Consider, for example, the obviously valid inference:
 
-|   | I think. |
-| --- | --- |
-|   | Whatever thinks exists. |
-| $\therefore$ | I exist. |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>I think.</td> </tr> <tr> <td>&nbsp;</td> <td>Whatever thinks exists.</td> </tr> <tr> <td>$\therefore$</td> <td>I exist.</td> </tr> </tbody> </table>
 
 Its natural formalization in free logic is $Ti, \forall x(Tx \rightarrow \rE!x) \vdash \rE!i$. But this form is invalid. To obtain the conclusion, we must first deduce $Ti \rightarrow \rE!i$ by specification from the second premise and then use modus ponens with the first. But since the logic is free, specification requires the question-begging premise $\rE!i$.
 
@@ -562,7 +560,7 @@ This section considers applications of free logic in theories of definite descri
 
 ### 5.1 Definite Descriptions
 
-One of the driving forces for the development of free logic has been the investigation of the existence assumptions of singular terms, more specifically *definite descriptions*. Theories of definite descriptions are still both a play and a proving ground within the conceptual framework of free logic. For a more philosophical approach to definite descriptions, see the entry on descriptions].
+One of the driving forces for the development of free logic has been the investigation of the existence assumptions of singular terms, more specifically *definite descriptions*. Theories of definite descriptions are still both a play and a proving ground within the conceptual framework of free logic. For a more philosophical approach to definite descriptions, see the entry on [descriptions](../d/descriptions.md)].
 
 #### Russellian approach
 
@@ -666,7 +664,7 @@ In addition to partial functions, *positive* free logics can also readily handle
 
 ### 5.3 Logics with Kripke Semantics
 
-Kripke semantics for quantified modal logics, tense logics, deontic logics, intuitionistic logics, and so on, are often free. This is because they index truth to certain objects that we shall call “worlds,” and usually some things that we have names for do not exist in some of these worlds. Worlds may be conceived in various ways: they may, for example, be understood as possible universes in alethic modal logic, times or moments in tense logic, permissible conditions in deontic logic, or epistemically possible states of knowledge in intuitionistic logic. Associated with each world $w$ is a domain $\bD_w$, of objects (intuitively, the set of objects that exist at $w)$. An object may exist in (or “at”) more than one world but need not exist in all. Thus, for example, Kripke semantics for tense logic represents the fact that Bertrand Russell existed at one time but exists no longer by Russell’s being a member of the domains of certain “worlds”—that is, times (specifically, portions of the last two centuries)—but not others (the present, for example, or all future times). Two natural assumptions are made here: that the same object may exist in more than one world (this is the assumption of *transworld identity*), and that some singular terms—proper names, in particular—refer not only to an object at a given world, but to that same object at every world. Such terms are called *rigid* *designators*. Any logic that combines rigid designators with quantifiers over the domains of worlds in which their referents do not exist must be free.
+Kripke semantics for quantified [modal logics](../l/logic-modal.md), [tense logics](../l/logic-temporal.md), [deontic logics](../l/logic-deontic.md), [intuitionistic logics](../l/logic-intuitionistic.md), and so on, are often free. This is because they index truth to certain objects that we shall call “worlds,” and usually some things that we have names for do not exist in some of these worlds. Worlds may be conceived in various ways: they may, for example, be understood as possible universes in alethic modal logic, times or moments in tense logic, permissible conditions in deontic logic, or epistemically possible states of knowledge in intuitionistic logic. Associated with each world $w$ is a domain $\bD_w$, of objects (intuitively, the set of objects that exist at $w)$. An object may exist in (or “at”) more than one world but need not exist in all. Thus, for example, Kripke semantics for tense logic represents the fact that Bertrand Russell existed at one time but exists no longer by Russell’s being a member of the domains of certain “worlds”—that is, times (specifically, portions of the last two centuries)—but not others (the present, for example, or all future times). Two natural assumptions are made here: that the same object may exist in more than one world (this is the assumption of *transworld identity*), and that some singular terms—proper names, in particular—refer not only to an object at a given world, but to that same object at every world. Such terms are called *rigid* *designators*. Any logic that combines rigid designators with quantifiers over the domains of worlds in which their referents do not exist must be free.
 
 Kripke semantics gives predicates different extensions in different worlds. Thus, for example, the extension of the predicate ‘is a philosopher’ was empty in all worlds (times) before the dawn of civilization and more recently has varied. For rigidly designating terms, this raises the question of how to evaluate atomic formulas at worlds in which their referents do not exist. Is the predicate ‘is a philosopher’ satisfied, for example, by Russell in worlds (times) in which he does not exist—times such as the present? The general answers given to such questions determine whether a Kripke semantics is positive, negative or neutral.
 
@@ -696,11 +694,11 @@ We may also drop the assumption that singular terms are rigid designators and th
 
 Nonrigid designators, if empty at some worlds, require free logics even with fixed domains. (Thus classical logic with nonrigid designators is possible only if we require for each singular term $t$ that at each world $w$, $t$ denotes some object in $\bD_w$.) On some semantics for nonrigid designators, the quantifier rule must differ from that given above, and other adjustments must be made. For details, see Garson 1991, Cocchiarella 1991, Schweitzer 2001 and Simons 2001.
 
-Intuitionistic logic, too, has a Kripke semantics, though special valuation clauses are needed for ‘${\sim}$’, ‘$\rightarrow$’ and ‘$\forall$’ in order to accommodate the special meanings these operators have for intuitionists, and ‘$\Box$’ is generally not used. The usual first-order intuitionistic logic, the Heyting predicate calculus (HPC)—also called the intuitionistic predicate calculus—has the theorem $\exists x(x=t)$ and hence is not free. But intuitionists admit the existence only of objects that can in some sense be constructed, while classical mathematicians posit a wider range of objects. Therefore users of HPC cannot legitimately name all the objects that classical mathematicians can. Worse, they cannot legitimately name objects whose constructibility has yet to be determined. Yet some Kripke-style semantics for HPC do allow use of names for such objects (semantically, names of objects that “exist” at worlds accessible from the actual world but not at the actual world itself). Some such semantics, though intended for HPC, have turned out, unexpectedly, not to be adequate for HPC. An obvious fix, advocated by Posy (1982)[^posy-1982], is to adopt a free intuitionistic logic. For more on this issue, see Nolt 2007.
+[Intuitionistic logic](../l/logic-intuitionistic.md), too, has a Kripke semantics, though special valuation clauses are needed for ‘${\sim}$’, ‘$\rightarrow$’ and ‘$\forall$’ in order to accommodate the special meanings these operators have for intuitionists, and ‘$\Box$’ is generally not used. The usual first-order intuitionistic logic, the Heyting predicate calculus (HPC)—also called the intuitionistic predicate calculus—has the theorem $\exists x(x=t)$ and hence is not free. But intuitionists admit the existence only of objects that can in some sense be constructed, while classical mathematicians posit a wider range of objects. Therefore users of HPC cannot legitimately name all the objects that classical mathematicians can. Worse, they cannot legitimately name objects whose constructibility has yet to be determined. Yet some Kripke-style semantics for HPC do allow use of names for such objects (semantically, names of objects that “exist” at worlds accessible from the actual world but not at the actual world itself). Some such semantics, though intended for HPC, have turned out, unexpectedly, not to be adequate for HPC. An obvious fix, advocated by Posy (1982)[^posy-1982], is to adopt a free intuitionistic logic. For more on this issue, see Nolt 2007.
 
 ### 5.4 Logics of Fiction
 
-Because fictions use names that do not refer to literally existing things, free logic has sometimes been employed in their analysis. So long as we engage in the pretense of a story, however, there is no special need for it. It is true, for example, in Tolkien’s *The Lord of the Rings* that Gollum hates the sun, from which we can legitimately infer that *in the story* there exists something that hates the sun. Thus quantifiers may behave classically so long as we consider only what occurs and what exists “in the story.” (The general logic of fiction, however, is often regarded as *non*classical, for two reasons: (1) a story may be inconsistent and hence require a paraconsistent logic, and (2) the objects a story describes are typically (maybe always) incomplete; that is, the story does not determine for each such object $o$ and every property $P$ whether or not $o$ has $P$.)
+Because fictions use names that do not refer to literally existing things, free logic has sometimes been employed in their analysis. So long as we engage in the pretense of a story, however, there is no special need for it. It is true, for example, in Tolkien’s *The Lord of the Rings* that Gollum hates the sun, from which we can legitimately infer that *in the story* there exists something that hates the sun. Thus quantifiers may behave classically so long as we consider only what occurs and what exists “in the story.” (The general logic of fiction, however, is often regarded as *non*classical, for two reasons: (1) a story may be inconsistent and hence require a [paraconsistent logic](../l/logic-paraconsistent.md), and (2) the objects a story describes are typically (maybe always) incomplete; that is, the story does not determine for each such object $o$ and every property $P$ whether or not $o$ has $P$.)
 
 The picture changes, however, when we distinguish what is true in the story from what is literally true. For this purpose logics of fiction often deploy a sentence operator that may be read “in the story.” Here we shall use ‘$\mathbf{S}_x$’ to mean “in the story $x$,” where ‘$x$’ is to be replaced by the name of a specific story. Anything within the scope of this operator is asserted to be true in the named story; what is outside its scope is to be understood literally. (For a summary of theories of what it means to be true in a story, see Woods 2006.)[^woods-2006]
 
@@ -766,11 +764,7 @@ Richard Grandy’s (1972)[^grandy-1972] theory of definite descriptions holds th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-free). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-free/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-free&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-free/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-free" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-free/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-free&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-free/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -778,7 +772,7 @@ Richard Grandy’s (1972)[^grandy-1972] theory of definite descriptions holds th
 
 ## Related Entries
 
-descriptions | fiction: fictional entities | logic: classical | logic: intuitionistic | logic: modal | logic: temporal | nonexistent objects | possible objects | proof theory | proof theory: development of
+[descriptions](../d/descriptions.md) | [fiction: fictional entities](../f/fictional-entities.md) | [logic: classical](../l/logic-classical.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: modal](../l/logic-modal.md) | [logic: temporal](../l/logic-temporal.md) | [nonexistent objects](../n/nonexistent-objects.md) | [possible objects](../p/possible-objects.md) | [proof theory](../p/proof-theory.md) | [proof theory: development of](../p/proof-theory-development.md)
 
 ### Acknowledgments
 

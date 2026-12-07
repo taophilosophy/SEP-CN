@@ -1,4 +1,5 @@
 # Temporal Logic
+
 **First published Mon Nov 29, 1999; substantive revision Fri May 3, 2024**
 
 *Goranko, Valentin, Rumberg, Antje*
@@ -9,11 +10,11 @@ Here we provide a broadly representative — yet concise and inevitably incomple
 
 ## 1. Temporal reasoning from antiquity to modern days
 
-Discussions of temporality and reasoning about time go back to antiquity, and examples can even be found in the Bible (Boyd 2014)[^boyd-2014]. Zeno’s famous flying arrow paradox refers to the nature of time and challenges the notion of change. Much of the early temporal discussion, however, centered around the problem of *future contingents*, i.e. the question whether statements about future events that are neither necessary nor impossible can have definite truth values. The most widely known and probably most cited example is the sea-battle scenario discussed by Aristotle in *On Interpretation* (Chapter 9). Aristotle argued that statements such as “There will be a sea-battle tomorrow”, as well as the contrary prediction “There will not be a sea-battle tomorrow”, do not hold of necessity and hence lack definite truth values at present, while conceding that it is necessary that either there will be a sea-battle tomorrow or not. Somewhat later, the philosopher Diodorus Chronus demonstrated the problem of future contingents in his famous *Master Argument*, which led him to define the possible as “what is or will be the case”. A detailed discussion of Diodorus’ argument is provided in e.g. Rescher and Urquhart (1971, Chapter XVII) and the entry on future contingents.
+Discussions of temporality and reasoning about time go back to antiquity, and examples can even be found in the Bible (Boyd 2014)[^boyd-2014]. Zeno’s famous flying arrow paradox refers to the nature of time and challenges the notion of change. Much of the early temporal discussion, however, centered around the problem of *future contingents*, i.e. the question whether statements about future events that are neither necessary nor impossible can have definite truth values. The most widely known and probably most cited example is the sea-battle scenario discussed by Aristotle in *On Interpretation* (Chapter 9). Aristotle argued that statements such as “There will be a sea-battle tomorrow”, as well as the contrary prediction “There will not be a sea-battle tomorrow”, do not hold of necessity and hence lack definite truth values at present, while conceding that it is necessary that either there will be a sea-battle tomorrow or not. Somewhat later, the philosopher Diodorus Chronus demonstrated the problem of future contingents in his famous *Master Argument*, which led him to define the possible as “what is or will be the case”. A detailed discussion of Diodorus’ argument is provided in e.g. Rescher and Urquhart (1971, Chapter XVII) and the entry on [future contingents](../f/future-contingents.md).
 
 Philosophical discussions concerning time and the contingency of the future continued in the Middle Ages, where the theme was taken up by writers such as Peter Aureole, William of Ockham, and Luis Molina. The central question here was how to reconcile God’s foreknowledge with the idea of human freedom. Ockham, for example, embraced the idea of a true or actual future, holding that future contingents are either true or false even though only God knows their truth values. According to Ockham, this is not to say, however, that future contingents are necessary: there are alternative possibilities for humans to choose from. Later, several philosophers and logicians engaged in the problem of relating time and modality, proposing various different solutions. C.S. Peirce objected to the idea that future contingents can have definite truth values. He advanced the view that only the present and the past are actual, whereas the future is the realm of possibility and necessity. In a similar spirit, J. Łukasiewicz devised a three-valued logic, treating the truth values of future contingents as undetermined. For a more recent philosophical discussion on the open future, indeterminism, and free will, see e.g. Belnap et al. (2001), Correia and Iacona (2013), and Müller (2014)[^müller-2014].
 
-The modern era of formal temporal logic was initiated by the seminal work of Arthur N. Prior, with important precursors such as H. Reichenbach, J. Findlay, J. Łukasiewicz, and J. Łoś.[^note-1] From the early 1950s, Prior introduced and analyzed in detail over more than a decade several different versions of Tense Logic, many of which are discussed here. Prior’s invention of Tense Logic was largely driven by philosophical considerations. In particular, the Master Argument of Diodorus Chronus and the intricate relationship between time, (in)determinism, God’s foreknowledge, and human freedom played a pivotal role in his work. Prior was convinced that a proper logical approach could help to clarify and resolve such philosophical problems. He introduced temporal operators, studied metric tense logic, was a pioneer in hybrid logic, and devised two versions of branching time logic, which he took to reflect the views of Ockham and Peirce, respectively. His work paved the way for the development of the vast and diverse field of temporal logic, with numerous important applications not only in philosophy, but also in computer science, artificial intelligence, and linguistics. For more on Prior’s views and work, see the special issue Albretsen et al. (2016), the four volumes of the recent book series *Logic and Philosophy of Time* (Hasle et al. 2017; Blackburn et al. 2019; Jakobsen et al. 2020; Hasle et al. 2020)[^blackburn-2019][^hasle-2017][^hasle-2020][^jakobsen-2020]; and the entry on Arthur Prior. A comprehensive overview of the history of temporal reasoning and logics is provided in Øhrstrøm and Hasle (1995). See also Øhrstrøm and Hasle (2006) and Dyke and Bardon (2013, Part I).
+The modern era of formal temporal logic was initiated by the seminal work of Arthur N. Prior, with important precursors such as H. Reichenbach, J. Findlay, J. Łukasiewicz, and J. Łoś.[^note-1] From the early 1950s, Prior introduced and analyzed in detail over more than a decade several different versions of Tense Logic, many of which are discussed here. Prior’s invention of Tense Logic was largely driven by philosophical considerations. In particular, the Master Argument of Diodorus Chronus and the intricate relationship between time, (in)determinism, God’s foreknowledge, and human freedom played a pivotal role in his work. Prior was convinced that a proper logical approach could help to clarify and resolve such philosophical problems. He introduced temporal operators, studied metric tense logic, was a pioneer in hybrid logic, and devised two versions of branching time logic, which he took to reflect the views of Ockham and Peirce, respectively. His work paved the way for the development of the vast and diverse field of temporal logic, with numerous important applications not only in philosophy, but also in computer science, artificial intelligence, and linguistics. For more on Prior’s views and work, see the special issue Albretsen et al. (2016), the four volumes of the recent book series *Logic and Philosophy of Time* (Hasle et al. 2017; Blackburn et al. 2019; Jakobsen et al. 2020; Hasle et al. 2020)[^blackburn-2019][^hasle-2017][^hasle-2020][^jakobsen-2020]; and the entry on [Arthur Prior](../p/prior.md). A comprehensive overview of the history of temporal reasoning and logics is provided in Øhrstrøm and Hasle (1995). See also Øhrstrøm and Hasle (2006) and Dyke and Bardon (2013, Part I).
 
 ## 2. Formal models of time
 
@@ -31,26 +32,26 @@ Another important distinction is between discrete models of time, which are prev
 
 Many, but not all, properties that may be imposed on an instant-based model of time $\mathcal{T} = \left\langle T, \prec \right\rangle$ can be expressed by first-order sentences as follows (where $\preceq$ is an abbreviation of $x\prec y \lor x=y$):
 
-- *reflexivity*: $\forall x (x\prec x);$
-- *irreflexivity*: $\forall x\lnot (x\prec x);$
-- *transitivity*: $\forall x\forall y\forall z(x\prec y\wedge y\prec z\rightarrow x\prec z);$
-- *asymmetry*: $\forall x\forall y \lnot(x\prec y\wedge y\prec x);$
-- *antisymmetry*: $\forall x\forall y(x\prec y\wedge y\prec x\rightarrow x=y);$
-- *linearity (trichotomy)*: $\forall x\forall y(x=y\vee x\prec y\vee y\prec x);$
-- *forward-linearity*: $\forall x\forall y\forall z(z\prec x\wedge z\prec y\rightarrow (x=y \vee x \prec y\vee y\prec x));$
-- *backward-linearity*: $\forall x\forall y\forall z(x\prec z\wedge y\prec z\rightarrow (x=y \vee x \prec y\vee y\prec x));$
-- *beginning*: $\exists x\lnot\exists y(y\prec x);$
-- *end*: $\exists x\lnot\exists y(x\prec y);$
-- *no beginning (backward-seriality)*: $\forall x\exists y(y\prec x);$
-- *no end (forward-seriality, unboundedness)*: $\forall x\exists y(x\prec y);$
-- *density*: $\forall x\forall y(x\prec y\rightarrow \exists z(x\prec z\wedge z\prec y));$
-- *forward-discreteness*: $\forall x\forall y(x\prec y\rightarrow \exists z(x\prec z \wedge z\preceq y \wedge \lnot\exists u(x\prec u\wedge u\prec z)));$
-- *backward-discreteness*: $\forall x\forall y(y\prec x\rightarrow \exists z(z\prec x \wedge y\preceq z \wedge \lnot\exists u(z\prec u\wedge u\prec x))).$
+* *reflexivity*: $\forall x (x\prec x);$
+* *irreflexivity*: $\forall x\lnot (x\prec x);$
+* *transitivity*: $\forall x\forall y\forall z(x\prec y\wedge y\prec z\rightarrow x\prec z);$
+* *asymmetry*: $\forall x\forall y \lnot(x\prec y\wedge y\prec x);$
+* *antisymmetry*: $\forall x\forall y(x\prec y\wedge y\prec x\rightarrow x=y);$
+* *linearity (trichotomy)*: $\forall x\forall y(x=y\vee x\prec y\vee y\prec x);$
+* *forward-linearity*: $\forall x\forall y\forall z(z\prec x\wedge z\prec y\rightarrow (x=y \vee x \prec y\vee y\prec x));$
+* *backward-linearity*: $\forall x\forall y\forall z(x\prec z\wedge y\prec z\rightarrow (x=y \vee x \prec y\vee y\prec x));$
+* *beginning*: $\exists x\lnot\exists y(y\prec x);$
+* *end*: $\exists x\lnot\exists y(x\prec y);$
+* *no beginning (backward-seriality)*: $\forall x\exists y(y\prec x);$
+* *no end (forward-seriality, unboundedness)*: $\forall x\exists y(x\prec y);$
+* *density*: $\forall x\forall y(x\prec y\rightarrow \exists z(x\prec z\wedge z\prec y));$
+* *forward-discreteness*: $\forall x\forall y(x\prec y\rightarrow \exists z(x\prec z \wedge z\preceq y \wedge \lnot\exists u(x\prec u\wedge u\prec z)));$
+* *backward-discreteness*: $\forall x\forall y(y\prec x\rightarrow \exists z(z\prec x \wedge y\preceq z \wedge \lnot\exists u(z\prec u\wedge u\prec x))).$
 
 Note that, in linear models, the two discreteness conditions simplify to
 
-- $\forall x\forall y(x\prec y\rightarrow \exists z(x\prec z \wedge \forall u(x\prec u \rightarrow z\preceq u)))$ and
-- $\forall x\forall y(y\prec x\rightarrow \exists z(z\prec x \wedge \forall u(u\prec x \rightarrow u\preceq z))),$ respectively.
+* $\forall x\forall y(x\prec y\rightarrow \exists z(x\prec z \wedge \forall u(x\prec u \rightarrow z\preceq u)))$ and
+* $\forall x\forall y(y\prec x\rightarrow \exists z(z\prec x \wedge \forall u(u\prec x \rightarrow u\preceq z))),$ respectively.
 
 Key examples of properties that cannot be expressed by first-order sentences, but require a second-order language with quantification over sets, are *continuity*, *well-ordering*, the *finite interval property*, and *forward/backward induction*. Continuity demands that there be ‘no gaps’ in the temporal order. Not only must the temporal order be dense, it must also be *Dedekind complete* (i.e., every non-empty set of time instants that has an upper bound has a least upper bound). The ordering of the real numbers fulfills this condition, but the rational numbers do not. To see this, consider the set of all rational numbers whose square is less than 2 and note that $\sqrt{2}$ is not rational. An instant-based model of time is well-ordered if there are no infinite descending chains (i.e., every non-empty, linear set of time instants has a least element), and it has the finite interval property if between any two comparable time instants there are at most finitely many instants. The natural numbers are well-ordered and have the finite interval property, the integers are not well-ordered but have the finite interval property, and the rationals are neither well-ordered nor do they have the finite interval property. Lastly, a partial order is forward (resp. backward) inductive if there are ‘no transfinite forward (resp. backward) jumps’ (i.e., every infinite ascending (resp. descending) chain lacks a strict upper (resp. lower) bound). As we will see in Section 3.6, these second-order properties can be expressed in propositional temporal languages.
 
@@ -60,19 +61,19 @@ In contrast to instant-based models of time, interval-based models rely on *time
 
 Interval-based models usually presuppose linear time. But they are richer than instant-based models as there are more possible relationships between time intervals than between time instants. An interval-based model of time can, for instance, include the relations *temporal precedence* $\prec,$ *inclusion* $\sqsubseteq,$ and *overlap* $O$ over a given set of time intervals $T$: formally, $\mathcal{T}= \left\langle T,\prec,\sqsubseteq, O \right\rangle.$ Some natural properties of such interval-based relations include:
 
-- *reflexivity of* $\sqsubseteq:$ $\forall x(x\sqsubseteq x);$
-- *antisymmetry of* $\sqsubseteq:$ $\forall x\forall y(x\sqsubseteq y\wedge y\sqsubseteq x\rightarrow x=y);$
-- *atomicity of* $\sqsubseteq$ (for discrete time): $\forall x\exists y(y\sqsubseteq x\wedge \forall z(z\sqsubseteq y\rightarrow z=y));$
-- *downward monotonicity of $\prec$ w.r.t. $\sqsubseteq:$* $\forall x\forall y\forall z(x\prec y\wedge z\sqsubseteq x\rightarrow z\prec y);$
-- *symmetry of* $O$: $\forall x\forall y(xOy\rightarrow yOx);$
-- *overlapping intervals intersect in a subinterval*: $\forall x\forall y (xOy \rightarrow \exists z( z \sqsubseteq x \land z \sqsubseteq y \land \forall u ( u \sqsubseteq x \land u \sqsubseteq y \to u \sqsubseteq z)));$
-- *monotonicity of $\sqsubseteq$ w.r.t. $O$:* $\forall x\forall y \forall z(x \sqsubseteq y \land xOz \rightarrow z \sqsubseteq y \lor zOy).$
+* *reflexivity of* $\sqsubseteq:$ $\forall x(x\sqsubseteq x);$
+* *antisymmetry of* $\sqsubseteq:$ $\forall x\forall y(x\sqsubseteq y\wedge y\sqsubseteq x\rightarrow x=y);$
+* *atomicity of* $\sqsubseteq$ (for discrete time): $\forall x\exists y(y\sqsubseteq x\wedge \forall z(z\sqsubseteq y\rightarrow z=y));$
+* *downward monotonicity of $\prec$ w.r.t. $\sqsubseteq:$* $\forall x\forall y\forall z(x\prec y\wedge z\sqsubseteq x\rightarrow z\prec y);$
+* *symmetry of* $O$: $\forall x\forall y(xOy\rightarrow yOx);$
+* *overlapping intervals intersect in a subinterval*: $\forall x\forall y (xOy \rightarrow \exists z( z \sqsubseteq x \land z \sqsubseteq y \land \forall u ( u \sqsubseteq x \land u \sqsubseteq y \to u \sqsubseteq z)));$
+* *monotonicity of $\sqsubseteq$ w.r.t. $O$:* $\forall x\forall y \forall z(x \sqsubseteq y \land xOz \rightarrow z \sqsubseteq y \lor zOy).$
 
 In an influential early work on interval-based temporal ontology and reasoning in AI, Allen (1983)[^allen-1983] considered the family of all binary relations that can arise between two intervals in a linear order, subsequently called *Allen relations*. These 13 relations, displayed in Table 1, are mutually exclusive and jointly exhaustive, i.e., exactly one of them holds between any given pair of strict intervals (excluding point-intervals). Moreover, they turn out to be definable in terms of only two of them, viz. in terms of ‘meets’ and ‘met-by’ (Allen 1983)[^allen-1983].
 
 | Interval relations | Allen’s notation | $\textsf{HS}$ notation |
-| --- | --- | --- |
-| ┣━━┫ | *equals* $\{=\}$ |   |
+| ------------------ | ---------------- | ---------------------- |
+| ┣━━┫ | *equals* $\{=\}$ | |
 | ├──┤ ┣┫ | *before* $\{\lt\}$ / *after* $\{\gt\}$ | $\langle L\rangle\:/\:\langle\overline{L}\rangle$ *Later* |
 | ├──╊┫ | *meets* $\{m\}$ / *met-by* $\{mi\}$ | $\langle A\rangle\:/\:\langle\overline{A}\rangle$ *After* |
 | ├─╊┿━┫ | *overlaps* $\{o\}$ / *overlapped-by* $\{oi\}$ | $\langle O\rangle\:/\:\langle\overline{O}\rangle$ *Overlaps* |
@@ -100,10 +101,10 @@ In this section, we discuss the language, semantics, and axiomatization of the b
 
 The basic language of Prior’s Tense Logic TL extends the standard propositional language (with atomic propositions and truth-functional connectives) by four temporal operators with intended meaning as follows:
 
-- $P$: “It was (at some point in the **P**ast) the case that …”
-- $F$: “It will (at some point in the **F**uture) be the case that …”
-- $H$: “It **H**as always been the case that …”
-- $G$: “It is always **G**oing to be the case that …”
+* $P$: “It was (at some point in the **P**ast) the case that …”
+* $F$: “It will (at some point in the **F**uture) be the case that …”
+* $H$: “It **H**as always been the case that …”
+* $G$: “It is always **G**oing to be the case that …”
 
 For example, “It will always be the case that Prior invented Tense Logic” translates in TL as $GP(\mathsf{Prior\ invents\ TL})$, which can be glossed as “It is always going to be the case that it was the case that Prior invents Tense Logic”. Formulae not containing temporal operators are considered present tensed.
 
@@ -115,13 +116,13 @@ In light of these equivalences, the set of formulae of TL can be recursively def
 
 As said, Prior’s introduction of the temporal operators was motivated by the use of tense in natural language, and indeed, various tenses in natural language can, at least approximately, be captured in TL. For example:
 
-- $P$: “Prior *(has) invented* Tense Logic”.
-- $F$: “Prior *will invent* Tense Logic”.
-- $PP$: “Prior *had invented* Tense Logic”.
-- $FP$: “Prior *will have invented* Tense Logic”.
-- $PF$: “Prior *would invent* Tense Logic”.
+* $P$: “Prior *(has) invented* Tense Logic”.
+* $F$: “Prior *will invent* Tense Logic”.
+* $PP$: “Prior *had invented* Tense Logic”.
+* $FP$: “Prior *will have invented* Tense Logic”.
+* $PF$: “Prior *would invent* Tense Logic”.
 
-Hamblin and Prior showed that, in models of linear time, any sequence of temporal operators reduces to a sequence of at most two operators. In total, they identified 15 different such combinations — or *tenses*, as they called them (see Prior 1967, Chapter III.5)[^prior-1967]. These combinations seem to surpass the number of verbal tenses in e.g. English, but there are also temporal features of natural language that cannot be captured in TL: Prior’s temporal operators cannot, for instance, distinguish between the simple past and the present perfect (“I wrote a letter” vs. “I have written a letter”), a distinction that drove Reichenbach’s work. Moreover, they are not suited to model the linguistic differentiation between perfective and imperfective aspect (“I wrote a letter” vs. “I was writing a letter”), which is arguably more adequately dealt with in an interval-based framework. For details, see Kuhn and Portner (2006) and the entry on tense and aspect.
+Hamblin and Prior showed that, in models of linear time, any sequence of temporal operators reduces to a sequence of at most two operators. In total, they identified 15 different such combinations — or *tenses*, as they called them (see Prior 1967, Chapter III.5)[^prior-1967]. These combinations seem to surpass the number of verbal tenses in e.g. English, but there are also temporal features of natural language that cannot be captured in TL: Prior’s temporal operators cannot, for instance, distinguish between the simple past and the present perfect (“I wrote a letter” vs. “I have written a letter”), a distinction that drove Reichenbach’s work. Moreover, they are not suited to model the linguistic differentiation between perfective and imperfective aspect (“I wrote a letter” vs. “I was writing a letter”), which is arguably more adequately dealt with in an interval-based framework. For details, see Kuhn and Portner (2006) and the entry on [tense and aspect](../t/tense-aspect.md).
 
 ### 3.2 Semantics of TL
 
@@ -131,16 +132,16 @@ Given a set of atomic propositions $PROP$, a *temporal model* for TL is a triple
 
 The *truth of an arbitrary formula \(\varphi\) of TL at a given time instant $t$ in a temporal model $\mathcal{M}$* (denoted $\mathcal{M},t \models\varphi$) is then defined inductively as follows:
 
-- $\mathcal{M},t \models p$   iff   $t \in V(p)$, for $p \in {PROP}$;
-- $\mathcal{M},t \models \neg\varphi$   iff   $\mathcal{M},t \not\models\varphi$ (i.e., it is not the case that $\mathcal{M},t \models \varphi$);
-- $\mathcal{M},t \models \varphi \wedge \psi$   iff   $\mathcal{M},t \models\varphi$ and $\mathcal{M},t \models\psi$;
-- $\mathcal{M},t \models P\varphi$   iff   $\mathcal{M},t'\models \varphi$ for some time instant $t'$ such that $t'\prec t{;}$
-- $\mathcal{M},t \models F\varphi$   iff   $\mathcal{M},t'\models \varphi$ for some time instant $t'$ such that $t\prec t'.$
+* $\mathcal{M},t \models p$   iff   $t \in V(p)$, for $p \in {PROP}$;
+* $\mathcal{M},t \models \neg\varphi$   iff   $\mathcal{M},t \not\models\varphi$ (i.e., it is not the case that $\mathcal{M},t \models \varphi$);
+* $\mathcal{M},t \models \varphi \wedge \psi$   iff   $\mathcal{M},t \models\varphi$ and $\mathcal{M},t \models\psi$;
+* $\mathcal{M},t \models P\varphi$   iff   $\mathcal{M},t'\models \varphi$ for some time instant $t'$ such that $t'\prec t{;}$
+* $\mathcal{M},t \models F\varphi$   iff   $\mathcal{M},t'\models \varphi$ for some time instant $t'$ such that $t\prec t'.$
 
 That is, a formula of the form $P\varphi$ is true at an instant $t$ iff *φ* is true at some earlier instant $t',$ while $F\varphi$ is true at $t$ iff *φ* is true at some later instant $t'.$ Accordingly, for the duals $H$ and $G$, we have that $H\varphi$ is true at $t$ iff *φ* is true at all earlier instants $t',$ and $G\varphi$ is true at $t$ iff *φ* is true at all later instants $t'.$
 
-- $\mathcal{M},t \models H\varphi$   iff   $\mathcal{M},t'\models \varphi$ for all time instants $t'$ such that $t'\prec t$;
-- $\mathcal{M},t \models G\varphi$   iff   $\mathcal{M},t'\models \varphi$ for all time instants $t'$ such that $t\prec t'$.
+* $\mathcal{M},t \models H\varphi$   iff   $\mathcal{M},t'\models \varphi$ for all time instants $t'$ such that $t'\prec t$;
+* $\mathcal{M},t \models G\varphi$   iff   $\mathcal{M},t'\models \varphi$ for all time instants $t'$ such that $t\prec t'$.
 
 Note that, from the point of view of modal logic, there are two different accessibility relations involved here: an ‘earlier-relation’ in the case of the past operators and a ‘later-relation’ in the case of the future operators. In temporal logic, these two relations are covered by a single precedence relation; after all, ‘earlier’ and ‘later’ are just converses of each other (i.e., $t$ is earlier than $t'$ iff $t'$ is later than $t$).
 
@@ -152,16 +153,16 @@ As in the case of modal logic, the language and semantics of TL can be translate
 
 Suppose that the set of atomic propositions of TL is given by ${PROP}=\left\{p_{0},p_{1},...\right\}$, and let $L_{1}$ be a first-order language with a denumerable set of unary predicate symbols $\mathcal{P}=\left\{P_{0},P_{1},...\right\}$, one for each atomic proposition of TL, and a binary predicate symbol $R$ for the precedence relation. The *standard translation* $ST$ of TL into $L_{1}$ is defined as follows, where $\theta[y/x]$ is the result of substituting $y$ for all free occurrences of $x$ in *θ*:
 
-- $ST(p_{i}) = P_{i}(x);$
-- $ST(\lnot\varphi) = \lnot ST(\varphi);$
-- $ST(\varphi \land \psi) = ST(\varphi)\land ST(\psi);$
-- $ST(P\varphi) = \exists y(yRx\wedge ST(\varphi)[y/x]),$ where $y$ is a new variable (i.e. one unused so far);
-- $ST(F\varphi) = \exists y(xRy\wedge ST(\varphi)[y/x]),$ where $y$ is a new variable.
+* $ST(p_{i}) = P_{i}(x);$
+* $ST(\lnot\varphi) = \lnot ST(\varphi);$
+* $ST(\varphi \land \psi) = ST(\varphi)\land ST(\psi);$
+* $ST(P\varphi) = \exists y(yRx\wedge ST(\varphi)[y/x]),$ where $y$ is a new variable (i.e. one unused so far);
+* $ST(F\varphi) = \exists y(xRy\wedge ST(\varphi)[y/x]),$ where $y$ is a new variable.
 
 It then follows that
 
-- $ST(H\varphi) = \forall y(yRx\rightarrow ST(\varphi)[y/x]);$
-- $ST(G\varphi) = \forall y(xRy\rightarrow ST(\varphi)[y/x]).$
+* $ST(H\varphi) = \forall y(yRx\rightarrow ST(\varphi)[y/x]);$
+* $ST(G\varphi) = \forall y(xRy\rightarrow ST(\varphi)[y/x]).$
 
 For example:
 
@@ -185,7 +186,7 @@ The standard translation of TL into first-order logic enables a systematic treat
 
 The standard translation discussed in the previous section links the semantics of Prior’s basic tense logic to first-order logic. Yet, there are crucial differences between the two approaches. In fact, in the early days of temporal logic, Prior’s approach was perceived as a rival to more conventional approaches using first-order logic. The rivalry between tense logic and first-order logic can be seen as reflecting a fundamental distinction concerning the nature of time, namely the distinction between the A-series and the B-series of time introduced by McTaggart (1908)[^mctaggart-1908].
 
-Roughly speaking, the A-series characterizes time and temporal order in terms of past, present, and future. The B-series, in contrast, is based on the notions ‘earlier’ and ‘later’. McTaggart argued that the B-series is insufficient because it lacks an appropriate notion of change, and he rejected the A-series as inconsistent because what is future now will be past, which, according to him, requires that one and the same time instant has incompatible properties. From this he concluded that time is unreal. For a detailed discussion of McTaggart’s account and its philosophical relevance, see Ingthorsson (2016)[^ingthorsson-2016] and the entry on time.
+Roughly speaking, the A-series characterizes time and temporal order in terms of past, present, and future. The B-series, in contrast, is based on the notions ‘earlier’ and ‘later’. McTaggart argued that the B-series is insufficient because it lacks an appropriate notion of change, and he rejected the A-series as inconsistent because what is future now will be past, which, according to him, requires that one and the same time instant has incompatible properties. From this he concluded that time is unreal. For a detailed discussion of McTaggart’s account and its philosophical relevance, see Ingthorsson (2016)[^ingthorsson-2016] and the entry on [time](../t/time.md).
 
 There is arguably a close correspondence between the A-series conception of time and tense logic, on the one hand, and between the B-series conception and first-order logic, on the other, as was already noted by Prior (1967, Chapter 1). Consider, for example, the sentence “It was light, it is dark, and it will be light again.” This sentence can be formalized in TL as $$P(\mathsf{light}) \wedge \mathsf{dark} \wedge F(\mathsf{light})$$ while its first-order formulation reads $$\exists t_0 (t_0 \prec t_1 \wedge \mathsf{light}(t_0)) \wedge \mathsf{dark}(t_1) \wedge \exists t_2 (t_1 \prec t_2 \wedge \mathsf{light}(t_2)).$$ The TL formula consists of tensed propositions, and it invokes the local perspective of the present. Accordingly, the truth value of the formula changes over time. The first-order formula, by contrast, is built up from tenseless propositions and has a fixed truth value once and for all. Here we are provided with predicates of time instants rather than tenses, and the perspective involved is an overarching, global one. Prior felt that not everything that can be expressed in a tensed language can likewise be expressed in a tenseless one, his classic example being: “Thank goodness, that’s over!” (Prior 1959)[^prior-1959].
 
@@ -195,18 +196,18 @@ Like every formal logical system, temporal logic has two major aspects: a *seman
 
 The list of axioms of the minimal temporal logic $\mathbf{K}_{t}$ extends classical propositional logic by the following four axiom schemata:
 
-- $(K_H)$ $H(\varphi \rightarrow \psi)\rightarrow (H\varphi \rightarrow H\psi)$
-- $(K_G)$ $G(\varphi \rightarrow \psi)\rightarrow (G\varphi \rightarrow G\psi)$
-- (GP) $\varphi \rightarrow GP\varphi$
-- (HF) $\varphi \rightarrow HF\varphi$
+* $(K_H)$ $H(\varphi \rightarrow \psi)\rightarrow (H\varphi \rightarrow H\psi)$
+* $(K_G)$ $G(\varphi \rightarrow \psi)\rightarrow (G\varphi \rightarrow G\psi)$
+* (GP) $\varphi \rightarrow GP\varphi$
+* (HF) $\varphi \rightarrow HF\varphi$
 
 The first two axiom schemata are the temporal correspondents of the so-called *K-axiom* of modal logic, hence the terminology $\mathbf{K}_{t}$. The third and fourth axiom schemata capture the interaction of the past and future operators. They guarantee that these operators exploit converse temporal relations, viz. earlier and later, respectively.
 
 The inference rules comprise, in addition to the classical *modus ponens*, two *necessitation rules* for the temporal operators (where $\vdash$ means “deducible”):
 
-- (MP) If $\vdash \varphi \rightarrow \psi$ and $\vdash \varphi,$ then $\vdash \psi.$
-- (NEC$_H$) If $\vdash \varphi,$ then $\vdash H\varphi.$
-- (NEC$_G$) If $\vdash \varphi,$ then $\vdash G\varphi.$
+* (MP) If $\vdash \varphi \rightarrow \psi$ and $\vdash \varphi,$ then $\vdash \psi.$
+* (NEC$_H$) If $\vdash \varphi,$ then $\vdash H\varphi.$
+* (NEC$_G$) If $\vdash \varphi,$ then $\vdash G\varphi.$
 
 The axiomatic system $\mathbf{K}_{t}$ is sound and complete for validity in TL: all and only those formulae that are valid in TL can be deduced from the axioms according to the rules. For a proof, see e.g. Rescher and Urquhart (1971); McArthur 1976; Goldblatt (1992)[^goldblatt-1992]; and Gabbay et al. (1994).
 
@@ -217,7 +218,7 @@ The minimal temporal logic $\mathbf{K}_{t}$ captures those validities of TL that
 A temporal formula of TL *expresses* (*defines* or *corresponds to*) a property of temporal frames if the formula is valid in all and only those frames that have the property. The most important correspondences between properties of temporal frames (see list in Section 2.1) and TL formulae include:
 
 | (REF) | any of $H\varphi \rightarrow \varphi,$ $G\varphi \rightarrow \varphi,$ $\varphi \rightarrow P\varphi,$ or $\varphi \rightarrow F\varphi$ (reflexivity) |
-| --- | --- |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | (TRAN) | any of $H\varphi \rightarrow HH\varphi,$ $G\varphi \rightarrow GG\varphi,$ $PP\varphi \rightarrow P\varphi,$ or $FF\varphi \rightarrow F\varphi$ (transitivity) |
 | (LIN-F) | $PF\varphi \rightarrow (P\varphi \vee \varphi \vee F\varphi)$ or $F\varphi \wedge F\psi \rightarrow (F(\varphi\wedge \psi) \vee F(F\varphi \wedge \psi) \vee F(\varphi \wedge F\psi))$ (forward-linearity) |
 | (LIN-P) | $FP\varphi \rightarrow (P\varphi \vee \varphi \vee F\varphi)$ or $P\varphi \wedge P\psi \rightarrow (P(\varphi\wedge \psi) \vee P(P\varphi \wedge \psi) \vee P(\varphi \wedge P\psi))$ (backward-linearity) |
@@ -261,16 +262,16 @@ That is, $X\varphi$ is true at a time instant $t$ iff *φ* is true at the immedi
 
 The operator $X$ satisfies the K-axiom
 
-- (K$_{X}$) $X(\varphi \to \psi) \to (X\varphi \to X\psi);$
+* (K$_{X}$) $X(\varphi \to \psi) \to (X\varphi \to X\psi);$
 
 and the functionality axiom
 
-- (FUNC) $X\lnot \varphi \leftrightarrow \lnot X\varphi.$
+* (FUNC) $X\lnot \varphi \leftrightarrow \lnot X\varphi.$
 
 It also enables a recursive fixed point definition of $G$ and, on the ordering of the natural numbers, the operators $X$ and $G$ satisfy an induction principle. Assuming the reflexive closure of the precedence relation $\prec$, as is common in computer science, these properties can be expressed as follows:
 
-- (FP$_G$) $G\varphi \leftrightarrow (\varphi \wedge XG\varphi);$
-- (IND) $\varphi \wedge G(\varphi \rightarrow X\varphi )\rightarrow G\varphi.$
+* (FP$_G$) $G\varphi \leftrightarrow (\varphi \wedge XG\varphi);$
+* (IND) $\varphi \wedge G(\varphi \rightarrow X\varphi )\rightarrow G\varphi.$
 
 In the language with $G,H,$ and $X$, these principles can be used to provide sound and complete axiomatizations of the temporal logic of forward-discrete, linear orderings without end points and the natural numbers with successor function, respectively:
 
@@ -282,8 +283,8 @@ A past analogue of $X$, usually denoted $Y$ (“*Yesterday*”), can be defined 
 
 Perhaps the most important extension of Prior’s basic tense logic TL over linear time was the introduction of the binary temporal operators $S$ (“*Since*”) and $U$ (“*Until*”) by Hans Kamp in his doctoral dissertation (Kamp 1968)[^kamp-1968]. The intuitive meanings of these are[^note-3]
 
-- $\varphi S\psi$ “*φ* has been the case since a time when *ψ* was the case.”
-- $\varphi U\psi$ “*φ* will be the case until a time when *ψ* is the case.”
+* $\varphi S\psi$ “*φ* has been the case since a time when *ψ* was the case.”
+* $\varphi U\psi$ “*φ* will be the case until a time when *ψ* is the case.”
 
 For instance, the sentence “I will keep trying until I succeed” can be formalized as: $\mathsf{try}\, U\,\mathsf{succeed}.$ As another example, “Ever since Mia left home, Joe has been unhappy and has been drinking until losing consciousness” translates as:
 
@@ -325,13 +326,13 @@ $$ G(\mathsf{Sent} \to (\lnot \mathsf{MarkedSent} \ U\ \mathsf{AckReturned})). $
 
 The axiomatic system for LTL extends classical propositional logic by the K-axiom for $G$, the K-axiom and the functionality axioms for $X$, as well as by axioms providing fixed point characterizations of the reflexive versions of $G$ and $U$:
 
-- (K$_G$) $G(\varphi \rightarrow \psi)\rightarrow (G\varphi \rightarrow G\psi)$
-- (K$_X$) $X(\varphi \rightarrow \psi)\rightarrow (X\varphi \rightarrow X\psi)$
-- (FUNC) $X\lnot \varphi \leftrightarrow \lnot X\varphi$
-- (FP$_G$) $G\varphi \leftrightarrow (\varphi \wedge XG\varphi)$
-- (GFP$_G$) $\psi \land G(\psi \rightarrow (\varphi \land X\psi)) \rightarrow G\varphi$
-- (FP$_U$) $\varphi U\psi \leftrightarrow (\psi \vee (\varphi \wedge X(\varphi U\psi)))$
-- (LFP$_U$) $G((\psi \vee (\varphi \wedge X\theta))\rightarrow \theta)\rightarrow (\varphi U\psi \rightarrow \theta)$
+* (K$_G$) $G(\varphi \rightarrow \psi)\rightarrow (G\varphi \rightarrow G\psi)$
+* (K$_X$) $X(\varphi \rightarrow \psi)\rightarrow (X\varphi \rightarrow X\psi)$
+* (FUNC) $X\lnot \varphi \leftrightarrow \lnot X\varphi$
+* (FP$_G$) $G\varphi \leftrightarrow (\varphi \wedge XG\varphi)$
+* (GFP$_G$) $\psi \land G(\psi \rightarrow (\varphi \land X\psi)) \rightarrow G\varphi$
+* (FP$_U$) $\varphi U\psi \leftrightarrow (\psi \vee (\varphi \wedge X(\varphi U\psi)))$
+* (LFP$_U$) $G((\psi \vee (\varphi \wedge X\theta))\rightarrow \theta)\rightarrow (\varphi U\psi \rightarrow \theta)$
 
 The inference rules involve only *modus ponens* and the necessitation rule for $G$. In technical terms, the axiom (FP$_{G}$) says that $G\varphi$ is a *fixed point* of the operator $\Gamma_{G}$ defined by $\Gamma_{G} (\theta) = \varphi \land X\theta,$ whereas (GFP$_{G}$) says that $G\varphi$ is (in terms of its set-theoretic extension) a *greatest post-fixed point* of $\Gamma_{G}.$ Likewise, the axiom (FP$_{U}$) says that $\varphi U\psi$ is a *fixed point* of the operator $\Gamma_{U}$ defined by $\Gamma_{U}(\theta) = \psi \lor (\varphi \land X\theta),$ whereas (LFP$_{U}$) says that $\varphi U\psi$ is a *least pre-fixed point* of $\Gamma_{U}$. Some variations of this axiomatic system are presented in the supplementary document:
 
@@ -351,7 +352,7 @@ Diodorus went on to define the possible as “what is or will be the case” (se
 
 Prior was interested in themes like indeterminism and the open future; one of his objectives here was to allow for human freedom. In order to analyze and clarify the assumptions underlying the Master Argument, he opted for a branching representation of the interrelation of time and modality, which was suggested to him in a letter by Kripke in 1958 (see Ploug and Øhrstrøm 2012)[^ploug-2012].[^note-5] The Diodorean conception of modality as quantification over linear time was abandoned and replaced by the picture of a tree, whose branches depict alternative possibilities for the future. Prior (1967, Chapter 7) considered two different versions of branching time temporal logic, which he associated with the historical views of Peirce and Ockham, respectively. An early formal treatment of these ideas is provided in Thomason (1970; 1984)[^thomason-1970][^thomason-1984] and Burgess (1978)[^burgess-1978]. Many technical results and further developments have been proposed since then, and we mention some of them below, including the computation tree logics CTL and CTL\*.
 
-For Prior’s motivational views on indeterminism and human freedom, see Øhrstrøm and Hasle (1995, Chapters 2.6 and 3.2) and Øhrstrøm (2019)[^øhrstrøm-2019][^øhrstrøm-2019-2]. A detailed discussion of the philosophical aspects of the theory of branching time is contained in e.g. Belnap et al. (2001); Correia and Iacona (2013); the entry on future contingents and the entry on branching time.
+For Prior’s motivational views on indeterminism and human freedom, see Øhrstrøm and Hasle (1995, Chapters 2.6 and 3.2) and Øhrstrøm (2019)[^øhrstrøm-2019][^øhrstrøm-2019-2]. A detailed discussion of the philosophical aspects of the theory of branching time is contained in e.g. Belnap et al. (2001); Correia and Iacona (2013); the entry on [future contingents](../f/future-contingents.md) and the entry on [branching time](../b/branching-time.md).
 
 ### 5.1 Prior’s theory of branching time
 
@@ -393,12 +394,12 @@ In the Ockhamist semantics, these formulae will be evaluated in a model on a tre
 
 Thus, an *Ockhamist tree model* is a triple $\mathcal{M} = \left\langle T, \prec, V \right\rangle$ where $\mathcal{T} = \langle T,\prec\rangle$ is a tree and $V$ is a valuation that assigns to every atomic proposition $p\in {PROP}$ the set of admissible instant-history pairs $V(p) \subseteq T \times \mathcal{H}(\mathcal{T})$ at which $p$ is considered true. The *truth of an arbitrary formula \(\varphi\) of OBTL at a given instant-history pair $(t,h)$ in an Ockhamist tree model $\mathcal{M}$* is defined inductively as follows:
 
-- $\mathcal{M},(t,h)\vDash p$   iff   $(t,h)\in V(p)$, for $p\in {PROP}$;
-- $\mathcal{M},(t,h) \vDash \neg\varphi$   iff   $\mathcal{M},(t,h) \not\vDash \varphi$;
-- $\mathcal{M},(t,h) \vDash \varphi \wedge \psi$   iff   $\mathcal{M},(t,h) \models \varphi$ and $\mathcal{M},(t,h) \vDash \psi$;
-- $\mathcal{M},(t,h)\vDash P\varphi$   iff   $\mathcal{M},(t',h) \vDash \varphi$ for some time instant $t'\in h$ such that $t' \prec t$;
-- $\mathcal{M},(t,h)\vDash F\phi$   iff   $\mathcal{M},(t',h)\models \phi$ for some time instant $t'\in h$ such that $t \prec t'$;
-- $\mathcal{M},(t,h)\vDash \Diamond \varphi$   iff   $\mathcal{M},(t,h')\vDash \varphi$ for some history $h'\in \mathcal{H}(t)$.
+* $\mathcal{M},(t,h)\vDash p$   iff   $(t,h)\in V(p)$, for $p\in {PROP}$;
+* $\mathcal{M},(t,h) \vDash \neg\varphi$   iff   $\mathcal{M},(t,h) \not\vDash \varphi$;
+* $\mathcal{M},(t,h) \vDash \varphi \wedge \psi$   iff   $\mathcal{M},(t,h) \models \varphi$ and $\mathcal{M},(t,h) \vDash \psi$;
+* $\mathcal{M},(t,h)\vDash P\varphi$   iff   $\mathcal{M},(t',h) \vDash \varphi$ for some time instant $t'\in h$ such that $t' \prec t$;
+* $\mathcal{M},(t,h)\vDash F\phi$   iff   $\mathcal{M},(t',h)\models \phi$ for some time instant $t'\in h$ such that $t \prec t'$;
+* $\mathcal{M},(t,h)\vDash \Diamond \varphi$   iff   $\mathcal{M},(t,h')\vDash \varphi$ for some history $h'\in \mathcal{H}(t)$.
 
 The temporal operators are essentially interpreted as they are in linear temporal logic: the instant of evaluation is simply shifted backwards and forwards on the given history. Note that the requirement “$t'\in h$” is redundant in the semantic clause for the past operator $P$ as there is no backward branching. It is crucial, however, in the clause for the future operator $F$. As usual, the strong temporal operators $H$ and $G$ are defined as the duals of $P$ and $F$, respectively. The modal operators quantify over the set of histories passing through the current instant. The operator $\Diamond$ is an existential quantifier over that set and captures possibility, while its dual $\Box$ involves universal quantification and expresses ‘inevitability’ or ‘historical necessity’.
 
@@ -446,10 +447,10 @@ The interval logic $\mathsf{HS}$ starts from instant-based models over linear ti
 
 Crucially, in interval-based temporal logic, formulae are evaluated relative to time intervals rather than instants. An *interval model* is a triple $\mathcal{M} = \langle T,\prec,V\rangle$ consisting of a strict linear temporal frame $\mathcal{T} = \langle T,\prec\rangle$ and a valuation $V$ that assigns to each atomic proposition $p\in{PROP}$ the set of time intervals $V(p) \subseteq \mathbb{I}(\mathcal{T})$ at which $p$ is considered true. The *truth of an arbitrary formula \(\varphi\) at a given interval $[a,b]$ in an interval model $\mathcal{M}$* is defined by structural induction on formulae as follows:
 
-- $\mathcal{M},[a,b] \models p$   iff   $[a,b]\in V(p)$, for $p \in {PROP};$
-- $\mathcal{M},[a,b] \models \neg\varphi$   iff   $\mathcal{M},[a,b] \not\models \varphi;$
-- $\mathcal{M},[a,b] \models \varphi \wedge \psi$   iff   $\mathcal{M},[a,b] \models \varphi$ and $\mathcal{M},[a,b] \models \psi;$
-- $\mathcal{M},[a,b] \models \langle X\rangle\varphi$   iff   $\mathcal{M},[c,d] \models \varphi$ for some interval $[c,d]$ such that $[a,b]R_{X}[c,d]$, where $R_X$ is Allen’s interval relation corresponding to the modal operator $\langle X\rangle$ (cf. Table 1).
+* $\mathcal{M},[a,b] \models p$   iff   $[a,b]\in V(p)$, for $p \in {PROP};$
+* $\mathcal{M},[a,b] \models \neg\varphi$   iff   $\mathcal{M},[a,b] \not\models \varphi;$
+* $\mathcal{M},[a,b] \models \varphi \wedge \psi$   iff   $\mathcal{M},[a,b] \models \varphi$ and $\mathcal{M},[a,b] \models \psi;$
+* $\mathcal{M},[a,b] \models \langle X\rangle\varphi$   iff   $\mathcal{M},[c,d] \models \varphi$ for some interval $[c,d]$ such that $[a,b]R_{X}[c,d]$, where $R_X$ is Allen’s interval relation corresponding to the modal operator $\langle X\rangle$ (cf. Table 1).
 
 That is, the new interval operators are given a Kripke-style semantics over the associated Allen relations. E.g., for the Allen relation “meets”, we have:
 
@@ -483,20 +484,20 @@ A notable family of temporal logics, enriching the traditional framework, are *h
 
 The most important notion in hybrid temporal logics is that of a *nominal*. Nominals are special atomic symbols: they are considered to be true at exactly one instant of the temporal model. Hence, one can think of a nominal $a$ as saying “It is $a$ o’clock now”. For this reason, nominals are sometimes also called ‘clock variables’. The idea of nominals can be traced back to Prior (1967, Chapter V; 1968, Chapter XI), who considered the possibility of identifying instants with instant-propositions: an instant can be conceived of as the conjunction of all those propositions that are true at that instant. The first mathematical exploration of hybrid temporal logic was given in Bull (1970)[^bull-1970]. In addition to nominals, hybrid languages are often augmented by further syntactic mechanisms, such as satisfaction operators, quantifiers over nominals, and reference pointers, which we briefly discuss below. Satisfaction operators and quantifiers over nominals can already be found in Prior’s work (see Blackburn 2006)[^blackburn-2006] and were reinvented independently in Passy and Tinchev (1985). Reference pointers were introduced only much later in Goranko (1996)[^goranko-1996], and a similar referencing mechanism is found in Alur and Henzinger (1994).
 
-- *Satisfaction operators*: The satisfaction operator $@_{i}$ allows one to express that a given formula is true at the time instant denoted by the nominal $i$. That is, $\mathcal{M},t\vDash @_{i}\varphi$ iff $\mathcal{M},V(i)\vDash \varphi,$ where $ V(i)$ is the unique instant where $i$ is true. The notion of truth at an instant of a temporal model is imported into the object-language.
-- *Quantifiers over nominals*: The nominal quantifier $\forall i$ expresses that a formula is true at the given time instant no matter which instant the nominal $i$ denotes. More formally, $\mathcal{M},t\vDash \forall i\varphi$ iff $\mathcal{M}_{[i\rightarrow s]},t\vDash \varphi$ for any instant $s$ in $\mathcal{M},$ where $\mathcal{M}_{[i\rightarrow s]}$ is the model obtained from $\mathcal{M}$ by re-assigning the denotation of $i$ to be $s.$ The full power of first-order quantification is brought into the temporal language, while many of its propositional virtues are preserved.
-- *Reference pointers*: Reference pointers $\downarrow_{i}$ (also known as ‘binders’) provide a mechanism for referring to the current time instant, i.e. saying ‘now’. A formula $\downarrow_{i}\varphi$ is true at a given instant $t$ iff *φ* is true at $t$ when all occurrences of the nominal $i$ in *φ* denote $t$. That is, $\mathcal{M},t\vDash \downarrow_{i}\varphi$ iff $\mathcal{M}_{[i\rightarrow t]},t\vDash \varphi$.
+* *Satisfaction operators*: The satisfaction operator $@_{i}$ allows one to express that a given formula is true at the time instant denoted by the nominal $i$. That is, $\mathcal{M},t\vDash @_{i}\varphi$ iff $\mathcal{M},V(i)\vDash \varphi,$ where $ V(i)$ is the unique instant where $i$ is true. The notion of truth at an instant of a temporal model is imported into the object-language.
+* *Quantifiers over nominals*: The nominal quantifier $\forall i$ expresses that a formula is true at the given time instant no matter which instant the nominal $i$ denotes. More formally, $\mathcal{M},t\vDash \forall i\varphi$ iff $\mathcal{M}_{[i\rightarrow s]},t\vDash \varphi$ for any instant $s$ in $\mathcal{M},$ where $\mathcal{M}_{[i\rightarrow s]}$ is the model obtained from $\mathcal{M}$ by re-assigning the denotation of $i$ to be $s.$ The full power of first-order quantification is brought into the temporal language, while many of its propositional virtues are preserved.
+* *Reference pointers*: Reference pointers $\downarrow_{i}$ (also known as ‘binders’) provide a mechanism for referring to the current time instant, i.e. saying ‘now’. A formula $\downarrow_{i}\varphi$ is true at a given instant $t$ iff *φ* is true at $t$ when all occurrences of the nominal $i$ in *φ* denote $t$. That is, $\mathcal{M},t\vDash \downarrow_{i}\varphi$ iff $\mathcal{M}_{[i\rightarrow t]},t\vDash \varphi$.
 
 Other operators that can be considered hybrid temporal logic operators are the *universal modality*, the *difference modality*, and *propositional quantifiers*. The universal modality $A$ says that a given formula is true at every instant of the temporal model and hence captures the notion of validity in a model: $\mathcal{M},t\vDash A\varphi$ iff $\mathcal{M}\vDash\varphi$. The difference modality $D$, on the other hand, states that the given formula is true at some other instant. Note that both modalities abstract away from the underlying accessibility relation. Propositional quantifiers $\forall p$ introduce second-order quantification into the propositional language, and we discuss them in Section 7.3 below.
 
 Hybrid languages are very expressive. Here are just two examples:
 
-- Irreflexivity of the precedence relation, which is not expressible in TL, can be expressed in a language with nominals by $i \rightarrow \neg Fi$ or with the help of the satisfaction operator by $@_{i}\neg Fi.$
-- The operators $S$ and $U$ are definable in a language with nominals and reference pointers: $\varphi U\psi :={\downarrow _{i}}F(\psi \wedge H(Pi\rightarrow \varphi))$, and likewise for $S.$
+* Irreflexivity of the precedence relation, which is not expressible in TL, can be expressed in a language with nominals by $i \rightarrow \neg Fi$ or with the help of the satisfaction operator by $@_{i}\neg Fi.$
+* The operators $S$ and $U$ are definable in a language with nominals and reference pointers: $\varphi U\psi :={\downarrow _{i}}F(\psi \wedge H(Pi\rightarrow \varphi))$, and likewise for $S.$
 
 While the weaker versions of hybrid logics — with nominals, satisfaction operators, universal modality, and difference modality — are still decidable, the more expressive ones — with quantifiers over nominals or reference pointers — are usually undecidable. For details, see Goranko (1996)[^goranko-1996]; and Areces and ten Cate (2007).
 
-Branching time versions of hybrid temporal logics have been investigated as well. For an overview of varieties of hybrid temporal logics and their historical development, see Blackburn (1993)[^blackburn-1993]; Gargov and Goranko (1993); Blackburn and Seligman (1995), Blackburn and Tzakova (1999) and the entry on hybrid logic.
+Branching time versions of hybrid temporal logics have been investigated as well. For an overview of varieties of hybrid temporal logics and their historical development, see Blackburn (1993)[^blackburn-1993]; Gargov and Goranko (1993); Blackburn and Seligman (1995), Blackburn and Tzakova (1999) and the entry on [hybrid logic](../l/logic-hybrid.md).
 
 ### 7.2 Metric and real-time temporal logics
 
@@ -514,9 +515,9 @@ Instant-based temporal logics for metric time are studied in e.g. Rescher and Ur
 
 Various metric extensions of temporal logics over the structure of the real numbers have been proposed, giving rise to so-called *real-time* logics. These logics introduce additional operators, such as the following, which enable different formalizations of the sentence “whenever $p$ holds in the future, $q$ will hold within three time units later”:
 
-- time-bounded operators, e.g.: $G(p \to F_{_{\leq 3}} q);$
-- freeze quantifiers (similar to hybrid logic reference pointers), e.g.: $Gx. (p \to Fy. (q \land y\leq x+3));$
-- quantifiers over time variables, e.g.: $\forall x G(p \land t=x \to F(q \land t\leq x+3)).$
+* time-bounded operators, e.g.: $G(p \to F_{_{\leq 3}} q);$
+* freeze quantifiers (similar to hybrid logic reference pointers), e.g.: $Gx. (p \to Fy. (q \land y\leq x+3));$
+* quantifiers over time variables, e.g.: $\forall x G(p \land t=x \to F(q \land t\leq x+3)).$
 
 Such real-time extensions are usually very expressive and often lead to logics with undecidable decision problems. A way to regain decidability is to relax “punctuality” requirements involving precise time durations by requirements involving time intervals. For details, see e.g. Koymans (1990)[^koymans-1990]; Alur and Henzinger (1992; 1993; 1994) as well as Reynolds (2010; 2014)[^reynolds-2010][^reynolds-2014] on the real-time linear temporal logic RTL, and the survey Konur (2013)[^konur-2013].
 
@@ -530,14 +531,14 @@ Objects exist in time, and they change their properties over time. Propositional
 
 ### 8.1 Existence and quantification in time
 
-Existence in time is an important topic in the philosophy of time. Usually, objects come into being at one point in time and go out of being at some later time. But what is it for an object to exist in time? Do only present objects exist, as a *presentist* would hold, or is existence to be understood in a broader sense comprising past and future objects as well, as an *eternalist* would say? The controversy between *presentism* and *eternalism* is accompanied by a debate on *persistence*, that is, on the question how objects exist through time. Are objects wholly present at each instant at which they exist — a view known as *endurantism* — or do they persist by having different temporal stages at different instants in time — a view called *perdurantism*? For a detailed overview of these debates, see e.g. Dyke and Bardon (2013); Meyer (2013)[^meyer-2013]; Correia and Rosenkranz (2018), as well as the entries on [time](https://plato.stanford.edu/entries/time/), [temporal parts](https://plato.stanford.edu/entries/temporal-parts/), and [identity over time](https://plato.stanford.edu/entries/identity-time/).
+Existence in time is an important topic in the philosophy of time. Usually, objects come into being at one point in time and go out of being at some later time. But what is it for an object to exist in time? Do only present objects exist, as a *presentist* would hold, or is existence to be understood in a broader sense comprising past and future objects as well, as an *eternalist* would say? The controversy between *presentism* and *eternalism* is accompanied by a debate on *persistence*, that is, on the question how objects exist through time. Are objects wholly present at each instant at which they exist — a view known as *endurantism* — or do they persist by having different temporal stages at different instants in time — a view called *perdurantism*? For a detailed overview of these debates, see e.g. Dyke and Bardon (2013); Meyer (2013)[^meyer-2013]; Correia and Rosenkranz (2018), as well as the entries on [time](../t/time.md), [temporal parts](../t/temporal-parts.md), and [identity over time](../i/identity-time.md).
 
 Similar questions arise in the context of first-order temporal logics, albeit under a different guise. Issues concerning existence in and identity over time reveal themselves in the interaction of temporal operators and individual quantifiers. For example, the sentence “A philosopher will be a king” can be interpreted in several different ways:[^note-6]
 
-- $\exists {x}(philosopher({x})\land {F} \, king({x}))$ *Someone who is now a philosopher will be a king at some future time.*
-- $\exists {x}{F} (philosopher({x})\land king({x}))$ *There now exists someone who will at some future time be both a philosopher and a king.*
-- ${F} \exists {x}(philosopher({x})\land {F}\, king({x}))$ *There will exist someone who is a philosopher and later will be a king.*
-- ${F} \exists {x}(philosopher({x})\land king({x}))$ *There will exist someone who is at the same time both a philosopher and a king.*
+* $\exists {x}(philosopher({x})\land {F} \, king({x}))$ *Someone who is now a philosopher will be a king at some future time.*
+* $\exists {x}{F} (philosopher({x})\land king({x}))$ *There now exists someone who will at some future time be both a philosopher and a king.*
+* ${F} \exists {x}(philosopher({x})\land {F}\, king({x}))$ *There will exist someone who is a philosopher and later will be a king.*
+* ${F} \exists {x}(philosopher({x})\land king({x}))$ *There will exist someone who is at the same time both a philosopher and a king.*
 
 All of the above readings presuppose that the domain of quantification is relative to a time instant and that the same individual may exist at multiple times. To accommodate this idea, we need to equip our models with a *local domain* of objects ${D}({t})$ at each time instant $t$, restrict the range of the individual quantifiers to that domain, and incorporate a mechanism that enables us to identify an object across different times.
 
@@ -550,12 +551,12 @@ Moreover, the example suggests that the local domain at a given time instant con
 
 A conceptually different but technically closely related issue concerns the range of quantification. What do we quantify over in a temporal setting?
 
-- Only over those objects that exist at the current time instant, as presupposed in the above example?
-- Over all present, past, and future objects in the temporal history of the world?
+* Only over those objects that exist at the current time instant, as presupposed in the above example?
+* Over all present, past, and future objects in the temporal history of the world?
 
-Adopting the terminology ‘actualist quantification’ and ‘possibilist quantification’ by Fitting and Mendelsohn (2023) to the temporal case, we may refer to the first kind of quantification as *presentist quantification* and use the term *eternalist quantification* for the latter. Depending on the choice between these options, the sentence “Every human is born after 1888” comes out true or false. It is true if we quantify over only those humans that are currently alive, but it is false if we quantify over all humans in the temporal history of the world, including those that have ever lived. A further issue concerns fictitious entities, such as Santa Claus or Pippi Longstocking, which do not really exist at any time instant. Still, they may be said to exist in a broader sense, and one may want to include them in the domain of quantification. We set this issue aside here and refer the reader to the entry on free logic, which is a logic that allows reference to non-existing entities (cf. also Section 8.6).
+Adopting the terminology ‘actualist quantification’ and ‘possibilist quantification’ by Fitting and Mendelsohn (2023) to the temporal case, we may refer to the first kind of quantification as *presentist quantification* and use the term *eternalist quantification* for the latter. Depending on the choice between these options, the sentence “Every human is born after 1888” comes out true or false. It is true if we quantify over only those humans that are currently alive, but it is false if we quantify over all humans in the temporal history of the world, including those that have ever lived. A further issue concerns fictitious entities, such as Santa Claus or Pippi Longstocking, which do not really exist at any time instant. Still, they may be said to exist in a broader sense, and one may want to include them in the domain of quantification. We set this issue aside here and refer the reader to the entry on [free logic](../l/logic-free.md), which is a logic that allows reference to non-existing entities (cf. also Section 8.6).
 
-Many of the questions concerning the interrelation of existence and quantification arising here correspond to well known problems in modal first-order logics, where an extensive discussion on these issues started already with Frege and Russell and peaked in the 1940s-1950s in the works of R. Barcan-Marcus, R. Carnap, W. Quine, R. Montague, and others (see the entry on [modal logic](https://plato.stanford.edu/entries/logic-modal)). A central theme in first-order modal logics is the validity or invalidity of the so-called Barcan formula. In a temporal setting, a version of the formula (referring to the future) can be glossed as follows: “If at some time in the future there will be something that is $Q$, then there is something now that will be $Q$ at some time in the future.” Whether this statement is guaranteed to be true crucially depends on how the local domains at the various instants in time are construed and what our quantifiers range over. Furthermore, temporal logic yields two versions of the Barcan formula, one for the future and one for the past.
+Many of the questions concerning the interrelation of existence and quantification arising here correspond to well known problems in modal first-order logics, where an extensive discussion on these issues started already with Frege and Russell and peaked in the 1940s-1950s in the works of R. Barcan-Marcus, R. Carnap, W. Quine, R. Montague, and others (see the entry on [modal logic](../l/logic-modal.md)). A central theme in first-order modal logics is the validity or invalidity of the so-called Barcan formula. In a temporal setting, a version of the formula (referring to the future) can be glossed as follows: “If at some time in the future there will be something that is $Q$, then there is something now that will be $Q$ at some time in the future.” Whether this statement is guaranteed to be true crucially depends on how the local domains at the various instants in time are construed and what our quantifiers range over. Furthermore, temporal logic yields two versions of the Barcan formula, one for the future and one for the past.
 
 ### 8.2 The language and models of FOTL
 
@@ -567,12 +568,12 @@ where $R(\tau_1,\dots,\tau_n)$ and $\tau_1 = \tau_2$ are atomic formulae. The tr
 
 The models of FOTL are based on temporal frames, where each time instant is associated with a first-order relational structure. Formally, a *first-order temporal model* is a quintuple $\mathcal{M}= \langle T, \prec,\mathcal{U},D,\mathcal{I}\rangle$ where:
 
-- $\mathcal{T}= \left\langle T, \prec \right\rangle$ is a temporal frame;
-- $\mathcal{U}$ is the *global domain (universe)* of the model;
-- $D: T \to \mathcal{P}(\mathcal{U})$ is a *domain function* that assigns to each time instant $t\in T$ a *local domain* $D_{t} \subseteq \mathcal{U}$ such that $\mathcal{U}= \bigcup_{t\in T}D_t$.[^note-7]
-- $\mathcal{I}$ is an *interpretation function* that assigns for each time instant $t\in T$:
-- an object $\mathcal{I}_{t}(c) \in \mathcal{U}$ to each constant symbol $c$;
-- an $n$-ary relation $\mathcal{I}_{t}(R) \subseteq \mathcal{U}^{n}$ to each $n$-ary predicate symbol $R$. Note that even though the interpretations of the constant and predicate symbols are defined locally in that they are relativized to a given time instant, their extensions range over the global domain. This approach allows for reference to objects that do not currently exist and enables a proper treatment of cross-temporal relations, as, for example, in the sentence “One of my friends is a descendant of a follower of William the Conqueror”.
+* $\mathcal{T}= \left\langle T, \prec \right\rangle$ is a temporal frame;
+* $\mathcal{U}$ is the *global domain (universe)* of the model;
+* $D: T \to \mathcal{P}(\mathcal{U})$ is a *domain function* that assigns to each time instant $t\in T$ a *local domain* $D_{t} \subseteq \mathcal{U}$ such that $\mathcal{U}= \bigcup_{t\in T}D_t$.[^note-7]
+* $\mathcal{I}$ is an *interpretation function* that assigns for each time instant $t\in T$:
+* an object $\mathcal{I}_{t}(c) \in \mathcal{U}$ to each constant symbol $c$;
+* an $n$-ary relation $\mathcal{I}_{t}(R) \subseteq \mathcal{U}^{n}$ to each $n$-ary predicate symbol $R$. Note that even though the interpretations of the constant and predicate symbols are defined locally in that they are relativized to a given time instant, their extensions range over the global domain. This approach allows for reference to objects that do not currently exist and enables a proper treatment of cross-temporal relations, as, for example, in the sentence “One of my friends is a descendant of a follower of William the Conqueror”.
 
 The quadruple $\mathcal{F} = \langle T,\prec,\mathcal{U},D\rangle$ is called the *augmented temporal frame* (or the *skeleton*) of the model $\mathcal{M}$. Since the model is supposed to represent the temporal history of the world, the local domains associated with the different time instants in the underlying augmented temporal frame must be suitably connected. There are four natural cases to be distinguished, which relate back to the four notions of existence discussed in Section 8.1 above:
 
@@ -591,21 +592,21 @@ As in propositional temporal logic, formulae of FOTL are evaluated locally at ti
 
 The *truth of an arbitrary formula \(\varphi\) of FOTL at a given time instant $t$ in a first-order temporal model $\mathcal{M}$ with respect to a variable assignment $v$* (denoted $\mathcal{M},t \models_{v} \varphi$) is now defined inductively as follows:
 
-- $\mathcal{M},t \models_{v} R(\tau_{1},\ldots,\tau_{n})$   iff   $\langle v_{t}(\tau_{1}),\ldots,v_{t}(\tau_{n})\rangle \in \mathcal{I}_{t}(R)$, for any $n$-ary predicate symbol $R$ and terms $\tau_{1},\ldots,\tau_{n} \in \mathrm{TERM}$;
-- $\mathcal{M},t \models_{v} \tau_{1}=\tau_{2}$   iff   $v_{t}(\tau_1) = v_{t}(\tau_2)$, for any terms $\tau_{1},\tau_{2} \in \mathrm{TERM}$;
-- $\mathcal{M},t \models_{v} \lnot \varphi$   iff   $\mathcal{M},t\not\models_{v} \varphi$;
-- $\mathcal{M},t\models_{v} \varphi \land \psi$   iff   $\mathcal{M},t\models_{v} \varphi$ and $\mathcal{M},t\models_{v} \psi$;
-- $\mathcal{M},t\models_{v} P \varphi$   iff   $\mathcal{M},t'\models_{v} \varphi$ for some $t'\in T$ such that $t' \prec t$;
-- $\mathcal{M},t\models_{v} F \varphi$   iff   $\mathcal{M},t'\models_{v} \varphi$ for some $t'\in T$ such that $t \prec t'$;
-- $\mathcal{M},t\models_{v} \forall x \varphi$   iff   …
-- *presentist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for every $a\in D_{t}$;
-- *eternalist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for every $a\in \mathcal{U}$, where $v[a/x]$ is the variant of the variable assignment $v$ that assigns to the variable $x$ the object $a$, i.e. $v[a/x](x) = a$.
+* $\mathcal{M},t \models_{v} R(\tau_{1},\ldots,\tau_{n})$   iff   $\langle v_{t}(\tau_{1}),\ldots,v_{t}(\tau_{n})\rangle \in \mathcal{I}_{t}(R)$, for any $n$-ary predicate symbol $R$ and terms $\tau_{1},\ldots,\tau_{n} \in \mathrm{TERM}$;
+* $\mathcal{M},t \models_{v} \tau_{1}=\tau_{2}$   iff   $v_{t}(\tau_1) = v_{t}(\tau_2)$, for any terms $\tau_{1},\tau_{2} \in \mathrm{TERM}$;
+* $\mathcal{M},t \models_{v} \lnot \varphi$   iff   $\mathcal{M},t\not\models_{v} \varphi$;
+* $\mathcal{M},t\models_{v} \varphi \land \psi$   iff   $\mathcal{M},t\models_{v} \varphi$ and $\mathcal{M},t\models_{v} \psi$;
+* $\mathcal{M},t\models_{v} P \varphi$   iff   $\mathcal{M},t'\models_{v} \varphi$ for some $t'\in T$ such that $t' \prec t$;
+* $\mathcal{M},t\models_{v} F \varphi$   iff   $\mathcal{M},t'\models_{v} \varphi$ for some $t'\in T$ such that $t \prec t'$;
+* $\mathcal{M},t\models_{v} \forall x \varphi$   iff   …
+* *presentist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for every $a\in D_{t}$;
+* *eternalist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for every $a\in \mathcal{U}$, where $v[a/x]$ is the variant of the variable assignment $v$ that assigns to the variable $x$ the object $a$, i.e. $v[a/x](x) = a$.
 
 As we mentioned earlier, there are two natural approaches to quantification in temporal logic: *presentist quantification* and *eternalist quantification*. Technically, presentist quantification amounts to quantification over the *local* domain at the given time instant, whereas eternalist quantification is construed as quantification over the *global* domain. The respective semantic clauses for the dual $\exists$ of $\forall$ accordingly read as follows:
 
-- $\mathcal{M},t\models_{v} \exists x \varphi$ iff …
-- *presentist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for some $a\in D_t$;
-- *eternalist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for some $a\in \mathcal{U}$.
+* $\mathcal{M},t\models_{v} \exists x \varphi$ iff …
+* *presentist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for some $a\in D_t$;
+* *eternalist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for some $a\in \mathcal{U}$.
 
 Note that presentist quantification naturally suggests first-order temporal models with varying domains. In the semantics based on eternalist quantification the local domains do not play any essential role. In fact, eternalist quantification is tantamount to the assumption that the model has a constant domain, i.e., all local domains equal the global domain. In what follows, we often refer to the semantics with presentist quantification as *varying domain semantics* and to the semantics with eternalist quantification as *constant domain semantics*.
 
@@ -617,11 +618,11 @@ Adopting one or the other approach to quantification affects the notion of valid
 
 Let us consider some FOTL validities and non-validities in the constant domain semantics, that is, in the semantics with eternalist quantification. We denote validity in the constant domain semantics by $\models_{\mathrm{CD}}$.
 
-- All FOTL instances of valid first-order formulae are CD-valid.
-- In particular, the scheme of *Universal Instantiation* is CD-valid: $\models_{\mathrm{CD}} \forall x \varphi(x) \to \varphi(\tau)$, for any term *τ* free for substitution for $x$ in *φ*.
-- The *Future Barcan Formula*[^note-8] scheme, $\mathsf{BF}_{G}$, is CD-valid: $\models_{\mathrm{CD}} \forall x G \varphi(x) \to G \forall x \varphi(x)$ or, equivalently, $\models_{\mathrm{CD}} F \exists x \varphi(x) \to \exists x F \varphi(x)$.
-- The *Converse Future Barcan Formula* scheme, $\mathsf{CBF}_{G}$, is CD-valid: $\models_{\mathrm{CD}} G \forall x \varphi(x) \to \forall x G \varphi(x)$ or, equivalently, $\models_{\mathrm{CD}} \exists x F \varphi(x) \to F \exists x \varphi(x)$.
-- Some important non-validities include: $\not\models_{\mathrm{CD}} \forall x F \varphi(x) \to F \forall x \varphi(x)$  and  $\not \models_{\mathrm{CD}} G \exists x \varphi(x) \to \exists x G \varphi(x)$.
+* All FOTL instances of valid first-order formulae are CD-valid.
+* In particular, the scheme of *Universal Instantiation* is CD-valid: $\models_{\mathrm{CD}} \forall x \varphi(x) \to \varphi(\tau)$, for any term *τ* free for substitution for $x$ in *φ*.
+* The *Future Barcan Formula*[^note-8] scheme, $\mathsf{BF}_{G}$, is CD-valid: $\models_{\mathrm{CD}} \forall x G \varphi(x) \to G \forall x \varphi(x)$ or, equivalently, $\models_{\mathrm{CD}} F \exists x \varphi(x) \to \exists x F \varphi(x)$.
+* The *Converse Future Barcan Formula* scheme, $\mathsf{CBF}_{G}$, is CD-valid: $\models_{\mathrm{CD}} G \forall x \varphi(x) \to \forall x G \varphi(x)$ or, equivalently, $\models_{\mathrm{CD}} \exists x F \varphi(x) \to F \exists x \varphi(x)$.
+* Some important non-validities include: $\not\models_{\mathrm{CD}} \forall x F \varphi(x) \to F \forall x \varphi(x)$  and  $\not \models_{\mathrm{CD}} G \exists x \varphi(x) \to \exists x G \varphi(x)$.
 
 Analogous claims hold for the past versions of the above schemata, with $H$ and $P$ instead of $G$ and $F$. An axiomatic system for the minimal FOTL with constant domain semantics as well as some important theorems of it are provided in the supplementary document:
 
@@ -633,8 +634,8 @@ In the varying domain semantics, the range of the individual quantifiers is rest
 
 It turns out that the Barcan formulae schemata $\mathsf{BF}_{G}$ and $\mathsf{BF}_{H}$ and their converses $\mathsf{CBF}_{G}$ and $\mathsf{CBF}_{H}$ define conditions on the local domains. For any augmented temporal frame $\mathcal{F}$, the following holds:
 
-- $\mathcal{F}$ has expanding domains iff $\mathcal{F} \models_{\mathrm{VD}} \mathsf{BF}_{H}$ iff $\mathcal{F} \models_{\mathrm{VD}} \mathsf{CBF}_{G}$;
-- $\mathcal{F}$ has shrinking domains iff $\mathcal{F} \models_{\mathrm{VD}} \mathsf{BF}_{G}$ iff $\mathcal{F} \models_{\mathrm{VD}} \mathsf{CBF}_{H}$.
+* $\mathcal{F}$ has expanding domains iff $\mathcal{F} \models_{\mathrm{VD}} \mathsf{BF}_{H}$ iff $\mathcal{F} \models_{\mathrm{VD}} \mathsf{CBF}_{G}$;
+* $\mathcal{F}$ has shrinking domains iff $\mathcal{F} \models_{\mathrm{VD}} \mathsf{BF}_{G}$ iff $\mathcal{F} \models_{\mathrm{VD}} \mathsf{CBF}_{H}$.
 
 Note that the Future Barcan scheme $\mathsf{BF}_{G}$ semantically corresponds to the converse Past Barcan scheme $\mathsf{CBF}_{H}$, and *vice versa*. From the above it follows that an augmented temporal frame $\mathcal{F}$ has locally constant domains iff either of the following formulae is VD-valid in $\mathcal{F}$: $\mathsf{BF}_{G} \wedge \mathsf{BF}_{H}$, $\mathsf{CBF}_{G} \wedge \mathsf{CBF}_{H}$, $\mathsf{BF}_{G} \wedge \mathsf{CBF}_{G}$, or $\mathsf{BF}_{H} \wedge \mathsf{CBF}_{H}$.
 
@@ -666,7 +667,7 @@ One way to deal with definite descriptions is to switch from an extensional to a
 
 First-order temporal logics are very expressive, and this often comes with a high computational price: these logics can be deductively very complex and are typically *highly* undecidable (cf. Merz 1992; Gabbay et al. 1994; Hodkinson et al. 2002)[^gabbay-1994][^hodkinson-2002][^merz-1992]. The first-order temporal logic with constant domain semantics over the natural numbers, for example, with only two variables and unary relation symbols is not only undecidable but not even recursively axiomatizable (cf. Börger et al. 1997; Hodkinson et al. 2000)[^börger-1997][^hodkinson-2000].
 
-Few axiomatizable — and even fewer decidable — natural fragments of first-order temporal logics have been identified and investigated so far. These include first-order temporal logics with *Since* and *Until* over the class of all linear flows of time and over the order of the rationals (Merz 1992; Reynolds 1996)[^merz-1992][^reynolds-1996], the fragment T(FOs) of FOTL, where temporal operators may not occur inside the scope of an individual quantifier (Gabbay et al. 1994, Chapter 14)[^gabbay-1994], as well as the *monodic fragment*, only allowing formulae with at most one free variable in the scope of a temporal operator (see Hodkinson et al. 2000; 2001; 2002 and Wolter and Zakharyaschev 2002)[^hodkinson-2000][^wolter-2002]. Still, as shown in the latter paper, already the monodic fragment with equality is no longer recursively axiomatizable. For further decidability results for suitably restricted fragments of FOTL, see Hodkinson et al. (2000). Additional technical references are given in Gabbay et al. (1994, Chapter 14) and Kröger and Merz (2008). For completeness results for first-order modal logics, see also Fitting and Mendelsohn (2023) and the entry on [modal logic](https://plato.stanford.edu/entries/logic-modal).
+Few axiomatizable — and even fewer decidable — natural fragments of first-order temporal logics have been identified and investigated so far. These include first-order temporal logics with *Since* and *Until* over the class of all linear flows of time and over the order of the rationals (Merz 1992; Reynolds 1996)[^merz-1992][^reynolds-1996], the fragment T(FOs) of FOTL, where temporal operators may not occur inside the scope of an individual quantifier (Gabbay et al. 1994, Chapter 14)[^gabbay-1994], as well as the *monodic fragment*, only allowing formulae with at most one free variable in the scope of a temporal operator (see Hodkinson et al. 2000; 2001; 2002 and Wolter and Zakharyaschev 2002)[^hodkinson-2000][^wolter-2002]. Still, as shown in the latter paper, already the monodic fragment with equality is no longer recursively axiomatizable. For further decidability results for suitably restricted fragments of FOTL, see Hodkinson et al. (2000). Additional technical references are given in Gabbay et al. (1994, Chapter 14) and Kröger and Merz (2008). For completeness results for first-order modal logics, see also Fitting and Mendelsohn (2023) and the entry on [modal logic](../l/logic-modal.md).
 
 For further philosophical discussion on first-order modal and temporal logics, see Rescher and Urquhart (1971, Chapter XX); McArthur (1976)[^mcarthur-1976]; Garson (1984)[^garson-1984]: Linsky and Zalta (1994); van Benthem (1995, Section 7); Fitting and Mendelsohn (2023); Wölfl (1999)[^wölfl-1999]; Cocchiarella (2002)[^cocchiarella-2002]; as well as Lindström and Segerberg (2007).
 
@@ -674,7 +675,7 @@ For further philosophical discussion on first-order modal and temporal logics, s
 
 Logics are used to model various aspects of the world, including aspects that may dynamically change over time. For instance, the notion of knowledge studied in epistemic logic, the idea of an action underlying logics of agency, or the concept of space in spatial logics all bear an intimate relation to time. It is therefore natural to add a temporal dimension to these logics and equip the corresponding languages with temporal operators.
 
-From a technical point of view, there are several ways of combining models and logical systems: products, fusions, etc. (see the entry on combining logics). These constructions provide different mechanisms for temporalizing a logic. Generic questions about transfer of logical properties, such as axiomatizability and decidability, arise: decidability, for instance, is usually preserved in fusions, while it is often lost in products of logical systems. For a general discussion of temporalizing logical systems and properties of temporalized logics, see Finger and Gabbay (1992; 1996); Finger et al. (2002); and Gabbay et al. (2003). Here we briefly discuss some of the most popular cases of temporalized logical systems.
+From a technical point of view, there are several ways of combining models and logical systems: products, fusions, etc. (see the entry on [combining logics](../l/logic-combining.md)). These constructions provide different mechanisms for temporalizing a logic. Generic questions about transfer of logical properties, such as axiomatizability and decidability, arise: decidability, for instance, is usually preserved in fusions, while it is often lost in products of logical systems. For a general discussion of temporalizing logical systems and properties of temporalized logics, see Finger and Gabbay (1992; 1996); Finger et al. (2002); and Gabbay et al. (2003). Here we briefly discuss some of the most popular cases of temporalized logical systems.
 
 ### 9.1 Temporal-epistemic logics
 
@@ -684,7 +685,7 @@ Various temporal-epistemic logics were developed during the 1980s, with a unifyi
 
 ### 9.2 Temporal logics and logics of agency
 
-Temporal reasoning is an important aspect of reasoning about agents and their actions. Probably the most influential family of logics of agency in philosophy is the family of so-called *stit* logics, originating from the work of Belnap and Perloff (1988). These logics contain formulae of the form *stit*\(\varphi\), reading “The agent sees to it that *φ*”, which allow one to reason about how an agent’s action choices affect the world. The original versions of *stit* logic do not involve temporal operators. Nevertheless, their semantics is based on Ockhamist tree models, where an agent’s set of choices at a given time instant is represented by a partition of the set of histories passing through that instant. Roughly, the formula *stit*\(\varphi\) is true at an instant $t$ with respect to a history $h$ iff the agent’s choice at the instant $t$ with respect to the history $h$ guarantees that *φ*, i.e. if *φ* is true at $t$ relative to all histories in the choice cell containing $h$. For a detailed discussion of varieties of *stit* logic and their historical development, see Segerberg (1992)[^segerberg-1992]; Belnap et al. (2001) and the entry on the logic of action. Temporal extensions of *stit* logics have first been proposed in Broersen (2011)[^broersen-2011] and Lorini (2013)[^lorini-2013]: in Broersen (2011)[^broersen-2011] the *stit* operator is combined with the *Next Time* operator $X$ into a single operator which requires that the objective be met in the next step, whereas in Lorini (2013)[^lorini-2013] the *stit* operator and the temporal operators are treated separately. Furthermore, in Broersen (2019)[^broersen-2019] a spatial dimension is added to the temporal dimension.
+Temporal reasoning is an important aspect of reasoning about agents and their actions. Probably the most influential family of logics of agency in philosophy is the family of so-called *stit* logics, originating from the work of Belnap and Perloff (1988). These logics contain formulae of the form *stit*\(\varphi\), reading “The agent sees to it that *φ*”, which allow one to reason about how an agent’s action choices affect the world. The original versions of *stit* logic do not involve temporal operators. Nevertheless, their semantics is based on Ockhamist tree models, where an agent’s set of choices at a given time instant is represented by a partition of the set of histories passing through that instant. Roughly, the formula *stit*\(\varphi\) is true at an instant $t$ with respect to a history $h$ iff the agent’s choice at the instant $t$ with respect to the history $h$ guarantees that *φ*, i.e. if *φ* is true at $t$ relative to all histories in the choice cell containing $h$. For a detailed discussion of varieties of *stit* logic and their historical development, see Segerberg (1992)[^segerberg-1992]; Belnap et al. (2001) and the entry on [the logic of action](../l/logic-action.md). Temporal extensions of *stit* logics have first been proposed in Broersen (2011)[^broersen-2011] and Lorini (2013)[^lorini-2013]: in Broersen (2011)[^broersen-2011] the *stit* operator is combined with the *Next Time* operator $X$ into a single operator which requires that the objective be met in the next step, whereas in Lorini (2013)[^lorini-2013] the *stit* operator and the temporal operators are treated separately. Furthermore, in Broersen (2019)[^broersen-2019] a spatial dimension is added to the temporal dimension.
 
 Another important family of temporal logics of agency are the *alternating-time logics* ATL and ATL\*, introduced in Alur et al. (2002). ATL and ATL\* are multi-agent extensions of the computation tree logics CTL and CTL\*, and they have become a popular logical framework for strategic reasoning in multi-agent systems. Alternating-time temporal logics enrich the language with strategic path quantifiers $\langle\!\langle C \rangle\!\rangle \varphi,$ intuitively saying “The coalition $C$ has a collective strategy to guarantee that the objective *φ* is met”, where the objective *φ* is a temporal formula. That is, the formula *φ* is required to be true in every path enabled by the collective strategy of $C$. While *stit* logics build on branching time, ATL and ATL\* are interpreted over so-called concurrent game structures, in which paths are viewed as sequences of states generated by collective actions of all agents. A combination of ATL and *stit* theory was developed in Broersen et al. (2006). The branching time logics CTL and CTL\* can be regarded as single-agent versions of ATL and ATL\*. Even though the latter are much more expressive, they generally preserve the good computational properties of the former. For details, see Alur et al. (2002), as well as Goranko and van Drimmelen (2006), where a complete axiomatization and decidability results for ATL are established. A general introduction to ATL from a temporal logic perspective is provided in Demri et al. (2016, Chapter 9).
 
@@ -728,9 +729,9 @@ The idea of applying temporal reasoning to the analysis of deterministic and sto
 
 Key properties of infinite computations that can be captured by temporal patterns are liveness, safety, and fairness (see Manna and Pnueli 1992)[^manna-1992]:
 
-- *Liveness* properties or *eventualities* involve temporal patterns of the forms $F{p},$ $q \to F {p},$ or $G(q \to F {p}),$ which ensure that if a specific precondition ($q$) is initially satisfied, then a desirable state (satisfying $p$) will eventually be reached in the course of the computation. Examples are “If a message is sent, it will eventually be delivered” and “Whenever a printing job is activated, it will eventually be completed”.
-- *Safety* or *invariance* properties involve temporal patterns of the forms ${G} {p},$ $q \to {G} {p},$ or $G(q \to {G} {p}),$ which ensure that if a specific precondition ($q$) is initially satisfied, then undesirable states (violating the safety condition $p$) will never occur. Examples are: “No more than one process will be in its critical section at any moment of time”, “A resource will never be used by two or more processes simultaneously”, or, to give more practical examples: “The traffic lights will never show green in both directions”, “A train will never pass a red semaphore”.
-- *Fairness* properties involve combined temporal patterns of the forms ${GF} {p}$ (“infinitely often $p$”) or ${FG} {p}$ (“eventually always $p$”). Intuitively, fairness requires that whenever several processes that share resources are run concurrently, they must be treated ‘fairly’ by the operating system, scheduler, etc. A typical fairness requirement says that if a process is persistent enough in sending a request (e.g. keeps sending it over and over again), its request will eventually be granted.
+* *Liveness* properties or *eventualities* involve temporal patterns of the forms $F{p},$ $q \to F {p},$ or $G(q \to F {p}),$ which ensure that if a specific precondition ($q$) is initially satisfied, then a desirable state (satisfying $p$) will eventually be reached in the course of the computation. Examples are “If a message is sent, it will eventually be delivered” and “Whenever a printing job is activated, it will eventually be completed”.
+* *Safety* or *invariance* properties involve temporal patterns of the forms ${G} {p},$ $q \to {G} {p},$ or $G(q \to {G} {p}),$ which ensure that if a specific precondition ($q$) is initially satisfied, then undesirable states (violating the safety condition $p$) will never occur. Examples are: “No more than one process will be in its critical section at any moment of time”, “A resource will never be used by two or more processes simultaneously”, or, to give more practical examples: “The traffic lights will never show green in both directions”, “A train will never pass a red semaphore”.
+* *Fairness* properties involve combined temporal patterns of the forms ${GF} {p}$ (“infinitely often $p$”) or ${FG} {p}$ (“eventually always $p$”). Intuitively, fairness requires that whenever several processes that share resources are run concurrently, they must be treated ‘fairly’ by the operating system, scheduler, etc. A typical fairness requirement says that if a process is persistent enough in sending a request (e.g. keeps sending it over and over again), its request will eventually be granted.
 
 An infinite computation is formally represented by a model of the linear time temporal logic LTL. Non-deterministic systems are modeled by tree structures. Thus, both LTL and the computation tree logics CTL and CTL\* have become instrumental in the specification and verification of reactive and concurrent systems.
 
@@ -746,7 +747,7 @@ A variation of LTL useful for specifying and reasoning about concurrent systems 
 
 ### 11.2 Temporal logics in Artificial Intelligence
 
-Artificial Intelligence (AI) is one of the major areas of application of temporal logics. Important topics in AI which have been explored with their help include: temporal ontologies, spatial-temporal reasoning, temporal databases and constraint solving, executable temporal logics, temporal planning, temporal reasoning in agent-based systems, and natural language processing. Comprehensive overviews of a wide variety of applications may be found in e.g. Vila (1994)[^vila-1994]; Galton (1995)[^galton-1995]; Fisher et al. (2005); and Fisher (2008)[^fisher-2008]. See also the related discussion on reasoning about action and change in Section 4 of the entry on logic and artificial intelligence.
+Artificial Intelligence (AI) is one of the major areas of application of temporal logics. Important topics in AI which have been explored with their help include: temporal ontologies, spatial-temporal reasoning, temporal databases and constraint solving, executable temporal logics, temporal planning, temporal reasoning in agent-based systems, and natural language processing. Comprehensive overviews of a wide variety of applications may be found in e.g. Vila (1994)[^vila-1994]; Galton (1995)[^galton-1995]; Fisher et al. (2005); and Fisher (2008)[^fisher-2008]. See also the related discussion on reasoning about action and change in Section 4 of the entry on [logic and artificial intelligence](../l/logic-ai.md).
 
 The idea of relating temporal reasoning and AI was first discussed in the late 1960s and 70s, and it flourished in the 1980s and 90s; for overviews of historical developments, see Galton (1987)[^galton-1987]; Vila (1994)[^vila-1994]; Øhrstrøm and Hasle (1995); and Pani and Bhattacharjee (2001). The combination of temporal logic and AI was suggested in the early philosophical discussion on AI by McCarthy and Hayes (1969), the theory of processes and events in Rescher and Urquhart (1971, Chapter XIV), and the period-based theories of Hamblin (1972)[^hamblin-1972]. Seminal work from the 1980s and 90s include: McDermott’s (1982)[^mcdermott-1982] temporal logic for reasoning about processes and plans, Allen’s (1984)[^allen-1984] general theory of action and time, the event calculus of Kowalski and Sergot (1986), the reified temporal logic by Shoham (1987)[^shoham-1987], the logic of time representation by Ladkin (1987)[^ladkin-1987], the work on temporal database management by Dean and McDermott (1987), the introduction of interval-based temporal logics by Halpern and Shoham (1991) and by Allen and Ferguson (1994) (with representation of actions and events), the situation calculus of Pinto and Reiter (1995), and Lamport’s (1994)[^lamport-1994] action theory.
 
@@ -756,7 +757,7 @@ Furthermore, the AI literature distinguishes between different kinds of temporal
 
 Once we have incorporated such temporal phenomena in our models, we need to specify a logical language that allows us to express when they happen or occur. In the AI literature, different methods of temporal qualification can be found. For an overview, see Reichgelt and Vila (2005)[^vila-2005]. Traditionally, temporalized variations of first-order logic rather than Prior style temporal logics have been used. Perhaps the simplest first-order approach is the so-called *method of temporal arguments* (McCarthy and Hayes 1969; Shoham 1987; Vila 1994)[^mccarthy-1969][^shoham-1987][^vila-1994]. Here the temporal dimension is captured by augmenting propositions and predicates with ‘time stamp’ arguments; for example “Publish(A. Prior, *Time and Modality*, 1957)[^prior-1957]”. An alternative, yet closely related approach, is that of *reified temporal logics* (McDermott 1982; Allen 1984; Shoham 1987; see Ma and Knight 2001 for a survey)[^allen-1984][^mcdermott-1982][^shoham-1987]. This approach makes use of reifying meta-predicates, such as ‘TRUE’ and ‘FALSE’, but also ‘HOLDS’, ‘OCCURS’, ‘BEFORE’, ‘AFTER’, and interval relations such as ‘MEETS’, ‘OVERLAPS’, etc., which are applied to propositions of some standard logical language (e.g. classical first-order logic); for example “OCCUR(Born(A. Prior), 1914)”. Still, the modal-logic style approach has had a recent resurgence, e.g. in the context of agent-based temporal reasoning (cf. Fisher and Wooldridge 2005)[^fisher-2005][^fisher-2005-2].
 
-However, philosophical questions arise not only with respect to traditional issues, such as the choice of the temporal models and the question about which temporal phenomena exist and how they are to be reasoned about. AI supplies novel puzzles as well. A famous example is the *frame problem*: if a change occurs, how can we keep track of what does not change as a result? This problem has been widely explored and relates to issues in philosophy and cognitive science. For a detailed discussion, see the entry on the frame problem.
+However, philosophical questions arise not only with respect to traditional issues, such as the choice of the temporal models and the question about which temporal phenomena exist and how they are to be reasoned about. AI supplies novel puzzles as well. A famous example is the *frame problem*: if a change occurs, how can we keep track of what does not change as a result? This problem has been widely explored and relates to issues in philosophy and cognitive science. For a detailed discussion, see the entry on the [frame problem](../f/frame-problem.md).
 
 ### 11.3 Temporal logics in Linguistics
 
@@ -768,7 +769,7 @@ Neither Prior’s nor Reichenbach’s frameworks can account for the difference 
 
 Whereas Reichenbach’s analysis makes reference to a contextually salient point in time, on Prior’s account tenses are construed as temporal operators, which are interpreted as quantifiers over instants in time. This raises the general question: are tenses in natural language to be treated as quantifiers, or do they refer to specific points in time? In an influential paper, Partee (1973)[^partee-1973] provided the following counterexample against a quantifier treatment of tenses: the sentence “I didn’t turn off the stove” means neither (1) there is an earlier time instant at which I do not turn off the stove, nor does it mean (2) there is no earlier instant at which I turn off the stove. The first requirement is too weak, the second too strong. Partee suggested an analogy between tenses and referential pronouns. According to this proposal, tenses refer to specific, contextually given points in time (e.g. 8 o’clock this morning), which are presupposed to stand in appropriate temporal relations to the speech time. Subsequently, accounts that restrict quantification to a contextually given time interval (e.g. this morning) have become popular. On these accounts, Partee’s example sentence has the intuitive meaning: there is no earlier time instant in the contextually salient time interval at which I turn off the stove. Formally, this is compatible with both quantifier and referential treatments of tense; for details see Kuhn and Portner (2002) and Ogihara (2011)[^ogihara-2011]. Moreover, the idea of combining quantificational and referential elements can be dealt with in the hybrid variants of tense logic discussed in Section 7.1 (see Blackburn and Jørgensen 2016)[^blackburn-2016]. The hybrid approach also allows for a Hans Kamp style treatment of temporal indexicals, such as “now” (Kamp 1971)[^kamp-1971], as was noticed by Prior as early as 1968 (Prior 1968)[^prior-1968][^prior-1968-2].
 
-Other pertinent issues in linguistics relating to time concern the meaning of temporal adverbs and connectives, the interaction of tense and quantification, the interpretation of embedded tenses and sequence of tense, as well as the interrelation of tense and modality. For an overview and further discussion on the application of temporal logics in linguistics, see e.g. Steedman (1997)[^steedman-1997]; Kuhn and Portner (2002); Mani et al. (2005); ter Meulen (2005)[^meulen-2005]; Moss and Tiede (2007); Ogihara (2007; 2011)[^ogihara-2007][^ogihara-2011]; Dyke (2013)[^dyke-2013][^dyke-2013-2]; and the entry on tense and aspect.
+Other pertinent issues in linguistics relating to time concern the meaning of temporal adverbs and connectives, the interaction of tense and quantification, the interpretation of embedded tenses and sequence of tense, as well as the interrelation of tense and modality. For an overview and further discussion on the application of temporal logics in linguistics, see e.g. Steedman (1997)[^steedman-1997]; Kuhn and Portner (2002); Mani et al. (2005); ter Meulen (2005)[^meulen-2005]; Moss and Tiede (2007); Ogihara (2007; 2011)[^ogihara-2007][^ogihara-2011]; Dyke (2013)[^dyke-2013][^dyke-2013-2]; and the entry on [tense and aspect](../t/tense-aspect.md).
 
 ## Further Reading
 
@@ -780,22 +781,18 @@ For further references on temporal logics, see the overviews in Venema (2001)[^v
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-temporal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-temporal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-temporal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-temporal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-temporal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-temporal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-temporal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-temporal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [A Research Site for Prior Studies and Temporal Logic](https://research.prior.aau.dk/priorstudies/)
-- [TIME International Symposium on Temporal Representation and Reasoning](http://time.di.unimi.it/TIME_Home.html)
-- [The Temporal Logic of Actions (TLA) Home Page](http://research.microsoft.com/en-us/um/people/lamport/tla/tla.html)
-- [Galton, A., “Temporal Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition).](https://plato.stanford.edu/archives/fall2008/entries/logic-temporal/)
+* [A Research Site for Prior Studies and Temporal Logic](https://research.prior.aau.dk/priorstudies/)
+* [TIME International Symposium on Temporal Representation and Reasoning](http://time.di.unimi.it/TIME_Home.html)
+* [The Temporal Logic of Actions (TLA) Home Page](http://research.microsoft.com/en-us/um/people/lamport/tla/tla.html)
+* [Galton, A., “Temporal Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition).](../l/logic-temporal.md)
 
 ## Related Entries
 
-artificial intelligence: logic-based | branching time | Diodorus Cronus | frame problem | future contingents | identity: over time | logic: action | logic: combining | logic: free | logic: hybrid | logic: intensional | logic: modal | McTaggart, John M. E. | Ockham [Occam], William | Prior, Arthur | temporal parts | tense and aspect | time
+[artificial intelligence: logic-based](../l/logic-ai.md) | [branching time](../b/branching-time.md) | [Diodorus Cronus](../d/diodorus-cronus.md) | [frame problem](../f/frame-problem.md) | [future contingents](../f/future-contingents.md) | [identity: over time](../i/identity-time.md) | [logic: action](../l/logic-action.md) | [logic: combining](../l/logic-combining.md) | [logic: free](../l/logic-free.md) | [logic: hybrid](../l/logic-hybrid.md) | [logic: intensional](../l/logic-intensional.md) | [logic: modal](../l/logic-modal.md) | [McTaggart, John M. E.](../m/mctaggart.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Prior, Arthur](../p/prior.md) | [temporal parts](../t/temporal-parts.md) | [tense and aspect](../t/tense-aspect.md) | [time](../t/time.md)
 
 ### Acknowledgments
 
@@ -813,7 +810,7 @@ The first version of this entry was written by Antony Galton in 1999, later revi
 
 [^note-5]: As outlined in Øhrstrøm and Gonzalez (2022), Prior toyed with the idea of branching time –– or the big Y –– already before he received Kripke’s letter, inspired by the science fiction novel *The Seeds of Time* (1956) by John Wyndham.
 
-[^note-6]: We have adopted this example from the original entry on [Temporal Logic](https://plato.stanford.edu/archives/spr2008/entries/logic-temporal/) by Anthony Galton (Galton 2008)[^galton-2008].
+[^note-6]: We have adopted this example from the original entry on [Temporal Logic](../l/logic-temporal.md) by Anthony Galton (Galton 2008)[^galton-2008].
 
 [^note-7]: Note that the assumption that the global domain is the union of all local domains intuitively excludes the possibility of fictitious individuals, who do not really exist at any time instant. The problem can be resolved by allowing for temporally isolated instants or possible worlds, where such fictitious objects can reside. Alternatively, one can drop the above requirement and allow objects in the global domain which do not belong to any local domain.
 
@@ -1013,7 +1010,7 @@ The first version of this entry was written by Antony Galton in 1999, later revi
 
 [^galton-2005]: –––, 2005, “Eventualities”, in Fisher et al. (2005), pp. 25–58.
 
-[^galton-2008]: –––, 2008, “Temporal Logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), URL = <[https://plato.stanford.edu/archives/fall2008/entries/logic-temporal/](https://plato.stanford.edu/archives/fall2008/entries/logic-temporal/)>.
+[^galton-2008]: –––, 2008, “Temporal Logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), URL = <[https://plato.stanford.edu/archives/fall2008/entries/logic-temporal/](../l/logic-temporal.md)>.
 
 [^gargov-1993]: Gargov, G., and V. Goranko, 1993, “Modal Logic with Names”, *Journal of Philosophical Logic*, 22: 607–636.
 

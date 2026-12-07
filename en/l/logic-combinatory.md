@@ -1,21 +1,22 @@
 # Combinatory Logic
+
 **First published Fri Nov 14, 2008; substantive revision Tue Nov 5, 2024**
 
 *Bimbó, Katalin*
 
 Combinatory logic (henceforth: CL) is an *elegant* and *powerful* logical theory that is connected to many areas of logic, and has found applications in other disciplines, especially, in computer science and mathematics.
 
-CL was originally invented as a continuation of the reduction of the set of logical constants to a singleton set in classical first-order logic (FOL). CL untangles *the problem of substitution*, because formulas can be prepared for the *elimination of bound variables* by inserting combinators. Philosophically speaking, an expression that has no bound variables represents the logical form of the original formula. Sometimes, bound variables are thought to signify “ontological commitments.” Another philosophical rôle of CL is to show the variability of the ontological assumptions a theory has.
+CL was originally invented as a continuation of the reduction of the set of logical constants to a singleton set in classical first-order logic (FOL). CL untangles *the problem of substitution*, because formulas can be prepared for the *elimination of bound variables* by inserting combinators. Philosophically speaking, an expression that has no bound variables represents the logical form of the original formula. Sometimes, bound variables are thought to signify “[ontological commitments](../o/ontological-commitment.md).” Another philosophical rôle of CL is to show the variability of the ontological assumptions a theory has.
 
-Substitution is a crucial operation not only in first-order logics, but also in higher-order logics, as well as in other formal systems that contain a variable binding operator, such as the *λ*-calculuses and the *ε*-calculus. Indeed, carrying out substitution correctly is particularly pressing in *λ*-calculuses and in the closely related functional programming languages. CL can emulate *λ*-abstraction despite the fact that CL has no variable binding operators. This makes CL a suitable target language for functional programming languages to be compiled into.
+Substitution is a crucial operation not only in first-order logics, but also in [higher-order logics](../l/logic-higher-order.md), as well as in other formal systems that contain a variable binding operator, such as the *λ*-calculuses and the *ε*-calculus. Indeed, carrying out substitution correctly is particularly pressing in [*λ*-calculuses](../l/lambda-calculus.md) and in the closely related functional programming languages. CL can emulate *λ*-abstraction despite the fact that CL has no variable binding operators. This makes CL a suitable target language for functional programming languages to be compiled into.
 
-The connection to *λ*-calculuses might suggest—correctly—that CL is sufficiently expressive to formalize recursive functions (i.e., *computable functions*) and arithmetic. Consequently, CL is susceptible to Gödel-type incompleteness theorems.
+The connection to *λ*-calculuses might suggest—correctly—that CL is sufficiently expressive to formalize [recursive functions](../r/recursive-functions.md) (i.e., *computable functions*) and arithmetic. Consequently, CL is susceptible to [Gödel-type incompleteness theorems](../g/goedel-incompleteness.md).
 
 CL is an archetypical *term rewriting system* (TRS). These systems comprise a wide range of formal calculuses from syntactic specifications of programming languages and context-free grammars to Markov algorithms; even some number theoretic problems may be viewed as special instances of questions about TRSs. Several notions and proof techniques that were originally invented for CL, later turned out to be useful in applications to less well-understood TRSs.
 
 CL is connected to *nonclassical logics* via typing. First, a correspondence between formulas that are provable in the implicational fragment of intuitionistic logic and the typable combinatory terms was discovered. Then the isomorphism was generalized to other combinatory bases and implicational logics (such as the logic of relevant implication, exponential-free linear logic, affine logic, etc.).
 
-*Self-reference* factors into some paradoxes, such as the widely known liar paradox and Russell’s paradox. The set theoretical understanding of functions also discourages the idea of self-application. Thus it is remarkable that pure untyped CL does not exclude the self-application of functions. Moreover, its mathematical models showed that a theory in which functions can become their own arguments is completely sensible, in addition to being *consistent* (what was established earlier using proof theoretic methods).
+*Self-reference* factors into some paradoxes, such as the widely known [liar paradox](../l/liar-paradox.md) and [Russell’s paradox](../r/russell-paradox.md). The set theoretical understanding of functions also discourages the idea of self-application. Thus it is remarkable that pure untyped CL does not exclude the self-application of functions. Moreover, its mathematical models showed that a theory in which functions can become their own arguments is completely sensible, in addition to being *consistent* (what was established earlier using proof theoretic methods).
 
 ## 1. Schönfinkel’s elimination of bound variables
 
@@ -139,7 +140,7 @@ Quine intended the predicate functor language to lead to a novel algebraization 
 
 The paradoxes that were discovered by Georg Cantor and Bertrand Russell in the late 19th–early 20th century both involve self-membership of a set. The ramified theory of types due to Alfred N. Whitehead and Bertrand Russell, and ZF (the formalization of set theory named after Ernst Zermelo and Abraham A. Fraenkel) exclude self-membership. However, there seems to have been always a desire to create a theory that allows self-membership or self-application. Indeed, one of Curry’s motivations for the development of CL was the goal to construct a formal language that includes a wide range of well-formed expressions, some of which—under certain interpretations—may turn out to be meaningless. (This idea may be compared to the von Neumann–Bernays–Gödel formalization of set theory, in which—without the axiom of foundation—the Russell class can be proved not to be a set, hence, to be a proper class.)
 
-A few natural language examples provide a convenient illustration to clarify the difference between (1), that is a well-formed (but meaningless) expression and (2), which is a meaningful (but ill-formed) sentence. (The meaningfulness of (2), of course, should be taken with a grain of salt. In reality, Kurt Gödel proved the system of PM to be incomplete in 1930. Thus (2) may be guessed—using syntactic and semantics clues—to be a distorted version of (2′) Peano arithmetic was proved to be incomplete by Gödel in 1930.)
+A few natural language examples provide a convenient illustration to clarify the difference between (1), that is a well-formed (but meaningless) expression and (2), which is a meaningful (but ill-formed) sentence. (The meaningfulness of (2), of course, should be taken with a grain of salt. In reality, [Kurt Gödel](../g/goedel.md) proved the system of PM to be incomplete in 1930. Thus (2) may be guessed—using syntactic and semantics clues—to be a distorted version of (2′) Peano arithmetic was proved to be incomplete by Gödel in 1930.)
 
 **(1)**
 
@@ -202,7 +203,7 @@ All terms are interpreted as functions, and combinators are functions too. Simil
 **Definition. (Axioms of some well-known combinators)**
 
 | $\textsf{S}xyz \mathbin{\triangleright_1} xz(yz)$ | $\textsf{K}xy \mathbin{\triangleright_1} x$ | $\textsf{I}x \mathbin{\triangleright_1} x$ |
-| --- | --- | --- |
+| ------------------------------------------------- | ------------------------------------------- | ------------------------------------------ |
 | $\textsf{B}xyz \mathbin{\triangleright_1} x(yz)$ | $\textsf{T}xy \mathbin{\triangleright_1} yx$ | $\textsf{C}xyz \mathbin{\triangleright_1} xzy$ |
 | $\textsf{W}xy \mathbin{\triangleright_1} xyy$ | $\textsf{M}x \mathbin{\triangleright_1} xx$ | $\textsf{Y}x \mathbin{\triangleright_1} x(\textsf{Y}x)$ |
 | $\textsf{J}xyzv \mathbin{\triangleright_1} xy(xvz)$ | $\textsf{B}^\prime xyz \mathbin{\triangleright_1} y(xz)$ | $\textsf{V}xyz \mathbin{\triangleright_1} zxy$ |
@@ -214,7 +215,7 @@ These informal explications did not mention any restrictions on the sort of func
 **Inequational Calculus for CL** ($\text{CL}_\triangleright$).
 
 | $M\triangleright M$ | $\textsf{S}MNP\triangleright MP(NP)$ | $\quad\textsf{K}MN\triangleright M$ |
-| --- | --- | --- |
+| ------------------- | ------------------------------------ | ----------------------------------- |
 | $\dfrac{M\triangleright N \quad N\triangleright P}{M\triangleright P}$ | $\dfrac{M\triangleright N}{MP\triangleright NP}$ | $\dfrac{M\triangleright N}{PM\triangleright PN}$ |
 
 The use of metavariables encompasses *substitution* (that we illustrated above on the term $\textsf{W}MN)$. The identity axiom and the rule of transitivity imply that $\triangleright$ is a transitive and reflexive relation. The last two rules characterize application as an operation that is *monotone* in both of its argument places. $\text{CL}_\triangleright$ includes only $\textsf{S}$ and $\textsf{K}$, because the other combinators are definable from them—as we already mentioned in section 1.2, and as we explain more precisely toward the end of this section.
@@ -229,9 +230,7 @@ Reduction is arguably an important relation between terms that denote functions.
 
 **Equational Calculus for CL** ($\text{CL}_=$).
 
-| $M=M$ | $\textsf{K}MN=M$ | $\quad\textsf{S}MNP=MP(NP)\quad$ |   |
-| --- | --- | --- | --- |
-| $\quad\dfrac{M=N \quad N=P}{M=P}\quad$ | $\dfrac{M=N}{N=M}$ | $\dfrac{M=N}{MP=NP}$ | $\dfrac{M=N}{PM=PN}$ |
+<table> <tr> <td>$M=M$</td> <td>$\textsf{K}MN=M$</td> <td>$\quad\textsf{S}MNP=MP(NP)\quad$</td> <td></td> </tr> <tr> <td>$\quad\dfrac{M=N \quad N=P}{M=P}\quad$</td> <td>$\dfrac{M=N}{N=M}$</td> <td>$\dfrac{M=N}{MP=NP}$</td> <td>$\dfrac{M=N}{PM=PN}$</td> </tr> </table>
 
 The first axiom and the first two rules constitute equational logic. The constants are again the combinators $\textsf{S}$ and $\textsf{K}$. Note that $\text{CL}_=$ could have been defined as an extension of $\text{CL}_\triangleright$ by adding the rule of symmetry, that would have paralleled the description of the definition of equality from reduction as its transitive, symmetric closure. We chose instead to repeat the inequational axioms and rules with the new notation (and add the rule of symmetry) to make the two definitions self-contained and easy to grasp. The two characterizations of $=$ coincide—as those of $\triangleright$ did.
 
@@ -334,14 +333,14 @@ If the constants are $\textsf{S}$ and $\textsf{K}$, then the *combinators* are a
 The following list gives definitions for the other well-known combinators that we mentioned earlier. (Here ‘$=$’ is placed between a definiendum and a definiens.)
 
 | $\textsf{I}=\textsf{SK}(\textsf{KK})$ | $\textsf{T}=\textsf{B}(\textsf{SI})\textsf{K}$ | $\textsf{C}=\textsf{B}(\textsf{T}(\textsf{BBT}))(\textsf{BBT})$ |
-| --- | --- | --- |
+| ------------------------------------- | ---------------------------------------------- | --------------------------------------------------------------- |
 | $\textsf{W}=\textsf{CSI}$ | $\textsf{M}=\textsf{SII}$ | $\textsf{Y}=\textsf{BW}(\textsf{BB}^\prime\textsf{M})(\textsf{BW}(\textsf{BB}^\prime\textsf{M}))$ |
 | $\textsf{V}=\textsf{BCT}$ | $\textsf{B}^\prime=\textsf{CB}$ | $\textsf{J}=\textsf{W}(\textsf{BC}(\textsf{B}(\textsf{B}(\textsf{BC}))(\textsf{B}(\textsf{BB})(\textsf{BB}))))$ |
 
 The definitions are easily seen to imply that all these combinators depend on both $\textsf{S}$ and $\textsf{K}$, but it is not obvious from the definitions that the defined combinators are mutually independent, that is, that none of the listed combinators is definable from another one. (Clearly, some subsets suffice to define some of the combinators.) We do not intend to give an exhaustive list of interdefinability between various subsets of these combinators, but to hint at the multiplicity and intricacy of such definitions, we list a handful of them. We also introduce two further combinators $\textsf{S}^\prime$ and $\textsf{R}$.
 
 | $\textsf{I}=\textsf{SKK}$ | $\textsf{I}=\textsf{WK}$ | $\textsf{I}=\textsf{CK}(\textsf{KK})$ |
-| --- | --- | --- |
+| ------------------------- | ------------------------ | ------------------------------------- |
 | $\textsf{B}=\textsf{CB}^\prime$ | $\textsf{S}^\prime=\textsf{CS}$ | $\textsf{S}=\textsf{CS}^\prime$ |
 | $\textsf{W}=\textsf{S}^\prime\textsf{I}$ | $\textsf{W}=\textsf{B}(\textsf{T}(\textsf{BM}(\textsf{BBT})))(\textsf{BBT})$ | $\textsf{W}=\textsf{C}(\textsf{S}(\textsf{CC})(\textsf{CC}))$ |
 | $\textsf{R}=\textsf{BBT}$ | $\textsf{Y}=\textsf{BM}(\textsf{CBM})$ | $\textsf{Y}=\textsf{B}^\prime(\textsf{B}^\prime\textsf{M})\textsf{M}$ |
@@ -378,7 +377,7 @@ For example, if this algorithm is applied to the term $\lambda xyz.x(yz)$ (that 
 
 ### 3.1 Simple types
 
-Combinatory terms are thought of as functions, and functions are thought to have a *domain* (a set of possible inputs) and a *codomain* (a set of possible outputs). For example, if a unary function is considered as a set of ordered pairs, then the domain and codomain are given by the first and second projections, respectively. If partial and non-onto functions are permitted, then *supersets* of the sets resulting from the first and second projections can also be domains and codomains. Category theory, where functions are components of categories (without a set theoretic reduction assumed), retains the notions of a domain and a codomain; moreover, every function has a unique domain and codomain.
+Combinatory terms are thought of as functions, and functions are thought to have a *domain* (a set of possible inputs) and a *codomain* (a set of possible outputs). For example, if a unary function is considered as a set of ordered pairs, then the domain and codomain are given by the first and second projections, respectively. If partial and non-onto functions are permitted, then *supersets* of the sets resulting from the first and second projections can also be domains and codomains. [Category theory](../c/category-theory.md), where functions are components of categories (without a set theoretic reduction assumed), retains the notions of a domain and a codomain; moreover, every function has a unique domain and codomain.
 
 Functions that have the same domain and codomain may be quite different, however, by abstraction, they are of the same sort or type. As a simple illustration, let $f_1$ and $f_2$ be two functions defined as $f_1= \lambda x.\,8\cdot x$ and $f_2=\lambda x.\,x/3$. If $x$ is a variable ranging over reals, then $f_1$ and $f_2$ have the same domain and codomain (i.e., they have the same type $\mathbb{R}\rightarrow\mathbb{R}$), although $f_1\ne f_2$, because $f_1(x)\ne f_2(x)$ whenever $x\ne0$. The usual notation to indicate that a function $f$ has $A$ as its domain and $B$ as its codomain is $f\colon A\rightarrow B$. It is a happy coincidence that nowadays ‘$\rightarrow$’ is often used in logics as a symbol for entailment or (nonclassical) implication.
 
@@ -441,7 +440,7 @@ $\textsf{SKK}$ can be assigned the type $p\rightarrow p$. There is a proof in TA
 
 **Theorem.** It is decidable if a type has an inhabitant over the base $\{\textsf{S},\textsf{K}\}$.
 
-This theorem amounts to the typed version of the decidability of the implicational fragment of *intuitionistic logic* that is part of Gentzen’s decidability result (dating from 1935).
+This theorem amounts to the typed version of the decidability of the implicational fragment of [*intuitionistic logic*](../l/logic-intuitionistic.md) that is part of Gentzen’s decidability result (dating from 1935).
 
 **Theorem.** It is decidable if a type has an inhabitant over the base $\{\textsf{I},\textsf{C},\textsf{B}^\prime,\textsf{W}\}$.
 
@@ -633,7 +632,7 @@ Of course, it is not necessary to define various numerical functions by simulati
 
 The abbreviations and the interspersed explanations in the sketch above may obscure that arithmetic has been formalized in a language that consists of five symbols (when juxtaposition is not counted): $\textsf{S}$, $\textsf{K}$, $=$ plus two delimiters, $\,(\,$ and $\,)\,$. The finite (and perhaps, surprisingly small) number of symbols and the availability of recursive functions conjure the thought that an arithmetization of the syntax of CL could be attempted.
 
-Gödel achieved an encoding of a formal language by assigning numbers to symbols, formulas and sequences of formulas, which later became known as “Gödel numbers.” Concretely, Gödel assigned odd numbers to symbols and products of powers of primes (with the number corresponding to a symbol in the exponent) to sequences of symbols. However, it is possible to arithmetize the language of CL without placing a strong emphasis on the existence and the properties of prime numbers. (See for example, Raymond M. Smullyan’s books: Smullyan (1985)[^smullyan-1985] and Smullyan (1994)[^smullyan-1994].) The five symbols get as their Gödel numbers the first five positive integers. A string is assigned the number in base $10$ that results from the concatenation of the corresponding numbers for the symbols.
+[Gödel](../g/goedel.md) achieved an encoding of a formal language by assigning numbers to symbols, formulas and sequences of formulas, which later became known as “Gödel numbers.” Concretely, Gödel assigned odd numbers to symbols and products of powers of primes (with the number corresponding to a symbol in the exponent) to sequences of symbols. However, it is possible to arithmetize the language of CL without placing a strong emphasis on the existence and the properties of prime numbers. (See for example, Raymond M. Smullyan’s books: Smullyan (1985)[^smullyan-1985] and Smullyan (1994)[^smullyan-1994].) The five symbols get as their Gödel numbers the first five positive integers. A string is assigned the number in base $10$ that results from the concatenation of the corresponding numbers for the symbols.
 
 The following outline gives the flavor of an analogue of Gödel’s incompleteness theorem adapted to CL. It is possible to define a combinator such that if this combinator is applied to a numeral $n$, then the whole term reduces to the numeral $m$ that is the numeral denoting the *Gödel number* of the numeral $n$. Slightly more formally, there is a combinator *δ* such that $\delta n = G(n)$ (where $G (n)$ denotes the Gödel number of the expression $n$). Furthermore, there is a combinatory term, which returns the numeral itself followed by $G(n)$, when applied to a numeral $n$. For any term $A$ there is a term $B$ such that the equation $A(\delta B)=B$ is true. This statement (or its concrete variant for a particular formal system) is usually called the *second fixed point theorem*. Computable characteristic functions of recursive sets of numbers can be represented by combinators with the choice of $\textsf{K}$ for truth and $\textsf{KI}$ for falsity. The complements of such functions are computable too. Finally, it can be proved that there is no combinator that represents the set of *all true equations*. To put it differently, any combinator either represents a set of equations that fails to include some true equations, or represents a set of equations that includes all true but also some false equations.
 
@@ -645,23 +644,19 @@ Alonzo Church proved the *undecidability of classical first-order logic* relying
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-combinatory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-combinatory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-combinatory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-combinatory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-combinatory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-combinatory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-combinatory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-combinatory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- TLCA (Typed Lambda Calculi and Applications) [open problem list](http://tlca.di.unito.it/opltlca)
-- Wolfram S combinator challenge (and \$20,000 prize) [problem description](https://writings.stephenwolfram.com/2021/06/1920-2020-and-a-20000-prize-announcing-the-s-combinator-challenge/)
-- [Combinatory Logic page](http://softoption.us/content/node/45) at *Software and Tutorials for Instruction in Symbolic Logic* in New Zealand.
-- Roger B. Jones’s [*λ*-calculus website](http://www.rbjones.com/rbjpub/logic/cl/index.htm)
-- Chris Rathman’s [List of combinatory definitions](http://www.angelfire.com/tx4/cus/combinator/birds.html)
+* TLCA (Typed Lambda Calculi and Applications) [open problem list](http://tlca.di.unito.it/opltlca)
+* Wolfram S combinator challenge (and \$20,000 prize) [problem description](https://writings.stephenwolfram.com/2021/06/1920-2020-and-a-20000-prize-announcing-the-s-combinator-challenge/)
+* [Combinatory Logic page](http://softoption.us/content/node/45) at *Software and Tutorials for Instruction in Symbolic Logic* in New Zealand.
+* Roger B. Jones’s [*λ*-calculus website](http://www.rbjones.com/rbjpub/logic/cl/index.htm)
+* Chris Rathman’s [List of combinatory definitions](http://www.angelfire.com/tx4/cus/combinator/birds.html)
 
 ## Related Entries
 
-algebra | category theory | computability and complexity | Curry’s paradox | Gödel, Kurt | lambda calculus, the | logic, history of: intuitionistic logic | logic: intuitionistic | logic: linear | logic: relevance | logic: second-order and higher-order | logic: substructural | proof theory: development of | Quine, Willard Van Orman | reasoning: automated | recursive functions | Russell’s paradox | type theory | type theory: Church’s type theory
+[algebra](../a/algebra.md) | [category theory](../c/category-theory.md) | [computability and complexity](../c/computability.md) | [Curry’s paradox](../c/curry-paradox.md) | [Gödel, Kurt](../g/goedel.md) | [lambda calculus, the](../l/lambda-calculus.md) | [logic, history of: intuitionistic logic](../i/intuitionistic-logic-development.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: linear](../l/logic-linear.md) | [logic: relevance](../l/logic-relevance.md) | [logic: second-order and higher-order](../l/logic-higher-order.md) | [logic: substructural](../l/logic-substructural.md) | [proof theory: development of](../p/proof-theory-development.md) | [Quine, Willard Van Orman](../q/quine.md) | [reasoning: automated](../r/reasoning-automated.md) | [recursive functions](../r/recursive-functions.md) | [Russell’s paradox](../r/russell-paradox.md) | [type theory](../t/type-theory.md) | [type theory: Church’s type theory](../t/type-theory-church.md)
 
 ### Acknowledgements
 
@@ -681,7 +676,7 @@ I am grateful to the referees of the first edition—both to the “internal ref
 
 [^note-6]: This may be the reason why Schönfinkel gave second-order examples toward the end of his paper, despite the fact that he unequivocally stated at the beginning of his paper that he is concerned with FOL. (Incidentally, the misleading examples were not caught by the German editor, who, on the other hand, appended some paragraphs to the paper that contain mistaken claims.) The unfortunate choice of examples might have contributed to the misinterpretation of Schönfinkel’s aims along the line that he attempted to provide a typefree framework for all of mathematics.
 
-[^note-7]: The importance of this idea can hardly be overstated. Viewing a function of several arguments as a function of one argument is often called “currying” (with the other direction termed “uncurrying”). The same idea reappears in other areas of mathematics, for example, in algebra as (abstract) residuation and in category theory (in the unary case) as adjoint functors.
+[^note-7]: The importance of this idea can hardly be overstated. Viewing a function of several arguments as a function of one argument is often called “currying” (with the other direction termed “uncurrying”). The same idea reappears in other areas of mathematics, for example, in algebra as (abstract) residuation and in [category theory](../c/category-theory.md) (in the unary case) as adjoint functors.
 
 [^note-8]: One might contend that the understanding of (closed) formulas not only as meaningful sentences but also as sequences of symbols on paper is as crucial to Schönfinkel’s procedure as it is to Gödel’s first incompleteness theorem.
 

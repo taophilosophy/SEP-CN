@@ -1,4 +1,5 @@
 # Legal Obligation and Authority
+
 **First published Mon Dec 29, 2003; substantive revision Thu Jun 30, 2022**
 
 *Renzo, Massimo, Green, Leslie*
@@ -67,7 +68,7 @@ It is an interesting feature of this account that it supposes that one can tell 
 
 > if there is no way of telling whether an utterance is authoritative, except by evaluating its contents to see whether it deserves to be accepted in its own right, then the distinction between an authoritative utterance and advice or rational persuasion will have collapsed. (Friedman 1973: 132)[^friedman-1973]
 
-An idea of this sort is developed by Raz into one of the leading arguments for the “sources thesis”, the idea that an adequate test for the existence and content of law must be based only on social facts, and not on moral arguments. (See the entry on legal positivism.) Authority’s subjects
+An idea of this sort is developed by Raz into one of the leading arguments for the “sources thesis”, the idea that an adequate test for the existence and content of law must be based only on social facts, and not on moral arguments. (See the entry on [legal positivism](../l/legal-positivism.md).) Authority’s subjects
 
 > can benefit by its decisions only if they can establish their existence and content in ways which do not depend on raising the very same issues which the authority is there to settle. (Raz 1994: 219)[^raz-1994]
 
@@ -85,8 +86,8 @@ Hayek favours the free market, and concludes that the nature of legal authority 
 
 However we resolve the methodological question, there are two parallel normative questions:
 
-- *The problem of obligation*: What if anything justifies the duty to obey the law, and how far does that obedience properly extend?
-- *The problem of legitimacy*: What if anything justifies the coercive power of law, and how far may that power properly extend?
+* *The problem of obligation*: What if anything justifies the duty to obey the law, and how far does that obedience properly extend?
+* *The problem of legitimacy*: What if anything justifies the coercive power of law, and how far may that power properly extend?
 
 What is the relationship between these? Some maintain that obligation comes first:
 
@@ -254,19 +255,15 @@ Finally, it’s worth noticing that, if successful, the objections considered ab
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-obligation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/legal-obligation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=legal-obligation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/legal-obligation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=legal-obligation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/legal-obligation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=legal-obligation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/legal-obligation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Political Obligation](https://doi.org/10.1093/acrefore/9780190228637.013.197), Oxford Research Encyclopedia of Politics
+* [Political Obligation](https://doi.org/10.1093/acrefore/9780190228637.013.197), Oxford Research Encyclopedia of Politics
 
 ## Related Entries
 
-anarchism | Austin, John | authority | Bentham, Jeremy | free rider problem | law: and language | legitimacy, political | nature of law | nature of law: interpretivist theories | nature of law: legal positivism | nature of law: pure theory of law | political obligation
+[anarchism](../a/anarchism.md) | [Austin, John](../a/austin-john.md) | [authority](../a/authority.md) | [Bentham, Jeremy](../b/bentham.md) | [free rider problem](../f/free-rider.md) | [law: and language](../l/law-language.md) | [legitimacy, political](../l/legitimacy.md) | [nature of law](../l/lawphil-nature.md) | [nature of law: interpretivist theories](../l/law-interpretivist.md) | [nature of law: legal positivism](../l/legal-positivism.md) | [nature of law: pure theory of law](../l/lawphil-theory.md) | [political obligation](../p/political-obligation.md)
 
 [^adams-2021]: Adams, N. P., 2021, “In Defense of Exclusionary Reasons”, *Philosophical Studies*, 178(1): 235–253. doi:10.1007/s11098-020-01429-8
 

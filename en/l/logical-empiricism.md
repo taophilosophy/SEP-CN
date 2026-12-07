@@ -1,4 +1,5 @@
 # Logical Empiricism
+
 **First published Mon Apr 4, 2011; substantive revision Wed Sep 21, 2022**
 
 *Creath, Richard*
@@ -317,23 +318,19 @@ Even in its heyday many philosophers who on either doctrinal or sociological gro
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logical-empiricism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logical-empiricism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logical-empiricism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logical-empiricism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logical-empiricism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logical-empiricism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logical-empiricism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logical-empiricism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Rudolf Carnap](http://www.carnap.org/), maintained by Douglas Marshall (University of Minnesota).
-- [Institute Vienna Circle](http://www.univie.ac.at/ivc/e_institut/index.htm), Society for the Advancement of the Scientific World Conception, Vienna.
-- [Willard Van Orman Quine](http://www.wvquine.org/), maintained by Douglas Boynton Quine.
-- [Archives of Scientific Philosophy](http://pitt.libguides.com/asp), Special Collections Department, University Library System, University of Pittsburgh.
-- [Vienna Circle Foundation](https://web.archive.org/web/20190607080152/https://viennacirclefoundation.nl/), to promote studies of the work of members of the Vienna Circle and to protect the Vienna Circle Archive, Amsterdam (this webpage is archived at the Internet Archive).
+* [Rudolf Carnap](http://www.carnap.org/), maintained by Douglas Marshall (University of Minnesota).
+* [Institute Vienna Circle](http://www.univie.ac.at/ivc/e_institut/index.htm), Society for the Advancement of the Scientific World Conception, Vienna.
+* [Willard Van Orman Quine](http://www.wvquine.org/), maintained by Douglas Boynton Quine.
+* [Archives of Scientific Philosophy](http://pitt.libguides.com/asp), Special Collections Department, University Library System, University of Pittsburgh.
+* [Vienna Circle Foundation](https://web.archive.org/web/20190607080152/https://viennacirclefoundation.nl/), to promote studies of the work of members of the Vienna Circle and to protect the Vienna Circle Archive, Amsterdam (this webpage is archived at the Internet Archive).
 
 ## Related Entries
 
-Ayer, Alfred Jules | Carnap, Rudolf | Gödel, Kurt | Hempel, Carl | Neurath, Otto | Popper, Karl | Quine, Willard Van Orman | Reichenbach, Hans | Sellars, Wilfrid | Tarski, Alfred | Vienna Circle
+[Ayer, Alfred Jules](../a/ayer.md) | [Carnap, Rudolf](../c/carnap.md) | [Gödel, Kurt](../g/goedel.md) | [Hempel, Carl](../h/hempel.md) | [Neurath, Otto](../n/neurath.md) | [Popper, Karl](../p/popper.md) | [Quine, Willard Van Orman](../q/quine.md) | [Reichenbach, Hans](../r/reichenbach.md) | [Sellars, Wilfrid](../s/sellars.md) | [Tarski, Alfred](../t/tarski.md) | [Vienna Circle](../v/vienna-circle.md)
 
 [^ayer-1936]: Ayer, A.J., 1936, *Language Truth, and Logic*, London: Gollancz.
 

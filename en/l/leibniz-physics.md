@@ -1,4 +1,5 @@
 # Leibniz’s Philosophy of Physics
+
 **First published Mon Dec 17, 2007; substantive revision Fri Jul 26, 2024**
 
 *McDonough, Jeffrey K.*
@@ -256,7 +257,7 @@ Beyond arguing that space and time are ideal systems of relations, Leibniz also 
 ### Selected Primary Texts
 
 | [A] | German Academy of Sciences (eds.), *Gottfried Wilhelm Leibniz: Sämtliche Schriften und Briefe*, Darmstadt and Berlin: Akademie Verlag, 1926–; reference is to series, volume and page. |
-| --- | --- |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [AT] | *Oeuvres de Descartes*, Charles Adam and Paul Tannery (eds.), Paris: J. Vrin, 1964–74; reference is to volume and page. |
 | [G] | C. I. Gerhardt (ed.), *Die philosophischen Schriften von Gottfried Wilhelm Leibniz*, Berlin: Weidmann, 1875–90; reprinted Hildesheim: Georg Olms, 1965; reference is to volume and page. |
 | [GM] | C. I. Gerhardt (ed.), *Mathematische Schriften von Gottfried Wilhelm Leibniz*, Berlin: A. Asher; Halle: H.W. Schmidt, 1849–63; reference is to volume and page. |
@@ -264,7 +265,7 @@ Beyond arguing that space and time are ideal systems of relations, Leibniz also 
 ### Selected Primary Texts in Translation
 
 | [Alexander] | H. G. Alexander (ed.), *The Leibniz-Clarke Correspondence*, Manchester: Manchester University Press. |
-| --- | --- |
+| ----------- | ---------------------------------------------------------------------------------------------------- |
 | [AG] | R. Ariew and D. Garber (eds.), *G. W. Leibniz: Philosophical Essays*, Indianapolis: Hackett, 1989. |
 | [CSM] | *The Philosophical Writings of Descartes*, J. Cottingham, R. Stoothoff, and D. Murdoch (eds. and trans.), 2 volumes, Cambridge: Cambridge University Press, 1985; reference is to volume and page. |
 | [FW] | R. Franks and R. Woolhouse (eds.), *G. W. Leibniz: Philosophical Texts*, New York, Oxford University Press, 1998. |
@@ -288,21 +289,17 @@ Beyond arguing that space and time are ideal systems of relations, Leibniz also 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-physics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/leibniz-physics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=leibniz-physics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/leibniz-physics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=leibniz-physics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/leibniz-physics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=leibniz-physics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/leibniz-physics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Leibnitiana](http://www.gwleibniz.com/), including the Leibniz Society of North America.
-- [G.W. Leibniz: Texts and Translations](http://philosophyfaculty.ucsd.edu/faculty/rutherford/Leibniz/), a site at University of California/San Diego, with links to texts and translations.
-- [The Newton Project](http://www.newtonproject.sussex.ac.uk/prism.php), hosted by the Centre for History of Science, Technology and Medicine at Imperial College London
+* [Leibnitiana](http://www.gwleibniz.com/), including the Leibniz Society of North America.
+* [G.W. Leibniz: Texts and Translations](http://philosophyfaculty.ucsd.edu/faculty/rutherford/Leibniz/), a site at University of California/San Diego, with links to texts and translations.
+* [The Newton Project](http://www.newtonproject.sussex.ac.uk/prism.php), hosted by the Centre for History of Science, Technology and Medicine at Imperial College London
 
 ## Related Entries
 
-atomism: 17th to 20th century | Descartes, René | Descartes, René: physics | Galileo Galilei | Gassendi, Pierre | Hobbes, Thomas | Kant, Immanuel: and Leibniz | Leibniz, Gottfried Wilhelm | Leibniz, Gottfried Wilhelm: modal metaphysics | Leibniz, Gottfried Wilhelm: on causation | Malebranche, Nicolas | Newton, Isaac
+[atomism: 17th to 20th century](../a/atomism-modern.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: physics](../d/descartes-physics.md) | [Galileo Galilei](../g/galileo.md) | [Gassendi, Pierre](../g/gassendi.md) | [Hobbes, Thomas](../h/hobbes.md) | [Kant, Immanuel: and Leibniz](../k/kant-leibniz.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leibniz, Gottfried Wilhelm: modal metaphysics](../l/leibniz-modal.md) | [Leibniz, Gottfried Wilhelm: on causation](../l/leibniz-causation.md) | [Malebranche, Nicolas](../m/malebranche.md) | [Newton, Isaac](../n/newton.md)
 
 ## Notes（原文脚注）
 

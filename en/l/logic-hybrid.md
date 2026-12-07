@@ -1,9 +1,10 @@
 # Hybrid Logic
+
 **First published Tue Jun 13, 2006; substantive revision Wed Dec 22, 2021**
 
 *Braüner, Torben*
 
-Hybrid logics are logics that result by adding further expressive power to ordinary modal logic. The most basic hybrid logic is obtained by adding so-called nominals which are propositional symbols of a new sort, each being true at exactly one possible world. The history of hybrid logic goes back to Arthur N. Prior’s work in the 1960s.
+Hybrid logics are logics that result by adding further expressive power to ordinary modal logic. The most basic hybrid logic is obtained by adding so-called nominals which are propositional symbols of a new sort, each being true at exactly one possible world. The history of hybrid logic goes back to [ Arthur N. Prior](../p/prior.md)’s work in the 1960s.
 
 ## 1. Motivations for hybrid logic
 
@@ -201,19 +202,15 @@ Since the mid 1990s, the work on hybrid logic has flourished. We refer the reade
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-hybrid). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-hybrid/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-hybrid&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-hybrid/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-hybrid" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-hybrid/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-hybrid&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-hybrid/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [A.N. Prior—The Founding Father of Temporal Logic](http://www.priorstudies.org/)
+* [A.N. Prior—The Founding Father of Temporal Logic](http://www.priorstudies.org/)
 
 ## Related Entries
 
-future contingents | logic: modal | logic: temporal | possibilism-actualism debate | Prior, Arthur
+[future contingents](../f/future-contingents.md) | [logic: modal](../l/logic-modal.md) | [logic: temporal](../l/logic-temporal.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [Prior, Arthur](../p/prior.md)
 
 [^areces-2000]: Areces, C., 2000. *Logic Engineering. The Case of Description and Hybrid Logics*, Ph.D. thesis, Institute for Logic, Language and Computation, University of Amsterdam.
 

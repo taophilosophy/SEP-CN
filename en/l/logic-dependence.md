@@ -1,4 +1,5 @@
 # Dependence Logic
+
 **First published Thu Feb 23, 2017; substantive revision Mon May 19, 2025**
 
 *Galliani, Pietro*
@@ -139,8 +140,8 @@ In game-theoretic semantics, a sentence *φ* and a model $M$ are made to corresp
 
 As in the case of first-order logic and independence-friendly logic, in the imperfect-information game for dependence logic the positions of the game are pairs $(\theta, s)$, where *θ* is an instance of a subformula of *φ* (that is, multiple occurrences of the same expression as a subformula of *φ* are to be considered separately) and $s$ is a variable assignment over the model $M$.[^note-1] The initial position is $(\phi, \emptyset)$, where $\emptyset$ is the empty assignment; and a non-deterministic strategy $\sigma_0$ for Player $0$ selects, for every disjunction and existential quantification, one or more *successors* of the current position according to the following rules:
 
-- If the current position is of the form $(\psi \lor \theta, s)$ then its successors are $(\psi, s)$ and $(\theta, s)$;
-- If the current position is of the form $(\exists v \psi, s)$ then its successors are all positions $(\psi, s')$ with $s' \sim_v s$.
+* If the current position is of the form $(\psi \lor \theta, s)$ then its successors are $(\psi, s)$ and $(\theta, s)$;
+* If the current position is of the form $(\exists v \psi, s)$ then its successors are all positions $(\psi, s')$ with $s' \sim_v s$.
 
 Similarly, the successors of $(\psi \land \theta, s)$ are $(\psi, s)$ and $(\theta, s)$, and the successors of $(\forall v \psi, s)$ are all positions of the form $(\psi, s')$ for $s' \sim_v s$; but a strategy for Player $0$ cannot specify a successor for these positions, as it is assumed that Player $1$ chooses which position follows them.
 
@@ -201,7 +202,7 @@ However, matters are more delicate when it comes to formulas with free variables
 
 In (Durand & Kontinen 2012)[^durand-2012], the effect of restricting the number of dependent variables of dependence atoms or the number of universal quantifiers was examined. It was shown that both of these ways of defining fragments of dependence logic give rise of hierarchies:
 
-- For all $k$, let $\mathcal D(k-\forall)$ be dependence logic restricted to at most $k$ universal quantifiers and let $\mathcal D(k-dep)$ be dependence logic restricted to dependency atoms of the form $\eqord(\vec x, y)$ for $|\vec x| \leq k$. Then $$ \begin{align*} \mathcal D(k-\forall) &< \mathcal D(k+1-dep),\\ \mathcal D(k-\forall) &\leq \mathcal D(k-dep) \leq \mathcal D(k+1 - dep) \end{align*} $$ and $$ \mathcal D(k-\forall) < \mathcal D(2k + 2 - \forall) $$ with respect to the expressive power of sentences.
+* For all $k$, let $\mathcal D(k-\forall)$ be dependence logic restricted to at most $k$ universal quantifiers and let $\mathcal D(k-dep)$ be dependence logic restricted to dependency atoms of the form $\eqord(\vec x, y)$ for $|\vec x| \leq k$. Then $$ \begin{align*} \mathcal D(k-\forall) &< \mathcal D(k+1-dep),\\ \mathcal D(k-\forall) &\leq \mathcal D(k-dep) \leq \mathcal D(k+1 - dep) \end{align*} $$ and $$ \mathcal D(k-\forall) < \mathcal D(2k + 2 - \forall) $$ with respect to the expressive power of sentences.
 
 ### 3.3 Negation in dependence logic
 
@@ -289,8 +290,8 @@ The connections between (extensions of) Intuitionistic Dependence Logic and form
 
 The variants and extensions of Dependence Logic seen above are all generated from First Order Logic (with Team Semantics) by introducing new atoms or connectives. It is possible to consider *generalized dependence atoms* (Kuusisto 2015)[^kuusisto-2015], much in the same way in which generalized quantifiers are introduced in classical First Order Logic, and ask questions like:
 
-- For which collections $\mathcal D$ of atoms or connectives is it the case that $\mathbf{FO}(\mathcal D)$ (i.e., First Order Logic augmented by the atoms and connectives in $\mathcal D$) is expressively equivalent to First Order Logic? Such collections $\mathcal D$ are said to be *strongly first order*.
-- Given a collection $\mathcal D$ of atoms and connectives, for which other collections $\mathcal E$ of atoms and connectives is it the case that $\mathbf{FO}(\mathcal D, \mathcal E)$ is expressively equivalent to $\mathbf{FO}(\mathcal D)$? Such $\mathcal E$ are said to be *safe* for $\mathcal D$.
+* For which collections $\mathcal D$ of atoms or connectives is it the case that $\mathbf{FO}(\mathcal D)$ (i.e., First Order Logic augmented by the atoms and connectives in $\mathcal D$) is expressively equivalent to First Order Logic? Such collections $\mathcal D$ are said to be *strongly first order*.
+* Given a collection $\mathcal D$ of atoms and connectives, for which other collections $\mathcal E$ of atoms and connectives is it the case that $\mathbf{FO}(\mathcal D, \mathcal E)$ is expressively equivalent to $\mathbf{FO}(\mathcal D)$? Such $\mathcal E$ are said to be *safe* for $\mathcal D$.
 
 No complete answer to these questions is known at the moment. Some partial results, however, are known:
 
@@ -358,9 +359,9 @@ As discussed in (Yang 2014)[^yang-2014] and (Yang & Väänänen 2016)[^yang-2016
 
 Arrow’s theorem (Arrow 1950)[^arrow-1950] is a profoundly influential result of social choice theory that, in brief, shows that no voting system (that is, no system for converting rankings of individual preferences between alternatives into a global, societal-level preference ranking) exists that can satisfy three reasonable-sounding conditions, namely
 
-- If every voter prefers $A$ to $B$, the group as a whole prefers $A$ and $B$;
-- Whether the group as a whole prefers $A$ to $B$ or vice versa depends exclusively on every voter’s preferences concerning $A$ and $B$, and *not* on their preferences concerning other possible alternatives;
-- No single voter is a *dictator*, that is, the group’s preferences are not determined by the preferences of any single voter.
+* If every voter prefers $A$ to $B$, the group as a whole prefers $A$ and $B$;
+* Whether the group as a whole prefers $A$ to $B$ or vice versa depends exclusively on every voter’s preferences concerning $A$ and $B$, and *not* on their preferences concerning other possible alternatives;
+* No single voter is a *dictator*, that is, the group’s preferences are not determined by the preferences of any single voter.
 
 As the wording itself suggests, the second and third conditions admit a natural reading in terms of dependence and independence: in fact, as shown in Pacuit & Yang 2016, Arrow’s theorem can be formalized in independence logic and proved in a suitable natural deduction system.
 
@@ -378,20 +379,16 @@ In (Barbero and Sandu 2021)[^barbero-2021], a generalization of Team Semantics i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-dependence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-dependence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-dependence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-dependence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-dependence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-dependence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-dependence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-dependence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Krebs, Andreas, et al., 2017, “[Team semantics for the specification and verification of hyperproperties](https://arxiv.org/abs/1709.08510)”, manuscript at arXiv.org.
-- [Dependence Logic on Wikipedia](https://en.wikipedia.org/w/index.php?title=Dependence_logic&oldid=742549065)
+* Krebs, Andreas, et al., 2017, “[Team semantics for the specification and verification of hyperproperties](https://arxiv.org/abs/1709.08510)”, manuscript at arXiv.org.
+* [Dependence Logic on Wikipedia](https://en.wikipedia.org/w/index.php?title=Dependence_logic&oldid=742549065)
 
 ## Related Entries
 
-compositionality | game-theoretic semantics and pragmatics | logic: and games | logic: classical | logic: independence friendly | logic: second-order and higher-order
+[compositionality](../c/compositionality.md) | game-theoretic semantics and pragmatics | [logic: and games](../l/logic-games.md) | [logic: classical](../l/logic-classical.md) | [logic: independence friendly](../l/logic-if.md) | [logic: second-order and higher-order](../l/logic-higher-order.md)
 
 ## Notes（原文脚注）
 

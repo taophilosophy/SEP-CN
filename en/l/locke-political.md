@@ -1,11 +1,12 @@
 # Locke’s Political Philosophy
+
 **First published Wed Nov 9, 2005; substantive revision Tue Oct 6, 2020**
 
 *Tuckness, Alex*
 
 John Locke (1632–1704) is among the most influential political philosophers of the modern period. In the *Two Treatises of Government*, he defended the claim that men are by nature free and equal against claims that God had made all people naturally subject to a monarch. He argued that people have rights, such as the right to life, liberty, and property, that have a foundation independent of the laws of any particular society. Locke used the claim that men are naturally free and equal as part of the justification for understanding legitimate political government as the result of a social contract where people in the state of nature conditionally transfer some of their rights to the government in order to better ensure the stable, comfortable enjoyment of their lives, liberty, and property. Since governments exist by the consent of the people in order to protect the rights of the people and promote the public good, governments that fail to do so can be resisted and replaced with new governments. Locke is thus also important for his defense of the right of revolution. Locke also defends the principle of majority rule and the separation of legislative and executive powers. In the *Letter Concerning Toleration*, Locke denied that coercion should be used to bring people to (what the ruler believes is) the true religion and also denied that churches should have any coercive power over their members. Locke elaborated on these themes in his later political writings, such as the *Second Letter on Toleration* and *Third Letter on Toleration*.
 
-For a more general introduction to Locke’s history and background, the argument of the *Two Treatises*, and the *Letter Concerning Toleration*, see Section 1, Section 4, and Section 5, respectively, of the main entry on John Locke in this encyclopedia. The present entry focuses on eight central concepts in Locke’s political philosophy.
+For a more general introduction to Locke’s history and background, the argument of the *Two Treatises*, and the *Letter Concerning Toleration*, see Section 1, Section 4, and Section 5, respectively, of the main entry on [John Locke](../l/locke.md) in this encyclopedia. The present entry focuses on eight central concepts in Locke’s political philosophy.
 
 ## 1. Natural Law and Natural Rights
 
@@ -151,22 +152,18 @@ Defenders of Locke argue that this critique underestimates the orientation of Lo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=locke-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/locke-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=locke-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/locke-political/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=locke-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/locke-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=locke-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/locke-political/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Works of John Locke](http://oll.libertyfund.org/index.php?option=com_staticxt&staticfile=show.php&title=1725), 1824 edition; several volumes, including the Essay Concerning Human Understanding, Two Treatises of Government, all four Letters on Toleration, and his writings on money.
-- [John Locke’s Political Philosophy](http://www.iep.utm.edu/l/locke-po.htm), entry by Alexander Moseley, in the *Internet Encyclopedia of Philosophy*
-- [John Locke Bibliography](https://web.archive.org/web/20241203014324/https://openpublishing.psu.edu/locke/bib/index.html), maintained by John Attig (Pennsylvania State University), archived at web.archive.org.
-- [Images of Locke](http://www.npg.org.uk/live/search/person.asp?LinkID=mp02773), at the National Portrait Gallery, Great Britain.
+* [The Works of John Locke](http://oll.libertyfund.org/index.php?option=com_staticxt&staticfile=show.php&title=1725), 1824 edition; several volumes, including the Essay Concerning Human Understanding, Two Treatises of Government, all four Letters on Toleration, and his writings on money.
+* [John Locke’s Political Philosophy](http://www.iep.utm.edu/l/locke-po.htm), entry by Alexander Moseley, in the *Internet Encyclopedia of Philosophy*
+* [John Locke Bibliography](https://web.archive.org/web/20241203014324/https://openpublishing.psu.edu/locke/bib/index.html), maintained by John Attig (Pennsylvania State University), archived at web.archive.org.
+* [Images of Locke](http://www.npg.org.uk/live/search/person.asp?LinkID=mp02773), at the National Portrait Gallery, Great Britain.
 
 ## Related Entries
 
-contractarianism | Grotius, Hugo | Hobbes, Thomas | legitimacy, political | Locke, John | paternalism | political obligation | property and ownership | Pufendorf, Samuel Freiherr von | rights | social contract: contemporary approaches to
+[contractarianism](../c/contractarianism.md) | [Grotius, Hugo](../g/grotius.md) | [Hobbes, Thomas](../h/hobbes.md) | [legitimacy, political](../l/legitimacy.md) | [Locke, John](../l/locke.md) | [paternalism](../p/paternalism.md) | [political obligation](../p/political-obligation.md) | [property and ownership](../p/property.md) | [Pufendorf, Samuel Freiherr von](../p/pufendorf.md) | [rights](../r/rights.md) | [social contract: contemporary approaches to](../c/contractarianism-contemporary.md)
 
 ### Acknowledgments
 

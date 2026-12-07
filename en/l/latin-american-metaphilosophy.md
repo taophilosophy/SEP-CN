@@ -1,4 +1,5 @@
 # Latin American Philosophy: Metaphilosophical Foundations
+
 **First published Tue Jul 2, 2013; substantive revision Mon Oct 27, 2025**
 
 *Nuccetelli, Susana*
@@ -49,8 +50,8 @@ Be that as it may, by the 1940s not only (I) but also (III) above seemed true, a
 
 Given a current view that we may call ‘new skepticism,’ claim (II) is false: Latin American philosophy still lacks inner and outer dialogue of the sort needed to develop stable philosophical traditions and communities. Ezcurdia (2003)[^ezcurdia-2003], García-Ramírez (2011)[^garcía-ramírez-2011], Hurtado (2006, 2007)[^hurtado-2006][^hurtado-2007], Pereda (2006)[^pereda-2006], and Rabossi (1994, 2008)[^rabossi-1994][^rabossi-2008] are all new skeptics committed to denying some version of (II) on the grounds that Latin American philosophy faces what some of them refer to as an “invisibility” problem. Latin American philosophy is invisible because it has these problems
 
-- Internal Dialogue Problem (IDP): There is no regular philosophical dialogue among Latin American philosophers, and
-- External Dialogue Problem (EDP): There is no regular philosophical dialogue between Latin American philosophers and their Western peers.
+* Internal Dialogue Problem (IDP): There is no regular philosophical dialogue among Latin American philosophers, and
+* External Dialogue Problem (EDP): There is no regular philosophical dialogue between Latin American philosophers and their Western peers.
 
 The new skeptics mostly take the occurrence of an IDP for granted, devoting little effort to providing reliable evidence for it. And when available, the evidence is often difficult to test. A notable exception is Pereda 2006, which points out the lack of sufficient reference to Latin American publications in the numerous contributions by Latin Americans to the *Enciclopedia iberoamericana de filosofía* (a multi-volume reference work whose first volume appeared in 1987). Other adduced evidence is anecdotal, generally appealing to widespread occurrence of an IDP observed at conferences, learned societies, etc. Narratives to this effect commonly describe Latin American philosophers as intellectuals who fail to engage in the study and discussion of their own traditions, which they perceive as uninteresting, of poor quality, or disenfranchising. For example, adopting Enrique Dussel’s 1998 center/periphery distinction, Rabossi (2008, pp. 102ff.; see also his 1994) tells us that the Latin American philosopher is a “periphery philosopher,” with the self-image of a ‘guacho’ (slang for ‘orphan,’ or even ‘street urchin’). The *guacho* not only fails to acknowledge his own “philosophical parents,” but doesn’t want to know about them at all: “he doesn’t take them into account, he doesn’t read them, he is not even interested in criticizing their defects or limitations; for him, his own philosophical past doesn’t exist” (2008, p. 103, my translation). Without awareness of his own philosophical past and dialog with regional peers, the Latin American philosopher can have neither philosophical traditions nor genuine philosophical communities. A related claim is made by Hurtado (2006, pp. 206ff.; 2007. pp. 24ff.), for whom the IDP arises for Mexican philosophy, and by extension for Latin American philosophy, owing to the fact that many of its practitioners have followed a “modernizing model.” Among the numerous unwelcome traits of this model are the tendencies of its followers to form small groups and spend most of their time trying to learn some imported philosophy, citing only foreign philosophers without paying much attention to regional peers. Those who adopt this model proceed to study the latest modern tradition, which uncritically replaces previous ones. At the end of the day, in Latin American philosophy “…each modernizing movement got lost for the upcoming movement…” (Hurtado 2006, p. 206)[^hurtado-2006], and there are neither traditions nor stable communities of dialogue. “But the foreign philosophers,” laments Hurtado, “even those who visit our countries to deliver talks, very rarely quote us in their work. There is therefore no genuine dialogue…” (Hurtado 2006, p. 205)[^hurtado-2006]. For Hurtado, in addition to the IDP, Latin American philosophy faces the EDP. And of the two problems, the IDP is the “central” one, thus the EDP appears to depend on the IDP (see also García-Ramírez 2011, and compare Ezcurdia 2003)[^ezcurdia-2003][^garcía-ramírez-2011]. In any event, on this view, Latin American philosophers will continue to face the IDP “unless we create a genuine critical dialogue among ourselves and simultaneously exercise a constantly renewed memory of past dialogues” (2006, p. 210). Until then, claim (II) is false.
 
@@ -66,10 +67,10 @@ Strong universalism is the view that all philosophical theories, methods, and to
 
 For a classic representative of universalism we need to look no further than the work of the Argentine Risieri Frondizi (1910–1983), who by combining universalism with originalism was led to the skeptical conclusion that, in the late 1940s, only a very small part of philosophy in Latin America deserved to be considered philosophy at all. But as pointed out earlier by his compatriot José Ingenieros (1887–1925), not everything needs to be (indeed we might say, ‘can be’) original in the work of “a true philosopher” (Ingenieros 1914, p. 7)[^ingenieros-1914]. Furthermore, not only is originality a matter of degree but the term ‘original’ is itself ambiguous. It has been used with connotations such as
 
-- Being creative, novel, and autochthonous (Ingenieros 1914)[^ingenieros-1914].
-- Being creative and non-imitative (Cannabrava 1949; Frondizi 1949)[^cannabrava-1949][^frondizi-1949].
-- Being a philosophical product that “makes some degree of contribution to ideas or approaches, with respect to previous works, and is sufficiently discernible as a creation and not a repetition in content. In this sense, an original philosophy is identified by its new conceptual constructions of recognized value” (Salazar Bondy168, p. 100, my translation).
-- Being tradition-originating (Hurtado 2007)[^hurtado-2007].
+* Being creative, novel, and autochthonous (Ingenieros 1914)[^ingenieros-1914].
+* Being creative and non-imitative (Cannabrava 1949; Frondizi 1949)[^cannabrava-1949][^frondizi-1949].
+* Being a philosophical product that “makes some degree of contribution to ideas or approaches, with respect to previous works, and is sufficiently discernible as a creation and not a repetition in content. In this sense, an original philosophy is identified by its new conceptual constructions of recognized value” (Salazar Bondy168, p. 100, my translation).
+* Being tradition-originating (Hurtado 2007)[^hurtado-2007].
 
 Putting aside Hurtado’s more idiosyncratic understanding of the term and Ingenieros’s too permissive understanding as a synonymous of ‘autochthonous,’ we have:
 
@@ -109,8 +110,8 @@ Similarly, a critical theorist of the 1940s regards Brazilian (and, by extension
 
 But it seems reductionist at best to hold that cultural dependence and economic underdevelopment always determine a philosophy’s shortcomings in the features relevant here. A prime counterexample is the ethics of las Casas mentioned above, which is original, authentic, and peculiar, though developed under extreme cultural and economic dependence (for more on this, see Nuccetelli 2013)[^nuccetelli-2013]. Furthermore, the critical theory also faces the following ad hominem objections:
 
-- Since the critical theorist usually belongs to the upper class in Latin American societies, which on her own view are incapable of producing a philosophy with features (1)–(3), the critical theory itself lacks (1)–(3) and should be rejected.
-- The critical theorist usually borrows from European traditions such as Marxism, existentialism, structuralism, and the Frankfurt School. But borrowed traditions are, on her own view, incapable of generating an authentic Latin American philosophy. It follows that the critical theory is not authentic and should be rejected.
+* Since the critical theorist usually belongs to the upper class in Latin American societies, which on her own view are incapable of producing a philosophy with features (1)–(3), the critical theory itself lacks (1)–(3) and should be rejected.
+* The critical theorist usually borrows from European traditions such as Marxism, existentialism, structuralism, and the Frankfurt School. But borrowed traditions are, on her own view, incapable of generating an authentic Latin American philosophy. It follows that the critical theory is not authentic and should be rejected.
 
 Objections along these lines (e.g., Gracia 2003 and Hurtado 2007)[^gracia-2003][^hurtado-2007], together with its vulnerability to counterexamples, make the critical theory implausible.
 
@@ -126,9 +127,9 @@ Consistent with this argument, the circumstantialist maintains,
 
 In this way, the circumstantialist appears to have dissolved the alleged conflict between universalism and distinctivism. For, given the above argument, the following claims are all compatible:
 
-- There is an authentic Latin American philosophy.
-- The problems and methods of philosophy are universal.
-- Philosophers’ ‘circumstances’ always shape their theories and methods.
+* There is an authentic Latin American philosophy.
+* The problems and methods of philosophy are universal.
+* Philosophers’ ‘circumstances’ always shape their theories and methods.
 
 But the soundness of the cirumstantialist argument hinges on its premise 1. This is a very strong claim which entails not only that (a) the context of discovery (or creation) is to some degree apparent in any philosophical theory, so that all theories are peculiar in the above sense, but also that (b) such context renders them authentic. Yet (a) is at the very least controversial, given that it is not obvious what is Greek about Aristotle’s theory of the syllogism or German about Kant’s categorical imperative (see Nuccetelli 2003, but compare Monahan 2005)[^monahan-2005][^nuccetelli-2003]. Moreover, (a) may entail peculiarity, not authenticity. For the latter, the circumstantialist needs (b), a claim for which no sound argument is in the offing. In addition, as argued in Gracia 2003, there is an irresolvable problem for anyone attempting to specify what’s necessary and sufficient for being a Latin American cultural circumstance, as opposed to the circumstances of other cultures. And no less difficult would be the task of tracing the connections between philosophical theories and culture in Latin America, given the bewildering diversity of cultures that have flourished there.
 
@@ -177,14 +178,14 @@ Any work satisfying (1) and (2) would count as characteristically Latin American
 
 A final note on the issue of the name: Latin American philosophers have expressed a number of different preferences about what to call the field. The standard name preferred here has been ‘Latin American philosophy.’ But there are other options, depending on whether ‘thought’ takes the place of ‘philosophy,’ and/or ‘Latinx,’ ‘Iberoamerican,’ ‘Hispanic,’ ‘Hispanic-American’ or ‘Latino/a’ (among other qualifiers) takes the place of ‘Latin American.’ Keeping in mind that not all replacements would be semantically equivalent (a topic revisited later), note that the rationale for using ‘thought’ in lieu of ‘philosophy’ is to do justice to the breadth of philosophical developments in Latin America—which, as we’ve seen, includes a vast corpus of non-standard, non-academic philosophical works. There is no common rationale for substituting any of the above qualifiers for ‘Latin American.’ But each proposed qualifier (including ‘Latin American’) inherits a problem faced by the proper name from which it derives. The problem may be semantic or pragmatic, where
 
-- A *semantic problem* arises for the use of a term in the absence of satisfactory criteria for determining its meaning or reference, and
-- A *pragmatic problem* arises for the use of a term in the presence of morally, politically, or socially unacceptable connotations associated with that term.
+* A *semantic problem* arises for the use of a term in the absence of satisfactory criteria for determining its meaning or reference, and
+* A *pragmatic problem* arises for the use of a term in the presence of morally, politically, or socially unacceptable connotations associated with that term.
 
 As an illustration, let’s consider the term preferred here, ‘Latin American philosophy.’ Its qualifier derives from ‘Latin America,’ which appears to suffer from both types of problem. With few exceptions (e.g., Oliver 1998)[^oliver-1998], those who have recently reflected on this term go beyond geography and politics to consider also factors such as culture and history in order to determine this term’s meaning and reference. But it has proved difficult to find criteria that avoid semantic problems such as
 
-- The term is too broad since ‘Latin America,’ when used literally and directly, refers to certain people and territories which are not ordinarily taken to be Latin American (e.g., the Quebecois).
-- The term is too narrow since ‘Latin America,’ when used literally and directly, does *not* refer to peoples and territories that are ordinarily taken to be Latin American (e.g., the indigenous peoples of Latin America).
-- The term is both too broad and too narrow since ‘Latin America’ faces both of the previous problems.
+* The term is too broad since ‘Latin America,’ when used literally and directly, refers to certain people and territories which are not ordinarily taken to be Latin American (e.g., the Quebecois).
+* The term is too narrow since ‘Latin America,’ when used literally and directly, does *not* refer to peoples and territories that are ordinarily taken to be Latin American (e.g., the indigenous peoples of Latin America).
+* The term is both too broad and too narrow since ‘Latin America’ faces both of the previous problems.
 
 Jorge Gracia (2011a, p. 8) offers a way around these problems by taking ‘Latin America’ to refer to “everything in the Americas that is not American (U.S.) or Canadian.” This extensional, negative criterion gets things right provided it assumes a cultural understanding of ‘American (U.S.)’ and ‘Canadian.’ Without that assumption, the criterion would be both too narrow and too broad, for it would exclude Puerto Rico, which is politically part of the U.S., and include St. Pierre and Miquelon, which are French islands off the coast of Canada. But Gracia (2011a, p. 8) seems to have in mind the relevant cultural understanding of the term, because he notes that “those parts of the Caribbean and South America that were French, Dutch, or English colonies, such as Haiti and Jamaica” are not part of Latin America (i.e., *culturally* understood).
 
@@ -192,9 +193,9 @@ On the other hand, Eduardo Rabossi (2003)[^rabossi-2003] explicitly provides a s
 
 Guillermo Hurtado’s (2010)[^hurtado-2010] reflection on the adequacy of the qualifier ‘Latin American’ illustrates the pragmatic problem mentioned above. First, Hurtado too takes ‘Latin America’ to denote a culturally specific region of the Americas, one individuated by appeal to language: viz., being a region of the Americas that mostly speaks Spanish, Portuguese or French. Perhaps aware of the problem of being too broad, Hurtado attempts to avoid it by excluding Quebec from the designation of ‘Latin America’ on the seemingly *ad hoc* ground that the region is surrounded by mostly ‘Anglo-Saxon’ Canada. In any case, his account of ‘Latin American’ and ‘the Latin American’ appears to point to a pragmatic problem arising from some facts about those terms’ introduction into public discourse. According to Hurtado, there is historical evidence that they were introduced into public discourse in the late nineteenth century by the French, who did so in order to advance their national interest in dealing with the Latin and Catholic nations of the Americas (as opposed to the Protestant and ‘Anglo-Saxon’ nations). Once these terms had caught on in thought and language, their role in discourse was unaffected by the defeat of the French in the region, except for the fact that ‘Latin America’ came instead to be just “an *ideal* of union among the nations that compose it” (Hurtado 2010, p. 11, my translation and emphasis)[^hurtado-2010]. At the end of the day, however, Hurtado continues to use these terms without explaining why we should do so, given that, according to his own story, they were introduced for colonialist purposes—and therefore face the pragmatic problem.[^note-3] In addition, given this account, it would seem that those terms now refer to nothing objective at all.
 
-Be that as it may, let’s now consider some of the other options. ‘Latinx,’ ‘Iberoamerican’ and ‘Hispanic American’ are the closest relatives of ‘Latin American’—with ‘Latinx’ introducing a gender-neutral alternative to ‘Latino/a’ (for more on ‘Latinx’ see the entry on Latinx philosophy). However, none of these options is problem free, since they inherit the pragmatic problem facing the nouns from whence they derive, ‘Iberia’ and ‘Hispania.’ Each of these ancient proper names designates the European peninsula today divided into Spain and Portugal. Thus, taken literally, each has connotations unacceptable to the descendants of the victims of these European countries’ colonial policies in the Americas. But perhaps no such pragmatic problem matters after all for justifying the current use of ‘Latin American’ or some of the alternative terms. That would be the case if the reference of the proper name from which any such term derives is direct, in the sense that it is not mediated by the term’s descriptive meaning.[^note-4] On this account, the justification for using the term needs only appeal to linguistic convention.
+Be that as it may, let’s now consider some of the other options. ‘Latinx,’ ‘Iberoamerican’ and ‘Hispanic American’ are the closest relatives of ‘Latin American’—with ‘Latinx’ introducing a gender-neutral alternative to ‘Latino/a’ (for more on ‘Latinx’ see the entry on [Latinx philosophy](../l/latinx.md)). However, none of these options is problem free, since they inherit the pragmatic problem facing the nouns from whence they derive, ‘Iberia’ and ‘Hispania.’ Each of these ancient proper names designates the European peninsula today divided into Spain and Portugal. Thus, taken literally, each has connotations unacceptable to the descendants of the victims of these European countries’ colonial policies in the Americas. But perhaps no such pragmatic problem matters after all for justifying the current use of ‘Latin American’ or some of the alternative terms. That would be the case if the reference of the proper name from which any such term derives is direct, in the sense that it is not mediated by the term’s descriptive meaning.[^note-4] On this account, the justification for using the term needs only appeal to linguistic convention.
 
-At the same time, ‘Hispanic philosophy’ and ‘Latinx/o/a philosophy’ are relatively recent terms whose semantic features remain to be fully settled by usage. Given the view proposed in Gracia 2000 and 2011b, ‘Hispanic philosophy’ includes Iberian philosophy too while ‘Latinx/o/a philosophy’ has a reference restricted to the philosophy of or about the descendants of Latin Americans abroad, especially in the United States (see the entry on Latinx philosophy).
+At the same time, ‘Hispanic philosophy’ and ‘Latinx/o/a philosophy’ are relatively recent terms whose semantic features remain to be fully settled by usage. Given the view proposed in Gracia 2000 and 2011b, ‘Hispanic philosophy’ includes Iberian philosophy too while ‘Latinx/o/a philosophy’ has a reference restricted to the philosophy of or about the descendants of Latin Americans abroad, especially in the United States (see the entry on [Latinx philosophy](../l/latinx.md)).
 
 ## References（引用注释）
 
@@ -202,25 +203,21 @@ At the same time, ‘Hispanic philosophy’ and ‘Latinx/o/a philosophy’ are 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latin-american-metaphilosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/latin-american-metaphilosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=latin-american-metaphilosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/latin-american-metaphilosophy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latin-american-metaphilosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/latin-american-metaphilosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=latin-american-metaphilosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/latin-american-metaphilosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [APA Studies on Hispanic and Latino Issues in Philosophy](https://www.apaonline.org/page/hispanic_apastudies)
-- [*Latin American Philosophy*](http://www.iep.utm.edu/latin-am/)
-- [*Projecto Ensayo Hispánico*](http://www.ensayistas.org/)
-- “[Latin American Philosophy](http://www.rep.routledge.com/article/ZA009),” entry in the *Routledge Encyclopedia of Philosophy*
-- [Latin American Philosophy (PhilPapers)](https://philpapers.org/browse/latin-american-philosophy/)
-- [Latin American Philosophy, *Internet Encyclopedia of Philosophy*](https://iep.utm.edu/latin-am/)
-- [The Latin American Philosophy Homepage](http://vargasphilosophy.com/lsmphil.htm)
+* [APA Studies on Hispanic and Latino Issues in Philosophy](https://www.apaonline.org/page/hispanic_apastudies)
+* [*Latin American Philosophy*](http://www.iep.utm.edu/latin-am/)
+* [*Projecto Ensayo Hispánico*](http://www.ensayistas.org/)
+* “[Latin American Philosophy](http://www.rep.routledge.com/article/ZA009),” entry in the *Routledge Encyclopedia of Philosophy*
+* [Latin American Philosophy (PhilPapers)](https://philpapers.org/browse/latin-american-philosophy/)
+* [Latin American Philosophy, *Internet Encyclopedia of Philosophy*](https://iep.utm.edu/latin-am/)
+* [The Latin American Philosophy Homepage](http://vargasphilosophy.com/lsmphil.htm)
 
 ## Related Entries
 
-feminist philosophy, approaches: Latin American feminism | Latin American Philosophy | Latinx Philosophy
+[feminist philosophy, approaches: Latin American feminism](../f/feminism-latin-america.md) | [Latin American Philosophy](../l/latin-american-philosophy.md) | [Latinx Philosophy](../l/latinx.md)
 
 ## Notes（原文脚注）
 

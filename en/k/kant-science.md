@@ -1,4 +1,5 @@
 # Kant’s Philosophy of Science
+
 **First published Tue Oct 21, 2003; substantive revision Mon Sep 18, 2023**
 
 *Watkins, Eric, Stan, Marius*
@@ -179,21 +180,17 @@ Kant’s views on history are discussed by Yovel (1980)[^yovel-1980] and, more r
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-science). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-science/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-science&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-science/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-science/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [North American Kant Society](http://www.northamericankantsociety.org/).
-- [Kant Forschungstelle](https://www.philosophie.fb05.uni-mainz.de/forschungsstellen-und-weitere-einrichtungen/fs_kant/).
-- [Kants naturtheoretische Begriffe](https://knb.mpiwg-berlin.mpg.de/kant/info/index_en.html) (in German), a database for their explicit and implicit connections.
+* [North American Kant Society](http://www.northamericankantsociety.org/).
+* [Kant Forschungstelle](https://www.philosophie.fb05.uni-mainz.de/forschungsstellen-und-weitere-einrichtungen/fs_kant/).
+* [Kants naturtheoretische Begriffe](https://knb.mpiwg-berlin.mpg.de/kant/info/index_en.html) (in German), a database for their explicit and implicit connections.
 
 ## Related Entries
 
-Kant, Immanuel | Kant, Immanuel: aesthetics and teleology | Kant, Immanuel: philosophical development | Kant, Immanuel: view of mind and consciousness of self | laws of nature
+[Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Kant, Immanuel: philosophical development](../k/kant-development.md) | [Kant, Immanuel: view of mind and consciousness of self](../k/kant-mind.md) | [laws of nature](../l/laws-of-nature.md)
 
 [^adickes-1911]: Adickes, E., 1911, *Untersuchungen zu Kants Physischer Geographie*, Tübingen: Mohr.
 

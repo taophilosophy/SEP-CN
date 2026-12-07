@@ -1,4 +1,5 @@
 # Logic and Information
+
 **First published Mon Feb 3, 2014; substantive revision Thu Aug 3, 2023**
 
 *Martinez, Maricarmen, Sequoiah-Grayson, Sebastian*
@@ -57,8 +58,8 @@ To appreciate the difference between $E$ and $C$, consider the following “spy 
 
 There are a group of competing spies at a formal dinner. All of them are tasked with the mission of acquiring some secret information from inside the restaurant. Furthermore, it is common knowledge amongst them that they want the information. Given this much, compare the following:
 
-- Each spy knows that the information is in an envelope on one of the other tables, but they don’t know that the other spies know this (i.e., it is not common knowledge).
-- It is common knowledge amongst the spies that the information is in the envelope.
+* Each spy knows that the information is in an envelope on one of the other tables, but they don’t know that the other spies know this (i.e., it is not common knowledge).
+* It is common knowledge amongst the spies that the information is in the envelope.
 
 Very obviously, the two scenarios will elicit very different types of behaviour from the spies. The first would be relatively subtle, the latter dramatically less so. See Vanderschraaf and Sillari (2009) for further details.
 
@@ -66,7 +67,7 @@ A still more fine-grained use of S5 based epistemic logics is that of Zhou (2016
 
 ### 1.2 Dynamic epistemic logic, information change
 
-See the full entry on Dynamic Epistemic Logic. As noted above, the waiter example from the beginning of this section is as much about information-gain via announcements, *epistemic actions*, as it is about information structures. In this section, we will outline how it is that the expressive power of multi-agent epistemic logic can be extended so as to capture epistemic actions.
+See the full entry on [Dynamic Epistemic Logic](../d/dynamic-epistemic.md). As noted above, the waiter example from the beginning of this section is as much about information-gain via announcements, *epistemic actions*, as it is about information structures. In this section, we will outline how it is that the expressive power of multi-agent epistemic logic can be extended so as to capture epistemic actions.
 
 Hard information flow, that is, the flow of information between the knowledge states of two or more agents, can be facilitated by more than one epistemic action. Two canonical examples are *announcements* and *observations*. When “announcement” is restricted to *true and public announcement*, its result on the receiving agent’s knowledge-base is similar to that of an observation (on the assumption that the agent believes the content of the announcement). The public announcement that *φ* will restrict the model of the agent’s knowledge-base to the information states where *φ* is true, hence “announce *φ*” is *an epistemic state transformer* in the sense that it transforms the epistemic states of the agents in the group, (see van Ditmarsh, van der Hoek, and Kooi 2008: 74)[^ditmarsh-2008].[^note-4]
 
@@ -151,12 +152,12 @@ The collection of ontology entities also includes propositions and constraints. 
 
 The following are typical statements about “information flow” as studied in situation theory:
 
-- [**E1**] The fact that the dot in the radar screen is moving upward indicates that flight A123 is moving northward.
-- [**E2**] The presence of footprints of pattern $P$ in Zhucheng indicates that a dinosaur lived in the region millions of years ago.
+* [**E1**] The fact that the dot in the radar screen is moving upward indicates that flight A123 is moving northward.
+* [**E2**] The presence of footprints of pattern $P$ in Zhucheng indicates that a dinosaur lived in the region millions of years ago.
 
 The general scheme has the form
 
-- [**IC**] *That* $s : T$ *indicates that* $p$.
+* [**IC**] *That* $s : T$ *indicates that* $p$.
 
 where $s : T$ is notation for “$s$ is of type $T$”. The idea is that it is concrete parts of the world that act as carriers of information (the concrete dot in the radar or the footprints in Zhucheng), and that they do so by virtue of being of a certain type (the dot moving upward or the footprints showing a certain pattern). What each of these concrete instances indicates is a fact about another correlated part of the world. For the issues to be discussed below it will suffice to consider cases where the indicated fact— $p$ in the formulation of **[IC]**—is of the form $s' : T '$, as in the radar example.
 
@@ -424,8 +425,8 @@ Other logical frameworks that model information as code and range along with inf
 
 Taking Velázquez-Quesada (2009)[^velázquez-quesada-2009] as a working example, start with a *modal-access model* $M =\langle S, R, V, Y, Z\rangle$ where $\langle S, R, V \rangle$ is a Kripke Model, $Y$ is the *access set function*, and $Z$ is the *rule set function* s.t. (where $I$ is the set of classical propositional language based on a set of atomic propositions):
 
-- $Y : W \rightarrow \wp(I)$ assigns a set of formulas of $I$ to each $x \in S$.
-- $Z : W \rightarrow \wp(R)$ assigns a set of rules based on $I$ to each $x \in S$.
+* $Y : W \rightarrow \wp(I)$ assigns a set of formulas of $I$ to each $x \in S$.
+* $Z : W \rightarrow \wp(R)$ assigns a set of rules based on $I$ to each $x \in S$.
 
 A modal-access model is a member of the class of modal access models $\mathbf{MA}$ iff it satisfies truth for formulas and truth preservation for rules. $\mathbf{MA}_k$ models are those $\mathbf{MA}$ models such that $R$ is an equivalence relation.
 
@@ -476,7 +477,7 @@ both of which represent the same object (an infinite list of zeroes), can be ide
 
 But there is much more to be said about informational equivalence and the right level of granularity. To reiterate, the themes highlighted by the various stances on information (partiality, aboutness, encoding, range, dynamics, agency) pose many challenges. For another example: ‘3 is prime’, and ‘the sum of the angles of a triangle is 180 degrees’ are logically equivalent in the standard sense, as they are both mathematical truths. But they should not be always taken to be informationally equivalent in general. First, they are about different topics. Second, an agent might know that 3 is prime, and yet not know that 180 is the sum of the angles of a triangle, due to its having only partial knowledge about triangles. Third, even if the agent had enough current knowledge to eventually infer that the sum of the angles of a triangle is 180 degrees, the inference might be hard for this agent, so being told that the sum of the angle is 180 would be informative in a way that being told that 3 is prime would not.
 
-Information, just as content, meaning, knowledge, belief, and many agent attitudes (seeing that, suspecting that…) exhibit hyperintensional properties. There is an active line of research that studies how formal systems can capture these phenomena (see the entry on hyperintensionality). Here, we just note that the formal approaches to hyperintensionality most closely related to this entry follow some of these strategies:
+Information, just as content, meaning, knowledge, belief, and many agent attitudes (seeing that, suspecting that…) exhibit hyperintensional properties. There is an active line of research that studies how formal systems can capture these phenomena (see the entry on [hyperintensionality](../h/hyperintensionality.md)). Here, we just note that the formal approaches to hyperintensionality most closely related to this entry follow some of these strategies:
 
 1. Extending possible-world semantics by allowing impossible worlds and adding a notion of topics. Given a formula, one does not consider only its truth conditions (the range of words that make it true) but a pair , so formulas with the same truth conditions may be told apart by virtue of being associated to different topics. See Yablo (2014)[^yablo-2014], Jago (2015)[^jago-2015], Berto and Jago (2019).
 2. Defining models based on states (not worlds) that can be partial and/or inconsistent with respect to the information they validate. The models give a relation of “parthood” between states, and a binary fusion operation on states. The truth conditions of a formula is a pair $\langle \textit{truthmakers}, \textit{falsifiers} \rangle$ of subsets of states that make a formula true and false, respectively. There is also a formal way to define the topic of a formula. As before, topics give a way to differentiate formulas with the same truth conditions. The partiality of states and the definition of truth conditions allow for another way to make differences, because two formulas may have the same set of verifiers but a different set of falsifiers. This approach is close in spirit to the situation theory tradition. See Fine (2017)[^fine-2017] and Fine and Jago (2020)[^jago-2020].
@@ -522,11 +523,11 @@ The logical analysis of information includes fruitful reinterpretations of known
 
 Looking for interfaces between the three stances is still a nascent direction of inquiry, discussed here in section 4. A complementary issue is whether the stances can be unified. There are several formal frameworks that, beyond serving as potential settings for exploring the issue of unification, are abstract mathematical theories of information in their own right. Each of these goes well beyond the scope of this entry:
 
-- Domain Theory (Abramsky and Jung 1994)[^abramsky-1994]: it has been used to study the processes of unraveling or “improvement” of informational states in terms of partial orderings of information states that naturally arise across the stances.
-- Point-free topology: it has deep connections with computer science and it can actually be motivated as a logic of information (Vickers 1996)[^vickers-1996].
-- Chu Spaces (Pratt 1995)[^pratt-1995]: in category theory they are presented as generalizations of topologies. The immediate link with things discussed in this entry is that the classifications used in situation theory are simply Chu spaces, discovered independently and with different aims.
-- Coalgebra: another branch of category theory that has also been presented as the “mathematics of sets and observations” (Jacobs 2012, Other Internet Resources). This framework has strong links with many notions discussed in this entry, in particular modal logic (section 1) and bisimulation (section 5.1).
-- Probability Theory: it is clearly at the center of abstract *quantitative* approaches to information. Various versions of the inverse relationship principle that lead to measures of *semantic* information (see section 1.3 and Floridi 2013)[^floridi-2013] descend from the version used by Shannon (1953 [1950]): in a communication setting via noisy channels, the less expected a received message is, the more informative it is.
+* Domain Theory (Abramsky and Jung 1994)[^abramsky-1994]: it has been used to study the processes of unraveling or “improvement” of informational states in terms of partial orderings of information states that naturally arise across the stances.
+* Point-free topology: it has deep connections with computer science and it can actually be motivated as a logic of information (Vickers 1996)[^vickers-1996].
+* Chu Spaces (Pratt 1995)[^pratt-1995]: in category theory they are presented as generalizations of topologies. The immediate link with things discussed in this entry is that the classifications used in situation theory are simply Chu spaces, discovered independently and with different aims.
+* Coalgebra: another branch of category theory that has also been presented as the “mathematics of sets and observations” (Jacobs 2012, Other Internet Resources). This framework has strong links with many notions discussed in this entry, in particular modal logic (section 1) and bisimulation (section 5.1).
+* Probability Theory: it is clearly at the center of abstract *quantitative* approaches to information. Various versions of the inverse relationship principle that lead to measures of *semantic* information (see section 1.3 and Floridi 2013)[^floridi-2013] descend from the version used by Shannon (1953 [1950]): in a communication setting via noisy channels, the less expected a received message is, the more informative it is.
 
 The logical study of information resembles in spirit other more traditional endeavours, such as the logical study of the concept of truth or computation: in all these cases the object of logical study plays a central role in the intuitive understanding of logic itself. The three perspectives on qualitative information presented in this entry (ranges, correlations, and code) portrait the diverse state of the art in this field, where many directions of research are open, both as a way of searching for unifying or interfacing settings for the different stances, and of deepening the understanding of the main qualitative features of information (dynamics, aboutness, encoding, interaction, etc.) within each stance itself.
 
@@ -542,22 +543,18 @@ which covers the topics intuitionistic logic, Beth and Kripke models, and algebr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-information). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-information/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-information&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-information/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-information" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-information/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-information&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-information/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Goguen, J., 2004, “[Information Integration in Institutions](http://cseweb.ucsd.edu/users/goguen/pps/ifi04.pdf),” online manuscript.
-- Hernandez, N. A. N., and Quiroz, F. H., 2022, “[Justification Logic and the Epistemic Contribution of Deduction](https://arxiv.org/pdf/2212.14463.pdf)”, online manuscript, 29 December 2022
-- Jacobs, B., 2012 [*Introduction to Coalgebra. Towards Mathematics of States and Observations*](http://www.cs.ru.nl/B.Jacobs/PAPERS/), online manuscript, Version 2.0.
-- Ma, S., Wu, Y., Qi, H., Li, H., Shi, G., Liang, Y., Al-Dhahir, N. 2023 [ “A Theory of Semantic Communications”](https://arxiv.org/abs/2303.05181), online manuscript.
+* Goguen, J., 2004, “[Information Integration in Institutions](http://cseweb.ucsd.edu/users/goguen/pps/ifi04.pdf),” online manuscript.
+* Hernandez, N. A. N., and Quiroz, F. H., 2022, “[Justification Logic and the Epistemic Contribution of Deduction](https://arxiv.org/pdf/2212.14463.pdf)”, online manuscript, 29 December 2022
+* Jacobs, B., 2012 [*Introduction to Coalgebra. Towards Mathematics of States and Observations*](http://www.cs.ru.nl/B.Jacobs/PAPERS/), online manuscript, Version 2.0.
+* Ma, S., Wu, Y., Qi, H., Li, H., Shi, G., Liang, Y., Al-Dhahir, N. 2023 [ “A Theory of Semantic Communications”](https://arxiv.org/abs/2303.05181), online manuscript.
 
 ## Related Entries
 
-common knowledge | information | information: semantic conceptions of | logic: dynamic epistemic | propositions: structured | set theory: non-wellfounded | situations: in natural language semantics | states of affairs
+[common knowledge](../c/common-knowledge.md) | [information](../i/information.md) | [information: semantic conceptions of](../i/information-semantic.md) | [logic: dynamic epistemic](../d/dynamic-epistemic.md) | [propositions: structured](../p/propositions-structured.md) | [set theory: non-wellfounded](../n/nonwellfounded-set-theory.md) | [situations: in natural language semantics](../s/situations-semantics.md) | [states of affairs](../s/states-of-affairs.md)
 
 ### Acknowledgments
 
@@ -597,7 +594,7 @@ The authors would like to extend their thanks to the Editors of the Stanford Enc
 
 [^artemov-2008]: Artemov, S., 2008, “The Logic of Justification”, *Review of Symbolic Logic*, 1(4): 477–513.
 
-[^artemov-2012]: Artemov, S. and M. Fitting, 2012, “Justification Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2012/entries/logic-justification/](https://plato.stanford.edu/archives/fall2012/entries/logic-justification/)>
+[^artemov-2012]: Artemov, S. and M. Fitting, 2012, “Justification Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2012/entries/logic-justification/](../l/logic-justification.md)>
 
 [^aucher-2014]: Aucher, G. 2014, “Dynamic Epistemic Logic as a Substructural Logic”, in A. Baltag and S. Smets (eds.) 2014: 855–880.
 
@@ -705,7 +702,7 @@ The authors would like to extend their thanks to the Editors of the Stanford Enc
 
 [^dyckhoff-2010]: Dyckhoff, R. and M. Sadrzadeh, 2010, “A Cut-Free Sequent Calculus for Algebraic Dynamic Epistemic Logic”, Computer Science Research Report, University of Oxford, CS-RR-10-11.
 
-[^eijck-2012]: van Eijck, J. and A. Visser, 2012, “Dynamic Semantics”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/win2012/entries/dynamic-semantics/](https://plato.stanford.edu/archives/win2012/entries/dynamic-semantics/)>.
+[^eijck-2012]: van Eijck, J. and A. Visser, 2012, “Dynamic Semantics”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/win2012/entries/dynamic-semantics/](../d/dynamic-semantics.md)>.
 
 [^fagin-1995]: Fagin R., J. Halpern, and M. Vardi, 1995, “Reasoning about Knowledge”. Cambridge, MA: MIT Press.
 
@@ -717,7 +714,7 @@ The authors would like to extend their thanks to the Editors of the Stanford Enc
 
 [^floridi-2006]: –––, 2006, “The Logic of Being Informed”, *Logique et Analyse*, 49(196): 433–460.
 
-[^floridi-2013]: –––, 2013, “Semantic Conceptions of Information”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/information-semantic/](https://plato.stanford.edu/archives/spr2013/entries/information-semantic/)>.
+[^floridi-2013]: –––, 2013, “Semantic Conceptions of Information”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/information-semantic/](../i/information-semantic.md)>.
 
 [^gabbay-1993]: Gabbay, D. M., 1993, “Labelled Deductive Systems: A Position Paper”, in *Logic Colloquium ’90: ASL Summer Meeting in Helsinki*, J. Oikkonen and J. Vaananen (eds.), Berlin: Springer-Verlag, 66–88.
 
@@ -755,9 +752,9 @@ The authors would like to extend their thanks to the Editors of the Stanford Enc
 
 [^jago-2020]: –––, 2020, “Truthmaker Semantics for Relevant Logic”, *Journal of Philosophical Logic*, 49: 681–702. doi:10.1007/s10992-019-09533-9
 
-[^king-2012]: King, J. C., 2012, “Structured Propositions”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/win2012/entries/propositions-structured/](https://plato.stanford.edu/archives/win2012/entries/propositions-structured/)>.
+[^king-2012]: King, J. C., 2012, “Structured Propositions”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/win2012/entries/propositions-structured/](../p/propositions-structured.md)>.
 
-[^kratzer-2011]: Kratzer, A., 2011, “Situations in Natural Language Semantics”, *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2011/entries/situations-semantics/](https://plato.stanford.edu/archives/fall2011/entries/situations-semantics/)>.
+[^kratzer-2011]: Kratzer, A., 2011, “Situations in Natural Language Semantics”, *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2011/entries/situations-semantics/](../s/situations-semantics.md)>.
 
 [^kripke-1963]: Kripke, S. A., 1963, “Semantical Analysis of Modal Logic”, *Zeitschrift fur Mathematichs Logik und Grundlagen der Mathematik*, 9: 67–96.
 
@@ -781,9 +778,9 @@ The authors would like to extend their thanks to the Editors of the Stanford Enc
 
 [^mares-2009]: –––, 2009, “General Information in Relevant Logic”, *Synthese*, 167: 343–362.
 
-[^mcgrath-2012]: McGrath, M., 2012, “Propositions”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/sum2012/entries/propositions/](https://plato.stanford.edu/archives/sum2012/entries/propositions/)>.
+[^mcgrath-2012]: McGrath, M., 2012, “Propositions”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/sum2012/entries/propositions/](../p/propositions.md)>.
 
-[^moss-2009]: Moss, L. S., 2009, “Non-wellfounded Set Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2009/entries/nonwellfounded-set-theory/](https://plato.stanford.edu/archives/fall2009/entries/nonwellfounded-set-theory/)>.
+[^moss-2009]: Moss, L. S., 2009, “Non-wellfounded Set Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2009/entries/nonwellfounded-set-theory/](../n/nonwellfounded-set-theory.md)>.
 
 [^moss-1996]: Moss, L. and J. Seligman, 1996, “Situation Theory”, in *Handbook of Logic and Language*, J. van Benthem and A. ter Meulen, (eds.), Amsterdam: Elsiever.
 
@@ -863,11 +860,11 @@ The authors would like to extend their thanks to the Editors of the Stanford Enc
 
 [^tedder-nd]: Tedder, A., and Bilková, M., *forthcoming*, “Relevant Propositional Dynamic Logic”, *Synthese*.
 
-[^textor-2012]: Textor, M., 2012, “States of Affairs”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/sum2012/entries/states-of-affairs/](https://plato.stanford.edu/archives/sum2012/entries/states-of-affairs/)>.
+[^textor-2012]: Textor, M., 2012, “States of Affairs”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/sum2012/entries/states-of-affairs/](../s/states-of-affairs.md)>.
 
 [^troelstra-1992]: Troelstra, A. S., 1992, *Lecture Notes on Linear Logic* (CSLI Lecture Notes 29), Stanford: CSLI Publications.
 
-[^vanderschraaf-2009]: Vanderschraaf, P. and G. Sillari, 2009, “Common Knowledge”, *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL=<[http:/plato.stanford.edu/archives/spr2009/entries/common-knowledge/](https://plato.stanford.edu/archives/spr2009/entries/common-knowledge/)>.
+[^vanderschraaf-2009]: Vanderschraaf, P. and G. Sillari, 2009, “Common Knowledge”, *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL=<[http:/plato.stanford.edu/archives/spr2009/entries/common-knowledge/](../c/common-knowledge.md)>.
 
 [^velázquez-quesada-2009]: Velázquez-Quesada, F. R., 2009, “Dynamic Logics for Explicit and Implicit Information”, in Xiangdong He and John F. Horty and Eric Pacuit (eds.), *Logic, Rationality, and Interaction: Second International Workshop, LORI 2009*, Chongqing, China, October 8–11, 2009, Berlin: Springer, 325–326.
 

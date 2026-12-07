@@ -1,4 +1,5 @@
 # The Analysis of Knowledge
+
 **First published Tue Feb 6, 2001; substantive revision Wed Jan 21, 2026**
 
 *Ichikawa, Jonathan, Steup, Matthias*
@@ -49,7 +50,7 @@ Although initially it might seem obvious that knowing that *P* requires believin
 
 Colin Radford (1966)[^radford-1966] gave a more substantive critique of the belief condition. Suppose Albert is quizzed on English history. One of the questions is: “When did Queen Elizabeth die?” Albert doesn’t think he knows, but answers the question correctly. Moreover, he gives correct answers to many other questions to which he didn’t think he knew the answer. Let us focus on Albert’s answer to the question about Elizabeth:
 
-- (E)Elizabeth died in 1603.
+* (E)Elizabeth died in 1603.
 
 Radford makes the following two claims about this example:
 
@@ -108,7 +109,7 @@ The 14ᵗʰ-century Italian philosopher Peter of Mantua presented this similar c
 
 > Let it be assumed that Plato is next to you and you know him to be running, but you mistakenly believe that he is Socrates, so that you firmly believe that Socrates is running. However, let it be so that Socrates is in fact running in Rome; however, you do not know this. (from Peter of Mantua’s *De scire et dubitare*, given in Boh 1985: 95)[^boh-1985]
 
-Bertrand Russell gave a similar case in the early 20^{th }century:
+Bertrand Russell gave a similar case in the early 20<sup>th </sup>century:
 
 > If you look at a clock which you believe to be going, but which in fact has stopped, and you happen to look at it at a moment when it is right, you will acquire a true belief as to the time of day, but you cannot be correctly said to have knowledge. (Russell 1923:113)[^russell-1923] [^note-10]
 
@@ -238,8 +239,8 @@ Gettier’s paper launched a flurry of philosophical activity by epistemologists
 
 After some decades of such iterations, some epistemologists began to doubt that progress was being made. In her 1994 paper “The Inescapability of Gettier Problems”, Linda Zagzebski suggested that no analysis sufficiently similar to the JTB analysis could ever avoid the problems highlighted by Gettier’s cases. More precisely, Zagzebski argued, any analysans of the form JTB+*X*, where *X* is a condition or list of conditions logically independent from justification, truth, and belief, would be susceptible to Gettier-style counterexamples. She offered what was in effect a recipe for constructing Gettier cases:
 
-- (1)Start with an example of a case where a subject has a justified false belief that also meets condition *X*.
-- (2)Modify the case so that the belief is true merely by luck.
+* (1)Start with an example of a case where a subject has a justified false belief that also meets condition *X*.
+* (2)Modify the case so that the belief is true merely by luck.
 
 Zagzebski suggests that the resultant case will always represent an intuitive lack of knowledge. So any non-redundant addition to the JTB theory will leave the Gettier problem unsolved.[^note-26] We may illustrate the application of the recipe using one of Zagzebski’s own examples, refuting an attempt by Alvin Plantinga (1996)[^plantinga-1996] to solve the Gettier problem. Plantinga added a fourth condition, according to which, for a belief to be knowledge the subject’s belief-producing faculties must be working properly in an appropriate environment.
 
@@ -329,8 +330,8 @@ There is no very straightforward argument for this conclusion; its case consists
 
 Although Williamson denies that knowledge is susceptible to analysis in the sense at issue in this article, he does think that there are interesting and informative ways to characterize knowledge. For example, Williamson accepts these claims:
 
-- Knowledge is the most general factive mental state.
-- *S* knows that *P* if and only if *S*’s total evidence includes the proposition that *P*.
+* Knowledge is the most general factive mental state.
+* *S* knows that *P* if and only if *S*’s total evidence includes the proposition that *P*.
 
 Williamson is also careful to emphasize that the rejection of the project of analyzing knowledge in no way suggests that there are not interesting and informative necessary or sufficient conditions on knowledge. The traditional ideas that knowledge entails truth, belief, and justification are all consistent with the knowledge first project. And Williamson (2000: 126)[^williamson-2000] is explicit endorsing a safety requirement on knowledge—just not one that serves as part of an analysis.
 
@@ -384,19 +385,15 @@ Like pragmatic encroachment, contextualism is deeply controversial. Critics have
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-analysis). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/knowledge-analysis/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=knowledge-analysis&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/knowledge-analysis/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-analysis" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/knowledge-analysis/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=knowledge-analysis&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/knowledge-analysis/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Epistemology Research Guide](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm)
+* [The Epistemology Research Guide](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm)
 
 ## Related Entries
 
-contextualism, epistemic | epistemic closure | epistemology: naturalism in | epistemology: social | epistemology: virtue | justification, epistemic: coherentist theories of | justification, epistemic: foundationalist theories of | justification, epistemic: internalist vs. externalist conceptions of | skepticism: and content externalism
+[contextualism, epistemic](../c/contextualism-epistemology.md) | [epistemic closure](../c/closure-epistemic.md) | [epistemology: naturalism in](../e/epistemology-naturalized.md) | [epistemology: social](../e/epistemology-social.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [justification, epistemic: coherentist theories of](../j/justep-coherence.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [skepticism: and content externalism](../s/skepticism-content-externalism.md)
 
 ### Acknowledgments
 

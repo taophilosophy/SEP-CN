@@ -2,7 +2,7 @@
 
 > （《kant-judgment》词条补充材料，源：plato.stanford.edu/entries/kant-judgment/supplement1.html）
 
-#### Supplement to Kant’s Theory of Judgment
+## Supplement to Kant’s Theory of Judgment
 
 ## The Togetherness Principle, Kant’s Conceptualism, and Kant’s Non-Conceptualism
 
@@ -17,11 +17,11 @@ What does the togetherness principle mean? The famous texts just quoted have led
 But even so, this cannot be a correct interpretation of the famous texts at A50–51/B74–76, because of what Kant says in these texts:
 
 > Objects can indeed appear to us *without necessarily having to be related to functions of the understanding*. (A89/B122, emphasis added)
-
+>
 > Appearances can certainly be given in intuition *without functions of the understanding*. (A90/B122, emphasis added)
-
+>
 > Appearances might very well be so constituted that the understanding would not find them in accordance with the conditions of its unity…. [and] in the series of appearances nothing would present itself that would yield a rule of synthesis and so correspond to the concept of cause and effect, so that this concept would be entirely empty, null, and meaningless. *Appearances would none the less present objects to our intuition, since intuition by no means requires the functions of thought*. (A90–91/B122–123, emphasis added)
-
+>
 > The manifold for intuition must already be given *prior to the synthesis of the understanding and independently from it*. (B145, emphasis added)
 
 In other words, according to these last four texts, intuitions are *essentially non-conceptual* *cognitions*, that is, rational human cognitions that exist and are objectively valid both over and above concepts and also without requiring concepts. Let us call the thesis that intuitions are sufficient for the production of objectively valid cognitions, over and above any conceptual contents (whether empirical or non-empirical) that might be associated with those intuitions, the *independence* of intuitions from concepts. Since Kant is also committed to the really possible and actual existence of non-rational human or non-human animal cognizers—“babes and beasts”—that do not possess a faculty of understanding, hence lack conceptual capacities, yet are also capable of generating objectively valid empirical and pure intuitions (McLear 2011), then intuitional/essentially non-conceptual cognitions can also exist and be objectively valid *autonomously*, that is, in the total absence of concepts and conceptual capacities alike. So Kant is committed to the togetherness principle and also to the independence and autonomy of intuitions. But now we are in a dilemma. How then can these two apparently contradictory sets of texts be reconciled?

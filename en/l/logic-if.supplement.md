@@ -2,21 +2,21 @@
 
 > （《logic-if》词条补充材料，源：plato.stanford.edu/entries/logic-if/supplement.html）
 
-#### Supplement to Independence Friendly Logic
+## Supplement to Independence Friendly Logic
 
 ## Existential second-order logic (a.k.a. $\Sigma^{1}_1$ logic)
 
 The set of *formulas* of existential second-order logic of vocabulary *τ* (formulas of $\mathbf{ESO}[\tau]$) is the smallest set containing all formulas of $\mathbf{FO}[\tau]$ and which is closed under the following two rules:
 
-- If *φ* is an $\mathbf{ESO}[\tau \cup \{f\}]$ formula, then $(\exists f)\phi$ is an $\mathbf{ESO}[\tau]$ formula.
-- If *φ* is an $\mathbf{ESO}[\tau \cup \{R\}]$ formula, then $(\exists R)\phi$ is an $\mathbf{ESO}[\tau]$ formula.
+* If *φ* is an $\mathbf{ESO}[\tau \cup \{f\}]$ formula, then $(\exists f)\phi$ is an $\mathbf{ESO}[\tau]$ formula.
+* If *φ* is an $\mathbf{ESO}[\tau \cup \{R\}]$ formula, then $(\exists R)\phi$ is an $\mathbf{ESO}[\tau]$ formula.
 
 *E.g.,* since $(\forall x)R(x, f(x))$ is an $\mathbf{FO}[\{R, f\}]$ formula, we have that $(\exists f)(\forall x)R(x, f(x))$ is an $\mathbf{ESO}[\{R\}]$ formula, and $(\exists R)(\exists f)(\forall x)R(x, f(x))$ is an $\mathbf{ESO}$ formula of empty vocabulary. Observe that no second-order variables are involved in the formulation of the syntax. For instance, what is bound by the second-order quantifier $(\exists f)$ is a function symbol (not a function variable). The notion of a free individual variable can be defined exactly as in the case of $\mathbf{FO}$. An $\mathbf{ESO}[\tau]$ formula is a *sentence* if it contains no free variables. (For this syntax, see *e.g.* Väänänen 2007. For an alternative formulation, see *e.g.* Ebbinghaus & Flum 1999.)
 
 The semantics of $\mathbf{ESO}[\tau]$ is specified by defining the *satisfaction relation* $M, g \vDash \phi$ for all $\mathbf{ESO}[\tau]$ formulas $\phi , \tau$ structures $M$ and variable assignments $g$. The semantic clauses for atomic formulas and for formulas of the forms $\vee$, $\wedge$, $\exists x$, $\forall x$ and ${\sim}$ are as in $\mathbf{FO}$. The remaining semantic clauses make use of the notion of expansion of a *τ* structure. A $\tau'$ structure $M'$ is an *expansion* of a *τ* structure $M$ (to the vocabulary $\tau')$, if $\tau \subseteq \tau'$, $\rM = \rM'$, and the structures $M$ and $M'$ agree on the interpretations of all symbols of vocabulary *τ*. So any difference between the structures is due to the interpretations of symbols that belong to $\tau'$ but not to *τ*.
 
-- $M, g \vDash(\exists f)\phi$ iff there is an expansion $M'$ of the structure $M$ to the vocabulary $\tau \cup \{f\}$ such that $M', g \vDash \phi$.
-- $M, g \vDash(\exists R)\phi$ iff there is an expansion $M'$ of the structure $M$ to the vocabulary $\tau \cup \{R\}$ such that $M', g \vDash \phi$.
+* $M, g \vDash(\exists f)\phi$ iff there is an expansion $M'$ of the structure $M$ to the vocabulary $\tau \cup \{f\}$ such that $M', g \vDash \phi$.
+* $M, g \vDash(\exists R)\phi$ iff there is an expansion $M'$ of the structure $M$ to the vocabulary $\tau \cup \{R\}$ such that $M', g \vDash \phi$.
 
 For example, let $N_1$ be the $\{R\}$ structure whose domain is the set of natural numbers and which interprets ‘$R$’ as the relation *smaller than*. Consider evaluating the $\mathbf{ESO}[\{R\}]$ sentence $(\exists f)(\forall x)R(x, f(x))$ relative to $N_1$. We have
 
@@ -40,11 +40,11 @@ of vocabulary $\{R, S, d, 0\}$. Here the function term $d(y)$ is used to explica
 
 Let *τ* be a fixed vocabulary, and 0 a constant symbol not in *τ*. If *φ* is an $\mathbf{IFL}[\tau]$ formula, its *skolemization* $\mathrm{sk}[\phi]$ is the formula $\mathrm{sk}_{\phi}[\phi]$ that can be computed by the following rules:
 
-- If *ψ* is any of the formulas $R(t_1 ,\ldots ,t_n)$ or $t_1 = t_2$ or ${\sim}R(t_1 ,\ldots ,t_n)$ or ${\sim}t_1 = t_2$, then $\mathrm{sk}_{\phi}[\psi] = \psi$.
-- $\mathrm{sk}_{\phi}[(\psi \; (\vee /\forall y_1 ,\ldots ,\forall y_n) \; \chi)] = (\mathrm{sk}_{\phi}[\psi] \wedge d(z_1 ,\ldots ,z_m) = 0)$ $\vee$ $(\mathrm{sk}_{\phi}[\chi] \wedge d(z_1 ,\ldots ,z_m) \ne 0)$, where $d$ is a fresh function symbol, and $(\forall z_1),\ldots ,(\forall z_m)$ are those universal quantifiers that precede the token of the disjunction sign in *φ*, but are not among $(\forall y_1),\ldots ,(\forall y_n)$.
-- $\mathrm{sk}_{\phi}[(\psi \; (\wedge /\exists y_1 ,\ldots ,\exists y_n) \; \chi)] = (\mathrm{sk}_{\phi}[\psi] \wedge \mathrm{sk}_{\phi}[\chi]$).
-- $\mathrm{sk}_{\phi}[(\exists x/\forall y_1 ,\ldots ,\forall y_n)\psi] =$ $\mathrm{sk}_{\phi}[\psi][x/f(z_1 ,\ldots ,z_m)]$, where $f$ is a fresh function symbol, and $(\forall z_1),\ldots ,(\forall z_m)$ are those universal quantifiers that precede the token of the existential quantifier in *φ*, but are not among $(\forall y_1),\ldots ,(\forall y_n)$.
-- $\mathrm{sk}_{\phi}[(\forall x/\exists y_1 ,\ldots ,\exists y_n)\psi] = (\forall x) \mathrm{sk}_{\phi}[\psi]$.
+* If *ψ* is any of the formulas $R(t_1 ,\ldots ,t_n)$ or $t_1 = t_2$ or ${\sim}R(t_1 ,\ldots ,t_n)$ or ${\sim}t_1 = t_2$, then $\mathrm{sk}_{\phi}[\psi] = \psi$.
+* $\mathrm{sk}_{\phi}[(\psi \; (\vee /\forall y_1 ,\ldots ,\forall y_n) \; \chi)] = (\mathrm{sk}_{\phi}[\psi] \wedge d(z_1 ,\ldots ,z_m) = 0)$ $\vee$ $(\mathrm{sk}_{\phi}[\chi] \wedge d(z_1 ,\ldots ,z_m) \ne 0)$, where $d$ is a fresh function symbol, and $(\forall z_1),\ldots ,(\forall z_m)$ are those universal quantifiers that precede the token of the disjunction sign in *φ*, but are not among $(\forall y_1),\ldots ,(\forall y_n)$.
+* $\mathrm{sk}_{\phi}[(\psi \; (\wedge /\exists y_1 ,\ldots ,\exists y_n) \; \chi)] = (\mathrm{sk}_{\phi}[\psi] \wedge \mathrm{sk}_{\phi}[\chi]$).
+* $\mathrm{sk}_{\phi}[(\exists x/\forall y_1 ,\ldots ,\forall y_n)\psi] =$ $\mathrm{sk}_{\phi}[\psi][x/f(z_1 ,\ldots ,z_m)]$, where $f$ is a fresh function symbol, and $(\forall z_1),\ldots ,(\forall z_m)$ are those universal quantifiers that precede the token of the existential quantifier in *φ*, but are not among $(\forall y_1),\ldots ,(\forall y_n)$.
+* $\mathrm{sk}_{\phi}[(\forall x/\exists y_1 ,\ldots ,\exists y_n)\psi] = (\forall x) \mathrm{sk}_{\phi}[\psi]$.
 
 If *φ* is a formula, $x$ is a variable, and $t$ is a term, by stipulation $\phi[x/t]$ stands for the formula obtained from *φ* by replacing all free occurrences of $x$ in *φ* by $t$. This use of the slash sign must not be confused with its use to mark quantifier independence as in IF logic.
 

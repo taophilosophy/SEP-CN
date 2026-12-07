@@ -1,4 +1,5 @@
 # Kant’s Views on Space and Time
+
 **First published Mon Sep 14, 2009; substantive revision Fri Apr 1, 2022**
 
 *Janiak, Andrew*
@@ -153,7 +154,7 @@ Yet the first and second arguments of the Exposition are not merely opportunitie
 
 ### 4.1 What is a transcendental exposition?
 
-In the B (1787) edition of the *Critique*, §2 of the Transcendental Aesthetic, the Metaphysical Exposition, is followed by §3, the Transcendental Exposition. Whereas the Metaphysical Exposition deals, as we have seen, with the origin and the content of the representation of space, its transcendental cousin apparently attempts to provide an explanation of what Kant takes to be the synthetic a priori knowledge (or cognition) available to us in geometry. This raises very difficult interpretive issues that arise with Kant’s philosophy of mathematics—such issues are dealt with in a separate entry in this *Encyclopedia* (see Lisa Shabel’s entry on Kant’s philosophy of mathematics). However, Kant may also be raising a related point in this section—consider the following passage, which is inserted within the discussion of geometry (cf. section 2-b above):
+In the B (1787) edition of the *Critique*, §2 of the Transcendental Aesthetic, the Metaphysical Exposition, is followed by §3, the Transcendental Exposition. Whereas the Metaphysical Exposition deals, as we have seen, with the origin and the content of the representation of space, its transcendental cousin apparently attempts to provide an explanation of what Kant takes to be the synthetic a priori knowledge (or cognition) available to us in geometry. This raises very difficult interpretive issues that arise with Kant’s philosophy of mathematics—such issues are dealt with in a separate entry in this *Encyclopedia* (see Lisa Shabel’s entry on [Kant’s philosophy of mathematics](../k/kant-mathematics.md)). However, Kant may also be raising a related point in this section—consider the following passage, which is inserted within the discussion of geometry (cf. section 2-b above):
 
 > Now how can an outer intuition inhabit the mind, which precedes the objects themselves, and in which the concept of the latter can be determined *a priori*? Obviously not otherwise than insofar as it has its seat solely in the subject, as its formal constitution for being affected by objects, and thereby gaining *immediate representation*, i.e., *intuition*, of them, therefore only as the form of outer *sense* in general. (B41)
 
@@ -186,7 +187,7 @@ The ideality and reality of space bear a different significance for Kant than th
 In light of these points, consider the following table:
 
 | **Realist relationalism** Space is the order of possible relations among objects Relations are mind-independent | **Idealist relationalism** Space is the order of possible relations among objects Relations are mind-dependent |
-| --- | --- |
+| --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
 | **Realist absolutism** Space is an object-independent framework for object relations Space is mind-independent | **Idealist absolutism {?}** Space is an object-independent framework for object relations Space is mind-dependent |
 
 A realist can be a relationalist if she thinks space is the order of actual and possible relations among actual (and maybe possible) objects and she thinks those relations are *real*. This indicates, incidentally, that realists about space need not think of it as a kind of *object*: it can be perfectly real *and* the order of possible relations among objects. Indeed, Kant himself may have held this view in his *Physical Monadology* of 1755: he still accepted Leibinzian relationalism, but he rejected the Leibnizian construal of relations, holding them to be aspects of reality.[^note-17] Similarly, some contemporary defenders of relationalism seem to hold the view that space is the order of actual and possible relations among actual and possible objects, and those relations are perfectly real, that is, they are not dependent on the mind in any sense.
@@ -219,7 +220,7 @@ The absolutist construal of transcendental realism contends that space and time 
 
 But how does Leibniz’s conception of the representation of space square with Kant’s reading? In his latter letter to Clarke, Leibniz attempts to show that we can form an idea of space without relying on the notion that space is somehow independent of the relations of objects (L 5: 47). Since he talks of people “observing” various objects and their relations to one another, it can sound as if he thinks that the idea of space is obtained through sensory experience of object relations. But which idea of space does he have in mind? In other words, what is the content of the idea of space that he has in mind? He may mean that one can gain a rough and ready idea of space—of a three-dimensional magnitude that is not itself a property of any object or grouping of objects—in the way that he describes. But surely one cannot gain the mathematical view of space in this way, for several reasons that Leibniz expresses in the *New Essays* (as noted above): (a) space and time are entities in pure mathematics; (b) space is a continuum, and one certainly cannot obtain that notion from the sense perception of object relations; and, (c) sense perception will generate a confused idea, but to have a clear and distinct idea of space, one indicating its properties as a mathematical entity, requires something other than sense perception. So it seems reasonable to distinguish between an ordinary, everyday conception of space—one in which we need not consider whether it is infinite or finite, infinitely divisible or finitely divisible, or perhaps whether the parallel postulate holds, etc.—and our geometric conception of space. There can be little doubt that Kant has our geometric conception of space in mind throughout the Transcendental Aesthetic—this is clear in the third argument of the metaphysical exposition and throughout the transcendental exposition.
 
-So for Leibniz, <space>_{confused} arises from our perceptual experience with objects, but <space>_{clear & distinct} could not possibly so arise. Kant himself emphasizes, not only in the Amphiboly, but also in the Aesthetic itself, that the Leibnizians are committed to the view that <space>_{confused} arises from our perceptual experience of objects and their relations. In §7 of the Aesthetic (in the B edition), he writes:
+So for Leibniz, <space><sub>confused</sub> arises from our perceptual experience with objects, but <space><sub>clear & distinct</sub> could not possibly so arise. Kant himself emphasizes, not only in the Amphiboly, but also in the Aesthetic itself, that the Leibnizians are committed to the view that <space><sub>confused</sub> arises from our perceptual experience of objects and their relations. In §7 of the Aesthetic (in the B edition), he writes:
 
 > If they take the second position (as do some metaphysicians of nature), and hold space and time to be relations of appearances (next to or successive to one another) that are abstracted from experience, though confusedly represented in this abstraction, then they must contest the validity or at least the apodictic certainty of *a priori* mathematical doctrines with respect to actual things (e.g., in space), since this certainty does not at all occur *a posteriori*, and according to this view the *a priori* concepts of space and time are only creatures of the imagination, the origin of which must actually be sought in experience, out of whose abstracted relations imagination has made something that certainly contains what is general in them but that cannot occur without the restrictions that nature has attached to them. (A39/B56–A40/B57)
 
@@ -227,11 +228,11 @@ We might read Kant’s Leibniz as committed to the following claims:
 
 **(1)**
 
-<space>_{confused} arises from our perceptual experience, as outlined in the last letter to Clarke; and,
+<space><sub>confused</sub> arises from our perceptual experience, as outlined in the last letter to Clarke; and,
 
 **(2)**
 
-<space>_{clear & distinct} arises when we remove the confused perceptual elements from <space>_{confused}, thereby obtaining a clear and distinct idea, that is, a conceptual representation of space.
+<space><sub>clear & distinct</sub> arises when we remove the confused perceptual elements from <space><sub>confused</sub>, thereby obtaining a clear and distinct idea, that is, a conceptual representation of space.
 
 We can then see the first two arguments in the Metaphysical Exposition as attempting to undermine (1), and the second two arguments as attempting to undermine (2). Thus Leibniz denies that we have an *a priori*, singular, immediate representation of space. Instead, he thinks we begin with an empirical representation of space, remove the confused elements of that representation, and thereby obtain a clear and distinct idea, i.e., a conceptual representation of an abstract mathematical entity.[^note-24]
 
@@ -283,20 +284,16 @@ Finally, transcendental idealism, in so far as it concerns space and time, has t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-spacetime). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kant-spacetime/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kant-spacetime&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kant-spacetime/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-spacetime" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-spacetime/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-spacetime&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-spacetime/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Kant’s gesammelte Schriften](http://www.bbaw.de/bbaw/Forschung/Forschungsprojekte/kant/de/Startseite/).
-- [North American Kant Society](http://www.sandiego.edu/naks/).
+* [Kant’s gesammelte Schriften](http://www.bbaw.de/bbaw/Forschung/Forschungsprojekte/kant/de/Startseite/).
+* [North American Kant Society](http://www.sandiego.edu/naks/).
 
 ## Related Entries
 
-Leibniz, Gottfried Wilhelm: philosophy of physics | Newton, Isaac: views on space, time, and motion | space and time: absolute and relational space and motion, post-Newtonian theories
+[Leibniz, Gottfried Wilhelm: philosophy of physics](../l/leibniz-physics.md) | [Newton, Isaac: views on space, time, and motion](../n/newton-stm.md) | [space and time: absolute and relational space and motion, post-Newtonian theories](../s/spacetime-theories.md)
 
 ### Acknowledgments
 

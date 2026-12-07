@@ -1,4 +1,5 @@
 # Søren Kierkegaard
+
 **First published Mon May 22, 2023**
 
 *Lippitt, John, Evans, C. Stephen*
@@ -241,25 +242,21 @@ We have here focused on books: articles are only referenced if referred to in th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kierkegaard). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kierkegaard/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kierkegaard&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/kierkegaard/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kierkegaard" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kierkegaard/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kierkegaard&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kierkegaard/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Søren Kierkegaards Skrifter](https://tekster.kb.dk/text?editorial=no&f%5Bsubcollection_ssi%5D%5B%5D=sks&match=one&search_field=Alt)
-- [Søren Kierkegaard Forskningscenteret](https://teol.ku.dk/skc/)
-- [Søren Kierkegaard Research Centre](https://teol.ku.dk/skc/english/)
-- [The Howard V. Hong and Edna H. Hong Kierkegaard Library](https://www.stolaf.edu/library/kierkegaard/)
-- [Kierkegaard Society of the USA](https://kierkegaardsocietyusa.com/)
-- [Kierkegaard Studies Yearbook](https://www.degruyter.com/journal/key/kier/html?lang=en)
-- McDonald, William, “Søren Kierkegaard”, *Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/kierkegaard/](https://plato.stanford.edu/archives/spr2023/entries/kierkegaard/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kierkegaard).]
+* [Søren Kierkegaards Skrifter](https://tekster.kb.dk/text?editorial=no&f%5Bsubcollection_ssi%5D%5B%5D=sks&match=one&search_field=Alt)
+* [Søren Kierkegaard Forskningscenteret](https://teol.ku.dk/skc/)
+* [Søren Kierkegaard Research Centre](https://teol.ku.dk/skc/english/)
+* [The Howard V. Hong and Edna H. Hong Kierkegaard Library](https://www.stolaf.edu/library/kierkegaard/)
+* [Kierkegaard Society of the USA](https://kierkegaardsocietyusa.com/)
+* [Kierkegaard Studies Yearbook](https://www.degruyter.com/journal/key/kier/html?lang=en)
+* McDonald, William, “Søren Kierkegaard”, *Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/kierkegaard/](../k/kierkegaard.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kierkegaard).]
 
 ## Related Entries
 
-authenticity | emotion: in the Christian tradition | existentialism | faith | fideism | Hegel, Georg Wilhelm Friedrich | hope | Kant, Immanuel | love | Luther, Martin: influence on philosophy | religion: and morality in western philosophy | Sartre, Jean-Paul
+[authenticity](../a/authenticity.md) | [emotion: in the Christian tradition](../e/emotion-Christian-tradition.md) | [existentialism](../e/existentialism.md) | [faith](../f/faith.md) | [fideism](../f/fideism.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [hope](../h/hope.md) | [Kant, Immanuel](../k/kant.md) | [love](../l/love.md) | [Luther, Martin: influence on philosophy](../l/luther-influence.md) | [religion: and morality in western philosophy](../r/religion-morality.md) | [Sartre, Jean-Paul](../s/sartre.md)
 
 [^kierkegaard-1997]: [SKS] Kierkegaard, Søren, *Søren Kierkegaard’s Skrifter*, N. J. Cappelørn et al. (eds), Copenhagen: Gad, 1997–2013, 55 volumes. Also available online at: [http://www.sks.dk/](http://www.sks.dk)
 

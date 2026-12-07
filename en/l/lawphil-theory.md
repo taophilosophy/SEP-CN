@@ -1,4 +1,5 @@
 # The Pure Theory of Law
+
 **First published Mon Nov 18, 2002; substantive revision Fri Mar 13, 2026**
 
 *Marmor, Andrei*
@@ -71,7 +72,7 @@ We can set aside the difficulties that such a view raises with respect to morali
 Kelsen’s academic publications span over almost seven decades in which he published dozens of books and hundreds of articles. Only about a third of this vast literature has been translated to English. Kelsen’s two most important books on the pure theory of law are the first edition of his *Reine Rechtslehre*, published in 1934 and recently (2002) translated. The second edition, which Kelson published in 1960 (translated in 1967) is a considerably extended version of the first edition. In addition, most of the themes in these two books also appear in Kelsen’s *General Theory of Law and State*. These three works are cited in text as follows:
 
 | [PT1] | 1934/2002. *Introduction to the Problems of Legal Theory*, B.L. Paulson and S.L. Paulson (trans.), Oxford: Clarendon Press. |
-| --- | --- |
+| ----- | --------------------------------------------------------------------------------------------------------------------------- |
 | [PT2] | 1960/1967. *Pure Theory of Law*, M. Knight (trans.), Berkeley: University of California Press. |
 | [GT] | 1945/1961. *General Theory of Law and State*, A. Wedberg (trans.), New York: Russell & Russell. |
 
@@ -83,11 +84,7 @@ Other relevant publications in English include:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lawphil-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lawphil-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lawphil-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lawphil-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lawphil-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lawphil-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lawphil-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lawphil-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -95,7 +92,7 @@ Other relevant publications in English include:
 
 ## Related Entries
 
-ethics: natural law tradition | Hume, David: moral philosophy | nature of law | nature of law: legal positivism
+[ethics: natural law tradition](../n/natural-law-ethics.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [nature of law](../l/lawphil-nature.md) | [nature of law: legal positivism](../l/legal-positivism.md)
 
 [^lawphil-theory-1957]: 1957, *What is Justice?*, Berkeley: University of California Press.
 

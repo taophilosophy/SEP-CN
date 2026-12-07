@@ -1,4 +1,5 @@
 # Georg [György] Lukács
+
 **First published Mon Nov 4, 2013; substantive revision Thu Jun 8, 2023**
 
 *Stahl, Titus*
@@ -195,19 +196,15 @@ This list comprises the bibliographical entries for the works by Lukács that ar
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lukacs). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lukacs/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lukacs&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lukacs/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lukacs" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lukacs/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lukacs&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lukacs/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Internationale Georg Lukács-Gesellschaft](http://www.lukacs-gesellschaft.de/) (*International Lukács Society*, in German).
+* [Internationale Georg Lukács-Gesellschaft](http://www.lukacs-gesellschaft.de/) (*International Lukács Society*, in German).
 
 ## Related Entries
 
-feminist philosophy, interventions: epistemology and philosophy of science | Fichte, Johann Gottlieb | Hegel, Georg Wilhelm Friedrich | Hegel, Georg Wilhelm Friedrich: aesthetics | Kant, Immanuel: aesthetics and teleology | Kierkegaard, Søren | Marx, Karl | Weber, Max
+[feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hegel, Georg Wilhelm Friedrich: aesthetics](../h/hegel-aesthetics.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Marx, Karl](../m/marx.md) | [Weber, Max](../w/weber.md)
 
 [^english-language-1991]: The only English-language biography of Lukács is Kadarkay, A., 1991, *Georg Lukács. Life, Thought, and Politics*, Cambridge, MA: Blackwell. In German, there is an extended autobiographical interview in Lukács, Georg, 1980, *Gelebtes Denken*, Frankfurt a.M.: Suhrkamp, and a collection of photographs and original sources in Raddatz, F., 1972, *Georg Lukács in Selbstzeugnissen und Bilddokumenten*, Reinbek: Rowohlt, 1972.
 

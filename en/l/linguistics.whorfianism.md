@@ -2,7 +2,7 @@
 
 > （《linguistics》词条补充材料，源：plato.stanford.edu/entries/linguistics/whorfianism.html）
 
-#### Supplement to Philosophy of Linguistics
+## Supplement to Philosophy of Linguistics
 
 ## Whorfianism
 
@@ -41,11 +41,11 @@ He also seems to presume that the only structure and logic that thought has is g
 
 No one is going to be impressed with a claim that some aspect of your language may affect how you think in some way or other; that is neither a philosophical thesis nor a psychological hypothesis. So it is appropriate to set aside entirely the kind of so-called hypotheses that Steven Pinker presents in *The Stuff of Thought* (2007: 126–128) as “five banal versions of the Whorfian hypothesis”:
 
-- “Language affects thought because we get much of our knowledge through reading and conversation.”
-- “A sentence can frame an event, affecting the way people construe it.”
-- “The stock of words in a language reflects the kinds of things its speakers deal with in their lives and hence think about.”
-- “[I]f one uses the word language in a loose way to refer to meanings,… then language is thought.”
-- “When people think about an entity, among the many attributes they can think about is its name.”
+* “Language affects thought because we get much of our knowledge through reading and conversation.”
+* “A sentence can frame an event, affecting the way people construe it.”
+* “The stock of words in a language reflects the kinds of things its speakers deal with in their lives and hence think about.”
+* “[I]f one uses the word language in a loose way to refer to meanings,… then language is thought.”
+* “When people think about an entity, among the many attributes they can think about is its name.”
 
 These are just truisms, unrelated to any serious issue about linguistic relativism.
 
@@ -113,8 +113,8 @@ A further important consideration concerns the strength of the inducement relati
 
 A testable Whorfian hypothesis will have a schematic form something like this:
 
-- **Linguistic part**: Feature *F* is obligatory in *L*₁ but optional in *L*₂.
-- **Psychological part**: Speaking a language with obligatory feature *F* bears relation *R* to the cognitive effect *C*.
+* **Linguistic part**: Feature *F* is obligatory in *L*₁ but optional in *L*₂.
+* **Psychological part**: Speaking a language with obligatory feature *F* bears relation *R* to the cognitive effect *C*.
 
 The relation *R* might in principle be causation or determination, but it is important to see that it might merely be correlation, or slight favoring; and the non-linguistic cognitive effect *C* might be readily suppressible or revisable.
 
@@ -136,9 +136,9 @@ John Lucy, a conscientious and conservative researcher of Whorfian hypotheses, h
 
 Although further empirical studies on Whorfian hypotheses have been completed since Lucy published his 1996 review article, it is hard to find any that have satisfied the criteria of:
 
-- adequately utilizing both the relevant linguistic and psychological research,
-- focusing on obligatory rather than optional linguistic features,
-- stating hypotheses in a clear testable way, and
-- ruling out relevant competing Slobin-like hypotheses.
+* adequately utilizing both the relevant linguistic and psychological research,
+* focusing on obligatory rather than optional linguistic features,
+* stating hypotheses in a clear testable way, and
+* ruling out relevant competing Slobin-like hypotheses.
 
 There is much important work yet to be done on testing the range of Whorfian hypotheses and other forms of linguistic conceptual relativism, and on understanding the significance of any Whorfian hypotheses that turn out to be well supported.

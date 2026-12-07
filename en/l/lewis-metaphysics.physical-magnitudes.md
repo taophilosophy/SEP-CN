@@ -2,7 +2,7 @@
 
 > （《lewis-metaphysics》词条补充材料，源：plato.stanford.edu/entries/lewis-metaphysics/physical-magnitudes.html）
 
-#### Supplement to David Lewis’s Metaphysics
+## Supplement to David Lewis’s Metaphysics
 
 ## Physical Magnitudes
 
@@ -23,7 +23,6 @@ I do not really mean to suggest that logic itself needs reform. But what *does* 
 So a certain amount of reform is necessary in the conception Lewis works with of perfectly natural properties and relations—a reform we might signal by saying that this should *really* be a conception of perfectly natural *magnitudes* (some monadic, some dyadic, etc.). Switching our focus from properties and relations to physical magnitudes removes the silly worry we saw above about the minimality thesis: for we can now view that thesis as requiring that there are just enough *magnitudes* for the distribution of their values across all particulars to fix the nature of reality. And it allows us to maintain that these magnitudes are non-modal, in the sense that the value possessed by one particular for one magnitude places no constraints of a logical or metaphysical kind on either (i) the value possessed by that particular for any *other* magnitude, or (ii) the value possessed by any other particular for any magnitude.
 
 But once these reforms are carried out, we’re still not done: there remains the problem Maudlin highlights for thinking of possession of a value for a magnitude as something *wholly intrinsic* to the possessor. Here it is much less clear to me how to proceed, and I will simply flag this as an interesting and important open question.
-
 
 ## Notes（原文脚注，引自主文）
 

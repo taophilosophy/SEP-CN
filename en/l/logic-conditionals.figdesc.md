@@ -2,7 +2,7 @@
 
 > （《logic-conditionals》词条补充材料，源：plato.stanford.edu/entries/logic-conditionals/figdesc.html）
 
-#### Supplement to The Logic of Conditionals
+## Supplement to The Logic of Conditionals
 
 ## Long descriptions for some figures in the Logic of Conditionals
 

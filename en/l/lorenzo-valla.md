@@ -1,4 +1,5 @@
 # Lorenzo Valla
+
 **First published Thu May 14, 2009; substantive revision Fri Mar 6, 2026**
 
 *Nauta, Lodi*
@@ -97,20 +98,16 @@ The second point relates to the previous one. In placing himself in opposition t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lorenzo-valla). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/lorenzo-valla/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=lorenzo-valla&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/lorenzo-valla/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lorenzo-valla" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lorenzo-valla/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lorenzo-valla&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lorenzo-valla/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Discourse on the Forgery of the Alleged Donation of Constantine*](http://history.hanover.edu/texts/vallatc.html), in Latin and English (English translation by Christopher B. Coleman).
-- [The Tomb of Lorenzo Valla](http://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/churches/Lateran/interior/Lorenzo_Valla.html), photograph of Valla’s tomb at St. John Lateran, Rome.
+* [*Discourse on the Forgery of the Alleged Donation of Constantine*](http://history.hanover.edu/texts/vallatc.html), in Latin and English (English translation by Christopher B. Coleman).
+* [The Tomb of Lorenzo Valla](http://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/churches/Lateran/interior/Lorenzo_Valla.html), photograph of Valla’s tomb at St. John Lateran, Rome.
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | Erasmus, Desiderius | free will | hedonism | providence, divine | *sophismata* [= sophisms] | Sorites paradox | square of opposition | Stoicism | syllogism: medieval theories of
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Erasmus, Desiderius](../e/erasmus.md) | [free will](../f/freewill.md) | [hedonism](../h/hedonism.md) | [providence, divine](../p/providence-divine.md) | [*sophismata* \[= sophisms\]](../s/sophismata.md) | [Sorites paradox](../s/sorites-paradox.md) | [square of opposition](../s/square.md) | [Stoicism](../s/stoicism.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md)
 
 [^lorenzo-valla-1962]: The 1962 reprint of Valla’s *Opera omnia*, contains his most important writings. A new critical edition of his complete works was launched in 2007: “Edizione Nazionale delle opere di Lorenzo Valla” (Florence: Polistampa). Several volumes have now appeared.
 

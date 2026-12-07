@@ -2,7 +2,7 @@
 
 > （《kant-judgment》词条补充材料，源：plato.stanford.edu/entries/kant-judgment/supplement5.html）
 
-#### Supplement to Kant’s Theory of Judgment
+## Supplement to Kant’s Theory of Judgment
 
 ## Completing the Picture of Kant’s Metaphysics of Judgment
 

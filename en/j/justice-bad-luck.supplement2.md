@@ -2,7 +2,7 @@
 
 > （《justice-bad-luck》词条补充材料，源：plato.stanford.edu/entries/justice-bad-luck/supplement2.html）
 
-#### Supplement to Justice and Bad Luck
+## Supplement to Justice and Bad Luck
 
 ## Bad Luck Versus Good Luck
 

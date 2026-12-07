@@ -2,7 +2,7 @@
 
 > （《logic-nonmonotonic》词条补充材料，源：plato.stanford.edu/entries/logic-nonmonotonic/suppl1.html）
 
-#### Supplement to Non-monotonic Logic
+## Supplement to Non-monotonic Logic
 
 ## Robert Stalnaker’s Counter-Example to Rational Monotony
 

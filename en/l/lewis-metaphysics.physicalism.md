@@ -2,7 +2,7 @@
 
 > （《lewis-metaphysics》词条补充材料，源：plato.stanford.edu/entries/lewis-metaphysics/physicalism.html）
 
-#### Supplement to David Lewis’s Metaphysics
+## Supplement to David Lewis’s Metaphysics
 
 ## Physicalism
 
@@ -27,7 +27,6 @@ Why isn’t vitalism, so understood, perfectly compatible with physicalism, as u
 If Almost-Lewis had been right to put forth the fifth thesis—that the only perfectly natural relations are spatiotemporal ones—as a *necessary* truth, then we would have had a ready answer to vitalism: it is, at least as set forth above, necessarily false. And even if we had *not* wished to side with Almost-Lewis—because, specifically, we considered vitalism to be merely *contingently* false—we might have hoped to use his position as inspiration for the needed substantive characterization of physicalism: Physicalism, so the story might have gone, entails that the only perfectly natural relations instantiated in *our* world are spatiotemporal ones (never mind that *other* worlds feature additional perfectly natural relations). *That* characterization is clear and substantive enough to do real philosophical work, while respecting the typical physicalist’s desire to be seen as putting forth a *contingent* thesis.
 
 In fact, however, we face a dilemma. For, as noted, quantum mechanical entanglement pretty clearly establishes that Almost-Lewis’s position is false. But as far as I know, *no one* takes it to establish that physicalism is false—certainly, Lewis himself did not. But then one wonders what the content of Lewis’s (and everyone else’s) physicalism really is. At all events, here is a proposal: Physicalism should be construed as entailing a constraint on what perfectly natural relations there are. (For if it doesn’t, then as we have seen it will be too weak even to rule out vitalism.) Taking it as non-negotiable that spatiotemporal relations are perfectly natural, the question then becomes this: What *other* sorts of relations can be admitted as perfectly natural, without violating physicalism? Almost-Lewis provided the simplest answer: $No$ others. That won’t do, and so we need a fallback answer. I take it to be an important piece of unfinished business in Lewis’s metaphysical program—important even for those who do not subscribe to that program—to figure out what that fallback answer should be.
-
 
 ## Notes（原文脚注，引自主文）
 

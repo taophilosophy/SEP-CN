@@ -1,4 +1,5 @@
 # Provability Logic
+
 **First published Wed Apr 2, 2003; substantive revision Mon Mar 4, 2024**
 
 *Verbrugge, Rineke (L.C.)*
@@ -9,9 +10,9 @@ From a philosophical point of view, provability logic is interesting because the
 
 ## 1. The history of provability logic
 
-Two strands of research have led to the birth of provability logic. The first one stems from a paper by K. Gödel (1933)[^gödel-1933], where he introduces translations from intuitionistic propositional logic into modal logic (more precisely, into the system nowadays called S4), and briefly mentions that provability can be viewed as a modal operator. Even earlier, C.I. Lewis started the modern study of modal logic by introducing strict implication as a kind of deducibility, where he may have meant deducibility in a formal system like Principia Mathematica, but this is not clear from his writings.
+Two strands of research have led to the birth of provability logic. The first one stems from a paper by [K. Gödel](../g/goedel.md) (1933), where he introduces translations from intuitionistic propositional logic into modal logic (more precisely, into the system nowadays called S4), and briefly mentions that provability can be viewed as a modal operator. Even earlier, C.I. Lewis started the modern study of modal logic by introducing strict implication as a kind of deducibility, where he may have meant deducibility in a formal system like [Principia Mathematica](../p/principia-mathematica.md), but this is not clear from his writings.
 
-The other strand starts from research in meta-mathematics: what can mathematical theories say about themselves by encoding interesting properties? In 1952, L. Henkin posed a deceptively simple question inspired by Gödel’s incompleteness theorems. In order to formulate Henkin’s question, some more background is needed. As a reminder, Gödel’s first incompleteness theorem states that, for a sufficiently strong formal theory like Peano Arithmetic, any sentence asserting its own unprovability is in fact unprovable. On the other hand, from “outside” the formal theory, one can see that such a sentence is true in the standard model, pointing to an important distinction between truth and provability.
+The other strand starts from research in meta-mathematics: what can mathematical theories say about themselves by encoding interesting properties? In 1952, L. Henkin posed a deceptively simple question inspired by [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md). In order to formulate Henkin’s question, some more background is needed. As a reminder, Gödel’s first incompleteness theorem states that, for a sufficiently strong formal theory like Peano Arithmetic, any sentence asserting its own unprovability is in fact unprovable. On the other hand, from “outside” the formal theory, one can see that such a sentence is true in the standard model, pointing to an important distinction between truth and provability.
 
 More formally, let $\ulcorner A \urcorner$ denote the Gödel number of arithmetical formula $A$, which is the result of assigning a numerical code to $A$. Let $\Prov$ be the formalized provability predicate for Peano Arithmetic, which is of the form $\exists p \, \Proof(p,x)$. Here, $\Proof$ is the formalized proof predicate of Peano Arithmetic, and $\Proof(p,x)$ stands for “Gödel number $p$ codes a correct proof from the axioms of Peano Arithmetic of the formula with Gödel number $x$”. (For a more precise formulation, see Smoryński (1985)[^smoryński-1985], Davis (1958)[^davis-1958].) Now, suppose that Peano Arithmetic proves $A \leftrightarrow \neg$ $\Prov (\ulcorner A \urcorner)$, then by Gödel’s result, $A$ is not provable in Peano Arithmetic, and thus it is true, for in fact the self-referential sentence $A$ states “I am not provable”.
 
@@ -33,7 +34,7 @@ was in a paper by Smiley in 1963 about the logical basis of ethics, which did no
 
 ## 2. The axiom system of propositional provability logic
 
-The logical language of propositional provability logic contains, in addition to propositional atoms and the usual truth-functional operators as well as the contradiction symbol $\bot$, a modal operator $\Box$ with intended meaning “is provable in $T$,” where $T$ is a sufficiently strong formal theory, let us say Peano Arithmetic (see Section 4). $\Diamond A$ is an abbreviation for $\neg\,\Box\neg\, A$. Thus, the language is the same as that of modal systems such as K and S4 presented in the entry modal logic.
+The logical language of propositional provability logic contains, in addition to propositional atoms and the usual truth-functional operators as well as the contradiction symbol $\bot$, a modal operator $\Box$ with intended meaning “is provable in $T$,” where $T$ is a sufficiently strong formal theory, let us say Peano Arithmetic (see Section 4). $\Diamond A$ is an abbreviation for $\neg\,\Box\neg\, A$. Thus, the language is the same as that of modal systems such as K and S4 presented in the entry [modal logic](../l/logic-modal.md).
 
 ### 2.1 Axioms and rules
 
@@ -51,11 +52,11 @@ The notion $\GL \vdash A$ denotes provability of a modal formula $A$ in proposit
 
 Note that GL proves many unexpected theorems that are not shared with other well-known modal logics such as K and S4. For example, one instantiation of the axiom GL is $\Box(\Box\bot \rightarrow \bot) \rightarrow \Box\bot$, from which it follows by the other axioms and rules that $\Box\Diamond A \rightarrow \Box B$ for any formulas $A$ and $B$.[^note-1] Unless explicitly stated otherwise, in the sequel “provability logic” stands for the system GL of propositional provability logic.
 
-As to the *proof theory* of provability logic, Valentini (1983)[^valentini-1983] proved that a standard sequent calculus formulation of GL obeys *cut elimination*, which means, roughly formulated, that each formula provable from GL in the sequent calculus also has a GL sequent proof “without detours” (see the entry the development of proof theory for a precise explanation of cut elimination). In recent years, there has been renewed interest in the proof theory of GL, see for example Goré and Ramanayake (2008, 2012) and Goré, Ramanayake and Shillito (2021). Cut-elimination leads to the desirable *subformula property* for GL, because all formulas that appear in a cut-free proof are subformulas of the endsequent formulas.
+As to the *proof theory* of provability logic, Valentini (1983)[^valentini-1983] proved that a standard sequent calculus formulation of GL obeys *cut elimination*, which means, roughly formulated, that each formula provable from GL in the sequent calculus also has a GL sequent proof “without detours” (see the entry [the development of proof theory](../p/proof-theory-development.md) for a precise explanation of cut elimination). In recent years, there has been renewed interest in the proof theory of GL, see for example Goré and Ramanayake (2008, 2012) and Goré, Ramanayake and Shillito (2021). Cut-elimination leads to the desirable *subformula property* for GL, because all formulas that appear in a cut-free proof are subformulas of the endsequent formulas.
 
 For recent proof-theoretic investigations of provability logic based on different cut-free sequent calculi see (Negri 2005, 2014; Poggiolesi 2009)[^negri-2005][^negri-2014][^poggiolesi-2009]. Negri presents two equivalent labelled sequent calculi for GL and a syntactic proof of cut elimination. Even if a full subformula property does not hold for these calculi because of the labelling, the usual consequences of the subformula property can be established: The labelled formalism allows a direct completeness proof, which can be used to establish decidability as well as the finite model property, which means that any formula that is not provable has a *finite* counter-model.
 
-An intriguing new proof-theoretical development is Shamkanov’s expansion of sequent-style proof systems by allowing *circular proofs* (Shamkanov 2014)[^shamkanov-2014]. Consider a sequent system for K4, the modal system resulting from GL by replacing the axiom GL by the weaker axiom $\Box A \rightarrow \Box\Box A$ (axiom 4). However, suppose that open hypotheses are allowed, provided that the same sequent occurs strictly below that hypothesis in the proof tree. Formulated more technically, one can find a circular derivation from an ordinary derivation tree by linking each of its non-axiomatic leaves with an identical interior node. Shamkanov (2014)[^shamkanov-2014] proved that the resulting system is consistent and that moreover, in general, each sequent has a GL-derivation if and only if it has a circular K4-derivation. Circular proofs also provide a method to show proof-theoretically that Lyndon’s interpolation theorem holds for GL (Shamkanov 2011)[^shamkanov-2011]. Standard interpolation for GL had already been proved before by different methods (Boolos 1979; Smoryński 1978; Rautenberg 1983)[^boolos-1979][^rautenberg-1983][^smoryński-1978] and so had uniform interpolation (Shavrukov 1993b, Bílková 2016, Férée et al. [Other Internet Resources])[^bílková-2016][^shavrukov-1993b]. (For more information about Lyndon’s interpolation theorem for first-order logic, see also the entry first-order model theory ).
+An intriguing new proof-theoretical development is Shamkanov’s expansion of sequent-style proof systems by allowing *circular proofs* (Shamkanov 2014)[^shamkanov-2014]. Consider a sequent system for K4, the modal system resulting from GL by replacing the axiom GL by the weaker axiom $\Box A \rightarrow \Box\Box A$ (axiom 4). However, suppose that open hypotheses are allowed, provided that the same sequent occurs strictly below that hypothesis in the proof tree. Formulated more technically, one can find a circular derivation from an ordinary derivation tree by linking each of its non-axiomatic leaves with an identical interior node. Shamkanov (2014)[^shamkanov-2014] proved that the resulting system is consistent and that moreover, in general, each sequent has a GL-derivation if and only if it has a circular K4-derivation. Circular proofs also provide a method to show proof-theoretically that Lyndon’s interpolation theorem holds for GL (Shamkanov 2011)[^shamkanov-2011]. Standard interpolation for GL had already been proved before by different methods (Boolos 1979; Smoryński 1978; Rautenberg 1983)[^boolos-1979][^rautenberg-1983][^smoryński-1978] and so had uniform interpolation (Shavrukov 1993b, Bílková 2016, Férée et al. [Other Internet Resources])[^bílková-2016][^shavrukov-1993b]. (For more information about Lyndon’s interpolation theorem for first-order logic, see also the entry [first-order model theory ](../m/modeltheory-fo.md)).
 
 ### 2.2 The fixed point theorem
 
@@ -95,7 +96,7 @@ Unaware of the arithmetical significance of GL, K. Segerberg proved in 1971 that
 
 The modal soundness and completeness theorems immediately give rise to a decision procedure to check for any modal formula $A$ whether $A$ follows from GL or not, by depth-first search through irreflexive transitive trees of bounded depth. Looking at the procedure a bit more precisely, it can be shown that GL is decidable in the computational complexity class PSPACE, like the well-known modal logics K, T and S4. This means that there is a Turing machine that, given a formula $A$ as input, answers whether $A$ follows from GL or not; the size of the memory that the Turing machine needs for its computation is only polynomial in the length of $A$. One can show that the decision problem for GL (again, like the decision problems for K, T and S4) is PSPACE-*complete*, in the sense that all other problems in PSPACE are no harder than deciding whether a given formula is a theorem of GL. (See Goré and Kelly 2007 [Other Internet Resources] for the description of an automated theorem prover for GL.)
 
-To give some more perspective on complexity, the class P of functions computable in an amount of time polynomial in the length of the input, is included in PSPACE, which in turn is included in the class EXPTIME of functions computable in exponential time (see the entry computability and complexity). It remains a famous open problem whether these two inclusions are strict, although many complexity theorists believe that they are. Some other well-known modal logics, like epistemic logic with common knowledge, are decidable in EXPTIME, thus they may be more complex than GL, depending on the open problems.
+To give some more perspective on complexity, the class P of functions computable in an amount of time polynomial in the length of the input, is included in PSPACE, which in turn is included in the class EXPTIME of functions computable in exponential time (see the entry [computability and complexity](../c/computability.md)). It remains a famous open problem whether these two inclusions are strict, although many complexity theorists believe that they are. Some other well-known modal logics, like epistemic logic with common knowledge, are decidable in EXPTIME, thus they may be more complex than GL, depending on the open problems.
 
 ### 3.3 Failure of strong completeness
 
@@ -131,9 +132,9 @@ In the previous decades, topological semantics for provability logic has seen a 
 
 From the time GL was formulated, researchers wondered whether it was adequate for formal theories like Peano Arithmetic (PA): does GL prove *everything* about the notion of provability that can be expressed in a propositional modal language and can be proved in Peano Arithmetic, or should more principles be added to GL? To make this notion of adequacy more precise, we define a *realization* (sometimes called translation or interpretation) to be a function *f* that assigns to each propositional atom of modal logic a sentence of arithmetic, where
 
-- $f(\bot)=\bot;$
-- $f$ respects the logical connectives, for example, $f(B \rightarrow C) = (f(B) \rightarrow f(C));$ and
-- $\Box$ is translated as the provability predicate $\Prov$, so $f(\Box B) = \Prov(\ulcorner f(B)\urcorner ).$
+* $f(\bot)=\bot;$
+* $f$ respects the logical connectives, for example, $f(B \rightarrow C) = (f(B) \rightarrow f(C));$ and
+* $\Box$ is translated as the provability predicate $\Prov$, so $f(\Box B) = \Prov(\ulcorner f(B)\urcorner ).$
 
 ### 4.1 Arithmetical soundness
 
@@ -254,7 +255,7 @@ saying that for any two sentences there is a third sentence which is provable if
 
 Japaridze’s (1988)[^japaridze-1988] bimodal logic GLB has two $\Box$-like provability operators, denoted by $[0]$ and $[1]$, with their dual $\Diamond$-like operators $\langle 0\rangle$ and $\langle 1\rangle$, respectively. In Japaridze’s interpretation, one can think of $[0]$ as standing for the standard provability predicate in Peano Arithmetic. On the other hand, $[1]$ corresponds to a stronger provability predicate, namely *ω*-*provabilty*.
 
-Let us define the concepts that are needed to understand this intended interpretation of GLB. An arithmetical theory $T$ is defined to be *ω*-*consistent* if and only if for all formulas A with free variable $x$, $T\vdash \neg\, A(I_n)$ for all $n$ implies that $T \not\vdash \exists x \, A(x)$; here, $I_n$ is the numeral of $n$, i.e., the term $\bs\bs\ldots\bs 0$ with $n$ occurrences of the successor operator $\bs$. Peano Arithmetic (PA) is the most well-known example of an *ω*-consistent theory (see also Gödel’s incompleteness theorems). Now let PA$^+$ be the arithmetical theory whose axioms are those of PA together with all sentences $\forall x \, \neg \, A(x)$ such that for every $n$, PA$\vdash \neg \, A(I_n)$. Now *ω*-provability is simply provability in PA$^+$, so it is the dual of *ω*-consistency.
+Let us define the concepts that are needed to understand this intended interpretation of GLB. An arithmetical theory $T$ is defined to be *ω*-*consistent* if and only if for all formulas A with free variable $x$, $T\vdash \neg\, A(I_n)$ for all $n$ implies that $T \not\vdash \exists x \, A(x)$; here, $I_n$ is the numeral of $n$, i.e., the term $\bs\bs\ldots\bs 0$ with $n$ occurrences of the successor operator $\bs$. Peano Arithmetic (PA) is the most well-known example of an *ω*-consistent theory (see also [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md)). Now let PA$^+$ be the arithmetical theory whose axioms are those of PA together with all sentences $\forall x \, \neg \, A(x)$ such that for every $n$, PA$\vdash \neg \, A(I_n)$. Now *ω*-provability is simply provability in PA$^+$, so it is the dual of *ω*-consistency.
 
 Japaridze’s bimodal provability logic GLB can be axiomatized by the axioms and rules of GL (see Section 2), formulated separately for [0] and [1]. In addition, GLB has two mixed axioms, namely: $$\tag{Monotonicity} [0] A \rightarrow [1] A $$ $$\tag{\(\Pi^0_1\)-completeness} \langle 0\rangle A \rightarrow [1]\langle 0\rangle A $$ Japaridze’s logic is decidable and has a reasonable Kripke semantics, and it is arithmetically sound and complete with respect to Peano Arithmetic (Japaridze 1988, Boolos 1993)[^boolos-1993][^japaridze-1988].
 
@@ -264,11 +265,11 @@ GLP has been endowed with a Kripke semantics with respect to which it is complet
 
 Over the last three decades, a number of results have been proved about the polymodal logic GLP of strong provability predicates. Here follow some particularly fruitful topics:
 
-- the closed fragment of GLP (see Ignatiev 1993; Beklemishev, Joosten and Vervoort 2005)[^beklemishev-2005][^ignatiev-1993][^beklemishev-2005-2];
-- GLP and proof-theoretic ordinals (Beklemishev 2004)[^beklemishev-2004];
-- Neighbourhood semantics for GLP (Shamkanov 2020)[^shamkanov-2020][^shamkanov-2020-2];
-- Interpolation theorems for GLP (see Beklemishev 2010b, Shamkanov 2011)[^shamkanov-2011][^beklemishev-2010b];
-- The relationship between topological semantics and set theory, among others particular large cardinal axioms and stationary reflection (see Beklemishev 2011b; Beklemishev and Gabelaia 2013, 2014; Fernández-Duque 2014; Aguilera and Fernández-Duque 2017)[^beklemishev-2011b][^beklemishev-2013][^beklemishev-2014][^fernández-duque-2014][^aguilera-2017][^beklemishev-2014-2][^beklemishev-2014-3][^fernández-duque-2014-2].
+* the closed fragment of GLP (see Ignatiev 1993; Beklemishev, Joosten and Vervoort 2005)[^beklemishev-2005][^ignatiev-1993][^beklemishev-2005-2];
+* GLP and proof-theoretic ordinals (Beklemishev 2004)[^beklemishev-2004];
+* Neighbourhood semantics for GLP (Shamkanov 2020)[^shamkanov-2020][^shamkanov-2020-2];
+* Interpolation theorems for GLP (see Beklemishev 2010b, Shamkanov 2011)[^shamkanov-2011][^beklemishev-2010b];
+* The relationship between topological semantics and set theory, among others particular large cardinal axioms and stationary reflection (see Beklemishev 2011b; Beklemishev and Gabelaia 2013, 2014; Fernández-Duque 2014; Aguilera and Fernández-Duque 2017)[^beklemishev-2011b][^beklemishev-2013][^beklemishev-2014][^fernández-duque-2014][^aguilera-2017][^beklemishev-2014-2][^beklemishev-2014-3][^fernández-duque-2014-2].
 
 ### 5.5 Predicate provability logic
 
@@ -278,21 +279,21 @@ Finally, one can of course study predicate provability logic. The language is th
 
 Left out in the above discussion are many other important strands of research in provability logic and its extensions. The interested reader is pointed to the following areas:
 
-- the provability logic of intuitionistic arithmetic (see Troelstra 1973; Visser 1982, 1999, 2002, 2008; Iemhoff 2000, 2001, 2003; Ardeshir and Mojtahedi 2018; Litak and Visser 2018, forthcoming; Mojtahedi 2022 [Other Internet Resources]; Visser and Zoethout 2021; van der Giessen and Iemhoff 2021; van der Giessen 2023; Shillito 2023)[^shillito-2023][^ardeshir-2018][^giessen-2023][^giessen-2021][^iemhoff-2000][^iemhoff-2001][^iemhoff-2003][^litak-2018][^troelstra-1973][^visser-1982][^visser-1999][^visser-2002][^visser-2008];
-- classification of provability logics (see Visser 1980, Artemov 1985b, Beklemishev 1989, Beklemishev et al. 1999)[^artemov-1985b][^beklemishev-1989][^beklemishev-1999][^beklemishev-1999-2][^visser-1980][^visser-1989][^visser-1999];
-- Rosser orderings and proof speed-up (see Guaspari and Solovay 1979, Švejdar 1983, Montagna 1992)[^guaspari-1979][^montagna-1992];
-- several kinds of bimodal provability logics with provability operators for different theories (see Carlson 1986; Smoryński 1985; Beklemishev 1994, 1996; Visser 1995)[^smoryński-1985][^beklemishev-1994][^beklemishev-1996][^carlson-1986][^visser-1995];
-- provability logics for standard provability combined with unusual provability predicates externally enumerating PA, such as Feferman’s and Parikh’s provability predicates and slow provability predicates (see Feferman 1960; Parikh 1971; Montagna 1978; Visser 1989; Carbone and Montagna 1990; Shavrukov 1994; Lindström 1994, 2006; Henk and Pakhomov 2016 (Other Internet Resources));
-- analysis of Gödel’s second incompleteness theorem using provability and interpretability logics (Visser 2016; 2020)[^visser-2016];
-- the logic of explicit proofs (see Artemov 1994, 2001; Artemov and Montagna 1994; Yavorskaya 2001; Artemov and Iemhoff 2007; Kuznets and Studer 2019)[^artemov-1994][^artemov-2001][^artemov-2007][^artemov-1994-2][^kuznets-2019][^yavorskaya-2001];
-- correspondence between provability logic and justification logics (see Artemov and Nogina 2005; Shamkanov 2016 (Other Internet Resources); Fitting 2020);
-- relevant provability logic based on the relevance logic R (see Mares 2000)[^mares-2000];
-- applications of provability logic in proof theory (see Beklemishev 1999, 2003, 2004, 2005, 2006)[^beklemishev-2004][^beklemishev-2005][^beklemishev-1999][^beklemishev-2003][^beklemishev-2005-2][^beklemishev-2006][^beklemishev-1999-2][^beklemishev-2006-2];
-- proof theory of propositional modal logics closely related to the provability logic GL, namely, Grzegorczyk logic (Grz) and weak Grezgorczyk logic (wGrz) (see Litak 2007; Maksimova 2014; Goré and Ramanayake 2014; Dyckhoff and Negri 2016; Savateev and Shamkanov 2019, 2021)[^dyckhoff-2016][^goré-2014][^litak-2007][^maksimova-2014][^savateev-2019][^savateev-2021];
-- positive provability logics and reflection calculus (see Beklemishev 2012, 2014, 2018a, 2018b; Dashkov 2012)[^beklemishev-2014][^beklemishev-2012][^beklemishev-2014-2][^beklemishev-2018a][^beklemishev-2018b][^beklemishev-2014-3][^dashkov-2012];
-- generalizations of the polymodal provability logic GLP, namely provability logics with transfinitely many modalities (see Beklemishev et al. 2014; Fernández-Duque and Joosten 2013a, 2013b, 2014, 2018; Joosten 2021; Beklemishev and Pakhomov 2022)[^beklemishev-2014][^fernández-duque-2014][^fernández-duque-2018][^beklemishev-2014-2][^beklemishev-2014-3][^beklemishev-2022][^fernández-duque-2014-2][^fernández-duque-2013a][^fernández-duque-2013b][^joosten-2021];
-- relations between provability logic and the $\mu$-calculus (see van Benthem 2006, Visser 2005, Alberucci and Facchini 2009)[^alberucci-2009][^benthem-2006][^visser-2005]; and
-- provability algebras, also called diagonalizable algebras or Magari algebras (see Magari 1975a, 1975b; Montagna 1979, 1980a, 1980b; Bernardi and D’Aquino 1988; Shavrukov 1993a, 1993b, 1997; Zambella 1994; for recent results on their elementary theories, see Pakhomov 2012, 2014a (Other Internet Resources), 2015.
+* the provability logic of intuitionistic arithmetic (see Troelstra 1973; Visser 1982, 1999, 2002, 2008; Iemhoff 2000, 2001, 2003; Ardeshir and Mojtahedi 2018; Litak and Visser 2018, forthcoming; Mojtahedi 2022 [Other Internet Resources]; Visser and Zoethout 2021; van der Giessen and Iemhoff 2021; van der Giessen 2023; Shillito 2023)[^shillito-2023][^ardeshir-2018][^giessen-2023][^giessen-2021][^iemhoff-2000][^iemhoff-2001][^iemhoff-2003][^litak-2018][^troelstra-1973][^visser-1982][^visser-1999][^visser-2002][^visser-2008];
+* classification of provability logics (see Visser 1980, Artemov 1985b, Beklemishev 1989, Beklemishev et al. 1999)[^artemov-1985b][^beklemishev-1989][^beklemishev-1999][^beklemishev-1999-2][^visser-1980][^visser-1989][^visser-1999];
+* Rosser orderings and proof speed-up (see Guaspari and Solovay 1979, Švejdar 1983, Montagna 1992)[^guaspari-1979][^montagna-1992];
+* several kinds of bimodal provability logics with provability operators for different theories (see Carlson 1986; Smoryński 1985; Beklemishev 1994, 1996; Visser 1995)[^smoryński-1985][^beklemishev-1994][^beklemishev-1996][^carlson-1986][^visser-1995];
+* provability logics for standard provability combined with unusual provability predicates externally enumerating PA, such as Feferman’s and Parikh’s provability predicates and slow provability predicates (see Feferman 1960; Parikh 1971; Montagna 1978; Visser 1989; Carbone and Montagna 1990; Shavrukov 1994; Lindström 1994, 2006; Henk and Pakhomov 2016 (Other Internet Resources));
+* analysis of Gödel’s second incompleteness theorem using provability and interpretability logics (Visser 2016; 2020)[^visser-2016];
+* the logic of explicit proofs (see Artemov 1994, 2001; Artemov and Montagna 1994; Yavorskaya 2001; Artemov and Iemhoff 2007; Kuznets and Studer 2019)[^artemov-1994][^artemov-2001][^artemov-2007][^artemov-1994-2][^kuznets-2019][^yavorskaya-2001];
+* correspondence between provability logic and [justification logic](../l/logic-justification.md)s (see Artemov and Nogina 2005; Shamkanov 2016 (Other Internet Resources); Fitting 2020);
+* relevant provability logic based on the [relevance logic](../l/logic-relevance.md) R (see Mares 2000)[^mares-2000];
+* applications of provability logic in proof theory (see Beklemishev 1999, 2003, 2004, 2005, 2006)[^beklemishev-2004][^beklemishev-2005][^beklemishev-1999][^beklemishev-2003][^beklemishev-2005-2][^beklemishev-2006][^beklemishev-1999-2][^beklemishev-2006-2];
+* proof theory of propositional modal logics closely related to the provability logic GL, namely, Grzegorczyk logic (Grz) and weak Grezgorczyk logic (wGrz) (see Litak 2007; Maksimova 2014; Goré and Ramanayake 2014; Dyckhoff and Negri 2016; Savateev and Shamkanov 2019, 2021)[^dyckhoff-2016][^goré-2014][^litak-2007][^maksimova-2014][^savateev-2019][^savateev-2021];
+* positive provability logics and reflection calculus (see Beklemishev 2012, 2014, 2018a, 2018b; Dashkov 2012)[^beklemishev-2014][^beklemishev-2012][^beklemishev-2014-2][^beklemishev-2018a][^beklemishev-2018b][^beklemishev-2014-3][^dashkov-2012];
+* generalizations of the polymodal provability logic GLP, namely provability logics with transfinitely many modalities (see Beklemishev et al. 2014; Fernández-Duque and Joosten 2013a, 2013b, 2014, 2018; Joosten 2021; Beklemishev and Pakhomov 2022)[^beklemishev-2014][^fernández-duque-2014][^fernández-duque-2018][^beklemishev-2014-2][^beklemishev-2014-3][^beklemishev-2022][^fernández-duque-2014-2][^fernández-duque-2013a][^fernández-duque-2013b][^joosten-2021];
+* relations between provability logic and the $\mu$-calculus (see van Benthem 2006, Visser 2005, Alberucci and Facchini 2009)[^alberucci-2009][^benthem-2006][^visser-2005]; and
+* provability algebras, also called diagonalizable algebras or Magari algebras (see Magari 1975a, 1975b; Montagna 1979, 1980a, 1980b; Bernardi and D’Aquino 1988; Shavrukov 1993a, 1993b, 1997; Zambella 1994; for recent results on their elementary theories, see Pakhomov 2012, 2014a (Other Internet Resources), 2015.
 
 For the reader who would like to contribute to the area of provability logic and its generalizations, Beklemishev and Visser (2006)[^visser-2006] have proposed an annotated list of intriguing open problems.
 
@@ -316,7 +317,7 @@ $$ \Box\, \forall x \, A(x) \rightarrow \forall x \, \Box\, A(x) $$
 
 on the other hand, is provable in Peano Arithmetic for any formula $A$.
 
-Provability logic has very different principles from other modal logics, even those with a seemingly similar purpose. For example, while provability logic captures provability in formal theories of arithmetic, epistemic logic endeavors to describe knowledge, which could be viewed as a kind of informal provability. In many versions of epistemic logic, one of the most important principles is the truth axiom (5):
+Provability logic has very different principles from other modal logics, even those with a seemingly similar purpose. For example, while provability logic captures provability in formal theories of arithmetic, [epistemic logic](../l/logic-epistemic.md) endeavors to describe knowledge, which could be viewed as a kind of informal provability. In many versions of epistemic logic, one of the most important principles is the truth axiom (5):
 
 $$ \mbox{S5} \vdash \Box A \rightarrow A, (\text{if one knows } A, \text{ then } A \text{ is true}). $$
 
@@ -332,7 +333,7 @@ Related to the concept of absolutely provable statements is that of *absolutely 
 
 Discussions of the consequences of Gödel’s incompleteness theorems sometimes involve confusion around the notion of provability, giving rise to claims that humans could beat formal systems in “knowing” theorems; see (Davis 1990, 1993; Franzén 1995; Lindström 2001)[^davis-1990][^davis-1993][^lindström-2001] for good critical discussions of such claims.
 
-All in all, formal provability is a precisely defined concept, much more so than truth and knowledge. Thus, self-reference within the scope of provability does not lead to semantic paradoxes like the Liar. Instead, it has led to some of the most important results about mathematics, such as Gödel’s incompleteness theorems.
+All in all, formal provability is a precisely defined concept, much more so than truth and knowledge. Thus, [self-reference](../s/self-reference.md) within the scope of provability does not lead to semantic paradoxes like the Liar. Instead, it has led to some of the most important results about mathematics, such as Gödel’s incompleteness theorems.
 
 ## References（引用注释）
 
@@ -366,33 +367,29 @@ All in all, formal provability is a precisely defined concept, much more so than
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-provability). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-provability/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-provability&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-provability/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-provability" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-provability/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-provability&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-provability/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Papers and Presentations
 
-- Férée, H., I. van der Giessen, S. van Gool, and I. Shillito, 2024, “[Mechanised Uniform Interpolation for Modal Logics K, GL and iSL](https://arxiv.org/abs/2402.10494)”, manuscript at arxiv.org.
-- Fitting, M., 2020, “[A Second GL Justification Logic](https://id144254.securedata.net/melvinfitting/bookspapers/pdf/papers/GLJustification.pdf),” manuscript available on the author’s website.
-- Goré, R. and J. Kelly, 2007, “[Automated Proof Search in Gödel-Löb Provability Logic](https://www.dcs.bbk.ac.uk/~roman/blc/gore-kelly-provability.pdf),” presented at the [British Logic Colloquium](http://www.dcs.bbk.ac.uk/~roman/blc/) 2007.
-- Henk, P., and Pakhomov, F., 2016, “[Slow and Ordinary Provability for Peano Arithmetic](https://arxiv.org/pdf/1602.01822v2.pdf),” manuscript at arxiv.org.
-- Mojtahedi, M., 2022, “[On Provability Logic of HA](https://arxiv.org/abs/2206.00445),” manuscript at arxiv.org.
-- Pakhomov, F., 2014a, “[On Elementary Theories of GLP-algebras](http://arxiv.org/abs/1412.4439),” manuscript at arxiv.org.
-- Verbrugge, Rineke, [Presentation slides on provability logic](https://rinekeverbrugge.nl/wp-content/uploads/2017/02/VerbruggeProvability-Logic-clc11-1.pdf), slides, University of Groningen
-- Visser, Albert, 1986, [On formal provability versus human provability](https://www.phil.uu.nl/onderwijs/cki/cki10/cki/slides/lucasac.pdf) (in Dutch), online manuscript, University of Utrecht.
+* Férée, H., I. van der Giessen, S. van Gool, and I. Shillito, 2024, “[Mechanised Uniform Interpolation for Modal Logics K, GL and iSL](https://arxiv.org/abs/2402.10494)”, manuscript at arxiv.org.
+* Fitting, M., 2020, “[A Second GL Justification Logic](https://id144254.securedata.net/melvinfitting/bookspapers/pdf/papers/GLJustification.pdf),” manuscript available on the author’s website.
+* Goré, R. and J. Kelly, 2007, “[Automated Proof Search in Gödel-Löb Provability Logic](https://www.dcs.bbk.ac.uk/~roman/blc/gore-kelly-provability.pdf),” presented at the [British Logic Colloquium](http://www.dcs.bbk.ac.uk/~roman/blc/) 2007.
+* Henk, P., and Pakhomov, F., 2016, “[Slow and Ordinary Provability for Peano Arithmetic](https://arxiv.org/pdf/1602.01822v2.pdf),” manuscript at arxiv.org.
+* Mojtahedi, M., 2022, “[On Provability Logic of HA](https://arxiv.org/abs/2206.00445),” manuscript at arxiv.org.
+* Pakhomov, F., 2014a, “[On Elementary Theories of GLP-algebras](http://arxiv.org/abs/1412.4439),” manuscript at arxiv.org.
+* Verbrugge, Rineke, [Presentation slides on provability logic](https://rinekeverbrugge.nl/wp-content/uploads/2017/02/VerbruggeProvability-Logic-clc11-1.pdf), slides, University of Groningen
+* Visser, Albert, 1986, [On formal provability versus human provability](https://www.phil.uu.nl/onderwijs/cki/cki10/cki/slides/lucasac.pdf) (in Dutch), online manuscript, University of Utrecht.
 
 ### Other Sites
 
-- [Open problems in Provability Logic](http://www.mi.ras.ru/~bekl/problems.html), maintained by Lev Beklemishev
-- [Mailing list Foundations of Mathematics (FOM)](https://mathweb.ucsd.edu/~sbuss/FOM/), maintained by Sam Buss
+* [Open problems in Provability Logic](http://www.mi.ras.ru/~bekl/problems.html), maintained by Lev Beklemishev
+* [Mailing list Foundations of Mathematics (FOM)](https://mathweb.ucsd.edu/~sbuss/FOM/), maintained by Sam Buss
 
 ## Related Entries
 
-artificial intelligence: logic-based | computability and complexity | Curry’s paradox | Fitch’s paradox of knowability | Gödel, Kurt | Gödel, Kurt: incompleteness theorems | Hilbert, David: program in the foundations of mathematics | logic, history of: modal logic | logic: classical | logic: epistemic | logic: intuitionistic | logic: justification | logic: modal | logic: relevance | mathematics, philosophy of | mathematics: constructive | model theory | possible worlds | *Principia Mathematica* | proof theory: development of | Quine, Willard Van Orman | self-reference | set theory: independence and large cardinals | Turing, Alan
+[artificial intelligence: logic-based](../l/logic-ai.md) | [computability and complexity](../c/computability.md) | [Curry’s paradox](../c/curry-paradox.md) | [Fitch’s paradox of knowability](../f/fitch-paradox.md) | [Gödel, Kurt](../g/goedel.md) | [Gödel, Kurt: incompleteness theorems](../g/goedel-incompleteness.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [logic, history of: modal logic](../l/logic-modal-origins.md) | [logic: classical](../l/logic-classical.md) | [logic: epistemic](../l/logic-epistemic.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: justification](../l/logic-justification.md) | [logic: modal](../l/logic-modal.md) | [logic: relevance](../l/logic-relevance.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [model theory](../m/model-theory.md) | [possible worlds](../p/possible-worlds.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [proof theory: development of](../p/proof-theory-development.md) | [Quine, Willard Van Orman](../q/quine.md) | [self-reference](../s/self-reference.md) | [set theory: independence and large cardinals](../i/independence-large-cardinals.md) | [Turing, Alan](../t/turing.md)
 
 ### Acknowledgments
 

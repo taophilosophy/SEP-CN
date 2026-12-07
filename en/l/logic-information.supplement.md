@@ -2,7 +2,7 @@
 
 > （《logic-information》词条补充材料，源：plato.stanford.edu/entries/logic-information/supplement.html）
 
-#### Supplement to Logic and Information
+## Supplement to Logic and Information
 
 ## Abstract Approaches to Information Structure
 
@@ -20,8 +20,8 @@ Take the states of $S$ to be stages of a scientific research project. Now consid
 
 The original (and arguably most straightforward) way to take care of this is via *Beth frames* (Beth 1955, 1956). The conceptual motivation behind Beth’s disjunction condition is straightforward. Beth’s disjunction condition states that $x \Vdash A \vee B$ iff either $A$ or $B$ *will* be established at some stage, where this stage is an informational development of $x$. In other words, if $K_{\alpha}(A \vee B)$, then *α* will establish $A$ or establish $B$ at a future stage of the research project. Note that this assumes logical omniscience on behalf of *α*. To get off the ground formally, we need to introduce (information-)*chains* and (information-)*bars*:
 
-- **Chains:** Take an information frame $\mathbf{F} := \langle S, \sqsubseteq \rangle$. A subset $s$ of this partial order $\sqsubseteq$ will be *totally ordered* iff for all $x, y \in s$, either $x \sqsubseteq y$ or $y \sqsubseteq x. s$ will be *maximally totally ordered* iff $s$ is totally ordered, and there is no $y \in \mathbf{F}$ such that $y \not\in s$ and $s \cup \{y\}$ is a total order also. $s$ is a **chain** when $s$ is a maximal total order.
-- **Bars:** $A$ subset $s' \subset S \mathbf{bars}$ an information state $x$ iff every chain $s$ through $x$ intersects $s'$.
+* **Chains:** Take an information frame $\mathbf{F} := \langle S, \sqsubseteq \rangle$. A subset $s$ of this partial order $\sqsubseteq$ will be *totally ordered* iff for all $x, y \in s$, either $x \sqsubseteq y$ or $y \sqsubseteq x. s$ will be *maximally totally ordered* iff $s$ is totally ordered, and there is no $y \in \mathbf{F}$ such that $y \not\in s$ and $s \cup \{y\}$ is a total order also. $s$ is a **chain** when $s$ is a maximal total order.
+* **Bars:** $A$ subset $s' \subset S \mathbf{bars}$ an information state $x$ iff every chain $s$ through $x$ intersects $s'$.
 
 The Beth model for disjunction (where $\llbracket{.}\rrbracket$ is an evaluation function) is as follows:
 
@@ -54,7 +54,6 @@ $U$ is the dual existential modality to $I$, that is, $N_{\alpha}\phi := \neg I_
 Floridi’s logic of being informed is a static system. It models the results of cognitive procedures rather than the properties of the cognitive procedures that bring these results about. However, Floridi is aware of the connections between KTB and constructive logics, and Primiero (2006, 2008) extends Floridi’s work into a type-theoretical constructive framework for *becoming* informed.
 
 Another type-theoretical approach is Duzi’s (2010) type-theoretical approach. Duzi distinguishes between what she calls *empirical* and *analytic* information. As one would expect, empirical information is that which is gotten *a posteriori*, and analytic information is that which is gotten *a priori*. Logically true sentences and logical inferences convey the same empirical information, but their analytic information may differ. Analytic information is procedural information in the sense that it is individuated via the constructive procedures which take the reasoner to the truths in question. Duzi’s work is extended extensively in Duzi, Jespersen, and Materna 2010.
-
 
 ## Notes（原文脚注，引自主文）
 

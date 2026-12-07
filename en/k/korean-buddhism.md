@@ -1,4 +1,5 @@
 # Korean Buddhism
+
 **First published Thu Sep 5, 2024; substantive revision Mon Dec 8, 2025**
 
 *Jee, Lucy Hyekyung*
@@ -311,21 +312,17 @@ Modern Korean women Buddhist philosophers like Kim Iryŏp and Daehaeng have resh
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=korean-buddhism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/korean-buddhism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=korean-buddhism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/korean-buddhism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=korean-buddhism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/korean-buddhism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=korean-buddhism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/korean-buddhism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Baek, Yongseong, [*The Sun over the Sea of Enlightenment*](https://www.jokb.org/bbs/board.php?bo_table=7010&wr_id=40&page=2) [*Gakhae illyun*], translated by Suh Junghyung.
-- [*Han’guk Pulgkyo Chŏnsŏ (한국불교전서)* [*Collected Works of Korean Buddhism*]](http://kabc.dongguk.edu/content/list?itemId=ABC_BJ), Dongguk Taehakkyo Ch’ulp’anbu.
-- [Kŭntae Pulgyo Chapchi (근대불교잡지) [Buddhist Journals in modern Korea]](http://kabc.dongguk.edu/content/list?itemId=ABC_BM), Dongguk Taehakkyo Ch’ulp’anbu.
+* Baek, Yongseong, [*The Sun over the Sea of Enlightenment*](https://www.jokb.org/bbs/board.php?bo_table=7010&wr_id=40&page=2) [*Gakhae illyun*], translated by Suh Junghyung.
+* [*Han’guk Pulgkyo Chŏnsŏ (한국불교전서)* [*Collected Works of Korean Buddhism*]](http://kabc.dongguk.edu/content/list?itemId=ABC_BJ), Dongguk Taehakkyo Ch’ulp’anbu.
+* [Kŭntae Pulgyo Chapchi (근대불교잡지) [Buddhist Journals in modern Korea]](http://kabc.dongguk.edu/content/list?itemId=ABC_BM), Dongguk Taehakkyo Ch’ulp’anbu.
 
 ## Related Entries
 
-Chinese Philosophy: Chan Buddhism | Chinese Philosophy: Huayan Buddhism | Chinese Philosophy: Tiantai Buddhism | Japanese Philosophy: Zen Buddhism | Korean Philosophy | Korean Philosophy: Confucianism | Madhyamaka | Yogācāra
+[Chinese Philosophy: Chan Buddhism](../b/buddhism-chan.md) | [Chinese Philosophy: Huayan Buddhism](../b/buddhism-huayan.md) | [Chinese Philosophy: Tiantai Buddhism](../b/buddhism-tiantai.md) | [Japanese Philosophy: Zen Buddhism](../j/japanese-zen.md) | [Korean Philosophy](../k/korean-philosophy.md) | [Korean Philosophy: Confucianism](../k/korean-confucianism.md) | [Madhyamaka](../m/madhyamaka.md) | [Yogācāra](../y/yogacara.md)
 
 [^baek-2017]: Baek, Yongseong [Paek, Yongsŏng], 2017, *The Sun over the Sea of Enlightenment* [Kak’hae illyun] (Collected Works of Modern Korean Buddhism), Junghyung Suh (trans.), Paju, Korea: Jogye Order of Korean Buddhism.
 

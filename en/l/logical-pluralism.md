@@ -1,4 +1,5 @@
 # Logical Pluralism
+
 **First published Wed Apr 17, 2013; substantive revision Thu Sep 14, 2023**
 
 *Russell, Gillian, Blake-Turner, Christopher*
@@ -185,7 +186,7 @@ $$P, P \rightarrow Q \vDash Q.$$
 This is valid in K3 but not in LP. So now what about this argument:
 
 | “$P$” is true. |
-| --- |
+| -------------- |
 | “$P\rightarrow Q$” is true. |
 | “$Q$” is true. |
 
@@ -232,7 +233,7 @@ In the next subsection, we will look at one argument for logical nihilism, but b
 People sometimes think that nihilism is absurd because it appears to conflict with obvious truths about logic, things that students learn when they are first introduced to the subject. For example, it might be suggested that the following simple argument is just obviously truth-preserving and hence any view on which this is not the case is not worth further consideration:
 
 | If snow is white, then grass is green. |
-| --- |
+| -------------------------------------- |
 | Snow is white. |
 | Grass is green. |
 
@@ -380,7 +381,7 @@ Varzi is inclined to endorse Tarski’s liberalism with respect to the choice of
 
 The result is that on his view there is more than one correct relation of logical consequence, since that relation is relative to the choice of logical constants, and there is more than one equally correct set of these, resulting in different, equally correct logics.
 
-The Tarksi/Varzi view is controversial. Varzi defends it in his paper of 2002 and there is useful discussion in the entry on logical constants.
+The Tarksi/Varzi view is controversial. Varzi defends it in his paper of 2002 and there is useful discussion in the entry on [logical constants](../l/logical-constants.md).
 
 ### 5.2 Pluralism About the Objects of Logical Consequence
 
@@ -448,20 +449,16 @@ To sum up this section, it’s surprisingly difficult to interpret logical plura
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logical-pluralism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logical-pluralism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logical-pluralism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logical-pluralism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logical-pluralism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logical-pluralism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logical-pluralism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logical-pluralism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Clarke-Doane, Justin, manuscript, “What Is Logical Monism?” draft dated 17 September 2022. [[Clarke-Doane manuscript available online](https://philarchive.org/rec/CLAWIL-3)]
-- [Logical Pluralism](https://philpapers.org/browse/logical-pluralism), bibliography in PhilPapers, maintained by Nicole Wyatt.
+* Clarke-Doane, Justin, manuscript, “What Is Logical Monism?” draft dated 17 September 2022. [[Clarke-Doane manuscript available online](https://philarchive.org/rec/CLAWIL-3)]
+* [Logical Pluralism](https://philpapers.org/browse/logical-pluralism), bibliography in PhilPapers, maintained by Nicole Wyatt.
 
 ## Related Entries
 
-analytic/synthetic distinction | Aristotle, Special Topics: on non-contradiction | Bolzano, Bernard: logic | connectives: sentence connectives in formal logic | consequence, medieval theories of | contradiction | Curry’s paradox | defaults in semantics and pragmatics | disjunction | logic: and ontology | logic: classical | logic: combining | logic: free | logic: hybrid | logic: intuitionistic | logic: many-valued | logic: modal | logic: normative status of | logic: paraconsistent | logical consequence | logical constants | logical form | logical truth | mathematics: constructive | meaning, theories of | models in science | Quine, Willard Van Orman | religious diversity | Tarski, Alfred | toleration | value: pluralism | Wittgenstein, Ludwig: logical atomism
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [Aristotle, Special Topics: on non-contradiction](../a/aristotle-noncontradiction.md) | [Bolzano, Bernard: logic](../b/bolzano-logic.md) | [connectives: sentence connectives in formal logic](../c/connectives-logic.md) | [consequence, medieval theories of](../c/consequence-medieval.md) | [contradiction](../c/contradiction.md) | [Curry’s paradox](../c/curry-paradox.md) | [defaults in semantics and pragmatics](../d/defaults-semantics-pragmatics.md) | [disjunction](../d/disjunction.md) | [logic: and ontology](../l/logic-ontology.md) | [logic: classical](../l/logic-classical.md) | [logic: combining](../l/logic-combining.md) | [logic: free](../l/logic-free.md) | [logic: hybrid](../l/logic-hybrid.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: many-valued](../l/logic-manyvalued.md) | [logic: modal](../l/logic-modal.md) | [logic: normative status of](../l/logic-normative.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [logical consequence](../l/logical-consequence.md) | [logical constants](../l/logical-constants.md) | [logical form](../l/logical-form.md) | [logical truth](../l/logical-truth.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [meaning, theories of](../m/meaning.md) | [models in science](../m/models-science.md) | [Quine, Willard Van Orman](../q/quine.md) | [religious diversity](../r/religious-pluralism.md) | [Tarski, Alfred](../t/tarski.md) | [toleration](../t/toleration.md) | [value: pluralism](../v/value-pluralism.md) | [Wittgenstein, Ludwig: logical atomism](../w/wittgenstein-atomism.md)
 
 ## Notes（原文脚注）
 
@@ -571,7 +568,7 @@ analytic/synthetic distinction | Aristotle, Special Topics: on non-contradiction
 
 [^lynch-2008]: Lynch, Michael P., 2008, “Alethic Pluralism, Logical Consequence and the Universality of Reason”, in *Midwest Studies in Philosophy, Volume 32*, Peter A. French and Howard K. Wettstein (eds.), Oxford, UK: Blackwell, 122–140. doi:10.1002/9781444307276.ch8
 
-[^macfarlane-2005]: MacFarlane, John, 2005 [2017], “Logical Constants”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/logical-constants/](https://plato.stanford.edu/archives/win2017/entries/logical-constants/)>.
+[^macfarlane-2005]: MacFarlane, John, 2005 [2017], “Logical Constants”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/logical-constants/](../l/logical-constants.md)>.
 
 [^mortensen-1989]: Mortensen, Chris, 1989, “Anything Is Possible”, *Erkenntnis*, 30(3): 319–337. doi:10.1007/BF00168284
 

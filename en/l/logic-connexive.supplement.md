@@ -2,7 +2,7 @@
 
 > （《logic-connexive》词条补充材料，源：plato.stanford.edu/entries/logic-connexive/supplement.html）
 
-#### Supplement to Connexive Logic
+## Supplement to Connexive Logic
 
 ## Supplement on Terminology
 
@@ -20,28 +20,28 @@ Still another conception of connexive logic that also imposes further conditions
 One may assume that the non-symmetry of implication is tacitly assumed in many works on connexive logic, but since this condition is used to draw a terminological distinction in Jarmużek and Malinowski 2019a, it is taken into account in the following table that surveys the terminology and notions of connexivity used in the literature as well as some (but not all) combinations of certain defining properties.
 
 | *notion* | *principles and conditions* | *references* |
-| --- | --- | --- |
+| -------- | --------------------------- | ------------ |
 | **connexive** | AT, AT′, BT, BT′, non-symmetry of implication | this entry and numerous other publications |
 | minimally connexive | ditto | Estrada-González and Ramirez-Cámara 2016 |
 | properly connexive | ditto | Jarmużek and Malinowski 2019a |
-|   |   |   |
+| | | |
 | *diverging and additional notions* | *principles and conditions* | *references* |
 | connexive | at least one of AT, AT′, BT, BT′ | Mares and Paoli 2019 |
 | connexive | AT, AT′, BT, BT′ | Jarmużek and Malinowski 2019a |
 | connexive | AT, AT′, BTw, BTw′ | Weiss 2019 |
-|   |   |   |
+| | | |
 | half-connexive | BTw, BTw′ | Weiss 2019 |
-|   |   |   |
+| | | |
 | subminimally connexive | some but not all of AT, AT′, BT, BT′, non-symmetry of implication | Estrada-González and Ramirez-Cámara 2016 |
 | properly quasi-connexive | ditto | Jarmużek and Malinowski 2019a |
 | demi-connexive | some but not all of AT, AT′, BT, BT′ | Wansing, Omori, Ferguson 2016 |
 | quasi-connexive | ditto | Jarmużek and Malinowski 2019a |
 | weakly connexive | BT, BT′ only in rule form | Wansing and Unterhuber 2019 |
 | weakly connexive | AT, AT′, BT, BT′ | Kapsner 2012 |
-|   |   |   |
+| | | |
 | strongly connexive | AT, AT′, BT, BT′ + UnSat1, UnSat2 | Kapsner 2012 |
 | superconnexive | strongly connexive + (*A* → ~*A*) → *B* | Kapsner 2012 |
-|   |   |   |
+| | | |
 | plainly humbly connexive | plain humble AT, AT′, BT, BT′ + plain humble UnSat1, UnSat2 | Kapsner 2019 |
 | plainly weakly humbly connexive | plain humble AT, AT′, BT, BT′ | Kapsner 2019 |
 | modally humbly connexive | modal humble AT, AT′, BT, BT′ + modal humble UnSat1, UnSat2 | Kapsner 2019 |
@@ -50,10 +50,10 @@ One may assume that the non-symmetry of implication is tacitly assumed in many w
 | Gluttily weakly humbly connexive | glutty humble AT, AT′, BT, BT′ | Kapsner 2019 |
 | paraconsistently humbly connexive | paracons. humble AT, AT′, BT, BT′ + paracons. humble UnSat1, UnSat2 | Kapsner 2019 |
 | paraconsistently weakly humbly connexive | paracons. humble AT, AT′, BT, BT′ | Kapsner 2019 |
-|   |   |   |
+| | | |
 | Kapsner strong | UnSat1, UnSat2 | Estrada-González and Ramirez-Cámara 2016 |
 | subminimally connexive and Kapsner strong | subminimally connexive + UnSat1, UnSat2 | Estrada-González and Ramirez-Cámara 2016 |
-|   |   |   |
+| | | |
 | hyperconnexive | AT, AT′, BTe, BTe′, non-symm. of implication + failure of Conj. Simplif. | Sylvan 1989 (in combination with Routley 1978) |
 
 In the above table, the conditions defining Kapsner’s notion of modal humble connexivity are as follows, cf. also the modalized versions of Aristotle’s and Boethius’ theses as entailment statements in Vidal 2017:

@@ -1,13 +1,14 @@
 # Positive and Negative Liberty
+
 **First published Thu Feb 27, 2003; substantive revision Sun Jun 28, 2026**
 
 *Carter, Ian, Huseynli, Ilkin*
 
 Negative liberty is the absence of obstacles, barriers or constraints. One has negative liberty to the extent that actions are available to one in this negative sense. Positive liberty is the possibility of acting—or the fact of acting—in such a way as to take control of one’s life and realize one’s fundamental purposes. While negative liberty is usually attributed to individual agents, positive liberty is sometimes attributed to collectivities, or to individuals considered primarily as members of given collectivities.
 
-The idea of distinguishing between a negative and a positive sense of the term ‘liberty’ goes back at least to Kant, and was examined and defended in depth by Isaiah Berlin in the 1950s and ’60s. Discussions about positive and negative liberty normally take place within the context of political and social philosophy. They are distinct from, though sometimes related to, philosophical discussions about free will. Work on the nature of positive liberty often overlaps, however, with work on the nature of autonomy.
+The idea of distinguishing between a negative and a positive sense of the term ‘liberty’ goes back at least to Kant, and was examined and defended in depth by Isaiah Berlin in the 1950s and ’60s. Discussions about positive and negative liberty normally take place within the context of political and social philosophy. They are distinct from, though sometimes related to, philosophical discussions about [free will](../f/freewill.md). Work on the nature of positive liberty often overlaps, however, with work on the nature of [autonomy](../a/autonomy-moral.md).
 
-As Berlin showed, negative and positive liberty are not merely two distinct kinds of liberty; they can be seen as rival, incompatible interpretations of a single political ideal. Since few people claim to be against liberty, the way this term is interpreted and defined can have important political implications. Political liberalism tends to presuppose a negative definition of liberty: liberals generally claim that if one favors individual liberty one should place strong limitations on the activities of the state. Critics of liberalism often contest this implication by contesting the negative definition of liberty: they argue that the pursuit of liberty understood as self-realization or as self-determination (whether of the individual or of the collectivity) can require state intervention of a kind not normally allowed by liberals.
+As Berlin showed, negative and positive liberty are not merely two distinct kinds of liberty; they can be seen as rival, incompatible interpretations of a single political ideal. Since few people claim to be against liberty, the way this term is interpreted and defined can have important political implications. Political [liberalism](../l/liberalism.md) tends to presuppose a negative definition of liberty: liberals generally claim that if one favors individual liberty one should place strong limitations on the activities of the state. Critics of liberalism often contest this implication by contesting the negative definition of liberty: they argue that the pursuit of liberty understood as self-realization or as self-determination (whether of the individual or of the collectivity) can require state intervention of a kind not normally allowed by liberals.
 
 Many authors prefer to talk of positive and negative *freedom*. This is only a difference of style, and the terms ‘liberty’ and ‘freedom’ are normally used interchangeably by political and social philosophers. Although some attempts have been made to distinguish between liberty and freedom (Pitkin 1988; Williams 2001; Dworkin 2011)[^dworkin-2011][^pitkin-1988][^williams-2001], generally speaking these have not caught on. Nor can they be translated into other European languages, which contain only the one term, of either Latin or Germanic origin (e.g. liberté, Freiheit), where English contains both.
 
@@ -143,20 +144,16 @@ What these difficulties suggest is that the distinction between negative and pos
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liberty-positive-negative). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/liberty-positive-negative/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=liberty-positive-negative&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/liberty-positive-negative/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liberty-positive-negative" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/liberty-positive-negative/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=liberty-positive-negative&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/liberty-positive-negative/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Isaiah Berlin Virtual Library (Wolfson College, Oxford)](http://berlin.wolf.ox.ac.uk/)
-- [Isaiah Berlin Online (Wolfson College, Oxford)](https://isaiah-berlin.wolfson.ox.ac.uk)
+* [The Isaiah Berlin Virtual Library (Wolfson College, Oxford)](http://berlin.wolf.ox.ac.uk/)
+* [Isaiah Berlin Online (Wolfson College, Oxford)](https://isaiah-berlin.wolfson.ox.ac.uk)
 
 ## Related Entries
 
-abilities | action | autonomy: in moral and political philosophy | autonomy: personal | Berlin, Isaiah | civil rights | coercion | freedom: of speech | free will | legal rights | liberalism | libertarianism | limits of law | paternalism | republicanism | rights | rights: human
+[abilities](../a/abilities.md) | [action](../a/action.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [Berlin, Isaiah](../b/berlin.md) | [civil rights](../c/civil-rights.md) | [coercion](../c/coercion.md) | [freedom: of speech](../f/freedom-speech.md) | [free will](../f/freewill.md) | [legal rights](../l/legal-rights.md) | [liberalism](../l/liberalism.md) | [libertarianism](../l/libertarianism.md) | [limits of law](../l/law-limits.md) | [paternalism](../p/paternalism.md) | [republicanism](../r/republicanism.md) | [rights](../r/rights.md) | [rights: human](../r/rights-human.md)
 
 ## Notes（原文脚注）
 
