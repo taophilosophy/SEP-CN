@@ -44,6 +44,21 @@ static ATTR_ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\bid="([
 static SUP_START_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<p\b[^>]*>\s*<a\b[^>]*\b(?:name|id)="[^"]+""#).unwrap());
 
+/// 只有指向**其他 html 文件**的回链才是 supplement 回链；`index.html#ref-*`／
+/// `index.html#note-*` 是本 mark 块内的回链，不能切分掉。
+fn is_cross_file_backlink(tag: &str) -> bool {
+    let lower = tag.to_ascii_lowercase();
+    let Some(pos) = lower.find("href=\"") else {
+        return false;
+    };
+    let rest = &lower[pos + 6..];
+    let Some(end) = rest.find('"') else {
+        return false;
+    };
+    let href = &rest[..end];
+    href.contains(".html#") && !href.starts_with("index.html#")
+}
+
 /// supplement notes.html 的回链形态：`<a name="sup1" href="正文.html#note-1">`
 /// 或 `<a id="supp4-note1" href="...">`；定义键取 name／id，不是 href 锚点。
 fn supplement_note_link(inner: &str) -> Option<(String, usize)> {
@@ -147,8 +162,12 @@ pub fn convert_notes(html: &str, slug: &str) -> Vec<String> {
             // 最后一个 mark 的 end 可能一直延伸到文末，把后续 supplement 回链块
             // 一并吞入；按回链起点切分，尾部仍走 gap 解析。
             let seg = &article[*start..end];
-            let (note_seg, tail_seg) = match SUP_START_RE.find(seg) {
-                Some(m) => (&seg[..m.start()], Some(&seg[m.start()..])),
+            let supp_pos = SUP_START_RE
+                .find(seg)
+                .filter(|m| is_cross_file_backlink(&seg[m.start()..]))
+                .map(|m| m.start());
+            let (note_seg, tail_seg) = match supp_pos {
+                Some(p) => (&seg[..p], Some(&seg[p..])),
                 None => (seg, None),
             };
             let body = render_note_inner(note_seg, slug);
@@ -239,6 +258,16 @@ mod tests {
         assert_eq!(defs.len(), 1, "{defs:?}");
         assert!(defs[0].starts_with("[^note-sup1]: "), "{defs:?}");
         assert!(defs[0].contains("Dependent types"), "{defs:?}");
+    }
+
+    #[test]
+    fn index_ref_backlink_is_not_split() {
+        // natural-deduction 形态：mark 段内的 index.html#ref 回链不能被当 supplement 切走。
+        let html = r#"<!-- BEGIN ARTICLE HTML --><div id="note-24"><p><a href="index.html#ref-24" id="int2cl">24.</a> Body text.</p></div><!-- END ARTICLE HTML -->"#;
+        let defs = convert_notes(html, "x");
+        assert_eq!(defs.len(), 1, "{defs:?}");
+        assert!(defs[0].starts_with("[^note-24]: "), "{defs:?}");
+        assert!(defs[0].contains("Body text"), "{defs:?}");
     }
 
     #[test]
