@@ -52,17 +52,14 @@ def ensure_state():
 
 def init_cite(slug, items):
     data, added = cite_audit.merge_manifest(slug, items)
-    with open(state_file(slug, ".cite.json"), "w", encoding="utf-8",
-              newline="\n") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
+    Path(state_file(slug, ".cite.json")).write_text(
+        json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     return added
 
 
 def init_logic(slug, rows):
-    with open(state_file(slug, ".logic.jsonl"), "w", encoding="utf-8",
-              newline="\n") as f:
-        for r in rows:
-            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    body = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows)
+    Path(state_file(slug, ".logic.jsonl")).write_text(body, encoding="utf-8", newline="\n")
 
 
 def init_grammar(slug, issues):
@@ -71,23 +68,20 @@ def init_grammar(slug, issues):
 
 def init_register(slug, data):
     data = register_audit.merge(slug, data)
-    with open(state_file(slug, ".register.json"), "w", encoding="utf-8",
-              newline="\n") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
+    Path(state_file(slug, ".register.json")).write_text(
+        json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 
 
 def init_measure(slug, data):
     data = measure_audit.merge(slug, data)
-    with open(state_file(slug, ".measure.json"), "w", encoding="utf-8",
-              newline="\n") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
+    Path(state_file(slug, ".measure.json")).write_text(
+        json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 
 
 def init_punct(slug, data):
     data = punct_audit.merge(slug, data)
-    with open(state_file(slug, ".punct.json"), "w", encoding="utf-8",
-              newline="\n") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
+    Path(state_file(slug, ".punct.json")).write_text(
+        json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 
 
 def find(slug):
@@ -113,9 +107,8 @@ def run_one(slug):
     out["inventory"]["q1"] = len(citems)
     if citems:
         data, _ = cite_audit.merge_manifest(slug, citems)
-        with open(state_file(slug, ".cite.json"), "w", encoding="utf-8",
-                  newline="\n") as f:
-            json.dump(data, f, ensure_ascii=False, indent=1)
+        Path(state_file(slug, ".cite.json")).write_text(
+            json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     out["gate"]["q1"] = cite_audit.gate(slug, citems, None) if citems else []
 
     rows = logic_audit.skeleton(slug, text)
@@ -156,13 +149,12 @@ def run_one(slug):
     lpath = state_file(slug, ".logic.jsonl")
     pending = 0
     if os.path.exists(lpath):
-        with open(lpath, encoding="utf-8") as f:
-            for line in f:
-                if not line.strip():
-                    continue
-                r = json.loads(line)
-                if r.get("logic_bearing") and r.get("verdict") in (None, "", "pending"):
-                    pending += 1
+        for line in Path(lpath).read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            if r.get("logic_bearing") and r.get("verdict") in (None, "", "pending"):
+                pending += 1
     out["inventory"]["q2_pending"] = pending
 
     # 人工裁定工作量：英文直引 10 分钟（抽查锚点），非英文直引 40 分钟（查证原文），
@@ -170,12 +162,11 @@ def run_one(slug):
     cpath = state_file(slug, ".cite.json")
     en_q = other_q = 0
     if os.path.exists(cpath):
-        with open(cpath, "rb") as f:
-            for it in json.loads(f.read().decode("utf-8")).get("items", []):
-                if it.get("quote_lang") == "en":
-                    en_q += 1
-                else:
-                    other_q += 1
+        for it in json.loads(Path(cpath).read_bytes().decode("utf-8")).get("items", []):
+            if it.get("quote_lang") == "en":
+                en_q += 1
+            else:
+                other_q += 1
     fixed = (pending * 5 + out["inventory"]["q3"] * 10 + out["inventory"]["q4"] * 15
              + out["inventory"]["q5"] * 15 + out["inventory"]["q6"] * 10)
     out["estimated_minutes_low"] = en_q * 10 + other_q * 40 + fixed
@@ -192,8 +183,7 @@ def main():
     rep = {"schema": "six-axis-trial/v1", "items": [run_one(s) for s in slugs]}
     out = contained_path(ROOT, "specs", "060-six-axis-quality-gates", "results",
                        "trial-report.json", root=ROOT)
-    with open(out, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(rep, f, ensure_ascii=False, indent=1)
+    Path(out).write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     print("%-24s %-42s %s" % ("slug", "清单 q1/q2/q3/q4/q5/q6", "gate"))
     for it in rep["items"]:
         if it.get("error"):

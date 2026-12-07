@@ -194,9 +194,9 @@ def check_consistency(files_idx, divs, sha_of, deep=False, blob_sha=None, snapsh
 def pristine_bytes(d, p):
     """分歧条目的原始字节：base_snapshot 快照文件优先，否则 base_commit 的 git blob。"""
     if d.get("base_snapshot"):
-        sp = repo_path(d["base_snapshot"])
+        sp = contained_path(ROOT, d["base_snapshot"], root=ROOT)
         if os.path.exists(sp):
-            return open(sp, "rb").read()
+            return Path(sp).read_bytes()
         return None
     r = subprocess.run(["git", "show", "%s:%s" % (d["base_commit"], p)], cwd=repo_path("."), capture_output=True)
     return r.stdout if r.returncode == 0 else None
