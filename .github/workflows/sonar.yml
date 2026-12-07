@@ -51,7 +51,7 @@ jobs:
             -Dsonar.issue.ignore.multicriteria.e5.ruleKey=pythonsecurity:S8707
             -Dsonar.issue.ignore.multicriteria.e5.resourceKey=tools/**
             -Dsonar.issue.ignore.multicriteria.e6.ruleKey=pythonsecurity:S6549
-            -Dsonar.issue.ignore.multicriteria.e6.resourceKey=tools/check_layout.py
+            -Dsonar.issue.ignore.multicriteria.e6.resourceKey=tools/common.py
             -Dsonar.issue.ignore.multicriteria.e7.ruleKey=pythonsecurity:S8703
             -Dsonar.issue.ignore.multicriteria.e7.resourceKey=tools/tl_jwt_crawl.py
             -Dsonar.issue.ignore.multicriteria.e8.ruleKey=python:S5542
