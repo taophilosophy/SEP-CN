@@ -1,4 +1,5 @@
 # Wesley Salmon
+
 **First published Fri Jul 13, 2018; substantive revision Thu Aug 6, 2026**
 
 *Galavotti, Maria Carla*
@@ -273,8 +274,8 @@ Salmon’s view of processes has been criticized in various ways. In particular,
 
 The process theory of causality in terms of conserved quantities proposed by Dowe is based on the following:
 
-- **Definition 1.** A causal interaction is an intersection of world lines which involves exchange of a conserved quantity.
-- **Definition 2.** A causal process is a world line of an object which manifests a conserved quantity (Dowe 1992: 210)[^dowe-1992].
+* **Definition 1.** A causal interaction is an intersection of world lines which involves exchange of a conserved quantity.
+* **Definition 2.** A causal process is a world line of an object which manifests a conserved quantity (Dowe 1992: 210)[^dowe-1992].
 
 A *world line* is “the collection of points on a space-time (Minkowski) diagram which represents the history of an object”, and a *conserved quantity* “is any quantity universally conserved according to current scientific theories” (Dowe 1992: 210; see also Dowe 1995 and 2000)[^dowe-1992][^dowe-1995][^dowe-2000]. Examples of conserved quantities mentioned by Dowe are mass-energy, linear momentum, angular momentum, and charge. Salmon regarded with favor Dowe’s proposal and accepted a slightly modified version of it, according to which
 
@@ -402,23 +403,19 @@ Salmon’s tenet that causal explanation provides a key to scientific understand
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wesley-salmon). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wesley-salmon/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wesley-salmon&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wesley-salmon/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wesley-salmon" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wesley-salmon/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wesley-salmon&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wesley-salmon/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Guide to the Wesley C. Salmon Papers, 1950–2003 ASP.2003.01](http://digital.library.pitt.edu/islandora/object/pitt%3AUS-PPiU-asp200301/manuscript/manuscripts), ULS Digital Collections
-- Salmon, Wesley C., [“Italian Science and Letters: Draft”](https://digital.library.pitt.edu/islandora/object/pitt%3A31735033465448/viewer#page/6/mode/2up), Doc. 31735033465448, Box 26, Folder 1.
-- [*Wesley C. Salmon*](https://en.wikipedia.org/w/index.php?title=Wesley_C._Salmon&oldid=839406219), entry in Wikipedia, dated 3 May, 2018.
-- [Wesley C. Salmon](http://www.utimes.pitt.edu/?p=1775), Obituary, *University Times*, University of Pittsburgh, May 3, 2001
-- Dowe, Phil, “Causal Processes,” *Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/causation-process/](https://plato.stanford.edu/archives/sum2018/entries/causation-process/)>.
+* [Guide to the Wesley C. Salmon Papers, 1950–2003 ASP.2003.01](http://digital.library.pitt.edu/islandora/object/pitt%3AUS-PPiU-asp200301/manuscript/manuscripts), ULS Digital Collections
+* Salmon, Wesley C., [“Italian Science and Letters: Draft”](https://digital.library.pitt.edu/islandora/object/pitt%3A31735033465448/viewer#page/6/mode/2up), Doc. 31735033465448, Box 26, Folder 1.
+* [*Wesley C. Salmon*](https://en.wikipedia.org/w/index.php?title=Wesley_C._Salmon&oldid=839406219), entry in Wikipedia, dated 3 May, 2018.
+* [Wesley C. Salmon](http://www.utimes.pitt.edu/?p=1775), Obituary, *University Times*, University of Pittsburgh, May 3, 2001
+* Dowe, Phil, “Causal Processes,” *Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/causation-process/](../c/causation-process.md)>.
 
 ## Related Entries
 
-Bayes’ Theorem | causation: probabilistic | confirmation | empiricism: logical | epistemology: Bayesian | Hempel, Carl | induction: problem of | mechanism in science | probability, interpretations of | Reichenbach, Hans | Reichenbach, Hans: common cause principle | scientific discovery | scientific explanation: 20th century theories | scientific realism | space and time: absolute and relational space and motion, classical theories | space and time: conventionality of simultaneity
+[Bayes’ Theorem](../b/bayes-theorem.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [confirmation](../c/confirmation.md) | [empiricism: logical](../l/logical-empiricism.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [Hempel, Carl](../h/hempel.md) | [induction: problem of](../i/induction-problem.md) | [mechanism in science](../s/science-mechanisms.md) | [probability, interpretations of](../p/probability-interpret.md) | [Reichenbach, Hans](../r/reichenbach.md) | [Reichenbach, Hans: common cause principle](../p/physics-Rpcc.md) | [scientific discovery](../s/scientific-discovery.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific realism](../s/scientific-realism.md) | [space and time: absolute and relational space and motion, classical theories](../s/spacetime-theories-classical.md) | [space and time: conventionality of simultaneity](../s/spacetime-convensimul.md)
 
 [^salmon’s-1982]: The reader is invited to see three collections of essays dealing with the various aspects of Salmon’s work: McLaughlin (ed.) 1982 including Salmon’s “Further Reflections” provoked by the essays appearing in the volume and his “Autobiographical Note”; Fetzer (ed.) 1988 ending with an “Epilogue” containing a very useful “Publications: An Annotated Bibliography” (up to 1986); and Galavotti & Pagnini (eds.) 1999 containing “Comments” by Wesley and Merrilee Salmon on the articles published in the collection. For a complete bibliography of Salmon’s writings up to 2005 see Salmon 2005. The 2002 Biennial Meeting of the Philosophy of Science Association hosted “Wesley Salmon 1925–2001: A Symposium Honoring His Contribution to the Philosophy of Science” with papers by Adolf Grünbaum, Phil Dowe, Christopher Hitchcock, Paul Humphreys, and Lawrence Sklar: see Mitchell (ed.) 2004.
 
@@ -542,7 +539,7 @@ Bayes’ Theorem | causation: probabilistic | confirmation | empiricism: logical
 
 [^clendinnen-1982]: Clendinnen, F. John, 1982, “Rational Expectation and Simplicity”, in McLaughlin (ed.) 1982: 1–25. doi:10.1007/978-94-009-7731-0_1
 
-[^crupi-2013]: Crupi, Vincenzo, 2013 [2016], “Confirmation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/confirmation/](https://plato.stanford.edu/archives/win2016/entries/confirmation/)>.
+[^crupi-2013]: Crupi, Vincenzo, 2013 [2016], “Confirmation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/confirmation/](../c/confirmation.md)>.
 
 [^damman-2020]: Damman, Olaf, 2020, *Etiological Explanations. Illness Causation Theory*, Boca Raton (FL): CRC Press.
 
@@ -558,7 +555,7 @@ Bayes’ Theorem | causation: probabilistic | confirmation | empiricism: logical
 
 [^fetzer-1988]: Fetzer, James H. (ed.), 1988, *Probability and Causality: Essays in Honor of Wesley C. Salmon*, Dordrecht: Reidel.
 
-[^fetzer-2010]: –––, 2010 [2017], “Carl Hempel”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/hempel/>.](https://plato.stanford.edu/archives/fall2017/entries/hempel/)
+[^fetzer-2010]: –––, 2010 [2017], “Carl Hempel”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/hempel/>.](../h/hempel.md)
 
 [^galavotti-2005]: Galavotti, Maria Carla, 2005, *Philosophical Introduction to Probability*, Stanford: CSLI.
 
@@ -570,7 +567,7 @@ Bayes’ Theorem | causation: probabilistic | confirmation | empiricism: logical
 
 [^glennan-2017]: Glennan, Stuart, 2017, *The New Mechanical Philosophy*, Oxford: Oxford University Press.
 
-[^glymour-2008]: Glymour, Clark and Frederick Eberhardt, 2008 [2016], “Hans Reichenbach”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/reichenbach/](https://plato.stanford.edu/archives/win2016/entries/reichenbach/)>.
+[^glymour-2008]: Glymour, Clark and Frederick Eberhardt, 2008 [2016], “Hans Reichenbach”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/reichenbach/](../r/reichenbach.md)>.
 
 [^grünbaum-1973]: Grünbaum, Adolf, 1973, *Philosophical Problems of Space and Time*, (2ⁿᵈ enlarged edition) Dordrecht: Reidel.
 
@@ -578,7 +575,7 @@ Bayes’ Theorem | causation: probabilistic | confirmation | empiricism: logical
 
 [^hacking-1968]: –––, 1968, “One Problem about Induction”, in Lakatos (ed.) 1968: 44–59.
 
-[^hájek-2002]: Hájek, Alan, 2002 [2012], “Interpretations of Probability”, *The Stanford Encyclopedia of Philosophy*, (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/probability-interpret/](https://plato.stanford.edu/archives/win2012/entries/probability-interpret/)>.
+[^hájek-2002]: Hájek, Alan, 2002 [2012], “Interpretations of Probability”, *The Stanford Encyclopedia of Philosophy*, (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/probability-interpret/](../p/probability-interpret.md)>.
 
 [^hájek-2016]: Hájek, Alan and Christopher Hitchcock (eds.), 2016, *The Oxford Handbook of Probability and Philosophy*, Oxford: Oxford University Press.
 
@@ -588,7 +585,7 @@ Bayes’ Theorem | causation: probabilistic | confirmation | empiricism: logical
 
 [^hitchcock-1995]: Hitchcock, Christopher Read, 1995, “Discussion: Salmon on Explanatory Relevance”, *Philosophy of Science*, 62(2): 304–320. doi:10.1086/289858
 
-[^hitchcock-1997]: –––, 1997 [2016], “Probabilistic Causation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/causation-probabilistic/](https://plato.stanford.edu/archives/win2016/entries/causation-probabilistic/)>.
+[^hitchcock-1997]: –––, 1997 [2016], “Probabilistic Causation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/causation-probabilistic/](../c/causation-probabilistic.md)>.
 
 [^huggett-2022]: Huggett, Nick, Carl Hoefer, and James Read, 2022, “Absolute and Relational Space and Motion: Post-Newtonian Theories”, *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <https://plato.stanford.edu/archives/spr2022/entries/spacetime-theories/>.
 
@@ -630,9 +627,9 @@ Bayes’ Theorem | causation: probabilistic | confirmation | empiricism: logical
 
 [^russell-1948]: –––, 1948, *Human Knowledge. Its Scope and Limits*, New York: Simon and Schuster.
 
-[^schickore-2014]: Schickore, Jutta, 2014, “Scientific Discovery”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/scientific-discovery/](https://plato.stanford.edu/archives/spr2014/entries/scientific-discovery/)>.
+[^schickore-2014]: Schickore, Jutta, 2014, “Scientific Discovery”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/scientific-discovery/](../s/scientific-discovery.md)>.
 
-[^talbott-2001]: Talbott, William, 2001 [2016], “Bayesian Epistemology”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/epistemology-bayesian/](https://plato.stanford.edu/archives/win2016/entries/epistemology-bayesian/)>.
+[^talbott-2001]: Talbott, William, 2001 [2016], “Bayesian Epistemology”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/epistemology-bayesian/](../e/epistemology-bayesian.md)>.
 
 [^fraassen-1977]: van Fraassen, Bas, 1977, “The Pragmatics of Explanation”, *American Philosophical Quarterly*, 14(2): 143–150.
 
@@ -640,6 +637,6 @@ Bayes’ Theorem | causation: probabilistic | confirmation | empiricism: logical
 
 [^woodward-1984]: Woodward, James, 1984, “A Theory of Singular Causal Explanation”, *Erkenntnis*, 21(3): 231–262. doi:10.1007/BF00169275
 
-[^woodward-2003]: –––, 2003 [2017], “Scientific Explanation”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/scientific-explanation/](https://plato.stanford.edu/archives/fall2017/entries/scientific-explanation/)>.
+[^woodward-2003]: –––, 2003 [2017], “Scientific Explanation”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/scientific-explanation/](../s/scientific-explanation.md)>.
 
 [^woodward-2021]: –––, 2021, *Causation with a Human Face. Normative Theory and Descriptive Psychology*, Oxford: Oxford University Press.

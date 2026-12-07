@@ -1,4 +1,5 @@
 # Ludwig Wittgenstein
+
 **First published Fri Nov 8, 2002; substantive revision Thu Sep 17, 2026**
 
 *Biletzki, Anat, Matar, Anat*
@@ -27,17 +28,7 @@ The *Tractatus*’s structure purports to be representative of its internal line
 
 The seven basic propositions are:
 
-> |   | **Ogden translation** | **Pears/McGuinness translation** |
-> | --- | --- | --- |
-> | 1. | The world is everything that is the case. | The world is all that is the case. |
-> | 2. | What is the case, the fact, is the existence of atomic facts. | What is the case—a fact—is the existence of states of affairs. |
-> | 3. | The logical picture of the facts is the thought. | A logical picture of facts is a thought. |
-> | 4. | The thought is the significant proposition. | A thought is a proposition with sense. |
-> | 5. | Propositions are truth-functions of elementary propositions. | A proposition is a truth-function of elementary propositions. |
-> |   | (An elementary proposition is a truth function of itself.) | (An elementary proposition is a truth function of itself.) |
-> | 6. | The general form of truth-function is $[\bar{p}, \bar{\xi}, N(\bar{\xi})]$. | The general form of a truth-function is $[\bar{p}, \bar{\xi}, N(\bar{\xi})]$. |
-> |   | This is the general form of proposition. | This is the general form of a proposition. |
-> | 7. | Whereof one cannot speak, thereof one must be silent. | What we cannot speak about we must pass over in silence. |
+> <table> <tbody> <tr> <td>&nbsp;</td> <td><strong>Ogden translation</strong></td> <td><strong>Pears/McGuinness translation</strong></td> </tr> <tr> <td>1.</td> <td>The world is everything that is the case.</td> <td>The world is all that is the case.</td> </tr> <tr> <td>2.</td> <td>What is the case, the fact, is the existence of atomic facts.</td> <td>What is the case&mdash;a fact&mdash;is the existence of states of affairs.</td> </tr> <tr> <td>3.</td> <td>The logical picture of the facts is the thought.</td> <td>A logical picture of facts is a thought.</td> </tr> <tr> <td>4.</td> <td>The thought is the significant proposition.</td> <td>A thought is a proposition with sense.</td> </tr> <tr> <td>5.</td> <td>Propositions are truth-functions of elementary propositions.</td> <td>A proposition is a truth-function of elementary propositions.</td> </tr> <tr> <td>&nbsp;</td> <td>(An elementary proposition is a truth function of itself.)</td> <td>(An elementary proposition is a truth function of itself.)</td> </tr> <tr> <td>6.</td> <td>The general form of truth-function is $[\bar{p}, \bar{\xi}, N(\bar{\xi})]$.</td> <td>The general form of a truth-function is $[\bar{p}, \bar{\xi}, N(\bar{\xi})]$.</td> </tr> <tr> <td>&nbsp;</td> <td>This is the general form of proposition.</td> <td>This is the general form of a proposition.</td> </tr> <tr> <td>7.</td> <td>Whereof one cannot speak, thereof one must be silent.</td> <td>What we cannot speak about we must pass over in silence.</td> </tr> </tbody> </table>
 
 The presentation, here, of these two particular translations is not happenstance; rather, it mirrors the ‘traditional’ attitude towards Wittgenstein’s seminal text by readers who encountered these versions as authoritative—that is, truly Wittgensteinian—writings. These are, however, both translations into English of the original German text, and the project of philosophical translation holds several mines and pitfalls. These are worthy of independent questioning, as presented in Section 6.
 
@@ -213,25 +204,21 @@ Subsequently, the following Bibliography consists of the conventional twosome, W
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wittgenstein). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wittgenstein/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wittgenstein&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wittgenstein/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wittgenstein" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wittgenstein/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wittgenstein&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wittgenstein/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Austrian Ludwig Wittgenstein Society (ALWS)](http://www.alws.at/)
-- [British Wittgenstein Society](http://www.editor.net/BWS/)
-- [The Wittgenstein Archives at the University of Bergen (WAB)](http://wab.uib.no/)
-- [The Cambridge Unpublished Wittgenstein Archive](https://www.cam.ac.uk/research/news/unpublished-wittgenstein-archive-explored)
-- [Wittgenstein Initiative](https://wittgenstein-initiative.com/)
-- [Nordic Wittgenstein Society](http://www.nordicwittgensteinsociety.org)
-- [The Ludwig Wittgenstein Project](https://www.wittgensteinproject.org/w/index.php?title=Main_Page)
+* [The Austrian Ludwig Wittgenstein Society (ALWS)](http://www.alws.at/)
+* [British Wittgenstein Society](http://www.editor.net/BWS/)
+* [The Wittgenstein Archives at the University of Bergen (WAB)](http://wab.uib.no/)
+* [The Cambridge Unpublished Wittgenstein Archive](https://www.cam.ac.uk/research/news/unpublished-wittgenstein-archive-explored)
+* [Wittgenstein Initiative](https://wittgenstein-initiative.com/)
+* [Nordic Wittgenstein Society](http://www.nordicwittgensteinsociety.org)
+* [The Ludwig Wittgenstein Project](https://www.wittgensteinproject.org/w/index.php?title=Main_Page)
 
 ## Related Entries
 
-analysis | Anscombe, Gertrude Elizabeth Margaret | certainty | empiricism: logical | facts | fideism | Formalism in thePhilosophy of Mathematics | Frege, Gottlob | History of Western Philosophy of Music:since 1800 | logical atomism: Russell’s | logical form | logical truth | mathematics, philosophy of: intuitionism | meaning: normativity of | Moore, George Edward | other minds | private language | Ramsey, Frank | religious language | rule-following and intentionality | Russell, Bertrand | Schlick, Moritz | states of affairs | TheConcept of Religion | TheIdentity Theory of Truth | Vienna Circle | Wittgenstein, Ludwig: aesthetics | Wittgenstein, Ludwig: logical atomism | Wittgenstein, Ludwig: philosophy of mathematics Self-Consciousness
+[analysis](../a/analysis.md) | [Anscombe, Gertrude Elizabeth Margaret](../a/anscombe.md) | [certainty](../c/certainty.md) | [empiricism: logical](../l/logical-empiricism.md) | [facts](../f/facts.md) | [fideism](../f/fideism.md) | Formalism in thePhilosophy of Mathematics | [Frege, Gottlob](../f/frege.md) | History of Western Philosophy of Music:since 1800 | [logical atomism: Russell’s](../l/logical-atomism.md) | [logical form](../l/logical-form.md) | [logical truth](../l/logical-truth.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [meaning: normativity of](../m/meaning-normativity.md) | [Moore, George Edward](../m/moore.md) | [other minds](../o/other-minds.md) | [private language](../p/private-language.md) | [Ramsey, Frank](../r/ramsey.md) | [religious language](../r/religious-language.md) | [rule-following and intentionality](../r/rule-following.md) | [Russell, Bertrand](../r/russell.md) | [Schlick, Moritz](../s/schlick.md) | [states of affairs](../s/states-of-affairs.md) | TheConcept of Religion | TheIdentity Theory of Truth | [Vienna Circle](../v/vienna-circle.md) | [Wittgenstein, Ludwig: aesthetics](../w/wittgenstein-aesthetics.md) | [Wittgenstein, Ludwig: logical atomism](../w/wittgenstein-atomism.md) | [Wittgenstein, Ludwig: philosophy of mathematics](../w/wittgenstein-mathematics.md) Self-Consciousness
 
 [^big-2005]: *The Big Typescript: TS 213, German English Scholars’ Edition*, 2005, C. Grant Luckhardt and Maximilian E. Aue (trans.), Oxford: Wiley-Blackwell.
 

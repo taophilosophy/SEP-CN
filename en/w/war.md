@@ -1,4 +1,5 @@
 # War
+
 **First published Tue May 3, 2016**
 
 *Lazar, Seth*
@@ -324,24 +325,20 @@ The collective dimensions of warfare could be more fully explored. Several philo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=war). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/war/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=war&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/war/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=war" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/war/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=war&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/war/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Geneva Conventions of 1949 and their Additional Protocols](https://www.icrc.org/eng/war-and-law/treaties-customary-law/geneva-conventions/overview-geneva-conventions.htm)
-- [The International Committee of the Red Cross on War and Law](http://www.icrc.org/en/war-and-law)
-- [Rome Statute of the International Criminal Court](http://legal.un.org/icc/statute/romefra.htm) (1998)
-- [Ethical War Blog](http://stockholmcentre.org/category/ethical-war-blog/)
-- [The Stockholm Centre for the Ethics of War and Peace](http://stockholmcentre.org)
-- Orend, Brian, “War,” *Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/war/](https://plato.stanford.edu/archives/spr2016/entries/war/)>. [This was the previous entry on War in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=war).]
+* [Geneva Conventions of 1949 and their Additional Protocols](https://www.icrc.org/eng/war-and-law/treaties-customary-law/geneva-conventions/overview-geneva-conventions.htm)
+* [The International Committee of the Red Cross on War and Law](http://www.icrc.org/en/war-and-law)
+* [Rome Statute of the International Criminal Court](http://legal.un.org/icc/statute/romefra.htm) (1998)
+* [Ethical War Blog](http://stockholmcentre.org/category/ethical-war-blog/)
+* [The Stockholm Centre for the Ethics of War and Peace](http://stockholmcentre.org)
+* Orend, Brian, “War,” *Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/war/](../w/war.md)>. [This was the previous entry on War in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=war).]
 
 ## Related Entries
 
-authority | justice: global | justice: transitional | pacifism | political realism: in international relations | responsibility: collective | rights: human | sovereignty | world government
+[authority](../a/authority.md) | [justice: global](../j/justice-global.md) | [justice: transitional](../j/justice-transitional.md) | [pacifism](../p/pacifism.md) | [political realism: in international relations](../r/realism-intl-relations.md) | [responsibility: collective](../c/collective-responsibility.md) | [rights: human](../r/rights-human.md) | [sovereignty](../s/sovereignty.md) | [world government](../w/world-government.md)
 
 ### Acknowledgments
 

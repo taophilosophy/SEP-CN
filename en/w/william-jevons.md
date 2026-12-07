@@ -1,4 +1,5 @@
 # William Stanley Jevons
+
 **First published Mon Jan 22, 2007; substantive revision Thu Feb 12, 2015**
 
 *Mosselmans, Bert*
@@ -18,7 +19,7 @@ Like many representatives of 19ᵗʰ-century logic and philosophy of science, Je
 The fundamental mental powers for knowledge acquisition are the power to discriminate, to detect identity and to retain. The fundamental laws of thought are threefold: the Law of Identity, the Law of Contradiction and the Law of Duality. The first law is described as “Whatever is, is” and implies that a thing is always identical with itself. Jevons does not define the concept of “identity”, and tends to regard it as self-evident. The second law is the classical law of contradiction: “A thing cannot both be and not be”. The third law is the law of the excluded middle: “A thing must either be or not be.” Jevons suggests that these three laws are merely different aspects of one and the same Law, but considers it impossible to express this Law in less than three lines. His symbolic representation of these laws is as follows:
 
 > | (1) | *A* = *A* | Law of Identity |
-> | --- | --- | --- |
+> | --- | --------- | --------------- |
 > | (2) | *Aa* = 0 | Law of Contradiction |
 > | (3) | *A* = *AB* ·\|· *Ab* | Law of Duality |
 
@@ -32,13 +33,13 @@ The truths of science are expressed in the form of propositions. “Propositions
 
 Direct inference consists of applying the ‘substitution of similars’ to certain premises in order to arrive at logical conclusions. Jevons lists several forms of inference:
 
-- immediate inference (*A*=*B* implies *AC*=*BC*);
-- inference with two simple identities (*B*=*A* and *B*=*C* imply *A*=*C*);
-- with a simple and a partial identity (*A* = *B* and *B* = *BC* imply *A* = *AC*);
-- of a partial from two partial identities (*A* = *AB* and *B* = *BC* imply *A* = *ABC*);
-- of a simple from two partial identities (*A* = *AB* and *B* = *AB* imply *A* = *B*);
-- of a limited from two partial identities (*B* = *AB* and *B* = *CB* imply *AB* = *CB*);
-- and miscellaneous forms of deductive inference.
+* immediate inference (*A*=*B* implies *AC*=*BC*);
+* inference with two simple identities (*B*=*A* and *B*=*C* imply *A*=*C*);
+* with a simple and a partial identity (*A* = *B* and *B* = *BC* imply *A* = *AC*);
+* of a partial from two partial identities (*A* = *AB* and *B* = *BC* imply *A* = *ABC*);
+* of a simple from two partial identities (*A* = *AB* and *B* = *AB* imply *A* = *B*);
+* of a limited from two partial identities (*B* = *AB* and *B* = *CB* imply *AB* = *CB*);
+* and miscellaneous forms of deductive inference.
 
 Jevons indicates that traditional syllogistic forms such as Barbara, Celarent, Darii etc. can be represented easily in his logical system. It is also convenient to represent more complicated cases, such as inferences derived from more than two premises.
 
@@ -96,11 +97,7 @@ Earlier we discussed Jevons' use of ‘representative individuals’ and the not
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-jevons). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/william-jevons/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=william-jevons&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/william-jevons/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-jevons" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/william-jevons/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=william-jevons&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/william-jevons/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -108,7 +105,7 @@ Earlier we discussed Jevons' use of ‘representative individuals’ and the not
 
 ## Related Entries
 
-Boole, George | De Morgan, Augustus
+[Boole, George](../b/boole.md) | De Morgan, Augustus
 
 [^jevons-1983]: The Jevons Archives are located in the John Rylands University Library, University of Manchester. For a complete list of these sources, see McNiven 1983.
 

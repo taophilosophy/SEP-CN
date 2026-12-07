@@ -1,4 +1,5 @@
 # William Whewell
+
 **First published Sat Dec 23, 2000; substantive revision Tue May 17, 2022**
 
 *Snyder, Laura J.*
@@ -85,11 +86,7 @@ In the past twenty years, Whewell’s name and ideas have appeared with much gre
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=whewell). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/whewell/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=whewell&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/whewell/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=whewell" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/whewell/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=whewell&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/whewell/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -97,7 +94,7 @@ In the past twenty years, Whewell’s name and ideas have appeared with much gre
 
 ## Related Entries
 
-Bacon, Francis | confirmation | induction: problem of | Kant, Immanuel | Mill, John Stuart | Popper, Karl
+[Bacon, Francis](../f/francis-bacon.md) | [confirmation](../c/confirmation.md) | [induction: problem of](../i/induction-problem.md) | [Kant, Immanuel](../k/kant.md) | [Mill, John Stuart](../m/mill.md) | [Popper, Karl](../p/popper.md)
 
 [^whewell’s-1876]: Whewell’s letters and papers, mostly unpublished, are found in the Whewell Collection, Trinity College Library, Cambridge. A selection of letters was published by I. Todhunter in *William Whewell, An account of his Writings*, Vol. II (London, 1876) and by J. Stair-Douglas in *The Life, and Selections from the Correspondence of William Whewell* (London, 1882).
 

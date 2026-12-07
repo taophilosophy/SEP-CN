@@ -1,4 +1,5 @@
 # Christian Wolff
+
 **First published Mon Jul 3, 2006; substantive revision Sat Jun 1, 2024**
 
 *Hettche, Matt, Dyck, Corey*
@@ -277,20 +278,16 @@ In the above entry, all translations are by the authors unless otherwise indicat
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wolff-christian). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wolff-christian/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wolff-christian&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wolff-christian/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wolff-christian" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wolff-christian/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wolff-christian&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wolff-christian/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Christian Wolff](http://galileo.rice.edu/Catalog/NewFiles/wolff.html), at the Galileo Project, Rice University.
-- [Christian Wolff-Gesellschaft für die Philosophie der Aufklärung](https://www.christian-wolff-gesellschaft.de/)
+* [Christian Wolff](http://galileo.rice.edu/Catalog/NewFiles/wolff.html), at the Galileo Project, Rice University.
+* [Christian Wolff-Gesellschaft für die Philosophie der Aufklärung](https://www.christian-wolff-gesellschaft.de/)
 
 ## Related Entries
 
-aesthetics: German, in the 18th century | Châtelet, Émilie du | German Philosophy: in the 18th century, prior to Kant | intrinsic vs. extrinsic properties | Kant, Immanuel: and Leibniz | Kant, Immanuel: critique of metaphysics | Kant, Immanuel: philosophy of science | Leibniz, Gottfried Wilhelm | Leibniz, Gottfried Wilhelm: ethics | Leibniz, Gottfried Wilhelm: on causation | Leibniz, Gottfried Wilhelm: on the problem of evil | Leibniz, Gottfried Wilhelm: philosophy of mind | mathematics: inconsistent | Mendelssohn, Moses | nature of law: natural law theories | perfectionism, in moral and political philosophy | rationalism, early modern | rationalism vs. empiricism
+[aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Châtelet, Émilie du](../e/emilie-du-chatelet.md) | [German Philosophy: in the 18th century, prior to Kant](../1/18thGerman-preKant.md) | [intrinsic vs. extrinsic properties](../i/intrinsic-extrinsic.md) | [Kant, Immanuel: and Leibniz](../k/kant-leibniz.md) | [Kant, Immanuel: critique of metaphysics](../k/kant-metaphysics.md) | [Kant, Immanuel: philosophy of science](../k/kant-science.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leibniz, Gottfried Wilhelm: ethics](../l/leibniz-ethics.md) | [Leibniz, Gottfried Wilhelm: on causation](../l/leibniz-causation.md) | [Leibniz, Gottfried Wilhelm: on the problem of evil](../l/leibniz-evil.md) | [Leibniz, Gottfried Wilhelm: philosophy of mind](../l/leibniz-mind.md) | [mathematics: inconsistent](../m/mathematics-inconsistent.md) | [Mendelssohn, Moses](../m/mendelssohn.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [rationalism, early modern](../r/rationalism-early-modern.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md)
 
 ## Notes（原文脚注）
 

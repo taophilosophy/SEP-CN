@@ -1,4 +1,5 @@
 # Value Theory
+
 **First published Tue Feb 5, 2008; substantive revision Mon Jul 14, 2025**
 
 *Schroeder, Mark*
@@ -48,7 +49,7 @@ See the
 
 for further complications that arise when we consider the attributive sense of “good”.
 
-Some philosophers have used the examples of attributive good and *good for* in order to advance arguments against noncognitivist metaethical theories (See the entry cognitivism and non-cognitivism). The basic outlines of such an argument go like this: noncognitivist theories are designed to deal with good *simpliciter*, but have some kind of difficulties accounting for attributive good or for *good for*. Hence, there is a general problem with noncognitivist theories, or at least a significant lacuna they leave. It has similarly been worried that noncognitivist theories will have problems accounting for so-called “agent-relative” value [see section 4], again, apparently, because of its relational nature. There is no place to consider this claim here, but note that it would be surprising if relational uses of “good” like these were in fact a deep or special problem for noncognitivism; Hare’s account in *The Language of Morals* (Hare [1952]) was specifically about attributive uses of “good”, and it is not clear why relational noncognitive attitudes should be harder to make sense of than relational beliefs.
+Some philosophers have used the examples of attributive good and *good for* in order to advance arguments against noncognitivist metaethical theories (See the entry [cognitivism and non-cognitivism](../m/moral-cognitivism.md)). The basic outlines of such an argument go like this: noncognitivist theories are designed to deal with good *simpliciter*, but have some kind of difficulties accounting for attributive good or for *good for*. Hence, there is a general problem with noncognitivist theories, or at least a significant lacuna they leave. It has similarly been worried that noncognitivist theories will have problems accounting for so-called “agent-relative” value [see section 4], again, apparently, because of its relational nature. There is no place to consider this claim here, but note that it would be surprising if relational uses of “good” like these were in fact a deep or special problem for noncognitivism; Hare’s account in *The Language of Morals* (Hare [1952]) was specifically about attributive uses of “good”, and it is not clear why relational noncognitive attitudes should be harder to make sense of than relational beliefs.
 
 #### 1.1.3 Relational Strategies
 
@@ -112,7 +113,7 @@ I have assumed, here, that the intrinsic/instrumental distinction is among what 
 
 It is sometimes said that consequentialists, since they appeal to claims about what is good *simpliciter* in their explanatory theories, are committed to holding that states of affairs are the “primary” bearers of value, and hence are the only things of intrinsic value. This is not right. First, consequentialists can appeal in their explanatory moral theory to facts about what state of affairs would be best, without holding that states of affairs are the “primary” bearers of value; instead of having a “good-first” theory, they may have a “value-first” theory (see section 1.1.4), according to which states of affairs are good or bad *in virtue* of there being more things of value in them. Moreover, even those who take a “good-first” theory are not really committed to holding that it is states of affairs that are intrinsically valuable; states of affairs are not, after all, something that you can collect more or less of. So they are not really in parallel to pleasure or knowledge.
 
-For more discussion of intrinsic value, see the entry on intrinsic vs. extrinsic value.
+For more discussion of intrinsic value, see the entry on [intrinsic vs. extrinsic value](../v/value-intrinsic-extrinsic.md).
 
 ### 2.2 Monism/Pluralism
 
@@ -138,7 +139,7 @@ Reasoning like this has led some philosophers to believe that pluralism is the k
 
 In the next section, we’ll consider the debate over the comparability of values on which this question hinges. But even if we grant all of the assumptions on both sides so far, monists have the better of these two arguments. Value pluralism may be *one* way to obtain incomparable options, but there could be other ways, even consistently with value monism. For example, take the interpretation of Mill on which he believes that there is only one intrinsic value — happiness — but that happiness is a complicated sort of thing, which can happen in each of two different ways — either through higher pleasures, or through lower pleasures. If Mill has this view, and holds, further, that it is in some cases indeterminate whether someone who has slightly more higher pleasures is happier than someone who has quite a few more lower pleasures, then he can explain why it is indeterminate whether it is better to be the first way or the second way, without having to appeal to pluralism in his theory of *value*. The pluralism would be within his theory of *happiness* alone.
 
-See a more detailed discussion in the entry on value pluralism.
+See a more detailed discussion in the entry on [value pluralism](../v/value-pluralism.md).
 
 ### 2.3 Incommensurability/Incomparability
 
@@ -158,7 +159,7 @@ Even once it is agreed that good *simpliciter* is incomparable in this sense, ma
 
 There are many other kinds of theses that go under the title of the incomparability or incommensurability of values. For example, some theories which posit lexical orderings are said to commit to “incomparabilities”. Kant’s thesis that rational agents have a dignity and not a price is often taken to be a thesis about a kind of incommensurability, as well. Some have interpreted Kant to be holding simply that respect for rational agents is of infinite value, or that it is to be lexically ordered over the value of anything else. Another thesis in the neighborhood, however, would be somewhat weaker. It might be that a human life is “above price” in the sense that killing one to save one is not an acceptable exchange, but that for some positive value of *n*, killing one to save *n* would be an acceptable exchange. On this view, there is no single “exchange value” for a life, because the value of a human life depends on whether you are “buying” or “selling” — it is higher when you are going to take it away, but lower when you are going to preserve it. Such a view would intelligibly count as a kind of “incommensurability”, because it sets no single value on human lives.
 
-A more detailed discussion of the commensurability of values can be found in the entry on incommensurable values.
+A more detailed discussion of the commensurability of values can be found in the entry on [incommensurable values](../v/value-incommensurable.md).
 
 ## 3. Relation to the Deontic
 
@@ -174,19 +175,19 @@ The most familiar sort of view falling under this umbrella is *classical consequ
 
 Classical consequentialism is sometimes supported by appeal to the intuition that one should always do the best action, and then the assumption that actions are only instrumentally good or bad — for the sake of what they lead to (compare especially Moore [1903]). The problem with this reasoning is that non-consequentialists can agree that agents ought always to do the best action. The important feature of this claim to recognize is that it is a claim not about intrinsic or instrumental value, but about attributive good. And as noted in section 2.1, “instrumental” and “intrinsic” don’t really apply to attributive good. Just as how good of a can opener something is or how good of a torturer someone is does not depend on how good the world is, as a result of the fact that they exist, how good of an action something is need not depend on how good the world is, as a result that it happens. Indeed, if it did, then the evaluative standards governing actions would be quite different from those governing nearly everything else.
 
-It is also worth mentioning that much of the literature on what is of value focuses on a theory of well-being or welfare, and involves debates about the values that play a role in hedonistic, desire-fulfillment, and objective-list theories of well-being. See the entry on well-being.
+It is also worth mentioning that much of the literature on what is of value focuses on a theory of well-being or welfare, and involves debates about the values that play a role in hedonistic, desire-fulfillment, and objective-list theories of well-being. See the entry on [well-being](../w/well-being.md).
 
 #### 3.1.2 Problems in Principle vs. Problems of Implementation
 
 Classical consequentialism, and its instantiation in the form of utilitarianism, has been well-explored, and its advantages and costs cannot be surveyed here. Many of the issues for classical consequentialism, however, are issues for details of its exact formulation or implementation, and not problems *in principle* with its appeal to the evaluative in order to explain the deontic. For example, the worry that consequentialism is too demanding has been addressed within the consequentialist framework, by replacing “best” with “good enough” — substituting a “satisficing” conception for a “maximizing” one (Slote [1989]). For another example, problems faced by certain consequentialist theories, like traditional utilitarianism, about accounting for things like justice can be solved by other consequentialist theories, simply by adopting a more generous picture about what sort of things contribute to how good things are (Sen [1982]).
 
-In section 3.3 we’ll address one of the most central issues about classical consequentialism: its inability to allow for *agent-centered constraints*. This issue *does* pose an in-principle general problem for the aspiration of consequentialism to explain deontic categories in terms of the evaluative. For more, see the entry on consequentialism and utilitarianism.
+In section 3.3 we’ll address one of the most central issues about classical consequentialism: its inability to allow for *agent-centered constraints*. This issue *does* pose an in-principle general problem for the aspiration of consequentialism to explain deontic categories in terms of the evaluative. For more, see the entry on [consequentialism and utilitarianism](../c/consequentialism.md).
 
 #### 3.1.3 Other Teleological Theories
 
 Universalizable egoism is another familiar teleological theory. According to universalizable egoism, each agent ought always to do whatever action has the feature that, of all available alternatives, it is the one such that, were she to do it, things would be best *for her*. Rather than asking agents to maximize the good, egoism asks agents to maximize what is good *for them*. Universalizable egoism shares many features with classical consequentialism, and Sidgwick found both deeply attractive. Many others have joined Sidgwick in holding that there is something deeply attractive about what consequentialism and egoism have in common — which involves, at minimum, the teleological idea that the deontic is to be explained in terms of the evaluative (Portmore [2005]).
 
-Of course, not all teleological theories share the broad features of consequentialism and egoism. Classical Natural Law theories (Finnis [1980], Murphy [2001]) are teleological, in the sense that they seek to explain what we ought to do in terms of what is good, but they do so in a very different way from consequentialism and egoism. According to an example of such a Natural Law theory, there are a variety of natural values, each of which calls for a certain kind of distinctive response or respect, and agents ought always to act in ways that respond to the values with that kind of respect. For more on natural law theories, see the entry on the natural law tradition in ethics. And Barbara Hermann has prominently argued for interpreting Kant’s ethical theory in teleological terms. For more on Herman’s interpretation of Kant, see the entry on Kant’s Moral Philosophy, especially section 13. Philip Pettit [1997] prominently distinguishes between values that we are called to “promote” and those which call for other responses. As Pettit notes, classical consequentialists hold that all values are to be promoted, and one way of thinking of some of these other kinds of teleological theories is that like consequentialism they explain what we ought to do in terms of what is good, but unlike consequentialism they hold that some kinds of good call for responses other than promotion. See Anderson [1993] for additional discussion.
+Of course, not all teleological theories share the broad features of consequentialism and egoism. Classical Natural Law theories (Finnis [1980], Murphy [2001]) are teleological, in the sense that they seek to explain what we ought to do in terms of what is good, but they do so in a very different way from consequentialism and egoism. According to an example of such a Natural Law theory, there are a variety of natural values, each of which calls for a certain kind of distinctive response or respect, and agents ought always to act in ways that respond to the values with that kind of respect. For more on natural law theories, see the entry on [the natural law tradition in ethics](../n/natural-law-ethics.md). And Barbara Hermann has prominently argued for interpreting Kant’s ethical theory in teleological terms. For more on Herman’s interpretation of Kant, see the entry on [Kant’s Moral Philosophy](../k/kant-moral.md), especially section 13. Philip Pettit [1997] prominently distinguishes between values that we are called to “promote” and those which call for other responses. As Pettit notes, classical consequentialists hold that all values are to be promoted, and one way of thinking of some of these other kinds of teleological theories is that like consequentialism they explain what we ought to do in terms of what is good, but unlike consequentialism they hold that some kinds of good call for responses other than promotion. See Anderson [1993] for additional discussion.
 
 ### 3.2 Fitting Attitudes
 
@@ -214,7 +215,7 @@ This issue has recently been the topic of much fruitful investigation, and inves
 
 One reason to think that the distinction may not be general enough, is that situations very much like Wrong Kind of Reasons situations can arise even where no mental states are in play. For example, games are subject to norms of correctness. External incentives to cheat — for example, a credible threat from an evil demon that she will kill your family unless you do so — can plausibly not only provide you with reasons to cheat, but make it the case that you ought to. But just as such external incentives don’t make it appropriate or correct to desire something bad, they don’t make it a correct move of the game to cheat (Schroeder [2010]). If this is right, and the right kind/wrong kind distinction among reasons really does arise in a broad spectrum of cases, including ones like this one, it is not likely that a distinction that only applies to reasons for mental states is going to lie at the bottom of it.
 
-Further discussion of fitting attitudes accounts of value and the wrong kind of reasons problem can be found in the entry on fitting attitude theories of value.
+Further discussion of fitting attitudes accounts of value and the wrong kind of reasons problem can be found in the entry on [fitting attitude theories of value](../f/fitting-attitude-theories.md).
 
 #### 3.2.4 Application to the Varieties of Goodness
 
@@ -264,19 +265,15 @@ The questions of whether there is such a thing as agent-relative value, and if s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=value-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/value-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=value-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/value-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=value-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/value-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=value-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/value-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [PEA Soup](http://peasoup.typepad.com/), a blog dedicated to philosophy, ethics, and academia
+* [PEA Soup](http://peasoup.typepad.com/), a blog dedicated to philosophy, ethics, and academia
 
 ## Related Entries
 
-cognitivism vs. non-cognitivism, moral | consequentialism | ethics: natural law tradition | fitting attitude theories of value | value: incommensurable | value: intrinsic vs. extrinsic | value: pluralism
+[cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [consequentialism](../c/consequentialism.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [fitting attitude theories of value](../f/fitting-attitude-theories.md) | [value: incommensurable](../v/value-incommensurable.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md) | [value: pluralism](../v/value-pluralism.md)
 
 [^anderson-1993]: Anderson, Elizabeth, 1993, *Value in Ethics and Economics*, Cambridge, MA: Harvard University Press.
 

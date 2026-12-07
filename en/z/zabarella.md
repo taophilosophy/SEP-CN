@@ -1,4 +1,5 @@
 # Giacomo Zabarella
+
 **First published Tue May 17, 2005; substantive revision Thu Feb 8, 2024**
 
 *Mikkeli, Heikki, Baker, Tawrin*
@@ -109,19 +110,15 @@ Instead of overemphasizing the connection between Zabarella and Galileo, a more 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=zabarella). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/zabarella/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=zabarella&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/zabarella/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=zabarella" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/zabarella/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=zabarella&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/zabarella/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Galileo Project—Jacopo Zabarella](http://galileo.rice.edu/Catalog/NewFiles/zabarella.html), compiled by Richard S. Westfall (Indiana University).
+* [The Galileo Project—Jacopo Zabarella](http://galileo.rice.edu/Catalog/NewFiles/zabarella.html), compiled by Richard S. Westfall (Indiana University).
 
 ## Related Entries
 
-analytic/synthetic distinction | Aquinas, Thomas | Aristotelianism: in the Renaissance | Aristotle | Galileo Galilei | Latin Averroism | natural philosophy: in the Renaissance Neoplatonism: in the Renaissance
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [Aquinas, Thomas](../a/aquinas.md) | [Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [Aristotle](../a/aristotle.md) | [Galileo Galilei](../g/galileo.md) | Latin Averroism | [natural philosophy: in the Renaissance](../n/natphil-ren.md) Neoplatonism: in the Renaissance
 
 [^opera-nd]: *Opera logica*, Venice, 1578.
 

@@ -1,4 +1,5 @@
 # Bernard Williams
+
 **First published Wed Feb 1, 2006; substantive revision Sat Jan 28, 2023**
 
 *Chappell, Sophie-Grace, Smyth, Nicholas*
@@ -195,11 +196,7 @@ Seen in this light, the internal reasons thesis is the seed out of which most of
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=williams-bernard). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/williams-bernard/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=williams-bernard&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/williams-bernard/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=williams-bernard" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/williams-bernard/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=williams-bernard&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/williams-bernard/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -207,7 +204,7 @@ Seen in this light, the internal reasons thesis is the seed out of which most of
 
 ## Related Entries
 
-consequentialism | death | emotion | integrity | luck: moral | moral dilemmas | moral relativism | reasoning: moral | reasons for action: agent-neutral vs. agent-relative | representation, political | value: pluralism
+[consequentialism](../c/consequentialism.md) | [death](../d/death.md) | [emotion](../e/emotion.md) | [integrity](../i/integrity.md) | [luck: moral](../m/moral-luck.md) | [moral dilemmas](../m/moral-dilemmas.md) | [moral relativism](../m/moral-relativism.md) | [reasoning: moral](../r/reasoning-moral.md) | [reasons for action: agent-neutral vs. agent-relative](../r/reasons-agent.md) | [representation, political](../p/political-representation.md) | [value: pluralism](../v/value-pluralism.md)
 
 ### Acknowledgments
 

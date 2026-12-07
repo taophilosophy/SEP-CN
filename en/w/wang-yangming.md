@@ -1,4 +1,5 @@
 # Wang Yangming
+
 **First published Fri Jul 11, 2014; substantive revision Tue Sep 17, 2024**
 
 *Van Norden, Bryan*
@@ -132,24 +133,20 @@ Wang’s philosophy is of considerable intrinsic interest, because of the ingenu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wang-yangming). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wang-yangming/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wang-yangming&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wang-yangming/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wang-yangming" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wang-yangming/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wang-yangming&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wang-yangming/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Schwitzgebel, Eric, 2013, “[Do Ethics Classes Influence Student Behavior?](http://www.faculty.ucr.edu/~eschwitz/SchwitzAbs/EthicsClasses.htm),” unpublished manuscript.
-- [The Chinese text of the *Chuanxilu* by Wang Yangming](http://www.hkshp.org/cclassic/songming/wangshouren2.txt) (at the Hong Kong Society of Humanities).
-- [The Chinese text of the *Daxue wen* by Wang Yangming](http://www.hkshp.org/cclassic/songming/wangshouren3.txt) (at the Hong Kong Society of Humanities).
-- [The Chinese text of the *Chuanxilu* by Wang Yangming](http://www.gutenberg.org/ebooks/25517) (in various formats, at Project Gutenberg).
-- [The Chinese text of the *Wang Yangming quanji*](http://www.gutenberg.org/ebooks/25142) (in various formats, at Project Gutenberg).
-- [Selections from the writings of Wang Yangming, translated by Frederick Henke](http://www.fordham.edu/halsall/eastasia/wangyang1.asp) (public domain text at Fordham University East Asian History Sourcebook)
+* Schwitzgebel, Eric, 2013, “[Do Ethics Classes Influence Student Behavior?](http://www.faculty.ucr.edu/~eschwitz/SchwitzAbs/EthicsClasses.htm),” unpublished manuscript.
+* [The Chinese text of the *Chuanxilu* by Wang Yangming](http://www.hkshp.org/cclassic/songming/wangshouren2.txt) (at the Hong Kong Society of Humanities).
+* [The Chinese text of the *Daxue wen* by Wang Yangming](http://www.hkshp.org/cclassic/songming/wangshouren3.txt) (at the Hong Kong Society of Humanities).
+* [The Chinese text of the *Chuanxilu* by Wang Yangming](http://www.gutenberg.org/ebooks/25517) (in various formats, at Project Gutenberg).
+* [The Chinese text of the *Wang Yangming quanji*](http://www.gutenberg.org/ebooks/25142) (in various formats, at Project Gutenberg).
+* [Selections from the writings of Wang Yangming, translated by Frederick Henke](http://www.fordham.edu/halsall/eastasia/wangyang1.asp) (public domain text at Fordham University East Asian History Sourcebook)
 
 ## Related Entries
 
-Chinese Philosophy: ethics | Chinese Philosophy: Song-Ming Confucianism | Confucius | Daoism | Japanese Philosophy: Confucian | Mencius | Zhu Xi
+[Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: Song-Ming Confucianism](../s/song-ming-confucianism.md) | [Confucius](../c/confucius.md) | [Daoism](../d/daoism.md) | [Japanese Philosophy: Confucian](../j/japanese-confucian.md) | [Mencius](../m/mencius.md) | [Zhu Xi](../z/zhu-xi.md)
 
 ## Notes（原文脚注）
 

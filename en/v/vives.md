@@ -1,4 +1,5 @@
 # Juan Luis Vives [Joannes Ludovicus Vives]
+
 **First published Mon Jan 12, 2009; substantive revision Sat Apr 5, 2025**
 
 *Casini, Lorenzo*
@@ -79,19 +80,15 @@ Citations by volume and page only are to the Mayans y Siscár edition of the *Op
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vives). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/vives/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=vives&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/vives/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vives" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/vives/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=vives&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/vives/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography of Work on Vives](http://www.oxfordbibliographies.com/view/document/obo-9780195399301/obo-9780195399301-0113.xml), Oxford Bibliographies Online.
+* [Bibliography of Work on Vives](http://www.oxfordbibliographies.com/view/document/obo-9780195399301/obo-9780195399301-0113.xml), Oxford Bibliographies Online.
 
 ## Related Entries
 
-Aristotelianism: in the Renaissance | Bacon, Francis | emotion: 17th and 18th century theories of | Erasmus, Desiderius | Gassendi, Pierre | humanism: in the Renaissance | More, Thomas | Peter of Spain [= Petrus Hispanus] | *sophismata* [= sophisms] | terms, properties of: medieval theories of
+[Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [Bacon, Francis](../f/francis-bacon.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Erasmus, Desiderius](../e/erasmus.md) | [Gassendi, Pierre](../g/gassendi.md) | humanism: in the Renaissance | [More, Thomas](../t/thomas-more.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [*sophismata* \[= sophisms\]](../s/sophismata.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md)
 
 [^fable-1948]: “A Fable about Man”, transl. Nancy Lenkeith, in *The Renaissance Philosophy of Man*, ed. by Ernst Cassirer et al., Chicago: University of Chicago Press, 1948, 387–93 [English translation of ‘Fabula de homine’].
 

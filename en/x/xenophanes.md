@@ -1,4 +1,5 @@
 # Xenophanes
+
 **First published Mon Oct 21, 2002; substantive revision Fri May 19, 2023**
 
 *Lesher, James*
@@ -140,20 +141,16 @@ Xenophanes’ most enduring philosophical contribution was arguably his pioneeri
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=xenophanes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/xenophanes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=xenophanes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/xenophanes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=xenophanes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/xenophanes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=xenophanes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/xenophanes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [“Xenophanes Fragments”](http://history.hanover.edu/texts/presoc/Xenophan.html), Arthur Fairbanks, ed. and trans., London: K. Paul, Trench, Trubner, 1898), 65–85; scanned and proofread for the web by Aaron Gulyas (May 1998) and Jonathan Perry (March 2001), for the Hanover Historical Texts Project.
-- [Xenophanes](http://www.historyofphilosophy.net/xenophanes/), a short podcast by Peter Adamson (Philosophy, Kings College London).
+* [“Xenophanes Fragments”](http://history.hanover.edu/texts/presoc/Xenophan.html), Arthur Fairbanks, ed. and trans., London: K. Paul, Trench, Trubner, 1898), 65–85; scanned and proofread for the web by Aaron Gulyas (May 1998) and Jonathan Perry (March 2001), for the Hanover Historical Texts Project.
+* [Xenophanes](http://www.historyofphilosophy.net/xenophanes/), a short podcast by Peter Adamson (Philosophy, Kings College London).
 
 ## Related Entries
 
-Anaxagoras | Anaximander | Anaximenes | Aristotle | doxography of ancient philosophy | Empedocles | Heraclitus | Parmenides | Plato | Presocratic Philosophy | Pythagoras | Thales
+[Anaxagoras](../a/anaxagoras.md) | Anaximander | Anaximenes | [Aristotle](../a/aristotle.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [Empedocles](../e/empedocles.md) | [Heraclitus](../h/heraclitus.md) | [Parmenides](../p/parmenides.md) | [Plato](../p/plato.md) | [Presocratic Philosophy](../p/presocratics.md) | [Pythagoras](../p/pythagoras.md) | Thales
 
 [^bryan-2012]: Bryan, Jenny, 2012, *Likeness and Likelihood in the Presocratics and Plato*, Cambridge: Cambridge University Press.
 

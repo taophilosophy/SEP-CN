@@ -1,4 +1,5 @@
 # Giambattista Vico
+
 **First published Wed Jun 11, 2003; substantive revision Thu Sep 15, 2022**
 
 *Costelloe, Timothy*
@@ -65,21 +66,17 @@ In addition to his account of the origins and history of civil society developed
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vico). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/vico/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=vico&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/vico/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vico" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/vico/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=vico&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/vico/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Institute for Vico Studies](http://ivs.emory.edu/) Emory University
-- [New Vico Studies](http://www.pdcnet.org/newvico), The Journal of the Institute for Vico Studies.
-- [Principi di scienza nuova](https://gallica.bnf.fr/ark:/12148/bpt6k84339f/f1.image), Facscimile Reproduction of the original, hosted by the Gallica Bibliothèque Numérique.
+* [Institute for Vico Studies](http://ivs.emory.edu/) Emory University
+* [New Vico Studies](http://www.pdcnet.org/newvico), The Journal of the Institute for Vico Studies.
+* [Principi di scienza nuova](https://gallica.bnf.fr/ark:/12148/bpt6k84339f/f1.image), Facscimile Reproduction of the original, hosted by the Gallica Bibliothèque Numérique.
 
 ## Related Entries
 
-*a priori* justification and knowledge | Aristotle | Bacon, Francis | Descartes, René | Hegel, Georg Wilhelm Friedrich | Heidegger, Martin | Hume, David | idealism | Kant, Immanuel | Plato | Ricoeur, Paul | Scottish Philosophy: in the 18th Century | Spinoza, Baruch
+[*a priori* justification and knowledge](../a/apriori.md) | [Aristotle](../a/aristotle.md) | [Bacon, Francis](../f/francis-bacon.md) | [Descartes, René](../d/descartes.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Heidegger, Martin](../h/heidegger.md) | [Hume, David](../h/hume.md) | [idealism](../i/idealism.md) | [Kant, Immanuel](../k/kant.md) | [Plato](../p/plato.md) | [Ricoeur, Paul](../r/ricoeur.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 ## Notes（原文脚注）
 

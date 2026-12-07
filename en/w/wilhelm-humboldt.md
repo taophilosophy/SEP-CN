@@ -1,4 +1,5 @@
 # Wilhelm von Humboldt
+
 **First published Fri Feb 23, 2007; substantive revision Tue May 24, 2022**
 
 *Mueller-Vollmer, Kurt, Messling, Markus*
@@ -285,19 +286,15 @@ There is as yet no complete edition of Humboldt’s correspondence.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wilhelm-humboldt). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wilhelm-humboldt/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wilhelm-humboldt&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wilhelm-humboldt/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wilhelm-humboldt" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wilhelm-humboldt/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wilhelm-humboldt&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wilhelm-humboldt/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Edition Project: The Linguistic Works of Wilhelm von Humboldt](http://wvh.bbaw.de/english/edition-project-the-linguistic-works-of-wilhelm-von-humboldt), the website of the project to provide an historical-critical edition of the linguistic works of Wilhelm von Hunmboldt at the Berlin-Brandenburgische Akademie Der Wissenschaften.
+* [Edition Project: The Linguistic Works of Wilhelm von Humboldt](http://wvh.bbaw.de/english/edition-project-the-linguistic-works-of-wilhelm-von-humboldt), the website of the project to provide an historical-critical edition of the linguistic works of Wilhelm von Hunmboldt at the Berlin-Brandenburgische Akademie Der Wissenschaften.
 
 ## Related Entries
 
-Cassirer, Ernst | Fichte, Johann Gottlieb | Gadamer, Hans-Georg | Habermas, Jürgen | Heidegger, Martin | Kant, Immanuel | Schlegel, Friedrich
+[Cassirer, Ernst](../c/cassirer.md) | [Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Gadamer, Hans-Georg](../g/gadamer.md) | [Habermas, Jürgen](../h/habermas.md) | [Heidegger, Martin](../h/heidegger.md) | [Kant, Immanuel](../k/kant.md) | [Schlegel, Friedrich](../s/schlegel.md)
 
 ### Acknowledgments
 
@@ -317,13 +314,13 @@ The editors would like to thank Cord-Friedrich Berghahn for working on the 2022 
 
 [^note-6]: The plan for this edition divides Humboldt’s writings into seven (7) separate sections (or “Abteilungen”).
 
-- Section 1 is devoted to the early writings on aesthetics, philology, anthropology, cultural and natural philosophy, and on language.
-- Section 2 is to contain Humboldt’s Basque studies
-- Section 3 his work on the American languages
-- Section 4 his writings on general linguistics.
-- Section 5 is devoted to Humboldt’s work on specific problems in individual European and non-European languages.
-- Section 6 will contain Humboldt’s work on the Pacific languages of the Austronesian language group and will include a critical edition of the *Kavi-Work.*
-- Section 7 is devoted to Humboldt’s scholarly and linguistic correspondence with European and non-European personalities that will provide valuable insight into the historical and disciplinary contexts of his work.
+* Section 1 is devoted to the early writings on aesthetics, philology, anthropology, cultural and natural philosophy, and on language.
+* Section 2 is to contain Humboldt’s Basque studies
+* Section 3 his work on the American languages
+* Section 4 his writings on general linguistics.
+* Section 5 is devoted to Humboldt’s work on specific problems in individual European and non-European languages.
+* Section 6 will contain Humboldt’s work on the Pacific languages of the Austronesian language group and will include a critical edition of the *Kavi-Work.*
+* Section 7 is devoted to Humboldt’s scholarly and linguistic correspondence with European and non-European personalities that will provide valuable insight into the historical and disciplinary contexts of his work.
 
 So far 6 volumes have appeared, see Works.
 

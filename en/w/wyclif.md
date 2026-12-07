@@ -1,4 +1,5 @@
 # John Wyclif
+
 **First published Tue Sep 18, 2001; substantive revision Tue May 6, 2025**
 
 *Conti, Alessandro*
@@ -312,22 +313,18 @@ With regard to Church-State relations, Wyclif likewise reasons as a religious re
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wyclif). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wyclif/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wyclif&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wyclif/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wyclif" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wyclif/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wyclif&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wyclif/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Religious Movements in the Fourteenth Century](http://www.bartleby.com/212/index.html#2), by Rev. J. P. Whitney, B.D., (King’s College), in the *Cambridge History of English and American Literature*. See especially sections 5–8 on Wyclif.
-- [De civili dominio: chs. 1–10](http://www.humanities.mq.edu.au/Ockham/wlatcor.html), by J. Kilcullen, collated and edited.
+* [Religious Movements in the Fourteenth Century](http://www.bartleby.com/212/index.html#2), by Rev. J. P. Whitney, B.D., (King’s College), in the *Cambridge History of English and American Literature*. See especially sections 5–8 on Wyclif.
+* [De civili dominio: chs. 1–10](http://www.humanities.mq.edu.au/Ockham/wlatcor.html), by J. Kilcullen, collated and edited.
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-Alyngton, Robert | analogy: medieval theories of | Aquinas, Thomas | Burley [Burleigh], Walter | Duns Scotus, John | Giles of Rome | medieval philosophy | Paul of Venice | Penbygull, William | Sharpe, Johannes | universals: the medieval problem of
+[Alyngton, Robert](../a/alyngton.md) | [analogy: medieval theories of](../a/analogy-medieval.md) | [Aquinas, Thomas](../a/aquinas.md) | [Burley \[Burleigh\], Walter](../b/burley.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Giles of Rome](../g/giles.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Paul of Venice](../p/paul-venice.md) | [Penbygull, William](../p/penbygull.md) | [Sharpe, Johannes](../s/sharpe.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 [^de-1902]: *De actibus animae*, in M.H. Dziewicki ed., *Johannis Wyclif miscellanea philosophica*, 2 vols., London: Trübner for the Wyclif Society, 1902, vol. 1, at pp. 1–160.
 

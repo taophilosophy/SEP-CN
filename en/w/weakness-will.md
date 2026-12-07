@@ -1,4 +1,5 @@
 # Weakness of Will
+
 **First published Wed May 14, 2008; substantive revision Thu Sep 18, 2025**
 
 *Stroud, Sarah, Svirsky, Larisa*
@@ -135,11 +136,11 @@ We may be better able to see this by considering an analogy from theoretical rea
 >
 > In light of his having an alibi for the time of the murder, Mustard looks not guilty;
 
-and so on. These are theoretical analogues of the PF judgments relativized to single considerations which we looked at earlier. However, Poirot will eventually need to consider how these various bits of evidence add up; that is, he will eventually need to fill in the blanks in a more comprehensive PF_{*n*} judgment like this:
+and so on. These are theoretical analogues of the PF judgments relativized to single considerations which we looked at earlier. However, Poirot will eventually need to consider how these various bits of evidence add up; that is, he will eventually need to fill in the blanks in a more comprehensive PF<sub>*n*</sub> judgment like this:
 
 > In light of ⟨*e*₁, …, *eₙ*⟩, … looks to be the guilty party,
 
-where ⟨*e*₁, …, *eₙ*⟩ is a set of bits of pertinent evidence. Notice, though, that no such PF_{*n*} judgment actually constitutes settling on a particular person as the culprit. Suppose we take a maximally large ⟨*e*₁, …, *eₙ*⟩ consisting of *all* the evidence Poirot has seen, and imagine him thinking
+where ⟨*e*₁, …, *eₙ*⟩ is a set of bits of pertinent evidence. Notice, though, that no such PF<sub>*n*</sub> judgment actually constitutes settling on a particular person as the culprit. Suppose we take a maximally large ⟨*e*₁, …, *eₙ*⟩ consisting of *all* the evidence Poirot has seen, and imagine him thinking
 
 > The body of evidence I have seen points on balance toward Colonel Mustard as the guilty party.
 
@@ -241,11 +242,7 @@ On the other hand, Edmund Henden (2016)[^henden-2016] argues on phenomenological
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=weakness-will). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/weakness-will/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=weakness-will&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/weakness-will/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=weakness-will" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/weakness-will/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=weakness-will&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/weakness-will/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -253,7 +250,7 @@ On the other hand, Edmund Henden (2016)[^henden-2016] argues on phenomenological
 
 ## Related Entries
 
-action | Aristotle, General Topics: ethics | Davidson, Donald | practical reason | practical reason: and the structure of actions | practical reason: medieval theories of | self-doubt, epistemic | thick ethical concepts
+[action](../a/action.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Davidson, Donald](../d/davidson.md) | [practical reason](../p/practical-reason.md) | [practical reason: and the structure of actions](../p/practical-reason-action.md) | [practical reason: medieval theories of](../p/practical-reason-med.md) | [self-doubt, epistemic](../e/epistemic-self-doubt.md) | [thick ethical concepts](../t/thick-ethical-concepts.md)
 
 ### Acknowledgments
 
@@ -263,11 +260,11 @@ I am grateful to Eric Guindon and to Joseph van Weelden for very useful research
 
 [^note-1]: Until section 3.3, which discusses some revisionist doubts about understanding weakness of will as action contrary to one’s better judgment, this entry follows the tradition in using the expression “weakness of will” to refer to the phenomenon just described. Note that while the phrase “weakness of will” might suggest a general character trait, contemporary philosophers have generally concentrated on weak-willed *action*, that is, on individual actions performed against the agent’s better judgment. (See Hill 1986 for discussion of weakness of will as a character trait.)[^hill-1986] They have often used “incontinent” and “akratic” as synonyms for “weak-willed” in this sense, and until section 3.3. This entry follows tradition in these respects too. (“Akratic” comes from the Greek *akrasia*, lack of self-control.)
 
-[^note-2]: The present essay focuses on the contemporary (post-World War II) literature on weakness of will; the reader interested in tracing the history of philosophical discussion of this topic is invited to consult the following additional sources. Within this encyclopedia, the entry on Aristotle’s ethics discusses his views on *akrasia* at some length, and the entry on medieval theories of practical reason provides pertinent background on medieval views of practical reasoning and the will. Among monographs on weakness of will, those by Charlton (1988)[^charlton-1988] and Gosling (1990)[^gosling-1990] have a significant historical component: Charlton’s chs.2 and 3, and Gosling’s chs.I–VII, discuss ancient (and, in the case of Gosling, medieval and early modern) work on the topic prior to engaging with the contemporary literature in later chapters. See also, in similar guise, Wilkerson 1997, ch.1, and Thero 2006, chs.2–5. Among works more purely historical in nature, Saarinen 1994 is a monograph devoted to medieval treatments of the problem. Bobonich and Destrée 2007 is a collection of essays on ancient discussions of *akrasia*, the introduction to which gives a useful overview. Another collection, Hoffmann 2008, discusses various treatments of weakness of will “from Plato to the present,” with detailed examination of a number of medieval authors. Six of the ten essays in Natali 2009 are devoted to Aristotle’s discussion of *akrasia* in Book VII of the *Nicomachean Ethics.*Charles 2011 discusses Aristotle’s views on *akrasia*and offers a moral for contemporary treatments; Tremblay 2020 compares Aristotle and Epictetus on*akrasia*. Fleming 2010 and Marshall 2010 discuss (respectively) Hume and Spinoza on *akrasia*.
+[^note-2]: The present essay focuses on the contemporary (post-World War II) literature on weakness of will; the reader interested in tracing the history of philosophical discussion of this topic is invited to consult the following additional sources. Within this encyclopedia, the entry on [Aristotle’s ethics](../a/aristotle-ethics.md) discusses his views on *akrasia* at some length, and the entry on [medieval theories of practical reason](../p/practical-reason-med.md) provides pertinent background on medieval views of practical reasoning and the will. Among monographs on weakness of will, those by Charlton (1988)[^charlton-1988] and Gosling (1990)[^gosling-1990] have a significant historical component: Charlton’s chs.2 and 3, and Gosling’s chs.I–VII, discuss ancient (and, in the case of Gosling, medieval and early modern) work on the topic prior to engaging with the contemporary literature in later chapters. See also, in similar guise, Wilkerson 1997, ch.1, and Thero 2006, chs.2–5. Among works more purely historical in nature, Saarinen 1994 is a monograph devoted to medieval treatments of the problem. Bobonich and Destrée 2007 is a collection of essays on ancient discussions of *akrasia*, the introduction to which gives a useful overview. Another collection, Hoffmann 2008, discusses various treatments of weakness of will “from Plato to the present,” with detailed examination of a number of medieval authors. Six of the ten essays in Natali 2009 are devoted to Aristotle’s discussion of *akrasia* in Book VII of the *Nicomachean Ethics.*Charles 2011 discusses Aristotle’s views on *akrasia*and offers a moral for contemporary treatments; Tremblay 2020 compares Aristotle and Epictetus on*akrasia*. Fleming 2010 and Marshall 2010 discuss (respectively) Hume and Spinoza on *akrasia*.
 
 [^note-3]: But see *inter alia* Callard 2014, Liu 2022, and Obdrzalek 2023 for recent debate over Plato’s view in the *Protagoras*.
 
-[^note-4]: Hare expressly includes within the evaluative domain judgments couched in terms of ought or right, which some might prefer to call *normative* or *deontic* rather than evaluative. He also counts what would now be called “thick ethical concepts” like courageous and industrious as “secondarily evaluative.” See Hare 1963, p. 27 and the entry on thick ethical concepts.
+[^note-4]: Hare expressly includes within the evaluative domain judgments couched in terms of ought or right, which some might prefer to call *normative* or *deontic* rather than evaluative. He also counts what would now be called “thick ethical concepts” like courageous and industrious as “secondarily evaluative.” See Hare 1963, p. 27 and the entry on [thick ethical concepts](../t/thick-ethical-concepts.md).
 
 [^note-5]: Hare makes more subtle distinctions among a range of possible cases in Hare 1963, ch.5, and Hare 2001, but these are the two principal categories.
 

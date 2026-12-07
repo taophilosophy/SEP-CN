@@ -1,4 +1,5 @@
 # Xenocrates
+
 **First published Fri Jul 25, 2003; substantive revision Wed Sep 3, 2025**
 
 *De Cesaris, Giulia, Dancy, Russell*
@@ -13,7 +14,7 @@ Throughout this entry, citations of Xenocrates’ fragments follow the numbering
 
 Sextus Empiricus tells us (*Adv. math.* I §16 = fr. 1 IP) that Xenocrates made explicit the tripartite division of philosophy that was implicit in Plato into ‘physics’, ‘ethics’, and ‘logic’. This schema later became canonical in Stoicism and Hellenistic philosophy more generally. As is standard with this terminology, what we today refer to as metaphysics and theory of knowledge are subsumed under ‘physics’ and ‘logic’, respectively. Sextus’ report about the standard division of philosophy transmitted by Xenocrates but ultimately derived from Plato is typical of much of what we hear about him: Xenocrates appears to have been at least as concerned to carry on Plato’s thought as to promote ideas of his own.
 
-Xenocrates’ system has sometimes been read as anticipating ideas that would become prominent in the Middle Platonic tradition (e.g., Dillon 2003. For an overview of major scholarly approaches to the material preserved on the Early Academy, see the entry on Speusippus)[^dillon-2003]. In this entry, significant focus is placed on Aristotle’s texts, complemented by material preserved by other authors, with less emphasis on potential continuity with later traditions. What survives of Xenocrates’ views is here divided into four sections: Metaphysics, Xenocrates and the *Timaeus*, Theory of Knowledge, and Ethics. The available material is considerably more abundant for metaphysics, while our sources for epistemology and ethics are far more limited.
+Xenocrates’ system has sometimes been read as anticipating ideas that would become prominent in the Middle Platonic tradition (e.g., Dillon 2003. For an overview of major scholarly approaches to the material preserved on the Early Academy, see the entry on [Speusippus](../s/speusippus.md)). In this entry, significant focus is placed on Aristotle’s texts, complemented by material preserved by other authors, with less emphasis on potential continuity with later traditions. What survives of Xenocrates’ views is here divided into four sections: Metaphysics, Xenocrates and the *Timaeus*, Theory of Knowledge, and Ethics. The available material is considerably more abundant for metaphysics, while our sources for epistemology and ethics are far more limited.
 
 ## 1. Metaphysics
 
@@ -27,7 +28,7 @@ In this and similar reports, Aristotle is quite consistent in the way he present
 
 This version of the Theory of Forms associated with Xenocrates is that which Aristotle also ascribes to the ‘later’ Plato (see Arist., *Metaph.* M4 1078b10–12 for the qualification ‘later’), in which the Forms are, in the first instance, numbers. In trying to understand what Aristotle tells us about Form-Numbers, it is necessary to bear in mind the fundamental distinction he draws between Form-Numbers and mathematical numbers: both are, according to Aristotle, composed of units, but the units making up Form-Numbers are of a peculiar kind, such that those within one Form-Number cannot be combined with those from any other. By contrast, the units of which mathematical numbers are composed can be freely added and subtracted (Arist. *Metaph.* M6, 1080a15-b4). And furthermore, there is only one Form-Number for each of the numbers 2, 3, 4, etc., where there are indefinitely many instances of each among the mathematical numbers (Arist., *Metaph*. A6, 987b14–18). The mathematical numbers are the ones that mathematicians work with (for example, in performing arithmetical operations) and this is presumably why they are called ‘mathematical’.
 
-Consistently with what we have seen in the reports introduced above, Aristotle ascribes to Plato the position that there are both Form-Numbers and mathematical numbers; to Speusippus that he rejected Form-Numbers (and with them the entire theory of Forms; see the entry on Speusippus). The position Aristotle ascribes to Xenocrates is more nuanced. The core of it is that Xenocrates’ held that “the Forms and the numbers have the same nature:” that is, Form-Numbers and the mathematical numbers are essentially the same thing (Arist. *Metaph.* M8, 1083b1–8 = fr. 29 IP).
+Consistently with what we have seen in the reports introduced above, Aristotle ascribes to Plato the position that there are both Form-Numbers and mathematical numbers; to Speusippus that he rejected Form-Numbers (and with them the entire theory of Forms; see the entry on [Speusippus](../s/speusippus.md)). The position Aristotle ascribes to Xenocrates is more nuanced. The core of it is that Xenocrates’ held that “the Forms and the numbers have the same nature:” that is, Form-Numbers and the mathematical numbers are essentially the same thing (Arist. *Metaph.* M8, 1083b1–8 = fr. 29 IP).
 
 A series of half a dozen passages in the *Metaphysics* can, in consequence of this identification, be associated with Xenocrates (see, e.g., Arist., *Metaph*. M6, 1080b21–30 = frs. 28 IP and 39 IP; M8, 1083b1–8 = fr. 47 IP; M9, 1086a5–11 = fr. 30 IP; N3, 1090b13–1091a5 = fr. 38 IP, although Isnardi Parente is sometimes very minimal in identifying which lines refer explicitly to Xenocrates). From these passages it appears that Xenocrates considered the distinction between Forms and mathematical numbers unnecessary and therefore decided to assimilate the latter to the former, believing that mathematics can be done entirely with Form-Numbers.
 
@@ -131,11 +132,7 @@ Available collections of fragments:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=xenocrates). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/xenocrates/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=xenocrates&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/xenocrates/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=xenocrates" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/xenocrates/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=xenocrates&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/xenocrates/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -143,7 +140,7 @@ Available collections of fragments:
 
 ## Related Entries
 
-Academy, Plato’s | Alexander of Aphrodisias | Aristotle | doxography of ancient philosophy | Plato | Plutarch | Porphyry | Proclus | Sextus Empiricus | Simplicius | Speusippus | Themistius | Theophrastus
+Academy, Plato’s | [Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Aristotle](../a/aristotle.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [Plato](../p/plato.md) | [Plutarch](../p/plutarch.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md) | [Sextus Empiricus](../s/sextus-empiricus.md) | [Simplicius](../s/simplicius.md) | [Speusippus](../s/speusippus.md) | Themistius | [Theophrastus](../t/theophrastus.md)
 
 ### Acknowledgments
 
@@ -175,7 +172,7 @@ As of the 2025 update, Giulia De Cesaris has taken responsibility for updating a
 
 [^dancy-1999]: Dancy, R.M., 1999, “The Categories of Being in Plato’s *Sophist* 255c–e,” *Ancient Philosophy*, 19: 45–72.
 
-[^xenocrates-2021]: –– 2021, “Xenocrates”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/xenocrates/](https://plato.stanford.edu/archives/sum2021/entries/xenocrates/)>.
+[^xenocrates-2021]: –– 2021, “Xenocrates”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/xenocrates/](../x/xenocrates.md)>.
 
 [^de-2023a]: De Cesaris, G., 2023a, “The So-Called Sempiternalism of the Early Academy”, *Méthexis*, 35: 5–28.
 

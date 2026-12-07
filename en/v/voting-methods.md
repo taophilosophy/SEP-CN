@@ -1,4 +1,5 @@
 # Voting Methods
+
 **First published Wed Aug 3, 2011; substantive revision Mon Jun 24, 2019**
 
 *Pacuit, Eric*
@@ -12,7 +13,7 @@ This article introduces and critically examines a number of different voting met
 Suppose that there is a group of 21 voters who need to make a decision about which of four candidates should be elected. Let the names of the candidates be $A$, $B$, $C$ and $D$. Your job, as a social planner, is to determine which of these 4 candidates should win the election given the *opinions* of all the voters. The first step is to elicit the voters’ opinions about the candidates. Suppose that you ask each voter to rank the 4 candidates from best to worst (not allowing ties). The following table summarizes the voters’ rankings of the candidates in this hypothetical election scenario.
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | 3 | $A\s B\s C\s D$ |
 | 5 | $A\s C\s B\s D$ |
 | 7 | $B\s D\s C\s A$ |
@@ -29,7 +30,7 @@ The choice, then, boils down to $B$ and $C$. It turns out that there are good ar
 *Candidate $C$ should win*. Initially, this might seem like an odd choice since both $A$ and $B$ receive more first place votes than $C$ (only 6 voters rank $C$ first while 8 voters rank $A$ first and 7 voters rank $B$ first). However, note how the population would vote in the various two-way elections comparing $C$ with each of the other candidates:
 
 | # Voters | $C$ versus $A$ | $C$ versus $B$ | $C$ versus $D$ |
-| --- | --- | --- | --- |
+| -------- | -------------- | -------------- | -------------- |
 | 3 | $\bA\s \gB\s \bC\s \gD$ | $\gA\s \bB\s \bC\s \gD$ | $\gA\s \gB\s \bC\s \bD$ |
 | 5 | $\bA\s \bC\s \gB\s \gD$ | $\gA\s \bC\s \bB\s \gD$ | $\gA\s \bC\s \gB\s \bD$ |
 | 7 | $\gB\s \gD\s \bC\s \bA$ | $\bB\s \gD\s \bC\s \gA$ | $\gB\s \bD\s \bC\s \gA$ |
@@ -41,7 +42,7 @@ Condorcet’s idea is that $C$ should be declared the winner since she beats eve
 *Candidate $B$ should win*. Consider $B$’s performance in the one-on-one elections.
 
 | # Voters | $B$ versus $A$ | $B$ versus $C$ | $B$ versus $D$ |
-| --- | --- | --- | --- |
+| -------- | -------------- | -------------- | -------------- |
 | 3 | $\bA\s \bB\s \gC\s \gD$ | $\gA\s \bB\s \bC\s \gD$ | $\gA\s \bB\s \gC\s \bD$ |
 | 5 | $\bA\s \gC\s \bB\s \gD$ | $\gA\s \bC\s \bB\s \gD$ | $\gA\s \gC\s \bB\s \bD$ |
 | 7 | $\bB\s \gD\s \gC\s \bA$ | $\bB\s \gD\s \bC\s \gA$ | $\bB\s \bD\s \gC\s \gA$ |
@@ -50,10 +51,10 @@ Condorcet’s idea is that $C$ should be declared the winner since she beats eve
 
 Candidate $B$ performs the same as $C$ in a head-to-head election with $A$, loses to $C$ by only one vote and beats $D$ in a landslide (everyone prefers $B$ over $D$). Borda suggests that we should take into account *all* of these facts when determining which candidate best represents the overall group opinion. To do this, Borda assigns a score to each candidate that reflects how much support he or she has among the electorate. Then, the candidate with the largest score is declared the winner. One way to calculate the score for each candidate is as follows (I will give an alternative method, which is easier to use, in the next section):
 
-- $A$ receives 24 points (8 votes in each of the three head-to-head elections)
-- $B$ receives 44 points (13 points in the competition against $A$, plus 10 in the competition against $C$ plus 21 in the competition against $D$)
-- $C$ receives 38 points (13 points in the competition against $A$, plus 11 in the competition against $B$ plus 14 in the competition against $D$)
-- $D$ receives 20 points (13 points in the competition against $A$, plus 0 in the competition against $B$ plus 7 in the competition against $C$)
+* $A$ receives 24 points (8 votes in each of the three head-to-head elections)
+* $B$ receives 44 points (13 points in the competition against $A$, plus 10 in the competition against $C$ plus 21 in the competition against $D$)
+* $C$ receives 38 points (13 points in the competition against $A$, plus 11 in the competition against $B$ plus 14 in the competition against $D$)
+* $D$ receives 20 points (13 points in the competition against $A$, plus 0 in the competition against $B$ plus 7 in the competition against $C$)
 
 The candidate with the highest score (in this case, $B$) is the one who should be elected.
 
@@ -72,7 +73,7 @@ In this article, I will keep the formal details to a minimum; however, it is use
 Different voting methods require different types of information from the voters as input. The input requested from the voters are called **ballots**. One standard example of a ballot is a **ranking** of the set of candidates. Formally, a ranking of $X$ is a relation $P$ on $X$, where $Y\mathrel{P} Z$ means that “$Y$ is ranked above $Z$,” satisfying three constraints: (1) $P$ is *complete*: any two distinct candidates are ranked (for all candidates $Y$ and $Z$, if $Y\ne Z$, then either $Y\mathrel{P} Z$ or $Z\mathrel{P} Y$); (2) $P$ is *transitive*: if a candidate $Y$ is ranked above a candidate $W$ and $W$ is ranked above a candidate $Z$, then $Y$ is ranked above $Z$ (for all candidates $Y, Z$, and $W$, if $Y\mathrel{P} W$ and $W\mathrel{P} Z$, then $Y\mathrel{P} Z$); and (3) $P$ is *irreflexive*: no candidate is ranked above itself (there is no candidate $Y$ such that $Y\mathrel{P} Y$). For example, suppose that there are three candidates $X =\{A, B, C\}$. Then, the six possible rankings of $X$ are listed in the following table:
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | $n_1$ | $A\s B\s C$ |
 | $n_2$ | $A\s C\s B$ |
 | $n_3$ | $B\s A\s C$ |
@@ -103,7 +104,7 @@ I start with the most widely used method:
 Plurality rule (also called **First Past the Post**) is a very simple method that is widely used despite its many problems. The most pervasive problem is the fact that plurality rule can elect a Condorcet loser. Borda (1784)[^borda-1784] observed this phenomenon in the 18th century (see also the example from Section 1).
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | 1 | $A\s B\s C$ |
 | 7 | $A\s C\s B$ |
 | 7 | $B\s C\s A$ |
@@ -134,14 +135,14 @@ $$\begin{align} \textit{Score}(A)=\ &s_1\times \# \{i\ |\ i \text{ ranks \(A\) f
 Borda count for $n$ alternatives uses scores $(n-1, n-2, \ldots, 0)$ (call $\BS(X)$ the Borda score for candidate $X$). Note that Plurality Rule can be viewed as a scoring rule that assigns 1 point to the first ranked candidate and 0 points to the other candidates. So, the **plurality score** of a candidate $X$ is the number of voters that rank $X$ first. Building on this idea, **$k$-Approval Voting** is a scoring method that gives 1 point to each candidate that is ranked in position $k$ or higher, and 0 points to all other candidates. To illustrate $k$-Approval Voting, consider the following election scenario:
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | 2 | $A\s D\s B\s C$ |
 | 2 | $B\s D\s A\s C$ |
 | 1 | $C\s A\s B\s D$ |
 
-- The winners according to 1-Approval Voting (which is the same as Plurality Rule) are $A$ and $B.$
-- The winner according 2-Approval Voting is $D.$
-- The winners according to 3-Approval Voting are $A$ and $B.$
+* The winners according to 1-Approval Voting (which is the same as Plurality Rule) are $A$ and $B.$
+* The winner according 2-Approval Voting is $D.$
+* The winners according to 3-Approval Voting are $A$ and $B.$
 
 Note that the Condorcet winner is $A$, so none of the above methods *guarantee* that the Condorcet winner is elected (whether $A$ is elected using 1-Approval or 3-Approval depends on the tie-breaking mechanism that is used).
 
@@ -155,13 +156,7 @@ Rather than focusing on the top two candidates, one can also iteratively remove 
 
 The Hare Rule is also called **Ranked-Choice Voting**, **Alternative Vote**, and **Instant Runoff**. If there are only three candidates, then the above two voting methods are the same (removing the candidate with the lowest plurality score is the same as keeping the two candidates with highest and second-highest plurality score). The following example shows that they can select different winners when there are more than three candidates:
 
-| # Voters | Ranking |
-| --- | --- |
-| 7 | $A\s B\s C\s D$ |
-| 5 | $B\s C\s D\s A$ |
-| 4 | $D\s B\s C\s A$ |
-| 3 | $C\s D\s A\s B$ |
-| Candidate $A$ is the Plurality with Runoff winner Candidate $D$ is the Hare Rule winner |   |
+<table> <tr> <td># Voters</td><td>Ranking</td></tr> <tr><td>7</td><td>$A\s B\s C\s D$</td></tr> <tr><td>5</td><td>$B\s C\s D\s A$</td></tr> <tr><td>4</td><td>$D\s B\s C\s A$</td></tr> <tr><td>3</td><td>$C\s D\s A\s B$</td></tr> <tr class="rule-above"><td colspan="2" class="small">Candidate $A$ is the Plurality with Runoff winner<br /> Candidate $D$ is the Hare Rule winner<br /> </td></tr> </table>
 
 Candidate $A$ is the Plurality with Runoff winner: Candidates $A$ and $B$ are the top two candidates, being ranked first by 7 and 5 voters, respectively. In the runoff election (using the rankings from the above table), the groups voting for candidates $C$ and $D$ transfer their support to candidates $B$ and $A,$ respectively, with $A$ winning 10 – 9.
 
@@ -194,7 +189,7 @@ Approval voting forces voters to think about the decision problem differently: T
 Approval voting is a very flexible method. Recall the election scenario illustrating the $k$-Approval Voting methods:
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | 2 | $\underline{A}\s D\s B\s C$ |
 | 2 | $\underline{B}\s D\s A\s C$ |
 | 1 | $\underline{C}\s \underline{A}\s B\s D$ |
@@ -215,16 +210,7 @@ Cumulative Voting and Score Voting are similar. The important difference is that
 
 I conclude this section with an example that illustrates Score Voting and Majority Judgement. Suppose that there are 3 candidates $\{A, B, C\}$, 5 grades $\{0,1,2,3,4\}$ (with the assumption that the larger the number, the higher the grade), and 5 voters. The table below describes an election scenario. The candidates are listed in the first row. Each row describes an assignment of grades to a candidate by a set of voters.
 
-|   | Grade (0–4) for: |   |   |
-| --- | --- | --- | --- |
-| # Voters | $A$ | $B$ | $C$ |
-| 1 | 4 | 3 | 1 |
-| 1 | 4 | 3 | 2 |
-| 1 | 2 | 0 | 3 |
-| 1 | 2 | 3 | 4 |
-| 1 | 1 | 0 | 2 |
-| Mean: | 2.6 | 1.8 | 2.4 |
-| Median: | 2 | 3 | 2 |
+<table> <tr><td></td><td colspan="3" class="smaller">Grade (0&ndash;4) for:</td></tr> <tr class="rule-below"> <td># Voters</td><td>$A$</td><td>$B$</td><td>$C$</td></tr> <tr> <td>1</td><td>4</td><td>3</td><td>1</td></tr> <tr> <td>1</td><td>4</td><td>3</td><td>2</td></tr> <tr> <td>1</td><td>2</td><td>0</td><td>3</td></tr> <tr> <td>1</td><td>2</td><td>3</td><td>4</td></tr> <tr> <td>1</td><td>1</td><td>0</td><td>2</td></tr> <tr class="rule-above"> <td class="smaller">Mean:</td><td>2.6</td><td>1.8</td><td>2.4</td></tr> <tr> <td class="smaller">Median:</td><td>2</td><td>3</td><td>2</td></tr> </table>
 
 The bottom two rows give the mean and median grade for each candidate. Candidate $A$ is the score voting winner with the greatest mean grade, and candidate $B$ is the majority judgement winner with the greatest median grade.
 
@@ -270,16 +256,16 @@ A very common assumption is that a *rational* preference ordering must be *trans
 Condorcet’s original example was more complicated, but the following situation with three voters and three candidates illustrates the phenomenon:
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | 1 | $A\s B\s C$ |
 | 1 | $B\s C\s A$ |
 | 1 | $C\s A\s B$ |
 
 Note that we have:
 
-- Candidate $A$ beats candidate $B$ in a one-on-one election: 2 voters rank $A$ above $B$ compared to 1 voter ranking $B$ above $A$.
-- Candidate $B$ beats candidate $C$ in a one-on-one election: 2 voters rank $B$ above $C$ compared to 1 voter ranking $C$ above $B$.
-- Candidate $C$ beats candidate $A$ in a one-on-one election: 2 voters rank $C$ above $A$ compared to 1 voter ranking $A$ above $C$.
+* Candidate $A$ beats candidate $B$ in a one-on-one election: 2 voters rank $A$ above $B$ compared to 1 voter ranking $B$ above $A$.
+* Candidate $B$ beats candidate $C$ in a one-on-one election: 2 voters rank $B$ above $C$ compared to 1 voter ranking $C$ above $B$.
+* Candidate $C$ beats candidate $A$ in a one-on-one election: 2 voters rank $C$ above $A$ compared to 1 voter ranking $A$ above $C$.
 
 That is, there is a **majority cycle** $A>_M B >_M C >_M A$. This means that there is no Condorcet winner. This simple, but fundamental observation has been extensively studied (Gehrlein 2006; Schwartz 2018)[^gehrlein-2006][^schwartz-2018].
 
@@ -290,7 +276,7 @@ The Condorcet Paradox shows that there may not always be a Condorcet winner in a
 The example from Section 1 shows that Borda Count is not Condorcet consistent. In fact, this is an instance of a general phenomenon that Fishburn (1974)[^fishburn-1974] called **Condorcet’s other paradox**. Consider the following voting situation with 81 voters and three candidates from Condorcet 1785.
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | 30 | $A\s B\s C$ |
 | 1 | $A\s C\s B$ |
 | 29 | $B\s A\s C$ |
@@ -333,7 +319,7 @@ The last method was proposed by Charles Dodgson (better known by the pseudonym L
 These voting methods (and the other Condorcet consistent methods) guarantee that a Condorcet winner, if one exists, will be elected. But, *should* a Condorcet winner be elected? Many people argue that there is something amiss with a voting method that does not always elect a Condorcet winner (if one exists). The idea is that a Condorcet winner best reflects the *overall group opinion* and is stable in the sense that it will defeat any challenger in a one-on-one contest using Majority Rule. The most persuasive argument that the Condorcet winner should not always be elected comes from the work of Donald Saari (1995, 2001)[^saari-1995][^saari-2001]. Consider again Condorcet’s example of 81 voters.
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | 30 | $A\s B\s C$ |
 | 1 | $A\s C\s B$ |
 | 29 | $B\s A\s C$ |
@@ -351,16 +337,7 @@ $$ B >_{\Borda} A >_{\Borda} C. $$
 
 However, there is an argument that candidate $B$ is the best choice for this electorate. Saari’s central observation is to note that the 81 voters can be divided into three groups:
 
-|   | # Voters | Ranking |
-| --- | --- | --- |
-|   | 10 | $A\s B\s C$ |
-| Group 1 | 10 | $B\s C\s A$ |
-|   | 10 | $C\s A\s B$ |
-|   | 1 | $A\s C\s B$ |
-| Group 2 | 1 | $C\s B\s A$ |
-|   | 1 | $B\s A\s C$ |
-| Group 3 | 20 | $A\s B\s C$ |
-| 28 | $B\s A\s C$ |   |
+<table> <tr> <td> </td><td># Voters</td><td>Ranking</td></tr> <tr><td></td><td>10</td><td>$A\s B\s C$</td></tr> <tr><td>Group 1</td><td>10</td><td>$B\s C\s A$</td></tr> <tr class="rule-below"><td></td><td>10</td><td>$C\s A\s B$</td></tr> <tr><td></td><td>1</td><td>$A\s C\s B$</td></tr> <tr><td>Group 2</td><td>1</td><td>$C\s B\s A$</td></tr> <tr class="rule-below"><td></td><td>1</td><td>$B\s A\s C$</td></tr> <tr><td rowspan="2">Group 3</td><td>20</td><td>$A\s B\s C$</td></tr> <tr class="rule-below"><td>28</td><td>$B\s A\s C$</td></tr> </table>
 
 Groups 1 and 2 constitute majority cycles with the voters evenly distributed among the three possible rankings. Such profiles are called **Condorcet components**. These profiles form a perfect symmetry among the rankings. So, within each of these groups, it is natural to assume that the voters’ opinions cancel each other out; therefore, the decision should depend only on the voters in group 3. In group 3, candidate $B$ is the clear winner.
 
@@ -370,14 +347,7 @@ Balinski and Laraki (2010, pgs. 74–83) have an interesting spin on Saari’s a
 
 A voting method is **monotonic** provided that receiving more support from the voters is always better for a candidate. There are different ways to make this idea precise (see Fishburn, 1982, Sanver and Zwicker, 2012, and Felsenthal and Tideman, 2013)[^felsenthal-2013][^fishburn-1982][^sanver-2012]. For instance, moving up in the rankings should not adversely affect a candidate’s chances to win an election. It is easy to see that Plurality Rule is monotonic in this sense: The more voters that rank a candidate first, the better chance the candidate has to win. Surprisingly, there are voting methods that do not satisfy this natural property. The most well-known example is Plurality with Runoff. Consider the two scenarios below. Note that the only difference between the them is the ranking of the fourth group of voters. This group of two voters ranks $B$ above $A$ above $C$ in scenario 1 and swaps $B$ and $A$ in scenario 2 (so, $A$ is now their top-ranked candidate; $B$ is ranked second; and $C$ is still ranked third).
 
-| # Voters | *Scenario 1* Ranking | *Scenario 2* Ranking |
-| --- | --- | --- |
-| 6 | $A\s B\s C$ | $A\s B\s C$ |
-| 5 | $C\s A\s B$ | $C\s A\s B$ |
-| 4 | $B\s C\s A$ | $B\s C\s A$ |
-| 2 | $\bB\s \bA\s C$ | $\bA\s \bB\s C$ |
-| *Scenario 1*: Candidate $A$ is the Plurality with Runoff winner |   |   |
-| *Scenario 2*: Candidate $C$ is the Plurality with Runoff winner |   |   |
+<table> <tr><td># Voters</td> <td><span class="smaller"><em>Scenario 1</em></span><br />Ranking</td> <td><span class="smaller"><em>Scenario 2</em></span><br />Ranking</td></tr> <tr><td>6</td> <td>$A\s B\s C$</td> <td>$A\s B\s C$</td> </tr> <tr><td>5</td> <td>$C\s A\s B$</td> <td>$C\s A\s B$</td> </tr> <tr><td>4</td> <td>$B\s C\s A$</td> <td>$B\s C\s A$</td> </tr> <tr><td>2</td> <td>$\bB\s \bA\s C$</td> <td>$\bA\s \bB\s C$</td> </tr> <tr class="rule-above"><td colspan="3" class="smaller"><em>Scenario 1</em>: Candidate $A$ is the Plurality with Runoff winner</td></tr> <tr><td colspan="3" class="smaller"><em>Scenario 2</em>: Candidate $C$ is the Plurality with Runoff winner</td> </tr> </table>
 
 In scenario 1, candidates $A$ and $B$ both have a plurality score of 6 while candidate $C$ has a plurality score of 5. So, $A$ and $B$ move on to the runoff election. Assuming the voters do not change their rankings, the 5 voters that rank $C$ transfer their support to candidate $A$, giving her a total of 11 to win the runoff election. However, in scenario 2, even after moving up in the rankings of the fourth group ($A$ is now ranked first by this group), candidate $A$ does *not* win this election. In fact, by trying to give more support to the winner of the election in scenario 1, rather than solidifying $A$’s win, the last group’s least-preferred candidate ended up winning the election! The problem arises because in scenario 2, candidates $A$ and $B$ are swapped in the last group’s ranking. This means that $A$’s plurality score increases by 2 and $B$’s plurality score decreases by 2. As a consequence, $A$ and $C$ move on to the runoff election rather than $A$ and $B$. Candidate $C$ wins the runoff election with 9 voters that rank $C$ above $A$ compared to 8 voters that rank $A$ above $C$.
 
@@ -389,23 +359,11 @@ In this section, I discuss two related paradoxes that involve changes to the pop
 
 **No-Show Paradox**: One way that a candidate may receive “more support” is to have more voters show up to an election that support them. Voting methods that do not satisfy this version of monotonicity are said to be susceptible to the **no-show paradox** (Fishburn and Brams 1983)[^fishburn-1983]. Suppose that there are 3 candidates and 11 voters with the following rankings:
 
-| # Voters | Ranking |
-| --- | --- |
-| 4 | $A\s B\s C$ |
-| 3 | $B\s C\s A$ |
-| 1 | $C\s A\s B$ |
-| 3 | $C\s B\s A$ |
-| Candidate $C$ is the Plurality with Runoff winner |   |
+<table> <tr> <td># Voters</td><td>Ranking</td></tr> <tr><td>4</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s C\s A$</td></tr> <tr><td>1</td><td>$C\s A\s B$</td></tr> <tr><td>3</td><td>$C\s B\s A$</td></tr> <tr class="rule-above"><td colspan="2" class="smaller">Candidate $C$ is the <br />Plurality with Runoff winner</td> </tr> </table>
 
 In the first round, candidates $A$ and $C$ are both ranked first by 4 voters while $B$ is ranked first by only 3 voters. So, $A$ and $C$ move to the runoff round. In this round, the voters in the second column transfer their votes to candidate $C$, so candidate $C$ is the winner beating $A$ 7-4. Suppose that 2 voters in the first group do not show up to the election:
 
-| # Voters | Ranking |
-| --- | --- |
-| $\mathbf{2}$ | $A\s B\s C$ |
-| 3 | $B\s C\s A$ |
-| 1 | $C\s A\s B$ |
-| 3 | $C\s B\s A$ |
-| Candidate $B$ is the Plurality with Runoff winner |   |
+<table> <tr> <td># Voters</td><td>Ranking</td></tr> <tr><td>$\mathbf{2}$</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s C\s A$</td></tr> <tr><td>1</td><td>$C\s A\s B$</td></tr> <tr><td>3</td><td>$C\s B\s A$</td></tr> <tr class="rule-above"><td colspan="2" class="smaller">Candidate $B$ is the <br />Plurality with Runoff winner</td> </tr> </table>
 
 In this election, candidate $A$ has the lowest plurality score in the first round, so candidates $B$ and $C$ move to the runoff round. The first group’s votes are transferred to $B$, so $B$ is the winner beating $C$ 5-4. Since the 2 voters that did not show up to this election rank $B$ above $C$, they prefer the outcome of the second election in which they did not participate!
 
@@ -417,16 +375,7 @@ See Perez 2001, Campbell and Kelly 2002, Jimeno et al. 2009, Duddy 2014, Brandt 
 
 **Multiple Districts Paradox**: Suppose that a population is divided into districts. If a candidate wins each of the districts, one would expect that candidate to win the election over the entire population of voters (assuming that the two districts divide the set of voters into disjoint sets). This is certainly true for Plurality Rule: If a candidate is ranked first by the most voters in each of the districts, then that candidate will also be ranked first by a the most voters over the entire population. Interestingly, this is not true for all voting methods (Fishburn and Brams 1983)[^fishburn-1983]. The example below illustrates the paradox for Coombs Rule.
 
-|   | # Voters | Ranking |
-| --- | --- | --- |
-| District 1 | 3 | $A\s B\s C$ |
-| 3 | $B\s C\s A$ |   |
-| 3 | $C\s A\s B$ |   |
-| 1 | $C\s B\s A$ |   |
-| District 2 | 2 | $A\s B\s C$ |
-| 3 | $B\s A\s C$ |   |
-| District 1: Candidate $B$ is the Coombs winner |   |   |
-| District 2: Candidate $B$ is the Coombs winner |   |   |
+<table> <tr><td></td><td># Voters</td><td>Ranking</td></tr> <tr><td rowspan="4">District 1</td><td>3</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s C\s A$</td></tr> <tr><td>3</td><td>$C\s A\s B$</td></tr> <tr><td>1</td><td>$C\s B\s A$</td></tr> <tr class="rule-above"><td rowspan="2">District 2</td><td>2</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s A\s C$</td></tr> <tr class="rule-above"><td colspan="3" class="smaller">District 1: Candidate $B$ is the Coombs winner</td></tr> <tr><td colspan="3" class="smaller">District 2: Candidate $B$ is the Coombs winner</td> </tr> </table>
 
 Candidate $B$ wins both districts:
 
@@ -436,14 +385,7 @@ Candidate $B$ wins both districts:
 
 Combining the two districts gives the following table:
 
-|   | # Voters | Ranking |
-| --- | --- | --- |
-| Districts 1 + 2 | 5 | $A\s B\s C$ |
-| 3 | $B\s C\s A$ |   |
-| 3 | $C\s A\s B$ |   |
-| 1 | $C\s B\s A$ |   |
-| 3 | $B\s A\s C$ |   |
-| Candidate $A$ is the Coombs winner |   |   |
+<table> <tr><td></td><td># Voters</td><td>Ranking</td></tr> <tr><td rowspan="5">Districts 1 + 2&nbsp;</td><td>5</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s C\s A$</td></tr> <tr><td>3</td><td>$C\s A\s B$</td></tr> <tr><td>1</td><td>$C\s B\s A$</td></tr> <tr><td>3</td><td>$B\s A\s C$</td></tr> <tr class="rule-above"><td colspan="3" class="smaller"> Candidate $A$ is the Coombs winner</td> </tr> </table>
 
 There are 15 total voters in the combined districts. None of the candidates are ranked first by 8 or more of the voters. Candidate $C$ receives the most last-place votes, so is eliminated in the first round. In the second round, candidate $A$ is beats candidate $B$ by 1 vote (8 voters rank $A$ above $B$ and 7 voters rank $B$ above $A$), and so is declared the winner. Thus, even though $B$ wins both districts, candidate $A$ wins the election when the districts are combined.
 
@@ -451,13 +393,7 @@ The other voting methods that are susceptible to the multiple-districts paradox 
 
 Suppose that $V$ is a voting method that always selects the Condorcet winner (if one exists) and that $V$ is not susceptible to the multiple-districts paradox. This means that if a candidate $X$ is among the winners according to $V$ in each of two districts, then $X$ must be among the winners according to $V$ in the combined districts. Consider the following two districts.
 
-|   | # Voters | Ranking |
-| --- | --- | --- |
-| District 1 | 2 | $A\s B\s C$ |
-| 2 | $B\s C\s A$ |   |
-| 2 | $C\s A\s B$ |   |
-| District 2 | 1 | $A\s B\s C$ |
-| 2 | $B\s A\s C$ |   |
+<table> <tr><td></td><td># Voters</td><td>Ranking</td></tr> <tr><td rowspan="3">District 1</td><td>2</td><td>$A\s B\s C$</td></tr> <tr><td>2</td><td>$B\s C\s A$</td></tr> <tr><td>2</td><td>$C\s A\s B$</td></tr> <tr class="rule-above"><td rowspan="2">District 2</td><td>1</td><td>$A\s B\s C$</td> </tr> <tr><td>2</td><td>$B\s A\s C$</td> </tr> </table>
 
 Note that in district 2 candidate $B$ is the Condorcet winner, so must be the only winner according to $V$. In district 1, there are no Condorcet winners. If candidate $B$ is among the winners according to $V$, then, in order to not be susceptible to the multiple districts paradox, $B$ must be among the winners in the combined districts. In fact, since $B$ is the only winner in district 2, $B$ must be the only winner in the combined districts. However, in the combined districts, candidate $A$ is the Condorcet winner, so must be the (unique) winner according to $V$. This is a contradiction, so $B$ cannot be among the winners according to $V$ in district 1. A similar argument shows that neither $A$ nor $C$ can be among the winners according to $V$ in district 1 by swapping $A$ and $B$ in the first case and $B$ with $C$ in the second case in the rankings of the voters in district 2. Since $V$ must assign at least one winner to every profile, this is a contradiction; and so, $V$ is susceptible to the multiple districts paradox.
 
@@ -468,7 +404,7 @@ One last comment about this paradox: It is an example of a more general phenomen
 The paradox discussed in this section, first introduced by Brams, Kilgour and Zwicker (1998), has a somewhat different structure from the paradoxes discussed above. Voters are taking part in a *referendum*, where they are asked their opinion directly about various propositions (cf. the discussion of Quadratic Voting and Liquid Democracy in Section 2.3). So, voters must select either “yes” (Y) or “no” (N) for each proposition. Suppose that there are 13 voters who cast the following votes for the three propositions (so voters can cast one of eight possible votes):
 
 | # Voters | Propositions |
-| --- | --- |
+| -------- | ------------ |
 | 1 | YYY |
 | 1 | YYN |
 | 1 | YNY |
@@ -490,23 +426,13 @@ A similar issue is raised by **Anscombe’s paradox** (Anscombe 1976)[^anscombe-
 
 This phenomenon is illustrated by the following example with five voters voting on three different issues (the voters either vote ‘yes’ or ‘no’ on the different issues).
 
-|   | Issue 1 | Issue 2 | Issue 3 |
-| --- | --- | --- | --- |
-| Voter 1 | yes | yes | no |
-| Voter 2 | no | no | no |
-| Voter 3 | no | yes | yes |
-| Voter 4 | yes | no | yes |
-| Voter 5 | yes | no | yes |
-| Majority: | yes | no | yes |
+<table> <tr><td></td><td>Issue 1</td><td>Issue 2</td><td>Issue 3</td></tr> <tr><td>Voter 1</td><td>yes</td><td>yes</td><td>no</td></tr> <tr><td>Voter 2</td><td>no</td><td>no</td><td>no</td></tr> <tr><td>Voter 3</td><td>no</td><td>yes</td><td>yes</td></tr> <tr><td>Voter 4</td><td>yes</td><td>no</td><td>yes</td></tr> <tr><td>Voter 5</td><td>yes</td><td>no</td><td>yes</td></tr> <tr class="rule-above"><td class="smaller">Majority: </td><td>yes</td><td>no</td><td>yes</td> </tr> </table>
 
 However, a majority of the voters (voters 1, 2 and 3) do *not* support the majority outcome on a majority of the issues (note that voter 1 does not support the majority outcome on issues 2 and 3; voter 2 does not support the majority outcome on issues 1 and 3; and voter 3 does not support the majority outcome on issues 1 and 2)!
 
 The issue is more interesting when the voters do not vote directly on the issues, but on candidates that take positions on the different issues. Suppose there are two candidates $A$ and $B$ who take the following positions on the three issues:
 
-|   | Issue 1 | Issue 2 | Issue 3 |
-| --- | --- | --- | --- |
-| Candidate $A$ | yes | no | yes |
-| Candidate $B$ | no | yes | no |
+<table> <tr><td></td><td>Issue 1</td><td>Issue 2</td><td>Issue 3</td></tr> <tr><td>Candidate $A$</td><td>yes</td><td>no</td><td>yes</td></tr> <tr><td>Candidate $B$</td><td>no</td><td>yes</td><td>no</td></tr> </table>
 
 Candidate $A$ takes the majority position, agreeing with a majority of the voters on each issue, and candidate $B$ takes the opposite, minority position. Under the natural assumption that voters will vote for the candidate who agrees with their position on a majority of the issues, candidate $B$ will win the election (each of the voters 1, 2 and 3 agree with $B$ on two of the three issues, so $B$ wins the election 3–2)! This version of the paradox is known as **Ostrogorski’s Paradox** (Ostrogorski 1902). See Kelly 1989; Rae and Daudt 1976; Wagner 1983, 1984; and Saari 2001, Section 4.6, for analyses of this paradox, and Pigozzi 2005 for the relationship with the judgement aggregation literature (List 2013, Section 5)[^list-2013][^list-2013-2].
 
@@ -519,7 +445,7 @@ In the discussion above, I have assumed that voters select ballots *sincerely*. 
 There are two general types of manipulation that can be studied in the context of voting. The first is manipulation by a moderator or outside party that has the authority to set the agenda or select the voting method that will be used. So, the outcome of an election is not manipulated from within by unhappy voters, but, rather, it is *controlled* by an outside authority figure. To illustrate this type of control, consider a population with three voters whose rankings of four candidates are given in the table below:
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | 1 | $B\s D\s C\s A$ |
 | 1 | $A\s B\s D\s C$ |
 | 1 | $C\s A\s B\s D$ |
@@ -528,15 +454,7 @@ Note that everyone prefers candidate $B$ over candidate $D$. Nonetheless, a mode
 
 A second type of manipulation focuses on how the voters themselves can manipulate the outcome of an election by *misrepresenting* their preferences. Consider the following two election scenarios with 7 voters and 3 candidates:
 
-| # Voters | *Scenario 1* Ranking | *Scenario 2* Ranking |
-| --- | --- | --- |
-| 1 | $C\s D\s B\s A$ | $C\s D\s B\s A$ |
-| 1 | $B\s A\s C\s D$ | $B\s A\s C\s D$ |
-| 1 | $A\s \bC\s \bB\s \bD$ | $A\s \bB\s \bD\s \bC$ |
-| 1 | $A\s C\s D\s B$ | $A\s C\s D\s B$ |
-| 1 | $D\s C\s A\s B$ | $D\s C\s A\s B$ |
-| *Scenario 1*: Candidate $C$ is the Borda winner ($\BS(A)=9, \BS(B)=5, \BS(C)=10$, and $\BS(D)=6$) |   |   |
-| *Scenario 2*: Candidate $A$ is the Borda winner ($\BS(A)=9, \BS(B)=6, \BS(C)=8$, and $\BS(D)=7$) |   |   |
+<table> <tr><td># Voters</td><td><span class="smaller"><em>Scenario 1</em></span><br />Ranking</td> <td><span class="smaller"><em>Scenario 2</em></span><br />Ranking</td></tr> <tr><td>1</td><td>$C\s D\s B\s A$</td> <td>$C\s D\s B\s A$</td></tr> <tr><td>1</td><td>$B\s A\s C\s D$</td> <td>$B\s A\s C\s D$</td> </tr> <tr><td>1</td><td>$A\s \bC\s \bB\s \bD$</td> <td>$A\s \bB\s \bD\s \bC$</td> </tr> <tr><td>1</td><td>$A\s C\s D\s B$</td> <td>$A\s C\s D\s B$</td> </tr> <tr><td>1</td><td>$D\s C\s A\s B$</td> <td>$D\s C\s A\s B$</td> </tr> <tr class="rule-above"><td colspan="3" class="smaller"><em>Scenario 1</em>: Candidate $C$ is the Borda winner <br /> ($\BS(A)=9, \BS(B)=5, \BS(C)=10$, and $\BS(D)=6$)</td></tr> <tr><td colspan="3" class="smaller"><em>Scenario 2</em>: Candidate $A$ is the Borda winner<br /> ($\BS(A)=9, \BS(B)=6, \BS(C)=8$, and $\BS(D)=7$)</td> </tr> </table>
 
 The only difference between the two election scenarios is that the third voter changed the ranking of the bottom three candidates. In election scenario 1, the third voter has candidate $A$ ranked first, then $C$ ranked second, $B$ ranked third and $D$ ranked last. In election scenario 2, this voter still has $A$ ranked first, but ranks $B$ second, $D$ third and $C$ last. In election scenario 1, candidate $C$ is the Borda Count winner (the Borda scores are $\BS(A)=9, \BS(B)=5, \BS(C)=10$, and $\BS(D)=6$). In the election scenario 2, candidate $A$ is the Borda Count winner (the Borda scores are $\BS(A)=9, \BS(B)=6, \BS(C)=8$, and $\BS(D)=7$). According to her ranking in election scenario 1, this voter prefers the outcome in election scenario 2 (candidate $A$, the Borda winner in election scenario 2, is ranked above candidate $C$, the Borda winner in election scenario 1). So, if we assume that election scenario 1 represents the “true” preferences of the electorate, it is in the interest of the third voter to misrepresent her preferences as in election scenario 2. This is an instance of a general result known as the **Gibbard-Satterthwaite Theorem** (Gibbard 1973; Satterthwaite 1975)[^gibbard-1973][^satterthwaite-1975]: Under natural assumptions, there is no voting method that *guarantees* that voters will choose their ballots sincerely (for a precise statement of this theorem see Theorem 3.1.2 from Taylor 2005 or Section 3.3 of List 2013)[^list-2013][^list-2013-2][^taylor-2005].
 
@@ -559,7 +477,7 @@ These properties ensure that the outcome of an election depends only on the vote
 These are natural properties to impose on any voting method. A surprising consequence of these properties is that they rule out another natural property that one may want to impose: Say that a voting method is **resolute** if the method always selects one winner (i.e., there are no ties). Suppose that $V$ is a voting method that requires voters to rank the candidates and that there are at least 3 candidates and enough voters to form a Condorcet component (a profile generating a majority cycle with voters evenly distributed among the different rankings). First, consider the situation when there are exactly 3 candidates (in this case, we do not need to assume Unanimity). Divide the set of voters into three groups of size $n$ and consider the Condorcet component:
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | $n$ | $A\s B\s C$ |
 | $n$ | $B\s C\s A$ |
 | $n$ | $C\s A\s B$ |
@@ -567,7 +485,7 @@ These are natural properties to impose on any voting method. A surprising conseq
 By Universal Domain and resoluteness, $V$ must select exactly one of $A$, $B$, or $C$ as the winner. Assume that $V$ select $A$ as the winner (the argument when $V$ selects the other candidates is similar). Now, consider the profile in which every voter swaps candidate $A$ and $B$ in their rankings:
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | $n$ | $B\s A\s C$ |
 | $n$ | $A\s C\s B$ |
 | $n$ | $C\s B\s A$ |
@@ -575,7 +493,7 @@ By Universal Domain and resoluteness, $V$ must select exactly one of $A$, $B$, o
 By Neutrality and Universal Domain, $V$ must elect candidate $B$ in this election scenario. Now, consider the profile in which every voter in the above election scenario swaps candidates $B$ and $C$:
 
 | # Voters | Ranking |
-| --- | --- |
+| -------- | ------- |
 | $n$ | $C\s A\s B$ |
 | $n$ | $A\s B\s C$ |
 | $n$ | $B\s C\s A$ |
@@ -600,13 +518,7 @@ Note that focusing on voting methods that limit the information required from th
 
 This means that if the voters’ rankings of two candidates $A$ and $B$ are the same in two different election scenarios, then the social rankings of $A$ and $B$ must be the same. This is a very strong property that has been extensively criticized (see Gaertner, 2006, for pointers to the relevant literature, and Cato, 2014, for a discussion of generalizations of this property)[^cato-2014][^gaertner-2006]. It is beyond the scope of this article to go into detail about the proof and the ramifications of Arrow’s theorem (see Morreau, 2014, for this discussion)[^morreau-2014], but I note that many of the voting methods we have discussed do not satisfy the above property. A striking example of a voting method that does not satisfy Independence of Irrelevant Alternatives is Borda Count. Consider the following two election scenarios:
 
-| # Voters | *Scenario 1* Ranking | *Scenario 2* Ranking |
-| --- | --- | --- |
-| 3 | $A\s B\s C\s \bX$ | $A\s B\s C\s \bX$ |
-| 2 | $B\s C\s A\s \bX$ | $B\s C\s \bX\s A$ |
-| 2 | $C\s A\s B\s \bX$ | $C\s \bX\s A\s B$ |
-| *Scenario 1*: The Borda ranking is $A >_{\Borda} B >_{\Borda} C >_{\Borda} X$ ($\BS(A)=15$, $\BS(B)=14$, $\BS(C)=13$, and $\BS(X)=0$) |   |   |
-| *Scenario 2*: The Borda ranking is $C >_{\Borda} B >_{\Borda} A >_{\Borda} X$ ($\BS(A)=11$, $\BS(B)=12$, $\BS(C)=13$, and $\BS(X)=6$) |   |   |
+<table> <tr><td># Voters</td> <td><span class="smaller"><em>Scenario 1</em></span><br />Ranking</td> <td><span class="smaller"><em>Scenario 2</em></span><br />Ranking</td></tr> <tr><td>3</td><td>$A\s B\s C\s \bX$</td> <td>$A\s B\s C\s \bX$</td> </tr> <tr><td>2</td><td>$B\s C\s A\s \bX$</td> <td>$B\s C\s \bX\s A$</td> </tr> <tr><td>2</td><td>$C\s A\s B\s \bX$</td> <td>$C\s \bX\s A\s B$</td> </tr> <tr class="rule-above"><td colspan="3" class="smaller"><em>Scenario 1</em>: The Borda ranking is $A &gt;_{\Borda} B &gt;_{\Borda} C &gt;_{\Borda} X$ <br /> ($\BS(A)=15$, $\BS(B)=14$, $\BS(C)=13$, and $\BS(X)=0$)</td></tr> <tr><td colspan="3" class="smaller"><em>Scenario 2</em>: The Borda ranking is $C &gt;_{\Borda} B &gt;_{\Borda} A &gt;_{\Borda} X$ <br /> ($\BS(A)=11$, $\BS(B)=12$, $\BS(C)=13$, and $\BS(X)=6$)</td> </tr> </table>
 
 Notice that the relative rankings of candidates $A$, $B$ and $C$ are the same in both election scenarios. In the election scenario 2, the ranking of candidate $X$, that is uniformly ranked in last place in election scenario 1, is changed. The ranking according to the Borda score of the candidates in election scenario 1 puts $A$ first with 15 points, $B$ second with 14 points, $C$ third with 13 points, and $X$ last with 0 points. In election scenario 2, the ranking of $A$, $B$ and $C$ is reversed: Candidate $C$ is first with 13 voters; candidate $B$ is second with 12 points; candidate $A$ is third with 11 points; and candidate $X$ is last with 6 points. So, even though the relative rankings of candidates $A$, $B$ and $C$ do not differ in the two election scenarios, the position of candidate $X$ in the voters’ rankings reverses the Borda rankings of these candidates.
 
@@ -640,12 +552,12 @@ Note that Approval Voting satisfies Neutrality even though it is not listed as o
 
 Myerson (1995)[^myerson-1995] introduced a general framework for characterizing *abstract scoring rules* that include Borda Count and Approval Voting as examples. The key idea is to think of a ballot, called a **signal** or a **vote**, as a function from candidates to a set $\mathcal{V}$, where $\mathcal{V}$ is a set of numbers. That is, the set of ballots is a subset of $\mathcal{V}^X$ (the set of functions from $X$ to $\mathcal{V}$). Then, an anonymous profile of signals assigns a score to each candidate $X$ by summing the numbers assigned to $X$ by each voter. This allows us to define voting methods by specifying the set of ballots:
 
-- Plurality Rule: The ballots are functions assigning 0 or 1 to the candidates such that exactly one candidate is assigned 1: $\{v\ |\ v\in \{0,1\}^X$ and there is an $A\in X$ such that $v(A)=1$ and for all $B$, if $B\ne A$, then $v(B)=0\}$
-- Approval Voting: The ballots are functions assigning 0 or 1 to the candidates: $\{v\ |\ v\in \{0,1\}^X \}$
-- Borda Count: The ballots are functions assigning numbers from the set $\{\#X, \#X-1,\ldots,0\}$ such that each candidate is assigned exactly one of the numbers: $\{v\ |\ v\in\{\# X, \# X - 1, \ldots, 0\}^X$ such that $v$ is a bijection$\}$
-- Range Voting: The ballots are assignments of real numbers between 0 and 1 to candidates: $[0,1]^X = \{v \ |\ v:X\rightarrow [0,1] \}$
-- Cumulative Voting: The ballots are assignments of real numbers between 0 and 1 to candidates such that the assignments sum to 1: $ \{v \ |\ v\in [0,1]^X$ and $\sum_{A\in X} v(A)=1\}$
-- Formal Utilitarian: The ballots are assignments of real numbers to candidates: $\mathbb{R}^X = \{v \ |\ v:X\rightarrow\mathbb{R}\}$.
+* Plurality Rule: The ballots are functions assigning 0 or 1 to the candidates such that exactly one candidate is assigned 1: $\{v\ |\ v\in \{0,1\}^X$ and there is an $A\in X$ such that $v(A)=1$ and for all $B$, if $B\ne A$, then $v(B)=0\}$
+* Approval Voting: The ballots are functions assigning 0 or 1 to the candidates: $\{v\ |\ v\in \{0,1\}^X \}$
+* Borda Count: The ballots are functions assigning numbers from the set $\{\#X, \#X-1,\ldots,0\}$ such that each candidate is assigned exactly one of the numbers: $\{v\ |\ v\in\{\# X, \# X - 1, \ldots, 0\}^X$ such that $v$ is a bijection$\}$
+* Range Voting: The ballots are assignments of real numbers between 0 and 1 to candidates: $[0,1]^X = \{v \ |\ v:X\rightarrow [0,1] \}$
+* Cumulative Voting: The ballots are assignments of real numbers between 0 and 1 to candidates such that the assignments sum to 1: $ \{v \ |\ v\in [0,1]^X$ and $\sum_{A\in X} v(A)=1\}$
+* Formal Utilitarian: The ballots are assignments of real numbers to candidates: $\mathbb{R}^X = \{v \ |\ v:X\rightarrow\mathbb{R}\}$.
 
 Myerson (1995)[^myerson-1995] showed that an abstract voting rule is an abstract scoring rule if and only if it satisfies Reinforcement, Universal Domain (i.e. it is defined for all anonymous profiles), a version of the Neutrality property (adapted to the more abstract setting), and the Continuity property, which is called **Overwhelming Majority**. Pivato (2013)[^pivato-2013][^pivato-2013-2] generalizes this result, and Gaertner and Xu (2012) provide a related characterization result (using different properties). Pivato (2014)[^pivato-2014] characterizes Formal Utilitarian and Range Voting within the class of abstract scoring rules, and Mace (2018)[^mace-2018] extends this approach to cover a wider class of grading voting methods (including Majority Judgement).
 
@@ -703,11 +615,11 @@ The most striking results can be found in the work of Michael Regenwetter and hi
 
 My objective in this article has been to introduce different voting methods and to highlight key results and issues that facilitate comparisons between the voting methods. To dive more into the details of the topics introduced in this article, see Saari 2001, 2008, Nurmi 1998, Brams and Fishburn 2002, Zwicker 2012, and the collection of articles in Felsenthal and Machover 2012. Some important topics related to the study of voting methods not discussed in this article include:
 
-- Saari’s influential geometric approach to study of voting methods and paradoxes (Saari 1995)[^saari-1995];
-- The study of measures of *voting power*: the probability that a single voter is decisive in an election (Gelman et al. 2002; Felsenthal and Machover 1998)[^felsenthal-1998][^gelman-2002];
-- The study of *probabilistic* voting methods: a voting method in which the output is a lottery over the set of candidates rather than a ranking or set of candidates (Brandt 2017)[^brandt-2017][^brandt-2017-2];
-- Questions about whether it is rational to vote in an election (Brennan 2016)[^brennan-2016]; and
-- The study of methods for ensuring fair and proportional representation (Balinksi and Young 1982; Pukelsheim 2017)[^pukelsheim-2017].
+* Saari’s influential geometric approach to study of voting methods and paradoxes (Saari 1995)[^saari-1995];
+* The study of measures of *voting power*: the probability that a single voter is decisive in an election (Gelman et al. 2002; Felsenthal and Machover 1998)[^felsenthal-1998][^gelman-2002];
+* The study of *probabilistic* voting methods: a voting method in which the output is a lottery over the set of candidates rather than a ranking or set of candidates (Brandt 2017)[^brandt-2017][^brandt-2017-2];
+* Questions about whether it is rational to vote in an election (Brennan 2016)[^brennan-2016]; and
+* The study of methods for ensuring fair and proportional representation (Balinksi and Young 1982; Pukelsheim 2017)[^pukelsheim-2017].
 
 Finally, consult List 2013 and Morreau 2014 for a discussion of broader issues in theory of social choice.
 
@@ -717,28 +629,24 @@ Finally, consult List 2013 and Morreau 2014 for a discussion of broader issues i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=voting-methods). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/voting-methods/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=voting-methods&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/voting-methods/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=voting-methods" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/voting-methods/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=voting-methods&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/voting-methods/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Lalley, S. and E. G. Weyl, 2018b, “Nash Equilibria for Quadratic Voting,” available at SSRN: [https://ssrn.com/abstract=2488763](https://ssrn.com/abstract=2488763)
-- Three videos created by Donald Saari for the 2008 Mathematics Awareness Month which had the theme “mathematics of voting”:
-- [Mathematics of Voting](http://www.math.uci.edu/~dsaari/Mathematics%20of%20voting.mov)
-- [Creating Voting Paradoxes](http://www.math.uci.edu/~dsaari/Creating%20Voting%20Paradoxes.mov)
-- [What Causes Voting Paradoxes](http://www.math.uci.edu/~dsaari/what_causes_voting_paradoxes.mov)
-- [The Center for Election Science](https://www.electionscience.org/), organization devoted to the promoting the use of Approval Voting in elections.
-- [PrefLib: A Library for Preferences](http://www.preflib.org/), data sets including ballots from real elections and python tools for generating election scenarios.
-- [The Center for Range Voting](http://rangevoting.org/), blog promoting the use Score Voting.
-- [Tweak the Vote](https://www.wnycstudios.org/story/tweak-vote), Radiolab show discussing some of the voting methods discussed in the entry.
-- [Pioneer Press opinion piece arguing in favor of using the Hare system](https://www.twincities.com/2017/04/14/kevin-zollman-dont-return-to-the-democratic-dark-ages-keep-ranked-voting/), by Kevin Zollman.
+* Lalley, S. and E. G. Weyl, 2018b, “Nash Equilibria for Quadratic Voting,” available at SSRN: [https://ssrn.com/abstract=2488763](https://ssrn.com/abstract=2488763)
+* Three videos created by Donald Saari for the 2008 Mathematics Awareness Month which had the theme “mathematics of voting”:
+* [Mathematics of Voting](http://www.math.uci.edu/~dsaari/Mathematics%20of%20voting.mov)
+* [Creating Voting Paradoxes](http://www.math.uci.edu/~dsaari/Creating%20Voting%20Paradoxes.mov)
+* [What Causes Voting Paradoxes](http://www.math.uci.edu/~dsaari/what_causes_voting_paradoxes.mov)
+* [The Center for Election Science](https://www.electionscience.org/), organization devoted to the promoting the use of Approval Voting in elections.
+* [PrefLib: A Library for Preferences](http://www.preflib.org/), data sets including ballots from real elections and python tools for generating election scenarios.
+* [The Center for Range Voting](http://rangevoting.org/), blog promoting the use Score Voting.
+* [Tweak the Vote](https://www.wnycstudios.org/story/tweak-vote), Radiolab show discussing some of the voting methods discussed in the entry.
+* [Pioneer Press opinion piece arguing in favor of using the Hare system](https://www.twincities.com/2017/04/14/kevin-zollman-dont-return-to-the-democratic-dark-ages-keep-ranked-voting/), by Kevin Zollman.
 
 ## Related Entries
 
-Arrow’s theorem | democracy | preferences | social choice theory | voting
+[Arrow’s theorem](../a/arrows-theorem.md) | [democracy](../d/democracy.md) | [preferences](../p/preferences.md) | [social choice theory](../s/social-choice.md) | [voting](../v/voting.md)
 
 ### Acknowledgments
 
@@ -804,7 +712,7 @@ I would like to thank Ulle Endriss, Wes Holliday, Christian List, Uri Nodelman, 
 
 [^brandt-2016]: Brandt, F., V. Conitzer, U. Endriss, J. Lang, and A. D. Procaccia, editors, 2016, *Handbook of Computational Social Choice*, Cambridge: Cambridge University Press.
 
-[^brennan-2016]: Brennan, J., 2016, “The ethics and rationality of voting,” *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/voting/](https://plato.stanford.edu/archives/win2016/entries/voting/)>.
+[^brennan-2016]: Brennan, J., 2016, “The ethics and rationality of voting,” *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/voting/](../v/voting.md)>.
 
 [^brennan-1993]: Brennan, G. and L. Lomasky, 1993, *Democracy and Decision: The Pure Theory of Electoral Preference,* Cambridge: Cambridge University Press.
 
@@ -818,7 +726,7 @@ I would like to thank Ulle Endriss, Wes Holliday, Christian List, Uri Nodelman, 
 
 [^chebotarev-1998]: Chebotarev, P. and E. Shamis, 1998, “Characterization of scoring methods for preference aggregation,” *Annals of Operations Research*, 80: 299–332.
 
-[^christiano-2008]: Christiano, T., “Democracy,” *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/democracy/](https://plato.stanford.edu/archives/fall2008/entries/democracy/)>.
+[^christiano-2008]: Christiano, T., “Democracy,” *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/democracy/](../d/democracy.md)>.
 
 [^christoff-2017]: Christoff, Z. and D. Grossi, 2017, “Binary voting with delegable proxy: An analysis of liquid democracy,” in *Proceedings of TARK 2017*, Liverpool: Electronic Proceedings in Theoretical Computer Science.
 
@@ -842,7 +750,7 @@ I would like to thank Ulle Endriss, Wes Holliday, Christian List, Uri Nodelman, 
 
 [^dowding-2008]: Dowding, K. and M. Van Hees, 2008, “In praise of manipulation,” *British Journal of Political Science*, 38(1): 1–15.
 
-[^driver-2014]: Driver, J., “The history of utilitarianism,” The Stanford Encyclopedia of Philosophy (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/](https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/)>.
+[^driver-2014]: Driver, J., “The history of utilitarianism,” The Stanford Encyclopedia of Philosophy (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/](../u/utilitarianism-history.md)>.
 
 [^duddy-2014]: Duddy, C., 2014,“Condorcet’s principle and the strong no-show paradoxes,” *Theory and Decision*, 77(2):275–285.
 
@@ -858,7 +766,7 @@ I would like to thank Ulle Endriss, Wes Holliday, Christian List, Uri Nodelman, 
 
 [^endriss-2017]: Endriss, U. (editor), 2017, *Trends in Computational Social Choice*, Amsterdam: AI Access Publishers.
 
-[^fabienne-2013]: Fabienne, P., 2013, “Political legitimacy,” *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/legitimacy/](https://plato.stanford.edu/archives/sum2017/entries/legitimacy/)>.
+[^fabienne-2013]: Fabienne, P., 2013, “Political legitimacy,” *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/legitimacy/](../l/legitimacy.md)>.
 
 [^faliszewski-2010]: Faliszewski, P. and A. Procaccia, 2010, “AI’s war on manipulation: Are we winning?,” *AI Magazine*, 31(4): 53–64.
 
@@ -916,7 +824,7 @@ I would like to thank Ulle Endriss, Wes Holliday, Christian List, Uri Nodelman, 
 
 [^groves-1977]: Groves, T., and J. Ledyard, 1977, “Optimal allocation of public goods: A solution to the free rider problem,” *Econometrica*, 45(4): 783–810.
 
-[^hansson-2009]: Hansson, S. O. and Grüne-Yanoff, T., “Preferences,” *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/preferences/](https://plato.stanford.edu/archives/spr2009/entries/preferences/)>.
+[^hansson-2009]: Hansson, S. O. and Grüne-Yanoff, T., “Preferences,” *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/preferences/](../p/preferences.md)>.
 
 [^hausman-1995]: Hausman, D., 1995, “The impossibility of interpersonal utility comparisons,” *Mind*, 104(4): 473–490.
 
@@ -948,7 +856,7 @@ I would like to thank Ulle Endriss, Wes Holliday, Christian List, Uri Nodelman, 
 
 [^levin-1995]: Levin, J. and B. Nalebuff, 1995, “An introduction to vote-counting schemes,” *Journal of Economic Perspectives*, 9(1): 3–26.
 
-[^list-2013]: List, C., 2013, “Social choice theory,” *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/social-choice/](https://plato.stanford.edu/archives/win2013/entries/social-choice/)>.
+[^list-2013]: List, C., 2013, “Social choice theory,” *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/social-choice/](../s/social-choice.md)>.
 
 [^list-2006]: –––, 2006, “The discursive dilemma and public reason,” *Ethics*, 116(2): 362–402.
 
@@ -962,7 +870,7 @@ I would like to thank Ulle Endriss, Wes Holliday, Christian List, Uri Nodelman, 
 
 [^mackie-2003]: Mackie, G., 2003, *Democracy Defended*, Cambridge: Cambridge University Press.
 
-[^malinas-2009]: Malinas, G. and J. Bigelow, “Simpson’s paradox,” *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/paradox-simpson/](https://plato.stanford.edu/archives/fall2009/entries/paradox-simpson/)>.
+[^malinas-2009]: Malinas, G. and J. Bigelow, “Simpson’s paradox,” *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/paradox-simpson/](../p/paradox-simpson.md)>.
 
 [^maskin-1995]: Maskin, E., 1995, “Majority rule, social welfare functions and game forms,” in *Choice, Welfare and Development: A Festschrift in Honour of Amartya K. Sen*, K. Basu, P. Pattanaik, K. Suzumura (eds.), Oxford: Oxford University Press, pp. 100–109.
 
@@ -974,7 +882,7 @@ I would like to thank Ulle Endriss, Wes Holliday, Christian List, Uri Nodelman, 
 
 [^miller-1969]: Miller, J., 1969, “A program for direct and proxy voting in the legislative process,” *Public Choice*, 7(1):107–113.
 
-[^morreau-2014]: Morreau, M., 2014, “Arrow’s theorem,” *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/arrows-theorem/](https://plato.stanford.edu/archives/win2016/entries/arrows-theorem/)>.
+[^morreau-2014]: Morreau, M., 2014, “Arrow’s theorem,” *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/arrows-theorem/](../a/arrows-theorem.md)>.
 
 [^morreau-2016]: Morreau, M., 2016, “Grading in groups,” *Economics & Philosophy*, 32(2):323–352.
 
@@ -1068,7 +976,7 @@ I would like to thank Ulle Endriss, Wes Holliday, Christian List, Uri Nodelman, 
 
 [^schwartz-2018]: –––, 2018, *Cycles and Social Choice: The True and Unabridged Story of a Most Protean Paradox*, Cambridge: Cambridge University Press.
 
-[^sinnott-armstrong-2019]: Sinnott-Armstrong, W., “Consequentialism,” The Stanford Encyclopedia of Philosophy (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/consequentialism/](https://plato.stanford.edu/archives/sum2019/entries/consequentialism/)>.
+[^sinnott-armstrong-2019]: Sinnott-Armstrong, W., “Consequentialism,” The Stanford Encyclopedia of Philosophy (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/consequentialism/](../c/consequentialism.md)>.
 
 [^stirling-2016]: Stirling, W., 2016, *Theory of Social Choice on Networks,* Cambridge: Cambridge University Press.
 

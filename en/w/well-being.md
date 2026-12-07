@@ -1,4 +1,5 @@
 # Well-Being
+
 **First published Tue Nov 6, 2001; substantive revision Tue Jan 13, 2026**
 
 *Crisp, Roger*
@@ -147,11 +148,7 @@ His primary argument is the notorious and perfectionist ‘function argument’,
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=well-being). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/well-being/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=well-being&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/well-being/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=well-being" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/well-being/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=well-being&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/well-being/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -161,7 +158,7 @@ His primary argument is the notorious and perfectionist ‘function argument’,
 
 ## Related Entries
 
-altruism | Aristotle, General Topics: ethics | autonomy: in moral and political philosophy | autonomy: personal | Bentham, Jeremy | consequentialism | egoism | ethics: ancient | ethics: virtue | happiness | hedonism | Mill, John Stuart | pain | perfectionism, in moral and political philosophy | Plato: ethics and politics in *The Republic*
+[altruism](../a/altruism.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [Bentham, Jeremy](../b/bentham.md) | [consequentialism](../c/consequentialism.md) | [egoism](../e/egoism.md) | [ethics: ancient](../e/ethics-ancient.md) | [ethics: virtue](../e/ethics-virtue.md) | [happiness](../h/happiness.md) | [hedonism](../h/hedonism.md) | [Mill, John Stuart](../m/mill.md) | [pain](../p/pain.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md)
 
 [^fletcher-2016]: Fletcher 2016 and Lin 2022a and 2022b are excellent introductions to the philosophy of well-being; for a very clear overview, see Hooker 2015. Some significant recent works are Griffin 1986 and Finnis 2011, which present different objective lists; Goldman 2018, which develops a view of well-being as consisting in the fulfilment of rational desire; Sobel 2016, which defends a broadly subjective view of well-being; Feldman 2004 and Crisp 2006, which defend hedonism; Sumner 1996, which rejects many current options and advocates a theory of well-being based on the idea of ‘life-satisfaction’; Kraut 2007, which develops a broadly Aristotelian account; and Haybron 2008, Tiberius 2008, and Alexandrova 2017 which address issues that arise in contemporary psychological research on happiness. A collection of extremely useful essays is Fletcher 2016b. See also Nussbaum and Sen 1993.
 

@@ -1,4 +1,5 @@
 # World Government
+
 **First published Mon Dec 4, 2006; substantive revision Tue Jan 5, 2021**
 
 *Lu, Catherine*
@@ -365,22 +366,18 @@ From critical and postcolonial perspectives, however, the state of nature refere
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=world-government). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/world-government/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=world-government&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/world-government/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=world-government" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/world-government/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=world-government&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/world-government/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [World Government Research Network](https://www.wgresearch.org/)
-- [Citizens for Global Solutions](https://globalsolutions.org/)
-- [World Federalist Movement–Institute for Global Policy](https://www.wfm-igp.org/)
-- [World Beyond Borders](https://www.worldbeyondborders.org/)
+* [World Government Research Network](https://www.wgresearch.org/)
+* [Citizens for Global Solutions](https://globalsolutions.org/)
+* [World Federalist Movement–Institute for Global Policy](https://www.wfm-igp.org/)
+* [World Beyond Borders](https://www.worldbeyondborders.org/)
 
 ## Related Entries
 
-citizenship | cosmopolitanism | Dante Alighieri | globalization | Hobbes, Thomas | justice: international distributive | Kant, Immanuel | Rousseau, Jean Jacques | sovereignty | war
+[citizenship](../c/citizenship.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [Dante Alighieri](../d/dante.md) | [globalization](../g/globalization.md) | [Hobbes, Thomas](../h/hobbes.md) | [justice: international distributive](../i/international-justice.md) | [Kant, Immanuel](../k/kant.md) | [Rousseau, Jean Jacques](../r/rousseau.md) | [sovereignty](../s/sovereignty.md) | [war](../w/war.md)
 
 [^abizadeh-2008]: Abizadeh, Arash, 2008, “Democratic Theory and Border Coercion: No Right to Unilaterally Control Your Own Borders”, *Political Theory*, 36(1): 37–65. doi:10.1177/0090591707310090
 
@@ -504,13 +501,13 @@ citizenship | cosmopolitanism | Dante Alighieri | globalization | Hobbes, Thomas
 
 [^kinley-2009]: Kinley, David, 2009, *Civilising Globalisation: Human Rights and the Global Economy*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511803710
 
-[^kleingeld-2002]: Kleingeld, Pauline and Eric Brown, 2002 [2006], “Cosmopolitanism”, *The Stanford Encyclopedia of Philosophy* (Fall 2006 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2006/entries/cosmopolitanism/](https://plato.stanford.edu/archives/fall2006/entries/cosmopolitanism/)>.
+[^kleingeld-2002]: Kleingeld, Pauline and Eric Brown, 2002 [2006], “Cosmopolitanism”, *The Stanford Encyclopedia of Philosophy* (Fall 2006 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2006/entries/cosmopolitanism/](../c/cosmopolitanism.md)>.
 
 [^koenig-archibugi-2011]: Koenig-Archibugi, Mathias, 2011, “Is Global Democracy Possible?”, *European Journal of International Relations*, 17(3): 519–542. doi:10.1177/1354066110366056
 
 [^kohn-2013]: Kohn, Margaret, 2013, “Postcolonialism and Global Justice”, *Journal of Global Ethics*, 9(2): 187–200. doi:10.1080/17449626.2013.818459
 
-[^kohn-2006]: Kohn, Margaret and Kavita Reddy, 2006 [2017], “Colonialism”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/fall2017/entries/colonialism/](https://plato.stanford.edu/archives/fall2017/entries/colonialism/)
+[^kohn-2006]: Kohn, Margaret and Kavita Reddy, 2006 [2017], “Colonialism”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/fall2017/entries/colonialism/](../c/colonialism.md)
 
 [^kokaz-2005]: Kokaz, Nancy, 2005, “Institutions for Global Justice”, *Canadian Journal of Philosophy Supplementary Volume*, 31: 65–107. doi:10.1080/00455091.2005.10716850
 
@@ -594,7 +591,7 @@ citizenship | cosmopolitanism | Dante Alighieri | globalization | Hobbes, Thomas
 
 [^satz-1999]: Satz, Debra, 1999, “Equality Of What among Whom? Thoughts on Cosmopolitanism, Statism, and Nationalism”, in *Nomos XLI: Global Justice*, Ian Shapiro and Lea Brilmayer (eds.), New York: New York University Press, pp. 67–85.
 
-[^scheuerman-2002]: Scheuerman, William E., 2002 [2018], “Globalization” *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/win2018/entries/globalization/](https://plato.stanford.edu/archives/win2018/entries/globalization/)
+[^scheuerman-2002]: Scheuerman, William E., 2002 [2018], “Globalization” *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/win2018/entries/globalization/](../g/globalization.md)
 
 [^scheuerman-2008]: –––, 2008, “Review Essay: Global Governance without Global Government?”, *Political Theory*, 36(1): 133–151. doi:10.1177/0090591707310100
 

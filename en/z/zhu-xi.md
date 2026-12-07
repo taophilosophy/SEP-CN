@@ -1,4 +1,5 @@
 # Zhu Xi
+
 **First published Thu Sep 3, 2015; substantive revision Sat Jan 25, 2025**
 
 *Thompson, Kirill*
@@ -213,23 +214,19 @@ In summary, the depth and range of Zhu Xi’s thought have been unparalleled in 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=zhu-xi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/zhu-xi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=zhu-xi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/zhu-xi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=zhu-xi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/zhu-xi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=zhu-xi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/zhu-xi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Zhu Xi texts on Gutenberg](http://www.gutenberg.org/ebooks/author/2448) (in Chinese)
-- [Selections from the *Zhuzi yulei*](http://users.wfu.edu/moran/zzyl_TOC.html) (*Classified Dialogues of Master Zhu*).
-- [Zhu Xi, the master of neo-Confucianism in Wu Yi mountains](https://www.youtube.com/watch?v=zBCk9nIxKBw) (video).
-- “[Opposition in Chinese Thought](http://faculty.vassar.edu/brvannor/Phil210/opposition.html)”, B.W. van Norden.
-- “[Zhu Xi](https://www.oxfordbibliographies.com/view/document/obo-9780199920082/obo-9780199920082-0177.xml)” (comprehensive bibliography), *Oxford Bibliographies*, 2020, Kirill Thompson.
+* [Zhu Xi texts on Gutenberg](http://www.gutenberg.org/ebooks/author/2448) (in Chinese)
+* [Selections from the *Zhuzi yulei*](http://users.wfu.edu/moran/zzyl_TOC.html) (*Classified Dialogues of Master Zhu*).
+* [Zhu Xi, the master of neo-Confucianism in Wu Yi mountains](https://www.youtube.com/watch?v=zBCk9nIxKBw) (video).
+* “[Opposition in Chinese Thought](http://faculty.vassar.edu/brvannor/Phil210/opposition.html)”, B.W. van Norden.
+* “[Zhu Xi](https://www.oxfordbibliographies.com/view/document/obo-9780199920082/obo-9780199920082-0177.xml)” (comprehensive bibliography), *Oxford Bibliographies*, 2020, Kirill Thompson.
 
 ## Related Entries
 
-Chinese Philosophy: epistemology | Chinese Philosophy: ethics | comparative philosophy: Chinese and Western | Confucius | Mencius | Wang Yangming
+[Chinese Philosophy: epistemology](../c/chinese-epistemology.md) | [Chinese Philosophy: ethics](../e/ethics-chinese.md) | [comparative philosophy: Chinese and Western](../c/comparphil-chiwes.md) | [Confucius](../c/confucius.md) | [Mencius](../m/mencius.md) | [Wang Yangming](../w/wang-yangming.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Moral Vegetarianism
+
 **First published Fri Sep 14, 2018; substantive revision Fri Oct 17, 2025**
 
 *Doggett, Tyler*
@@ -81,19 +82,19 @@ Moral vegetarian arguments about these practices follow a pattern: They claim th
 
 Among the candidate values of *X* are:
 
-- Causing animals pain for the purpose of producing food when there are readily available alternatives that don’t involve causing that pain or anything else particularly bad.
-- Killing animals for the purpose of…
-- Controlling animals…
-- Treating animals as mere tools…
-- Ontologizing animals as food…
-- Harming humans….
-- Harming the environment…
+* Causing animals pain for the purpose of producing food when there are readily available alternatives that don’t involve causing that pain or anything else particularly bad.
+* Killing animals for the purpose of…
+* Controlling animals…
+* Treating animals as mere tools…
+* Ontologizing animals as food…
+* Harming humans….
+* Harming the environment…
 
 And among the candidate values of *Y* are:
 
-- Industrial animal farming
-- Freerange farming
-- Recreational hunting
+* Industrial animal farming
+* Freerange farming
+* Recreational hunting
 
 Space is limited and cranking through many instances of the schema would be tedious. This section attends to causing animals pain, killing them, and harming the environment in raising them. On control, see Francione 2009, DeGrazia 2011, and Bok 2011. On treating animals as mere tools, see Kant’s *Lectures on Ethics*, Korsgaard 2018, and Zamir 2007. On ontologizing, see Diamond 1978, Vialles 1987 [1994], and Gruen 2011. On harming humans, see Pachirat 2011, Anomaly 2015, and Doggett & Holmes 2018.
 
@@ -235,7 +236,7 @@ Arguments like this hinge on an empirical claim about production and a moral cla
 
 > You order a salad at a steakhouse. You tip the server even though you know he will use the money to buy wrongfully-produced meat.
 
-If buying wrongfully-produced meat is wrong because it produces more wrongfully-produced meat, is it wrong to tip the server in the tipping case? Is it wrong to buy a vegetarian meal at the steakhouse in the first place? The steakhouse might well just take your money and use it to buy wrongfully-produced steak. These are questions for the moral claim about producing wrongdoing. There are further, familiar questions about whether it is wrong to produce wrongdoing when one neither intends to nor foresees it and whether it is wrong to produce wrongdoing when one does not intend it but does foresee it and then about whether what is wrong is producing wrongdoing or, rather, simply producing a bad effect (see entries on the doctrine of double effect and doing vs. allowing harm).
+If buying wrongfully-produced meat is wrong because it produces more wrongfully-produced meat, is it wrong to tip the server in the tipping case? Is it wrong to buy a vegetarian meal at the steakhouse in the first place? The steakhouse might well just take your money and use it to buy wrongfully-produced steak. These are questions for the moral claim about producing wrongdoing. There are further, familiar questions about whether it is wrong to produce wrongdoing when one neither intends to nor foresees it and whether it is wrong to produce wrongdoing when one does not intend it but does foresee it and then about whether what is wrong is producing wrongdoing or, rather, simply producing a bad effect (see entries on the [doctrine of double effect](../d/double-effect.md) and [doing vs. allowing harm](../d/doing-allowing.md)).
 
 A quite different line of questioning is about the empirical claim that consumption produces production. We might just deny it and, instead, accepting that because the food system is so enormous, fed by so many consumers, and so stuffed with money, believe that our eating or buying typically has *no* effect on production, neither directly nor even, through influencing others, indirectly (Budolfson 2015; Nefsky 2018; and Fischer 2020 endorse this; Isaacs, et al. 2024 responds)[^budolfson-2015][^fischer-2020][^isaacs-2024][^nefsky-2018]. The idea is that buying a burger at, say, McDonald’s produces no new death nor any different treatment of live animals. McDonald’s will produce the same amount of meat—and raise its animals in exactly the same way—regardless of whether one buys a burger there. Moreover, the idea goes, one should reasonably expect this. So even if the raising of cows for burgers is wrong, your buying or eating one from McDonald’s is not.
 
@@ -375,7 +376,7 @@ Uncontroversially, plants are impressive (Schlanger 2024)[^schlanger-2024], but 
 
 Uncontroversially, much plant production *does* have various bad consequences for animals. Plant production in the US is largely large scale. Large-scale plant production involves—intentionally or otherwise—killing a great many sentient creatures. Animals are killed by tractors and pesticides. They are killed or left to die by loss of habitat (Davis 2003; Archer 2011)[^archer-2011][^davis-2003]. The scope of the killing is disputed in Lamey 2007 and Matheny 2003 but all agree it is vast.
 
-The “intentionally or otherwise” is important to some. While these harms are foreseen consequences of farming, they are unintended. To some, that animals are harmed but not intentionally harmed in producing corn in Iowa helps to make those harms permissible (see entry on doctrine of double effect). Pigs farmed in Iowa, by contrast, are intentionally killed. Chickens and cows, too. (Are any intentionally hurt? Not typically. Farming is not sadistic.)
+The “intentionally or otherwise” is important to some. While these harms are foreseen consequences of farming, they are unintended. To some, that animals are harmed but not intentionally harmed in producing corn in Iowa helps to make those harms permissible (see entry on [doctrine of double effect](../d/double-effect.md)). Pigs farmed in Iowa, by contrast, are intentionally killed. Chickens and cows, too. (Are any intentionally hurt? Not typically. Farming is not sadistic.)
 
 The scale is important, too. Davis (2003)[^davis-2003] and Archer (2011)[^archer-2011] argue that some forms of meat production kill fewer animals than plant production and, because of that, are preferable to plant production. Their idea is that if animal farming is wrong because it kills animals simply in the process of producing food we don’t need, then some forms of plant farming are wrong for the same reason. More weakly, if animal farming is wrong because it kills *very large* numbers of animals in the process of producing food we don’t need, then some forms of plant farming are wrong for the same reason.
 
@@ -445,27 +446,23 @@ Relatedly, some plants, fruit, and nuts might be wrongfully produced. Some tomat
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vegetarianism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/vegetarianism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=vegetarianism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/vegetarianism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vegetarianism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/vegetarianism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=vegetarianism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/vegetarianism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Adamson, P., 2012, “[King of Animals: Porphyry](https://www.historyofphilosophy.net/92-king-animals-porphyry)”, podcast Episode 92 of *History of Philosophy Without Any Gaps*, LMU/Munich and Kings College London.
-- Adamson, P. and J. Ganeri, 2016, “[Mostly Harmless: Non-Violence](https://historyofphilosophy.net/non-violence)”, podcast Episode 15 of *History of Philosophy Without Any Gaps*, LMU/Munich and Kings College London.
-- Adamson, P. and A. Carpenter, 2018. “[Amber Carpenter on Animals in Indian Philosophy](https://historyofphilosophy.net/animals-carpenter)”, podcast Episode 58 of *History of Philosophy Without Any Gaps: India*, LMU/Munich and Kings College London.
-- Adamson, P. and C. Muratori, 2020. “[Cecilia Muratori on Animals in the Renaissance](https://historyofphilosophy.net/renaissance-animals-muratori)”, podcast Episode 346 of *History of Philosophy Without Any Gaps*, LMU/Munich and Kings College London.
-- CIW (Coalition of Immokalee Workers), 2010, “[Slavery in the Fields and the Food We Eat](http://www.ciw-online.org/Resources/tools/general/10Slavery%20in%20the%20Fields.pdf)”.
-- Kaplan, David, [Philosophy of Food Project](http://www.food.unt.edu/), University of North Texas
-- Mood, A. and P. Brooke, 2010, “[Estimating the Number of Fish Caught in Global Fishing Each Year](http://fishcount.org.uk/published/std/fishcountstudy.pdf)”, at fishcount.org.uk.
-- –––, 2012, “[Estimating the Number of Farmed Fish Killed in Global Aquaculture Each Year](http://fishcount.org.uk/published/std/fishcountstudy2.pdf)”, at fishcount.org.uk.
-- Ritchie, H., P. Rosado, and M. Roser, 2023, “[Animal Welfare](https://ourworldindata.org/animal-welfare)”, at https://ourworldindata.org.
+* Adamson, P., 2012, “[King of Animals: Porphyry](https://www.historyofphilosophy.net/92-king-animals-porphyry)”, podcast Episode 92 of *History of Philosophy Without Any Gaps*, LMU/Munich and Kings College London.
+* Adamson, P. and J. Ganeri, 2016, “[Mostly Harmless: Non-Violence](https://historyofphilosophy.net/non-violence)”, podcast Episode 15 of *History of Philosophy Without Any Gaps*, LMU/Munich and Kings College London.
+* Adamson, P. and A. Carpenter, 2018. “[Amber Carpenter on Animals in Indian Philosophy](https://historyofphilosophy.net/animals-carpenter)”, podcast Episode 58 of *History of Philosophy Without Any Gaps: India*, LMU/Munich and Kings College London.
+* Adamson, P. and C. Muratori, 2020. “[Cecilia Muratori on Animals in the Renaissance](https://historyofphilosophy.net/renaissance-animals-muratori)”, podcast Episode 346 of *History of Philosophy Without Any Gaps*, LMU/Munich and Kings College London.
+* CIW (Coalition of Immokalee Workers), 2010, “[Slavery in the Fields and the Food We Eat](http://www.ciw-online.org/Resources/tools/general/10Slavery%20in%20the%20Fields.pdf)”.
+* Kaplan, David, [Philosophy of Food Project](http://www.food.unt.edu/), University of North Texas
+* Mood, A. and P. Brooke, 2010, “[Estimating the Number of Fish Caught in Global Fishing Each Year](http://fishcount.org.uk/published/std/fishcountstudy.pdf)”, at fishcount.org.uk.
+* –––, 2012, “[Estimating the Number of Farmed Fish Killed in Global Aquaculture Each Year](http://fishcount.org.uk/published/std/fishcountstudy2.pdf)”, at fishcount.org.uk.
+* Ritchie, H., P. Rosado, and M. Roser, 2023, “[Animal Welfare](https://ourworldindata.org/animal-welfare)”, at https://ourworldindata.org.
 
 ## Related Entries
 
-[responsibility, collective](https://plato.stanford.edu/entries/collective-responsibility/) | animal: cognition | animal: consciousness | animals: moral status of | doing vs. allowing harm | double effect, doctrine of | ethics: in Indian Buddhism | moral status, grounds of
+[responsibility, collective](../c/collective-responsibility.md) | [animal: cognition](../c/cognition-animal.md) | [animal: consciousness](../c/consciousness-animal.md) | [animals: moral status of](../m/moral-animal.md) | [doing vs. allowing harm](../d/doing-allowing.md) | [double effect, doctrine of](../d/double-effect.md) | [ethics: in Indian Buddhism](../e/ethics-indian-buddhism.md) | [moral status, grounds of](../g/grounds-moral-status.md)
 
 ### Acknowledgments
 

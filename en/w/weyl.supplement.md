@@ -2,7 +2,7 @@
 
 > （《weyl》词条补充材料，源：plato.stanford.edu/entries/weyl/supplement.html）
 
-#### Supplement to Hermann Weyl
+## Supplement to Hermann Weyl
 
 ## Weyl’s metric-independent construction of the symmetric linear connection
 

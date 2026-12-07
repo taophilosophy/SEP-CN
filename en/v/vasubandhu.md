@@ -1,4 +1,5 @@
 # Vasubandhu
+
 **First published Fri Apr 22, 2011; substantive revision Thu Jan 7, 2021**
 
 *Gold, Jonathan C.*
@@ -47,22 +48,7 @@ Vasubandhu does not attempt, here, to prove the karmic causality that justifies 
 
 Vasubandhu does not list the five aggregates here, but his discussion of perception and inference stands in for having done so. Any Buddhist scholastic would be able to see that he has claimed to have proven the reality of the twelve sense bases (*āyatana*), and these twelve are easy to correlate with the five aggregates. The first aggregate, the physical (*rūpa*), includes the five sensory organs and their five objects. The second, third, and fourth aggregates—feelings (*vedanā*), thoughts (*saṃjñā*), and dispositions (*saṃskāra*)—are kinds of mental objects. The fifth aggregate, consciousness (*vijñāna*), is equivalent to the twelfth sense base, the mind.[^note-19] Earlier in the *Treasury* Vasubandhu had included other elements within the five aggregates (including, for instance, *avijñapti-rūpa*, which is imperceptible, within the physical), but since he had also provided arguments *disproving* those elements (see the section on Disproof of Invisible Physicality), perhaps he felt no compulsion to include them here. Focusing on the twelve sense bases may be Vasubandhu’s way of providing as clean and parsimonious a Buddhist ontology as he can.
 
-| **12 Sense Bases** | **5 Aggregates** |
-| --- | --- |
-| Eye | Physical |
-| Visual Form |   |
-| Ear |   |
-| Sound |   |
-| Nose |   |
-| Smell |   |
-| Tongue |   |
-| Taste |   |
-| Skin/Body |   |
-| Touchable |   |
-| Mind | Consciousness |
-| Mental Object | Feelings |
-| Thoughts |   |
-| Dispositions |   |
+<table> <tbody> <tr> <th><strong>&nbsp;12 Sense Bases&nbsp;</strong></th> <th><strong>5 Aggregates</strong></th> </tr> <tr> <td>Eye</td> <td rowspan="10">Physical</td> </tr> <tr> <td>Visual Form</td> </tr> <tr> <td>Ear</td> </tr> <tr> <td>Sound</td> </tr> <tr> <td>Nose</td> </tr> <tr> <td>Smell</td> </tr> <tr> <td>Tongue</td> </tr> <tr> <td>Taste</td> </tr> <tr> <td>Skin/Body</td> </tr> <tr> <td>Touchable</td> </tr> <tr> <td>Mind</td> <td>&nbsp;Consciousness&nbsp;</td> </tr> <tr> <td rowspan="3">Mental Object</td> <td>Feelings</td> </tr> <tr> <td>Thoughts</td> </tr> <tr> <td>Dispositions</td> </tr> </tbody> </table>
 
 In any event, Vasubandhu is affirming the mainstream Buddhist view that the constantly-changing elements, which seem to be the possessions of, or the components of, the so-called “self,” are real, while the self is unreal. Buddhists readily admit that this view is counterintuitive (if it were intuitive we would all be liberated), and many doubts may arise when it is posited: If there is no self, then what is the same about me as a child and as an adult? What is named by my name? What perceives perceptions, or experiences experiences, or enacts actions, if not the self? What is memory, without a self? And crucially, from a Buddhist perspective, what transmigrates from one body to the next, and reaps the karmic fruit of good and evil deeds, if not a self? These are all questions of great importance in Buddhist philosophical treatments of the doctrine of no-self, and Vasubandhu will address them each in due course. Vasubandhu begins, however, by focusing on certain commonsense advantages to the no-self view, and exposing the difficulties in holding to the reality of the self. His first target, then, is Buddhist “Personalists.”
 
@@ -136,7 +122,7 @@ In the *Treasury*, Vasubandhu provides an argument against the existence of Īś
 
 The pun is in the fact that the word for “reason,” *hetu*, also means “cause.” It is as if Vasubandhu is saying, “If you’re looking for my [just] *cause* for believing this, then clearly you don’t believe God is the *cause* of everything! If I believe it, it must be *’cause* God made me believe it!” This is somewhat silly, and apparently an equivocation between reasons and causes.
 
-A more serious reading, though, rises to the surface when we notice that Vasubandhu does not, in fact, verbally equivocate. He uses the word *hetu* to refer to reasons, and another word, *kāraṇa*, to refer to causes. In his own philosophy, Vasubandhu separates these two regions of reality quite strictly: “Causes” are real, substantial entities, whereas “reasons” are conceptual constructs devoid of causal capacity. (Cf. Davidson’s “Anomalism of the Mental”; see the entries on anomalous monism and Donald Davidson.) This is not to say that Vasubandhu would endorse Sellars’s notion that ideas which inhabit the normative “space of reasons” are irreducible to those within the “space of causes.” (See the discussion of the myth of the given, in the entry on Wilfrid Sellars.) He would not; on the contrary, for Vasubandhu, to say that something is a conceptual construct is to say that it is *caused*, but in a way quite different from how it appears. This is developed explicitly in his Yogācāra theory of the Three Natures of all entities, where one of the natures is said to be *how things appear*, and another is *how things are caused*. (See the discussion of three natures and non-duality.)
+A more serious reading, though, rises to the surface when we notice that Vasubandhu does not, in fact, verbally equivocate. He uses the word *hetu* to refer to reasons, and another word, *kāraṇa*, to refer to causes. In his own philosophy, Vasubandhu separates these two regions of reality quite strictly: “Causes” are real, substantial entities, whereas “reasons” are conceptual constructs devoid of causal capacity. (Cf. Davidson’s “Anomalism of the Mental”; see the entries on [anomalous monism](../a/anomalous-monism.md) and [Donald Davidson](../d/davidson.md).) This is not to say that Vasubandhu would endorse Sellars’s notion that ideas which inhabit the normative “space of reasons” are irreducible to those within the “space of causes.” (See the discussion of the myth of the given, in the entry on [Wilfrid Sellars](../s/sellars.md).) He would not; on the contrary, for Vasubandhu, to say that something is a conceptual construct is to say that it is *caused*, but in a way quite different from how it appears. This is developed explicitly in his Yogācāra theory of the Three Natures of all entities, where one of the natures is said to be *how things appear*, and another is *how things are caused*. (See the discussion of three natures and non-duality.)
 
 Yet here in the *Treasury* Vasubandhu is only gesturing in this direction. His non-Buddhist opponents would also like to distinguish reasons from causes, so instead of attempting to unify their causal basis himself, Vasubandhu suggests that commitment to the unitary nature of divine causality commits them to conflating them. The serious point behind the opening joke, then, is that philosophy requires that we make distinctions among ideas and entities, and debate assumes differences of opinion and perspective. For Vasubandhu, such differences are evidence that it is impossible that all things have issued from a single cause. He begins, then, with a shot across the bow, which expresses just how seriously he will hold the theists to their claim that all things have one cause.
 
@@ -271,13 +257,13 @@ It is mental causation, then, that brings about our mental experiences. It is th
 Behind both of these levels, however, there is an important sense in which Vasubandhu is not really an idealist. Like all Mahāyāna Buddhists, Vasubandhu believes that whatever can be stated in language is only conventional, and therefore, from an ultimate perspective, it is mistaken. Ultimate reality is an inconceivable “thusness” (*tathatā*) that is perceived and known only by enlightened beings. Ultimately, therefore, the idea of “mind” is just as mistaken as are ordinary “external objects.” For this reason, we can say that Vasubandhu is an idealist, but only in the realm of conventions. Ultimately, he affirms ineffability.
 
 | **Level 1** | Experience | False Appearances (self, objects, concepts) | Idealism |
-| --- | --- | --- | --- |
+| ----------- | ---------- | ------------------------------------------- | -------- |
 | **Level 2** | Causality | Storehouse Consciousness (produces consciousness) | Idealism |
 | **Level 3** | Ultimate Reality | Only Buddhas Know (*tathatā*) | Ineffability |
 
 Levels of Analysis of Vasubandhu
 
-It is extremely important to keep these levels apart, in order to prevent Vasubandhu from committing an evident self-contradiction. At the end of his commentary to verse 10 of the *Twenty Verses*, Vasubandhu imagines an interlocutor challenging the appearance-only view by saying that if no dharmas exist at all, then so also appearance-only doesn’t exist. How, then, can it be established? This charge of self-referential incoherence is faced by anti-realists of all stripes, and it is familiar to Buddhist philosophers from Nāgārjuna’s *Vīgrahavyāvartanī*. (See the entry on Nāgārjuna in this encyclopedia.) Vasubandhu’s reply in the *Twenty Verses Commentary* is that appearance-only does not mean the nonexistence of dharmas. It only means the absence of a nature (*svabhāva*) that is falsely attributed to a constructed self (*kalpitātmanā*), and Vasubandhu is quick to say that when one establishes appearance-only, appearance-only must *also* be understood to be itself a construction, without a self. Otherwise, there would be something other than an appearance, which would by definition contradict appearance-only. All there is, is appearance, and everything that appears is a false construction of self.
+It is extremely important to keep these levels apart, in order to prevent Vasubandhu from committing an evident self-contradiction. At the end of his commentary to verse 10 of the *Twenty Verses*, Vasubandhu imagines an interlocutor challenging the appearance-only view by saying that if no dharmas exist at all, then so also appearance-only doesn’t exist. How, then, can it be established? This charge of self-referential incoherence is faced by anti-realists of all stripes, and it is familiar to Buddhist philosophers from Nāgārjuna’s *Vīgrahavyāvartanī*. (See the entry on [Nāgārjuna](../n/nagarjuna.md) in this encyclopedia.) Vasubandhu’s reply in the *Twenty Verses Commentary* is that appearance-only does not mean the nonexistence of dharmas. It only means the absence of a nature (*svabhāva*) that is falsely attributed to a constructed self (*kalpitātmanā*), and Vasubandhu is quick to say that when one establishes appearance-only, appearance-only must *also* be understood to be itself a construction, without a self. Otherwise, there would be something other than an appearance, which would by definition contradict appearance-only. All there is, is appearance, and everything that appears is a false construction of self.
 
 We can take two important lessons from this. First, representation-only cannot be the ultimate truth. If Vasubandhu were affirming the ultimate reality of the “mind-only” causal story that brings about appearances, or the appearances themselves (levels 2 and 1, respectively), then he would surely have said so in response to the charge of self-referential, nihilistic incoherence. Instead, his argument adverts to another level for ultimate reality. Madhyamaka critics of Yogācāra have made much of the notion that the latter have reified the mind and made it a new “ultimate.”[^note-46] Yet Vasubandhu’s position is clearly intended to elude such a critique.
 
@@ -292,7 +278,7 @@ One can appreciate Kochumuttom’s frustration. Vasubandhu is cautious not to co
 But not all idealists are Hegelian, absolute idealists. Among idealisms, Vasubandhu’s is more closely aligned with Kant’s, in that both assert that the objects of our experience are only representations, while both also affirm the reality of unknowable things in themselves (*Ding* *an sich*).[^note-47] Kochumuttom was aware of this, and even in the course of his extended argument against using the term “idealism” for Vasubandhu, he allowed that the term might be appropriate if understood in this way:
 
 > This should not be understood to mean that there are no things other than consciousness. On the contrary, it means only that what falls within the range of experience are different forms of consciousness, while the things-in-themselves remain beyond the limits of experience. (48)
-
+>
 > The form in which a thing is thought to be grasped is purely imagined (*parikalpita*), and therefore is no sure guide to the thing-in-itself. It is in this sense, and only in this sense, that Vasubandhu’s system can be called idealism. It by no means implies that there is nothing apart from ideas or consciousness. (53)
 
 Is the term “idealism” acceptable for the view that, even if nothing expressible in language has ultimate reality, mental events are still *more* real than physical events, which do not have even *conventional* reality? Perhaps “conventionalist idealism” would be a good term for this view, but surely it sits squarely within the range of idealisms. To say, with emphasis, as some do, that this view is *not* idealism, may be to privilege a narrow understanding of the term.
@@ -319,21 +305,17 @@ A final complaint is that the use of the term “idealism” is anachronistic or
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vasubandhu). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/vasubandhu/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=vasubandhu&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/vasubandhu/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vasubandhu" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/vasubandhu/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=vasubandhu&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/vasubandhu/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Tzohar, Roy, “[Vasubandhu](http://www.oxfordbibliographies.com/view/document/obo-9780195393521/obo-9780195393521-0164.xml),” in Oxford Bibliographies Online.
-- “[Vasubandhu](http://www.iep.utm.edu/vasubandhu/),” entry by K. T. S. Sarao, in the *Internet Encyclopedia of Philosophy*.
-- “[Vasubandhu](http://www.acmuller.net/yogacara/thinkers/vasubandhu.html),” entry by Dan Lusthaus on the Yogācāra Buddhism Research Association webpages.
+* Tzohar, Roy, “[Vasubandhu](http://www.oxfordbibliographies.com/view/document/obo-9780195393521/obo-9780195393521-0164.xml),” in Oxford Bibliographies Online.
+* “[Vasubandhu](http://www.iep.utm.edu/vasubandhu/),” entry by K. T. S. Sarao, in the *Internet Encyclopedia of Philosophy*.
+* “[Vasubandhu](http://www.acmuller.net/yogacara/thinkers/vasubandhu.html),” entry by Dan Lusthaus on the Yogācāra Buddhism Research Association webpages.
 
 ## Related Entries
 
-Abhidharma | Buddha | Dharmakīrti | Madhyamaka | mind: in Indian Buddhist Philosophy | Nāgārjuna | Śrīgupta | two truths in India, theory of | Yogācāra
+[Abhidharma](../a/abhidharma.md) | [Buddha](../b/buddha.md) | [Dharmakīrti](../d/dharmakiirti.md) | [Madhyamaka](../m/madhyamaka.md) | [mind: in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md) | [Nāgārjuna](../n/nagarjuna.md) | [Śrīgupta](../s/srigupta.md) | [two truths in India, theory of](../t/twotruths-india.md) | [Yogācāra](../y/yogacara.md)
 
 ## Notes（原文脚注）
 
@@ -429,7 +411,7 @@ Abhidharma | Buddha | Dharmakīrti | Madhyamaka | mind: in Indian Buddhist Philo
 
 [^note-46]: Bhāviveka, Candrakīrti and Śāntideva all leveled such arguments. See Eckel (2008)[^eckel-2008] and Williams (1998)[^williams-1998].
 
-[^note-47]: It should be mentioned, however, that Vasubandhu never declared the unknowable “thing in itself” to be *causally* related to our perceptions. Vasubandhu might be said to have eluded Schopenhauer's critique of Kant that what causes our sensations might be posited as mind-independent. See also the entry on Arthur Schopenhauer in this encyclopedia.
+[^note-47]: It should be mentioned, however, that Vasubandhu never declared the unknowable “thing in itself” to be *causally* related to our perceptions. Vasubandhu might be said to have eluded Schopenhauer's critique of Kant that what causes our sensations might be posited as mind-independent. See also the entry on [Arthur Schopenhauer](../s/schopenhauer.md) in this encyclopedia.
 
 [^note-48]: Since Vasubandhu argues this based on the necessity that external objects be objects of perception, it might be possible to argue that Vasubandhu could allow some kind of external objects that are outside of the range of possible perception.
 

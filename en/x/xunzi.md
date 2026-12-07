@@ -1,4 +1,5 @@
 # Xunzi
+
 **First published Fri Jul 6, 2018; substantive revision Mon Jun 2, 2025**
 
 *Goldin, Paul R.*
@@ -159,21 +160,17 @@ Today the tide has reversed almost completely. Xunzi is one of the most popular 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=xunzi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/xunzi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=xunzi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/xunzi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=xunzi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/xunzi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=xunzi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/xunzi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Robins, Dan, “Xunzi,” *Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/xunzi/](https://plato.stanford.edu/archives/sum2018/entries/xunzi/)>. [This was the previous entry on Xunzi in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=xunzi).]
-- [Xunzi](https://www.iep.utm.edu/xunzi/), entry by David Elstein (SUNY/New Paltz) in the *Internet Encyclopedia of Philosophy*.
-- [Xunzi](http://www.chinaknowledge.de/Literature/Classics/xunzi.html), entry by Ulrich Theobald (University of Tübingen) on chinaknowledge.de website.
+* Robins, Dan, “Xunzi,” *Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/xunzi/](../x/xunzi.md)>. [This was the previous entry on Xunzi in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=xunzi).]
+* [Xunzi](https://www.iep.utm.edu/xunzi/), entry by David Elstein (SUNY/New Paltz) in the *Internet Encyclopedia of Philosophy*.
+* [Xunzi](http://www.chinaknowledge.de/Literature/Classics/xunzi.html), entry by Ulrich Theobald (University of Tübingen) on chinaknowledge.de website.
 
 ## Related Entries
 
-Chinese Philosophy: emotions in early Chinese Philosophy | Chinese Philosophy: epistemology | Chinese Philosophy: logic and language in Early Chinese Philosophy | Chinese Philosophy: mind (heart-mind) | Chinese Philosophy: Mohism | Chinese Philosophy: Mohist Canons | Confucius | Daoism | Laozi | Mencius | School of Names | Zhuangzi
+[Chinese Philosophy: emotions in early Chinese Philosophy](../e/emotions-chinese.md) | [Chinese Philosophy: epistemology](../c/chinese-epistemology.md) | [Chinese Philosophy: logic and language in Early Chinese Philosophy](../c/chinese-logic-language.md) | [Chinese Philosophy: mind (heart-mind)](../c/chinese-mind.md) | [Chinese Philosophy: Mohism](../m/mohism.md) | [Chinese Philosophy: Mohist Canons](../m/mohist-canons.md) | [Confucius](../c/confucius.md) | [Daoism](../d/daoism.md) | [Laozi](../l/laozi.md) | [Mencius](../m/mencius.md) | [School of Names](../s/school-names.md) | [Zhuangzi](../z/zhuangzi.md)
 
 ## Notes（原文脚注）
 

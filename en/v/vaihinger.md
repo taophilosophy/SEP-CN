@@ -1,4 +1,5 @@
 # Hans Vaihinger
+
 **First published Thu Jan 23, 2020**
 
 *Stoll, Timothy*
@@ -95,16 +96,16 @@ If this is Vaihinger’s view, however, it would appear to face a serious diffic
 
 Relatedly, but from a more contemporary perspective, one might read Vaihinger as anticipating some recent views on counterpossible reasoning (Pollard 2010)[^pollard-2010]. Consider the following counterfactual conditionals:
 
-- (1) If Fermat’s last theorem were false, then no argument for it would be sound.
-- (2) If Fermat’s last theorem were false, then Andrew Wiles would deserve eternal fame.
-- (3) If intuitionistic logic were correct, then the Law of Excluded Middle would fail.
-- (4) If intuitionistic logic were correct, then the Law of Excluded Middle would hold.
+* (1) If Fermat’s last theorem were false, then no argument for it would be sound.
+* (2) If Fermat’s last theorem were false, then Andrew Wiles would deserve eternal fame.
+* (3) If intuitionistic logic were correct, then the Law of Excluded Middle would fail.
+* (4) If intuitionistic logic were correct, then the Law of Excluded Middle would hold.
 
 Intuitively, (1) and (3) are true while (2) and (4) are false. Moreover, someone who rejects intuitionism might well wish to *argue* against intuitionism by relying on something like (3), even though what the antecedent states is, by her lights, impossible. These facts have led some to suppose that (1) and (3) are not merely true, but non-trivially true (for more on these sorts of arguments, see the entry for Impossible Worlds). Vaihinger’s fictionalism might thus be read as adding a heap of substantive examples to the list of alleged non-trivial counterpossible conditionals.
 
 This sort of reading seems supported by examples that Vaihinger himself gives, and the theory of “fictive judgments” he bases on them. One of Vaihinger’s favorite examples is:
 
-- (5) If the circle were a polygon, then it would be subject to the laws of rectilinear figures. (*PAO*, 193)
+* (5) If the circle were a polygon, then it would be subject to the laws of rectilinear figures. (*PAO*, 193)
 
 Though (5)’s antecedent and consequent both state something impossible, Vaihinger contends it forms the basis of Archimedes’s proof of the area of a circle using the method of exhaustion (*PAO* 177). Here, then, is a case in which a proof no one would wish to call trivial allegedly proceeds from a contradictory assumption. Generalizing, Vaihinger claims, “in a hypothetical connection [sc. conditional proposition], not only real and possible but also unreal and impossible things can be introduced, because it is merely the connection between the two presuppositions and not their actual reality that is being expressed” (*PAO* 193–94).
 
@@ -146,11 +147,7 @@ One may also worry that, throughout the *PAO*, Vaihinger has reverted to a crude
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vaihinger). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/vaihinger/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=vaihinger&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/vaihinger/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vaihinger" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/vaihinger/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=vaihinger&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/vaihinger/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -158,7 +155,7 @@ One may also worry that, throughout the *PAO*, Vaihinger has reverted to a crude
 
 ## Related Entries
 
-empiricism: logical | fictionalism | Helmholtz, Hermann von | impossible worlds | Kant, Immanuel | Lange, Friedrich Albert | models in science | pragmatism | Schopenhauer, Arthur
+[empiricism: logical](../l/logical-empiricism.md) | [fictionalism](../f/fictionalism.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [impossible worlds](../i/impossible-worlds.md) | [Kant, Immanuel](../k/kant.md) | [Lange, Friedrich Albert](../f/friedrich-lange.md) | [models in science](../m/models-science.md) | [pragmatism](../p/pragmatism.md) | [Schopenhauer, Arthur](../s/schopenhauer.md)
 
 [^vaihinger-1876]: 1876, *Hartmann, Dühring, und Lange: zur Geschichte der deutschen Philosophie im XIX. Jahrhundert. Ein kritischer Essay*, Iserlohn: Baedeker.
 

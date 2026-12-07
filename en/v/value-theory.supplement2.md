@@ -2,7 +2,7 @@
 
 > （《value-theory》词条补充材料，源：plato.stanford.edu/entries/value-theory/supplement2.html）
 
-#### Supplement to Value Theory
+## Supplement to Value Theory
 
 ## Atomism/Holism about Value
 

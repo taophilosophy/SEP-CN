@@ -1,4 +1,5 @@
 # John Cook Wilson
+
 **First published Tue Dec 8, 2009; substantive revision Wed Jun 1, 2022**
 
 *Marion, Mathieu*
@@ -56,9 +57,9 @@ Secondly, Cook Wilson thought that philosophers are most likely to introduce dis
 In what may be deemed a variant of the ‘linguistic turn’, Cook Wilson believed that an examination of the “*verbal* form of statement” was needed in order “to see what light the form of expression might throw upon problems about the mental state” (SI, 90), thus that ordinary language would be the guide to the ‘facts of consciousness’, because it embodies philosophically relevant distinctions:
 
 > It is not fair to condemn the ordinary view wholly, nor is it safe: for, if we do, we may lose sight of something important behind it. Distinctions in current language can never safely be neglected. (SI, 46)
-
+>
 > The authority of language is too often forgotten in philosophy, with serious results. Distinctions made or applied in ordinary language are more likely to be right than wrong. Developed, as they have been, in what may be called the natural course of thinking, under the influence of experience and in the apprehension of particular truths, whether of everyday life or of science, they are not due to any preconceived theory. In this way the grammatical forms themselves have arisen; they are not the issue of any system, they are not invented by any one. They have been developed unconsciously in accordance with distinctions which we come to apprehend in our experience. (SI, 874)
-
+>
 > Reflective thought tends to be too abstract, while experience which has developed the popular distinctions recorded in language is always in contact with the particular facts. (SI, 875)
 
 For this reason, Cook Wilson considered it “repugnant to create a technical term out of all relation to ordinary language” (SI, 713) and SI is replete with appeals to ordinary language. For example, he argued in support of his views on universals that “ordinary language reflects faithfully a true metaphysics of universals” (SI (208), see section 7). But such appeals were not just meant to undermine ‘preconceived theories’, they were also constructive, e.g., when he distinguished between the activity of thinking and ‘what we think’, i.e., between ‘act’ and ‘content’ (SI, 63–64), arguing that this is “likely to be right” because “it is the natural and universal mode of expression in ordinary untechnical language, ancient and modern” (SI, 67) and “it comes from the very way of speaking which is natural and habitual with those who do not believe in any form of idealism” (SI, 64). As it turns out, Cook Wilson believed that the ‘content’, i.e., ‘what we think’ is not *about* the thing we think about, but the thing itself (so knowledge contains its object, see section 6).
@@ -110,7 +111,7 @@ The upshot of these remarks is that ‘knowledge’, ‘belief’, and ‘opinio
 Given that “our experience of knowing [is] the presupposition of any inquiry we can undertake”, Cook Wilson reasoned that “we cannot make knowing itself a subject of inquiry in the sense of asking what knowing is” (SI, 39). It follows immediately from this impossibility of inquiring about the nature of knowledge that a ‘theory of knowledge’ is itself impossible, a consequence he first expressed in a letter to Prichard in 1904:
 
 > We cannot *construct* knowing—the act of apprehending—out of any elements. I remember quite early in my philosophic reflection having an instinctive aversion to the very expression ‘*theory* of knowledge’. I felt the words themselves suggested a fallacy. (SL, 803)
-
+>
 > Knowledge is *sui generis* and therefore a ‘theory’ of it is impossible. Knowledge is simply knowledge, and an attempt to state it in terms of something else must end in describing something which is not knowledge. (Prichard 1909, 245)[^prichard-1909]
 
 Thus, knowledge, as obtained in ‘apprehension’, could not be defined in terms of belief augmented by some other property or properties, as in the definition of knowledge as ‘justified true belief’. Cook Wilson is thus to be counted among early 20ᵗʰ-century opponents of this view (Dutant (2015)[^dutant-2015], Le Morvan (2017)[^le-2017] & Antognazza (2020)[^antognazza-2020]). This view is known since Timothy Williamson’s *Knowledge and its Limits* as ‘knowledge first’ (see Williamson (2000, v) and Adam Carter, Gordon & Jarvis (2017) for recent developments of this view).
@@ -120,7 +121,7 @@ At the turn of the last century, it was also held by the neo-Kantian philosopher
 If knowledge is indeed distinct from belief, then the difference cannot be one of degree in the feeling of confidence or in the amount of evidential support:
 
 > In knowing, we can have nothing to do with the so-called ‘greater strength’ of the evidence on which the opinion is grounded; simply because we know that this ‘greater strength’ of evidence of A’s being B is compatible with A’s not being B after all. (SI, 100)
-
+>
 > To know is not to have a belief of a special kind, differing from beliefs of other kinds; and no improvement in a belief and no increase in the feeling of conviction which it implies will convert it into knowledge. (Prichard 1950, 87)[^prichard-1950]
 
 Austin has a nice supporting example in *Sense and Sensibilia*, using the fact that ‘seeing that’ is factive: if no pig is in sight, I might accumulate evidence that one lives here: buckets of pig food, pig-like marks on the ground, the smell, etc. But if the pig suddenly appears:
@@ -261,7 +262,7 @@ The problem with Cook Wilson’s arguments is that they are based on an elementa
 
 Fortunately, Cook Wilson made a more interesting contribution to philosophy of logic in his discussion of Lewis Carroll’s paradox of inference (Carroll 1895)[^carroll-1895], of which he gave the following formulation:
 
-> … let the argument be A₁ = B₁, B_{1 }= C₁, therefore A_{1 }= C₁. The rule which has to be put as the major premiss is, things being equal to the same thing are equal to one another. Under this we subsume A₁ and C₁ are things equal to the same thing, and so draw the conclusion that they are equal to one another. This is syllogism I. Now syllogism I, which is of the form MP, SM, SP, in turn exemplifies another rule of inference which is the so-called *dictum de omni et nullo*. This must now appear as a major premiss. The resulting syllogism may be put variously; the following short form will serve. Every inference which obey the dictum is correct; the inference of syllogism I obeys the dictum; therefore it is correct. This is a new syllogism (II) which again has for rule of inference the same dictum; hence a new syllogism (III) and so on *in saecula saeculorum*. (SI, 444)
+> … let the argument be A₁ = B₁, B<sub>1 </sub>= C₁, therefore A<sub>1 </sub>= C₁. The rule which has to be put as the major premiss is, things being equal to the same thing are equal to one another. Under this we subsume A₁ and C₁ are things equal to the same thing, and so draw the conclusion that they are equal to one another. This is syllogism I. Now syllogism I, which is of the form MP, SM, SP, in turn exemplifies another rule of inference which is the so-called *dictum de omni et nullo*. This must now appear as a major premiss. The resulting syllogism may be put variously; the following short form will serve. Every inference which obey the dictum is correct; the inference of syllogism I obeys the dictum; therefore it is correct. This is a new syllogism (II) which again has for rule of inference the same dictum; hence a new syllogism (III) and so on *in saecula saeculorum*. (SI, 444)
 
 Leaving aside the incorrect identification of the inference rule as the *dictum de omni,* this is recognizably the infinite regress in Carroll’s paradox and, while Carroll did not provide one, Cook Wilson offered the following diagnosis:
 
@@ -335,11 +336,7 @@ During the twentieth century, secondary literature on Cook Wilson’s philosophy
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wilson). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wilson/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wilson&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wilson/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wilson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wilson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wilson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wilson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -347,7 +344,7 @@ During the twentieth century, secondary literature on Cook Wilson’s philosophy
 
 ## Related Entries
 
-Austin, John Langshaw | knowledge: analysis of | moral non-naturalism | perception: the problem of | Prichard, Harold Arthur | properties | tropes
+[Austin, John Langshaw](../a/austin-jl.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [perception: the problem of](../p/perception-problem.md) | [Prichard, Harold Arthur](../p/prichard.md) | [properties](../p/properties.md) | [tropes](../t/tropes.md)
 
 ### Acknowledgements
 

@@ -1,4 +1,5 @@
 # Mary Wollstonecraft
+
 **First published Wed Apr 16, 2008; substantive revision Sat Feb 22, 2025**
 
 *Tomaselli, Sylvana*
@@ -137,19 +138,15 @@ The following is a selection. Note also, the introductions to the various editio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wollstonecraft). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wollstonecraft/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wollstonecraft&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wollstonecraft/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wollstonecraft" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wollstonecraft/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wollstonecraft&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wollstonecraft/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [A Vindication of the Rights of Women](http://www.bartleby.com/144/index.html), at bartleby.com.
+* [A Vindication of the Rights of Women](http://www.bartleby.com/144/index.html), at bartleby.com.
 
 ## Related Entries
 
-Burke, Edmund | feminist philosophy, interventions: ethics | feminist philosophy, topics: perspectives on the body | Godwin, William | Locke, John | Macaulay, Catharine | marriage and domestic partnership
+[Burke, Edmund](../b/burke.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, topics: perspectives on the body](../f/feminist-body.md) | [Godwin, William](../g/godwin.md) | [Locke, John](../l/locke.md) | [Macaulay, Catharine](../c/catharine-macaulay.md) | [marriage and domestic partnership](../m/marriage.md)
 
 [^listed-1989]: Listed below are the earliest editions of Wollstonecraft’s works, followed by the dates of other editions published in her lifetime, and some later editions of each of the texts. All appear in *The Works of Mary Wollstonecraft*, Janet Todd and Marilyn Butler, eds., London, Pickering and Chatto, 1989, 7 vols (thereafter cited as *Works)*
 

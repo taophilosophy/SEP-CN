@@ -1,4 +1,5 @@
 # Wisdom in Contemporary Analytic Philosophy
+
 **First published Thu Jul 2, 2026**
 
 *Ryan, Shane, Ryan, Sharon*
@@ -135,9 +136,9 @@ Knowing what to do or making good decisions wouldn’t, however, necessarily equ
 
 Grimm (2015)[^grimm-2015], who doesn’t adopt a skills-based approach, similarly points out that the wise person must have knowledge of the means to living well. Grimm (2015, 140)[^grimm-2015] provides the following necessary conditions for wisdom:
 
-- Knowledge of what is good or important for well-being.
-- Knowledge of one’s standing, relative to what is good or important for well-being.
-- Knowledge of a strategy for obtaining what is good or important for well-being.
+* Knowledge of what is good or important for well-being.
+* Knowledge of one’s standing, relative to what is good or important for well-being.
+* Knowledge of a strategy for obtaining what is good or important for well-being.
 
 These conditions seem compatible with the wise person not merely being a good theoretician of well-being. Nevertheless, a question remains about exactly how theoretical and practical someone’s understanding or knowledge of living well should be. On the one hand, it seems unrealistic and unnecessary to expect wise people, who may be from a variety of backgrounds with different levels of education to have a worked out theory of well-being akin to say, a desire-fulfillment theorist of well-being or indeed the Success Theory of Well-Being. On the other hand, it also seems unnecessary and overly demanding to count some particular knowledge and understanding as contributing to wisdom, despite it being very significantly important for well-being. For example, it would seem very odd to claim that expert medical knowledge, which no doubt has great significance for well-being, contributes to one’s wisdom. To put it differently, do we really want to defend the view that two agents who otherwise have the same understanding or knowledge with respect to living well differ in wisdom if one knows more about how to create an emergency airway puncture by piercing a neck? Even if one just knows someone who can perform such a procedure and the other doesn’t, it still seems odd to think that this alone would indicate any difference in wisdom.
 
@@ -169,11 +170,7 @@ A further question is whether being wise entails being morally good. Aristotle (
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wisdom-analytic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wisdom-analytic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wisdom-analytic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wisdom-analytic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wisdom-analytic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wisdom-analytic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wisdom-analytic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wisdom-analytic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -181,11 +178,11 @@ A further question is whether being wise entails being morally good. Aristotle (
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | Confucius | epistemology: virtue | ethics: virtue | modesty and humility | Socrates | Stoicism | understanding | well-being
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Confucius](../c/confucius.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [ethics: virtue](../e/ethics-virtue.md) | [modesty and humility](../m/modesty-humility.md) | [Socrates](../s/socrates.md) | [Stoicism](../s/stoicism.md) | [understanding](../u/understanding.md) | [well-being](../w/well-being.md)
 
 ### Acknowledgments
 
-This entry by Shane Ryan and Sharon Ryan includes some short passages from the older entry on [wisdom](https://plato.stanford.edu/archives/sum2026/entries/wisdom/) by Sharon Ryan.
+This entry by Shane Ryan and Sharon Ryan includes some short passages from the older entry on [wisdom](../w/wisdom.md) by Sharon Ryan.
 
 [^annas-2011]: Annas, Julia, 2011, *Intelligent Virtue*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199228782.001.0001
 
@@ -207,7 +204,7 @@ This entry by Shane Ryan and Sharon Ryan includes some short passages from the o
 
 [^descartes-1911]: –––, 1911, *The Philosophical Works of Descartes*, Elizabeth Sanderson Haldane and G. R. T. Ross (trans), Vol. 1, Cambridge: Cambridge University Press. [[Descartes 1911 available online](http://archive.org/details/isbn_052109416x)]
 
-[^durand-2023]: Durand, Marion, Simon Shogry, and Dirk Baltzly, 2023, “Stoicism”, in *The Stanford Encyclopedia of Philosophy* (Spring 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2023/entries/stoicism/](https://plato.stanford.edu/archives/spr2023/entries/stoicism/)>.
+[^durand-2023]: Durand, Marion, Simon Shogry, and Dirk Baltzly, 2023, “Stoicism”, in *The Stanford Encyclopedia of Philosophy* (Spring 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2023/entries/stoicism/](../s/stoicism.md)>.
 
 [^epictetus-1983]: Epictetus, *Handbook (The Encheiridion)*, Nicholas P. White (trans.), Cambridge, MA: Hackett Publishing Company, 1983.
 

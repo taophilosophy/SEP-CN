@@ -1,4 +1,5 @@
 # Voltaire
+
 **First published Mon Aug 31, 2009; substantive revision Wed Aug 21, 2024**
 
 *Shank, J.B.*
@@ -173,23 +174,19 @@ Because of Voltaire’s celebrity, efforts to collect and canonize his writings 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=voltaire). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/voltaire/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=voltaire&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/voltaire/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=voltaire" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/voltaire/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=voltaire&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/voltaire/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Château de Cirey](https://web.archive.org/web/20210815130009/http://www.visitvoltaire.com/), (Champagne, France), Residence of Voltaire.
-- [Institut et Musée Voltaire](http://www.ville-ge.ch/bge/imv/index.html), Geneva.
-- [La Société Voltaire](http://societe-voltaire.org/).
-- [The Voltaire Foundation](http://www.voltaire.ox.ac.uk/), Oxford University.
-- [The Best Voltaire Books](https://fivebooks.com/best-books/voltaire-nicholas-cronk/), recommended by Nicholas Cronk.
+* [Château de Cirey](https://web.archive.org/web/20210815130009/http://www.visitvoltaire.com/), (Champagne, France), Residence of Voltaire.
+* [Institut et Musée Voltaire](http://www.ville-ge.ch/bge/imv/index.html), Geneva.
+* [La Société Voltaire](http://societe-voltaire.org/).
+* [The Voltaire Foundation](http://www.voltaire.ox.ac.uk/), Oxford University.
+* [The Best Voltaire Books](https://fivebooks.com/best-books/voltaire-nicholas-cronk/), recommended by Nicholas Cronk.
 
 ## Related Entries
 
-Châtelet, Émilie du | Clarke, Samuel | Descartes, René | hedonism | Hume, David: Newtonianism and Anti-Newtonianism | Leibniz, Gottfried Wilhelm | liberty: positive and negative | Newton, Isaac | skepticism
+[Châtelet, Émilie du](../e/emilie-du-chatelet.md) | [Clarke, Samuel](../c/clarke.md) | [Descartes, René](../d/descartes.md) | [hedonism](../h/hedonism.md) | [Hume, David: Newtonianism and Anti-Newtonianism](../h/hume-newton.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [Newton, Isaac](../n/newton.md) | [skepticism](../s/skepticism.md)
 
 ## Notes（原文脚注）
 

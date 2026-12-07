@@ -1,4 +1,5 @@
 # Wittgenstein’s Logical Atomism
+
 **First published Mon Nov 22, 2004; substantive revision Tue Sep 13, 2022**
 
 *Proops, Ian*
@@ -50,7 +51,7 @@ The fact that existence is dealt with by a separate definition shows that Russel
 One can understand why Wittgenstein should have taken there to be an affinity between the theory of descriptions and his own envisioned “calculus,” for one can extract from his remarks in the *Tractatus* and elsewhere two somewhat parallel proposals for eliminating what he calls terms for “complexes”:
 
 > [3] *F*[*aRb*] iff *Fa* & *Fb* & *aRb*
-
+>
 > [4] [*aRb*] exists iff *aRb*
 
 Clauses [1] to [4] share the feature that any sentence involving apparent reference to an individual is treated as false rather than as neither true nor false if that individual should be discovered not to exist.
@@ -101,7 +102,7 @@ That much, at least, *is* plausibly obvious, but unfortunately it does not follo
 By “Metaphysical atomism” we will understand the view that the semantically simple symbols occurring in a proposition’s final analysis refer to simples. The *Tractatus* does not contain a *distinct* freestanding argument for this thesis, but, as we will see, the needed argument is plausibly extractable from the famous “Argument for Substance” of 2.0211–2:
 
 > 2.0211 If the world had no substance, then whether a proposition had sense would depend on whether another proposition was true.
-
+>
 > 2.0212 It would then be impossible to draw up a picture of the world (true or false).
 
 To see what precisely is being contended for in this argument one needs to appreciate the historical resonances of Wittgenstein’s invocation of the notion of “substance.”
@@ -223,7 +224,7 @@ Clearly, in the *Tractatus* Wittgenstein was not making the simple-minded mistak
 What led Wittgenstein to abandon the *Tractatus*’s analysis of generality was his realization that he had failed adequately to think through the infinite case. He had proceeded as though the finite case could be used as a way of thinking about the infinite case, the details of which could be sorted out at a later date. By 1932 he had come to regard this attitude as mistaken. The point is made in a passage from the *Cambridge Lectures* whose meaning can only be appreciated after some preliminary explanation. The passage in question makes a crucial claim about something Wittgenstein refers to as “The Proposition”. By this phrase in this context he means the joint denial of all the propositions that are values of the propositional function “*x* is in this room”. This proposition can be written:
 
 > (*x* is in this room) [- - - - - T]
-
+>
 > (Entry for November 25th, 1932, Compare Stern et. al, 217)
 
 Here the symbol ‘[- - - - - T]’ symbolizes the joint-denial operation, and the whole symbol expresses the result of applying this operation to arbitrarily many values of the propositional function “*x* is in the room”. The dashes in the symbol for joint denial represent rows in the truth-table on which one or more of the truth-arguments—that is values of the propositional function—is true. The result of applying the operation of joint denial to those truth-arguments is accordingly false. (In a variant on this notation each of the dashes could be replaced with ‘F’). Wittgenstein is interested in the fact that while we write down finitely many dashes we intend the arguments for the joint-denial operation to be arbitrarily many and possibly infinitely many. His criticism of these conceptions runs as follows:
@@ -248,11 +249,7 @@ Wittgenstein, however, does not think that the confusion of kinds of dots was th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wittgenstein-atomism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wittgenstein-atomism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wittgenstein-atomism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wittgenstein-atomism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wittgenstein-atomism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wittgenstein-atomism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wittgenstein-atomism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wittgenstein-atomism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -260,7 +257,7 @@ Wittgenstein, however, does not think that the confusion of kinds of dots was th
 
 ## Related Entries
 
-analysis | descriptions | names | ontological commitment | propositions
+[analysis](../a/analysis.md) | [descriptions](../d/descriptions.md) | [names](../n/names.md) | [ontological commitment](../o/ontological-commitment.md) | [propositions](../p/propositions.md)
 
 ### Acknowledgments
 

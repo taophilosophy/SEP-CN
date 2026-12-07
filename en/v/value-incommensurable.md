@@ -1,4 +1,5 @@
 # Incommensurable Values
+
 **First published Mon Jul 23, 2007; substantive revision Thu Jun 26, 2025**
 
 *Andersson, Henrik, Hsieh, Nien-hê*
@@ -185,11 +186,7 @@ Invoking non-standard value relations to address the Repugnant Conclusion is not
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=value-incommensurable). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/value-incommensurable/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=value-incommensurable&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/value-incommensurable/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=value-incommensurable" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/value-incommensurable/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=value-incommensurable&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/value-incommensurable/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -197,7 +194,7 @@ Invoking non-standard value relations to address the Repugnant Conclusion is not
 
 ## Related Entries
 
-fitting attitude theories of value | incommensurability: of scientific theories | moral dilemmas | practical reason | value: pluralism | value theory
+[fitting attitude theories of value](../f/fitting-attitude-theories.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [moral dilemmas](../m/moral-dilemmas.md) | [practical reason](../p/practical-reason.md) | [value: pluralism](../v/value-pluralism.md) | [value theory](../v/value-theory.md)
 
 ### Acknowledgments
 

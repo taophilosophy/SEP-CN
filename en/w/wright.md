@@ -1,4 +1,5 @@
 # Chauncey Wright
+
 **First published Fri Jul 2, 2004; substantive revision Thu Sep 3, 2026**
 
 *De Groot, Jean*
@@ -143,23 +144,19 @@ In this quotation, Wright suggests that the division of subject from object may 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wright). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wright/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wright&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wright/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wright" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wright/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wright&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wright/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Chauncey Wright Papers](https://diglib.amphilsoc.org/taxonomy/term/18618), maintained by the American Philosophical Society.
-- [*[Peirce’s Berkeley Review]* by Chauncey Wright](http://www.iupui.edu/~peirce/writings/v2/w2/w2_49/v2_49.htm), Wright’s response to Peirce’s review of the works of George Berkeley, maintained by the Peirce Edition Project, Indiana University-Purdue University Indianapolis.
-- [Limits of Natural Selection, by Chauncey Wright](http://psychclassics.yorku.ca/Wright/selection.htm), from *Classics in the History of Psychology*, maintained by Christopher D. Green, York University.
-- [Chauncey’s Correspondence with Darwin](https://www.darwinproject.ac.uk/search?keyword=Chauncey+Wright&tab=), from the Darwin Correspondence Project, Cambridge University.
-- Wright, Chauncey, [Evolution of Self-Consciousness](https://brocku.ca/MeadProject/Wright/Wright_1877.html), hosted at The Mead Project, Brock University, St. Catherines, Canada.
+* [Chauncey Wright Papers](https://diglib.amphilsoc.org/taxonomy/term/18618), maintained by the American Philosophical Society.
+* [*[Peirce’s Berkeley Review]* by Chauncey Wright](http://www.iupui.edu/~peirce/writings/v2/w2/w2_49/v2_49.htm), Wright’s response to Peirce’s review of the works of George Berkeley, maintained by the Peirce Edition Project, Indiana University-Purdue University Indianapolis.
+* [Limits of Natural Selection, by Chauncey Wright](http://psychclassics.yorku.ca/Wright/selection.htm), from *Classics in the History of Psychology*, maintained by Christopher D. Green, York University.
+* [Chauncey’s Correspondence with Darwin](https://www.darwinproject.ac.uk/search?keyword=Chauncey+Wright&tab=), from the Darwin Correspondence Project, Cambridge University.
+* Wright, Chauncey, [Evolution of Self-Consciousness](https://brocku.ca/MeadProject/Wright/Wright_1877.html), hosted at The Mead Project, Brock University, St. Catherines, Canada.
 
 ## Related Entries
 
-Comte, Auguste | Darwin | induction: problem of | James, William | Mach, Ernst | Mill, John Stuart | natural selection | Peirce, Charles Sanders | Spencer, Herbert | Whewell, William
+[Comte, Auguste](../c/comte.md) | Darwin | [induction: problem of](../i/induction-problem.md) | [James, William](../j/james.md) | [Mach, Ernst](../e/ernst-mach.md) | [Mill, John Stuart](../m/mill.md) | [natural selection](../n/natural-selection.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Spencer, Herbert](../s/spencer.md) | [Whewell, William](../w/whewell.md)
 
 ## Notes（原文脚注）
 
@@ -183,7 +180,7 @@ Holmes referred to this lesson several times (see for instance Holmes 1953, I, 6
 
 [^note-8]: For more on this topic, see Madden 1993.
 
-[^note-9]: See the section ‘Philosophy of Science: Confirmation’ in the entry on William Whewell. ‘Consilience’ is a term used by E.O. Wilson in 1998 (*Consilience: the Unity of Knowledge*, New York: Knopf) to describe what he saw as a developing synthesis of science with the humanities, based on principles of natural science.
+[^note-9]: See the section ‘Philosophy of Science: Confirmation’ in the entry on [William Whewell](../w/whewell.md). ‘Consilience’ is a term used by E.O. Wilson in 1998 (*Consilience: the Unity of Knowledge*, New York: Knopf) to describe what he saw as a developing synthesis of science with the humanities, based on principles of natural science.
 
 [^note-10]: Given Wright’s limitations in reading foreign languages (*L* 373), he likely read Comte in the abridgement and English translation by Harriet Martineau (1853), hereafter cited as *Comte*. For Wright’s views on Comte, see Wright 1866, quoted in Wiener 1945, 43. For his knowledge of German positivism, see his general remarks in “German Darwinism,” *PD* 398–405.
 

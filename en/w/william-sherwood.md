@@ -1,4 +1,5 @@
 # William of Sherwood
+
 **First published Wed May 11, 2016; substantive revision Thu Sep 26, 2024**
 
 *Uckelman, Sara L.*
@@ -39,7 +40,7 @@ The central notion of these three is supposition, and the majority of the chapte
 
 ![Tree diagram: At the top is Supposition with 2 branches: Material and Formal; Formal has 2 branches: Simple and Personal; Simple has 3 leaves: Manerial, Reduplicative, and Unfixed; Personal has 2 branches: Determinate and Confused; Confused has 2 branches: Merely confused and Distributive confused; Distributive confused has 2 leaves: Mobile and Immobile.](../assets/william-sherwood/sherwood-supposition.jpg)
 
-For a discussion of most of the notions in this division as well as a comparison of Sherwood’s views to those of his 13th-century contemporaries and his 14th-century posterity, see the entry on medieval theories: properties of terms. We briefly comment on two distinctive aspects of Sherwood’s supposition theory.
+For a discussion of most of the notions in this division as well as a comparison of Sherwood’s views to those of his 13th-century contemporaries and his 14th-century posterity, see the entry on [medieval theories: properties of terms](../m/medieval-terms.md). We briefly comment on two distinctive aspects of Sherwood’s supposition theory.
 
 The first is the inclusion of ‘manerial’ supposition, a type which does not appear outside of Sherwood. Some have considered *manerialis* an error for *materialis*, and considered Sherwood to have been talking here about material supposition (Grabmann 1937)[^grabmann-1937]. However, the manuscript shows *n* rather than *t*, and the type of supposition is not the same as the material supposition, which is distinguished from formal supposition, but is itself a type of formal supposition. Sherwood says that manerial supposition is a type of simple supposition in which “a word can be posited for its *significatum* without any connection with things”, and he gives as an example “Man is a species”. The explanation is that this is manerial supposition because ‘man’ “supposits for the specific character in itself” (Kretzmann 1966, p. 111)[^kretzmann-1966]. The notion of *maneries* meaning ‘character, way, mode, manner’ can be found in 12th-century discussions of universals; for example, John of Salisbury notes that Joscelin, Bishop of Soissons, says that sometimes the words *genus* and *species* “are to be understood as things of a universal kind” and sometimes he “interprets them as modes (*maneries*) of things” (Hall, Book II, ch. 17, p. 84). John says he does not know where Joscelin got such a distinction, but it occurs in Abelard and in the 12th-century *Fallacie Parvipontane* (Hall, Book II, ch. 17, p. 84, fnn. a, b; de Rijk 1962, pp. 139, 562)[^rijk-1962].
 
@@ -61,7 +62,7 @@ Sherwood is also noteworthy for being the first logician we know of to treat ‘
 
 ### 4.1. Singular propositions and the hexagon of opposition
 
-Categorical statements are traditionally divided into universal statements (‘All P are Q’, ‘No P are Q’) and partial statements (‘Some P is Q’, ‘Some P is not Q’), and it was routine, since Aristotle, for logicians to investigate these types of statements through the traditional Square of Opposition. Sherwood, however, explicitly distinguished a third type of categorical statement, the singular, where the subject term is a singular term. He argues that
+Categorical statements are traditionally divided into universal statements (‘All P are Q’, ‘No P are Q’) and partial statements (‘Some P is Q’, ‘Some P is not Q’), and it was routine, since Aristotle, for logicians to investigate these types of statements through the [traditional Square of Opposition](../s/square.md). Sherwood, however, explicitly distinguished a third type of categorical statement, the singular, where the subject term is a singular term. He argues that
 
 > [Singular statements] differ [from partial statements] in this respect: if two statements are singular and of different quality, they are not subcontraries but, in accordance with the theory, contradictories — e.g., ‘Socrates is running,’ ‘Socrates is not running’ (Kretzmann 1968, p. 31)[^kretzmann-1968].
 
@@ -72,7 +73,7 @@ Sherwood was one of the first medieval logicians to explicitly integrate singula
 Syllogisms are characterised by their figure — the relative arrangement of the terms — and their mood — the triple of copulae that connect the terms:
 
 > | Figure 1 | Figure 2 | Figure 3 |
-> | --- | --- | --- |
+> | -------- | -------- | -------- |
 > | P__M | M__P | P__M |
 > | M__S | M__S | S__M |
 > | P__S | P__S | P__S |
@@ -132,20 +133,16 @@ Though Sherwood’s indirect influence on the development of logic and semantics
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-sherwood). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/william-sherwood/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=william-sherwood&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/william-sherwood/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-sherwood" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/william-sherwood/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=william-sherwood&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/william-sherwood/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [History of Philosophy Without Gaps no. 225 “No Uncertain Terms: Thirteenth Century Logic”](http://historyofphilosophy.net/thirteenth-century-logic)
-- [Bibliography of literature relating to William of Sherwood](http://community.dur.ac.uk/s.l.uckelman/wosbib.pdf)
+* [History of Philosophy Without Gaps no. 225 “No Uncertain Terms: Thirteenth Century Logic”](http://historyofphilosophy.net/thirteenth-century-logic)
+* [Bibliography of literature relating to William of Sherwood](http://community.dur.ac.uk/s.l.uckelman/wosbib.pdf)
 
 ## Related Entries
 
-Bacon, Roger | Lambert of Auxerre | *obligationes*, medieval theories of | Peter of Spain [= Petrus Hispanus] | square of opposition | terms, properties of: medieval theories of
+[Bacon, Roger](../r/roger-bacon.md) | [Lambert of Auxerre](../l/lambert-auxerre.md) | [*obligationes*, medieval theories of](../o/obligationes.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [square of opposition](../s/square.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md)
 
 [^bacon-2009]: Bacon, Roger, *Art and Science of Logic*, 2009, trans. Thomas S. Maloney, Toronto: PIMS.
 

@@ -1,4 +1,5 @@
 # Walter Chatton
+
 **First published Tue Jun 20, 2006; substantive revision Thu May 18, 2023**
 
 *Keele, Rondo, Pelletier, Jenny*
@@ -274,15 +275,7 @@ What philosophers call *the problem of future contingents* goes together natural
 
 Consider the following grouping of ideas, objects, and events in our universe (Chatton’s usual Latin terms for certain cognates are distinguished in parentheses):
 
-| RIGID | OPEN |   |   |
-| --- | --- | --- | --- |
-| 1. | necessity | 8. | contingency (f. sg. *contingentia*, –*ae*) |
-| 2. | universal causality | 9. | human free will |
-| 3. | universal bivalence (=every proposition is determinately either true or false) | 10. | contingent things (n. pl. *contingentia*,-*um*) |
-| 4. | God’s foreknowledge | 11. | planning and working for the future |
-| 5. | veridical prophecy | 12. | future contingent propositions (*propositiones contingentes de futuro*) |
-| 6. | predestination | 13. | the undetermined future |
-| 7. | providence | 14. | merit for good acts, freely done |
+<table> <tbody> <tr> <td colspan="2">RIGID</td> <td colspan="2">OPEN</td> </tr> <tr> <td>1.</td> <td>necessity</td> <td>8.</td> <td>contingency (f. sg. <em>contingentia</em>, &ndash;<em>ae</em>)</td> </tr> <tr> <td>2.</td> <td>universal causality</td> <td>9.</td> <td>human free will</td> </tr> <tr> <td>3.</td> <td>universal bivalence (=every proposition is determinately either true or false)</td> <td>10.</td> <td>contingent things (n. pl. <em>contingentia</em>,-<em>um</em>)</td> </tr> <tr> <td>4.</td> <td>God&rsquo;s foreknowledge</td> <td>11.</td> <td>planning and working for the future</td> </tr> <tr> <td>5.</td> <td>veridical prophecy</td> <td>12.</td> <td>future contingent propositions (<em>propositiones contingentes de futuro</em>)</td> </tr> <tr> <td>6.</td> <td>predestination</td> <td>13.</td> <td>the undetermined future</td> </tr> <tr> <td>7.</td> <td>providence</td> <td>14.</td> <td>merit for good acts, freely done</td> </tr> </tbody> </table>
 
 No kind of strict paring between list entries across from each other on the right and left is intended here. Rather, we should notice three things. (1) All of the putative objects and phenomena on the left-hand under the heading RIGID are elements of the universe that are firm and unchanging, and their existence seems to entail a kind of immutability of reality; the world cannot be otherwise. (2) Those putative objects under OPEN, by contrast, seem indeterminate and loose, and their existence demands recognition of alternatives; the world can be otherwise. (3) It is common and quite attractive to believe in the existence of many of the elements on the left and on the right simultaneously, but it seems clear that the implications of that belief are often contradictory, entailing that one and the same piece of reality both can be otherwise and cannot be otherwise in the same way at the same time. In short, certain mixtures of these elements, right and left, are nearly irresistible parts of our total outlook on the universe, but unfortunately they seem to yield contradictions. Not every pairing of items yields a paradox, e.g., 1 and 8 do not. There can be both necessity and contingency in the world. The reader is invited to consider, however, just how many left-right pairings from these lists do seem both attractive and impossible.
 
@@ -411,22 +404,18 @@ The majority of secondary literature on Chatton is in English, Italian, and Fren
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=walter-chatton). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/walter-chatton/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=walter-chatton&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/walter-chatton/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=walter-chatton" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/walter-chatton/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=walter-chatton&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/walter-chatton/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Mediaeval Logic and Philosophy](http://pvspade.com/Logic), maintained by Paul Vincent Spade (Indiana University). (Includes material broadly relevant to Chatton.)
-- [The Peter Auriol Homepage](http://www.peterauriol.net/), maintained by Russ Friedman. Includes a description of the Auriol editing project, a bibliography-in-progress of Auriol studies, some Auriol texts and translations.
+* [Mediaeval Logic and Philosophy](http://pvspade.com/Logic), maintained by Paul Vincent Spade (Indiana University). (Includes material broadly relevant to Chatton.)
+* [The Peter Auriol Homepage](http://www.peterauriol.net/), maintained by Russ Friedman. Includes a description of the Auriol editing project, a bibliography-in-progress of Auriol studies, some Auriol texts and translations.
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-Aquinas, Thomas | Auriol [Aureol, Aureoli], Peter | categories: medieval theories of | Crathorn, William | Duns Scotus, John | free will: divine foreknowledge and | future contingents: medieval theories of | haecceity: medieval theories of | medieval philosophy: literary forms of | modality: medieval theories of | Ockham [Occam], William | relations: medieval theories of | universals: the medieval problem of | Wyclif, John
+[Aquinas, Thomas](../a/aquinas.md) | [Auriol \[Aureol, Aureoli\], Peter](../a/auriol.md) | [categories: medieval theories of](../m/medieval-categories.md) | [Crathorn, William](../c/crathorn.md) | [Duns Scotus, John](../d/duns-scotus.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [haecceity: medieval theories of](../m/medieval-haecceity.md) | [medieval philosophy: literary forms of](../m/medieval-literary.md) | [modality: medieval theories of](../m/modality-medieval.md) | [Ockham \[Occam\], William](../o/ockham.md) | [relations: medieval theories of](../r/relations-medieval.md) | [universals: the medieval problem of](../u/universals-medieval.md) | [Wyclif, John](../w/wyclif.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Vagueness
+
 **First published Sat Feb 8, 1997; substantive revision Thu Jun 16, 2022**
 
 *Sorensen, Roy*
@@ -96,9 +97,9 @@ Happily, we know how to criticize and correct all equivocations. Indeed, every n
 
 Vagueness, in contrast, precipitates a profound problem: the sorites paradox. For instance,
 
-- Base step: A one-day-old human being is a child.
-- Induction step: If an $n$-day-old human being is a child, then that human being is also a child when it is $n + 1$ days old.
-- Conclusion: Therefore, a 36,500-day-old human being is a child.
+* Base step: A one-day-old human being is a child.
+* Induction step: If an $n$-day-old human being is a child, then that human being is also a child when it is $n + 1$ days old.
+* Conclusion: Therefore, a 36,500-day-old human being is a child.
 
 The conclusion is false because a 100-year-old man is clearly a non-child. Since the base step of the argument is also plainly true and the argument is valid by mathematical induction, we seem to have no choice but to reject the second premise.
 
@@ -232,9 +233,9 @@ Dialetheists characterize intolerance for contradiction as a shallow phenomenon,
 
 Just as contextualism in epistemology runs orthogonal to the familiar divisions amongst epistemologists (foundationalism, reliabilism, coherentism, etc.), there are contextualists of every persuasion amongst vagueness theorists. They develop an analogy between the sorites paradox and indexical sophistries such as:
 
-- Base step: The horizon is more than 1 meter away.
-- Induction step: If the horizon is more than $n$ meters away, then it is more than $n + 1$ meters away.
-- Conclusion: The horizon is more than a billion meters away.
+* Base step: The horizon is more than 1 meter away.
+* Induction step: If the horizon is more than $n$ meters away, then it is more than $n + 1$ meters away.
+* Conclusion: The horizon is more than a billion meters away.
 
 The horizon is where the earth meets the sky and is certainly less than a billion meters away. (The circumference of the earth is only forty million meters.) Yet when you travel toward the horizon to specify the $n$ at which the induction step fails, your trip is as futile as the pursuit of the rainbow. You cannot reach the horizon because it shifts with your location.
 
@@ -316,22 +317,18 @@ Mental imagery also seems vague. When rising suddenly after a prolonged crouch, 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vagueness). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/vagueness/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=vagueness&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/vagueness/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=vagueness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/vagueness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=vagueness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/vagueness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Resources maintained by the Vagueness Circle](https://sites.google.com/site/vaguenesscircle/resources)
-- [Bibliography of literature on vagueness](http://philpapers.org/browse/theories-of-vagueness), maintained at PhilPapers by Susanne Bobzien
+* [Resources maintained by the Vagueness Circle](https://sites.google.com/site/vaguenesscircle/resources)
+* [Bibliography of literature on vagueness](http://philpapers.org/browse/theories-of-vagueness), maintained at PhilPapers by Susanne Bobzien
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-boundary | identity | identity: over time | indexicals | law: and language | logic: fuzzy | logic: many-valued | logic: paraconsistent | many, problem of | properties | Sorites paradox | temporal parts
+[boundary](../b/boundary.md) | [identity](../i/identity.md) | [identity: over time](../i/identity-time.md) | [indexicals](../i/indexicals.md) | [law: and language](../l/law-language.md) | [logic: fuzzy](../l/logic-fuzzy.md) | [logic: many-valued](../l/logic-manyvalued.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [many, problem of](../p/problem-of-many.md) | [properties](../p/properties.md) | [Sorites paradox](../s/sorites-paradox.md) | [temporal parts](../t/temporal-parts.md)
 
 [^asgeirsson-2020]: Asgeirsson, Hrafn, 2020, *The Nature and Value of Vagueness in the Law*. Oxford: Hart Publishing.
 

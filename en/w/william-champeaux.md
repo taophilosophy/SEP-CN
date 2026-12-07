@@ -1,4 +1,5 @@
 # William of Champeaux
+
 **First published Mon Oct 3, 2005**
 
 *Guilfoy, Kevin*
@@ -29,7 +30,7 @@ Some of William's later works have also been identified. Although no editions ha
 
 ## 2. Universals
 
-The history of philosophy remembers William for his two theories of universals, **material essence realism** and **indifference realism**. These theories emerge from the writings of Peter Abelard, where they are paired with Abelard's decisive arguments against them. Indeed, Abelard's critique was so powerful that when John of Salisbury wrote his famous catalogue of twelfth-century theories of universals, William is not even mentioned (*Metalogicon* II 17-20; Abelard LI Por.: 10-16, trans. Spade 1994: 29-37; see also John of Salisbury, Peter Abelard, and King 2004)[^king-2004][^spade-1994]
+The history of philosophy remembers William for his two theories of universals, **material essence realism** and **indifference realism**. These theories emerge from the writings of Peter Abelard, where they are paired with Abelard's decisive arguments against them. Indeed, Abelard's critique was so powerful that when John of Salisbury wrote his famous catalogue of twelfth-century theories of universals, William is not even mentioned (*Metalogicon* II 17-20; Abelard LI Por.: 10-16, trans. Spade 1994: 29-37; see also [John of Salisbury](../j/john-salisbury.md), [Peter Abelard](../a/abelard.md), and King 2004)
 
 Material essence realism proposes that there are ten most general things or essences: one most general thing corresponding to each of Aristotle's ten categories. These essences are universal things:
 
@@ -197,11 +198,7 @@ Whenever he discusses the Trinity, William associates the Father with power, the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-champeaux). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/william-champeaux/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=william-champeaux&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/william-champeaux/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-champeaux" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/william-champeaux/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=william-champeaux&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/william-champeaux/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -209,7 +206,7 @@ Whenever he discusses the Trinity, William associates the Father with power, the
 
 ## Related Entries
 
-Abelard [Abailard], Peter | John of Salisbury | syllogism: medieval theories of | universals: the medieval problem of
+[Abelard \[Abailard\], Peter](../a/abelard.md) | [John of Salisbury](../j/john-salisbury.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 [^commentary-1976]: Commentary on Cicero's *De Inventione* ; excerpts edited and discussed in Fredborg 1976.
 

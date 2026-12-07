@@ -1,4 +1,5 @@
 # Count Paul Yorck von Wartenburg
+
 **First published Mon Mar 19, 2012; substantive revision Fri Sep 8, 2023**
 
 *Farin, Ingo*
@@ -191,11 +192,7 @@ By contrast, Yorck eschews all cooptation of the Christian breakthrough to supre
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=yorck). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/yorck/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=yorck&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/yorck/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=yorck" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/yorck/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=yorck&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/yorck/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -203,7 +200,7 @@ By contrast, Yorck eschews all cooptation of the Christian breakthrough to supre
 
 ## Related Entries
 
-Dilthey, Wilhelm | Gadamer, Hans-Georg | Hegel, Georg Wilhelm Friedrich | Heidegger, Martin | history and historiography, philosophy of | Husserl, Edmund | Schleiermacher, Friedrich Daniel Ernst
+[Dilthey, Wilhelm](../d/dilthey.md) | [Gadamer, Hans-Georg](../g/gadamer.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Heidegger, Martin](../h/heidegger.md) | [history and historiography, philosophy of](../h/history.md) | [Husserl, Edmund](../h/husserl.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md)
 
 ## Notes（原文脚注）
 

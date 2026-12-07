@@ -1,4 +1,5 @@
 # Max Weber
+
 **First published Fri Aug 24, 2007; substantive revision Wed Sep 21, 2022**
 
 *Kim, Sung Ho*
@@ -189,20 +190,16 @@ On the left, Weber’s articulation of the tension between modernity and moderni
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=weber). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/weber/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=weber&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/weber/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=weber" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/weber/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=weber&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/weber/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Max Weber Complete Edition (MWG)*](https://mwg.badw.de/en/the-project.html), an English homepage of the Collected Works maintained by the Bavarian Academy of Sciences and Humanities where one can find various archival sources as well as information and updates related to the Weber scholarship:
-- [*Max Weber Studies*](http://www.maxweberstudies.org/), a London-based international journal devoted to the philological and interpretative studies of Weber’s works:
+* [*Max Weber Complete Edition (MWG)*](https://mwg.badw.de/en/the-project.html), an English homepage of the Collected Works maintained by the Bavarian Academy of Sciences and Humanities where one can find various archival sources as well as information and updates related to the Weber scholarship:
+* [*Max Weber Studies*](http://www.maxweberstudies.org/), a London-based international journal devoted to the philological and interpretative studies of Weber’s works:
 
 ## Related Entries
 
-Adorno, Theodor W. | Bacon, Francis | Cohen, Hermann | Descartes, René | Dilthey, Wilhelm | Foucault, Michel | Habermas, Jürgen | Hegel, Georg Wilhelm Friedrich | Hobbes, Thomas | Horkheimer, Max | Kant, Immanuel | Locke, John | Machiavelli, Niccolò | Marx, Karl | Nietzsche, Friedrich | Rickert, Heinrich | Rousseau, Jean Jacques | Strauss, Leo | Windelband, Wilhelm
+[Adorno, Theodor W.](../a/adorno.md) | [Bacon, Francis](../f/francis-bacon.md) | [Cohen, Hermann](../c/cohen.md) | [Descartes, René](../d/descartes.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [Foucault, Michel](../f/foucault.md) | [Habermas, Jürgen](../h/habermas.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hobbes, Thomas](../h/hobbes.md) | [Horkheimer, Max](../h/horkheimer.md) | [Kant, Immanuel](../k/kant.md) | [Locke, John](../l/locke.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [Marx, Karl](../m/marx.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Rickert, Heinrich](../h/heinrich-rickert.md) | [Rousseau, Jean Jacques](../r/rousseau.md) | [Strauss, Leo](../s/strauss-leo.md) | [Windelband, Wilhelm](../w/wilhelm-windelband.md)
 
 ### Acknowledgments
 
@@ -266,7 +263,7 @@ The SEP editors would like to thank Edoardo Bellando for noting a number of infe
 
 [^bruun-1972]: Bruun, Hans Henrik, 1972 [2007]. *Science, Values and Politics in Max Weber’s Methodology*, Burlington, VT: Ashgate; new expanded edition, 2007.
 
-[^coady-2018]: Coady, C.A.J., 2018. “The Problem of Dirty Hands,” *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/dirty-hands/](https://plato.stanford.edu/archives/fall2018/entries/dirty-hands/)>
+[^coady-2018]: Coady, C.A.J., 2018. “The Problem of Dirty Hands,” *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/dirty-hands/](../d/dirty-hands.md)>
 
 [^cozzaglio-2019]: Cozzaglio, Ilaria and Amanda Greene, 2019. “Can Power be Self-legitimating: Political Realism in Hobbes, Weber, and Williams,” *European Journal of Philosophy*, 27(4): 1016–36.
 

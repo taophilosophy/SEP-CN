@@ -1,4 +1,5 @@
 # The Ethics and Rationality of Voting
+
 **First published Thu Jul 28, 2016; substantive revision Fri Feb 21, 2025**
 
 *Brennan, Jason*
@@ -239,19 +240,15 @@ One important deontological objection to epistocracy is that it may be incompati
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=voting). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/voting/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=voting&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/voting/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=voting" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/voting/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=voting&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/voting/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [American National Election Studies](http://www.electionstudies.org/)
+* [American National Election Studies](http://www.electionstudies.org/)
 
 ## Related Entries
 
-citizenship | democracy | free rider problem | representation, political | social choice theory | voting: methods
+[citizenship](../c/citizenship.md) | [democracy](../d/democracy.md) | [free rider problem](../f/free-rider.md) | [representation, political](../p/political-representation.md) | [social choice theory](../s/social-choice.md) | [voting: methods](../v/voting-methods.md)
 
 [^achen-2016]: Achen, C. and Bartels, L., 2016, *Democracy for Realists*, Princeton: Princeton University Press.
 
@@ -301,7 +298,7 @@ citizenship | democracy | free rider problem | representation, political | socia
 
 [^christiano-1996]: Christiano, T., 1996, *The Rule of the Many: Fundamental Issues in Democratic Theory*, Boulder, CO: Westview Press.
 
-[^christiano-2006]: –––, 2006, “Democracy”, in *The Stanford Encyclopedia of Philosophy* (Fall 2006 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2006/entries/democracy/](https://plato.stanford.edu/archives/fall2006/entries/democracy/)>.
+[^christiano-2006]: –––, 2006, “Democracy”, in *The Stanford Encyclopedia of Philosophy* (Fall 2006 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2006/entries/democracy/](../d/democracy.md)>.
 
 [^christiano-2008]: –––, 2008, *The Constitution of Authority*, New York: Oxford University Press.
 
@@ -339,7 +336,7 @@ citizenship | democracy | free rider problem | representation, political | socia
 
 [^goodin-2007]: Goodin, R.E., 2007, “Enfranchising All Affected Interests, and Its Alternatives”, *Philosophy and Public Affairs*, 35: 40–68.
 
-[^gosseries-2005]: Gosseries, A., 2005, “Publicity”, in *The Stanford Encyclopedia of Philosophy* (Spring 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2005/entries/publicity/](https://plato.stanford.edu/archives/spr2005/entries/publicity/)>.
+[^gosseries-2005]: Gosseries, A., 2005, “Publicity”, in *The Stanford Encyclopedia of Philosophy* (Spring 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2005/entries/publicity/](../p/publicity.md)>.
 
 [^guerrero-2010]: Guerrero, A.A., 2010, “The Paradox of Voting and the Ethics of Political Representation”, *Philosophy and Public Affairs*, 38: 272–306.
 
@@ -367,7 +364,7 @@ citizenship | democracy | free rider problem | representation, political | socia
 
 [^liron-2023]: Liron, A. and D. Enoch, 2023, “The Case for Voting to Change the Outcomes Is Weaker than It May Seem,” *Journal of Ethics and Social Philosophy*, 26: 204–216.
 
-[^list-2013]: List, C., 2013, “Social Choice Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/social-choice/](https://plato.stanford.edu/archives/win2013/entries/democracy/)>.
+[^list-2013]: List, C., 2013, “Social Choice Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/social-choice/](../d/democracy.md)>.
 
 [^list-2001]: List, C. and R. Goodin, 2001, “Epistemic Democracy: Generalizing the Condorcet Jury Theorem”, *Journal of Political Philosophy*, 9: 277–306.
 
@@ -403,7 +400,7 @@ citizenship | democracy | free rider problem | representation, political | socia
 
 [^owen-2012]: Owen, D., 2012, “Constituting the Polity, Constituting the Demos: On the Place of the All Affected Interests Principle in Democratic Theory and in Resolving the Democratic Boundary Problem”, *Ethics & Global Politics*, 5: 129–152.
 
-[^pacuit-2011]: Pacuit, E., 2011, “Voting Methods”, in *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/voting-methods/>.](https://plato.stanford.edu/archives/fall2011/entries/voting-methods/)
+[^pacuit-2011]: Pacuit, E., 2011, “Voting Methods”, in *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/voting-methods/>.](../v/voting-methods.md)
 
 [^philipson-1996]: Philipson, T. and J. Snyder, 1996, “Equilibrium and Efficiency in an Organized Vote Market”, *Public Choice*, 89: 245–65.
 
@@ -429,7 +426,7 @@ citizenship | democracy | free rider problem | representation, political | socia
 
 [^tuck-2008]: Tuck, R., 2008, *Free Riding*, Cambridge, MA: Harvard University Press.
 
-[^vallier-2013]: Vallier, K. and F. D’Agostino, 2013, “Public Justification”, in *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/justification-public/](https://plato.stanford.edu/archives/fall2013/entries/justification-public/)>.
+[^vallier-2013]: Vallier, K. and F. D’Agostino, 2013, “Public Justification”, in *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/justification-public/](../j/justification-public.md)>.
 
 [^walzer-1984]: Walzer, M., 1984, *Spheres of Justice*, New York: Basic Books.
 

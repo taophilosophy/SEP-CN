@@ -1,4 +1,5 @@
 # Zombies
+
 **First published Mon Sep 8, 2003; substantive revision Sat Mar 25, 2023**
 
 *Kirk, Robert*
@@ -165,19 +166,15 @@ In spite of the fact that the arguments on both sides have become increasingly s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=zombies). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/zombies/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=zombies&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/zombies/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=zombies" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/zombies/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=zombies&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/zombies/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography on Zombies and the Conceivability Argument](http://philpapers.org/browse/zombies-and-the-conceivability-argument), maintained by David Chalmers (New York University).
+* [Bibliography on Zombies and the Conceivability Argument](http://philpapers.org/browse/zombies-and-the-conceivability-argument), maintained by David Chalmers (New York University).
 
 ## Related Entries
 
-animal: consciousness | behaviorism | consciousness | dualism | epiphenomenalism | functionalism | mental causation | mind/brain identity theory | modality: epistemology of | neutral monism | other minds | physicalism | private language | qualia: inverted | qualia: knowledge argument | Russellian-monism | skepticism | supervenience
+[animal: consciousness](../c/consciousness-animal.md) | [behaviorism](../b/behaviorism.md) | [consciousness](../c/consciousness.md) | [dualism](../d/dualism.md) | [epiphenomenalism](../e/epiphenomenalism.md) | [functionalism](../f/functionalism.md) | [mental causation](../m/mental-causation.md) | [mind/brain identity theory](../m/mind-identity.md) | [modality: epistemology of](../m/modality-epistemology.md) | [neutral monism](../n/neutral-monism.md) | [other minds](../o/other-minds.md) | [physicalism](../p/physicalism.md) | [private language](../p/private-language.md) | [qualia: inverted](../q/qualia-inverted.md) | [qualia: knowledge argument](../q/qualia-knowledge.md) | [Russellian-monism](../r/Russellian-monism.md) | [skepticism](../s/skepticism.md) | [supervenience](../s/supervenience.md)
 
 ### Acknowledgments
 

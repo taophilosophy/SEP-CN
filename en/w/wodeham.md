@@ -1,4 +1,5 @@
 # Adam de Wodeham
+
 **First published Wed Mar 21, 2012; substantive revision Sat Jul 6, 2019**
 
 *Slotemaker, John T., Witt, Jeffrey C.*
@@ -138,7 +139,7 @@ Like many of his Oxford contemporaries, Adam Wodeham was particularly concerned 
 The problem of trinitarian paralogisms arises when one considers certain syllogisms regarding the Trinity. God, according to Church teaching, is one simple divine essence and three distinct divine persons (Father, Son and Holy Spirit). And, when some valid syllogisms are formulated according to Aristotelian rules, paradoxes arise in which both premises are true and the conclusion is false. For example:
 
 | This divine essence is the Father | *Haec essentia divina est Pater* |
-| --- | --- |
+| --------------------------------- | -------------------------------- |
 | This divine essence is the Son | *Haec essentia divina est Filius* |
 | Therefore, the Son is the Father | *Ergo Filius est Pater.* |
 
@@ -147,7 +148,7 @@ In this valid expository syllogism, both of the premises are true according to C
 Adam Wodeham, in the first two questions of distinction 33, surveys the traditional methods of solving the problem of trinitarian paralogisms (Gelber 1974, 235–253)[^gelber-1974], and in the third question finally offers his own response. It is not possible to recount all of Wodeham’s methods for addressing such paralogisms, but it is useful to consider the following syllogism:
 
 | Every divine essence is the Father | *Omnis essentia divina est Pater* |
-| --- | --- |
+| ---------------------------------- | --------------------------------- |
 | Every divine essence is the Son | *Omnis essentia divina est Filius* |
 | Therefore, the Son is the Father | *Ergo Filius est Pater.* |
 
@@ -231,23 +232,19 @@ With this distinction in place, Wodeham uses his moral theory to show that the a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wodeham). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wodeham/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wodeham&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wodeham/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wodeham" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wodeham/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wodeham&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wodeham/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Lombard Press editions of Wodeham’s works](https://reader.lombardpress.org/):
-- [*Abbreviatio*](https://reader.lombardpress.org/text/GHYaf3)
-- [*Lectura Secunda*](https://reader.lombardpress.org/text/wodehamlectura)
-- [*Ordinatio*](https://reader.lombardpress.org/text/wodehamordinatio)
-- [Wodeham's *Ordinatio* at the SCTA Reading Room](https://scta.lombardpress.org/res?resourceid=http://scta.info/resource/aw98wa/critical/transcription)
+* [Lombard Press editions of Wodeham’s works](https://reader.lombardpress.org/):
+* [*Abbreviatio*](https://reader.lombardpress.org/text/GHYaf3)
+* [*Lectura Secunda*](https://reader.lombardpress.org/text/wodehamlectura)
+* [*Ordinatio*](https://reader.lombardpress.org/text/wodehamordinatio)
+* [Wodeham's *Ordinatio* at the SCTA Reading Room](https://scta.lombardpress.org/res?resourceid=http://scta.info/resource/aw98wa/critical/transcription)
 
 ## Related Entries
 
-Aquinas, Thomas | atomism: ancient | Auriol, Peter | categories: medieval theories of | Chatton, Walter | continuity and infinitesimals | Crathorn, William | Duns Scotus, John | Gregory of Rimini | Holkot [Holcot], Robert | medieval philosophy | Nicholas of Autrecourt [de Altricuria, Autricuria, Ultricuria, Autricort] | Ockham [Occam], William | Zeno of Elea | Zeno of Elea: Zeno’s paradoxes
+[Aquinas, Thomas](../a/aquinas.md) | [atomism: ancient](../a/atomism-ancient.md) | Auriol, Peter | [categories: medieval theories of](../m/medieval-categories.md) | [Chatton, Walter](../w/walter-chatton.md) | [continuity and infinitesimals](../c/continuity.md) | [Crathorn, William](../c/crathorn.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Gregory of Rimini](../g/gregory-rimini.md) | [Holkot \[Holcot\], Robert](../h/holkot.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Nicholas of Autrecourt \[de Altricuria, Autricuria, Ultricuria, Autricort\]](../a/autrecourt.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Zeno of Elea](../z/zeno-elea.md) | [Zeno of Elea: Zeno’s paradoxes](../p/paradox-zeno.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Wittgenstein’s Philosophy of Mathematics
+
 **First published Fri Feb 23, 2007; substantive revision Wed Jan 31, 2018**
 
 *Rodych, Victor*
@@ -207,7 +208,7 @@ Wittgenstein’s second reason for rejecting an undecidable mathematical proposi
 This radical position on decidability results in various radical and counter-intuitive statements about unrestricted mathematical quantification, mathematical induction, and, especially, the *sense* of a newly proved mathematical proposition. In particular, Wittgenstein asserts that uncontroversial mathematical conjectures, such as Goldbach’s Conjecture (hereafter ‘GC’) and the erstwhile conjecture “Fermat’s Last Theorem” (hereafter ‘FLT’), have no sense (or, perhaps, no *determinate* sense) and that the *unsystematic* proof of such a conjecture gives it a sense that it didn’t previously have (*PG* 374) because
 
 > it’s unintelligible that I should admit, when I’ve got the proof, that it’s a proof of precisely *this* proposition, or of the induction meant by this proposition. (*PR* §155)
-
+>
 > Thus Fermat’s [Last Theorem] makes no *sense* until I can *search* for a solution to the equation in cardinal numbers. And ‘search’ must always mean: search systematically. Meandering about in infinite space on the look-out for a gold ring is no kind of search. (*PR* §150)
 >
 > I say: the so-called ‘Fermat’s Last Theorem’ isn’t a proposition. (Not even in the sense of a proposition of arithmetic.) Rather, it corresponds to an induction. (*PR* §189)
@@ -221,7 +222,7 @@ Given that one cannot quantify over an infinite mathematical domain, the questio
 On the standard view, a proof by mathematical induction has the following paradigmatic form.
 
 | **Inductive Base**: | $\phi(1)$ |
-| --- | --- |
+| ------------------- | --------- |
 | **Inductive Step**: | $\forall n(\phi(n) \rightarrow \phi(n + 1))$ |
 | **Conclusion**: | $\forall n\phi(n)$ |
 
@@ -234,7 +235,7 @@ Wittgenstein’s initial answer to this question is decidedly enigmatic. “An i
 In a proof by mathematical induction, we do no actually prove the ‘proposition’ [e.g., $\forall n\phi(n)$] that is customarily construed as the *conclusion* of the proof (*PG* 406, 374; *PR* §164), rather this pseudo-proposition or ‘statement’ stands ‘proxy’ for the “infinite possibility” (i.e., “the induction”) that we come to ‘*see*’ by means of the proof (*WVC* 135). “I want to say”, Wittgenstein concludes, that “once you’ve got the induction, it’s all over” (*PG* 407). Thus, on Wittgenstein’s account, a particular proof by mathematical induction should be understood in the following way.
 
 | **Inductive Base**: | $\phi(1)$ |
-| --- | --- |
+| ------------------- | --------- |
 | **Inductive Step**: | $\phi(n) \rightarrow \phi(n + 1)$ |
 | **Proxy Statement**: | $\phi(m)$ |
 
@@ -545,7 +546,7 @@ In his middle and later periods, Wittgenstein believes he is providing philosoph
 ### Wittgenstein’s Writings
 
 | • | 1913, “On Logic and How Not to Do It”, *The Cambridge Review* 34 (1912–13), 351; reprinted in Brian McGuinness, *Wittgenstein: A Life*, Berkeley & Los Angeles, University of California Press: 169–170. |
-| --- | --- |
+| - | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | *Tractatus* | 1922, *Tractatus Logico-Philosophicus*, London: Routledge & Kegan Paul, 1974; translated by D.F. Pears and B.F. McGuinness. |
 | • | 1929, “Some Remarks on Logical Form”, *Proceedings of the Aristotelian Society,* Supplementary Vol. 9: 162–171. |
 | • | 1929, *MS 106*, in *Wittgenstein’s Nachlass*: [The Bergen Electronic Edition](http://wab.uib.no/transform/wab.php?modus=opsjoner). |
@@ -571,7 +572,7 @@ In his middle and later periods, Wittgenstein believes he is providing philosoph
 ### Notes on Wittgenstein’s Lectures and Recorded Conversations
 
 | *AWL* | Ambrose, Alice, (ed.), 1979, *Wittgenstein’s Lectures, Cambridge 1932–35: From the Notes of Alice Ambrose and Margaret Macdonald*, Oxford: Basil Blackwell. |
-| --- | --- |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | *LFM* | Diamond, Cora, (ed.), 1976, *Wittgenstein’s Lectures on the Foundations of Mathematics*, Ithaca, N.Y.: Cornell University Press. |
 | *LWL* | Lee, Desmond, (ed.), 1980, *Wittgenstein’s Lectures, Cambridge 1930–32: From the Notes of John King and Desmond Lee*, Oxford: Basil Blackwell. |
 | *WVC* | Waismann, Friedrich, 1979, *Wittgenstein and the Vienna Circle*, Oxford: Basil Blackwell; edited by B.F. McGuinness; translated by Joachim Schulte and B.F. McGuinness. |
@@ -580,20 +581,16 @@ In his middle and later periods, Wittgenstein believes he is providing philosoph
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wittgenstein-mathematics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wittgenstein-mathematics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wittgenstein-mathematics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/wittgenstein-mathematics/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wittgenstein-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wittgenstein-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wittgenstein-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/wittgenstein-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Wittgenstein Archives](http://wab.uib.no/), at the University of Bergen (WAB)
-- [The Austrian Ludwig Wittgenstein Society](http://www.alws.at/), (ALWS)
+* [The Wittgenstein Archives](http://wab.uib.no/), at the University of Bergen (WAB)
+* [The Austrian Ludwig Wittgenstein Society](http://www.alws.at/), (ALWS)
 
 ## Related Entries
 
-Brouwer, Luitzen Egbertus Jan | Frege, Gottlob | mathematics, philosophy of: formalism | mathematics, philosophy of: intuitionism | mathematics: constructive | private language | Russell, Bertrand | Wittgenstein, Ludwig | Wittgenstein, Ludwig: logical atomism
+[Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [Frege, Gottlob](../f/frege.md) | [mathematics, philosophy of: formalism](../f/formalism-mathematics.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [private language](../p/private-language.md) | [Russell, Bertrand](../r/russell.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md) | [Wittgenstein, Ludwig: logical atomism](../w/wittgenstein-atomism.md)
 
 ## Notes（原文脚注）
 

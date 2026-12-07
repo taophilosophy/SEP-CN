@@ -24,7 +24,7 @@ Moreover, Whitehead’s philosophical views posthumously inspired the movement o
 A short chronology of the major events in Whitehead’s life is below.
 
 | 1861 | Born February 15 in Ramsgate, Isle of Thanet, Kent, England. |
-| --- | --- |
+| ---- | ------------------------------------------------------------ |
 | 1880 | Enters Trinity College, Cambridge, with a scholarship in mathematics. |
 | 1884 | Elected to the Apostles, the elite discussion club founded by Tennyson in the 1820s; graduates with a B.A. in Mathematics; elected a Fellow in Mathematics at Trinity. |
 | 1890 | Meets Russell; marries Evelyn Wade. |
@@ -474,25 +474,21 @@ Cobb refers to the tenth *International Whitehead Conference (IWC).* The *IWC*s 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=whitehead). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/whitehead/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=whitehead&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/whitehead/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=whitehead" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/whitehead/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=whitehead&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/whitehead/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Alfred North Whitehead](https://mathshistory.st-andrews.ac.uk/Biographies/Whitehead/), MacTutor History of Mathematics Archive.
-- [Alfred North Whitehead](http://genealogy.math.ndsu.nodak.edu/id.php?id=78732), Mathematics Genealogy Project.
-- [Alfred North Whitehead](http://www.gutenberg.org/browse/authors/w#a8283), Project Gutenberg.
-- [*Process Studies*](https://www.press.uillinois.edu/journals/ps.html), a peer-reviewed journal.
-- [Whitehead Research Project](http://whiteheadresearch.org), the most active research center.
-- [Process Century Press](http://www.processcenturypress.com), the most recent publisher of process books.
-- [Center for Process Studies](https://ctr4process.org/), the first among process centers, containing links to all other centers.
+* [Alfred North Whitehead](https://mathshistory.st-andrews.ac.uk/Biographies/Whitehead/), MacTutor History of Mathematics Archive.
+* [Alfred North Whitehead](http://genealogy.math.ndsu.nodak.edu/id.php?id=78732), Mathematics Genealogy Project.
+* [Alfred North Whitehead](http://www.gutenberg.org/browse/authors/w#a8283), Project Gutenberg.
+* [*Process Studies*](https://www.press.uillinois.edu/journals/ps.html), a peer-reviewed journal.
+* [Whitehead Research Project](http://whiteheadresearch.org), the most active research center.
+* [Process Century Press](http://www.processcenturypress.com), the most recent publisher of process books.
+* [Center for Process Studies](https://ctr4process.org/), the first among process centers, containing links to all other centers.
 
 ## Related Entries
 
-Frege, Gottlob | logic: classical | logical atomism: Russell’s | logicism and neologicism | *Principia Mathematica* | process philosophy | Russell, Bertrand | substance
+[Frege, Gottlob](../f/frege.md) | [logic: classical](../l/logic-classical.md) | [logical atomism: Russell’s](../l/logical-atomism.md) | [logicism and neologicism](../l/logicism.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [process philosophy](../p/process-philosophy.md) | [Russell, Bertrand](../r/russell.md) | [substance](../s/substance.md)
 
 ### Acknowledgments
 

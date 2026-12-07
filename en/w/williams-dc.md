@@ -1,4 +1,5 @@
 # Donald Cary Williams
+
 **First published Mon Jan 28, 2013; substantive revision Mon Jan 16, 2023**
 
 *Campbell, Keith, Franklin, James, Ehring, Douglas*
@@ -107,7 +108,7 @@ Trope bundle theory has also been accused of giving rise to Bradley-style viciou
 
 A second, quite different response is modeled on Armstrong’s view that “instantiation” is a “tie,” not a relation (since “the thisness and nature are incapable of existing apart”), and, hence, it is not subject to a relation regress (1978, 109). The idea is that the union of compresent tropes is too intimate to speak of a relation between them since the tropes of the same object could not have existed apart from each other. This response, however, requires more than generic dependencies—for example, that this specific mass trope requires the existence of some solidity trope or other—since generic dependencies would not guarantee that the specific mass and solidity tropes, say, in this particular bundle could not have existed without being compresent.
 
-Maurin provides an alternative response that grants the existence of compresence relation-tropes, but denies the regress on the grounds that relation-tropes, including compresence relations, necessitate the existence of that which they relate. There is no need for further compresence relations holding between a compresence-relation and its terms (2002, 164). A fourth response, from Ehring, suggests that this regress can be stopped once it is recognized that compresence is a self-relating relation, a relation that can take itself as a relatum. The supposed infinite regress for the bundle theorist involves an unending series of compresence tropes, *c*₁, *c*₂, …, and *c*_{*n*}, but the series, *c*₁, *c*₂, …, and *c*_{*n*} is taken to be infinite because it is assumed that each “additional” compresence trope is *not* identical to the immediate preceding compresence trope in the series. However, if compresence is a “self-relating” relation, this assumption may be false (2011).
+Maurin provides an alternative response that grants the existence of compresence relation-tropes, but denies the regress on the grounds that relation-tropes, including compresence relations, necessitate the existence of that which they relate. There is no need for further compresence relations holding between a compresence-relation and its terms (2002, 164). A fourth response, from Ehring, suggests that this regress can be stopped once it is recognized that compresence is a self-relating relation, a relation that can take itself as a relatum. The supposed infinite regress for the bundle theorist involves an unending series of compresence tropes, *c*₁, *c*₂, …, and *c*<sub>*n*</sub>, but the series, *c*₁, *c*₂, …, and *c*<sub>*n*</sub> is taken to be infinite because it is assumed that each “additional” compresence trope is *not* identical to the immediate preceding compresence trope in the series. However, if compresence is a “self-relating” relation, this assumption may be false (2011).
 
 Finally, there is an objection to the very notion of a trope and, hence, to the foundations of trope primitivism (and, perhaps, to any ontology that includes tropes). The idea is that if properties are tropes, then exactly similar properties can be swapped across objects, but there is no such possibility.
 
@@ -153,9 +154,9 @@ Stove (1986, 131–144)[^stove-1986] argued that his more specific version of Wi
 
 Other criticisms arise from the suggestion that the proportional syllogism in general is not a justified form of inference without some assumption of randomness. Any proportional syllogism (with exact numbers) is of the form
 
-- The proportion of *F*s that are *G* is *r*.
-- *a* is *F*.
-- So, the probability that a is *G* is *r*.
+* The proportion of *F*s that are *G* is *r*.
+* *a* is *F*.
+* So, the probability that a is *G* is *r*.
 
 (Or, if we let *B* be the proposition that the proportion of *F*s that are *G* is *r*, and we let *p*(*h* | *e*) be the conditional probability of hypothesis *h* on evidence *e*, then we can express the above proportional syllogism in the language of probability as follows: *p*(*Ga* | *Fa* & *B*) = *r*.)
 
@@ -167,21 +168,21 @@ Similar reasoning applies to any other property that *a* may have (or, in the ca
 
 Serious criticisms specific to Williams’s argument have been based on claims that the proportional syllogism, though correct in general, has been misapplied by Williams. Any proportional syllogism,
 
-- The proportion of *F*s that are *G* is *r*.
-- *a* is *F*.
-- So, the probability that *a* is *G* is *r*,
+* The proportion of *F*s that are *G* is *r*.
+* *a* is *F*.
+* So, the probability that *a* is *G* is *r*,
 
 is subject to the objection that, in the case at hand, there is actually further information about the *F*s that is relevant to the conclusion *Ga*. For example, in
 
-- The proportion of candidates who will be appointed to the board of Albert Smith Corp is 10%.
-- Albert Smith Jr is a candidate.
-- So, the probability that Albert Smith Jr will be appointed is 10%,
+* The proportion of candidates who will be appointed to the board of Albert Smith Corp is 10%.
+* Albert Smith Jr is a candidate.
+* So, the probability that Albert Smith Jr will be appointed is 10%,
 
 it is arguable that information is hidden in the proper names that is favorably relevant to the younger Smith’s chance of success. The question then is whether the same could happen with the proportional syllogism in Williams’ argument for induction. Maher (1996)[^maher-1996] argues that there is such a problem. In this version of Williams’ argument:
 
-- The proportion of large samples whose complexion approximately matches the population is over 95%.
-- *S* is a large sample.
-- So, the probability that the complexion of *S* matches the population is over 95%,
+* The proportion of large samples whose complexion approximately matches the population is over 95%.
+* *S* is a large sample.
+* So, the probability that the complexion of *S* matches the population is over 95%,
 
 is there, typically, any further information about the sample *S* that is relevant to whether it matches the population? The potentially relevant information one has is the proportion in *S* of the attribute to be predicted (blue, or whatever it might be). Can that be relevant to matching?
 
@@ -213,21 +214,17 @@ The [Donald Williams papers](http://id.lib.harvard.edu/alma/990006048420203941/c
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=williams-dc). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/williams-dc/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=williams-dc&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/williams-dc/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=williams-dc" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/williams-dc/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=williams-dc&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/williams-dc/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Donald Cary Williams, introduction and bibliography](http://www.hist-analytic.com/WILLIAMS3.htm), at [Hist-Analytic](http://www.hist-analytic.com/)
-- [Works by Donald C. Williams](http://philpapers.org/s/Donald%20C.%20Williams/) (PhilPapers)
-- [Wikipedia article on D.C. Williams](https://en.wikipedia.org/wiki/Donald_Cary_Williams)
+* [Donald Cary Williams, introduction and bibliography](http://www.hist-analytic.com/WILLIAMS3.htm), at [Hist-Analytic](http://www.hist-analytic.com/)
+* [Works by Donald C. Williams](http://philpapers.org/s/Donald%20C.%20Williams/) (PhilPapers)
+* [Wikipedia article on D.C. Williams](https://en.wikipedia.org/wiki/Donald_Cary_Williams)
 
 ## Related Entries
 
-induction: problem of | naturalism | properties | realism | time | tropes
+[induction: problem of](../i/induction-problem.md) | [naturalism](../n/naturalism.md) | [properties](../p/properties.md) | [realism](../r/realism.md) | [time](../t/time.md) | [tropes](../t/tropes.md)
 
 [^williams-dc-1933a]: 1933a, “The A Priori Argument for Subjectivism,” *The Monist*, 43(2): 173–202.
 

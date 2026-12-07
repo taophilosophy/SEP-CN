@@ -1,4 +1,5 @@
 # William David Ross
+
 **First published Thu Aug 12, 2010; substantive revision Wed Mar 2, 2022**
 
 *Skelton, Anthony*
@@ -337,7 +338,7 @@ Ross also outlines a moral epistemology distinct from the coherentist reflective
 ### Primary Sources
 
 | [OJ] | “The Basis of Objective Judgements in Ethics,” *International Journal of Ethics*, 37(2) (1927): 113–127. |
-| --- | --- |
+| ---- | -------------------------------------------------------------------------------------------------------- |
 | [RG] | *The Right and the Good*, Oxford: Oxford University Press, 1930. |
 | [FE] | *Foundations of Ethics*, Oxford: Oxford University Press, 1939. |
 | [KT] | *Kant’s Ethical Theory: A Commentary on the* Grundlegung zur Metaphysik der Sitten, Oxford: Oxford University Press, 1954. |
@@ -349,11 +350,7 @@ Ross also outlines a moral epistemology distinct from the coherentist reflective
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-david-ross). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/william-david-ross/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=william-david-ross&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/william-david-ross/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-david-ross" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/william-david-ross/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=william-david-ross&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/william-david-ross/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -361,7 +358,7 @@ Ross also outlines a moral epistemology distinct from the coherentist reflective
 
 ## Related Entries
 
-consequentialism | ethics: deontological | Moore, George Edward: moral philosophy | moral intuitionism | moral non-naturalism | pluralism | Price, Richard | Prichard, Harold Arthur
+[consequentialism](../c/consequentialism.md) | [ethics: deontological](../e/ethics-deontological.md) | [Moore, George Edward: moral philosophy](../m/moore-moral.md) | [moral intuitionism](../i/intuitionism-ethics.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | pluralism | [Price, Richard](../r/richard-price.md) | [Prichard, Harold Arthur](../p/prichard.md)
 
 ### Acknowledgments
 

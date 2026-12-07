@@ -1,4 +1,5 @@
 # Wilhelm Windelband
+
 **First published Mon May 18, 2020; substantive revision Thu Jun 13, 2024**
 
 *Kinzel, Katherina*
@@ -215,19 +216,15 @@ These remarks remain cursory however, and there is room for debate over how much
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wilhelm-windelband). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/wilhelm-windelband/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=wilhelm-windelband&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/wilhelm-windelband/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wilhelm-windelband" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wilhelm-windelband/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wilhelm-windelband&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wilhelm-windelband/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Windelband’s works in [*Heidelberger historische Bestände digital*](https://www.ub.uni-heidelberg.de/Englisch/helios/digi/digilit.html)
+* Windelband’s works in [*Heidelberger historische Bestände digital*](https://www.ub.uni-heidelberg.de/Englisch/helios/digi/digilit.html)
 
 ## Related Entries
 
-*a priori* justification and knowledge | Cohen, Hermann | Dilthey, Wilhelm | free will | Kant, Immanuel | Kant, Immanuel: moral philosophy | Kant, Immanuel: transcendental arguments | Lotze, Hermann | neo-Kantianism | psychologism | Rickert, Heinrich | value theory
+[*a priori* justification and knowledge](../a/apriori.md) | [Cohen, Hermann](../c/cohen.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [free will](../f/freewill.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Kant, Immanuel: transcendental arguments](../k/kant-transcendental.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [neo-Kantianism](../n/neo-kantianism.md) | [psychologism](../p/psychologism.md) | [Rickert, Heinrich](../h/heinrich-rickert.md) | [value theory](../v/value-theory.md)
 
 [^präludien-1915]: *Präludien* refers to a collection of works by Windelband. Page numbers refer to the 1915 edition. NKR refers to *The Neo-Kantian Reader* (2015) edited by Sebastian Luft.
 

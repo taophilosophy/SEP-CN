@@ -1,4 +1,5 @@
 # William of Auvergne
+
 **First published Wed Sep 24, 2008; substantive revision Sat Mar 18, 2023**
 
 *Lewis, Neil, Fischer, Katrin*
@@ -21,13 +22,13 @@ William died at the end of March (the exact date is unsure) in 1249, and was bur
 
 William’s most important philosophical writings form part of a vast seven-part work he calls the *Magisterium divinale et sapientiale*, a title Teske translates as *Teaching on God in the Mode of Wisdom*. The *Magisterium* is generally taken to consist of the following seven works in the order given:
 
-- *De Trinitate, sive de primo principio* (*On the Trinity, or the First Principle*)
-- *De universo* (*On the Universe*)
-- *De anima* (*On the Soul*)
-- *Cur Deus homo* (*Why God Became Man*)
-- *De fide et legibus* (*On Faith and Laws*)
-- *De sacramentis* (*On the Sacraments*)
-- *De virtutibus et moribus* (*On Virtues and Morals*).
+* *De Trinitate, sive de primo principio* (*On the Trinity, or the First Principle*)
+* *De universo* (*On the Universe*)
+* *De anima* (*On the Soul*)
+* *Cur Deus homo* (*Why God Became Man*)
+* *De fide et legibus* (*On Faith and Laws*)
+* *De sacramentis* (*On the Sacraments*)
+* *De virtutibus et moribus* (*On Virtues and Morals*).
 
 William did not compose the parts of the *Magisterium* in their rational order, and appears to have developed his conception of its structure as he wrote its various parts. He viewed it as having two principal parts. The first part is comprised of *De Trinitate*, *De universo*, and *De anima*. In this, the most philosophical part of the *Magisterium*, William proceeds by “the paths of proofs” or philosophizing rather than by an appeal to the authority of revelation. He intends to combat a range of philosophical errors incompatible, as he sees it, with the Christian faith. In *On the Trinity* he develops his metaphysics, attacking, among others, errors regarding creation, divine freedom and the eternity of the world, and follows it with a philosophical treatment of the Trinity. William’s vast work, *On the Universe*, is divided into two principal parts. The first part (Ia, i.e. *prima pars*) is concerned with the corporeal universe and is in turn divided into three parts, the first (Ia-Iae, i.e. *prima pars primae partis*) arguing for a single first principle and for the oneness of the universe, the second (IIa-Iae) taking up the question of the beginning of the universe and its future state, and the third (IIIa-Iae) treating the governance of the universe through God’s providence. The second principal part (IIa) is concerned with the spiritual universe, and is divided into three parts concerning, respectively, the intelligences or spiritual beings posited by Aristotle and his followers (Ia-IIae), the good and holy angels (IIa-IIae), and the bad and wicked angels, that is, demons (IIIa-IIae). *On the Soul* is concerned with the human soul. It is divided into seven parts concerning, respectively, its existence, its essence, its composition, the number of souls in a human being, how the human soul comes into being, the state of the soul in the body, and the soul’s relation to God, with a focus on the human intellect.
 
@@ -259,21 +260,17 @@ The following books all contain useful detailed outlines of the contents of the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-auvergne). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/william-auvergne/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=william-auvergne&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/william-auvergne/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-auvergne" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/william-auvergne/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=william-auvergne&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/william-auvergne/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bartholomew’s World](http://bartholomew.stanford.edu/authors/wmauvergne.html), a good biographical essay on William by Roland J. Teske.
-- [*Opera Omnia 1*](https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n3/mode/2up), vol. one of the Orléans-Paris edition.
-- [*Opera Omnia 2*](https://archive.org/details/bub_gb_p_d0hacZnRcC/page/n3/mode/2up), vol. two of the Orléans-Paris edition.
+* [Bartholomew’s World](http://bartholomew.stanford.edu/authors/wmauvergne.html), a good biographical essay on William by Roland J. Teske.
+* [*Opera Omnia 1*](https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n3/mode/2up), vol. one of the Orléans-Paris edition.
+* [*Opera Omnia 2*](https://archive.org/details/bub_gb_p_d0hacZnRcC/page/n3/mode/2up), vol. two of the Orléans-Paris edition.
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | *binarium famosissimum* [= most famous pair] | Boethius, Anicius Manlius Severinus | divine: illumination | free will | free will: divine foreknowledge and | Ibn Gabirol, Solomon [Avicebron] | Ibn Sina [Avicenna] | mental representation: in medieval philosophy | soul, ancient theories of
+[Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [*binarium famosissimum* \[= most famous pair\]](../b/binarium.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [divine: illumination](../i/illumination.md) | [free will](../f/freewill.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [Ibn Gabirol, Solomon \[Avicebron\]](../i/ibn-gabirol.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [mental representation: in medieval philosophy](../r/representation-medieval.md) | [soul, ancient theories of](../a/ancient-soul.md)
 
 [^teske-2006]: A full bibliography is included in Teske 2006.
 
