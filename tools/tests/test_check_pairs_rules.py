@@ -5,6 +5,7 @@ import os
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
@@ -16,6 +17,14 @@ def _issues(fn, *args):
     out = []
     fn(*args, out)
     return out
+
+
+def _write_contained(path, text, base):
+    """临时文件写入前校验目标在 base 之内，防路径穿越。"""
+    root = Path(base).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    target.write_text(text, encoding="utf-8")
 
 
 class PubinfoFormTest(unittest.TestCase):
@@ -48,7 +57,7 @@ class EllipsisFormTest(unittest.TestCase):
 class DanglingLinkTest(unittest.TestCase):
     def test_existing_target_ok(self):
         with tempfile.TemporaryDirectory() as d:
-            open(os.path.join(d, "ok.md"), "w", encoding="utf-8").close()
+            _write_contained(os.path.join(d, "ok.md"), "", d)
             out = []
             cp.check_links("x.md", 1, "[链接](ok.md)", out, d)
             self.assertEqual(out, [])
@@ -95,13 +104,10 @@ class CountVsSourceTest(unittest.TestCase):
         zh = "# 题\n\n" + "\n\n".join("## %d. 节" % n for n in range(1, zh_heads + 1)) + "\n"
         en = "# Title\n\n" + "\n".join("## %d. Sec" % n for n in range(1, en_heads + 1)) + "\n"
         hp = os.path.join(d, "html", "slug", "index.html")
-        with open(hp, "w", encoding="utf-8") as f:
-            f.write("<html>" + "".join("<h2>%d</h2>" % n for n in range(1, en_heads + 1)) + "</html>")
+        _write_contained(hp, "<html>" + "".join("<h2>%d</h2>" % n for n in range(1, en_heads + 1)) + "</html>", d)
         p = os.path.join(d, "zh", "d", "slug.md")
-        with open(p, "w", encoding="utf-8") as f:
-            f.write(zh)
-        with open(os.path.join(d, "en", "d", "slug.md"), "w", encoding="utf-8") as f:
-            f.write(en)
+        _write_contained(p, zh, d)
+        _write_contained(os.path.join(d, "en", "d", "slug.md"), en, d)
         return p, zh
 
     def test_aligned_ok(self):

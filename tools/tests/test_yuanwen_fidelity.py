@@ -10,6 +10,16 @@ sys.path.insert(0, REPO)
 
 import shutil  # noqa: E402
 import tempfile  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+
+def _write_contained(path, text, base):
+    """临时文件写入前校验目标在 base 之内，防路径穿越。"""
+    root = Path(base).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 
 from tools import check_yuanwen_fidelity as cyf  # noqa: E402
 from tools.check_yuanwen_fidelity import (  # noqa: E402
@@ -87,8 +97,7 @@ class TestMdSideSymmetry(unittest.TestCase):
         fd, path = tempfile.mkstemp(suffix=".md")
         os.close(fd)
         try:
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(body)
+            _write_contained(path, body, tempfile.gettempdir())
             t, _stats = md_text(path)
             return t
         finally:
@@ -176,12 +185,10 @@ class TestIterEntriesDirScope(unittest.TestCase):
         for letter, slug in (("a", "abduction"), ("1", "18thGerman-preKant")):
             d = os.path.join(self._dir, "en", letter)
             os.makedirs(d)
-            with open(os.path.join(d, slug + ".md"), "w", encoding="utf-8", newline="\n") as fh:
-                fh.write("# t\n")
+            _write_contained(os.path.join(d, slug + ".md"), "# t\n", self._dir)
         # 非单字符目录（容器）须跳过；点号命名是补充材料子文档，A5.4 起纳入受检面
         os.makedirs(os.path.join(self._dir, "en", "ab"))
-        with open(os.path.join(self._dir, "en", "a", "abduction.notes.md"), "w", encoding="utf-8", newline="\n") as fh:
-            fh.write("# s\n")
+        _write_contained(os.path.join(self._dir, "en", "a", "abduction.notes.md"), "# s\n", self._dir)
         self._old = cyf.repo_path
         cyf.repo_path = lambda *parts: os.path.join(self._dir, *parts)
 
@@ -253,12 +260,10 @@ class TestSupplementFidelity(unittest.TestCase):
             html = "<!-- BEGIN ARTICLE HTML --><p>Alpha beta gamma.</p><!-- END ARTICLE HTML -->"
             html_path = os.path.join(tmp, "html", "pkg", "s1.html")
             os.makedirs(os.path.dirname(html_path))
-            with open(html_path, "w", encoding="utf-8", newline="\n") as fh:
-                fh.write(html)
+            _write_contained(html_path, html, tmp)
             md_path = os.path.join(tmp, "en", "t", "pkg.s1.md")
             os.makedirs(os.path.dirname(md_path))
-            with open(md_path, "w", encoding="utf-8", newline="\n") as fh:
-                fh.write("Alpha beta delta.")
+            _write_contained(md_path, "Alpha beta delta.", tmp)
             baseline = {
                 "pkg": {
                     "files": [
