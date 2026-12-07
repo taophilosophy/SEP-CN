@@ -6,10 +6,25 @@
 use crate::html_entities::unescape;
 use fancy_regex::Regex as FancyRegex;
 use regex::Regex;
+use std::cell::Cell;
 use std::collections::HashMap;
 use std::sync::LazyLock;
 
 use super::wrap_naked_envs;
+
+thread_local! {
+    /// 归一模式下，无法用 Unicode 下标/上标表示的 sub/sup 保留 HTML；
+    /// 默认关闭以保持既有转换字节。
+    static SUPSUB_HTML: Cell<bool> = const { Cell::new(false) };
+}
+
+pub fn set_supsub_html(on: bool) {
+    SUPSUB_HTML.with(|v| v.set(on));
+}
+
+fn supsub_html() -> bool {
+    SUPSUB_HTML.with(Cell::get)
+}
 
 pub(crate) const BR_MARK: &str = "\x00BRL\x00";
 const O_EM: char = '\x08';
@@ -335,7 +350,18 @@ fn match_span_end(s: &str, start: usize) -> (Option<usize>, Option<usize>) {
 
 fn balanced_subsup(mut s: String, tag: &str) -> String {
     let mp = if tag == "sub" { &*SUB_MAP } else { &*SUP_MAP };
-    let marker = if tag == "sub" { "_{%s}" } else { "^{%s}" };
+    let html_mode = supsub_html();
+    let marker = if html_mode {
+        if tag == "sub" {
+            "\x16A%s\x16B"
+        } else {
+            "\x16C%s\x16D"
+        }
+    } else if tag == "sub" {
+        "_{%s}"
+    } else {
+        "^{%s}"
+    };
     let (op_re, cl_re): (&Regex, &Regex) = if tag == "sub" {
         (&*SUB_OPEN_RE, &*SUB_CLOSE_RE)
     } else {
@@ -698,6 +724,13 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
         s = s.replace(&key, &v);
     }
     s = wrap_naked_envs(&s);
+    if supsub_html() {
+        s = s
+            .replace("\x16A", "<sub>")
+            .replace("\x16B", "</sub>")
+            .replace("\x16C", "<sup>")
+            .replace("\x16D", "</sup>");
+    }
     for (i, v) in tstore.iter().enumerate() {
         // 嵌套表段原样还原：不解码、不归一（HTML 段不参与 markdown 处理）。
         s = s.replace(&format!("\x00T{i}\x00"), v);
@@ -727,5 +760,13 @@ mod tests {
     #[test]
     fn sup_sub_native_chars() {
         assert_eq!(inline_to_md("x<sup>2</sup> and H<sub>2</sub>O", None), "x² and H₂O");
+    }
+
+    #[test]
+    fn sup_sub_html_in_normalize_mode() {
+        set_supsub_html(true);
+        let out = inline_to_md("V<sub>α</sub>", None);
+        set_supsub_html(false);
+        assert_eq!(out, "V<sub>α</sub>");
     }
 }

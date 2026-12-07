@@ -11,6 +11,9 @@ use std::sync::LazyLock;
 
 static FENCE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*(```+|~~~+)").unwrap());
 static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^#{1,6}\s").unwrap());
+static HTML_TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?i)<\s*/?\s*(?:table|thead|tbody|tfoot|tr|td|th|caption|div)\b").unwrap()
+});
 
 fn fence_flags(lines: &[String]) -> Vec<bool> {
     let mut out = Vec::with_capacity(lines.len());
@@ -234,7 +237,8 @@ fn normalize_tables(lines: &mut [String], fences: &[bool]) {
             }
         }
         // 特殊表格（嵌套 HTML／标签）留给转换器的 HTML 分支，不在此改。
-        if lines[i..j].iter().any(|l| l.contains('<')) {
+        // 不能用裸 `<` 判断：数学里的 β<λ 会误伤整张表。
+        if lines[i..j].iter().any(|l| HTML_TAG_RE.is_match(l)) {
             i = j;
             continue;
         }
@@ -309,6 +313,57 @@ mod tests {
         let input = "| A | B |\n| --- | --- |\n|   |   |";
         let out = normalize_markdown(input);
         assert_eq!(out, "| A | B |\n| - | - |\n| | |");
+    }
+
+    #[test]
+    fn blockquote_table_aligned() {
+        let input = "> | *V*₀ | = | ∅ |\n> | --- | --- | --- |\n> | *V*_{α+1} | = | ℘*V*_{α} |";
+        let out = normalize_markdown(input);
+        assert_eq!(
+            out,
+            "> | *V*₀ | = | ∅ |\n> | ---- | - | - |\n> | *V*_{α+1} | = | ℘*V*_{α} |"
+        );
+    }
+
+    #[test]
+    fn blockquote_table_after_paragraph() {
+        let input = "**The cumulative hierarchy**. There is a unique operation taking ordinals α to sets *V*_{α} such that\n\n> | *V*₀ | = | ∅ |\n> | --- | --- | --- |\n> | *V*_{α+1} | = | ℘*V*_{α} |\n> | *V*_{λ} | = | ∪_{β<λ} *V*_{β} for λ a limit ordinal |\n\n**The *ZFC* axioms**.";
+        let out = normalize_markdown(input);
+        assert!(out.contains("> | ---- | - | - |"), "{out}");
+    }
+
+    #[test]
+    fn table_direct_after_paragraph() {
+        let mut lines: Vec<String> = vec![
+            "**The cumulative hierarchy**. There is a unique operation taking ordinals α to sets *V*_{α} such that".into(),
+            "".into(),
+            "> | *V*₀ | = | ∅ |".into(),
+            "> | --- | --- | --- |".into(),
+            "> | *V*_{α+1} | = | ℘*V*_{α} |".into(),
+        ];
+        let fences = fence_flags(&lines);
+        normalize_tables(&mut lines, &fences);
+        assert_eq!(lines[3], "> | ---- | - | - |");
+    }
+
+    #[test]
+    fn steps_keep_table_delimiter_until_tables() {
+        let input = "**The cumulative hierarchy**. There is a unique operation taking ordinals α to sets *V*_{α} such that\n\n> | *V*₀ | = | ∅ |\n> | --- | --- | --- |\n> | *V*_{α+1} | = | ℘*V*_{α} |";
+        let mut lines: Vec<String> = input.lines().map(ToString::to_string).collect();
+        let fences = fence_flags(&lines);
+        strip_trailing_spaces(&mut lines, &fences);
+        assert_eq!(lines[3], "> | --- | --- | --- |");
+        normalize_list_markers(&mut lines, &fences);
+        assert_eq!(lines[3], "> | --- | --- | --- |");
+        let fences = fence_flags(&lines);
+        lines = normalize_headings(lines, &fences);
+        assert_eq!(lines[3], "> | --- | --- | --- |");
+        let fences = fence_flags(&lines);
+        normalize_blockquote_blanks(&mut lines, &fences);
+        assert_eq!(lines[3], "> | --- | --- | --- |");
+        let fences = fence_flags(&lines);
+        normalize_tables(&mut lines, &fences);
+        assert_eq!(lines[3], "> | ---- | - | - |");
     }
 
     #[test]

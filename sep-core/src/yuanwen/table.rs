@@ -6,10 +6,25 @@
 
 use fancy_regex::Regex as FancyRegex;
 use regex::Regex;
+use std::cell::Cell;
 use std::sync::LazyLock;
 
 use super::find_close;
 use super::inline::inline_to_md;
+
+thread_local! {
+    /// 仅 `sep convert entry --normalize` 开启：特殊表格保留 HTML，
+    /// 不把 colspan/rowspan/空表头压成无法对齐的 pipe 表。
+    static SPECIAL_TABLES_HTML: Cell<bool> = const { Cell::new(false) };
+}
+
+pub fn set_special_tables_html(on: bool) {
+    SPECIAL_TABLES_HTML.with(|v| v.set(on));
+}
+
+fn special_tables_html() -> bool {
+    SPECIAL_TABLES_HTML.with(Cell::get)
+}
 
 static TABLE_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<table[\s>]").unwrap());
 static FONT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</?font\b[^>]*>").unwrap());
@@ -23,6 +38,7 @@ static TD_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<t[dh][^>
 static CELL_CLOSE_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</t[dh]>\s*$").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]+").unwrap());
 static NEWLINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t]*\n\s*").unwrap());
+static CELL_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 static ESC_PAREN_OPEN_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\(").unwrap());
 static ESC_PAREN_CLOSE_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\)").unwrap());
 static ESC_BRACKET_OPEN_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\[").unwrap());
@@ -121,9 +137,58 @@ fn cell(cell_html: &str, slug: Option<&str>) -> String {
     if out.is_empty() { " ".to_string() } else { out }
 }
 
+/// 特殊表格：colspan/rowspan、嵌套表、首行空单元格——Markdown pipe 表无法表达，
+/// 归一模式下保留 HTML（MD033 关闭，允许特殊表格）。
+fn first_row_has_empty_cell(inner: &str) -> bool {
+    let Some(rm) = TR_RE.captures(inner) else {
+        return false;
+    };
+    let Some(row) = rm.get(1) else {
+        return false;
+    };
+    let row = row.as_str();
+    let opens: Vec<_> = TD_OPEN_RE.find_iter(row).collect();
+    if opens.is_empty() {
+        return false;
+    }
+    for (k, om) in opens.iter().enumerate() {
+        let end = opens.get(k + 1).map_or(row.len(), |x| x.start());
+        let chunk = &row[om.end()..end];
+        let cleaned = CELL_CLOSE_TAIL_RE.replace(chunk, "");
+        let text = CELL_TAG_RE.replace_all(cleaned.as_ref(), "");
+        if crate::html_entities::unescape(text.as_ref()).trim().is_empty() {
+            return true;
+        }
+    }
+    false
+}
+
+fn special_table_html(inner: &str, slug: Option<&str>) -> Option<String> {
+    let low = inner.to_ascii_lowercase();
+    let nested = low.matches("<table").count() > 1;
+    let special = low.contains("rowspan=")
+        || low.contains("colspan=")
+        || nested
+        || first_row_has_empty_cell(inner);
+    if !special {
+        return None;
+    }
+    let html = if low.trim_start().starts_with("<table") {
+        inner.to_string()
+    } else {
+        format!("<table>{inner}</table>")
+    };
+    Some(sanitize_table_html(&html, slug))
+}
+
 /// 表格 HTML → Markdown 管道表；caption 作斜体题注。
 #[allow(dead_code)] // render_blocks 接入前仅测试使用
 pub fn table_to_md(inner: &str, slug: Option<&str>) -> String {
+    if special_tables_html()
+        && let Some(html) = special_table_html(inner, slug)
+    {
+        return html;
+    }
     let mut inner = inner.to_string();
     if let Some(m0) = TABLE_OPEN_ONLY_RE.find(&inner) {
         let after = m0.end();
@@ -184,6 +249,26 @@ pub fn table_to_md(inner: &str, slug: Option<&str>) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn special_table_stays_html() {
+        set_special_tables_html(true);
+        let out = table_to_md(
+            "<table><tr><td colspan=\"2\">x</td></tr><tr><td>1</td><td>2</td></tr></table>",
+            None,
+        );
+        set_special_tables_html(false);
+        assert!(out.starts_with("<table"), "{out}");
+        assert!(out.contains("colspan"), "{out}");
+    }
+
+    #[test]
+    fn empty_header_table_stays_html() {
+        set_special_tables_html(true);
+        let out = table_to_md("<table><tr><td></td><td>B</td></tr><tr><td>1</td><td>2</td></tr></table>", None);
+        set_special_tables_html(false);
+        assert!(out.starts_with("<table"), "{out}");
+    }
 
     #[test]
     fn simple_table_and_caption() {

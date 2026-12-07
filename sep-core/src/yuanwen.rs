@@ -556,7 +556,15 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
         }
     };
     let mut ctx = render::Ctx::new(slug);
+    if normalize_md {
+        table::set_special_tables_html(true);
+        inline::set_supsub_html(true);
+    }
     render::render_blocks(&blocks, &mut ctx, false);
+    if normalize_md {
+        table::set_special_tables_html(false);
+        inline::set_supsub_html(false);
+    }
     let mut md = ctx.out.join("\n").trim().to_string();
     if !md.starts_with("# ") {
         let title = TITLE_RE
@@ -638,7 +646,17 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
                         .with_errors(vec![crate::Diagnostic::error("E_ENTRY", err)]);
                 }
             };
-            let mut sp = convert_supplement(&shtml, slug, base);
+            let mut sp = if normalize_md {
+                // 补充分节同样保留特殊表格 HTML / sub-sup HTML；此处只影响本次调用线程。
+                table::set_special_tables_html(true);
+                inline::set_supsub_html(true);
+                let out = convert_supplement(&shtml, slug, base);
+                table::set_special_tables_html(false);
+                inline::set_supsub_html(false);
+                out
+            } else {
+                convert_supplement(&shtml, slug, base)
+            };
             if !note_defs.is_empty() && sp.contains("[^note-") {
                 let mut need: Vec<String> = Vec::new();
                 let mut seen: HashSet<String> = HashSet::new();
@@ -704,7 +722,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
     if normalize_md {
         md = normalize::normalize_markdown(&md);
     }
-    let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x1b']
+    let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x16', '\x1b']
         .into_iter()
         .filter(|c| md.contains(*c))
         .collect();
