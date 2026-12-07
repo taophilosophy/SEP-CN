@@ -211,3 +211,27 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 - **复核证据**：`results/theme-audit-2026-12-06.md`（假设实证、25 项实现点判定、**15 个主流 Zola 主题对照（12 个源码级细读）**、采纳/不采纳清单、保留项与剩余风险）。
 - **验收**：主题演示 12 页／6 sections、`zola check` 0 错误；壳仓 `bun run build` 4,329 页／58 sections、`unresolved=0`、`zola check` 0 错误；Pagefind 2 语言／2,458 页／831,040 词／104.7–191.9 s（两次实测）；首页与分类目录起点 390/768/1024 为 144/164/164、1280/1920 为 112；英文品牌链 `/en/`；404 同时含中文“页面不存在”与英文“Page not found”；`trans(`、shortcodes、sass 文件计数均为 0；Pages 重放部署 run 47660981252 成功，线上 `verify-site.mjs` 14/14（搜索、导航、脚注、窄屏）。
 - **保留**：Pagefind（中文分词）、MathJax、littlefoot 渐进增强、双语 404（平台约束）、OG/Twitter；`NOTICE` 许可归属与 `CHANGELOG` 历史记录保留旧栈名称（非源码/注释）。
+
+## 2026-12-07 顶栏基线、英文参考文献气泡与返回原文
+
+用户报告：① 顶栏“首页”（2 字）与“分类目录”（4 字）高度不一；② 英文原文的参考文献看不到气泡；③ 参考文献处没有返回原文。用户同时指示 Related Entries 一线不再处理（该线由并行提交 `c17712550`／ADR-0122 收尾，本节不涉）。
+
+- **顶栏基线（主题 0.4.2，`8c904d6`）**：根因是 `base.css` 的正文列表规则
+  `li + li { margin-top: .25em }` 外溢到 `.sep-topnav-list`，第二项起下移 4px。
+  Chrome CDP 实测修前“首页”元素 top=2、其余 top=4，文本 top 24.5／26.5；
+  给 `.sep-topnav-list > li` 显式 `margin: 0` 后，1280px 四项 top=0、文本 top 22.5 全一致。
+- **英文参考文献气泡（壳仓 builder）**：`transform_references` 此前把英文
+  `[^key]` 标记与定义一并删除、只留 References 列表，故没有可激活的脚注引用。
+  现英文保留标记与定义（Zola 渲染脚注 → `footnotes.js` → littlefoot 气泡），
+  References 列表照旧保留；中文维持文献回列（不提供气泡）。
+- **返回原文（主题 0.4.2，`720e58b`）**：`footnotes.js` 不再覆盖 Zola 原引用 id
+  `fr-<key>-<n>`；References 列表条目由 builder 追加 `data-key` 占位链接，脚本运行时
+  解析为 `#fr-<key>-1`；气泡回链指向另插的 `fnref` 锚点，避开 littlefoot 按引用 id
+  剥离回链的规则，气泡内 `↩` 得以保留。列表回链不在 Markdown 里写死锚点，
+  `zola build` 的链接检查器不再把自生成脚注 id 判为缺失。
+- **验收**：`en/a/abduction` 本地构建实测——77 个脚注引用、65 个 littlefoot 按钮；
+  点击按钮弹出文献气泡且含 `↩`；点击气泡 `↩` 后 hash=`#fnref:1`、滚动至引用处
+  （scrollY 3472、目标 top 80）；点击 References 列表 `↩` 后 hash=`#fr-achinstein-2001-1`、
+  目标进入视口。builder `cargo test` 7 项绿；`zola build` 4,329 页、0 错误。
+- **未做**：中文译文的参考文献仍无气泡（按本次范围只改英文）；气泡触发沿用小脚注
+  数字上标，未做“作者-年份”整段可点。
