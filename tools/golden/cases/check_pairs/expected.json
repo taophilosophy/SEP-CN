@@ -2,7 +2,7 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "files": 1891,
+  "files": 2420,
   "gate": {
    "hard_in_scope": 0,
    "out_of_scope_warn": 0,
@@ -1500,6 +1500,18 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 49（偏差超 10%）",
+    "line": 0,
+    "path": "zh/a/artificial-intelligence.aixi.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 28（偏差超 10%）",
+    "line": 0,
+    "path": "zh/a/artificial-intelligence.bayesian-nets.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 27（容差 2）",
     "line": 0,
     "path": "zh/a/artificial-intelligence.md",
@@ -1515,6 +1527,24 @@
     "detail": "公式数 zh 0 vs yuanwen 268（偏差超 10%）",
     "line": 0,
     "path": "zh/a/artificial-intelligence.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 29（偏差超 10%）",
+    "line": 0,
+    "path": "zh/a/artificial-intelligence.neural-nets.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 39（偏差超 10%）",
+    "line": 0,
+    "path": "zh/a/artificial-intelligence.oscar.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 21（偏差超 10%）",
+    "line": 0,
+    "path": "zh/a/artificial-intelligence.watson.md",
     "rule": "count-vs-source"
    },
    {
@@ -1689,6 +1719,12 @@
     "detail": "节标题数 zh 0 vs en 15（容差 2）",
     "line": 0,
     "path": "zh/a/autrecourt.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 180（偏差超 10%）",
+    "line": 0,
+    "path": "zh/a/axiom-choice.choice-and-type-theory.md",
     "rule": "count-vs-source"
    },
    {
@@ -2154,6 +2190,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 123（偏差超 10%）",
+    "line": 0,
+    "path": "zh/b/boole.examples.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 26（容差 2）",
     "line": 0,
     "path": "zh/b/boole.md",
@@ -2187,6 +2229,18 @@
     "detail": "书目条数 zh 0 vs en 376（容差 2）",
     "line": 0,
     "path": "zh/b/boundary.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 43（偏差超 10%）",
+    "line": 0,
+    "path": "zh/b/bounded-rationality.bias-variance-decomp.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 29（偏差超 10%）",
+    "line": 0,
+    "path": "zh/b/bounded-rationality.figdesc.md",
     "rule": "count-vs-source"
    },
    {
@@ -2250,6 +2304,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 63（偏差超 10%）",
+    "line": 0,
+    "path": "zh/b/branching-time.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 17（容差 2）",
     "line": 0,
     "path": "zh/b/branching-time.md",
@@ -2295,6 +2355,12 @@
     "detail": "节标题数 zh 0 vs en 13（容差 2）",
     "line": 0,
     "path": "zh/b/brouwer.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 25（偏差超 10%）",
+    "line": 0,
+    "path": "zh/b/brouwer.strongcounterex.md",
     "rule": "count-vs-source"
    },
    {
@@ -2478,6 +2544,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 85（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/carnap.inductive-logic.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 39（容差 2）",
     "line": 0,
     "path": "zh/c/carnap.md",
@@ -2487,6 +2559,24 @@
     "detail": "书目条数 zh 0 vs en 552（容差 2）",
     "line": 0,
     "path": "zh/c/carnap.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 27（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/carnap.methodology.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 242（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/carnap.reconstruct-sci-theories.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 52（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/carnap.semantics.md",
     "rule": "count-vs-source"
    },
    {
@@ -2583,6 +2673,18 @@
     "detail": "书目条数 zh 0 vs en 102（容差 2）",
     "line": 0,
     "path": "zh/c/causal-explanation-science.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 38（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/causal-models.axiomatization.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 63（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/causal-models.do-calculus.md",
     "rule": "count-vs-source"
    },
    {
@@ -2790,6 +2892,18 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 92（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/chance-randomness.algorithmic-randomness.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 92（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/chance-randomness.basic-chance.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 31（容差 2）",
     "line": 0,
     "path": "zh/c/chance-randomness.md",
@@ -2808,6 +2922,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 103（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/chance-randomness.proofs.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 13（容差 2）",
     "line": 0,
     "path": "zh/c/change.md",
@@ -2817,6 +2937,24 @@
     "detail": "公式数 zh 0 vs yuanwen 193（偏差超 10%）",
     "line": 0,
     "path": "zh/c/change.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 22（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/chaos.chaotic-hierarchy.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 37（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/chaos.definition-trouble.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 57（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/chaos.global-lyapunov-exponents.md",
     "rule": "count-vs-source"
    },
    {
@@ -2835,6 +2973,12 @@
     "detail": "公式数 zh 0 vs yuanwen 172（偏差超 10%）",
     "line": 0,
     "path": "zh/c/chaos.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 29（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/chaos.quantum-chaos.md",
     "rule": "count-vs-source"
    },
    {
@@ -3012,6 +3156,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 25（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/church-turing.decision-problem.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 47（容差 2）",
     "line": 0,
     "path": "zh/c/church-turing.md",
@@ -3045,6 +3195,36 @@
     "detail": "公式数 zh 0 vs yuanwen 238（偏差超 10%）",
     "line": 0,
     "path": "zh/c/church.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 102（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/church.supplementA.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 81（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/church.supplementC.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 225（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/church.supplementD.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 97（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/church.supplementE.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 132（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/church.supplementF.md",
     "rule": "count-vs-source"
    },
    {
@@ -3330,6 +3510,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 28（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/common-knowledge.example2-1.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 28（容差 2）",
     "line": 0,
     "path": "zh/c/common-knowledge.md",
@@ -3339,6 +3525,48 @@
     "detail": "公式数 zh 0 vs yuanwen 1133（偏差超 10%）",
     "line": 0,
     "path": "zh/c/common-knowledge.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 24（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/common-knowledge.proof2-08.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 21（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/common-knowledge.proof2-11.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 43（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/common-knowledge.proof2-15.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 34（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/common-knowledge.proof2-17.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 26（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/common-knowledge.proof3-01.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 33（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/common-knowledge.proof3-12.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 35（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/common-knowledge.rubinsteinsproof.md",
     "rule": "count-vs-source"
    },
    {
@@ -4140,6 +4368,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 124（偏差超 10%）",
+    "line": 0,
+    "path": "zh/c/counterfactuals.debates.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 34（容差 2）",
     "line": 0,
     "path": "zh/c/counterfactuals.md",
@@ -4518,7 +4752,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 439（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 441（偏差超 10%）",
     "line": 0,
     "path": "zh/d/decision-theory-descriptive.md",
     "rule": "count-vs-source"
@@ -4530,7 +4764,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 537（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 543（偏差超 10%）",
     "line": 0,
     "path": "zh/d/decision-theory.md",
     "rule": "count-vs-source"
@@ -5178,6 +5412,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 82（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dispositions.supplement.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 18（容差 2）",
     "line": 0,
     "path": "zh/d/divine-freedom.md",
@@ -5385,6 +5625,90 @@
     "detail": "书目条数 zh 0 vs en 64（容差 2）",
     "line": 0,
     "path": "zh/d/dynamic-choice.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 105（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-A-kripke.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 512（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-B-solutions.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 35（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-C-relations.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 26（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-D-normal-ML.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 139（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-E-PAL.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 47（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-F-RCK.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 333（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-G-EAL.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 63（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-H-recursion.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 50（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-I-variants.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 38（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-J-CDL.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 237（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-K-evidence.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 299（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-L-probability.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 184（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-M-preferences.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 28（偏差超 10%）",
+    "line": 0,
+    "path": "zh/d/dynamic-epistemic.appendix-N-time.md",
     "rule": "count-vs-source"
    },
    {
@@ -5778,6 +6102,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 148（偏差超 10%）",
+    "line": 0,
+    "path": "zh/e/epistemic-game.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 28（容差 2）",
     "line": 0,
     "path": "zh/e/epistemic-game.md",
@@ -5793,6 +6123,12 @@
     "detail": "公式数 zh 0 vs yuanwen 1547（偏差超 10%）",
     "line": 0,
     "path": "zh/e/epistemic-game.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 130（偏差超 10%）",
+    "line": 0,
+    "path": "zh/e/epistemic-game.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -5823,6 +6159,18 @@
     "detail": "公式数 zh 0 vs yuanwen 47（偏差超 10%）",
     "line": 0,
     "path": "zh/e/epistemic-self-doubt.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 160（偏差超 10%）",
+    "line": 0,
+    "path": "zh/e/epistemic-utility.char-ep-ut-cred.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 246（偏差超 10%）",
+    "line": 0,
+    "path": "zh/e/epistemic-utility.maths-inacc.md",
     "rule": "count-vs-source"
    },
    {
@@ -5862,9 +6210,15 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 309（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 310（偏差超 10%）",
     "line": 0,
     "path": "zh/e/epistemology-bayesian.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 130（偏差超 10%）",
+    "line": 0,
+    "path": "zh/e/epistemology-bayesian.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -6084,6 +6438,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 141（偏差超 10%）",
+    "line": 0,
+    "path": "zh/e/ergodic-hierarchy.appendix.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 14（容差 2）",
     "line": 0,
     "path": "zh/e/ergodic-hierarchy.md",
@@ -6141,6 +6501,12 @@
     "detail": "公式数 zh 0 vs yuanwen 367（偏差超 10%）",
     "line": 0,
     "path": "zh/e/essential-accidental.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 313（偏差超 10%）",
+    "line": 0,
+    "path": "zh/e/essential-accidental.origin-essentialism.md",
     "rule": "count-vs-source"
    },
    {
@@ -6396,6 +6762,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 63（偏差超 10%）",
+    "line": 0,
+    "path": "zh/e/evil.validity.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 23（容差 2）",
     "line": 0,
     "path": "zh/e/evolution-before-darwin.md",
@@ -6543,6 +6915,12 @@
     "detail": "公式数 zh 0 vs yuanwen 361（偏差超 10%）",
     "line": 0,
     "path": "zh/e/exploitation.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 92（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/facts.formal-theories.md",
     "rule": "count-vs-source"
    },
    {
@@ -7098,6 +7476,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 34（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/fictionalism-modal.supplement2.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 24（容差 2）",
     "line": 0,
     "path": "zh/f/fictionalism.md",
@@ -7290,9 +7674,15 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 679（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 678（偏差超 10%）",
     "line": 0,
     "path": "zh/f/formal-epistemology.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 197（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/formal-epistemology.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -7506,6 +7896,48 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 25（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.Gg-Hume.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 46（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.Gl-Hume.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 54（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.HerOnQN.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 37（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.LemPred.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 55（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.PredNoRefl.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 33（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.Q0.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 48（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.WAfact6.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 43（容差 2）",
     "line": 0,
     "path": "zh/f/frege-theorem.md",
@@ -7515,6 +7947,54 @@
     "detail": "公式数 zh 0 vs yuanwen 1058（偏差超 10%）",
     "line": 0,
     "path": "zh/f/frege-theorem.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 23（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.proof1.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 25（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.proof2.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 31（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.proof4.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 328（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.proof5.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 33（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.proof6.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 45（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.rule-substitution.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 29（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.subproof1.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 32（偏差超 10%）",
+    "line": 0,
+    "path": "zh/f/frege-theorem.subproof2.md",
     "rule": "count-vs-source"
    },
    {
@@ -7671,6 +8151,12 @@
     "detail": "书目条数 zh 0 vs en 153（容差 2）",
     "line": 0,
     "path": "zh/g/galileo.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 33（偏差超 10%）",
+    "line": 0,
+    "path": "zh/g/game-ethics.figdesc.md",
     "rule": "count-vs-source"
    },
    {
@@ -7938,6 +8424,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 58（偏差超 10%）",
+    "line": 0,
+    "path": "zh/g/geometry-finitism.supplement.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 23（容差 2）",
     "line": 0,
     "path": "zh/g/george-eliot.md",
@@ -8058,6 +8550,24 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 93（偏差超 10%）",
+    "line": 0,
+    "path": "zh/g/goedel-incompleteness.sup1.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 48（偏差超 10%）",
+    "line": 0,
+    "path": "zh/g/goedel-incompleteness.sup2.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 26（偏差超 10%）",
+    "line": 0,
+    "path": "zh/g/goedel.incompleteness-hilbert.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 17（容差 2）",
     "line": 0,
     "path": "zh/g/goedel.md",
@@ -8103,6 +8613,12 @@
     "detail": "公式数 zh 0 vs yuanwen 57（偏差超 10%）",
     "line": 0,
     "path": "zh/g/goodman.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 129（偏差超 10%）",
+    "line": 0,
+    "path": "zh/g/goodman.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -8421,6 +8937,12 @@
     "detail": "书目条数 zh 0 vs en 285（容差 2）",
     "line": 0,
     "path": "zh/h/heidegger.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 36（偏差超 10%）",
+    "line": 0,
+    "path": "zh/h/heinrich-rickert.math.md",
     "rule": "count-vs-source"
    },
    {
@@ -8934,6 +9456,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 128（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/ibn-sina-logic.appendix-b.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 32（容差 2）",
     "line": 0,
     "path": "zh/i/ibn-sina-logic.md",
@@ -9384,6 +9912,24 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 27（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/infinite-regress.supplement.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 57（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/infinity.decision-problems.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 30（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/infinity.gods-lottery.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 35（容差 2）",
     "line": 0,
     "path": "zh/i/infinity.md",
@@ -9399,6 +9945,30 @@
     "detail": "公式数 zh 0 vs yuanwen 508（偏差超 10%）",
     "line": 0,
     "path": "zh/i/infinity.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 41（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/infinity.numerosities.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 60（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/infinity.proofs.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 28（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/infinity.quadratures.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 112（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/infinity.surreal-numbers.md",
     "rule": "count-vs-source"
    },
    {
@@ -9666,6 +10236,18 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 50（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/intrinsic-extrinsic.non-disjunctive.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 93（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/intrinsic-extrinsic.relational-theory.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 21（容差 2）",
     "line": 0,
     "path": "zh/i/introspection.md",
@@ -9687,6 +10269,12 @@
     "detail": "书目条数 zh 0 vs en 129（容差 2）",
     "line": 0,
     "path": "zh/i/intuition.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 23（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/intuition.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -9714,6 +10302,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 25（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/intuitionistic-logic-development.heyting-logic.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 31（容差 2）",
     "line": 0,
     "path": "zh/i/intuitionistic-logic-development.md",
@@ -9729,6 +10323,12 @@
     "detail": "公式数 zh 0 vs yuanwen 352（偏差超 10%）",
     "line": 0,
     "path": "zh/i/intuitionistic-logic-development.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 91（偏差超 10%）",
+    "line": 0,
+    "path": "zh/i/intuitionistic-logic-development.objections.md",
     "rule": "count-vs-source"
    },
    {
@@ -9942,6 +10542,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 29（偏差超 10%）",
+    "line": 0,
+    "path": "zh/j/jury-theorems.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 38（容差 2）",
     "line": 0,
     "path": "zh/j/jury-theorems.md",
@@ -10086,7 +10692,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 43（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 44（偏差超 10%）",
     "line": 0,
     "path": "zh/j/justice-moral-psych.md",
     "rule": "count-vs-source"
@@ -10548,6 +11154,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 98（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/lambda-calculus.recursive-functions.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 14（容差 2）",
     "line": 0,
     "path": "zh/l/lambert-auxerre.md",
@@ -10740,6 +11352,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 22（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/learning-formal.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 29（容差 2）",
     "line": 0,
     "path": "zh/l/learning-formal.md",
@@ -10755,6 +11373,12 @@
     "detail": "公式数 zh 0 vs yuanwen 283（偏差超 10%）",
     "line": 0,
     "path": "zh/l/learning-formal.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 127（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/learning-formal.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -11028,9 +11652,27 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 120（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/lewis-metaphysics.counterpart-sem.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 17（容差 2）",
     "line": 0,
     "path": "zh/l/lewis-metaphysics.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 43（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/lewis-metaphysics.physical-magnitudes.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 44（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/lewis-metaphysics.reduction.md",
     "rule": "count-vs-source"
    },
    {
@@ -11154,6 +11796,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 60（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/location-mereology.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 30（容差 2）",
     "line": 0,
     "path": "zh/l/location-mereology.md",
@@ -11169,6 +11817,12 @@
     "detail": "公式数 zh 0 vs yuanwen 641（偏差超 10%）",
     "line": 0,
     "path": "zh/l/location-mereology.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 300（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/location-mereology.systems-of-location.md",
     "rule": "count-vs-source"
    },
    {
@@ -11370,6 +12024,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 50（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-conditionals.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 32（容差 2）",
     "line": 0,
     "path": "zh/l/logic-conditionals.md",
@@ -11388,9 +12048,21 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 49（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-conditionals.supplement.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 17（容差 2）",
     "line": 0,
     "path": "zh/l/logic-connexive.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 122（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-deontic.figdesc.md",
     "rule": "count-vs-source"
    },
    {
@@ -11409,6 +12081,12 @@
     "detail": "公式数 zh 0 vs yuanwen 650（偏差超 10%）",
     "line": 0,
     "path": "zh/l/logic-deontic.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 129（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-deontic.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -11568,6 +12246,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 132（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-if.supplement.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 20（容差 2）",
     "line": 0,
     "path": "zh/l/logic-india.md",
@@ -11577,6 +12261,24 @@
     "detail": "书目条数 zh 0 vs en 180（容差 2）",
     "line": 0,
     "path": "zh/l/logic-india.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 89（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-inductive.appendix2.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 104（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-inductive.appendix3.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 128（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-inductive.appendix4.md",
     "rule": "count-vs-source"
    },
    {
@@ -11595,6 +12297,12 @@
     "detail": "公式数 zh 0 vs yuanwen 894（偏差超 10%）",
     "line": 0,
     "path": "zh/l/logic-inductive.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 94（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-inductive.sup-uncertain-inf.md",
     "rule": "count-vs-source"
    },
    {
@@ -11619,6 +12327,12 @@
     "detail": "公式数 zh 0 vs yuanwen 403（偏差超 10%）",
     "line": 0,
     "path": "zh/l/logic-information.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 71（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-information.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -11670,6 +12384,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 190（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-justification.supplement.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 23（容差 2）",
     "line": 0,
     "path": "zh/l/logic-linear.md",
@@ -11679,6 +12399,12 @@
     "detail": "公式数 zh 0 vs yuanwen 160（偏差超 10%）",
     "line": 0,
     "path": "zh/l/logic-linear.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 69（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-many-sorted.early-history.md",
     "rule": "count-vs-source"
    },
    {
@@ -11769,6 +12495,18 @@
     "detail": "公式数 zh 0 vs yuanwen 766（偏差超 10%）",
     "line": 0,
     "path": "zh/l/logic-nonmonotonic.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 22（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-nonmonotonic.suppl1.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 82（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-normative.bridge-principles.md",
     "rule": "count-vs-source"
    },
    {
@@ -11898,6 +12636,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 26（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-relevance.logic-b-dj-dk.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 14（容差 2）",
     "line": 0,
     "path": "zh/l/logic-relevance.md",
@@ -11922,6 +12666,30 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 40（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-temporal.1st-order-relational.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 65（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-temporal.axiomatic-fotl-constant.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 25（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-temporal.axiomatic-fotl-varying.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 23（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-temporal.burgess-xu.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 52（容差 2）",
     "line": 0,
     "path": "zh/l/logic-temporal.md",
@@ -11931,6 +12699,12 @@
     "detail": "公式数 zh 0 vs yuanwen 821（偏差超 10%）",
     "line": 0,
     "path": "zh/l/logic-temporal.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 85（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logic-temporal.transition-semantics.md",
     "rule": "count-vs-source"
    },
    {
@@ -12054,6 +12828,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 159（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/logics-for-games.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 49（容差 2）",
     "line": 0,
     "path": "zh/l/logics-for-games.md",
@@ -12159,6 +12939,12 @@
     "detail": "公式数 zh 0 vs yuanwen 195（偏差超 10%）",
     "line": 0,
     "path": "zh/l/lukasiewicz.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 35（偏差超 10%）",
+    "line": 0,
+    "path": "zh/l/lukasiewicz.polish-notation.md",
     "rule": "count-vs-source"
    },
    {
@@ -12555,6 +13341,18 @@
     "detail": "公式数 zh 0 vs yuanwen 672（偏差超 10%）",
     "line": 0,
     "path": "zh/m/mathematics-constructive.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 90（偏差超 10%）",
+    "line": 0,
+    "path": "zh/m/mathematics-constructive.supplement1.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 217（偏差超 10%）",
+    "line": 0,
+    "path": "zh/m/mathematics-constructive.supplement2.md",
     "rule": "count-vs-source"
    },
    {
@@ -12987,6 +13785,12 @@
     "detail": "书目条数 zh 0 vs en 243（容差 2）",
     "line": 0,
     "path": "zh/m/metaphysics-massexpress.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 76（偏差超 10%）",
+    "line": 0,
+    "path": "zh/m/metaphysics-massexpress.non-atomicity.md",
     "rule": "count-vs-source"
    },
    {
@@ -13770,6 +14574,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 173（偏差超 10%）",
+    "line": 0,
+    "path": "zh/n/natural-deduction.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 22（容差 2）",
     "line": 0,
     "path": "zh/n/natural-deduction.md",
@@ -13929,6 +14739,18 @@
     "detail": "公式数 zh 0 vs yuanwen 548（偏差超 10%）",
     "line": 0,
     "path": "zh/n/negation.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 84（偏差超 10%）",
+    "line": 0,
+    "path": "zh/n/negation.substructural.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 226（偏差超 10%）",
+    "line": 0,
+    "path": "zh/n/negation.unary-connective.md",
     "rule": "count-vs-source"
    },
    {
@@ -14976,6 +15798,18 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 26（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/phil-multimodallogic.appendix.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 24（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/phil-multimodallogic.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 35（容差 2）",
     "line": 0,
     "path": "zh/p/phil-multimodallogic.md",
@@ -15171,6 +16005,30 @@
     "detail": "公式数 zh 0 vs yuanwen 275（偏差超 10%）",
     "line": 0,
     "path": "zh/p/physics-Rpcc.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 47（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/physics-experiment.app2.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 25（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/physics-experiment.app5.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 23（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/physics-experiment.app7.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 106（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/physics-experiment.app8.md",
     "rule": "count-vs-source"
    },
    {
@@ -15462,6 +16320,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 25（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/pm-notation.dots.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 25（容差 2）",
     "line": 0,
     "path": "zh/p/pm-notation.md",
@@ -15606,6 +16470,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 27（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/possibilism-actualism.lewis.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 17（容差 2）",
     "line": 0,
     "path": "zh/p/possibilism-actualism.md",
@@ -15744,6 +16614,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 89（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/preferences.revealed-preference.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 20（容差 2）",
     "line": 0,
     "path": "zh/p/presentism.md",
@@ -15858,6 +16734,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 21（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/prisoner-dilemma.guide.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 30（容差 2）",
     "line": 0,
     "path": "zh/p/prisoner-dilemma.md",
@@ -15873,6 +16755,12 @@
     "detail": "公式数 zh 0 vs yuanwen 741（偏差超 10%）",
     "line": 0,
     "path": "zh/p/prisoner-dilemma.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 23（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/prisoner-dilemma.strategy-table.md",
     "rule": "count-vs-source"
    },
    {
@@ -15990,6 +16878,18 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 43（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/proof-theoretic-semantics.definitional-reflection.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 297（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/proof-theoretic-semantics.examples.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 30（容差 2）",
     "line": 0,
     "path": "zh/p/proof-theoretic-semantics.md",
@@ -16011,6 +16911,42 @@
     "detail": "节标题数 zh 0 vs en 15（容差 2）",
     "line": 0,
     "path": "zh/p/proof-theory-development.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 54（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/proof-theory.appendix-a.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 88（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/proof-theory.appendix-b.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 126（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/proof-theory.appendix-c.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 154（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/proof-theory.appendix-d.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 133（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/proof-theory.appendix-e.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 32（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/proof-theory.appendix-f.md",
     "rule": "count-vs-source"
    },
    {
@@ -16131,6 +17067,12 @@
     "detail": "公式数 zh 0 vs yuanwen 252（偏差超 10%）",
     "line": 0,
     "path": "zh/p/propositions.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 47（偏差超 10%）",
+    "line": 0,
+    "path": "zh/p/propositions.multiple-relations.md",
     "rule": "count-vs-source"
    },
    {
@@ -16602,6 +17544,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 197（偏差超 10%）",
+    "line": 0,
+    "path": "zh/q/qt-quantlog.supplement.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 20（容差 2）",
     "line": 0,
     "path": "zh/q/qt-uncertainty.md",
@@ -17028,6 +17976,18 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 21（偏差超 10%）",
+    "line": 0,
+    "path": "zh/r/realism-sem-challenge.model-theory-completeness.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 72（偏差超 10%）",
+    "line": 0,
+    "path": "zh/r/realism-sem-challenge.model-theory.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 20（容差 2）",
     "line": 0,
     "path": "zh/r/realism-theory-change.md",
@@ -17100,6 +18060,24 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 39（偏差超 10%）",
+    "line": 0,
+    "path": "zh/r/reasoning-defeasible.suppl2.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 32（偏差超 10%）",
+    "line": 0,
+    "path": "zh/r/reasoning-defeasible.suppl3.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 28（偏差超 10%）",
+    "line": 0,
+    "path": "zh/r/reasoning-defeasible.suppl5.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 19（容差 2）",
     "line": 0,
     "path": "zh/r/reasoning-moral.md",
@@ -17145,6 +18123,18 @@
     "detail": "节标题数 zh 0 vs en 18（容差 2）",
     "line": 0,
     "path": "zh/r/reconciliation.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 104（偏差超 10%）",
+    "line": 0,
+    "path": "zh/r/recursive-functions.ackermann-peter.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 41（偏差超 10%）",
+    "line": 0,
+    "path": "zh/r/recursive-functions.figdesc.md",
     "rule": "count-vs-source"
    },
    {
@@ -17739,6 +18729,12 @@
     "detail": "公式数 zh 0 vs yuanwen 357（偏差超 10%）",
     "line": 0,
     "path": "zh/r/russell-paradox.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 100（偏差超 10%）",
+    "line": 0,
+    "path": "zh/r/russell-paradox.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -18432,6 +19428,18 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 218（偏差超 10%）",
+    "line": 0,
+    "path": "zh/s/set-theory-constructive.axioms-CZF-IZF.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 52（偏差超 10%）",
+    "line": 0,
+    "path": "zh/s/set-theory-constructive.incompatible-set-axs.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 17（容差 2）",
     "line": 0,
     "path": "zh/s/set-theory-constructive.md",
@@ -18447,6 +19455,18 @@
     "detail": "公式数 zh 0 vs yuanwen 92（偏差超 10%）",
     "line": 0,
     "path": "zh/s/set-theory-constructive.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 90（偏差超 10%）",
+    "line": 0,
+    "path": "zh/s/set-theory.ZF.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 410（偏差超 10%）",
+    "line": 0,
+    "path": "zh/s/set-theory.basic-set-theory.md",
     "rule": "count-vs-source"
    },
    {
@@ -19065,6 +20085,18 @@
     "detail": "书目条数 zh 0 vs en 44（容差 2）",
     "line": 0,
     "path": "zh/s/spacetime-convensimul.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 61（偏差超 10%）",
+    "line": 0,
+    "path": "zh/s/spacetime-holearg.active-passive.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 130（偏差超 10%）",
+    "line": 0,
+    "path": "zh/s/spacetime-holearg.gauge.md",
     "rule": "count-vs-source"
    },
    {
@@ -19974,6 +21006,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 68（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/time-travel-phys.figdesc.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 14（容差 2）",
     "line": 0,
     "path": "zh/t/time-travel-phys.md",
@@ -20112,6 +21150,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 168（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/transmission-justification-warrant.formalizations.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 13（容差 2）",
     "line": 0,
     "path": "zh/t/transmission-justification-warrant.md",
@@ -20127,6 +21171,12 @@
     "detail": "公式数 zh 0 vs yuanwen 1199（偏差超 10%）",
     "line": 0,
     "path": "zh/t/transmission-justification-warrant.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 44（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/transmission-justification-warrant.propositional-doxastic.md",
     "rule": "count-vs-source"
    },
    {
@@ -20274,6 +21324,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 61（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/truth-values.generalized-truth-values.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 19（容差 2）",
     "line": 0,
     "path": "zh/t/truth-values.md",
@@ -20289,6 +21345,18 @@
     "detail": "公式数 zh 0 vs yuanwen 431（偏差超 10%）",
     "line": 0,
     "path": "zh/t/truth-values.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 84（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/truth-values.slingshot-argument.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 274（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/truth-values.suszko-thesis.md",
     "rule": "count-vs-source"
    },
    {
@@ -20310,6 +21378,18 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "公式数 zh 0 vs yuanwen 101（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/truthlikeness.compatibility-approaches.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 99（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/truthlikeness.complex-frameworks.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 12（容差 2）",
     "line": 0,
     "path": "zh/t/truthlikeness.md",
@@ -20319,6 +21399,12 @@
     "detail": "公式数 zh 0 vs yuanwen 577（偏差超 10%）",
     "line": 0,
     "path": "zh/t/truthlikeness.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 49（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/truthlikeness.tichy-miller.md",
     "rule": "count-vs-source"
    },
    {
@@ -20391,6 +21477,12 @@
     "detail": "公式数 zh 0 vs yuanwen 124（偏差超 10%）",
     "line": 0,
     "path": "zh/t/two-dimensional-semantics.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 34（偏差超 10%）",
+    "line": 0,
+    "path": "zh/t/two-dimensional-semantics.supplement.md",
     "rule": "count-vs-source"
    },
    {
@@ -20811,6 +21903,12 @@
     "detail": "公式数 zh 0 vs yuanwen 820（偏差超 10%）",
     "line": 0,
     "path": "zh/w/weyl.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "公式数 zh 0 vs yuanwen 119（偏差超 10%）",
+    "line": 0,
+    "path": "zh/w/weyl.supplement.md",
     "rule": "count-vs-source"
    },
    {

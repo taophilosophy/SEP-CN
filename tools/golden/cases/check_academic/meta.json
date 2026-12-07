@@ -5,14 +5,14 @@
   "tools/check_academic.py",
   "--json"
  ],
- "commit": "71b430d93ffd53911a67c496c8d1000e7592a15a",
+ "commit": "6a3f1f27c79e2bc4e2c721764eebeac93f2569b5",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "check_academic",
  "platform": "Windows-11-10.0.26300-SP0",
- "recorded_at": "2026-12-06T09:48:06+08:00",
+ "recorded_at": "2026-12-07T19:24:01+08:00",
  "result_schema": {
   "required": [
    "stats",

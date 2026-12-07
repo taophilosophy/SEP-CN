@@ -4,15 +4,25 @@
  "stdout_json": {
   "checked": 10,
   "deep_checked": 10,
-  "issue_total": 1,
+  "issue_total": 3,
   "issues": [
+   {
+    "detail": "跨度 html 0(超0/缺0) / md 1(超0/缺0) 不对称；字母差 缺5 多0（判据不适用，审计档）",
+    "rule": "math-asymmetric-diff",
+    "slug": "abner-burgos"
+   },
+   {
+    "detail": "跨度 html 0(超0/缺0) / md 2(超0/缺0) 不对称；字母差 缺16 多0（判据不适用，审计档）",
+    "rule": "math-asymmetric-diff",
+    "slug": "abraham-daud"
+   },
    {
     "detail": "跨度 html 236(超0/缺0) / md 219(超0/缺0) 不对称；字母差 缺0 多17（判据不适用，审计档）",
     "rule": "math-asymmetric-diff",
     "slug": "abstract-objects"
    }
   ],
-  "math_asymmetric": 1,
+  "math_asymmetric": 3,
   "schema": "sep-cn-yuanwen-fidelity/1"
  }
 }

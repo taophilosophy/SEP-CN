@@ -6,14 +6,14 @@
   "--json",
   "en/a"
  ],
- "commit": "3429cea99235e1676d62684c9a261f3a38224d46",
+ "commit": "6a3f1f27c79e2bc4e2c721764eebeac93f2569b5",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 1,
  "float_tolerance": 0,
  "name": "check_math_zh_en",
  "platform": "Windows-11-10.0.26300-SP0",
- "recorded_at": "2026-11-30T23:33:33+08:00",
+ "recorded_at": "2026-12-07T19:24:24+08:00",
  "result_schema": {
   "required": [
    "files",
