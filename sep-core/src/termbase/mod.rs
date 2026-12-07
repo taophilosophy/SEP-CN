@@ -224,7 +224,7 @@ pub enum TermbaseCommand {
     },
     /// 术语落地全覆盖核验（英文源出现、中文零变体＝未落实；只报告）
     Coverage {
-        /// 指定词条（默认全部非存根；接受 zh/<letter>/<slug>.md 或 <letter>/<slug>.md）
+        /// 指定词条（默认全部非存根；接受 `zh/<letter>/<slug>.md` 或 `<letter>/<slug>.md`）
         docs: Vec<String>,
     },
     /// 三表术语关系审计（重名／别名／一词多义／匿名；只报告）
