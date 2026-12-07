@@ -11,6 +11,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, REPO)
 
 from tools import clean  # noqa: E402
+from tools.tests.contained_io import touch  # noqa: E402
 
 
 class JunkClassifyTest(unittest.TestCase):
@@ -47,9 +48,9 @@ class CollectTest(unittest.TestCase):
         for rel in ("en/index.html", "html/x.md", "baseline/pin.json", "zh/SUMMARY.md", "keep.txt"):
             path = os.path.join(self.root, rel)
             os.makedirs(os.path.dirname(path), exist_ok=True)
-            open(path, "w", encoding="utf-8").close()
+            touch(path, self.root)
         for rel in ("state/a.tmp", "tools/__pycache__/x.pyc", "target/out.o", ".vitepress/cache/data"):
-            open(os.path.join(self.root, rel), "w", encoding="utf-8").close()
+            touch(os.path.join(self.root, rel), self.root)
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -95,9 +96,9 @@ class MainContractTest(unittest.TestCase):
         for rel in ("en/x", "html/x", "baseline/x", "zh/SUMMARY.md"):
             path = os.path.join(self.root, rel)
             os.makedirs(os.path.dirname(path), exist_ok=True)
-            open(path, "w", encoding="utf-8").close()
+            touch(path, self.root)
         os.makedirs(os.path.join(self.root, "state"))
-        open(os.path.join(self.root, "state", "a.tmp"), "w", encoding="utf-8").close()
+        touch(os.path.join(self.root, "state", "a.tmp"), self.root)
 
     def tearDown(self):
         self.tmp.cleanup()

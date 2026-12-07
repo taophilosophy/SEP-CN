@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 from check_en_patches import admission  # noqa: E402
 
 from tools import en_patch_lib  # noqa: E402
+from tools.tests.contained_io import write_text  # noqa: E402
 
 PATCH_BODY = """# id: {pid}
 # slug: demo
@@ -52,8 +53,7 @@ class PoolCase(unittest.TestCase):
         base = os.path.join(self.tmp, "en-patches")
         os.makedirs(base, exist_ok=True)
         for pid in pids:
-            with open(os.path.join(base, pid + ".patch"), "w", encoding="utf-8", newline="\n") as f:
-                f.write(PATCH_BODY.format(pid=pid))
+            write_text(os.path.join(base, pid + ".patch"), PATCH_BODY.format(pid=pid), self.tmp, newline="\n")
         return base
 
     def read_record(self):
@@ -78,13 +78,16 @@ class TestPoolMissingHardFail(PoolCase):
 
     def test_index_zero_count_is_legal_empty_pool(self):
         base = self.make_pool()
-        with open(os.path.join(base, "INDEX.json"), "w", encoding="utf-8", newline="\n") as f:
-            json.dump({"schema": "sep-cn-en-patches-dir/1", "count": 0, "patches": []}, f)
+        write_text(
+            os.path.join(base, "INDEX.json"),
+            json.dumps({"schema": "sep-cn-en-patches-dir/1", "count": 0, "patches": []}),
+            self.tmp,
+            newline="\n",
+        )
         self.assertEqual(en_patch_lib.load_patches(base), {})
 
     def test_legacy_single_file_not_searched(self):
-        with open(os.path.join(self.tmp, "en-patches.json"), "w", encoding="utf-8") as f:
-            json.dump({"patches": []}, f)
+        write_text(os.path.join(self.tmp, "en-patches.json"), json.dumps({"patches": []}), self.tmp)
         with self.assertRaises(en_patch_lib.PatchPoolMissing):
             en_patch_lib.load_patches(os.path.join(self.tmp, "en-patches"))
 
@@ -112,8 +115,12 @@ class TestPoolDirLayout(PoolCase):
 
     def test_malformed_patch_raises_not_silent(self):
         base = self.make_pool()
-        with open(os.path.join(base, "P-902.patch"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(PATCH_BODY.format(pid="P-902").replace("-b Einstein1949b c\n", ""))
+        write_text(
+            os.path.join(base, "P-902.patch"),
+            PATCH_BODY.format(pid="P-902").replace("-b Einstein1949b c\n", ""),
+            self.tmp,
+            newline="\n",
+        )
         with self.assertRaises(ValueError):
             en_patch_lib.load_patches(base)
 
