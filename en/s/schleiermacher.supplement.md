@@ -2,7 +2,7 @@
 
 > （《schleiermacher》词条补充材料，源：plato.stanford.edu/entries/schleiermacher/supplement.html）
 
-#### Supplement to Friedrich Daniel Ernst Schleiermacher
+## Supplement to Friedrich Daniel Ernst Schleiermacher
 
 ## Schleiermacher and the Historiography of Philosophy
 

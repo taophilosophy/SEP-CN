@@ -1,4 +1,5 @@
 # Sin in Christian Thought
+
 **First published Thu Apr 15, 2021; substantive revision Fri Nov 7, 2025**
 
 *Timpe, Kevin*
@@ -453,23 +454,19 @@ where that participation is part of our inheritance thorough social solidarity w
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sin-christian). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sin-christian/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sin-christian&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sin-christian/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sin-christian" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sin-christian/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sin-christian&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sin-christian/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Closer to Truth interviews on Why is Sin?](https://www.closertotruth.com/series/why-sin)
-- [Sin](https://www.newadvent.org/cathen/14004b.htm), in the *Catholic Encyclopedia*.
-- [Bibliography on Sin](https://philpapers.org/browse/sin) at philpapers.org.
-- [Bibliography on Evil](https://philpapers.org/browse/evil) at philpapers.org.
-- [Why Talk About Structural Sin?](https://www.thepublicdiscourse.com/2019/01/48918/), at www.thepublicdiscourse.com.
+* [Closer to Truth interviews on Why is Sin?](https://www.closertotruth.com/series/why-sin)
+* [Sin](https://www.newadvent.org/cathen/14004b.htm), in the *Catholic Encyclopedia*.
+* [Bibliography on Sin](https://philpapers.org/browse/sin) at philpapers.org.
+* [Bibliography on Evil](https://philpapers.org/browse/evil) at philpapers.org.
+* [Why Talk About Structural Sin?](https://www.thepublicdiscourse.com/2019/01/48918/), at www.thepublicdiscourse.com.
 
 ## Related Entries
 
-Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | atonement | Augustine of Hippo | Christian theology, philosophy and | compatibilism | creation and conservation | evil: problem of | forgiveness | free will: divine foreknowledge and | God: and other ultimates | heaven and hell in Christian thought | incompatibilism: (nondeterministic) theories of free will | incompatibilism: arguments for | moral responsibility | providence, divine | social institutions | voluntarism, theological
+[Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aquinas, Thomas](../a/aquinas.md) | [atonement](../a/atonement.md) | [Augustine of Hippo](../a/augustine.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [compatibilism](../c/compatibilism.md) | [creation and conservation](../c/creation-conservation.md) | [evil: problem of](../e/evil.md) | [forgiveness](../f/forgiveness.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [God: and other ultimates](../g/god-ultimates.md) | [heaven and hell in Christian thought](../h/heaven-hell.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [moral responsibility](../m/moral-responsibility.md) | [providence, divine](../p/providence-divine.md) | [social institutions](../s/social-institutions.md) | [voluntarism, theological](../v/voluntarism-theological.md)
 
 [^abraham-2006]: Abraham, William J., 2006, *Crossing the Threshold of Divine Revelation*, Grand Rapids, MI: William B. Eerdmans Publishing Company.
 
@@ -785,7 +782,7 @@ Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | atonement | Augustine o
 
 [^turner-2013]: Turner, Jason, 2013, “Compatibilism and the Free Will Defense”, *Faith and Philosophy*, 30(2): 125–137. doi:10.5840/faithphil201330210
 
-[^vander-2017]: Vander Laan, David, 2017, “Creation and Conservation”, in *Stanford Encyclopedia of Philosophy* (Winter 2017), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2017/entries/creation-conservation/](https://plato.stanford.edu/archives/win2017/entries/creation-conservation/)>
+[^vander-2017]: Vander Laan, David, 2017, “Creation and Conservation”, in *Stanford Encyclopedia of Philosophy* (Winter 2017), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2017/entries/creation-conservation/](../c/creation-conservation.md)>
 
 [^vanneste-1971]: Vanneste, Alfred, 1971, *The Dogma of Original Sin*, Paris: Louvain.
 

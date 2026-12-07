@@ -1,4 +1,5 @@
 # Syrianus
+
 **First published Mon Jul 6, 2009; substantive revision Tue Oct 21, 2025**
 
 *Granieri, Roberto, Wildberg, Christian*
@@ -43,9 +44,9 @@ Only the following two works of Syrianus have come down to us in a non-fragmenta
 
 **Commentary on Books III, IV, XIII, and XIV of Aristotle’s *Metaphysics*** *Nature of the work.* This is one of the very few extant ancient Greek commentaries on Aristotle’s *Metaphysics*, along with those of Alexander of Aphrodisias and of Asclepius of Tralles (overview: Luna 2003)[^luna-2003]. Notably, it is one of only two written by a Neoplatonist (with Asclepius’, of which Syrianus’ and Alexander’s were the main sources, see below), and the only one that fields a sustained critical engagement with Aristotle. The commentary does not offer a unified and comprehensive interpretation of the *Metaphysics*. It covers only four books and presents itself as a collection of three separate essays of quite different character and purpose, respectively on *Beta*, *Gamma*, and *Mu* and *Nu*. The titles of these separate parts (regardless of whether they are Syrianus’ own) already mark the differences:
 
-- The first essay is entitled “Syrianus, the Son of Philoxenus, on the Problems raised in a verbal way in Book *Beta* of Aristotle’s *Metaphysics*, and deemed in need of arbitration”. It begins, unusually, with no introductory remarks, except a swift recapitulation of the subject matter of books I and II. Typically, Syrianus goes through the *aporiae* raised by Aristotle on the subject matter and methodology of “first philosophy”, one by one, and in each case explains briefly how he thinks these difficulties ought to be resolved, *not* how Aristotle (supposedly) resolves them in subsequent books of the *Metaphysics*.
-- The second, concise essay is entitled “A Course (*ephodos*) by Syrianus, the Son of Philoxenus, on Book *Gamma* of Aristotle’s *Metaphysics*”. Syrianus discusses the main topics of the book (the subject of first philosophy, being and its *per se* attributes, the Principles of Non-Contradiction and the Excluded Middle) but keeps his comments short because, as he says, of the “adequate explanations provided by the most industrious Alexander (of Aphrodisias)” (54.12–3 Kroll).
-- The third treatise is entitled “Investigations (*episkepseis*) by Syrianus, the Son of Philoxenus, into the Difficulties Aristotle Raises About Mathematics and Numbers in Books *Mu* and *Nu* of the *Metaphysics*”. This is a long defense of Platonism and Pythagoreanism against Aristotle’s criticism and is a most instructive part of Syrianus’ work.
+* The first essay is entitled “Syrianus, the Son of Philoxenus, on the Problems raised in a verbal way in Book *Beta* of Aristotle’s *Metaphysics*, and deemed in need of arbitration”. It begins, unusually, with no introductory remarks, except a swift recapitulation of the subject matter of books I and II. Typically, Syrianus goes through the *aporiae* raised by Aristotle on the subject matter and methodology of “first philosophy”, one by one, and in each case explains briefly how he thinks these difficulties ought to be resolved, *not* how Aristotle (supposedly) resolves them in subsequent books of the *Metaphysics*.
+* The second, concise essay is entitled “A Course (*ephodos*) by Syrianus, the Son of Philoxenus, on Book *Gamma* of Aristotle’s *Metaphysics*”. Syrianus discusses the main topics of the book (the subject of first philosophy, being and its *per se* attributes, the Principles of Non-Contradiction and the Excluded Middle) but keeps his comments short because, as he says, of the “adequate explanations provided by the most industrious Alexander (of Aphrodisias)” (54.12–3 Kroll).
+* The third treatise is entitled “Investigations (*episkepseis*) by Syrianus, the Son of Philoxenus, into the Difficulties Aristotle Raises About Mathematics and Numbers in Books *Mu* and *Nu* of the *Metaphysics*”. This is a long defense of Platonism and Pythagoreanism against Aristotle’s criticism and is a most instructive part of Syrianus’ work.
 
 The question arises whether Syrianus also commented on other books. The last lines of the extant text (cf. 195.10–3) suggest that he did not comment on Book I, since he states that the discussion of Aristotle’s criticisms of the Platonists and the Pythagoreans in Books XIII and XIV would allow one to answer those in Book I as well. So the commentary was intended to be selective. But this does not entail that what we have is complete. Asclepius gives two quotations from Syrianus concerning Book Z (cf. Asclepius, *On Aristotle’s Metaphysics* 433.9–436.6, 450.18–28 Hayduck), but these may have issued from an oral course and not from a commentary and are testimonies and not fragments (cf. Cardullo 1993; Luna 2001: 173–5)[^luna-2001].
 
@@ -67,36 +68,36 @@ There are two translations: a Latin one (of books III, XIII and XIV only) by Ger
 
 *Commentaries on Aristotle (apart from the aforementioned* Metaphysics *commentary)*
 
-- *Organon* (fragments collected by Cardullo 1995a)*:*
-- *Categories*
-- *De interpretatione*
-- *Prior Analytics*
-- Works of natural philosophy (fragments collected by Cardullo 1995b):
-- *Physics*
-- *De caelo*
-- *De anima*
+* *Organon* (fragments collected by Cardullo 1995a)*:*
+* *Categories*
+* *De interpretatione*
+* *Prior Analytics*
+* Works of natural philosophy (fragments collected by Cardullo 1995b):
+* *Physics*
+* *De caelo*
+* *De anima*
 
 *Commentaries on Plato*
 
-- *Phaedo* (possibly a monograph on the argument on the contraries, cf. d’Hoine 2015)[^hoine-2015]
-- *Sophist*
-- *Statesman*
-- *Parmenides* (fragments collected by Klitenic Wear 2011)[^klitenic-2011]
-- *Philebus*
-- *Phaedrus* (through Hermias’ commentary)
-- *Republic*
-- *Timaeus* (fragments collected by Klitenic Wear 2011)[^klitenic-2011]
-- *Laws X*
+* *Phaedo* (possibly a monograph on the argument on the contraries, cf. d’Hoine 2015)[^hoine-2015]
+* *Sophist*
+* *Statesman*
+* *Parmenides* (fragments collected by Klitenic Wear 2011)[^klitenic-2011]
+* *Philebus*
+* *Phaedrus* (through Hermias’ commentary)
+* *Republic*
+* *Timaeus* (fragments collected by Klitenic Wear 2011)[^klitenic-2011]
+* *Laws X*
 
 *Commentaries on Theological Treatises*
 
-- *Orphic Poems*
-- *On the Agreement between Orpheus, Pythagoras, and Plato with the Chaldean Oracles*
+* *Orphic Poems*
+* *On the Agreement between Orpheus, Pythagoras, and Plato with the Chaldean Oracles*
 
 *Commentaries on Homer*
 
-- *Solutions to the Homeric Problems*
-- Monograph on the union of Zeus and Hera
+* *Solutions to the Homeric Problems*
+* Monograph on the union of Zeus and Hera
 
 ## 2. Syrianus, the history of late Neoplatonism, and Aristotle
 
@@ -198,9 +199,9 @@ Syrianus agrees with Aristotle that first philosophy studies also the principles
 
 Three key aspects of Syrianus’ treatment of the PNC stand out:
 
-- Pre-Aristotelian Formulations: Syrianus contends that the PNC was formulated already by philosophers prior to Aristotle (cf. 18.18). Likely he has in mind figures such as Parmenides, the Pythagoreans, and Plato (cf. Longo 2004; on Plato, cf. *Republic* IV 436b9–10; *Euthydemus* 293c8–d1; *Phaedo* 102e8–103b5; *Theaetetus* 188a10–b1; *Sophist* 230b7–8)[^longo-2004]. He therefore questions the originality of Aristotle’s formulation of the PNC.
-- Exclusion of the One-Good: Syrianus explicitly excludes the One-Good, the highest principle in his metaphysical hierarchy, from the scope of the PNC (cf. 18.22–9; Kiosoglou forthcoming sees in this passage a polemic against Origen). He bases this on the authority of older philosophers (Pythagoreans and Plato) and his own strong interpretation of *Republic* VI 509b, which places the One-Good *beyond* being (cf. §3.2.1). Since the PNC, following Aristotle, applies to every being *qua* being, this exclusion is consistent.
-- Plurality of PNC?: Uniquely in ancient philosophy, Syrianus refers to axiom*s* of contradiction (in the plural) on three occasions (cf. 71.13–15; 78.22–5; 79.15–17; for the expression in the singular, cf. 66.14, 68.29, 69.7–8, 74.17–8). According to Longo (esp. 2005), this should be explained in the broader context of Syrianus’ distinction between two versions of the PNC: one positing that two contradictory statements cannot both be *true*, and another that they cannot both be *false*. This distinction – so her reading goes – bears also interesting resemblance to the modern analysis of one of the most eminent modern interpreters of the Aristotelian PNC theory, Jan Łukasiewicz (cf. Longo 2009). To this interpretation, however, it has been objected (cf. Cavini 2007: 151–4)[^cavini-2007] that Syrianus refers to the principle of excluded middle (PEM), particularly in its syntactic variant, as “the other of the axioms of contradiction” (71.14–5), and therefore that he does not in fact distinguish between *two versions* of the PNC, but collectively calls the PNC and PEM “axioms of contradiction” (a plural expression that can be explained in light of the use, common among commentators, of the expression ‘axiom of contradiction’ both collectively, to indicate both the PNC and PEM, and distributively, to indicate the PNC alone; cf. also Kiosoglou forthcoming for further discussion).
+* Pre-Aristotelian Formulations: Syrianus contends that the PNC was formulated already by philosophers prior to Aristotle (cf. 18.18). Likely he has in mind figures such as Parmenides, the Pythagoreans, and Plato (cf. Longo 2004; on Plato, cf. *Republic* IV 436b9–10; *Euthydemus* 293c8–d1; *Phaedo* 102e8–103b5; *Theaetetus* 188a10–b1; *Sophist* 230b7–8)[^longo-2004]. He therefore questions the originality of Aristotle’s formulation of the PNC.
+* Exclusion of the One-Good: Syrianus explicitly excludes the One-Good, the highest principle in his metaphysical hierarchy, from the scope of the PNC (cf. 18.22–9; Kiosoglou forthcoming sees in this passage a polemic against Origen). He bases this on the authority of older philosophers (Pythagoreans and Plato) and his own strong interpretation of *Republic* VI 509b, which places the One-Good *beyond* being (cf. §3.2.1). Since the PNC, following Aristotle, applies to every being *qua* being, this exclusion is consistent.
+* Plurality of PNC?: Uniquely in ancient philosophy, Syrianus refers to axiom*s* of contradiction (in the plural) on three occasions (cf. 71.13–15; 78.22–5; 79.15–17; for the expression in the singular, cf. 66.14, 68.29, 69.7–8, 74.17–8). According to Longo (esp. 2005), this should be explained in the broader context of Syrianus’ distinction between two versions of the PNC: one positing that two contradictory statements cannot both be *true*, and another that they cannot both be *false*. This distinction – so her reading goes – bears also interesting resemblance to the modern analysis of one of the most eminent modern interpreters of the Aristotelian PNC theory, Jan Łukasiewicz (cf. Longo 2009). To this interpretation, however, it has been objected (cf. Cavini 2007: 151–4)[^cavini-2007] that Syrianus refers to the principle of excluded middle (PEM), particularly in its syntactic variant, as “the other of the axioms of contradiction” (71.14–5), and therefore that he does not in fact distinguish between *two versions* of the PNC, but collectively calls the PNC and PEM “axioms of contradiction” (a plural expression that can be explained in light of the use, common among commentators, of the expression ‘axiom of contradiction’ both collectively, to indicate both the PNC and PEM, and distributively, to indicate the PNC alone; cf. also Kiosoglou forthcoming for further discussion).
 
 ## 4. Epistemology
 
@@ -226,19 +227,15 @@ Syrianus also articulates a complex metaphysical account of time and space groun
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=syrianus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/syrianus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=syrianus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/syrianus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=syrianus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/syrianus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=syrianus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/syrianus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Syrianus](http://openlibrary.org/a/OL5059977A/Syrianus.), at the Open Library
+* [Syrianus](http://openlibrary.org/a/OL5059977A/Syrianus.), at the Open Library
 
 ## Related Entries
 
-Aristotle | Aristotle, commentators on | Aristotle, General Topics: metaphysics | Iamblichus | Neoplatonism | Proclus
+[Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Iamblichus](../i/iamblichus.md) | [Neoplatonism](../n/neoplatonism.md) | [Proclus](../p/proclus.md)
 
 ### Acknowledgments
 
@@ -290,7 +287,7 @@ As of the 2025 update, Roberto Granieri has taken responsibility for updating an
 
 [^d’ancona-1992]: D’Ancona, C., 1992, “Proclo: Enadi e ARCHAI nell’ordine sovrasensibile”, *Rivista di storia della filosofia*, 47: 265–294.
 
-[^d’ancona-2000a]: –––, 2000a, “La doctrine des principes : Syrianus comme source textuelle et doctrinale de Proclus. 1^{ère} partie : histoire du problème.”, in *Proclus et la* Théologie Platonicienne, A.-Ph. Segonds and C. Steel (eds.), Leuven-Paris: Leuven University Press-Les Belles Lettres, pp. 189–225.
+[^d’ancona-2000a]: –––, 2000a, “La doctrine des principes : Syrianus comme source textuelle et doctrinale de Proclus. 1<sup>ère</sup> partie : histoire du problème.”, in *Proclus et la* Théologie Platonicienne, A.-Ph. Segonds and C. Steel (eds.), Leuven-Paris: Leuven University Press-Les Belles Lettres, pp. 189–225.
 
 [^d’ancona-2000b]: –––, 2000b, “Syrianus dans la tradition exégétique de la *Métaphysique* d’Aristote. Deuxième partie : Antécédents et postérité”, in *Le commentaire entre tradition et innovation*, M.-O. Goulet-Cazé (ed.), Paris: Vrin, pp. 311–327.
 
@@ -362,7 +359,7 @@ As of the 2025 update, Roberto Granieri has taken responsibility for updating an
 
 [^helmig-2012]: Helmig, C., 2012, *Forms and Concepts*, Berlin-Boston: De Gruyter.
 
-[^helmig-2025]: Helmig, C. and C. Steel, 2025, “Proclus”, in *The Stanford Encyclopedia of Philosophy*, E. N. Zalta and U. Nodelman (eds.), Summer 2025, URL: [https://plato.stanford.edu/entries/proclus/](https://plato.stanford.edu/entries/proclus/).
+[^helmig-2025]: Helmig, C. and C. Steel, 2025, “Proclus”, in *The Stanford Encyclopedia of Philosophy*, E. N. Zalta and U. Nodelman (eds.), Summer 2025, URL: [https://plato.stanford.edu/entries/proclus/](../p/proclus.md).
 
 [^ierodiakonou-2009]: Ierodiakonou, K., 2009, “Syrianus on Scientific Knowledge and Demonstration”, in *Syrianus et la métaphysique de l’antiquité tardive*, A. Longo (ed.), Napoli: Bibliopolis, pp. 401–22.
 

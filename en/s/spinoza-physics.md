@@ -1,4 +1,5 @@
 # Spinoza’s Physical Theory
+
 **First published Fri Sep 22, 2006; substantive revision Sat Apr 24, 2021**
 
 *Manning, Richard*
@@ -237,19 +238,15 @@ In retrospect, Spinoza's view of physical nature appears as an unstable hybrid, 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-physics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spinoza-physics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spinoza-physics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/spinoza-physics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-physics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spinoza-physics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spinoza-physics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/spinoza-physics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Benedict De Spinoza](http://www.iep.utm.edu/s/spinoza.htm), entry by Blake Dutton (Loyola University of Chicago) in the *Internet Encyclopedia of Philosophy*.
+* [Benedict De Spinoza](http://www.iep.utm.edu/s/spinoza.htm), entry by Blake Dutton (Loyola University of Chicago) in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Descartes, René | Descartes, René: modal metaphysics | determinism: causal | identity | identity: over time | Spinoza, Baruch | Spinoza, Baruch: modal metaphysics | substance
+[Descartes, René](../d/descartes.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [determinism: causal](../d/determinism-causal.md) | [identity](../i/identity.md) | [identity: over time](../i/identity-time.md) | [Spinoza, Baruch](../s/spinoza.md) | [Spinoza, Baruch: modal metaphysics](../s/spinoza-modal.md) | [substance](../s/substance.md)
 
 ## Notes（原文脚注）
 

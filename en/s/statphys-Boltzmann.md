@@ -1,4 +1,5 @@
 # Boltzmann’s Work in Statistical Physics
+
 **First published Wed Nov 17, 2004; substantive revision Thu Oct 10, 2024**
 
 *Uffink, Jos*
@@ -415,24 +416,20 @@ In the foregoing and below, “**WA**” refers to:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=statphys-Boltzmann). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/statphys-Boltzmann/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=statphys-Boltzmann&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/statphys-Boltzmann/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=statphys-Boltzmann" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/statphys-Boltzmann/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=statphys-Boltzmann&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/statphys-Boltzmann/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Badino, M., 2006, “[Was there a statistical turn? The interaction between mechanics and probability in Boltzmann’s theory of non-equilibrium (1872-1877)](http://philsci-archive.pitt.edu/2878/),” preprint of unpublished manuscript.
-- [Ludwig Boltzmann: Bibliographie](https://web.archive.org/web/20110410231528/http://www.ub.uni-heidelberg.de/helios/fachinfo/www/math/zitat/boltzmann-biblio.htm), an extensive bibliography of Boltzmann ’s articles, formerly maintained by the Universitätsbibliotek at the Universität Heidelberg
-- [Biographical information about Joseph Loschmidt](https://web.archive.org/web/20080405091102/http://www.physicstoday.org/pt/vol-54/iss-3/p45.html)
-- [Biographical information about Ostwald](http://www.nobelprize.org/nobel_prizes/chemistry/laureates/1909/ostwald-bio.html)
-- [Biographical information about Zermelo](https://web.archive.org/web/20050324004833/http://hrz.upb.de/~apeck1/zermelo/id9.htm), The Zermelo Project.
-- [Entropy on the World Wide Web](http://www.math.uni-hamburg.de/home/gunesch/entropy.html), maintained by Chris Hillman and Roland Gunesch
+* Badino, M., 2006, “[Was there a statistical turn? The interaction between mechanics and probability in Boltzmann’s theory of non-equilibrium (1872-1877)](http://philsci-archive.pitt.edu/2878/),” preprint of unpublished manuscript.
+* [Ludwig Boltzmann: Bibliographie](https://web.archive.org/web/20110410231528/http://www.ub.uni-heidelberg.de/helios/fachinfo/www/math/zitat/boltzmann-biblio.htm), an extensive bibliography of Boltzmann ’s articles, formerly maintained by the Universitätsbibliotek at the Universität Heidelberg
+* [Biographical information about Joseph Loschmidt](https://web.archive.org/web/20080405091102/http://www.physicstoday.org/pt/vol-54/iss-3/p45.html)
+* [Biographical information about Ostwald](http://www.nobelprize.org/nobel_prizes/chemistry/laureates/1909/ostwald-bio.html)
+* [Biographical information about Zermelo](https://web.archive.org/web/20050324004833/http://hrz.upb.de/~apeck1/zermelo/id9.htm), The Zermelo Project.
+* [Entropy on the World Wide Web](http://www.math.uni-hamburg.de/home/gunesch/entropy.html), maintained by Chris Hillman and Roland Gunesch
 
 ## Related Entries
 
-Boltzmann, Ludwig | Mach, Ernst | physics: intertheory relations in | probability, interpretations of | statistical physics: philosophy of statistical mechanics
+Boltzmann, Ludwig | [Mach, Ernst](../e/ernst-mach.md) | [physics: intertheory relations in](../p/physics-interrelate.md) | [probability, interpretations of](../p/probability-interpret.md) | [statistical physics: philosophy of statistical mechanics](../s/statphys-statmech.md)
 
 ## Notes（原文脚注）
 

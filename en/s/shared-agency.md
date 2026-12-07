@@ -1,4 +1,5 @@
 # Shared Agency
+
 **First published Mon Dec 13, 2010; substantive revision Mon May 1, 2017**
 
 *Roth, Abraham Sesshu*
@@ -117,12 +118,7 @@ Pettit’s recent arguments address this worry. He has suggested that some group
 
 Pettit draws on the literature on judgment aggregation (E.g. Kornhauser and Sager, 1986; List & Pettit, 2002)[^kornhauser-1986][^list-2002]. Here’s a version of the sort of case Pettit has in mind: several colleagues (A, B, and C) heading to the APA convention in Chicago have to decide whether to take the El (train) from the airport. An affirmative judgment regarding each of the following considerations or “premises” is necessary for the decision/conclusion to get on board: whether the train is safe enough, whether it’s quick enough, and whether it’s scenic enough (e.g. whether it’s okay that they’ll miss out on a view of the lake). Let us also suppose, given appropriate background assumptions, that the satisfaction of these conditions amounts to a conclusive reason to take the train. Finally, suppose the group arrives at judgments regarding the *premises* by majority vote as follows:
 
-|   | Safe enough? | Quick enough? | Scenic enough? | Get on board? |
-| --- | --- | --- | --- | --- |
-| A | Yes | No | Yes | No |
-| B | No | Yes | Yes | No |
-| C | Yes | Yes | No | No |
-| Group | Yes | Yes | Yes | _{Yes}╲ᴺᵒ |
+<table> <tr> <td></td> <td>Safe enough?</td> <td>Quick enough?</td> <td>Scenic enough?</td> <td>Get on board?</td> </tr> <tr> <td>A</td> <td>Yes</td> <td>No</td> <td>Yes</td> <td>No</td> </tr> <tr> <td>B</td> <td>No</td> <td>Yes</td> <td>Yes</td> <td>No</td> </tr> <tr> <td>C</td> <td>Yes</td> <td>Yes</td> <td>No</td> <td>No</td> </tr> <tr> <td>Group</td> <td>Yes</td> <td>Yes</td> <td>Yes</td> <td><sub>Yes</sub>&#9586;<sup>No</sup> </tr> </table>
 
 If the group decides on the conclusion by a majority vote on what each individual personally thinks s/he ought to do, it will decide against taking the train (this is the “no” in the upper triangle of the lower right box). But this conclusion would be hard to square with the group judgments concerning the three premises of the argument. Whereas, if the group adopts the premise driven procedure, where the conclusion is determined not by a vote but by group’s views regarding the premises, then the group’s conclusion is rational (this is the “yes” in the lower triangle of the lower right box).
 
@@ -138,23 +134,19 @@ For some, taking seriously the idea that a group has a mind of its own involves 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shared-agency). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/shared-agency/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=shared-agency&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/shared-agency/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shared-agency" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/shared-agency/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=shared-agency&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/shared-agency/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Collective Intentionality](http://www.iep.utm.edu/coll-int/), entry on the Internet Encyclopedia of Philosophy
-- Categories at PhilPapers on
-- [collective intentionality](http://philpapers.org/browse/collective-intentionality)
-- [collective intentions](http://philpapers.org/browse/collective-intentions)
-- [collective action](http://philpapers.org/browse/collective-action)
+* [Collective Intentionality](http://www.iep.utm.edu/coll-int/), entry on the Internet Encyclopedia of Philosophy
+* Categories at PhilPapers on
+* [collective intentionality](http://philpapers.org/browse/collective-intentionality)
+* [collective intentions](http://philpapers.org/browse/collective-intentions)
+* [collective action](http://philpapers.org/browse/collective-action)
 
 ## Related Entries
 
-action | agency | intentionality: collective | practical reason: and the structure of actions | responsibility: collective | rights: group
+[action](../a/action.md) | [agency](../a/agency.md) | [intentionality: collective](../c/collective-intentionality.md) | [practical reason: and the structure of actions](../p/practical-reason-action.md) | [responsibility: collective](../c/collective-responsibility.md) | [rights: group](../r/rights-group.md)
 
 ### Acknowledgments
 
@@ -418,7 +410,7 @@ On the Davidsonian approach, the verb phrase is handled by existential quantific
 
 [^sellars-1968]: –––, 1968. *Science and Metaphysics*, London: Routledge & Kegan Paul.
 
-[^setiya-2010]: Setiya, Kieran, 2010. “Intention”, *Stanford Encyclopedia of Philosophy*, (Spring 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/intention/](https://plato.stanford.edu/archives/spr2010/entries/intention/)>.
+[^setiya-2010]: Setiya, Kieran, 2010. “Intention”, *Stanford Encyclopedia of Philosophy*, (Spring 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/intention/](../i/intention.md)>.
 
 [^shiffrin-2008]: Shiffrin, Seana, 2008. “Promising, Intimate Relationships, and Conventionalism”, *Philosophical Review*, 117(4): 481–524.
 

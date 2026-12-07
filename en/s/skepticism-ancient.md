@@ -1,4 +1,5 @@
 # Ancient Skepticism
+
 **First published Wed Feb 24, 2010; substantive revision Wed Sep 21, 2022**
 
 *Vogt, Katja*
@@ -350,23 +351,19 @@ Another approach to the question of whether Sextus envisages some kind of extern
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skepticism-ancient). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/skepticism-ancient/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=skepticism-ancient&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/skepticism-ancient/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skepticism-ancient" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/skepticism-ancient/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=skepticism-ancient&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/skepticism-ancient/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Groarke, Leo, “Ancient Skepticism”, *Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/skepticism-ancient/](https://plato.stanford.edu/archives/spr2009/entries/skepticism-ancient/)>. [This was the previous entry on ancient skepticism in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skepticism-ancient).]
-- Podcasts on ancient skepticism by Peter Adamson:
-- [Beyond Belief: Pyrrho and Skepticism](http://www.historyofphilosophy.net/pyrrho)
-- [The Know Nothing Party: the Skeptical Academy](http://www.historyofphilosophy.net/skeptics-academy)
-- [Healthy Skepticism: Sextus Empiricus](http://www.historyofphilosophy.net/sextus)
+* Groarke, Leo, “Ancient Skepticism”, *Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/skepticism-ancient/](../s/skepticism-ancient.md)>. [This was the previous entry on ancient skepticism in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skepticism-ancient).]
+* Podcasts on ancient skepticism by Peter Adamson:
+* [Beyond Belief: Pyrrho and Skepticism](http://www.historyofphilosophy.net/pyrrho)
+* [The Know Nothing Party: the Skeptical Academy](http://www.historyofphilosophy.net/skeptics-academy)
+* [Healthy Skepticism: Sextus Empiricus](http://www.historyofphilosophy.net/sextus)
 
 ## Related Entries
 
-Arcesilaus | Aristotle | Carneades | moral skepticism | perception: epistemological problems of | Plato | Pyrrho | skepticism | skepticism: medieval | Stoicism | Timon of Phlius
+[Arcesilaus](../a/arcesilaus.md) | [Aristotle](../a/aristotle.md) | [Carneades](../c/carneades.md) | [moral skepticism](../s/skepticism-moral.md) | [perception: epistemological problems of](../p/perception-episprob.md) | [Plato](../p/plato.md) | [Pyrrho](../p/pyrrho.md) | [skepticism](../s/skepticism.md) | [skepticism: medieval](../s/skepticism-medieval.md) | [Stoicism](../s/stoicism.md) | [Timon of Phlius](../t/timon-phlius.md)
 
 ### Acknowledgments
 
@@ -426,7 +423,7 @@ I am grateful to John Cooper, Jens Haas, Chloe Layman, Wolfgang Mann, Christiana
 
 [^allen-2001]: –––, 2001, *Inference From Signs: Ancient Debates About the Nature of Evidence*, Oxford: Oxford University Press.
 
-[^allen-2004]: –––, 2004, “Carneades,” *The Stanford Encyclopedia of Philosophy* (Fall 2004 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2004/entries/carneades/](https://plato.stanford.edu/archives/fall2004/entries/carneades/)>.
+[^allen-2004]: –––, 2004, “Carneades,” *The Stanford Encyclopedia of Philosophy* (Fall 2004 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2004/entries/carneades/](../c/carneades.md)>.
 
 [^allen-2010]: –––, 2010, “Pyrrhonism and Medicine,” in *The Cambridge Companion to Ancient Scepticism*, R. Bett (ed.), Cambridge: Cambridge University Press, pp. 232–248.
 
@@ -472,9 +469,9 @@ I am grateful to John Cooper, Jens Haas, Chloe Layman, Wolfgang Mann, Christiana
 
 [^bett-2000]: –––, 2000, *Pyrrho, his Antecedents, and his Legacy*, Oxford: Oxford University Press.
 
-[^bett-2006a]: –––, 2006a, “Pyrrho,” *The Stanford Encyclopedia of Philosophy* (Summer 2006 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2006/entries/pyrrho/](https://plato.stanford.edu/archives/sum2006/entries/pyrrho/)>
+[^bett-2006a]: –––, 2006a, “Pyrrho,” *The Stanford Encyclopedia of Philosophy* (Summer 2006 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2006/entries/pyrrho/](../p/pyrrho.md)>
 
-[^bett-2006b]: –––, 2006b, “Timon of Phlius,” *The Stanford Encyclopedia of Philosophy* (Summer 2006 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2006/entries/timon-phlius/](https://plato.stanford.edu/archives/sum2006/entries/timon-phlius/)>
+[^bett-2006b]: –––, 2006b, “Timon of Phlius,” *The Stanford Encyclopedia of Philosophy* (Summer 2006 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2006/entries/timon-phlius/](../t/timon-phlius.md)>
 
 [^bett-2005-2]: –––, “Le signe dans la tradition pyrrhonienne,” in José Kany-Turpin (ed.), *Signe et prédiction dans l’antiquité* (Saint-Étienne: Publications de l’Université de Saint-Étienne, 2005), pp. 29–48.
 
@@ -502,7 +499,7 @@ I am grateful to John Cooper, Jens Haas, Chloe Layman, Wolfgang Mann, Christiana
 
 [^brittain-2001]: Brittain, C., 2001, *Philo of Larissa: The Last of the Academic Sceptics*, Oxford: Oxford University Press.
 
-[^brittain-2005]: –––, 2005, “Arcesilaus,” *The Stanford Encyclopedia of Philosophy* (Spring 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2005/entries/arcesilaus/](https://plato.stanford.edu/archives/spr2005/entries/arcesilaus/)>
+[^brittain-2005]: –––, 2005, “Arcesilaus,” *The Stanford Encyclopedia of Philosophy* (Spring 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2005/entries/arcesilaus/](../a/arcesilaus.md)>
 
 [^brittain-2005-2]: –––, 2005, “Common sense: concepts, definition and meaning in and out of the Stoa,” in *Language and Learning. Philosophy of Language in the Hellenistic Age* (Proceedings of the Ninth Symposium Hellenisticum), D. Frede and B. Inwood (eds.), Cambridge: Cambridge University Press, pp. 164–209.
 

@@ -1,4 +1,5 @@
 # Social Choice Theory
+
 **First published Wed Dec 18, 2013; substantive revision Fri Oct 14, 2022**
 
 *List, Christian*
@@ -53,15 +54,15 @@ To introduce social choice theory formally, it helps to consider a simple decisi
 
 Let $N = \{1, 2, \ldots ,n\}$ be a set of individuals, where $n \ge 2$. These individuals have to choose between two alternatives (candidates, policies etc.). Each individual $i \in N$ casts a vote, denoted $v_i$, where
 
-- $v_i = 1$ represents a vote for the first alternative,
-- $v_i = -1$ represents a vote for the second alternative, and optionally
-- $v_i = 0$ represents an abstention (for simplicity, we set this possibility aside in this section).
+* $v_i = 1$ represents a vote for the first alternative,
+* $v_i = -1$ represents a vote for the second alternative, and optionally
+* $v_i = 0$ represents an abstention (for simplicity, we set this possibility aside in this section).
 
 A combination of votes across the individuals, $\langle v_1, v_2 , \ldots ,v_n\rangle$, is called a *profile*. For any profile, the group seeks to arrive at a social decision $v$, where
 
-- $v = 1$ represents a decision for the first alternative,
-- $v = -1$ represents a decision for the second alternative, and
-- $v = 0$ represents a tie.
+* $v = 1$ represents a decision for the first alternative,
+* $v = -1$ represents a decision for the second alternative, and
+* $v = 0$ represents a tie.
 
 An *aggregation rule* is a function $f$ that assigns to each profile $\langle v_1, v_2 , \ldots ,v_n\rangle$ (in some domain of admissible profiles) a social decision $v = f(v_1, v_2 , \ldots ,v_n)$. Examples are:
 
@@ -86,7 +87,7 @@ Two points about the concept of an aggregation rule are worth noting. First, und
 To illustrate, Tables 1 and 2 show majority rule for groups of sizes two and three as extensional objects. The rows of each table correspond to the different possible profiles of votes; the final column displays the resulting social decisions.
 
 | *Individual 1’s vote* | *Individual 2’s vote* | *Collective decision* |
-| --- | --- | --- |
+| --------------------- | --------------------- | --------------------- |
 | 1 | 1 | 1 |
 | 1 | $-1$ | 0 |
 | $-1$ | 1 | 0 |
@@ -95,7 +96,7 @@ To illustrate, Tables 1 and 2 show majority rule for groups of sizes two and thr
 *Table 1:* Majority rule among two individuals
 
 | *Individual 1’s vote* | *Individual 2’s vote* | *Individual 3’s vote* | *Collective decision* |
-| --- | --- | --- | --- |
+| --------------------- | --------------------- | --------------------- | --------------------- |
 | 1 | 1 | 1 | 1 |
 | 1 | 1 | $-1$ | 1 |
 | 1 | $-1$ | 1 | 1 |
@@ -243,37 +244,27 @@ A second example of a preference aggregation rule that violates independence of 
 
 To see how this violates independence of irrelevant alternatives, consider the two profiles of individual preference orderings over four alternatives $(x, y, z, w)$ in Tables 3 and 4.
 
-|   | *Individual 1* | *Individuals 2 to 7* | *Individuals 8 to 15* |
-| --- | --- | --- | --- |
-| *1ˢᵗ preference* | $y$ | $x$ | $z$ |
-| *2ⁿᵈ preference* | $x$ | $z$ | $x$ |
-| *3ʳᵈ preference* | $z$ | $w$ | $y$ |
-| *4ᵗʰ preference* | $w$ | $y$ | $w$ |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Individual 1</em></th> <th><em>Individuals 2 to 7</em></th> <th><em>Individuals 8 to 15</em></th> </tr> </thead> <tbody> <tr> <th><em>1<sup>st</sup>&nbsp;preference</em></th> <td>$y$</td> <td>$x$</td> <td>$z$</td> </tr> <tr> <th><em>2<sup>nd</sup>&nbsp;preference</em></th> <td>$x$</td> <td>$z$</td> <td>$x$</td> </tr> <tr> <th><em>3<sup>rd</sup>&nbsp;preference</em></th> <td>$z$</td> <td>$w$</td> <td>$y$</td> </tr> <tr> <th><em>4<sup>th</sup>&nbsp;preference</em></th> <td>$w$</td> <td>$y$</td> <td>$w$</td> </tr> </tbody> </table>
 
 *Table 3:* A profile of individual preference orderings
 
-|   | *Individual 1* | *Individuals 2 to 7* | *Individuals 8 to 15* |
-| --- | --- | --- | --- |
-| *1ˢᵗ preference* | $x$ | $x$ | $z$ |
-| *2ⁿᵈ preference* | $y$ | $z$ | $x$ |
-| *3ʳᵈ preference* | $w$ | $w$ | $y$ |
-| *4ᵗʰ preference* | $z$ | $y$ | $w$ |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Individual 1</em></th> <th><em>Individuals 2 to 7</em></th> <th><em>Individuals 8 to 15</em></th> </tr> </thead> <tbody> <tr> <th><em>1<sup>st</sup>&nbsp;preference</em></th> <td>$x$</td> <td>$x$</td> <td>$z$</td> </tr> <tr> <th><em>2<sup>nd</sup>&nbsp;preference</em></th> <td>$y$</td> <td>$z$</td> <td>$x$</td> </tr> <tr> <th><em>3<sup>rd</sup>&nbsp;preference</em></th> <td>$w$</td> <td>$w$</td> <td>$y$</td> </tr> <tr> <th><em>4<sup>th</sup>&nbsp;preference</em></th> <td>$z$</td> <td>$y$</td> <td>$w$</td> </tr> </tbody> </table>
 
 *Table 4:* A slightly modified profile of individual preference orderings
 
 In Table 3, the Borda scores of the four alternatives are:
 
-- $x$: $9 \cdot 3 + 6 \cdot 4 = 51$,
-- $y$: $1 \cdot 4 + 6 \cdot 1 + 8 \cdot 2 = 26$,
-- $z$: $1 \cdot 2 + 6 \cdot 3 + 8 \cdot 4 = 52$,
-- $w$: $1 \cdot 1 + 6 \cdot 2 + 8 \cdot 1 = 21$,
+* $x$: $9 \cdot 3 + 6 \cdot 4 = 51$,
+* $y$: $1 \cdot 4 + 6 \cdot 1 + 8 \cdot 2 = 26$,
+* $z$: $1 \cdot 2 + 6 \cdot 3 + 8 \cdot 4 = 52$,
+* $w$: $1 \cdot 1 + 6 \cdot 2 + 8 \cdot 1 = 21$,
 
 leading to a social preference for $z$ over $x$ over $y$ over $w$. In Table 4, the Borda scores are:
 
-- $x$: $7 \cdot 4 + 8 \cdot 3 = 52$,
-- $y$: $1 \cdot 3 + 6 \cdot 1 + 8 \cdot 2 = 25$,
-- $z$: $1 \cdot 1 + 6 \cdot 3 + 8 \cdot 4 = 51$,
-- $w$: $7 \cdot 2 + 8 \cdot 1 = 22$,
+* $x$: $7 \cdot 4 + 8 \cdot 3 = 52$,
+* $y$: $1 \cdot 3 + 6 \cdot 1 + 8 \cdot 2 = 25$,
+* $z$: $1 \cdot 1 + 6 \cdot 3 + 8 \cdot 4 = 51$,
+* $w$: $7 \cdot 2 + 8 \cdot 1 = 22$,
 
 leading to a social preference for $x$ over $z$ over $y$ over $w$. The only difference between the two profiles lies in Individual 1’s preference ordering, and even here there is no change in the relative ranking of $x$ and $z$. Despite identical individual preferences between $x$ and $z$ in Tables 3 and 4, the social preference between $x$ and $z$ is reversed, a violation of independence of irrelevant alternatives.
 
@@ -350,9 +341,9 @@ By assigning real numbers to alternatives, welfare profiles contain a lot of inf
 To express different assumptions about which information is truly encoded by a profile of welfare functions and which information is not (and should thus be seen, at best, as an artifact of the numerical representation), it is helpful to introduce the notion of *meaningful statements*. Some examples of statements about individual welfare that are candidates for meaningful statements are the following (the present formulations come from List 2003a; for earlier analyses, see Bossert 1991 and Bossert and Weymark 1996: Section 5)[^bossert-1991][^bossert-1996][^list-2003a]:
 
 > *A level comparison*: Individual *i’*s welfare under alternative $x$ is at least as great as individual $j$’s welfare under alternative $y$, formally $W_i (x) \ge W_j (y)$. (The comparison is *intrapersonal* if $i = j$, and *interpersonal* if $i \ne j$.)
-
+>
 > *A unit comparison*: The ratio of [individual $i$’s welfare gain or loss if we switch from alternative $y_1$ to alternative $x_1$] to [individual $j$’s welfare gain or loss if we switch from alternative $y_2$ to alternative $x_2$] is *λ*, where *λ* is some real number, formally $((W_i (x_1) - W_i (y_1)) / (W_j (x_2) - W_j (y_2)) = \lambda$. (Again, the comparison is *intrapersonal* if $i = j$, and *interpersonal* if $i \ne j$.)
-
+>
 > *A zero comparison*: Individual $i$’s welfare under alternative $x$ is greater than / equal to / less than zero, formally $\textit{sign}(W_i (x)) = \lambda$, where $\lambda \in \{-1, 0, 1\}$ and $\textit{sign}$ is a real-valued function that maps strictly negative numbers to $-1$, zero to 0, and strictly positive numbers to $+1$.
 
 Arrow’s view, as noted, is that only intrapersonal level comparisons are meaningful, while all other kinds of comparisons are not. Sen (1970b)[^sen-1970b] formalized various assumptions about measurability and interpersonal comparability of welfare by (i) defining an equivalence relation on welfare profiles that specifies when two profiles count as ‘containing the same information’, and (ii) requiring any profiles in the same equivalence class to generate the same social preference ordering. Of the three kinds of comparison statements introduced above, the meaningful ones are those that are invariant in each equivalence class. Arrow’s ordinalist assumption can be expressed as follows:
@@ -517,18 +508,13 @@ In each case, the ‘aggreganda’ are not simply preference orderings, welfare 
 
 The contemporary field of judgment-aggregation theory was inspired by a series of ‘paradoxes’, with which we begin. Kornhauser and Sager (1986) described the following problem, now known as the ‘doctrinal paradox’. (A structurally similar problem was discovered by Vacca 1921 and, as Elster 2013 points out, by Poisson 1837.)[^elster-2013][^poisson-1837][^vacca-1921] A three-judge court has to make judgments on the following propositions:
 
-- $p$: The defendant was contractually obliged not to do action $X$.
-- $q$: The defendant did action $X$.
-- $r$: The defendant is liable for breach of contract.
+* $p$: The defendant was contractually obliged not to do action $X$.
+* $q$: The defendant did action $X$.
+* $r$: The defendant is liable for breach of contract.
 
 According to legal doctrine, the *premises* $p$ and $q$ are jointly necessary and sufficient for the *conclusion* $r$. Suppose the individual judges hold the views shown in Table 5.
 
-|   | *$p$ (obligation)* | *$q$ (action)* | *$r$ (liability)* |
-| --- | --- | --- | --- |
-| *Judge 1* | True | True | True |
-| *Judge 2* | False | True | False |
-| *Judge 3* | True | False | False |
-| *Majority* | True | True | False |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>$p$ (obligation)</em></th> <th><em>$q$ (action)</em></th> <th><em>$r$ (liability)</em></th> </tr> </thead> <tbody> <tr> <th><em>Judge 1</em></th> <td>True</td> <td>True</td> <td>True</td> </tr> <tr> <th><em>Judge 2</em></th> <td>False</td> <td>True</td> <td>False</td> </tr> <tr> <th><em>Judge 3</em></th> <td>True</td> <td>False</td> <td>False</td> </tr> <tr> <th><em>Majority</em></th> <td>True</td> <td>True</td> <td>False</td> </tr> </tbody> </table>
 
 *Table 5:* An example of the ‘doctrinal paradox’
 
@@ -538,29 +524,19 @@ We can learn another lesson from this example. Relative to the legal doctrine, t
 
 The possibility of inconsistent majority judgments is not tied to the presence of a legal doctrine or other explicit side constraint (as pointed out by Pettit 2001, who called this phenomenon the ‘discursive dilemma’)[^pettit-2001]. Suppose, for example, an expert panel has to make judgments on three propositions (and their negations):
 
-- $p$: Atmospheric CO$_2$ will exceed 600ppm by 2050.
-- *if* $p$ *then* $q$: If atmospheric CO$_2$ exceeds this level by 2050, there will be a temperature increase of more than 3.5° by 2100.
-- $q$: There will be a temperature increase of more than 3.5° by 2100.
+* $p$: Atmospheric CO$_2$ will exceed 600ppm by 2050.
+* *if* $p$ *then* $q$: If atmospheric CO$_2$ exceeds this level by 2050, there will be a temperature increase of more than 3.5° by 2100.
+* $q$: There will be a temperature increase of more than 3.5° by 2100.
 
 If individual judgments are as shown in Table 6, the majority judgments are inconsistent: despite individually consistent judgments, the set of majority-accepted propositions, $\{p$, *if* $p$ *then* $q$, *not* $q\}$, is logically inconsistent.
 
-|   | $p$ | *if* $p$ *then* $q$ | $q$ |
-| --- | --- | --- | --- |
-| *Expert 1* | True | True | True |
-| *Expert 2* | False | True | False |
-| *Expert 3* | True | False | False |
-| *Majority* | True | True | False |
+<table> <thead> <tr> <th>&nbsp;</th> <th>$p$</th> <th><em>if</em> $p$ <em>then</em> $q$</th> <th>$q$</th> </tr> </thead> <tbody> <tr> <th><em>Expert 1</em></th> <td>True</td> <td>True</td> <td>True</td> </tr> <tr> <th><em>Expert 2</em></th> <td>False</td> <td>True</td> <td>False</td> </tr> <tr> <th><em>Expert 3</em></th> <td>True</td> <td>False</td> <td>False</td> </tr> <tr> <th><em>Majority</em></th> <td>True</td> <td>True</td> <td>False</td> </tr> </tbody> </table>
 
 *Table 6:* A majoritarian inconsistency
 
 Note that the patterns of judgments in Tables 5 and 6 are structurally equivalent to the pattern of preferences leading to Condorcet’s paradox when we reinterpret those preferences as judgments on propositions of the form ‘$x$ is preferable to $y$’, ‘$y$ is preferable to $z$’, and so on, as shown in Table 7 (List and Pettit 2004; an earlier interpretation of preferences along these lines can be found in Guilbaud [1952] 1966)[^list-2004]. Here, the set of majority-accepted propositions is inconsistent relative to the constraint of transitivity.
 
-|   | *‘x preferable to y’* | *‘y preferable to z’* | *‘x preferable to z’* |
-| --- | --- | --- | --- |
-| *Individual 1* (prefers $x$ to $y$ to $z)$ | True | True | True |
-| *Individual 2* (prefers $y$ to $z$ to $x)$ | False | True | False |
-| *Individual 3* (prefers $z$ to $x$ to $y)$ | True | False | False |
-| *Majority* (prefers $x$ to $y$ to $z$ to $x$, a ‘cycle’) | True | True | False |
+<table> <thead> <tr> <td>&nbsp;</td> <th scope="col"><em>&lsquo;x&nbsp;preferable&nbsp;to&nbsp;y&rsquo;</em></th> <th scope="col"><em>&lsquo;y&nbsp;preferable&nbsp;to&nbsp;z&rsquo;</em></th> <th scope="col"><em>&lsquo;x&nbsp;preferable&nbsp;to&nbsp;z&rsquo;</em></th> </tr> </thead> <tbody> <tr> <th scope="row"><em>Individual 1</em> <br /> (prefers $x$ to $y$ to $z)$</th> <td>True</td> <td>True</td> <td>True</td> </tr> <tr> <th scope="row"><em>Individual 2</em> <br /> (prefers $y$ to $z$ to $x)$</th> <td>False</td> <td>True</td> <td>False</td> </tr> <tr> <th scope="row"><em>Individual 3</em> <br /> (prefers $z$ to $x$ to $y)$</th> <td>True</td> <td>False</td> <td>False</td> </tr> <tr> <th scope="row"><em>Majority</em> <br /> (prefers $x$ to $y$ to $z$ to $x$, a &lsquo;cycle&rsquo;)</th> <td>True</td> <td>True</td> <td>False</td> </tr> </tbody> </table>
 
 *Table 7:* Condorcet’s paradox, propositionally reinterpreted
 
@@ -626,12 +602,7 @@ As in preference aggregation, one way to avoid the present impossibility results
 
 The simplest cohesion condition is *unidimensional alignment* (List 2003b)[^list-2003b]. A profile $\langle J_1, J_2 , \ldots ,J_n\rangle$ is *unidimensionally aligned* if the individuals in $N$ can be ordered from left to right (e.g., on some cognitive or ideological dimension) such that, for every proposition $p \in X$, the individuals accepting $p$ (i.e., those with $p \in J_i)$ are either all to the left, or all to the right, of those rejecting $p$ (i.e., those with $p \not\in J_i)$. Table 8 gives an example. Here the individuals are ordered from left to right in the order 1-2-3-4-5, and for each proposition the individuals accepting the proposition (corresponding to the ‘True’ entries in the table) are on the opposite side of those rejecting the proposition (corresponding to the ‘False’ entries). For any profile satisfying this condition, the majority judgments coincide with the judgments of the median individual relative to the given left-right ordering (if $n$ is odd) (individual 3 in Table 8), or with the intersection of the judgment sets of the two middle individuals (if $n$ is even). Assuming individual judgments are consistent, the majority judgments then inherit their consistency. By implication, on unidimensionally aligned domains, propositionwise majority voting will satisfy the rest of the conditions on judgment aggregation rules reviewed above (assuming there are no majority ties).
 
-|   | *Individual 1* | *Individual 2* | *Individual 3* | *Individual 4* | *Individual 5* |
-| --- | --- | --- | --- | --- | --- |
-| $p$ | True | True | False | False | False |
-| $q$ | True | True | True | True | False |
-| $r$ | False | False | False | True | True |
-| $p \wedge q \wedge r$ | False | False | False | False | False |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Individual 1</em></th> <th><em>Individual 2</em></th> <th><em>Individual 3</em></th> <th><em>Individual 4</em></th> <th><em>Individual 5</em></th> </tr> </thead> <tbody> <tr> <th>$p$</th> <td>True</td> <td>True</td> <td>False</td> <td>False</td> <td>False</td> </tr> <tr> <th>$q$</th> <td>True</td> <td>True</td> <td>True</td> <td>True</td> <td>False</td> </tr> <tr> <th>$r$</th> <td>False</td> <td>False</td> <td>False</td> <td>True</td> <td>True</td> </tr> <tr> <th>$p \wedge q \wedge r$</th> <td>False</td> <td>False</td> <td>False</td> <td>False</td> <td>False</td> </tr> </tbody> </table>
 
 *Table 8:* Unidimensional alignment
 
@@ -703,21 +674,17 @@ As should be evident, social choice theory is a vast field. Areas not covered in
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=social-choice). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/social-choice/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=social-choice&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/social-choice/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=social-choice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/social-choice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=social-choice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/social-choice/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Nehring, K. and C. Puppe, 2002, “[Strategy-Proof Social Choice on Single-Peaked Domains: Possibility, Impossibility and the Space Between](http://faculty.econ.ucdavis.edu/faculty/nehring/papers/sp-ema-march02.pdf),” unpublished manuscript.
-- [The Society for Social Choice and Welfare](http://www.unicaen.fr/recherche/mrsh/scw/)
-- [The Computational Social Choice Website](http://research.illc.uva.nl/COMSOC/)
+* Nehring, K. and C. Puppe, 2002, “[Strategy-Proof Social Choice on Single-Peaked Domains: Possibility, Impossibility and the Space Between](http://faculty.econ.ucdavis.edu/faculty/nehring/papers/sp-ema-march02.pdf),” unpublished manuscript.
+* [The Society for Social Choice and Welfare](http://www.unicaen.fr/recherche/mrsh/scw/)
+* [The Computational Social Choice Website](http://research.illc.uva.nl/COMSOC/)
 
 ## Related Entries
 
-[Belief Merging and Judgment Aggregation](https://plato.stanford.edu/entries/belief-merging/)  | [Normative Economics and Economic Justice](https://plato.stanford.edu/entries/economic-justice/)  | [Jury Theorems](https://plato.stanford.edu/entries/jury-theorems/)  | [Voting Methods](https://plato.stanford.edu/entries/voting-methods/) | Arrow’s theorem | Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism | consequentialism | Cusanus, Nicolaus [Nicolas of Cusa] | Pufendorf, Samuel Freiherr von | Rawls, John | Tarski, Alfred
+[Belief Merging and Judgment Aggregation](../b/belief-merging.md)  | [Normative Economics and Economic Justice](../e/economic-justice.md)  | [Jury Theorems](../j/jury-theorems.md)  | [Voting Methods](../v/voting-methods.md) | [Arrow’s theorem](../a/arrows-theorem.md) | [Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism](../h/histfem-condorcet.md) | [consequentialism](../c/consequentialism.md) | [Cusanus, Nicolaus \[Nicolas of Cusa\]](../c/cusanus.md) | [Pufendorf, Samuel Freiherr von](../p/pufendorf.md) | [Rawls, John](../r/rawls.md) | [Tarski, Alfred](../t/tarski.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # The Traditional Square of Opposition
+
 **First published Fri Aug 8, 1997; substantive revision Mon May 19, 2025**
 
 *Parsons, Terence, Ciola, Graziana*
@@ -12,7 +13,7 @@ The doctrine of the square of opposition originated with Aristotle in the fourth
 The square of opposition is a group of theses embodied in a diagram. The diagram is not essential to the theses; it is just a useful way to keep them straight. The theses concern logical relations among four logical forms:
 
 | *Name* | *Form* | *Title* |
-| --- | --- | --- |
+| ------ | ------ | ------- |
 | **A** | Every *S* is *P* | Universal Affirmative |
 | **E** | No *S* is *P* | Universal Negative |
 | **I** | Some *S* is *P* | Particular Affirmative |
@@ -28,31 +29,31 @@ The theses embodied in this diagram I call ‘SQUARE’. They are:
 
 **SQUARE**
 
-- ‘Every *S* is *P*’ and ‘Some *S* is not *P*’ are contradictories.
+* ‘Every *S* is *P*’ and ‘Some *S* is not *P*’ are contradictories.
 
-- ‘No *S* is *P*’ and ‘Some *S* is *P*’ are contradictories.
+* ‘No *S* is *P*’ and ‘Some *S* is *P*’ are contradictories.
 
-- ‘Every *S* is *P*’ and ‘No *S* is *P*’ are contraries.
+* ‘Every *S* is *P*’ and ‘No *S* is *P*’ are contraries.
 
-- ‘Some *S* is *P*’ and ‘Some *S* is not *P*’ are subcontraries.
+* ‘Some *S* is *P*’ and ‘Some *S* is not *P*’ are subcontraries.
 
-- ‘Some *S* is *P*’ is a subaltern of ‘Every *S* is *P*’.
+* ‘Some *S* is *P*’ is a subaltern of ‘Every *S* is *P*’.
 
-- ‘Some *S* is not *P*’ is a subaltern of ‘No *S* is *P*’.
+* ‘Some *S* is not *P*’ is a subaltern of ‘No *S* is *P*’.
 
 These theses were supplemented with the following explanations:
 
-- Two propositions are contradictory iff they cannot both be true and they cannot both be false.
+* Two propositions are contradictory iff they cannot both be true and they cannot both be false.
 
-- Two propositions are contraries iff they cannot both be true but can both be false.
+* Two propositions are contraries iff they cannot both be true but can both be false.
 
-- Two propositions are subcontraries iff they cannot both be false but can both be true.
+* Two propositions are subcontraries iff they cannot both be false but can both be true.
 
-- A proposition is a subaltern of another iff it must be true if its superaltern is true, and the superaltern must be false if the subaltern is false.
+* A proposition is a subaltern of another iff it must be true if its superaltern is true, and the superaltern must be false if the subaltern is false.
 
 Probably nobody before the twentieth century ever held exactly these views without holding certain closely linked ones as well. The most common closely linked view that is associated with the traditional diagram is that the **E** and **I** propositions *convert simply*; that is, ‘No *S* is *P*’ is equivalent in truth value to ‘No *P* is *S*’, and ‘Some *S* is *P*’ is equivalent in truth value to ‘Some *P* is *S*’. The traditional doctrine supplemented with simple conversion is a very natural view to discuss. Whether it was Aristotle’s view is a matter of contention, but the doctrine was widely endorsed (or at least not challenged) before the late 19th century. I call this total body of doctrine ‘[SQUARE]’:
 
-[SQUARE] =_{df} SQUARE + “the **E** and **I** forms convert simply”
+[SQUARE] =<sub>df</sub> SQUARE + “the **E** and **I** forms convert simply”
 
 where
 
@@ -65,7 +66,7 @@ So [SQUARE] includes the relations illustrated in the diagram plus the view that
 Most contemporary logic texts symbolize the traditional forms as follows:
 
 | Every *S* is *P* | ∀*x*(*Sx* → *Px*) |
-| --- | --- |
+| ---------------- | ----------------- |
 | No *S* is *P* | ∀*x*(*Sx* → ¬*Px*) |
 | Some *S* is *P* | ∃*x*(*Sx* & *Px*) |
 | Some *S* is not *P* | ∃*x*(*Sx* & ¬*Px*) |
@@ -144,9 +145,9 @@ If people had thoughtfully taken sides for or against the validity of this form,
 
 One other piece of subject-matter bears on the interpretation of the **O** form. People were interested in Aristotle’s discussion of “infinite” negation,[^note-9] which is the use of negation to form a term from a term instead of a proposition from a proposition. In modern English we use “non” for this; we make “non-horse,” which is true of exactly those things that are not horses. In medieval Latin “non” and “not” are the same word, and so the distinction required special discussion. It became common to use infinite negation, and logicians pondered its logic. Some writers in the twelfth and thirteenth centuries adopted a principle called “conversion by contraposition.” It states that
 
-- ‘Every *S* is *P*’ is equivalent to ‘Every non-*P* is non-*S*’
+* ‘Every *S* is *P*’ is equivalent to ‘Every non-*P* is non-*S*’
 
-- ‘Some *S* is not *P*’ is equivalent to ‘Some non-*P* is not non-*S*’
+* ‘Some *S* is not *P*’ is equivalent to ‘Some non-*P* is not non-*S*’
 
 Unfortunately, this principle (which is not endorsed by Aristotle[^note-10]) conflicts with the idea that there may be empty or universal terms. For in the universal case it leads directly from the truth:
 
@@ -169,7 +170,7 @@ These are Buridan’s examples, used in the fourteenth century to show the inval
 A similar thing happened with the principle of obversion. This is the principle that states that you can change a proposition from affirmative to negative, or vice versa, if you change the predicate term from finite to infinite (or infinite to finite). Some examples are:
 
 | Every *S* is *P* | = | No *S* is non-*P* |
-| --- | --- | --- |
+| ---------------- | - | ----------------- |
 | No *S* is *P* | = | Every *S* is non-*P* |
 | Some *S* is *P* | = | Some *S* is not non-*P* |
 | Some *S* is not *P* | = | Some *S* is non-*P* |
@@ -232,7 +233,7 @@ Another option is to claim that the copula in (some) scientific statements is no
 
 Buridan’s view is more nuanced. He focuses on the reading of the copula and on the domain of reference. For Buridan, the copula remains a proper coupla and does its proper copulative job of subject and predicate. However, Buridan holds that when engaged in scientific theory, the subject matter is not limited to presently existing things. In other words, in general scientific statements, the copula is not importing the present only, *viz*. it is not predicating only present predicates of present subjects. In such cases, the sentences have their usual meanings, and the copula is a proper copula. But the tense of the copula in sentences like “dodos are birds” or “Every human is an animal” is not really the present tense. Instead of co-signifying the present, the copula is omnitemporal, signifying all times (De Rijk 1973)[^de-1973]. In this way, these sentences remain cases of proper categorical predication with an expanded subject matter (Ciola 2020)[^ciola-2020]. When the word “human” is used in “Every human is an animal”, one is discussing every human, past and future, and maybe even possible humans [Buridan *SdD* 4.3.4]. With such an understanding, the subject of “Every human is an animal” is not empty at all.
 
-Another option expanding on the subject matter of affirmative sentences with empty subjects appeals to the doctrine of ampliation. Ampliation is one of the ways that medieval logicians use to treat tensed and modal contexts. In some versions of the doctrine, ampliation “expands” a term’s reference across tensed and modal contexts. These tensed and modal slices of the domain are all grouped as “distinctions of time” (*differentiae temporum*) and they usually include the present, the past, the future and the possible. In the third quarter of the 14th century, Marsilius of Inghen adds a fifth “distinction of time” – that of the impossible or the imaginable. This approach became widely adopted in the 15th century and in the 16th (Ashworth 1977)[^ashworth-1977]. With this addition, affirmative sentences with empty subject terms can receive a uniform semantic treatment that avoids default falsity across scientific statements and ordinary language (Ciola 2019; 2020)[^ciola-2019].
+Another option expanding on the subject matter of affirmative sentences with empty subjects appeals to the doctrine of [ampliation](../m/medieval-terms.md). Ampliation is one of the ways that medieval logicians use to treat tensed and modal contexts. In some versions of the doctrine, ampliation “expands” a term’s reference across tensed and modal contexts. These tensed and modal slices of the domain are all grouped as “distinctions of time” (*differentiae temporum*) and they usually include the present, the past, the future and the possible. In the third quarter of the 14th century, Marsilius of Inghen adds a fifth “distinction of time” – that of the impossible or the imaginable. This approach became widely adopted in the 15th century and in the 16th (Ashworth 1977)[^ashworth-1977]. With this addition, affirmative sentences with empty subject terms can receive a uniform semantic treatment that avoids default falsity across scientific statements and ordinary language (Ciola 2019; 2020)[^ciola-2019].
 
 Work on logic continued for the next couple of centuries, though most of it was lost and had little influence. But the topic of empty terms was squarely faced, and solutions that were given within the Medieval tradition were consistent with [SQUARE]. Ashworth [1974, 201–02] reports the most common themes in the context of post-medieval discussions of contraposition. One theme is that contraposition is invalid when applied to universal or empty terms, for the sorts of reasons given by Buridan. The O form is explicitly held to lack existential import. A second theme, which Ashworth says was the most usual thing to say, is also found in Buridan: additional inferences, such as contraposition, become valid when supplemented by an additional premise asserting that the terms in question are non-empty.
 
@@ -261,7 +262,7 @@ Today, logic texts divide between those based on contemporary logic and those fr
 In the twentieth century there were many creative uses of logical tools and techniques in reassessing past doctrines. One might naturally wonder if there is some ingenious interpretation of the square that attributes existential import to the **O** form *and* makes sense of it all without forbidding empty or universal terms, thus reconciling traditional doctrine with modern views. Peter Geach, 1970, 62–64, shows that this can be done using an unnatural interpretation. Peter Strawson, 1952, 176–78, had a more ambitious goal. Strawson’s idea was to justify the square by adopting a nonclassical view of truth of statements, and by redefining the logical relation of validity. First, he suggested, we need to suppose that a proposition whose subject term is empty is neither true nor false, but lacks truth value altogether. Then we say that *Q* entails *R* just in case there are no instances of *Q* and *R* such that the instance of *Q* is true and the instance of *R* is false. For example, the **A** form ‘Every *S* is *P*’ entails the **I** form ‘Some *S* is *P*’ because there is no instance of the **A** form that is true when the corresponding instance of the **I** form is false. The troublesome cases involving empty terms turn out to be instances in which one or both forms lack truth value, and these are irrelevant so far as entailment is concerned. With this revised account of entailment, all of the “traditional” logical relations result, if they are worded as follows:
 
 > | Contradictories: | The **A** and **O** forms entail each other’s negations, as do the **E** and **I** forms. The negation of the **A** form entails the (unnegated) **O** form, and *vice versa*; likewise for the **E** and **I** forms. |
-> | --- | --- |
+> | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 > | Contraries: | The **A** and **E** forms entail each other’s negations |
 > | Subcontraries: | The negation of the **I** form entails the (unnegated) **O** form, and *vice versa*. |
 > | Subalternation: | The **A** form entails the **I** form, and the **E** form entails the **O** form. |
@@ -299,19 +300,15 @@ Since there are non-men, the conclusion is not truth-valueless, and since there 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=square). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/square/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=square&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/square/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=square" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/square/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=square&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/square/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Mediaeval Logic and Philosophy](http://pvspade.com/Logic/)
+* [Mediaeval Logic and Philosophy](http://pvspade.com/Logic/)
 
 ## Related Entries
 
-Aristotle, General Topics: logic | Brentano, Franz: theory of judgement | contradiction | syllogism: medieval theories of | terms, properties of: medieval theories of
+[Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Brentano, Franz: theory of judgement](../b/brentano-judgement.md) | [contradiction](../c/contradiction.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md)
 
 ## Notes（原文脚注）
 

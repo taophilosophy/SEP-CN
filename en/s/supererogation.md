@@ -1,4 +1,5 @@
 # Supererogation
+
 **First published Mon Nov 4, 2002; substantive revision Mon Mar 4, 2024**
 
 *Heyd, David*
@@ -181,19 +182,15 @@ These complications and possible extensions of the category of the supererogator
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=supererogation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/supererogation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=supererogation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/supererogation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=supererogation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/supererogation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=supererogation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/supererogation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Church of England, Articles of 1571](http://members.tripod.com/~gavvie/39articles/articles.html) (mark-up in HTML by Gavin Koh) [Article XIV relates to work of supererogation. These articles formed the basis of the Articles of the Protestant Episcopal Church of America and were also adapted by John Wesley to form the Twenty-five Articles of the Methodist Church]
+* [Church of England, Articles of 1571](http://members.tripod.com/~gavvie/39articles/articles.html) (mark-up in HTML by Gavin Koh) [Article XIV relates to work of supererogation. These articles formed the basis of the Articles of the Protestant Episcopal Church of America and were also adapted by John Wesley to form the Twenty-five Articles of the Methodist Church]
 
 ## Related Entries
 
-Chisholm, Roderick | consequentialism | ethics: deontological | ethics: virtue | forgiveness
+[Chisholm, Roderick](../c/chisholm.md) | [consequentialism](../c/consequentialism.md) | [ethics: deontological](../e/ethics-deontological.md) | [ethics: virtue](../e/ethics-virtue.md) | [forgiveness](../f/forgiveness.md)
 
 [^cowley-2015]: Cowley, C. (ed.), 2015, *Supererogation* (Royal Institute of Philosophy Supplement, 77), Cambridge: Cambridge University Press.
 

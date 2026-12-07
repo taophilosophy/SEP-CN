@@ -1,4 +1,5 @@
 # Sidney Hook
+
 **First published Thu May 8, 2008; substantive revision Tue Jul 2, 2024**
 
 *Sidorsky, David, Talisse, Robert*
@@ -199,20 +200,16 @@ Several studies of the history and mid-century development of pragmatism have ap
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sidney-hook). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sidney-hook/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sidney-hook&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sidney-hook/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sidney-hook" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sidney-hook/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sidney-hook&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sidney-hook/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Morrison, M. (Pseudonym for Meyer Shapiro), “[Sidney Hook’s Attack on Trotskyism](http://www.marxists.org/history/etol/writers/goldman/1943/07/hook.htm),” *Fourth International*, Volume 4, Number 7 (1943).
-- Postel, Danny, “[Sidney Hook, an Intellectual Street Fighter, Reconsidered](http://chronicle.com/article/Sidney-Hook-an-Intellectual/34421),” *The Chronicle of Higher Education*, Volume 49, Number 11 (2002).
+* Morrison, M. (Pseudonym for Meyer Shapiro), “[Sidney Hook’s Attack on Trotskyism](http://www.marxists.org/history/etol/writers/goldman/1943/07/hook.htm),” *Fourth International*, Volume 4, Number 7 (1943).
+* Postel, Danny, “[Sidney Hook, an Intellectual Street Fighter, Reconsidered](http://chronicle.com/article/Sidney-Hook-an-Intellectual/34421),” *The Chronicle of Higher Education*, Volume 49, Number 11 (2002).
 
 ## Related Entries
 
-Dewey, John | Dewey, John: political philosophy | liberalism | Marx, Karl | pragmatism | scientific method
+[Dewey, John](../d/dewey.md) | [Dewey, John: political philosophy](../d/dewey-political.md) | [liberalism](../l/liberalism.md) | [Marx, Karl](../m/marx.md) | [pragmatism](../p/pragmatism.md) | [scientific method](../s/scientific-method.md)
 
 ### Acknowledgments
 

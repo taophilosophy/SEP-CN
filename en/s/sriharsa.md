@@ -1,4 +1,5 @@
 # Śrīharṣa
+
 **First published Thu Feb 1, 2018**
 
 *Das, Nilanjan*
@@ -68,7 +69,7 @@ This section examines Śrīharṣa’s treatment of definitions of *knowledge* (
 
 The very first definition of knowledge that Śrīharṣa attacks is offered by Udayana in his *Garland of Definitions* (*Lakṣaṇamālā*) (Jhā 1963: 3)[^jhā-1963].
 
-- knowledge i Knowledge is non-mnemonic awareness of the truth (*tattvānubhūti*).
+* knowledge i Knowledge is non-mnemonic awareness of the truth (*tattvānubhūti*).
 
 After offering a long series of objections against the definitions of *truth* (*tattva*) and *non-mnemonic awareness* (*anubhūti*), Śrīharṣa proceeds to give a general argument against this definition: it overextends to the case of accidentally true (*kākatālīya-samvāda*) awareness (KKh 207–208). He then proceeds to give some examples of such accidentally true awareness that we can flesh out as follows.
 
@@ -88,13 +89,13 @@ Second, and perhaps more importantly, Śrīharṣa uses these cases to argue tha
 
 Immediately after considering *Shells*, Śrīharṣa entertains the following modification of the “true awareness” account of knowledge.
 
-- knowledge ii An awareness-episode has the status of knowledge if and only if it is a true, non-recollective awareness-episode that is produced by a method which never produces false awareness-episodes (*avyabhicārikaraṇajanya*).[^note-11]
+* knowledge ii An awareness-episode has the status of knowledge if and only if it is a true, non-recollective awareness-episode that is produced by a method which never produces false awareness-episodes (*avyabhicārikaraṇajanya*).[^note-11]
 
 Śrīharṣa goes on to gloss this proposal as saying that knowledge consists in non-recollective awareness of the truth produced by a set of *causal conditions* (*kāraṇa-sāmagrī*)—which includes the method (*karaṇa*) as well as background causal conditions—that never produce false awareness (see [footnote 11](notes.html#note-11)). Presumably, the defender of this proposal would want to say that in cases of accidentally true awareness, the causal conditions that produce the awareness-episode could easily have given rise to false awareness. For instance, in *Shells*, the causal conditions that give rise to the relevant episode of awareness could also have produced the awareness that the bookie had five shells in his hand when he in fact had four. In this respect, knowledge ii resembles anti-luck conditions like *safety* and *sensitivity*, both of which appeal to methods that don’t produce false beliefs in nearby possibilities.[^note-12]
 
 Śrīharṣa sees a danger of extensional inadequacy here: the new clause in the definition of knowledge is unable to rule out accidentally true awareness from the scope of knowledge. Śrīharṣa’s argument relies on the following principle.
 
-- the sufficiency principle If an awareness-episode is true and non-recollective, then the causal conditions that give rise to the relevant awareness-episode are together causally sufficient to give rise to a *true* awareness-episode, i.e., they couldn’t give rise to a false awareness-episode.[^note-13]
+* the sufficiency principle If an awareness-episode is true and non-recollective, then the causal conditions that give rise to the relevant awareness-episode are together causally sufficient to give rise to a *true* awareness-episode, i.e., they couldn’t give rise to a false awareness-episode.[^note-13]
 
 The principle in fact falls out of Śrīharṣa’s Nyāya-Vaiśesika opponent’s view. For most Nyāya-Vaiśesika philosophers, the status of an awareness-episode as knowledge and therefore its status as true and non-recollective is causally explained solely by certain epistemic virtues (*guṇa*) that reside in the causal conditions that give rise to it.[^note-14] If this is the case, then the truth of a non-recollective awareness-episode should be explained solely in terms of those epistemic virtues. Hence, if an awareness-episode is true and non-recollective, then the causal conditions that give rise to the relevant awareness-episode—in virtue of the epistemic virtues that reside in them—should suffice to give rise to a *true* awareness-episode in every case, i.e., they couldn’t give rise to a false awareness-episode.
 
@@ -104,7 +105,7 @@ However, one might suspect that the sufficiency principle is not true after all.
 
 Here is another kind of method-based solution that Śrīharṣa takes up a little later in the text (KKh 238).
 
-- knowledge iii Knowledge is the non-mnemonic awareness of the truth produced by a non-defective method (*aduṣṭakaraṇajanya*).
+* knowledge iii Knowledge is the non-mnemonic awareness of the truth produced by a non-defective method (*aduṣṭakaraṇajanya*).
 
 The rationale for the proposal, once again, is clear. In cases like *Shells*, there is something defective about the manner in which the agent arrives at his or her final awareness: in the first case, it is a blind guess, and in the latter two, it is a perceptual error.
 
@@ -122,7 +123,7 @@ Once again, the charge of circularity generalizes quite nicely to other proposal
 
 According to the reconstructed proposal, knowledge is proper circumscription of an object in the sense that it involves an awareness of an object *along with* (or *on the basis of*) its distinctive mark (*viśeṣasahita-dharmi-paricchitti)*. The best version of this proposal—which Śrīharṣa arrives at after considering a series of initial refinements—seems to be this.
 
-- knowledge iv Knowledge is proper circumscription of an object, i.e., an agent knows that an object *o* is *F* if and only if she is aware of *o as having a property X which it in fact has*, such that *X* distinguishes *o* from all non-*F*s.[^note-17]
+* knowledge iv Knowledge is proper circumscription of an object, i.e., an agent knows that an object *o* is *F* if and only if she is aware of *o as having a property X which it in fact has*, such that *X* distinguishes *o* from all non-*F*s.[^note-17]
 
 On this picture, knowledge involves *discrimination*: in order to know that an object *o* is *F*, one must be able to discriminate *o* from things that are not *F*. Knowledge gives the agent this ability insofar as it involves an awareness-episode that puts the agent in touch with a genuine feature of the object *o* in virtue of which she can distinguish *o* from non-*F*s. We can see how this definition rules out cases like *Shells*, *Mist*, and *Horns*. In *Shells*, since the agent’s awareness-episode arises from a blind guess, he or she isn’t aware of any distinctive mark *X* in virtue of which she could tell whether the number of shells in the gambler’s hand is five rather than, say, three or four. Similarly, in *Mist*, the agent mistakes mist for smoke. Even though smoke is a distinctive mark of fire, the smoke that she ascribes to the mountain isn’t a property that the mountain actually has. Finally, in *Horns*, the agent infers that the animal before her is a cow on the basis of the fact that it has horns. But horns aren’t a distinctive mark of cows.
 
@@ -130,7 +131,7 @@ On this picture, knowledge involves *discrimination*: in order to know that an o
 
 More importantly, Śrīharṣa suggests that even if there are uniform characterizations of the notion of a *distinctive mark*, such characterizations will inevitably be uninformative. To show this, he considers a minimal pair of cases which we may flesh out as follows.
 
-- *Castor and Pollux*. Uma and Una are talking to two distinct speakers: Una is talking to a reliable speaker Castor, while Uma is talking to an unreliable speaker Pollux. Both Castor and Pollux correctly inform them that there are five fruits hanging from the tree on the river-bank. However, on the basis of the relevant bits of testimony, only Una knows that there are five fruits hanging from the tree on river-bank, but Uma doesn’t (KKh 230).
+* *Castor and Pollux*. Uma and Una are talking to two distinct speakers: Una is talking to a reliable speaker Castor, while Uma is talking to an unreliable speaker Pollux. Both Castor and Pollux correctly inform them that there are five fruits hanging from the tree on the river-bank. However, on the basis of the relevant bits of testimony, only Una knows that there are five fruits hanging from the tree on river-bank, but Uma doesn’t (KKh 230).
 
 The challenge is this. Both Uma and Una get the same information from the relevant speakers. But in order to explain the difference in epistemic status between their awareness-episodes, the defender of knowledge iv needs to show that Una is aware of a distinctive mark *X* in virtue of which she can tell that there are five fruits hanging from the tree on the river-bank, but Uma isn’t aware of any such distinctive mark. But we could just stipulate that in *Castor and Pollux*, there is no property *X* such that Una is aware of *X* on the basis of Castor’s testimony, but Uma is not aware of *X* on the basis of Pollux’s testimony. This shows that we cannot clearly identify the distinctive mark *X* in every case of knowledge.
 
@@ -142,7 +143,7 @@ These problems are not the only problems that Śrīharṣa raises for various de
 
 Śrīharṣa entertains a proposal that connects up nicely with this question (KKh 245). He imagines an opponent who says that
 
-- knowledge v An awareness-episode constitutes knowledge if and only if it is an instance of the natural kind property (*jāti*) *knowledgehood*.
+* knowledge v An awareness-episode constitutes knowledge if and only if it is an instance of the natural kind property (*jāti*) *knowledgehood*.
 
 Śrīharṣa is skeptical of the idea that knowledgehood is a natural kind property. But even if we set that topic aside, it is not difficult to see that this proposal essentially seeks to avoid Śrīharṣa’s objections against the definability of knowledge, by treating the concept of knowledge as unanalyzable in knowledge-independent terms.
 
@@ -164,11 +165,11 @@ On the standard picture that almost all classical Indian philosophers work with,
 
 In the fourth chapter of *The Sweets of Refutation*, Śrīharṣa argues that the notion of a causal condition cannot be defined. This section takes a closer look at Śrīharṣa’s arguments against one definition of causal conditions offered originally by Udayana in his *Flower Offerings of Reason* (*Nyāyakusumāñjali*) under verses 1.13 and 1.19.
 
-- causation=invariable conjunction A causal condition relevant to the production of an effect *e* is an entity that *invariably* (*niyatatvena*) precedes *e*.
+* causation=invariable conjunction A causal condition relevant to the production of an effect *e* is an entity that *invariably* (*niyatatvena*) precedes *e*.
 
 As Śrīharṣa notes (KKh 710), this definition can be fleshed out in at least two ways, depending on how we understand the expression ‘invariably.’ Here is the first interpretation.
 
-- causation=invariable conjunction i A causal condition relevant to the production of an effect e is an entity *c* which is *unconditionally* (*anaupādhikatvena*) present before *e* is produced.
+* causation=invariable conjunction i A causal condition relevant to the production of an effect e is an entity *c* which is *unconditionally* (*anaupādhikatvena*) present before *e* is produced.
 
 An effect *e* is *unconditionally* preceded by a condition *c* if and only if there is no third condition *c*\* such that *c* is present only when *c*\* is also present, but, sometimes e is produced without *c*\* being present before it. In other words, a condition *e* is *unconditionally* preceded by a condition *c* if and only if whenever *e* is produced, *c* is present before it.[^note-19]
 
@@ -176,13 +177,13 @@ An effect *e* is *unconditionally* preceded by a condition *c* if and only if th
 
 The other interpretation of causation=invariable conjunction cashes out the expression ‘invariably’ using modal vocabulary.
 
-- causation=invariable conjunction ii A causal condition relevant to the production of an effect *e* is an entity *c* which is *necessarily* (*avaśyambhāvitvena*) present before *e* is produced.[^note-20]
+* causation=invariable conjunction ii A causal condition relevant to the production of an effect *e* is an entity *c* which is *necessarily* (*avaśyambhāvitvena*) present before *e* is produced.[^note-20]
 
 According to Śrīharṣa, this definition doesn’t work because it suffers from the *problem of irrelevance* (even though the problem also seems to arise for the previous proposal). It would predict that even intuitively causally *irrelevant* factors which are necessarily present before the production of an effect *are* causally relevant to the production of that effect. For instance, it predicts that just as the threads that constitute a cloth are causally relevant to the production of the cloth, so also is the color of those threads causally relevant to the production of the cloth, when it intuitively isn’t.
 
 In order to care of problems of this kind, one might modify this proposal in the following manner (KKh 705).
 
-- causation=invariable conjunction ii\* A causal condition relevant to the production of an effect *e* is an entity *c* which is *necessarily* and *non-superfluously* (*ananyathāsiddhatvena*) present before *e* is produced.
+* causation=invariable conjunction ii\* A causal condition relevant to the production of an effect *e* is an entity *c* which is *necessarily* and *non-superfluously* (*ananyathāsiddhatvena*) present before *e* is produced.
 
 A proposal of this kind was possibly first defended by Śaśadhara (fl. 1125 CE), and became popular amongst later Nyāya-Vaiśeṣika philosophers.[^note-21] *Non-superfluity* (*ananyathāsiddhi*) is defined as the property of *not being established otherwise, i.e., independently of the effect* (*kāryād anyaprakāreṇa na siddhiḥ*). causation=invariable conjunction ii\* is supposed to take care of the *problem of irrelevance*. The general thought is that factors that are intuitively causally irrelevant to an effect are established not on the basis of the effect, but on the basis of something else. For example, the color of the threads is established on the basis of the threads themselves, and therefore established independently of the effect.
 
@@ -192,7 +193,7 @@ As in the case of knowledge, Śrīharṣa is eventually led to consider the ques
 
 Śrīharṣa offers two responses to this simple, yet powerful, argument. The first response takes issue with the notion of explanation that Udayana invokes in his argument (KKh 715–716). Śrīharṣa subscribes to the following principle.
 
-- principle of explanation If a property *X* explains a property *Y*, then *X* and *Y* must be properties of the same entity.
+* principle of explanation If a property *X* explains a property *Y*, then *X* and *Y* must be properties of the same entity.
 
 The intuitive motivation for this principle seems to be that we cannot explain the property *Y* possessed by an entity *e* by appealing to a property *X* possessed by a completely distinct entity. For instance, in order to explain Devadatta’s obesity, we shouldn’t appeal to the gluttony of some person other than Devadatta, but rather to Devadatta’s own overconsumption of food. But Udayana is essentially trying to explain the occasionality of a putative effect by appealing to the property of *causal relevance* that something else possesses. This violates the principle of explanation.
 
@@ -234,7 +235,7 @@ This regress argument isn’t airtight either: the HOA theorist might just rejec
 
 In response, Śrīharṣa offers an argument that starts out from the following principle:
 
-- awareness-existence principle If an agent is not aware of her own awareness-episode *e*, then she cannot rationally ascertain that the object that *e* is about exists.[^note-23]
+* awareness-existence principle If an agent is not aware of her own awareness-episode *e*, then she cannot rationally ascertain that the object that *e* is about exists.[^note-23]
 
 The awareness-existence principle is a principle about rationality: it says that a rational (*prāmāṇika*) agent—i.e., someone who doesn’t overstep the bounds of her evidence (*pramāṇa*)—cannot be sure that the object of her awareness exists if she is not aware of her own awareness. This is because in order to ascertain the existence of the object of her awareness, the rational agent will have to cite evidence for the existence of that object. But in the absence of any awareness of her awareness, she won’t be able to appeal to her own awareness as evidence for the existence of the object. As a result, she won’t be able to ascertain that the relevant object exists.
 
@@ -254,7 +255,7 @@ Here is the idea. Suppose an object *a* is *R*₁-related to an object *b* which
 
 However, the Nyāya-Vaiśeṣika philosopher has a stock response to the regress argument Śrīharṣa uses to motivate his view: it is to posit a *self-linking relation* (*svarūpa-sambandha*). The underlying thought is that sometimes, when one entity *a* is related to another entity *b*, this state of affairs isn’t decomposable into three elements which are distinct from each other, i.e., *a*, *b*, and a relation *R* that is distinct from both *a* and *b*. Rather, the relation *R* may just be non-distinct from either *a* or *b*. Yet, since it connects *a* or *b* to something else, it still remains a relation; it is thus a *self*-linking relation. This will block the regress argument that Śrīharṣa wishes to run. In *The Discrimination of the Truth about the Self* (*Ātmatattvaviveka*), Udayana endorses a view of this kind (Śāstri 1940: 224).
 
-- aboutness The property of being about an object is the particular nature of an awareness-episode, namely, just its *being-of-that-ness* (*prakāśasya sataḥ tadīyatāmātrarūpaḥ svabhāvaviśeṣaḥ*).
+* aboutness The property of being about an object is the particular nature of an awareness-episode, namely, just its *being-of-that-ness* (*prakāśasya sataḥ tadīyatāmātrarūpaḥ svabhāvaviśeṣaḥ*).
 
 The underlying thought is that the aboutness relation is a self-linking relation: it is the particular nature that an awareness-episode *e* possesses, namely, its nature of being an awareness of the relevant object *o*.
 
@@ -332,21 +333,17 @@ On at least one way of reading *The Sweets of Refutation*, Śrīharṣa’s proj
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sriharsa). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sriharsa/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sriharsa&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/sriharsa/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sriharsa" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sriharsa/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sriharsa&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/sriharsa/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Oxford Handbook of Indian Philosophy](http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199314621.001.0001/oxfordhb-9780199314621), edited by Jonardon Ganeri.
-- [The Oxford Handbook of World Philosophy](http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780195328998.001.0001/oxfordhb-9780195328998), edited by William Edelglass and Jay L. Garfield.
-- [Göttingen Register of Electronic Texts in Indian Languages](http://gretil.sub.uni-goettingen.de/), including several texts written by Śrīharṣa’s Advaita and Nyāya-Vaiśeṣika precedecessors.
+* [The Oxford Handbook of Indian Philosophy](http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199314621.001.0001/oxfordhb-9780199314621), edited by Jonardon Ganeri.
+* [The Oxford Handbook of World Philosophy](http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780195328998.001.0001/oxfordhb-9780195328998), edited by William Edelglass and Jay L. Garfield.
+* [Göttingen Register of Electronic Texts in Indian Languages](http://gretil.sub.uni-goettingen.de/), including several texts written by Śrīharṣa’s Advaita and Nyāya-Vaiśeṣika precedecessors.
 
 ## Related Entries
 
-Bradley, Francis Herbert | causation: the metaphysics of | consciousness: higher-order theories | Dharmakīrti | Early Modern India, analytic philosophy in | idealism | Indian Philosophy (Classical): epistemology | intentionality | knowledge: analysis of | Madhyamaka | self-knowledge
+[Bradley, Francis Herbert](../b/bradley.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [consciousness: higher-order theories](../c/consciousness-higher.md) | [Dharmakīrti](../d/dharmakiirti.md) | [Early Modern India, analytic philosophy in](../e/early-modern-india.md) | [idealism](../i/idealism.md) | [Indian Philosophy (Classical): epistemology](../e/epistemology-india.md) | [intentionality](../i/intentionality.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [Madhyamaka](../m/madhyamaka.md) | [self-knowledge](../s/self-knowledge.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Heinrich Scholz
+
 **First published Wed Aug 29, 2018; substantive revision Mon Dec 19, 2022**
 
 *Peckhaus, Volker*
@@ -69,22 +70,18 @@ Heinrich Scholz was important as an integrating figure in the development of log
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scholz). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scholz/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scholz&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scholz/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scholz" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scholz/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scholz&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scholz/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Heinrich Scholz (*Logiker*)](https://de.wikipedia.org/wiki/Heinrich_Scholz_(Logiker)), in the German Wikipedia.
-- [Heinrich Scholz](https://en.wikipedia.org/wiki/Heinrich_Scholz), entry in the English Wikipedia.
-- Elstrodt, J., and Schmitz, N., [*Geschichte*](https://www.uni-muenster.de/FB10/historie/), developing history of mathematics at the University of Münster, on Scholz Ch. 5.2, pp. 111–118).
-- [*Scholz-Archiv*](https://www.uni-muenster.de/IVV5WS/ScholzWiki/doku.php), *Westfälische Wilhelms-Universität Münster*.
+* [Heinrich Scholz (*Logiker*)](https://de.wikipedia.org/wiki/Heinrich_Scholz_(Logiker)), in the German Wikipedia.
+* [Heinrich Scholz](https://en.wikipedia.org/wiki/Heinrich_Scholz), entry in the English Wikipedia.
+* Elstrodt, J., and Schmitz, N., [*Geschichte*](https://www.uni-muenster.de/FB10/historie/), developing history of mathematics at the University of Münster, on Scholz Ch. 5.2, pp. 111–118).
+* [*Scholz-Archiv*](https://www.uni-muenster.de/IVV5WS/ScholzWiki/doku.php), *Westfälische Wilhelms-Universität Münster*.
 
 ## Related Entries
 
-empiricism: logical | Frege, Gottlob | Hilbert, David: program in the foundations of mathematics | Leibniz, Gottfried Wilhelm | metaphysics | Neurath, Otto | religion: philosophy of | Vienna Circle
+[empiricism: logical](../l/logical-empiricism.md) | [Frege, Gottlob](../f/frege.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [metaphysics](../m/metaphysics.md) | [Neurath, Otto](../n/neurath.md) | [religion: philosophy of](../p/philosophy-religion.md) | [Vienna Circle](../v/vienna-circle.md)
 
 ### Acknowledgments
 

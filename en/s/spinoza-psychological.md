@@ -1,4 +1,5 @@
 # Spinoza’s Psychological Theory
+
 **First published Tue Oct 23, 2001; substantive revision Thu Nov 21, 2024**
 
 *LeBuffe, Michael*
@@ -213,11 +214,7 @@ Curley’s translation is used for the passages quoted here. Students of Spinoza
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-psychological). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spinoza-psychological/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spinoza-psychological&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/spinoza-psychological/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-psychological" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spinoza-psychological/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spinoza-psychological&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/spinoza-psychological/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -225,7 +222,7 @@ Curley’s translation is used for the passages quoted here. Students of Spinoza
 
 ## Related Entries
 
-Descartes, René | emotion: 17th and 18th century theories of | Hobbes, Thomas | Spinoza, Baruch Spinoza-political |
+[Descartes, René](../d/descartes.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Hobbes, Thomas](../h/hobbes.md) | [Spinoza, Baruch](../s/spinoza.md) [Spinoza-political](../s/spinoza.md) |
 
 [^spinoza-1925]: *Spinoza Opera*, Carl Gebhart (ed.), 4 volumes, Heidelberg: Carl Winter, 1925.
 

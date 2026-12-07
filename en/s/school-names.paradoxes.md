@@ -2,7 +2,7 @@
 
 > （《school-names》词条补充材料，源：plato.stanford.edu/entries/school-names/paradoxes.html）
 
-#### Supplement to School of Names
+## Supplement to School of Names
 
 ## Miscellaneous Paradoxes
 
@@ -32,22 +32,22 @@ Canon B17 reads: “The shadow does not move. Explained by: Being made over agai
 
 Interpretation of the rest of the list is largely guesswork, with little basis for justifying one account over another. Certain readings can be excluded as implausible, because they invoke concepts or topics that had no role in the context of early Chinese philosophy of language, epistemology, or ontology, such as the dichotomy between appearance and reality or relations between universals and particulars. Beyond this, however, it can be difficult to offer compelling arguments that one or another interpretation best explains the paradoxes. The interpretations given in brackets are speculative.
 
-- Eggs have feathers. [The future, potential feathers of the chick are already possessed by the egg (?).]
-- A chicken has three feet. [It “has feet” and also it has “two feet,” the left and the right, for a total of “three feet” (?).]
-- The city of Ying possesses the world. [Because each part of the whole “possesses” the whole?]
-- Hounds can be deemed sheep. [The distinctions by which we name things can be changed arbitrarily (?).]
-- Horses have eggs.
-- Frogs have tails. [A frog was once a tadpole, which has a tail (?).]
-- Mountains emerge from mouths.
-- A wheel does not touch the ground. [Because the wheel as a whole does not touch, but only a single point at each instant? Because the point of contact is dimensionless?]
-- Pointing (referring) does not reach, reaching does not detach. [Referring to something by a name, or pointing to it physically, is never enough to ensure that one’s audience picks out the correct referent (?). To actually “reach” something, one must touch it and cannot let go (?).]
-- A tortoise is longer than a snake. [A snake’s body has a longer length, but a tortoise has a much longer life (?).]
-- The set square is not square, the compass cannot make a circle. [The set square and compass themselves are not actually square or circular (?). They do not produce perfect geometric figures (?).]
-- The chisel does not surround the handle.
-- The barbed arrow at its swiftest, there is a time when it neither moves nor stops. [The instant the string is released, before the arrow moves? Note that this is distinct from Zeno’s arrow paradox, which is that the flying arrow is at rest in every instant of time and so does not move. Here the paradox is that the arrow is neither in motion nor at rest.]
-- A brown horse and black ox are three. [The three are the horse, the ox, and “color,” which is a component of both a brown horse and a black ox (?).]
-- A white dog is black. [Because it has black eyes, and perhaps black paw pads?]
-- An orphan colt has never had a mother. [Orphans are motherless; it has never been the case that a colt deemed an “orphan” had a mother (?).]
+* Eggs have feathers. [The future, potential feathers of the chick are already possessed by the egg (?).]
+* A chicken has three feet. [It “has feet” and also it has “two feet,” the left and the right, for a total of “three feet” (?).]
+* The city of Ying possesses the world. [Because each part of the whole “possesses” the whole?]
+* Hounds can be deemed sheep. [The distinctions by which we name things can be changed arbitrarily (?).]
+* Horses have eggs.
+* Frogs have tails. [A frog was once a tadpole, which has a tail (?).]
+* Mountains emerge from mouths.
+* A wheel does not touch the ground. [Because the wheel as a whole does not touch, but only a single point at each instant? Because the point of contact is dimensionless?]
+* Pointing (referring) does not reach, reaching does not detach. [Referring to something by a name, or pointing to it physically, is never enough to ensure that one’s audience picks out the correct referent (?). To actually “reach” something, one must touch it and cannot let go (?).]
+* A tortoise is longer than a snake. [A snake’s body has a longer length, but a tortoise has a much longer life (?).]
+* The set square is not square, the compass cannot make a circle. [The set square and compass themselves are not actually square or circular (?). They do not produce perfect geometric figures (?).]
+* The chisel does not surround the handle.
+* The barbed arrow at its swiftest, there is a time when it neither moves nor stops. [The instant the string is released, before the arrow moves? Note that this is distinct from Zeno’s arrow paradox, which is that the flying arrow is at rest in every instant of time and so does not move. Here the paradox is that the arrow is neither in motion nor at rest.]
+* A brown horse and black ox are three. [The three are the horse, the ox, and “color,” which is a component of both a brown horse and a black ox (?).]
+* A white dog is black. [Because it has black eyes, and perhaps black paw pads?]
+* An orphan colt has never had a mother. [Orphans are motherless; it has never been the case that a colt deemed an “orphan” had a mother (?).]
 
 (For other recent treatments of the paradoxes, see Lucas 2012, Indraccolo 2016, and Fraser 2020.)
 

@@ -1,4 +1,5 @@
 # Wilfrid Sellars
+
 **First published Tue Aug 9, 2011; substantive revision Tue Oct 1, 2024**
 
 *deVries, Willem, Sachs, Carl*
@@ -122,32 +123,32 @@ The standard candidates for basic empirical knowledge either fail EER (e.g., kno
 A reconstruction of Wilfrid Sellars’s Argument that the given is a myth, from “Empiricism and the Philosophy of Mind”.
 
 | 1. | A cognitive state is *epistemically independent* if it possesses its epistemic status independently of its being inferred or inferable from some other cognitive state. |
-| --- | --- |
-|   | [Definition of epistemic independence] |
+| -- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| | [Definition of epistemic independence] |
 | 2. | A cognitive state is epistemically efficacious — is capable of epistemically supporting other cognitive states — if the epistemic status of those other states can be validly inferred (formally or materially) from its epistemic status. |
-|   | [Definition of epistemic efficacy] |
+| | [Definition of epistemic efficacy] |
 | 3 | The doctrine of the given is that any empirical knowledge *that p* requires some (or is itself) basic, that is, epistemically independent, knowledge (*that g*, *h*, *i*, …) which is epistemically efficacious with respect to *p*. |
-|   | [Definition of doctrine of the given] |
+| | [Definition of doctrine of the given] |
 | 4. | Inferential relations are always between items with propositional form. |
-|   | [By the nature of inference] |
+| | [By the nature of inference] |
 | 5. | Therefore, non-propositional items (such as sense data) are epistemically inefficacious and cannot serve as what is given. |
-|   | [From 2 and 4] |
+| | [From 2 and 4] |
 | 6. | No inferentially acquired, propositionally structured mental state is epistemically independent. |
-|   | [From 1] |
+| | [From 1] |
 | 7. | Examination of multiple candidates for non-inferentially acquired, propositionally structured cognitive states indicates that their epistemic status presupposes the possession by the knowing subject of other empirical knowledge, both of particulars and of general empirical truths. |
-|   | [From Sellars’s analyses of statements about sense-data and appearances in Parts 1–IV of EPM and his analysis of epistemic authority in Part VIII] |
+| | [From Sellars’s analyses of statements about sense-data and appearances in Parts 1–IV of EPM and his analysis of epistemic authority in Part VIII] |
 | 8. | Presupposition is an epistemic and therefore an inferential relation. |
-|   | [Assumed (See PRE)] |
+| | [Assumed (See PRE)] |
 | 9. | Non-inferentially acquired empirical knowledge that presupposes the possession by the knowing subject of other empirical knowledge is not epistemically independent. |
-|   | [From 1, 7, and 8] |
+| | [From 1, 7, and 8] |
 | 10. | Any empirical, propositional cognition is acquired either inferentially or non-inferentially. |
-|   | [Excluded middle] |
+| | [Excluded middle] |
 | 11. | Therefore, propositionally structured cognitions, whether inferentially or non-inferentially acquired, are never epistemically independent and cannot serve as the given. |
-|   | [6, 9, 10, constructive dilemma] |
+| | [6, 9, 10, constructive dilemma] |
 | 12. | Every cognition is either propositionally structured or not. |
-|   | [Excluded middle] |
+| | [Excluded middle] |
 | 13. | Therefore, it is reasonable to believe that no item of empirical knowledge can serve the function of a given. |
-|   | [5,11, 12, constructive dilemma] |
+| | [5,11, 12, constructive dilemma] |
 
 Rejecting the myth of the given is not yet a positive epistemology. Sellars can abandon the myth of the given only if he gives us a positive theory of non-inferential knowledge to replace it. (There must be non-inferential knowledge, that is, knowledge that is not *acquired* by inference, even if its epistemic status depends on its inferential connections to other knowledge.)
 
@@ -216,7 +217,7 @@ Sellars then argues that the language of perceptible qualities and relations can
 The argument for this claim is complex. There is a quasi-historical story about how the conception of the proper and common sensibles has been transformed over the course of human history and an argument that this story is constrained in a particular way that blocks a reductive interpretation of our concepts of the sensory (the so-called ‘grain argument’). Nonetheless, Sellars argues that, in the end, sensory states will turn out to be physical states of a very particular ilk that exist only in the context of living organisms. They are, in the terminology Sellars developed with his colleague Paul Meehl, physical₁ but not physical₂, where
 
 > *Physical₁*: an event or entity is *physical₁* if it belongs in the space-time network.
-
+>
 > *Physical₂*: an event or entity is *physical₂* if it is definable in terms of theoretical primitives adequate to describe completely the actual states though not necessarily the potentialities of the universe before the appearance of life. (CE: 252)
 
 Sensory states are, thus, historically emergent in the universe, but nonetheless physical: the effort to provide a complete description and explanation of the physics of sentient beings will expand the theoretical primitives utilized in that science, relocating the logical space of the proper and common sensibles within physics as a primitive vocabulary.
@@ -365,7 +366,7 @@ Sellars approaches the search for a categorically reasonable intention in severa
 
 In order to make intelligible such universality in form, Sellars introduces the notion of a we-intention, an intention that is not the merely subjective possession of an individual, but an intention had as a member of a group that constitutes *us*. There can be things I intend, as one of *us*, that I do not (or would not) intend, speaking on my own behalf. For instance, I might intend, as a citizen of the U.S., that the representatives duly elected in the last election take office, even though, speaking for myself, I am horrified at the prospect. Sellars thus suggests that the we-intention
 
-> It shall_{we} be the case that our welfare is maximized
+> It shall<sub>we</sub> be the case that our welfare is maximized
 
 constitutes a categorically reasonable intention. This intention
 
@@ -430,7 +431,7 @@ There is an almost universally used standard citation format for Sellars’s wor
 #### Books
 
 | [EPH] | *Essays in Philosophy and Its History*, D. Reidel Publishing Co.; Dordrecht, Holland; 1975 |
-| --- | --- |
+| ----- | ------------------------------------------------------------------------------------------ |
 | [EPM\*] | *Empiricism and the Philosophy of Mind*, Robert Brandom (ed.), Harvard University Press.; Cambridge, MA; 1997. [The original, 1956, version of [EPM] see below, lacking footnotes added in [SPR], with an Introduction by Richard Rorty and Study Guide by Brandom.] |
 | [ISR] | Scharp, K. and R. B. Brandom (eds.), 2007: *In the Space of Reasons: Selected Essays of Wilfrid Sellars.* Cambridge, MA: Harvard University Press. |
 | [KPKT] | *Kant and Pre-Kantian Themes: Lectures by Wilfrid Sellars*, Pedro Amaral (ed.), Ridgeview Publishing Co.; Atascadero, CA: 2002. [A transcription of Sellars’s Kant lectures, plus essays on Descartes, Locke, Spinoza, and Leibniz.] |
@@ -445,7 +446,7 @@ There is an almost universally used standard citation format for Sellars’s wor
 #### Selected Essays
 
 | [AAE] | “Actions and Events,” Noûs 7, 1973: 179–202. |
-| --- | --- |
+| ----- | -------------------------------------------- |
 | [AE] | “Abstract Entities,” *Review of Metaphysics* 16, 1963: 627–71; reprinted in PP: 229–69; ISR: 163–205. |
 | [AR] | “Autobiographical Reflections (February 1973),” in *Action, Knowledge, and Reality: Studies in Honor of Wilfrid Sellars*, H-N. Castañeda (ed.), Indianapolis: Bobbs-Merrill, 1975: 277–93. |
 | [CDCM] | “Counterfactuals, Dispositions, and the Causal Modalities,” in *Minnesota Studies in the Philosophy of Science*, Vol. II, H. Feigl, M. Scriven, and G. Maxwell (eds.), Minneapolis, MN: University of Minnesota Press, 1957: 225–308. |
@@ -487,21 +488,17 @@ There is an almost universally used standard citation format for Sellars’s wor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sellars). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sellars/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sellars&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sellars/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sellars" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sellars/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sellars&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sellars/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Rosenberg, Jay, “Wilfrid Sellars,” *Stanford Encyclopedia of Philosophy* (Summer 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2011/entries/sellars/](https://plato.stanford.edu/archives/sum2011/entries/sellars/)>. [This was the previous entry on Sellars in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sellars).]
-- [Problems from Wilfrid Sellars](http://www.ditext.com/sellars/). An excellent site maintained by Andrew Chrucky with a great deal of material relevant to Sellars on it.
-- [The Wilfrid S. Sellars Collection](http://digital.library.pitt.edu/cgi-bin/f/findaid/findaid-idx?c=ascead;cc=ascead;q1=sellars;rgn=main;view=text;didno=US-PPiU-asp199101), University of Pittsburgh Digital Library.
+* Rosenberg, Jay, “Wilfrid Sellars,” *Stanford Encyclopedia of Philosophy* (Summer 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2011/entries/sellars/](../s/sellars.md)>. [This was the previous entry on Sellars in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sellars).]
+* [Problems from Wilfrid Sellars](http://www.ditext.com/sellars/). An excellent site maintained by Andrew Chrucky with a great deal of material relevant to Sellars on it.
+* [The Wilfrid S. Sellars Collection](http://digital.library.pitt.edu/cgi-bin/f/findaid/findaid-idx?c=ascead;cc=ascead;q1=sellars;rgn=main;view=text;didno=US-PPiU-asp199101), University of Pittsburgh Digital Library.
 
 ## Related Entries
 
-consciousness: and intentionality | empiricism: logical | folk psychology: as a theory | functionalism | justification, epistemic: foundationalist theories of | materialism: eliminative | Rorty, Richard | sense data | space and time: being and becoming in modern physics | types and tokens
+[consciousness: and intentionality](../c/consciousness-intentionality.md) | [empiricism: logical](../l/logical-empiricism.md) | [folk psychology: as a theory](../f/folkpsych-theory.md) | [functionalism](../f/functionalism.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [materialism: eliminative](../m/materialism-eliminative.md) | [Rorty, Richard](../r/rorty.md) | [sense data](../s/sense-data.md) | [space and time: being and becoming in modern physics](../s/spacetime-bebecome.md) | [types and tokens](../t/types-tokens.md)
 
 [^brandom-2015]: Brandom, Robert B., 2015, *From Empiricism to Expressivism: Brandom Reads Sellars*, Cambridge, MA, and London: Harvard University Press. [Brandom’s take on what is living and what is dead in Sellars’ philosophy.]
 

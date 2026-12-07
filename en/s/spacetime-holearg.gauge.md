@@ -2,7 +2,7 @@
 
 > （《spacetime-holearg》词条补充材料，源：plato.stanford.edu/entries/spacetime-holearg/gauge.html）
 
-#### Supplement to The Hole Argument
+## Supplement to The Hole Argument
 
 ## The Hole Argument as a Template for Analyzing Gauge Freedoms
 
@@ -59,7 +59,7 @@ Unfortunately that complicates matters. A nice mathematical condition for when s
 
 The argument that justifies this criterion is the same as was used in the hole argument; it is just slightly generalized. The presumption is that it is possible to keep adding further mathematical embellishments to the mathematics of a physical theory until we are assuredly adding structures with no physical counterparts. The warning that we have reached this point of physical superfluity is that we can make changes to these mathematical structures that make no difference to what we observe and also outstrip the determining power of the laws of the theory. When those structures become invisible both to our powers of observation and to the theory’s laws, we are being warned that we have gone too far.
 
-These ideas can be carried further. Earman (2003) has generalized this approach and suggests that the constrained Hamiltonian formalism gives principled reason for deciding whether a transformation is a gauge transformation. (For an entry into philosophical problems associated with gauge transformations, see the entry on symmetry and symmetry breaking, especially Section 2.5; and Brading and Castellani (2003).)
+These ideas can be carried further. Earman (2003) has generalized this approach and suggests that the constrained Hamiltonian formalism gives principled reason for deciding whether a transformation is a gauge transformation. (For an entry into philosophical problems associated with gauge transformations, see the entry on [symmetry and symmetry breaking](../s/symmetry-breaking.md), especially Section 2.5; and Brading and Castellani (2003).)
 
 ### 3. An Illustration of a Hole Type Argument in a Field Theory
 
@@ -87,10 +87,9 @@ What are we to make of these differences between the two fields $U$ and $U'$? Do
 
 In this example, the region in which determinism fails fills all space over some short period of time. What was distinctive and disturbing about the indeterminism of the original hole argument was that the indeterminism was localized to a region of arbitrarily small extent in both space and time. Such failures of determinism can arise in other field theories. After the gauge freedom of Newtonian gravitation theory, the next best known gauge freedom is in classical electrodynamics. In that theory, it is possible to set up a hole argument in which the indeterminism manifests in a region of arbitrarily small extent in both space and time.[^note-8]
 
-Rynasiewicz (2012) has related this gauge freedom to the freedom asserted by the thesis of the conventionality of simultaneity in special relativity. He argues that the relation of distant simultaneity among events is conventional to the same extent as the intertransformable models of the hole argument are physically equivalent.
+Rynasiewicz (2012) has related this gauge freedom to the freedom asserted by the thesis of the [conventionality of simultaneity](../s/spacetime-convensimul.md) in special relativity. He argues that the relation of distant simultaneity among events is conventional to the same extent as the intertransformable models of the hole argument are physically equivalent.
 
 For more applications of hole type arguments see Iftime (2006) (Other Internet Resources), Healey (1999), Lyre (1999) (Other Internet Resources), Rickles (2005), and Pooley (2006a).
-
 
 ## Notes（原文脚注，引自主文）
 

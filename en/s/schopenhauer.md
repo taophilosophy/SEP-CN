@@ -1,4 +1,5 @@
 # Arthur Schopenhauer
+
 **First published Mon May 12, 2003; substantive revision Mon Nov 23, 2026**
 
 *Wicks, Robert*
@@ -224,20 +225,16 @@ Schopenhauer’s 19ᵗʰ century historical profile is frequently obscured by th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schopenhauer). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schopenhauer/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schopenhauer&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/schopenhauer/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schopenhauer" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schopenhauer/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schopenhauer&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/schopenhauer/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Schopenhauer Gesellschaft](http://www.schopenhauer.de).
-- [Schopenhauer Forschungsstelle](http://www.schopenhauer.philosophie.uni-mainz.de/) (Johannes Gutenberg Universität-Mainz, Germany).
+* [Schopenhauer Gesellschaft](http://www.schopenhauer.de).
+* [Schopenhauer Forschungsstelle](http://www.schopenhauer.philosophie.uni-mainz.de/) (Johannes Gutenberg Universität-Mainz, Germany).
 
 ## Related Entries
 
-aesthetics: German, in the 18th century | Fichte, Johann Gottlieb | Kant, Immanuel | Nietzsche, Friedrich | Plato | Schopenhauer, Arthur: aesthetics | Spinoza, Baruch
+[aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Kant, Immanuel](../k/kant.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Plato](../p/plato.md) | [Schopenhauer, Arthur: aesthetics](../s/schopenhauer-aesthetics.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^schopenhauer-1813]: 1813: *Über die vierfache Wurzel des Satzes vom zureichenden Grunde* (*On the Fourfold Root of the Principle of Sufficient Reason*).
 

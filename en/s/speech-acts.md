@@ -1,4 +1,5 @@
 # Speech Acts
+
 **First published Tue Jul 3, 2007; substantive revision Thu Sep 24, 2020**
 
 *Green, Mitchell*
@@ -7,13 +8,13 @@ We are attuned in everyday conversation not primarily to the sentences we utter 
 
 ## 1. Introduction
 
-Bertrand Russell’s Theory of Descriptions was a paradigm for many philosophers in the twentieth century. One reason for this is that it suggested a way to respond to longstanding philosophical problems by showing them to be specious. Russell argued that such sentences as ‘The present King of Singapore is bald,’ and, ‘The round square is impossible,’ possess superficial grammatical forms that are misleading as to their underlying logical structure. In so doing he showed how such sentences can be meaningful without this fact obliging us to posit current Singaporean monarchs or round squares. Many philosophers in what came to be known as the Ordinary Language movement were inspired by this achievement to argue that classic philosophical problems (e.g., of free will, the relation of mind to body, truth, the nature of knowledge, and of right and wrong) likewise rested on a misunderstanding of the language in which these problem are couched. In *How to Do Things with Words*, J.L. Austin for instance writes,
+Bertrand Russell’s [Theory of Descriptions](../d/descriptions.md) was a paradigm for many philosophers in the twentieth century. One reason for this is that it suggested a way to respond to longstanding philosophical problems by showing them to be specious. Russell argued that such sentences as ‘The present King of Singapore is bald,’ and, ‘The round square is impossible,’ possess superficial grammatical forms that are misleading as to their underlying logical structure. In so doing he showed how such sentences can be meaningful without this fact obliging us to posit current Singaporean monarchs or round squares. Many philosophers in what came to be known as the Ordinary Language movement were inspired by this achievement to argue that classic philosophical problems (e.g., of free will, the relation of mind to body, truth, the nature of knowledge, and of right and wrong) likewise rested on a misunderstanding of the language in which these problem are couched. In *How to Do Things with Words*, [J.L. Austin](../a/austin-jl.md) for instance writes,
 
 > …in recent years, many things which would once have been accepted without question as ‘statements’ by both philosophers and grammarians have been scrutinized with new care… It has come to be commonly held that many utterances which look like statements are either not intended at all, or only intended in part, to record or impart straightforward information about the facts…Along these lines it has by now been shown piecemeal, or at least made to look likely, that many traditional philosophical perplexities have arisen through a mistake-the mistake of taking as straightforward statements of fact utterances which are ***either*** (in interesting non-grammatical ways) nonsensical or else intended as something quite different. Whatever we may think of any particular one of these views and suggestions…it cannot be doubted that they are producing a revolution in philosophy. (Austin 1962, pp. 1–2)[^austin-1962]
 
 The Ordinary Language movement, with its broad claim that the meaning of an expression should be equated with its use, and its desire to transcend traditional philosophical perplexities, did not achieve the revolution of which Austin speaks. Nonetheless one of its enduring legacies is the notion of a speech act.
 
-One way of appreciating the distinctive features of speech acts is in contrast with other well-established phenomena within the philosophy of language and linguistics. Accordingly in this entry we will consider the relations among speech acts and: semantic content, grammatical mood, speaker-meaning, logically perfect languages, perlocutions, performatives, presuppositions, and implicature. This will enable us to situate speech acts within their ecological niche.
+One way of appreciating the distinctive features of speech acts is in contrast with other well-established phenomena within the philosophy of language and linguistics. Accordingly in this entry we will consider the relations among speech acts and: semantic content, grammatical mood, speaker-meaning, logically perfect languages, perlocutions, performatives, [presuppositions](../p/presupposition.md), and [implicature](../i/implicature.md). This will enable us to situate speech acts within their ecological niche.
 
 ## 2. Content, Force, and How Saying Can Make It So
 
@@ -161,7 +162,7 @@ On Millikan’s view, then, *A*’s assertion of *p* being followed by *B*’s b
 
 ### 4.3. An Intentionalist Alternative to Force Conventionalism
 
-Force-conventionalism as espoused by Austin and later Searle has been challenged by Strawson, who writes,
+Force-conventionalism as espoused by Austin and later Searle has been challenged by [Strawson](../s/strawson.md), who writes,
 
 > I do not want to deny that there may be conventional postures or procedures for entreating: one can, for example, kneel down, raise one’s arms, and say, “I entreat you.” But I do want to deny that an act of entreaty can be performed only as conforming to such conventions….[T]o suppose that there is always and necessarily a convention conformed to would be like supposing that there could be no love affairs which did not proceed on lines laid down in the *Roman de la Rose* or that every dispute between men must follow the pattern specified in Touchstone’s speech about the countercheck quarrelsome and the lie direct. (1964, p. 444)
 
@@ -181,7 +182,7 @@ As we have seen, that *A* is an important component of communication, and that *
 
 ### 5.1 Grice’s Account of Speaker Meaning
 
-In his influential 1957 article, Grice distinguished between two uses of ‘mean’. One use is exemplified by remarks such as ‘Those clouds mean rain,’ and ‘Those spots mean measles.’ The notion of meaning in play in such cases Grice dubs ‘natural meaning’. Grice suggests that we may distinguish this use of ‘mean’ from another use of the word more relevant to communication, exemplified in such utterances as
+In his influential 1957 article, [Grice](../g/grice.md) distinguished between two uses of ‘mean’. One use is exemplified by remarks such as ‘Those clouds mean rain,’ and ‘Those spots mean measles.’ The notion of meaning in play in such cases Grice dubs ‘natural meaning’. Grice suggests that we may distinguish this use of ‘mean’ from another use of the word more relevant to communication, exemplified in such utterances as
 
 > In saying “You make a better door than a window”, George meant that you should move,
 
@@ -205,9 +206,9 @@ How does this detour through speaker meaning help to elucidate the notion of for
 
 We perform a speech act, then, when we overtly commit ourselves in a certain way to a content—where that way is an aspect of how we speaker-mean that content. One way to do that is to invoke a convention for undertaking commitment; another way is overtly to manifest one’s intention to be so committed. We may elucidate the relevant forms of commitment by spelling out the norms underlying them. We have already adumbrated such an approach in our discussion of the differences among asserting and conjecturing. Developing that discussion a bit further, compare
 
-- asserting
-- conjecturing
-- guessing
+* asserting
+* conjecturing
+* guessing
 
 All three of these acts have word-to-world direction of fit, and all three have conditions of satisfaction mandating that they are satisfied just in case the world is as their content says it is. Further, one who asserts, conjectures, or guesses that *P* is *right or wrong on the issue of P* depending on whether *P* is in fact so. However, as we move down the list we find a decreasing order of stringency in commitment. One who asserts *P* lays herself open to the challenge, “How do you know that?”, and she is obliged to retract *P* if she is unable to respond to that challenge adequately. By contrast, this challenge is inappropriate for either a conjecture or a guess. On the other hand, we may justifiably demand of the conjecturer that she give some reason for her conjecture; yet not even this much may be said of one who makes a guess. (The “educated guess” is intermediate between these two cases.)
 
@@ -221,7 +222,7 @@ In elucidating this normative dimension of force, we have sought to characterize
 
 ### 6.1 Speech Acts and Conversations
 
-This ecological analogy sheds light on a dispute over the question whether speech acts can profitably be studied in isolation from the conversations in which they occur. An empiricist framework, exemplified in John Stuart Mill’s *A System of Logic*, suggests attempting to discern the meaning of a word, for instance a proper name, in isolation. By contrast, Gottlob Frege (1884)[^frege-1884] enjoins us to understand a word’s meaning in terms of the contribution it makes to an entire sentence. Such a method is indispensable for a proper treatment of such expressions as quantifiers, and represents a major advance over empiricist approaches. Yet students of speech acts have espoused going even further, insisting that the unit of significance is not the proposition but the speech act. Vanderveken writes,
+This ecological analogy sheds light on a dispute over the question whether speech acts can profitably be studied in isolation from the conversations in which they occur. An empiricist framework, exemplified in [John Stuart Mill’s](../m/mill.md) *A System of Logic*, suggests attempting to discern the meaning of a word, for instance a proper name, in isolation. By contrast, [Gottlob Frege](../f/frege.md) (1884) enjoins us to understand a word’s meaning in terms of the contribution it makes to an entire sentence. Such a method is indispensable for a proper treatment of such expressions as quantifiers, and represents a major advance over empiricist approaches. Yet students of speech acts have espoused going even further, insisting that the unit of significance is not the proposition but the speech act. Vanderveken writes,
 
 > Illocutionary acts are important for the purpose of philosophical semantics because they are the primary units of meaning in the use and comprehension of natural language. (Vanderveken, 1990, p. 1.)[^vanderveken-1990]
 
@@ -261,7 +262,7 @@ In their *Foundations of Illocutionary Logic* (1985), Searle and Vanderveken att
 
 > A theory of illocutionary logic of the sort we are describing is essentially a theory of illocutionary commitment as determined by illocutionary force. The single most important question it must answer is this: Given that a speaker in a certain context of utterance performs a successful illocutionary act of a certain form, what other illocutions does the performance of that act commit him to? (1985, p. 6)
 
-To explicate their notion of illocutionary commitment, these authors invoke their definition of illocutionary force in terms of the seven values mentioned in Section 2.3 above. On the basis of this definition, they define two notions pertinent to entailment relations among speech acts, namely *strong illocutionary commitment* and *weak illocutionary commitment*. According to the former definition, an illocutionary act *S*₁ commits a speaker to another illocutionary act *S*₂ iff it is not possible to perform *S*₁ without performing *S*₂. Whether that relation holds between a pair of illocutionary acts depends on the particular septuples with which they are identified. Thus suppose that *S*₁ is identical with <IP₁, Str₁, Mode₁, Cont₁, Prep ₁, Sinc₁, Stresinc₁> (corresponding to illocutionary point, strength, mode of achievement, propositional content, preparatory condition, sincerity condition, and strength of sincerity condition, respectively); and suppose that *S*₂ is identical with <IP₁, Str₂, Mode₁, Cont₁, Prep₁, Sinc₁, Stresinc₁>. Suppose further that Str₁ and Str₂ differ only in that 1 is stronger than 2. Then it will not be possible to perform *S*₁ without performing *S*₂; whence the former strongly illocutionarily implies the latter. (This definition of strong illocutionary commitment generalizes in a straightforward way to the case in which a set of speech acts *S*₁, …, *Sₙ*_{−1} implies a speech act *Sₙ*.)
+To explicate their notion of illocutionary commitment, these authors invoke their definition of illocutionary force in terms of the seven values mentioned in Section 2.3 above. On the basis of this definition, they define two notions pertinent to entailment relations among speech acts, namely *strong illocutionary commitment* and *weak illocutionary commitment*. According to the former definition, an illocutionary act *S*₁ commits a speaker to another illocutionary act *S*₂ iff it is not possible to perform *S*₁ without performing *S*₂. Whether that relation holds between a pair of illocutionary acts depends on the particular septuples with which they are identified. Thus suppose that *S*₁ is identical with <IP₁, Str₁, Mode₁, Cont₁, Prep ₁, Sinc₁, Stresinc₁> (corresponding to illocutionary point, strength, mode of achievement, propositional content, preparatory condition, sincerity condition, and strength of sincerity condition, respectively); and suppose that *S*₂ is identical with <IP₁, Str₂, Mode₁, Cont₁, Prep₁, Sinc₁, Stresinc₁>. Suppose further that Str₁ and Str₂ differ only in that 1 is stronger than 2. Then it will not be possible to perform *S*₁ without performing *S*₂; whence the former strongly illocutionarily implies the latter. (This definition of strong illocutionary commitment generalizes in a straightforward way to the case in which a set of speech acts *S*₁, …, *Sₙ*<sub>−1</sub> implies a speech act *Sₙ*.)
 
 Searle and Vanderveken also define a notion of weak illocutionary commitment such that *S*₁ weakly illocutionarily implies *S*₂ iff every performance of *S*₁ commits an agent to meeting the conditions laid down in the septuple identical to *S*₂ (1985, p. 24). Searle and Vanderveken infer that this implies that if *P* logically entails *Q*, and an agent asserts *P*, then she is committed to believing that *Q*. These authors stress, however, that this does not mean that the agent who asserts *P* is committed to *cultivating* the belief *Q* when *P* implies *Q*. In lieu of that explication, however, it is unclear just what notion of commitment is at issue. It is unclear, for instance, what it could mean to be committed to believing *Q* (rather than just being committed to *Q*) if this is not to be explicated as being committed to cultivating the belief that *Q*.
 
@@ -271,7 +272,7 @@ Other approaches attempt to circumvent such problems by reductively defining the
 
 Because it concerns what force/content pairs commit an agent to what others, illocutionary validity is an essentially deontic notion: It will be cashed out in terms either of obligation to use a content in a certain way conversationally, or liability to error or vindication depending upon how the world is.
 
-Our discussion of the possibility of an illocutionary logic answers one question posed at the end of Section 6.3, namely whether it is possible to perform a speech act without intending to do so. This seems likely given Searle and Vanderveken’s definition of strong illocutionary commitment: We need only imagine an agent performing some large number of speech acts, *S*₁, …, *Sₙ*_{−1}, which, unbeknownst to her, jointly guarantee that she fulfills the seven conditions defining another speech act *Sₙ*. Even in such a case she performs *Sₙ* only by virtue of intentionally performing some other set of speech acts *S*₁, …, *Sₙ*_{−1}; it is difficult to see how one can perform *Sₙ* while having no intention of performing a speech act at all.
+Our discussion of the possibility of an illocutionary logic answers one question posed at the end of Section 6.3, namely whether it is possible to perform a speech act without intending to do so. This seems likely given Searle and Vanderveken’s definition of strong illocutionary commitment: We need only imagine an agent performing some large number of speech acts, *S*₁, …, *Sₙ*<sub>−1</sub>, which, unbeknownst to her, jointly guarantee that she fulfills the seven conditions defining another speech act *Sₙ*. Even in such a case she performs *Sₙ* only by virtue of intentionally performing some other set of speech acts *S*₁, …, *Sₙ*<sub>−1</sub>; it is difficult to see how one can perform *Sₙ* while having no intention of performing a speech act at all.
 
 We are also in a position to make headway on Cohen’s Problem as formulated by Lycan. As argued in Green 2000, in an assertion of ‘I (hereby) assert that *p*’, a speaker commits herself to *p* even though her words do not logically entail that Proposition; nor do they presuppose, or either conversationally or conventionally imply it. They do, however, illocutionarily entail it: anyone committed to ‘I assert that *p*’ assertorically is thereby committed to *p* assertorically. By contrast, one committed to ‘I assert that *p*’ as a supposition for the sake of argument is not thereby committed to *p*. Accordingly, such a phrase as ‘I assert that’ is semantically opaque (making a non-trivial contribution to the truth conditions of the sentences in which it occurs) but pragmatically transparent in the sense that a speaker who undertakes assertoric commitment to a sentence in which it has widest scope is also assertorically committed to its complement. Analogous remarks apply to ‘I conjecture that’ and the like.
 
@@ -297,23 +298,19 @@ Although not inherently culpable, the practice of dogwhistling has also recently
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=speech-acts). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/speech-acts/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=speech-acts&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/speech-acts/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=speech-acts" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/speech-acts/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=speech-acts&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/speech-acts/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Working Papers in Linguistics](http://www.ucl.ac.uk/pals/research/linguistics/publications), University College London.
-- [Question Under Discussion](http://www.ling.ohio-state.edu/~croberts/QUDbib/), collecting research germane to this approach to conversational kinematics. .
-- ‘[Toward a history of speech act theory](http://ontology.buffalo.edu/smith/articles/speechact.html),’ a paper by Barry Smith (SUNY/Buffalo).
-- ‘[J.L. Austin](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0191.xml?rskey=mBJQBh&result=5&q=speech+acts#firstMatch),’ an annotated bibliography by Guy Longworth, *Oxford Bibliographies Online*.
-- ‘[Pragmatics](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0146.xml?rskey=S8LJRN&result=1&q=pragmatics#firstMatch),’ an annotated bibliography by Mitchell S. Green, *Oxford Bibliographies Online*.
+* [Working Papers in Linguistics](http://www.ucl.ac.uk/pals/research/linguistics/publications), University College London.
+* [Question Under Discussion](http://www.ling.ohio-state.edu/~croberts/QUDbib/), collecting research germane to this approach to conversational kinematics. .
+* ‘[Toward a history of speech act theory](http://ontology.buffalo.edu/smith/articles/speechact.html),’ a paper by Barry Smith (SUNY/Buffalo).
+* ‘[J.L. Austin](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0191.xml?rskey=mBJQBh&result=5&q=speech+acts#firstMatch),’ an annotated bibliography by Guy Longworth, *Oxford Bibliographies Online*.
+* ‘[Pragmatics](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0146.xml?rskey=S8LJRN&result=1&q=pragmatics#firstMatch),’ an annotated bibliography by Mitchell S. Green, *Oxford Bibliographies Online*.
 
 ## Related Entries
 
-anaphora | assertion | Frege, Gottlob | Grice, Paul | implicature | meaning, theories of | pragmatics | presupposition | propositional attitude reports | propositions | vagueness
+[anaphora](../a/anaphora.md) | [assertion](../a/assertion.md) | [Frege, Gottlob](../f/frege.md) | [Grice, Paul](../g/grice.md) | [implicature](../i/implicature.md) | [meaning, theories of](../m/meaning.md) | [pragmatics](../p/pragmatics.md) | [presupposition](../p/presupposition.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [propositions](../p/propositions.md) | [vagueness](../v/vagueness.md)
 
 ## Notes（原文脚注）
 

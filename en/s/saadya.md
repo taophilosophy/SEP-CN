@@ -1,9 +1,10 @@
 # Saadya [Saadiah]
+
 **First published Thu Nov 12, 2026**
 
 *Hegedus, Gyongyi*
 
-[*Editor’s Note: The following new entry by Gyongyi Hegedus replaces the [former entry](https://plato.stanford.edu/archives/fall2026/entries/saadya/) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by Gyongyi Hegedus replaces the [former entry](../s/saadya.md) on this topic by the previous author.*]
 
 Saadya [Saadiah, Saʿadya, Saʿīd ibn Yūsuf al-Fayyūmī] was a significant and prolific Jewish thinker and polymath during the pre-Maimonidean Middle Ages. As a linguist, Biblical commentator, liturgical poet, halachic author and well-known anti-Karaite polemist, he left an indelible mark on Medieval culture.
 
@@ -181,19 +182,15 @@ In recent scholarship Almuth Lehman (2021)[^lehman-2021] focused on the notion o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=saadya). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/saadya/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=saadya&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/saadya/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=saadya" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/saadya/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=saadya&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/saadya/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Pessin, Sarah, “Saadya”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/saadya/](https://plato.stanford.edu/archives/fall2026/entries/saadya/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=saadya).]
+* Pessin, Sarah, “Saadya”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/saadya/](../s/saadya.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=saadya).]
 
 ## Related Entries
 
-afterlife | Arabic and Islamic Philosophy, disciplines in: philosophy of religion | Aristotle, General Topics: categories | creation and conservation | epistemology | free will | hermeneutics | Ikhwān al-Safā’ | intuition | Israeli, Isaac | Maimonides | medieval philosophy: literary forms of | moral theory | mysticism | Neoplatonism | omnipresence | omniscience | perception: the problem of | Philoponus | prophecy | religious diversity | skepticism | soul, ancient theories of
+[afterlife](../a/afterlife.md) | [Arabic and Islamic Philosophy, disciplines in: philosophy of religion](../a/arabic-islamic-religion.md) | [Aristotle, General Topics: categories](../a/aristotle-categories.md) | [creation and conservation](../c/creation-conservation.md) | [epistemology](../e/epistemology.md) | [free will](../f/freewill.md) | [hermeneutics](../h/hermeneutics.md) | [Ikhwān al-Safā’](../i/ikhwan-al-safa.md) | [intuition](../i/intuition.md) | [Israeli, Isaac](../i/israeli.md) | [Maimonides](../m/maimonides.md) | [medieval philosophy: literary forms of](../m/medieval-literary.md) | [moral theory](../m/moral-theory.md) | [mysticism](../m/mysticism.md) | [Neoplatonism](../n/neoplatonism.md) | [omnipresence](../o/omnipresence.md) | [omniscience](../o/omniscience.md) | [perception: the problem of](../p/perception-problem.md) | [Philoponus](../p/philoponus.md) | [prophecy](../p/prophecy.md) | [religious diversity](../r/religious-pluralism.md) | [skepticism](../s/skepticism.md) | [soul, ancient theories of](../a/ancient-soul.md)
 
 ## Notes（原文脚注）
 

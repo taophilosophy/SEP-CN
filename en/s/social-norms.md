@@ -1,4 +1,5 @@
 # Social Norms
+
 **First published Tue Mar 1, 2011; substantive revision Tue Dec 19, 2023**
 
 *Bicchieri, Cristina, Muldoon, Ryan, Sontuoso, Alessandro*
@@ -258,22 +259,18 @@ Finally, we stress that different *contextual* factors (such as the framing and 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=social-norms). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/social-norms/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=social-norms&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/social-norms/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=social-norms" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/social-norms/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=social-norms&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/social-norms/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Arló-Costa, Horacio and Arthur Paul Pedersen, “[Social Norms, Rational Choice and Belief Change](https://philpapers.org/rec/ARLSNR-2)”, manuscript, Carnegie Mellon Research Showcase.
-- Axelrod, Robert, 1992, “[How to Promote Cooperation](http://garfield.library.upenn.edu/classics1992/A1992JU49300001.pdf)”, *Current Contents—Social and Behavioral Sciences*, 44: 10 (November 2, 1992); this is a scan of the version that appeared in *Current Contents—Arts and Humanities*, 23: 16 (November 9, 1992).
-- Selected Papers on Social Norms at [EconPapers](https://econpapers.repec.org/scripts/nep.pf?list=nep-soc).
-- [Social Norm](https://en.wikipedia.org/wiki/Social_norm), entry in *Wikipedia*.
+* Arló-Costa, Horacio and Arthur Paul Pedersen, “[Social Norms, Rational Choice and Belief Change](https://philpapers.org/rec/ARLSNR-2)”, manuscript, Carnegie Mellon Research Showcase.
+* Axelrod, Robert, 1992, “[How to Promote Cooperation](http://garfield.library.upenn.edu/classics1992/A1992JU49300001.pdf)”, *Current Contents—Social and Behavioral Sciences*, 44: 10 (November 2, 1992); this is a scan of the version that appeared in *Current Contents—Arts and Humanities*, 23: 16 (November 9, 1992).
+* Selected Papers on Social Norms at [EconPapers](https://econpapers.repec.org/scripts/nep.pf?list=nep-soc).
+* [Social Norm](https://en.wikipedia.org/wiki/Social_norm), entry in *Wikipedia*.
 
 ## Related Entries
 
-altruism | belief | common knowledge | convention | evolution | game theory | game theory: evolutionary | morality: and evolutionary biology | normative cognition, psychology of | social institutions
+[altruism](../a/altruism.md) | [belief](../b/belief.md) | [common knowledge](../c/common-knowledge.md) | [convention](../c/convention.md) | [evolution](../e/evolution.md) | [game theory](../g/game-theory.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [morality: and evolutionary biology](../m/morality-biology.md) | [normative cognition, psychology of](../p/psychology-normative-cognition.md) | [social institutions](../s/social-institutions.md)
 
 ### Acknowledgments
 

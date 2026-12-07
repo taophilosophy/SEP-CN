@@ -2,7 +2,7 @@
 
 > （《sextus-empiricus》词条补充材料，源：plato.stanford.edu/entries/sextus-empiricus/supplement2.html）
 
-#### Supplement to Sextus Empiricus
+## Supplement to Sextus Empiricus
 
 ## The example from *PH* I 13
 

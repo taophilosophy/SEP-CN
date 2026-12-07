@@ -1,4 +1,5 @@
 # Computer Simulations in Science
+
 **First published Mon May 6, 2013; substantive revision Thu Feb 19, 2026**
 
 *Winsberg, Eric, Alvarado, Ramon*
@@ -315,21 +316,17 @@ Whether or not Boge’s last point above holds or whether his distinction can ov
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simulations-science). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/simulations-science/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=simulations-science&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/simulations-science/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simulations-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/simulations-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=simulations-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/simulations-science/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Alvarado, Ramón, 2021. [“Explaining epistemic opacity”](https://philsci-archive.pitt.edu/19384/1/Explaining%20Opacity.pdf).
-- [Phys.org – computer simulations](http://phys.org/tags/computer+simulations/).
-- [IPPC – Intergovernmental Panel on Climate Change](http://www.ipcc.ch/publications_and_data/publications_and_data_reports.shtml).
+* Alvarado, Ramón, 2021. [“Explaining epistemic opacity”](https://philsci-archive.pitt.edu/19384/1/Explaining%20Opacity.pdf).
+* [Phys.org – computer simulations](http://phys.org/tags/computer+simulations/).
+* [IPPC – Intergovernmental Panel on Climate Change](http://www.ipcc.ch/publications_and_data/publications_and_data_reports.shtml).
 
 ## Related Entries
 
-biology: experiment in | computation: in physical systems | computer science, philosophy of | computing: modern history of | emergent properties | models in science | physics: experiment in | science: theory and observation in | scientific representation | scientific theories: structure of
+[biology: experiment in](../b/biology-experiment.md) | [computation: in physical systems](../c/computation-physicalsystems.md) | [computer science, philosophy of](../c/computer-science.md) | [computing: modern history of](../c/computing-history.md) | [emergent properties](../p/properties-emergent.md) | [models in science](../m/models-science.md) | [physics: experiment in](../p/physics-experiment.md) | [science: theory and observation in](../s/science-theory-observation.md) | [scientific representation](../s/scientific-representation.md) | [scientific theories: structure of](../s/structure-scientific-theories.md)
 
 [^alvarado-2022]: Alvarado, Ramon, 2022, “Computer Simulations as Scientific Instruments”, *Foundations of Science*, 27(3): 1183–1205.
 

@@ -1,4 +1,5 @@
 # Scottish Philosophy in the 18th Century
+
 **First published Wed Jun 27, 2001; substantive revision Tue Jul 14, 2026**
 
 *Broadie, Alexander, Smith, Craig*
@@ -151,22 +152,18 @@ For Hume the chief point about the similarity between ourselves and our ancestor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scottish-18th). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scottish-18th/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scottish-18th&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scottish-18th/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scottish-18th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scottish-18th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scottish-18th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scottish-18th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Institute for the Study of Scottish Philosophy](http://www.scottishphilosophy.org/)
-- [The Journal of Scottish Philosophy](http://www.scottishphilosophy.org/journal/)
-- [The Eighteenth Century Scottish Studies Society](https://www.ecsss.org/eighteenth-century-scotland/)
-- [Adam Smith Works](https://www.adamsmithworks.org/)
+* [Institute for the Study of Scottish Philosophy](http://www.scottishphilosophy.org/)
+* [The Journal of Scottish Philosophy](http://www.scottishphilosophy.org/journal/)
+* [The Eighteenth Century Scottish Studies Society](https://www.ecsss.org/eighteenth-century-scotland/)
+* [Adam Smith Works](https://www.adamsmithworks.org/)
 
 ## Related Entries
 
-emotion: 17th and 18th century theories of | Hobbes, Thomas | Hume, David | Hutcheson, Francis | Reid, Thomas | Reid, Thomas: ethics | Scottish Philosophy: in the 19th century | Smith, Adam: moral and political philosophy
+[emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [Hutcheson, Francis](../h/hutcheson.md) | [Reid, Thomas](../r/reid.md) | [Reid, Thomas: ethics](../r/reid-ethics.md) | [Scottish Philosophy: in the 19th century](../s/scottish-19th.md) | [Smith, Adam: moral and political philosophy](../s/smith-moral-political.md)
 
 [^alison-1790]: Alison, Archibald, 1790, *Essays on the Nature and Principles of Taste*, 2 volumes, Edinburgh: J. Bell and J. Bradfute.
 

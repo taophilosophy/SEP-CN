@@ -2,7 +2,7 @@
 
 > （《science-mechanisms》词条补充材料，源：plato.stanford.edu/entries/science-mechanisms/figdesc.html）
 
-#### Supplement to Mechanisms in Science
+## Supplement to Mechanisms in Science
 
 ## Long descriptions for some figures in Mechanisms in Science
 
@@ -12,10 +12,10 @@ A drawing consisting of two ellipses, one above the other and connected by dotte
 
 The bottom ellipse is labeled “Mechanism” and encloses a diagram of four nodes:
 
-- leftmost node (1) contains $X_1\phi_1$-ing
-- upper center node (2) contains $X_2\phi_2$-ing
-- lower center node (3) contains $X_3\phi_3$-ing
-- rightmost node (4) contains $X_4\phi_4$-ing
+* leftmost node (1) contains $X_1\phi_1$-ing
+* upper center node (2) contains $X_2\phi_2$-ing
+* lower center node (3) contains $X_3\phi_3$-ing
+* rightmost node (4) contains $X_4\phi_4$-ing
 
 An arrow from the left and outside the ellipse points to node (1) (leftmost). Arrows from node (1) point to nodes (2) (upper central) and (3) (lower central). Arrows both to and from connect nodes (2) and (3). Node (4) (rightmost) has arrows pointing to it from nodes (2) and (3). An arrow also goes from node (4) to the right and outside the ellipse.
 
@@ -23,14 +23,14 @@ An arrow from the left and outside the ellipse points to node (1) (leftmost). Ar
 
 A diagram of seven horizontal nodes connected by rightward pointing arrows. From right to left they are
 
-- $\psi_{\textrm{in}}$
-- five nodes each enclosed by a circle
-- $X_1\phi_1$-ing
-- $X_2\phi_2$-ing
-- $X_3\phi_3$-ing
-- $X_4\phi_4$-ing
-- $X_5\phi_4$-ing
-- $\psi_{\textrm{out}}$
+* $\psi_{\textrm{in}}$
+* five nodes each enclosed by a circle
+* $X_1\phi_1$-ing
+* $X_2\phi_2$-ing
+* $X_3\phi_3$-ing
+* $X_4\phi_4$-ing
+* $X_5\phi_4$-ing
+* $\psi_{\textrm{out}}$
 
 The five middle nodes are labeled *ψ*-ing
 

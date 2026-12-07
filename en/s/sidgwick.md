@@ -1,4 +1,5 @@
 # Henry Sidgwick
+
 **First published Tue Oct 5, 2004; substantive revision Mon Oct 2, 2023**
 
 *Schultz, Barton*
@@ -506,21 +507,17 @@ Perhaps Sidgwick would have admitted that there was always room for more doubt.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sidgwick). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sidgwick/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sidgwick&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sidgwick/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sidgwick" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sidgwick/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sidgwick&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sidgwick/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- McLuhan, Robert and Alan Gauld, 2020, “Henry Sidgwick”, *Psi-Encyclopedia*, London: Society for Psychical Research. [[McLuhan and Gauld 2020 available online](https://psi-encyclopedia.spr.ac.uk/articles/henry-sidgwick)]
-- [Original 1874 edition of *The Methods of Ethics*](https://archive.org/details/methodsofethics00sidg/page/n5/mode/2up), at the Internet Archive. Other editions/formats at [Project Gutenberg](https://www.gutenberg.org/ebooks/46743).
-- [Sidgwick Biography at Newnham College (scroll down to find)](https://newn.cam.ac.uk/about/history/biographies/) written by Onora O’Neill, 2004 (Cambridge University).
+* McLuhan, Robert and Alan Gauld, 2020, “Henry Sidgwick”, *Psi-Encyclopedia*, London: Society for Psychical Research. [[McLuhan and Gauld 2020 available online](https://psi-encyclopedia.spr.ac.uk/articles/henry-sidgwick)]
+* [Original 1874 edition of *The Methods of Ethics*](https://archive.org/details/methodsofethics00sidg/page/n5/mode/2up), at the Internet Archive. Other editions/formats at [Project Gutenberg](https://www.gutenberg.org/ebooks/46743).
+* [Sidgwick Biography at Newnham College (scroll down to find)](https://newn.cam.ac.uk/about/history/biographies/) written by Onora O’Neill, 2004 (Cambridge University).
 
 ## Related Entries
 
-consequentialism | egoism | Green, Thomas Hill | hedonism | Mill, John Stuart | Moore, George Edward | Moore, George Edward: moral philosophy | pleasure | Spencer, Herbert | utilitarianism: history of | well-being | Whewell, William
+[consequentialism](../c/consequentialism.md) | [egoism](../e/egoism.md) | [Green, Thomas Hill](../g/green.md) | [hedonism](../h/hedonism.md) | [Mill, John Stuart](../m/mill.md) | [Moore, George Edward](../m/moore.md) | [Moore, George Edward: moral philosophy](../m/moore-moral.md) | [pleasure](../p/pleasure.md) | [Spencer, Herbert](../s/spencer.md) | [utilitarianism: history of](../u/utilitarianism-history.md) | [well-being](../w/well-being.md) | [Whewell, William](../w/whewell.md)
 
 [^bryce-1919]: Bryce, James and E. M. Sidgwick (eds), 1919, *National and International Right and Wrong: Two Essays by Henry Sidgwick*, London: George Allen and Unwin.
 
@@ -992,7 +989,7 @@ consequentialism | egoism | Green, Thomas Hill | hedonism | Mill, John Stuart | 
 
 [^smith-2009]: Smith, Michael, 2009, “Desires, Values, Reasons, and the Dualism of Practical Reason”, in *Essays on Derek Parfit’s “On What Matters”*, Jussi Suikkanen and John Cottingham (eds), Oxford: Wiley-Blackwell, 116–143 (chapter 7).
 
-[^snyder-2001]: Snyder, Laura J., 2001 [2019], “William Whewell”, *Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/whewell/](https://plato.stanford.edu/archives/spr2019/entries/whewell/)>.
+[^snyder-2001]: Snyder, Laura J., 2001 [2019], “William Whewell”, *Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/whewell/](../w/whewell.md)>.
 
 [^snyder-2006]: –––, 2006, *Reforming Philosophy: A Victorian Debate on Science and Society*, Chicago: University of Chicago Press.
 

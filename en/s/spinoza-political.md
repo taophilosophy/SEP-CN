@@ -1,4 +1,5 @@
 # Spinoza’s Political Philosophy
+
 **First published Mon Apr 21, 2008; substantive revision Mon Sep 30, 2024**
 
 *Steinberg, Justin*
@@ -245,11 +246,7 @@ See also:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spinoza-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spinoza-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/spinoza-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spinoza-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spinoza-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/spinoza-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -257,7 +254,7 @@ See also:
 
 ## Related Entries
 
-authority | contractarianism | democracy | Hobbes, Thomas: moral and political philosophy | liberalism | political obligation | Spinoza, Baruch | toleration
+[authority](../a/authority.md) | [contractarianism](../c/contractarianism.md) | [democracy](../d/democracy.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [liberalism](../l/liberalism.md) | [political obligation](../p/political-obligation.md) | [Spinoza, Baruch](../s/spinoza.md) | [toleration](../t/toleration.md)
 
 ### Acknowledgments
 

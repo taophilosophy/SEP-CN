@@ -2,7 +2,7 @@
 
 > （《sign-language-semantics》词条补充材料，源：plato.stanford.edu/entries/sign-language-semantics/coordination.html）
 
-#### Supplement to Sign Language Semantics
+## Supplement to Sign Language Semantics
 
 ## B. Coordination: Logical non-visibility?
 

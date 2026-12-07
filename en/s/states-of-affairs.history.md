@@ -2,7 +2,7 @@
 
 > （《states-of-affairs》词条补充材料，源：plato.stanford.edu/entries/states-of-affairs/history.html）
 
-#### Supplement to States of Affairs
+## Supplement to States of Affairs
 
 ## Some Historical Background
 

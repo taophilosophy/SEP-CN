@@ -2,7 +2,7 @@
 
 > （《self-knowledge-externalism》词条补充材料，源：plato.stanford.edu/entries/self-knowledge-externalism/supplement1.html）
 
-#### Supplement to Externalism and Self-Knowledge
+## Supplement to Externalism and Self-Knowledge
 
 ## The Epistemic Status of Self-Verifying Judgments
 

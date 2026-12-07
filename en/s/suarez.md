@@ -1,9 +1,10 @@
 # Francisco Suárez
+
 **First published Mon Jul 21, 2014; substantive revision Fri Feb 6, 2026**
 
 *Shields, Christopher, Schwartz, Daniel*
 
-Francisco Suárez (1548–1617)[^note-1] was a highly influential philosopher and theologian of the Second Scholastic (or “Early Modern Scholasticism”), that is, the revitalized philosophical and theological inquiry of the sixteenth and seventeenth centuries, conducted within the tradition shaped by Thomas Aquinas, Duns Scotus, and other medieval scholastics. While Suárez is commonly praised for his comprehensive, exhaustive, and systematic exposition of more or less everything known in philosophy up to his time (certainly, at any rate, in metaphysics), his achievement in this regard should not be permitted to overshadow the depth, power, and originality of his own ideas. He worked in a great variety of fields, including metaphysics, natural theology, philosophy of mind, philosophy of action, ethics, political philosophy, and law. In all these areas he made contributions the influences of which are so widespread and commonplace that they sometimes escape notice. Still, it is noteworthy that figures as distinct from one another in place, time, and philosophical orientation as Leibniz, Grotius, Pufendorf, Schopenhauer, and Heidegger, all found reason to cite him as a source of inspiration and influence. Grotius, for instance, praised the Jesuit doctor as a theologian and philosopher of such depth, breadth, and penetration that “he hardly had an equal” (Grotius, Letter of 15 October, 1633; 2001: 194). See the entry on the School of Salamanca for more context.
+Francisco Suárez (1548–1617)[^note-1] was a highly influential philosopher and theologian of the Second Scholastic (or “Early Modern Scholasticism”), that is, the revitalized philosophical and theological inquiry of the sixteenth and seventeenth centuries, conducted within the tradition shaped by Thomas Aquinas, Duns Scotus, and other medieval scholastics. While Suárez is commonly praised for his comprehensive, exhaustive, and systematic exposition of more or less everything known in philosophy up to his time (certainly, at any rate, in metaphysics), his achievement in this regard should not be permitted to overshadow the depth, power, and originality of his own ideas. He worked in a great variety of fields, including metaphysics, natural theology, philosophy of mind, philosophy of action, ethics, political philosophy, and law. In all these areas he made contributions the influences of which are so widespread and commonplace that they sometimes escape notice. Still, it is noteworthy that figures as distinct from one another in place, time, and philosophical orientation as Leibniz, Grotius, Pufendorf, Schopenhauer, and Heidegger, all found reason to cite him as a source of inspiration and influence. Grotius, for instance, praised the Jesuit doctor as a theologian and philosopher of such depth, breadth, and penetration that “he hardly had an equal” (Grotius, Letter of 15 October, 1633; 2001: 194). See the entry on the [School of Salamanca](../s/school-salamanca.md) for more context.
 
 ## 1. Life and Works
 
@@ -179,7 +180,7 @@ However that may be, one is confronted in this work with a discussion which is b
 
 Suárez’s treatment of formal causation provides a good example. He begins his treatment of the formal cause in his typical fashion, by showing it conforms to his overarching causal framework. A standard textbook account of formal causation familiar to Suárez holds simply that “form in an internal cause that gives being to a thing” (*causa intrinseca quae dat esse rei*: *DM* XII 3.3). This approach certainly comports with his basic framework for causation, at least in general terms. Suárez is, however, unwilling to adopt this formula unqualifiedly, since he thinks the other internal cause, matter, has a causal efficacy of its own, not parasitic on the causality of form. Thus, when he comes to give an account of the most significant kind of formal cause, the substantial form, he offers the following definition:
 
-> *x* is a substantial form =_{df} *x* is a definite simple and incomplete substance, which, as the actuality of matter, constitutes with it the essence of composite substance (*forma est substantia quaedam simplex et incompleta, quae ut actus materiae, cum ea constituit essentiam substantiae compositae*: *DM* XV 5.1)
+> *x* is a substantial form =<sub>df</sub> *x* is a definite simple and incomplete substance, which, as the actuality of matter, constitutes with it the essence of composite substance (*forma est substantia quaedam simplex et incompleta, quae ut actus materiae, cum ea constituit essentiam substantiae compositae*: *DM* XV 5.1)
 
 Suárez here insists that it is the form together *with the matter* (*cum ea*) which constitutes the essence of a substantial composite. He thinks, then, that matter has, so to speak, its own independent causal pathway as an internal cause. Even though the substantial form is the actuality of the matter, this does not deprive matter of its causal efficacy. In this respect, he parts company from a good many of his contemporaries and predecessors, who had opted for the simpler formulation, often by representing the causal efficacy of matter as somehow parasitic on the causality of the form.
 
@@ -397,21 +398,17 @@ See Sydney Penner’s excellent website: [Suarez in English Translation](http://
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=suarez). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/suarez/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=suarez&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/suarez/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=suarez" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/suarez/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=suarez&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/suarez/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Suarez in English Translation](http://www.sydneypenner.ca/SuarTr.shtml), Sydney Penner keeps a full list of material pertaining to Suárez, including links to translations.
-- [Bibliography of Works on Francisco Suárez](http://www.sydneypenner.ca/bib.shtml), 1850–present: A comprehensive bibliography of secondary literature on Suárez compiled by Jacob Schmutz and updated by Sydney Penner.
-- [Conimbricenses Encyclopedia](https://www.conimbricenses.org/contents/): A rich and expanding resource, with articles on the philosophical milieu of Coimbra, providning context for the study of Suárez, with a focal point on Suárez himself.
+* [Suarez in English Translation](http://www.sydneypenner.ca/SuarTr.shtml), Sydney Penner keeps a full list of material pertaining to Suárez, including links to translations.
+* [Bibliography of Works on Francisco Suárez](http://www.sydneypenner.ca/bib.shtml), 1850–present: A comprehensive bibliography of secondary literature on Suárez compiled by Jacob Schmutz and updated by Sydney Penner.
+* [Conimbricenses Encyclopedia](https://www.conimbricenses.org/contents/): A rich and expanding resource, with articles on the philosophical milieu of Coimbra, providning context for the study of Suárez, with a focal point on Suárez himself.
 
 ## Related Entries
 
-analogy: medieval theories of | boundary | categories: medieval theories of | ethics: natural law tradition | political philosophy: medieval | School of Salamanca | transcendentals, medieval theories of
+[analogy: medieval theories of](../a/analogy-medieval.md) | [boundary](../b/boundary.md) | [categories: medieval theories of](../m/medieval-categories.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [political philosophy: medieval](../m/medieval-political.md) | [School of Salamanca](../s/school-salamanca.md) | [transcendentals, medieval theories of](../t/transcendentals-medieval.md)
 
 ## Notes（原文脚注）
 
@@ -607,7 +604,7 @@ Cited from Martini 1998: 489–490, with thanks to Luisa Paternicò for providin
 
 [^gracia-2003]: –––, 2003, “Francisco Suárez: *Metaphysical Disputations* (1597): from the Middle Ages to Modernity”, in *The Classics of Western Philosophy: A Reader*, Jorge J.E. Gracia, Gregory M. Reichberg, and Bernard N. Schumacher (eds.), Oxford: Blackwell, pp. 204–209.
 
-[^gracia-2012]: Gracia, Jorge and Lloyd Newton, 2012, “Medieval Theories of the Categories”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/fall2012/entries/medieval-categories/](https://plato.stanford.edu/archives/fall2012/entries/medieval-categories/)>.
+[^gracia-2012]: Gracia, Jorge and Lloyd Newton, 2012, “Medieval Theories of the Categories”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/fall2012/entries/medieval-categories/](../m/medieval-categories.md)>.
 
 [^gracia-2012-2]: Gracia, Jorge J.E. and Daniel Novotný, 2012, “Fundamentals in Suárez’s Metaphysics: Transcendental and Categories”, in Schwartz 2012a: 19–38.
 

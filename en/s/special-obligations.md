@@ -1,4 +1,5 @@
 # Special Obligations
+
 **First published Thu Oct 17, 2002; substantive revision Wed Nov 18, 2026**
 
 *Jeske, Diane, Löschke, Jörg*
@@ -41,7 +42,7 @@ We can make Parfit’s explanation of the distinction between agent-neutral reas
 
 > Agent-Neutral Reason: S’s reason to do or to promote *p* is an agent-neutral reason if and only if, necessarily, for any *Q*, *Q* would also have that reason to do or to promote *p* if *Q* were in a causal position to do or to promote *p*. All other reasons are agent-relative.
 
-It is important to see that an agent could have more than one reason to promote any given state of affairs, some of those reasons being agent-neutral, others agent-relative. Consider Peter’s reasons to buy Mary a dinner that she will enjoy. If enjoyment or pleasure is intrinsically valuable, then Peter will reason R to buy Mary that dinner, where R is grounded or constituted by Mary’s enjoyment of the dinner. If Paul, like Peter, is casually placed so as to be able to provide Mary with that intrinsically valuable enjoyment, then Paul also has reason R to do so. But now suppose that Peter is Mary’s friend. Defenders of special obligations of friendship are likely to claim that Peter also has reason R^{\*} to buy that dinner for Mary, where R^{\*} is generated or grounded or constituted by his friendship with Mary. If Paul is not Mary’s friend, then he does not stand in the friendship relation to her, and so he will not have reason R^{\*} (or any reason of that type) to buy Mary dinner, regardless of his causal placement. Thus, Peter’s reason R^{\*} is an agent-relative reason, whereas R was agent-neutral (for different accounts of the agent-relative/agent-neutral distinction, see also the entry on Reasons for Action: Agent-Neutral vs. Agent-Relative).
+It is important to see that an agent could have more than one reason to promote any given state of affairs, some of those reasons being agent-neutral, others agent-relative. Consider Peter’s reasons to buy Mary a dinner that she will enjoy. If enjoyment or pleasure is intrinsically valuable, then Peter will reason R to buy Mary that dinner, where R is grounded or constituted by Mary’s enjoyment of the dinner. If Paul, like Peter, is casually placed so as to be able to provide Mary with that intrinsically valuable enjoyment, then Paul also has reason R to do so. But now suppose that Peter is Mary’s friend. Defenders of special obligations of friendship are likely to claim that Peter also has reason R<sup>\*</sup> to buy that dinner for Mary, where R<sup>\*</sup> is generated or grounded or constituted by his friendship with Mary. If Paul is not Mary’s friend, then he does not stand in the friendship relation to her, and so he will not have reason R<sup>\*</sup> (or any reason of that type) to buy Mary dinner, regardless of his causal placement. Thus, Peter’s reason R<sup>\*</sup> is an agent-relative reason, whereas R was agent-neutral (for different accounts of the agent-relative/agent-neutral distinction, see also the entry on Reasons for Action: Agent-Neutral vs. Agent-Relative).
 
 Notice that on this definition of agent-neutrality and its correspondent definition of agent-relativity, nearness in space cannot be an ultimate ground of an agent-relative reason. When we think of nearness affecting our moral obligations, it seems that it does so by affecting our causal efficacy in providing aid: we are standing on the bank of a river in which someone is drowning, someone has had a heart attack in the room where we are and we know CPR, etc. In all of these cases, if someone else had been in our spatial position, he or she would have been in our causal position and so would have had the same duty to aid as we do. And spatial position does not seem to have any other significance beyond its effect on causal position. After all, if someone had been further away but able to push a button to activate a machine that would save the one drowning, then she would have had the same duty to aid as we did. (See Orsi 2008 for a discussion of nearness and obligations.)[^orsi-2008]
 
@@ -159,7 +160,7 @@ Many of us assume obligations when we assume professional roles. Philosophy prof
 
 ### 6.4 Compatriots
 
-One type of voluntarist account of special obligations has become familiar from the political context: Locke’s consent theory of political obligations. (See section 4.) Many people seem to understand themselves as having special obligations to their fellow citizens, and various accounts of these obligations have been offered. (See the entries on political obligation, and cosmopolitanism.)
+One type of voluntarist account of special obligations has become familiar from the political context: Locke’s consent theory of political obligations. (See section 4.) Many people seem to understand themselves as having special obligations to their fellow citizens, and various accounts of these obligations have been offered. (See the entries on [political obligation](../p/political-obligation.md), and [cosmopolitanism](../c/cosmopolitanism.md).)
 
 In recent years, more and more attention is being paid to issues of global justice, and, inevitably, discussion has turned to the conflict (or, at least, the apparent conflict) between our duties to our compatriots and our duties to others around the globe, in particular, the global poor. In this literature, the debate is described as being between those who accept associationism and those who accept cosmopolitanism. The former accept that we have associative duties – “duties we owe to people with whom we are associated in some way,” including compatriots (Seglow 2010, 54)[^seglow-2010] – while the latter “regard people’s local allegiance as a parochial obstacle that stands in the way of achieving global distributive justice” (2010, 55). Seglow aims to defend the former, associationist position, while others, such as Caney (2011)[^caney-2011], defend the latter (even while attempting to give at least an instrumental role to associations). Yet others (Moellendorf 2011)[^moellendorf-2011] try to extend the notion of association in such a way that the global economy, for example, grounds associational duties (see Lenard & Moore 2011 for discussion of such views)[^lenard-2011].
 
@@ -227,11 +228,7 @@ We have seen that the issue as to whether we have special obligations is relevan
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=special-obligations). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/special-obligations/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=special-obligations&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/special-obligations/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=special-obligations" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/special-obligations/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=special-obligations&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/special-obligations/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -239,7 +236,7 @@ We have seen that the issue as to whether we have special obligations is relevan
 
 ## Related Entries
 
-consequentialism | contract law, philosophy of | impartiality | justice | personal identity | political obligation | value: intrinsic vs. extrinsic
+[consequentialism](../c/consequentialism.md) | [contract law, philosophy of](../c/contract-law.md) | [impartiality](../i/impartiality.md) | [justice](../j/justice.md) | [personal identity](../i/identity-personal.md) | [political obligation](../p/political-obligation.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md)
 
 ## Notes（原文脚注）
 

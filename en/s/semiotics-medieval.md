@@ -1,4 +1,5 @@
 # Medieval Semiotics
+
 **First published Fri Dec 19, 2003; substantive revision Wed May 11, 2011**
 
 *Meier-Oeser, Stephan*
@@ -63,22 +64,22 @@ In direct opposition to this commonly accepted manner of presentation, Bacon lay
 
 Bacon presents a detailed classification of signs[^note-24] by taking up, combining, and modifying elements of several prior sign typologies. The division of the two main classes of natural and given signs is taken from Augustine, the distinction between necessary and probable signs is borrowed from Aristotle (an. pr. II, 27, 70a3-b5), and their subdivision according to their temporal reference is a traditional element in the theories of the sacramental sign.[^note-25]
 
-- 1. NATURAL SIGNS
-- 1.1 signifying by inference, concomitance, consequence
-- 1.1.1 signifying necessarily
-- 1.1.1.1 signifying something present (large extremeties → strength)
-- 1.1.1.2 signifying something past (lactation → birth of a child)
-- 1.1.1.3 signifying something future (dawn → imminent sunrise)
-- 1.1.2 signifying with probability
-- 1.1.2.1 signifying sth. present (to be a mother → love)
-- 1.1.2.2 signifying sth. past (wet ground → previous rain)
-- 1.1.2.3 signifying sth. future (red sky in the morning → rain)
-- 1.2 signifying by configuration and likeness (images, pictures, species of colour)
-- 1.3 signifying by causality (tracks → animal)
-- 2. SIGNS GIVEN AND DIRECTED BY A SOUL
-- 2.1 signifying instinctively without deliberation (sigh → pain; laughter → joy)
-- 2.2 signifying with deliberation (words)
-- 2.3 interjections
+* 1\. NATURAL SIGNS
+* 1.1 signifying by inference, concomitance, consequence
+* 1.1.1 signifying necessarily
+* 1.1.1.1 signifying something present (large extremeties → strength)
+* 1.1.1.2 signifying something past (lactation → birth of a child)
+* 1.1.1.3 signifying something future (dawn → imminent sunrise)
+* 1.1.2 signifying with probability
+* 1.1.2.1 signifying sth. present (to be a mother → love)
+* 1.1.2.2 signifying sth. past (wet ground → previous rain)
+* 1.1.2.3 signifying sth. future (red sky in the morning → rain)
+* 1.2 signifying by configuration and likeness (images, pictures, species of colour)
+* 1.3 signifying by causality (tracks → animal)
+* 2\. SIGNS GIVEN AND DIRECTED BY A SOUL
+* 2.1 signifying instinctively without deliberation (sigh → pain; laughter → joy)
+* 2.2 signifying with deliberation (words)
+* 2.3 interjections
 
 The general class of natural signs signifying unintentionally by their essence (1) is divided according to the relation between a sign and its significate into the three subclasses of (1.1) inferential signs based on a more or less constant concomitance of sign and significate, (1.2) iconic signs, based on similarity in appearance, and (1.3) signs based on a causal relation between the sign and the signified thing. The signs of inference (*illatio*) are subdivided into (1.1.1) necessary and (1.1.2) probable signs, both of which are further differentiated according to the three possible directions of temporal reference (present, past, future). Bacon gives to understand that he takes inferential and iconic signs to be signs more properly than the members of third class, i.e., signs based on a causal relation (later in the *Compendium studii theologiae* he will drop this class entirely). He justifies this by pointing to the fundamental difference between sign relations and causal relation: whereas sign relations are necessarily constituted by an interpreter, causal relations exist independently of any such one alone by reason of the order of nature.[^note-26]
 
@@ -158,11 +159,7 @@ Whereas in Western Europe, under the growing influence of humanism, the scholast
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=semiotics-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/semiotics-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=semiotics-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/semiotics-medieval/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=semiotics-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/semiotics-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=semiotics-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/semiotics-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -170,7 +167,7 @@ Whereas in Western Europe, under the growing influence of humanism, the scholast
 
 ## Related Entries
 
-mental representation: in medieval philosophy | Ockham [Occam], William | Peirce, Charles Sanders | Thomas of Erfurt
+[mental representation: in medieval philosophy](../r/representation-medieval.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Thomas of Erfurt](../e/erfurt.md)
 
 ## Notes（原文脚注）
 

@@ -2,26 +2,26 @@
 
 > （《social-ontology》词条补充材料，源：plato.stanford.edu/entries/social-ontology/history.html）
 
-#### Supplement to Social Ontology
+## Supplement to Social Ontology
 
 ## Social ontology: History
 
 This is a supplementary document to the entry Social Ontology. The bibliography for this supplement is included in the main entry’s bibliography.
 
-- A.1 Ancient Philosophers on Nature Versus Agreement
-- A.2 Early Modern Debates on the Sources of Social Entities
-- A.2.1 Hobbes: the commonwealth as a product of covenants
-- A.2.2 Pufendorf and Hume: products of convention
-- A.2.3 Filmer and Locke: products of God and Nature
-- A.2.4 Locke: products of the individual mind
-- A.2.5 The implicit distinction between constituents and sources
-- A.3 Individuals, Aggregates, and Wholes
-- A.3.1 Aggregates and social order
-- A.3.2 Culture and holism
-- A.3.3 Crowds and social facts
-- A.4 The Construction of Social Categories
-- A.4.1 Marxism and reification
-- A.4.2 Historical construction and genealogies of social categories
+* A.1 Ancient Philosophers on Nature Versus Agreement
+* A.2 Early Modern Debates on the Sources of Social Entities
+* A.2.1 Hobbes: the commonwealth as a product of covenants
+* A.2.2 Pufendorf and Hume: products of convention
+* A.2.3 Filmer and Locke: products of God and Nature
+* A.2.4 Locke: products of the individual mind
+* A.2.5 The implicit distinction between constituents and sources
+* A.3 Individuals, Aggregates, and Wholes
+* A.3.1 Aggregates and social order
+* A.3.2 Culture and holism
+* A.3.3 Crowds and social facts
+* A.4 The Construction of Social Categories
+* A.4.1 Marxism and reification
+* A.4.2 Historical construction and genealogies of social categories
 
 ### A.1 Ancient Philosophers on Nature Versus Agreement
 
@@ -65,7 +65,7 @@ Locke’s *Two Treatises on Government* (1689) sharply criticize Filmer and prov
 
 #### A.2.4 Locke: products of the individual mind
 
-Locke’s theory of “nominal essence” is important for a number of contemporary approaches to social ontology, even though Locke does not himself associate nominal essences with the social world in particular. A nominal essence is a definition of a species or sort of thing, which people assemble in their minds out of ideas. Individuals generate these definitions when they observe things in the world and classify them according to their apparent similarities. For instance, a person might observe different marital statuses among men, and use those observed qualities to define the sort or species *bachelor.* The essential conditions for something to be a bachelor, for that person, are just what the person has defined them to be: that person’s species *bachelor* is “the workmanship of the understanding” (see the entry on Locke on real essences). In Locke’s view, all sorts or species have nominal essences: he does not single out those things that are products of people or society. Several contemporary philosophers, however, distinguish natural kinds (e.g., *water, gold*) from non-natural kinds (e.g., *bachelor, nation*), and employ a Locke-style approach with regard to the non-natural kinds. (See Schwartz 1980, Abbott 1989, Marconi 2013. Debates on this were sparked by Kripke 1972 and Putnam 1975. Putnam 1975 and Kornblith 1980 oppose the nominal kinds approach.)
+Locke’s theory of “nominal essence” is important for a number of contemporary approaches to social ontology, even though Locke does not himself associate nominal essences with the social world in particular. A nominal essence is a definition of a species or sort of thing, which people assemble in their minds out of ideas. Individuals generate these definitions when they observe things in the world and classify them according to their apparent similarities. For instance, a person might observe different marital statuses among men, and use those observed qualities to define the sort or species *bachelor.* The essential conditions for something to be a bachelor, for that person, are just what the person has defined them to be: that person’s species *bachelor* is “the workmanship of the understanding” (see the entry on [Locke on real essences](../r/real-essence.md)). In Locke’s view, all sorts or species have nominal essences: he does not single out those things that are products of people or society. Several contemporary philosophers, however, distinguish natural kinds (e.g., *water, gold*) from non-natural kinds (e.g., *bachelor, nation*), and employ a Locke-style approach with regard to the non-natural kinds. (See Schwartz 1980, Abbott 1989, Marconi 2013. Debates on this were sparked by Kripke 1972 and Putnam 1975. Putnam 1975 and Kornblith 1980 oppose the nominal kinds approach.)
 
 Nominal essences, in Locke’s approach, are generated mentalistically: they are formed from the association of ideas in the mind. Moreover, they are generated individualistically: a nominal essence defined by any given person is fully defined by that person’s own mental states. Although two people might have the same definition for *bachelor,* the species for each person is the product of that person’s own ideas. In this sense, Locke’s approach is not social: it takes a nominal essence to be the product of an individual’s own mental states.
 

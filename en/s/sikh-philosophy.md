@@ -1,4 +1,5 @@
 # Sikh Philosophy
+
 **First published Thu Feb 12, 2026**
 
 *Mandair, Arvind-Pal S.*
@@ -13,8 +14,8 @@ Although Sikh elites internalised this classification of ‘gurmat as religion�
 
 This section outlines the development of Sikh philosophy from Indic sources, the streams of exegetical literature, to the formation of ‘Sikh Philosophy’ as a field of modern knowledge linked to broader fields such as world philosophies, global philosophies of religion, and the more specialised field of Sikh studies. What remains relatively constant in the passage from premodern sources and their translations into modern Sikh philosophy is the axial concept *gurmat*, which connects past to present knowledge formations, and also provides a cohesiveness to Sikh thought and practice from the sixteenth century to the modern period. Despite its centrality to Sikh thought, however, recent interpretations of *gurmat* have tended to conflate the meaning and function of *gurmat* with ‘doctrine’ conceived in a broadly Christian theological sense. One scholar, for example, argues that the term *gurmat* connotes “the Gurus’ view or doctrine that is at the same time a living practice among Sikhs” (Pashaura Singh 2014: 225). Though seemingly innocuous, the conflation of *gurmat* with ‘doctrine’ is not only indicative of a shift from earlier renderings of *gurmat*, it also has implications for the range and function of Sikh philosophy. This point can be illustrated by tracking how *gurmat* was understood in the late nineteenth and early twentieth centuries, for example, in the work of philosopher-theologians such as Kahn Singh Nabha, whose authoritative work Gurśabad Ratnākar Mahānkōsh defines *gurmat* in various ways:
 
-- “*satguru* *da siddhānt*” - the right outcome of the *satguru*’s instruction;
-- *“guru da thapiā dharam da niyam”* – the established/foundational principle of the Guru’s teaching. (Nabha 1981: 418)[^nabha-1981]
+* “*satguru* *da siddhānt*” - the right outcome of the *satguru*’s instruction;
+* *“guru da thapiā dharam da niyam”* – the established/foundational principle of the Guru’s teaching. (Nabha 1981: 418)[^nabha-1981]
 
 The key term in these explanations is *satguru*, which, in the broader context of Indian thought, simply refers to any preceptor capable to delivering higher spiritual instruction: *utam updēsh dein valā achāryā* (Nabha 1931: 146). In the context of Sikh thought, however, *satguru* refers more specifically to the authority of Guru Nanak himself. As Nabha states, *satguru* is “Sri Guru Nanak Dev” (Nabha 1931: 146) and further emphasises the function of *satguru* in relation to *gurmat* by highlighting the relationship between mind, self, and individuation:
 
@@ -206,11 +207,7 @@ The main body of the SGGS (pp. 14–1353) is a vast collection of around 6000 hy
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sikh-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sikh-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sikh-philosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sikh-philosophy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sikh-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sikh-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sikh-philosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sikh-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -218,7 +215,7 @@ The main body of the SGGS (pp. 14–1353) is a vast collection of around 6000 hy
 
 ## Related Entries
 
-culture | ethics: virtue
+[culture](../c/culture.md) | [ethics: virtue](../e/ethics-virtue.md)
 
 ## Notes（原文脚注）
 

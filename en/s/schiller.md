@@ -1,4 +1,5 @@
 # Friedrich Schiller
+
 **First published Fri Apr 21, 2017; substantive revision Fri Apr 11, 2025**
 
 *Moland, Lydia L.*
@@ -221,21 +222,17 @@ Since his death, Schiller’s thought has steadily influenced some of philosophy
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schiller). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schiller/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schiller&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/schiller/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schiller" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schiller/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schiller&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/schiller/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Friedrich Schiller](http://www.zeno.org/Literatur/M/Schiller,+Friedrich), at zeno.org
-- [Deutsche Schillergesellschaft](http://www.dla-marbach.de/ueber-uns/traegerverein-dsg/)
-- [The German Schiller Association](https://www.dla-marbach.de/en/informationen/about-us/the-german-schiller-association/) English version of the Deutsche Schillergesellschaft web pages.
+* [Friedrich Schiller](http://www.zeno.org/Literatur/M/Schiller,+Friedrich), at zeno.org
+* [Deutsche Schillergesellschaft](http://www.dla-marbach.de/ueber-uns/traegerverein-dsg/)
+* [The German Schiller Association](https://www.dla-marbach.de/en/informationen/about-us/the-german-schiller-association/) English version of the Deutsche Schillergesellschaft web pages.
 
 ## Related Entries
 
-aesthetics: 19th Century Romantic | aesthetics: German, in the 18th century | beauty | Hegel, Georg Wilhelm Friedrich: aesthetics | Humboldt, Wilhelm von | Kant, Immanuel: aesthetics and teleology | Novalis [Georg Friedrich Philipp von Hardenberg] | Schlegel, August Wilhelm von
+[aesthetics: 19th Century Romantic](../a/aesthetics-19th-romantic.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [beauty](../b/beauty.md) | [Hegel, Georg Wilhelm Friedrich: aesthetics](../h/hegel-aesthetics.md) | [Humboldt, Wilhelm von](../w/wilhelm-humboldt.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Novalis \[Georg Friedrich Philipp von Hardenberg\]](../n/novalis.md) | [Schlegel, August Wilhelm von](../s/schlegel-aw.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Scientific Progress
+
 **First published Tue Oct 1, 2002; substantive revision Mon Jan 22, 2024**
 
 *Niiniluoto, Ilkka*
@@ -179,11 +180,11 @@ If evidence $e$ entails some $h_{j}$ in $B$, or makes $h_{j}$ completely certain
 
 The truthlikeness function $Tr$ allows us to define an absolute concept of *real progress*:
 
-- (RP) Step from $g$ to $g'$ is progressive if and only if $Tr(g, h^*) \lt Tr(g', h^*)$,
+* (RP) Step from $g$ to $g'$ is progressive if and only if $Tr(g, h^*) \lt Tr(g', h^*)$,
 
 and the expected truthlikeness function $ver$ gives the relative concept of *estimated progress*:
 
-- (EP) Step from $g$ to $g'$ seems progressive on evidence $e$ if and only if $ver(g\mid e) \lt ver(g'\mid e)$.
+* (EP) Step from $g$ to $g'$ seems progressive on evidence $e$ if and only if $ver(g\mid e) \lt ver(g'\mid e)$.
 
 (Cf. Niiniluoto 1980.)[^niiniluoto-1980] According to definition RP, it is meaningful to say that one theory $g'$ satisfies better the cognitive goal of answering problem $B$ than another theory $g$. This is an absolute standard of scientific progress in the sense of Section 2.5. Definition EP shows how claims of progress can be fallibly evaluated on the basis of evidence: if $ver(g\mid e) \lt ver(g'\mid e)$, it is rational to claim on evidence $e$ that the step from $g$ to $g'$ in fact is progressive. This claim may of course be mistaken, since estimation of progress is relative to two factors: the available evidence $e$ and the probability measure $P$ employed in the definition of $ver$. Both evidence $e$ and the epistemic probabilities $P(h_{i}\mid e)$ may mislead us. In this sense, the problem of estimating verisimilitude is as difficult as the problem of induction.
 
@@ -235,11 +236,7 @@ Finally, Rowbottom (2023)[^rowbottom-2023] has advanced meta-normative relativis
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-progress). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scientific-progress/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scientific-progress&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scientific-progress/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-progress" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scientific-progress/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scientific-progress&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scientific-progress/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -247,7 +244,7 @@ Finally, Rowbottom (2023)[^rowbottom-2023] has advanced meta-normative relativis
 
 ## Related Entries
 
-incommensurability: of scientific theories | Kuhn, Thomas | logic: of belief revision | Popper, Karl | progress | realism: and theory change in science | scientific discovery | scientific explanation: 20th century theories | scientific realism | scientific revolutions | truthlikeness
+[incommensurability: of scientific theories](../i/incommensurability.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [Popper, Karl](../p/popper.md) | [progress](../p/progress.md) | [realism: and theory change in science](../r/realism-theory-change.md) | scientific discovery | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific realism](../s/scientific-realism.md) | [scientific revolutions](../s/scientific-revolutions.md) | [truthlikeness](../t/truthlikeness.md)
 
 [^alai-2014]: Alai, M., 2014, “Novel Predictions and the No Miracle Argument ,” *Erkenntnis*, 79: 297–326.
 
@@ -445,7 +442,7 @@ incommensurability: of scientific theories | Kuhn, Thomas | logic: of belief rev
 
 [^oddie-1986]: Oddie, G., 1986, *Likeness to Truth*, Dordrecht: D. Reidel.
 
-[^oddie-2022]: Oddie, G. and Cevolani, G., 2022, “Truthlikeness,” *The Stanford Encyclopedia of Philosophy* (Winter 2022 edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/truthlikeness/](https://plato.stanford.edu/archives/win2022/entries/truthlikeness/)>.
+[^oddie-2022]: Oddie, G. and Cevolani, G., 2022, “Truthlikeness,” *The Stanford Encyclopedia of Philosophy* (Winter 2022 edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/truthlikeness/](../t/truthlikeness.md)>.
 
 [^park-2017]: Park, S., 2017, “Does Scientific Progress Consist in Increasing Knowledge or Understanding?,” *Journal for General Philosophy of Science*, 48: 569–579.
 

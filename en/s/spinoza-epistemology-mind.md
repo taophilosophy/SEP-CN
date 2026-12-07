@@ -1,4 +1,5 @@
 # Spinoza’s Epistemology and Philosophy of Mind
+
 **First published Mon Jan 10, 2022; substantive revision Wed Apr 22, 2026**
 
 *Hübner, Karolina*
@@ -153,7 +154,7 @@ To fend off this objection Spinoza must find a way of explaining the possibility
 
 The obvious question this reconstruction of Spinoza’s account raises is why, in cases of mental conflict, in which certain ideas “exclude” other ideas, should one of these ideas ultimately prevail? As Diane Steinberg notes, Spinoza cannot have in mind a purely *logical* inconsistency or contradiction between ideas, since this doesn’t yet give us a reason to nonarbitrarily prefer one idea over another (2003). The psychology of “exclusion” must thus involve not merely logical incompatibility of contents, but something that would asymmetrically tip the scales in favor of one idea or another. Commentators have proposed that greater causal *power* as the best candidate for this role: the winning idea is the idea with more power to continue existing and to produce further ideas (in short, greater power to “strive” [E3p7]), or greater power to determine the mind’s activity or causal power as a whole (e.g. Della Rocca 2003; J. Steinberg 2018b)[^steinberg-2018b].
 
-(On affirmation, will and excluding ideas see also 3.2.2. On “fictions”, see e.g. Barry 2019, 2021, D. Garrett 2018: ch. 5, J. Steinberg 2018b; on striving, see e.g. Carriero 2011, Kisner 2011, LeBuffe 2010, Viljanen 2011, Youpa 2020 and entry on Spinoza’s psychological theory.)[^barry-2019][^barry-2021][^carriero-2011][^carriero-2020][^garrett-2018][^kisner-2011][^lebuffe-2010][^steinberg-2018b][^viljanen-2011][^youpa-2020]
+(On affirmation, will and excluding ideas see also 3.2.2. On “fictions”, see e.g. Barry 2019, 2021, D. Garrett 2018: ch. 5, J. Steinberg 2018b; on striving, see e.g. Carriero 2011, Kisner 2011, LeBuffe 2010, Viljanen 2011, Youpa 2020 and entry on [Spinoza’s psychological theory](../s/spinoza-psychological.md).)
 
 ## 3. Epistemology
 
@@ -309,11 +310,7 @@ Arguably, this is not how Spinoza understands the eternal part of the mind. The 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-epistemology-mind). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spinoza-epistemology-mind/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spinoza-epistemology-mind&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/spinoza-epistemology-mind/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-epistemology-mind" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spinoza-epistemology-mind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spinoza-epistemology-mind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/spinoza-epistemology-mind/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -321,7 +318,7 @@ Arguably, this is not how Spinoza understands the eternal part of the mind. The 
 
 ## Related Entries
 
-emotion: 17th and 18th century theories of | panpsychism | principle of sufficient reason | Spinoza, Baruch | Spinoza, Baruch: modal metaphysics | Spinoza, Baruch: physical theory | Spinoza, Baruch: political philosophy | Spinoza, Baruch: psychological theory | Spinoza, Baruch: theory of attributes
+[emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [panpsychism](../p/panpsychism.md) | [principle of sufficient reason](../s/sufficient-reason.md) | [Spinoza, Baruch](../s/spinoza.md) | [Spinoza, Baruch: modal metaphysics](../s/spinoza-modal.md) | [Spinoza, Baruch: physical theory](../s/spinoza-physics.md) | [Spinoza, Baruch: political philosophy](../s/spinoza-political.md) | [Spinoza, Baruch: psychological theory](../s/spinoza-psychological.md) | [Spinoza, Baruch: theory of attributes](../s/spinoza-attributes.md)
 
 [^spinoza-1925]: *Spinoza Opera* [**G**], edited by Carl Gebhardt, 5 volumes, Heidelberg: Carl Winters, 1925, 1972, 1987.
 

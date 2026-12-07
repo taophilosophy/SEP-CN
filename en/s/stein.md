@@ -1,4 +1,5 @@
 # Edith Stein
+
 **First published Wed Mar 18, 2020; substantive revision Wed May 8, 2024**
 
 *Szanto, Thomas, Moran, Dermot*
@@ -390,22 +391,18 @@ Throughout this article the consulted English translations, which are often misl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stein). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/stein/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=stein&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/stein/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stein" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/stein/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=stein&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/stein/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The International Association for the Study of the Philosophy of Edith Stein](http://www.edithsteincircle.com/) (IASPES)
-- [The Edith-Stein-Gesellschaft Deutschland (The Edith Stein Society Germany)](https://www.edith-stein.eu/)
-- [A Bibliography of English Language Commentaries on the Philosophy of Edith Stein](http://mural.maynoothuniversity.ie/1554/1/MPP_2008_Stein_~Bib_HG.pdf) (until 2008) [PDF]
-- [Jahrbuch für Philosophie und phänomenologische Forschung](http://www.ophen.org/CollView.php?coll=327&content=1) (Yearbook for Philosophy and Phenomenological Research), founded in 1912 by Edmund Husserl, hosted at The Open Commons of Phenomenology, with two key works of Stein in German
+* [The International Association for the Study of the Philosophy of Edith Stein](http://www.edithsteincircle.com/) (IASPES)
+* [The Edith-Stein-Gesellschaft Deutschland (The Edith Stein Society Germany)](https://www.edith-stein.eu/)
+* [A Bibliography of English Language Commentaries on the Philosophy of Edith Stein](http://mural.maynoothuniversity.ie/1554/1/MPP_2008_Stein_~Bib_HG.pdf) (until 2008) [PDF]
+* [Jahrbuch für Philosophie und phänomenologische Forschung](http://www.ophen.org/CollView.php?coll=327&content=1) (Yearbook for Philosophy and Phenomenological Research), founded in 1912 by Edmund Husserl, hosted at The Open Commons of Phenomenology, with two key works of Stein in German
 
 ## Related Entries
 
-Aquinas, Thomas | emotion | Heidegger, Martin | Husserl, Edmund | Ingarden, Roman | intentionality: collective | other minds | personalism | phenomenology | phenomenology: of the Munich and Göttingen Circles | Reinach, Adolf | Scheler, Max | social ontology
+[Aquinas, Thomas](../a/aquinas.md) | [emotion](../e/emotion.md) | [Heidegger, Martin](../h/heidegger.md) | [Husserl, Edmund](../h/husserl.md) | [Ingarden, Roman](../i/ingarden.md) | [intentionality: collective](../c/collective-intentionality.md) | [other minds](../o/other-minds.md) | [personalism](../p/personalism.md) | [phenomenology](../p/phenomenology.md) | [phenomenology: of the Munich and Göttingen Circles](../p/phenomenology-mg.md) | [Reinach, Adolf](../r/reinach.md) | [Scheler, Max](../s/scheler.md) | [social ontology](../s/social-ontology.md)
 
 ### Acknowledgments
 
@@ -665,7 +662,7 @@ We are very grateful to James Jardine, Lucy Osler, Alessandro Salice, and an ano
 
 [^schuhmann-1993]: Schuhmann, Karl, 1993, “Edith Stein und Adolf Reinach”, in Fetz, Rath, and Schulz 1993: 53–88.
 
-[^schweikard-2013]: Schweikard, David P. and Hans Bernhard Schmid, 2013, “Collective Intentionality”, in *The Stanford Encyclopedia of Philosophy* (Summer 2013), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/sum2013/entries/collective-intentionality/](https://plato.stanford.edu/archives/sum2013/entries/collective-intentionality/)>
+[^schweikard-2013]: Schweikard, David P. and Hans Bernhard Schmid, 2013, “Collective Intentionality”, in *The Stanford Encyclopedia of Philosophy* (Summer 2013), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/sum2013/entries/collective-intentionality/](../c/collective-intentionality.md)>
 
 [^shum-2012]: Shum, Peter, 2012, “Edith Stein and the Problem of Empathy: Locating Ascription and a Structural Relation to Picture Consciousness”, *Journal of the British Society for Phenomenology*, 43(2): 178–194. doi:10.1080/00071773.2012.11006766
 

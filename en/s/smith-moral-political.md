@@ -1,4 +1,5 @@
 # Adam Smith’s Moral and Political Philosophy
+
 **First published Fri Feb 15, 2013; substantive revision Thu May 29, 2025**
 
 *Fleischacker, Samuel*
@@ -137,22 +138,18 @@ Smith has an account of the nature of moral judgment, and its development, that 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=smith-moral-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/smith-moral-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=smith-moral-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/smith-moral-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=smith-moral-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/smith-moral-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=smith-moral-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/smith-moral-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [An Inquiry Into the Nature and Causes of the Wealth of Nations](http://www.gutenberg.org/files/3300/3300-h/3300-h.htm), online version of Smith’s treatise at gutenberg.org.
-- [The Theory of Moral Sentiments](http://www.econlib.org/library/Smith/smMSCover.html), online version of Smith’s treatise.
-- [International Adam Smith Society](http://smithsociety.org/).
-- [Eighteenth Century Scottish Studies Society](http://www.ecsss.org/).
+* [An Inquiry Into the Nature and Causes of the Wealth of Nations](http://www.gutenberg.org/files/3300/3300-h/3300-h.htm), online version of Smith’s treatise at gutenberg.org.
+* [The Theory of Moral Sentiments](http://www.econlib.org/library/Smith/smMSCover.html), online version of Smith’s treatise.
+* [International Adam Smith Society](http://smithsociety.org/).
+* [Eighteenth Century Scottish Studies Society](http://www.ecsss.org/).
 
 ## Related Entries
 
-Butler, Joseph: moral philosophy | economics: in early modern philosophy | Hume, David | Hutcheson, Francis | libertarianism | moral sentimentalism | Scottish Philosophy: in the 18th Century
+[Butler, Joseph: moral philosophy](../b/butler-moral.md) | [economics: in early modern philosophy](../e/economics-early-modern.md) | [Hume, David](../h/hume.md) | [Hutcheson, Francis](../h/hutcheson.md) | [libertarianism](../l/libertarianism.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md)
 
 [^clarke-1703]: Clarke, Samuel, 1703, *A Discourse of Natural Religion*, excerpted in D.D. Raphael, *British Moralists 1650–1800*, Indianapolis: Hackett, 1991, vol. I.
 

@@ -1,4 +1,5 @@
 # *Sophismata*
+
 **First published Sun Sep 30, 2001; substantive revision Thu Aug 31, 2023**
 
 *Pironet, Fabienne, Spruyt, Joke*
@@ -104,16 +105,16 @@ Discussions of *sophismata* were used to disentangle problems of logic and gramm
 
 As seen above, logical *sophismata* are closely connected to discussions of syncategoremata. The aim of these discussions is to determine the truth-value of a particular sentence containing (a) syncategorematic word(s), or the truth-value of some other problematic sentence (including, for example, sentences involving self-reference), but also to delve into specific topics exemplified in a *sophisma*, such as:
 
-- the syntactic and semantic properties of terms (including the difference between what a term signifies, and what it stands for) in sentences such as ‘Every man sees every man’, ‘You are a donkey’, and ‘I promise you a horse’; we could compare these kinds of discussions to modern discussions of sentences such as ‘The morning star is the evening star’;
-- quantification and existential import, as in the sentence ‘Every phoenix is’;
-- the logic of negation and “infinite” words, as in the sentences, ‘Nothing and a chimaera are brothers’, ‘Nothing is nothing’, and ‘If nothing is, something is’;
-- the problem of universals, as in ‘Man is a species’ and ‘Man is of necessity an animal’;
-- the composite and divided senses of a sentence and the scope of modal operators, as in ‘The white can be black’ and ‘Every man is of necessity an animal’, etc.;
-- the truth conditions of a *dictum*, as in ‘You know whether of the one who is lying it is false that Socrates is he’;
-- scope distinctions in negations, as in ‘No one running you are a donkey’;
-- scope distinctions in a conditional containing a distributive sign (quantifier), as in ‘Nothing true if Socrates is running is antecedent to Plato running’;
-- the truth value of conditional sentences containing an impossible antecedent, such as ‘If you know you are a stone, you do not know you are a stone’;
-- the nature of necessity and possibility, as in sentences such as ‘The soul of the Antichrist of necessity will be’, ‘Every grammarian is of necessity a man’, and ‘It is possible that every man is an animal’, etc.
+* the syntactic and semantic properties of terms (including the difference between what a term signifies, and what it stands for) in sentences such as ‘Every man sees every man’, ‘You are a donkey’, and ‘I promise you a horse’; we could compare these kinds of discussions to modern discussions of sentences such as ‘The morning star is the evening star’;
+* quantification and existential import, as in the sentence ‘Every phoenix is’;
+* the logic of negation and “infinite” words, as in the sentences, ‘Nothing and a chimaera are brothers’, ‘Nothing is nothing’, and ‘If nothing is, something is’;
+* the problem of universals, as in ‘Man is a species’ and ‘Man is of necessity an animal’;
+* the composite and divided senses of a sentence and the scope of modal operators, as in ‘The white can be black’ and ‘Every man is of necessity an animal’, etc.;
+* the truth conditions of a *dictum*, as in ‘You know whether of the one who is lying it is false that Socrates is he’;
+* scope distinctions in negations, as in ‘No one running you are a donkey’;
+* scope distinctions in a conditional containing a distributive sign (quantifier), as in ‘Nothing true if Socrates is running is antecedent to Plato running’;
+* the truth value of conditional sentences containing an impossible antecedent, such as ‘If you know you are a stone, you do not know you are a stone’;
+* the nature of necessity and possibility, as in sentences such as ‘The soul of the Antichrist of necessity will be’, ‘Every grammarian is of necessity a man’, and ‘It is possible that every man is an animal’, etc.
 
 #### 2.3.2 Physical *Sophismata*
 
@@ -161,26 +162,22 @@ The bibliography for this entry is far from exhaustive. Most of the logical and 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sophismata). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sophismata/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sophismata&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sophismata/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sophismata" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sophismata/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sophismata&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sophismata/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- William Heytesbury: *Sophismata* (working text of the Latin):
-- [Part 1](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Heytesbury/W_Heytesbury_Sophismata_Part1.pdf)
-- [Part 2](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Heytesbury/W_Heytesbury_Sophismata_Part2.pdf) transcribed by Fabienne Pironet.
-- William Heytesbury and Robert Alyngton: Tractatus *Juxta hunc textum*
-- [Introduction](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Juxta/Juxta_Introduction.pdf) (PDF) (in French) by Fabienne Pironet
-- [Juxta hunc textum](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Juxta/Heytesbury.pdf) (PDF) (Heytesbury)
-- [Juxta hunc textum](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Juxta/Alyngton_mss.pdf) (PDF) (Alyngton)
-- [Paul Spade’s Mediaeval Logic and Philosophy page site.](http://pvspade.com/Logic/)
+* William Heytesbury: *Sophismata* (working text of the Latin):
+* [Part 1](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Heytesbury/W_Heytesbury_Sophismata_Part1.pdf)
+* [Part 2](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Heytesbury/W_Heytesbury_Sophismata_Part2.pdf) transcribed by Fabienne Pironet.
+* William Heytesbury and Robert Alyngton: Tractatus *Juxta hunc textum*
+* [Introduction](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Juxta/Juxta_Introduction.pdf) (PDF) (in French) by Fabienne Pironet
+* [Juxta hunc textum](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Juxta/Heytesbury.pdf) (PDF) (Heytesbury)
+* [Juxta hunc textum](http://ddata.over-blog.com/xxxyyy/4/07/38/29/Textes-Philomed/Juxta/Alyngton_mss.pdf) (PDF) (Alyngton)
+* [Paul Spade’s Mediaeval Logic and Philosophy page site.](http://pvspade.com/Logic/)
 
 ## Related Entries
 
-Buridan, John [Jean] | Burley [Burleigh], Walter | Heytesbury, William | insolubles [= *insolubilia*] | Kilvington, Richard | Richard the Sophister [*Ricardus Sophista, Magister abstractionum*] | terms, properties of: medieval theories of
+[Buridan, John \[Jean\]](../b/buridan.md) | [Burley \[Burleigh\], Walter](../b/burley.md) | [Heytesbury, William](../h/heytesbury.md) | [insolubles \[= *insolubilia*\]](../i/insolubles.md) | [Kilvington, Richard](../k/kilvington.md) | [Richard the Sophister \[*Ricardus Sophista, Magister abstractionum*\]](../r/richard-sophister.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md)
 
 [^sophismata-1940]: The study of “sophismatic works” began around 1940 with Grabmann’s *Die Sophismatalitteratur des 12. und 13. Jahrhunderts*, and much research has been done in the last two decades. In 2010 *The Catalogue of 13th Century ‘sophismata’* (Ebbesen and Goubier) became available, which contains a host of information about recent scholarship in the field of *sophismata* (Ebbesen and Goubier 2010, vol. I, pp. 7–9). It also lists all the editions of *sophismata* literature available up to that date, as well as all the manuscripts the compilers had managed to investigate. It is an invaluable source of information for those wishing to continue the research of *sophismata*. There are still many texts to read, edit, and analyze.
 

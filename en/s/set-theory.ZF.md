@@ -2,7 +2,7 @@
 
 > （《set-theory》词条补充材料，源：plato.stanford.edu/entries/set-theory/ZF.html）
 
-#### Supplement to Set Theory
+## Supplement to Set Theory
 
 ## Zermelo-Fraenkel Set Theory (ZF)
 

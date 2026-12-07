@@ -2,7 +2,7 @@
 
 > （《spacetime-convensimul》词条补充材料，源：plato.stanford.edu/entries/spacetime-convensimul/transport-clocks.html）
 
-#### Supplement to Conventionality of Simultaneity
+## Supplement to Conventionality of Simultaneity
 
 ## Transport of Clocks
 

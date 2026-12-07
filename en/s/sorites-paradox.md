@@ -1,4 +1,5 @@
 # Sorites Paradox
+
 **First published Fri Jan 17, 1997; substantive revision Tue Aug 26, 2025**
 
 *Raffman, Diana, Hyde, Dominic*
@@ -11,15 +12,15 @@ The same form of reasoning is familiar in everyday life. Dorothy Edgington obser
 
 The puzzle can be expressed as an argument most simply using *modus ponens*:
 
-- 1 grain of wheat does not make a heap.
-- If 1 grain doesn’t make a heap, then 2 grains don’t.
-- If 2 grains don’t make a heap, then 3 grains don’t.
-- …
-- If 999,999 grains don’t make a heap, then 1 million grains don’t.
+* 1 grain of wheat does not make a heap.
+* If 1 grain doesn’t make a heap, then 2 grains don’t.
+* If 2 grains don’t make a heap, then 3 grains don’t.
+* …
+* If 999,999 grains don’t make a heap, then 1 million grains don’t.
 
 Therefore,
 
-- 1 million grains don’t make a heap.
+* 1 million grains don’t make a heap.
 
 The argument is a paradox because apparently impeccable reasoning from apparently impeccable premises yields a falsehood. The argument can be run equally in the opposite direction, from the premise that one million grains make a heap: if one million grains make a heap, then one million less one grain make a heap; and if one million less one grain make a heap, then one million less two grains make a heap; etc. It follows, absurdly, that even a single grain makes a heap. Thus soritical reasoning appears to show both that no number of grains make a heap and that any number of grains make a heap.
 
@@ -80,7 +81,7 @@ In what follows, we consider the major philosophical treatments of the sorites a
 
 ### 3.1 Ideal Language Approaches
 
-Committed as Frege and Russell (see entries on Gottlob Frege and Bertrand Russell) were to ideal language doctrines, it is not surprising to find them pursuing a type (1) response to the paradox (e.g., Frege 1903[1960, 2019], Geach and Black 1952, Russell 1923)[^frege-1903][^russell-1923]. A key attribute of the ideal language is said to be its precision; hence the vagueness of natural language, including all soritical terms, is a defect to be eliminated. If that’s right, then contrary to what many theorists believe, soritical terms cannot be marshalled to challenge classical logic. Logic simply does not apply to them. Echoing this response, Quine contends that although eliminating vague terms may incur some cost to ordinary ways of talking, it’s a cost worth paying insofar as it allows us to preserve the “sweet simplicity” of classical logic (1981: 31–37).
+Committed as Frege and Russell (see entries on [Gottlob Frege](../f/frege.md) and [Bertrand Russell](../r/russell.md)) were to ideal language doctrines, it is not surprising to find them pursuing a type (1) response to the paradox (e.g., Frege 1903[1960, 2019], Geach and Black 1952, Russell 1923)[^frege-1903][^russell-1923]. A key attribute of the ideal language is said to be its precision; hence the vagueness of natural language, including all soritical terms, is a defect to be eliminated. If that’s right, then contrary to what many theorists believe, soritical terms cannot be marshalled to challenge classical logic. Logic simply does not apply to them. Echoing this response, Quine contends that although eliminating vague terms may incur some cost to ordinary ways of talking, it’s a cost worth paying insofar as it allows us to preserve the “sweet simplicity” of classical logic (1981: 31–37).
 
 However, with the demise of ideal language doctrines and subsequent revival of interest in ordinary language, vagueness was no longer regarded as a superficial or easily dispensable feature. If logic was to have teeth, it had to apply to natural language as it stands; soritical expressions are unavoidable and the paradox must be faced head on. Responses of type (2) do just this and are the most common family of responses. Logic is seen as applicable to natural language, in particular to the paradoxical argument, and the latter is diagnosed as resting on a faulty premise.
 
@@ -142,7 +143,7 @@ Some criticisms of supervaluationism are mounted from positions that share some 
 
 While agreeing to the type (2) response advocated by supervaluationists, Burgess and Humberstone (1987) take issue with the theory’s much-discussed retention of the law of excluded middle, adopting instead a variant of supervaluationist logic that abandons the classical law in the face of apparent counter-examples presented by vagueness. (For discussion and criticism from a supervaluationist perspective see Keefe 2000: ch.7.)[^keefe-2000]
 
-Another variant of supervaluationism is Jaśkowski’s paraconsistent (see the entry on paraconsistent logic) “discussive logic” which underwrites a type (3) response to the conditional sorites. A decade before Mehlberg (1958)[^mehlberg-1958] first proposed what was, in effect, a supervaluationist treatment of vagueness, Stanisław Jaśkowski, a student of Łukasiewicz (see entry), published an account of a logic that he proposed as a logic of vague concepts. It was, in fact, the first formal system of paraconsistent logic. (Interestingly, both Mehlberg and Jaśkowski were students of the Lvov-Warsaw School of philosophy (see entry) where Łukasiewicz was a professor.) Paraconsistent approaches to the sorites paradox had been advocated by Marxists for some time, with borderline case predications providing paradigm examples of dialectical situations. The paradox was commonly cited as evidence of the inadequacy of classical logic; but it was not until Jaśkowski’s pioneering work that the proposal received formal explication. This logic, sometimes now referred to as “subvaluationism” to emphasise its duality with the more familiar supervaluationism, represents the postulated semantic indeterminacy as semantic overdetermination, rather than the underdetermination typical of truth-value gap responses to the phenomenon of vagueness. While arguing for a supervaluationist semantics for vagueness, Fine (1975)[^fine-1975] noted that the (subvaluationist) truth-value glut approach can be arrived at by a simple reinterpretation of the truth-value gap approach advocated therein. (For more on this system and a limited defense thereof see Hyde 1997. For criticism see Keefe 2000: ch.7 and Beall & Colyvan 2001.)[^beall-2001][^hyde-1997][^keefe-2000]
+Another variant of supervaluationism is Jaśkowski’s paraconsistent (see the entry on paraconsistent logic) “discussive logic” which underwrites a type (3) response to the conditional sorites. A decade before Mehlberg (1958)[^mehlberg-1958] first proposed what was, in effect, a supervaluationist treatment of vagueness, Stanisław Jaśkowski, a student of [Łukasiewicz (see entry)](../l/lukasiewicz.md), published an account of a logic that he proposed as a logic of vague concepts. It was, in fact, the first formal system of paraconsistent logic. (Interestingly, both Mehlberg and Jaśkowski were students of the [Lvov-Warsaw School of philosophy (see entry)](../l/lvov-warsaw.md) where Łukasiewicz was a professor.) Paraconsistent approaches to the sorites paradox had been advocated by Marxists for some time, with borderline case predications providing paradigm examples of dialectical situations. The paradox was commonly cited as evidence of the inadequacy of classical logic; but it was not until Jaśkowski’s pioneering work that the proposal received formal explication. This logic, sometimes now referred to as “subvaluationism” to emphasise its duality with the more familiar supervaluationism, represents the postulated semantic indeterminacy as semantic overdetermination, rather than the underdetermination typical of truth-value gap responses to the phenomenon of vagueness. While arguing for a supervaluationist semantics for vagueness, Fine (1975)[^fine-1975] noted that the (subvaluationist) truth-value glut approach can be arrived at by a simple reinterpretation of the truth-value gap approach advocated therein. (For more on this system and a limited defense thereof see Hyde 1997. For criticism see Keefe 2000: ch.7 and Beall & Colyvan 2001.)[^beall-2001][^hyde-1997][^keefe-2000]
 
 More recently, David E. Taylor (2021) has argued that supervaluationism is unable to provide an adequate model of the indeterminacy of vague language, while Achille Varzi (2021) defends supervaluationism against the charge that it cannot accommodate identity statements whose truth-value is indefinite.
 
@@ -261,19 +262,15 @@ As with earlier problems concerning the role of existential quantification in su
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sorites-paradox). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sorites-paradox/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sorites-paradox&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sorites-paradox/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sorites-paradox" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sorites-paradox/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sorites-paradox&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sorites-paradox/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Vagueness and Indeterminacy](https://philpapers.org/browse/vagueness-and-indeterminacy/), Bibliography edited by Susanne Bobzien at philpapers.org.
+* [Vagueness and Indeterminacy](https://philpapers.org/browse/vagueness-and-indeterminacy/), Bibliography edited by Susanne Bobzien at philpapers.org.
 
 ## Related Entries
 
-Curry’s paradox | dialetheism | Frege, Gottlob | logic: fuzzy | logic: many-valued | logic: paraconsistent | Łukasiewicz, Jan | Lvov-Warsaw School | many, problem of | Russell, Bertrand | self-reference | truth: deflationism about | vagueness
+[Curry’s paradox](../c/curry-paradox.md) | [dialetheism](../d/dialetheism.md) | [Frege, Gottlob](../f/frege.md) | [logic: fuzzy](../l/logic-fuzzy.md) | [logic: many-valued](../l/logic-manyvalued.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [Łukasiewicz, Jan](../l/lukasiewicz.md) | [Lvov-Warsaw School](../l/lvov-warsaw.md) | [many, problem of](../p/problem-of-many.md) | [Russell, Bertrand](../r/russell.md) | [self-reference](../s/self-reference.md) | [truth: deflationism about](../t/truth-deflationary.md) | [vagueness](../v/vagueness.md)
 
 ## Notes（原文脚注）
 

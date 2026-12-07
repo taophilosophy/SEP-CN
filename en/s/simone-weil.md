@@ -1,4 +1,5 @@
 # Simone Weil
+
 **First published Sat Mar 10, 2018; substantive revision Thu Sep 18, 2025**
 
 *Rozelle-Stone, A. Rebecca, Davis, Benjamin P.*
@@ -229,20 +230,16 @@ The Anglo-American secondary literature on Weil has emphasized her concept of su
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simone-weil). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/simone-weil/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=simone-weil&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/simone-weil/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simone-weil" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/simone-weil/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=simone-weil&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/simone-weil/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [American Weil Society](https://simoneweilsociety.org/)
-- [Simone Weil Bibliography](http://www.ucalgary.ca/simoneweil/), University of Calgary
+* [American Weil Society](https://simoneweilsociety.org/)
+* [Simone Weil Bibliography](http://www.ucalgary.ca/simoneweil/), University of Calgary
 
 ## Related Entries
 
-attention | Beauvoir, Simone de | Descartes, René | Kant, Immanuel | Marx, Karl | Merleau-Ponty, Maurice | Murdoch, Iris | Plato | religion: philosophy of | Sartre, Jean-Paul
+[attention](../a/attention.md) | [Beauvoir, Simone de](../b/beauvoir.md) | [Descartes, René](../d/descartes.md) | [Kant, Immanuel](../k/kant.md) | [Marx, Karl](../m/marx.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [Murdoch, Iris](../m/murdoch.md) | [Plato](../p/plato.md) | [religion: philosophy of](../p/philosophy-religion.md) | [Sartre, Jean-Paul](../s/sartre.md)
 
 ### Acknowledgments
 

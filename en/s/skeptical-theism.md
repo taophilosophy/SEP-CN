@@ -1,4 +1,5 @@
 # Skeptical Theism
+
 **First published Fri Jan 13, 2023**
 
 *Perrine, Timothy*
@@ -23,41 +24,41 @@ Frequently, in life, agents are justified in permitting evil if there is some re
 
 **Not-Outweighed**
 
-**N-O_{1.1}**
+**N-O<sub>1.1</sub>**
 
 If God exists, then for any evil *e*, God is justified in permitting *e* only if God’s permission of *e* is necessary for some outweighing good.
 
-**N-O_{1.2}**
+**N-O<sub>1.2</sub>**
 
 There is at least one evil *e* such that God’s permission of *e* is not necessary for some outweighing good.
 
-**N-O_{1.3}**
+**N-O<sub>1.3</sub>**
 
 Therefore, there is no God.
 
-This argument is deductive; thus, defenses of it focus primarily on the premises. **N-O_{1.1}** is seen as a plausible claim articulating God’s obligations to the rest of us. **N-O_{1.2}** is an existential claim, stating that some evil is, crudely put, not outweighed. A straightforward way of defending it is existential generalization: find *specific* evils such that God’s permission of them is not necessary for some outweighing good, and then generalize to **N-O_{1.2}**.
+This argument is deductive; thus, defenses of it focus primarily on the premises. **N-O<sub>1.1</sub>** is seen as a plausible claim articulating God’s obligations to the rest of us. **N-O<sub>1.2</sub>** is an existential claim, stating that some evil is, crudely put, not outweighed. A straightforward way of defending it is existential generalization: find *specific* evils such that God’s permission of them is not necessary for some outweighing good, and then generalize to **N-O<sub>1.2</sub>**.
 
 ### 1.2 Noseeum Inferences
 
-Consider two situations given in the literature: a fawn, caught in a forest fire, that burned to death (cf. Rowe 1979)[^rowe-1979], and a five-year-old girl who was raped and then strangled to death (cf. Russell 1989)[^russell-1989]. Their sufferings are paradigms of evil. Now one might reflect on their suffering, and try hard to identify God’s reasons for permitting their suffering. An important sub-argument for **N-O_{1.2}** follows:
+Consider two situations given in the literature: a fawn, caught in a forest fire, that burned to death (cf. Rowe 1979)[^rowe-1979], and a five-year-old girl who was raped and then strangled to death (cf. Russell 1989)[^russell-1989]. Their sufferings are paradigms of evil. Now one might reflect on their suffering, and try hard to identify God’s reasons for permitting their suffering. An important sub-argument for **N-O<sub>1.2</sub>** follows:
 
 **Not-Outweighed**
 
-**N-O_{1.21}**
+**N-O<sub>1.21</sub>**
 
 After extensive reflection, it seems that there is no outweighing good that would justify God’s permission of the fawn’s suffering and the girl’s suffering.
 
-**N-O_{1.22}**
+**N-O<sub>1.22</sub>**
 
 Therefore, it is *prima facie* reasonable to believe that there is no outweighing good that would justify God’s permission of the fawn’s suffering and the girl’s suffering.
 
-**N-O_{1.2}**
+**N-O<sub>1.2</sub>**
 
 There is at least one evil *e* such that God’s permission of *e* is not necessary for some outweighing good.
 
-This argument is not valid, but inductive in nature. In defense of **N-O_{1.21}**, authors like Rowe argue that the suffering of the fawn and the girl seem unconnected from the concerns of traditional theodicies. Their suffering isn’t the result of their own free will, for instance; nor does their suffering contribute to their “soul-building” of creating a superior moral character. And while eternal union with God may be extremely good, it is hard to see how this suffering would be connected to it. Reflecting on their suffering, it is hard to identify outweighing goods that would justify God’s permission of that suffering.
+This argument is not valid, but inductive in nature. In defense of **N-O<sub>1.21</sub>**, authors like Rowe argue that the suffering of the fawn and the girl seem unconnected from the concerns of traditional theodicies. Their suffering isn’t the result of their own free will, for instance; nor does their suffering contribute to their “soul-building” of creating a superior moral character. And while eternal union with God may be extremely good, it is hard to see how this suffering would be connected to it. Reflecting on their suffering, it is hard to identify outweighing goods that would justify God’s permission of that suffering.
 
-This way of defending **N-O_{1.2}** is sometimes called a “noseeum” inference (Wykstra 1996)[^wykstra-1996]. From the claim that we “no see” an outweighing good, one infers that there is no such outweighing good and, thus, there is no God. (Wykstra’s inspiration for this term comes from the name of an insect – a ‘no-see-um’ – that is normally too small to be seen, but can still leave a nasty welt.) Alternatively, this way of defending **N-O_{1.2}** is called an argument from “failure of theodicy” (Draper 2013)[^draper-2013], since it is the apparent failure of theodicies that make **N-O_{1.2}** reasonable to believe.
+This way of defending **N-O<sub>1.2</sub>** is sometimes called a “noseeum” inference (Wykstra 1996)[^wykstra-1996]. From the claim that we “no see” an outweighing good, one infers that there is no such outweighing good and, thus, there is no God. (Wykstra’s inspiration for this term comes from the name of an insect – a ‘no-see-um’ – that is normally too small to be seen, but can still leave a nasty welt.) Alternatively, this way of defending **N-O<sub>1.2</sub>** is called an argument from “failure of theodicy” (Draper 2013)[^draper-2013], since it is the apparent failure of theodicies that make **N-O<sub>1.2</sub>** reasonable to believe.
 
 ### 1.3 CORNEA-based Criticisms
 
@@ -69,15 +70,15 @@ The term ‘CORNEA’ is an unprincipled acronym: Condition On ReasoNable Episte
 
 To illustrate the plausibility of CORNEA principles, consider the following case. A doctor accidentally drops a needle on the floor. The doctor picks up the needle, visually inspects it, and announces that the needle is free of viruses and bacteria. Is the doctor *prima facie* reasonable in believing the needle is free of viruses and bacteria on the basis of his visual experience? Intuitively not. A principle like **S-C** is well-suited to explain why. It is not reasonable for the doctor to believe that, given his cognitive abilities, if the needle were contaminated with bacteria or viruses, then his visual experience would likely be different as well.
 
-A CORNEA principle like **S-C** is a general epistemic principle that can be applied to any range of cases. Skeptical theists apply it to the inference from **N-O_{1.21}** to **N-O_{1.22}**. Suppose we are *prima facie* reasonable in believing that God’s permission of the fawn’s suffering and the girl’s suffering would not be necessary for some outweighing good on the basis of our failure to see an outweighing good connected to their suffering by reflecting. Then, by **S-C**, it must be reasonable for us to believe that if God’s permission of the fawn’s suffering and the girl’s suffering *were* necessary for some outweighing good, then we would likely not fail to identify an outweighing good connected to their suffering by reflecting.
+A CORNEA principle like **S-C** is a general epistemic principle that can be applied to any range of cases. Skeptical theists apply it to the inference from **N-O<sub>1.21</sub>** to **N-O<sub>1.22</sub>**. Suppose we are *prima facie* reasonable in believing that God’s permission of the fawn’s suffering and the girl’s suffering would not be necessary for some outweighing good on the basis of our failure to see an outweighing good connected to their suffering by reflecting. Then, by **S-C**, it must be reasonable for us to believe that if God’s permission of the fawn’s suffering and the girl’s suffering *were* necessary for some outweighing good, then we would likely not fail to identify an outweighing good connected to their suffering by reflecting.
 
 But skeptical theists argue that this is *not* reasonable for us to believe. That is, they argue that even if God’s permission of the fawn’s suffering and the girl’s suffering were necessary for some outweighing good, then it is likely that we would fail to identify an outweighing good connected to their suffering simply by reflecting. Skeptical theists give analogies to support these claims. One extended analogy is a parent/child analogy (compare Wykstra 1984: 88; 1996: 142–5)[^wykstra-1984]. A baby infant is in no position to evaluate its parent’s plans for its life. But our cognitive abilities are like a baby infant’s in comparison to God’s. So too, we are in no position to evaluate all of God’s plans. Similarly, parents with increased intelligence, understanding of goods, and abilities are more likely to plan for goods in their children’s future—a future which their children are not yet able to see. God, having maximum intelligence, understanding, and ability, is thus likely to make plans where many goods will be in the future in ways we cannot expect to understand. Another analogy involves the “physical depth” of the universe (cf. Russell and Wykstra 1988: 146–8; see also Alston 1991 [1996]: 109)[^alston-1991][^russell-1988]. If God created the universe, God created it with “physical depth,” where many of the features of the universe are difficult to learn about. So too, if God has plans for creation, God is likely to have created it with “moral depth,” where many of the goods that play a role in God’s plan are not “surface” goods easily identified but rather more obscure to us.
 
-Thus, by **S-C**, believing **N-O_{1.22}** on the basis of **N-O_{1.21}** is reasonable only if it is reasonable to believe that, given our cognitive faculties, if God’s permission of their suffering were necessary for an outweighing good, we’d identify that good by reflecting. But that’s not reasonable for us to believe—even if there is an outweighing good justifying God’s permission of their suffering, then we likely wouldn’t see it by reflecting. So it’s not reasonable to believe **N-O_{1.22}** on the basis of **N-O_{1.21}**. Thus, according to this line of reasoning, the sub-argument for **N-O_{1.2}** fails.
+Thus, by **S-C**, believing **N-O<sub>1.22</sub>** on the basis of **N-O<sub>1.21</sub>** is reasonable only if it is reasonable to believe that, given our cognitive faculties, if God’s permission of their suffering were necessary for an outweighing good, we’d identify that good by reflecting. But that’s not reasonable for us to believe—even if there is an outweighing good justifying God’s permission of their suffering, then we likely wouldn’t see it by reflecting. So it’s not reasonable to believe **N-O<sub>1.22</sub>** on the basis of **N-O<sub>1.21</sub>**. Thus, according to this line of reasoning, the sub-argument for **N-O<sub>1.2</sub>** fails.
 
 ## 2. Outweighing Goods and Inductive Inferences
 
-One of the key claims of the outweighing goods argument is **N-O_{1.2}**: there is at least one evil e such that God’s permission of e is not necessary for some outweighing good. One way of defending this premise is to appeal to how things seem to us. But another way to defend **N-O_{1.2}** is to eschew talk of how things seem to us and use more traditional inductive inferences.
+One of the key claims of the outweighing goods argument is **N-O<sub>1.2</sub>**: there is at least one evil e such that God’s permission of e is not necessary for some outweighing good. One way of defending this premise is to appeal to how things seem to us. But another way to defend **N-O<sub>1.2</sub>** is to eschew talk of how things seem to us and use more traditional inductive inferences.
 
 ### 2.1 Representative-based Inductive Inferences
 
@@ -95,7 +96,7 @@ Analogously, suppose we consider whether we know of any outweighing goods that w
 
 **None-at-all-Goods** (**NaaG**) Therefore, no outweighing goods at all would justify God’s permission of the fawn’s suffering and the girl’s suffering.
 
-From **NaaG** it is a short-step to **N-O_{1.2}** and then atheism. This way of defending **N-O_{1.2}** avoids noseeum inferences and so might be thought to side-step the CORNEA-based criticisms of the previous section.
+From **NaaG** it is a short-step to **N-O<sub>1.2</sub>** and then atheism. This way of defending **N-O<sub>1.2</sub>** avoids noseeum inferences and so might be thought to side-step the CORNEA-based criticisms of the previous section.
 
 ### 2.2 Representative Goods
 
@@ -123,7 +124,7 @@ We have no good reason for thinking that the entailment relations we know of bet
 
 Notice that these theses do not claim that we have *good* reason for thinking they are *not* representative. They are more skeptical than that. Bergmann sees these claims as independently plausible, so that both theists and non-theists should endorse them, writing: “it just doesn’t seem unlikely that our understanding of the realm of value falls miserably short of capturing all that is true about that realm. One can recognize this even if one is not a theist.” (2001: 279).
 
-Thus, given a relevant epistemic principle, the inference from **NKG** to **NaaG** is reasonable only if it is reasonable to believe that the outweighing goods we know of are representative of all outweighing goods when it comes to justifying God’s permission of evil. But, skeptical theists argue, that is *not* reasonable for us to believe. So the inference from **NKG** to **NaaG** is not reasonable. Thus, this representation-based inductive argument for **N-O_{1.2}** also fails.
+Thus, given a relevant epistemic principle, the inference from **NKG** to **NaaG** is reasonable only if it is reasonable to believe that the outweighing goods we know of are representative of all outweighing goods when it comes to justifying God’s permission of evil. But, skeptical theists argue, that is *not* reasonable for us to believe. So the inference from **NKG** to **NaaG** is not reasonable. Thus, this representation-based inductive argument for **N-O<sub>1.2</sub>** also fails.
 
 ### 2.3 Connecting Goods
 
@@ -153,25 +154,25 @@ An alternative argumentative strategy doesn’t focus on individual cases of evi
 
 **Noseeum**
 
-**N_{1.1}**
+**N<sub>1.1</sub>**
 
 Each individual seemingly unjustified evil is, on its own, slight disconfirming evidence against theism.
 
-**N_{1.2}**
+**N<sub>1.2</sub>**
 
 There are many seemingly unjustified evils.
 
-**N_{1.3}**
+**N<sub>1.3</sub>**
 
 Therefore, the collection of all seemingly unjustified evils is strong evidence against theism.
 
-**N_{1.4}**
+**N<sub>1.4</sub>**
 
 Therefore, theism is probably false.
 
-But some skeptical theists object to **N_{1.1}** on general methodological grounds (see Perrine and Wykstra 2014: 157–163)[^perrine-2014]. Evidence of a specific type might disconfirm a hypothesis by eliminating some specific version of that hypothesis that does not fit that type of evidence. But that evidence won’t disconfirm other specific versions of that hypothesis that do fit that type of evidence. Thus, evidence of the same type might initially disconfirm a hypothesis by eliminating specific versions of it; but that type of evidence won’t continue disconfirming that hypothesis, since the only remaining versions of the hypothesis accommodate that evidence. To give an example, the sun rises and sets every day. This type of evidence disconfirms heliocentrism by disconfirming a specific version of heliocentrism on which the earth revolves around the sun while always facing the sun. But this type of evidence won’t disconfirm other versions of heliocentrism on which the earth revolves around the sun, but regularly spins on an axis. Thus, the sun rising and setting each day might initially disconfirm heliocentrism—by eliminating some versions of heliocentrism—but that type of evidence won’t continue disconfirming heliocentrism. For the remaining versions of heliocentrism fit that type of evidence.
+But some skeptical theists object to **N<sub>1.1</sub>** on general methodological grounds (see Perrine and Wykstra 2014: 157–163)[^perrine-2014]. Evidence of a specific type might disconfirm a hypothesis by eliminating some specific version of that hypothesis that does not fit that type of evidence. But that evidence won’t disconfirm other specific versions of that hypothesis that do fit that type of evidence. Thus, evidence of the same type might initially disconfirm a hypothesis by eliminating specific versions of it; but that type of evidence won’t continue disconfirming that hypothesis, since the only remaining versions of the hypothesis accommodate that evidence. To give an example, the sun rises and sets every day. This type of evidence disconfirms heliocentrism by disconfirming a specific version of heliocentrism on which the earth revolves around the sun while always facing the sun. But this type of evidence won’t disconfirm other versions of heliocentrism on which the earth revolves around the sun, but regularly spins on an axis. Thus, the sun rising and setting each day might initially disconfirm heliocentrism—by eliminating some versions of heliocentrism—but that type of evidence won’t continue disconfirming heliocentrism. For the remaining versions of heliocentrism fit that type of evidence.
 
-Analogously, some skeptical theists might allow that the existence of some seemingly unjustified evils disconfirms theism. Insofar as they do disconfirm theism, it is by disconfirming specific versions of theism on which God always explains, or indicates, the justifying reasons for the permission of evils. But the existence of seemingly unjustified evils won’t disconfirm versions of theism on which God’s justifying reasons for permitting suffering are frequently, even normally, beyond our ken. Thus, this type of evidence—the existence of seemingly unjustified evils—might disconfirm some versions of theism but won’t disconfirm other versions of theism. So, it won’t be the case that each seemingly unjustified evil is slight disconfirmation for theism in general and **N_{1.1}** is false.
+Analogously, some skeptical theists might allow that the existence of some seemingly unjustified evils disconfirms theism. Insofar as they do disconfirm theism, it is by disconfirming specific versions of theism on which God always explains, or indicates, the justifying reasons for the permission of evils. But the existence of seemingly unjustified evils won’t disconfirm versions of theism on which God’s justifying reasons for permitting suffering are frequently, even normally, beyond our ken. Thus, this type of evidence—the existence of seemingly unjustified evils—might disconfirm some versions of theism but won’t disconfirm other versions of theism. So, it won’t be the case that each seemingly unjustified evil is slight disconfirmation for theism in general and **N<sub>1.1</sub>** is false.
 
 ## 4. Skeptical Theism and Other Responses
 
@@ -179,7 +180,7 @@ Skeptical theism is one family of responses to arguments from evil. But there ar
 
 Initially, it may seem that there is a tension, if not inconsistency, between skeptical theism on the one hand and defense and theodicies on the other (compare Stump 2010: 13–5; Coley 2015)[^coley-2015][^stump-2010]. However, there are many types of arguments from evil, utilizing different facts about evil. For the same argument from evil, utilizing specific facts about evil, it may be inconsistent to combine responses. That is, it may be inconsistent to respond with both (i) we know of reasons that do (or could) justify God’s permission of that type of evil and (ii) we don’t know of any reasons that do (or could) justify God’s permission of that type of evil. But some skeptical theists (e.g. Perrine and Wykstra 2014; DePoe 2014: 33)[^depoe-2014][^perrine-2014] suggest that it may be reasonable to use different responses for different arguments from evil. Whether skeptical theistic critiques can be combined with other responses to various arguments from evil is a place in the literature that needs more attention.
 
-Many authors who utilize skeptical theistic critiques also assume that God has obligations to us. That is, they tend to assume that God is permitted in letting us experience suffering and evil only if God has some kind of justifying reason. Many skeptical theists accept **N-O_{1.1}**; they assume the justifying reason must involve outweighing goods. Others might reject **N-O_{1.1}**. Nonetheless, they think God must still have some kind of justifying reason; the reason just may not involve outweighing goods (compare van Inwagen 2006 (lecture 6), Mooney 2019). The claim that God has obligations to us is not normally a requirement of skeptical theistic critiques. Nonetheless, the particular way that skeptical theists critique arguments from evil indicates they assume that God does have obligations to us.
+Many authors who utilize skeptical theistic critiques also assume that God has obligations to us. That is, they tend to assume that God is permitted in letting us experience suffering and evil only if God has some kind of justifying reason. Many skeptical theists accept **N-O<sub>1.1</sub>**; they assume the justifying reason must involve outweighing goods. Others might reject **N-O<sub>1.1</sub>**. Nonetheless, they think God must still have some kind of justifying reason; the reason just may not involve outweighing goods (compare van Inwagen 2006 (lecture 6), Mooney 2019). The claim that God has obligations to us is not normally a requirement of skeptical theistic critiques. Nonetheless, the particular way that skeptical theists critique arguments from evil indicates they assume that God does have obligations to us.
 
 Recently, there have been other, more extreme responses to arguments from evil that deny that God has obligations to us. Various arguments have been offered for this view (see Adams (2013)[^adams-2013] and Murphy (2017)[^murphy-2017] for some representative examples). But these responses deny that from the claim that God exist it necessarily follows that God would promote goods, prevent evils, or permit evils only if God has a justifying reason. These responses may be technically consistent with skeptical theistic responses, since the different responses will frequently object to distinct premises. Nonetheless, these responses do not sit well with the assumptions skeptical theists tend to bring to bear in evaluating arguments from evil.
 
@@ -205,7 +206,7 @@ Some authors have worried that skeptical theism is inconsistent with “Common S
 
 One might object to skeptical theism by arguing that these principles of Common Sense Epistemology are true, and thus their inconsistency with skeptical theism is a problem for skeptical theism.
 
-In response, some authors argue that skeptical theistic critiques are consistent with various principles of Common Sense Epistemology. For even if one is *prima facie* justified in believing something, one’s *prima facie* justification might be defeated. For instance, I may be *prima facie* justified in believing my boss’ explanation of the new departmental policy just because he said as much; but that *prima facie* justification might be defeated when I recall the many times he has misled me about such policies. So too, skeptical theistic critiques might permit that individuals are *prima facie* justified in believing things like **N-O_{1.2}**. Nonetheless, that *prima facie* justification is defeated by considering skeptical theistic critiques of arguments from evil. (For discussion, see Matheson 2011, 2014; McBrayer and Swenson 2012: 147; Coffman 2014: 83–4; Tweedt 2015; Rutledge 2017a; Hendricks 2018.)[^coffman-2014][^hendricks-2018][^matheson-2011][^matheson-2014][^mcbrayer-2012][^rutledge-2017a]
+In response, some authors argue that skeptical theistic critiques are consistent with various principles of Common Sense Epistemology. For even if one is *prima facie* justified in believing something, one’s *prima facie* justification might be defeated. For instance, I may be *prima facie* justified in believing my boss’ explanation of the new departmental policy just because he said as much; but that *prima facie* justification might be defeated when I recall the many times he has misled me about such policies. So too, skeptical theistic critiques might permit that individuals are *prima facie* justified in believing things like **N-O<sub>1.2</sub>**. Nonetheless, that *prima facie* justification is defeated by considering skeptical theistic critiques of arguments from evil. (For discussion, see Matheson 2011, 2014; McBrayer and Swenson 2012: 147; Coffman 2014: 83–4; Tweedt 2015; Rutledge 2017a; Hendricks 2018.)[^coffman-2014][^hendricks-2018][^matheson-2011][^matheson-2014][^mcbrayer-2012][^rutledge-2017a]
 
 Alternatively, other authors argue that the epistemological principles of skeptical theistic critiques are inconsistent with various principles of Common Sense Epistemology (see Wykstra 1984, Senor 2013, Perrine 2022)[^perrine-2022][^senor-2013][^wykstra-1984]. These authors argue that the inconsistency is not a problem for skeptical theistic critiques because those principles are false. For instance, Perrine argues that there are reasons independent of arguments from evil for thinking that these various principles of Common Sense Epistemology are false. For those principles are consistent with an agent having *prima facie* justification for believing something even if the belief was not formed in a responsible or reliable manner.
 
@@ -231,7 +232,7 @@ Critics argue that theists who are skeptical theists are not reasonable in belie
 
 A different type of criticism focuses on knowledge of God’s commands. One starting point for this criticism is that many religious texts and traditions contain a wide range of commands that purport to be divine commands (Maitzen 2007)[^maitzen-2007]. Nevertheless, most religious adherents do not think they are obligated to follow all of those purported commands. Perhaps the commands are issued by the wrong text or tradition; or perhaps the commands had been “superseded” or “updated” by God; or perhaps the commands *seem* to be issued by God but couldn’t be given the immoral content of the commands; or maybe the commands are just plain silly or arbitrary.
 
-A natural way that a theist might sift through these purported commands is to consider what God would have reason to command. If the theist sees no reason why God would command (e.g.) not cooking goat in its mother’s milk, then the theist might conclude that such a command is not actually God’s. But this way of reasoning about divine commands looks incredibly similar to the noseeum argument for **N-O_{1.2}**! Thus, if theists who are skeptical theists are skeptical about whether that noseeum inference is reasonable, so too they should be skeptical that *this* inference about God’s commands is reasonable as well.
+A natural way that a theist might sift through these purported commands is to consider what God would have reason to command. If the theist sees no reason why God would command (e.g.) not cooking goat in its mother’s milk, then the theist might conclude that such a command is not actually God’s. But this way of reasoning about divine commands looks incredibly similar to the noseeum argument for **N-O<sub>1.2</sub>**! Thus, if theists who are skeptical theists are skeptical about whether that noseeum inference is reasonable, so too they should be skeptical that *this* inference about God’s commands is reasonable as well.
 
 ## 6. Moral Objections
 
@@ -273,9 +274,9 @@ A number of authors have argued that there are arguments from evil that are immu
 
 Non-inferential arguments from evil begin with a standard observation. For a given proposition, sometimes we can be either inferentially justified in believing it—perhaps on the basis of some beliefs or argument—or non-inferentially justified in believing it. For instance, I am inferentially justified in believing my partner is home by inferring this from other things I am justified in believing like: the door is unlocked, the mail has been taken, her keys are on the ring, and her jacket is hanging on the wall, etc. But I can also be non-inferentially justified in believing my partner is home by seeing her in the home as well.
 
-One way of defending **N-O_{1.2}**— there is at least one evil e such that God’s permission of e is not necessary for some outweighing good—is inferentially, by giving an argument. Skeptical theists have critiqued various arguments for **N-O_{1.2}**. But even if those critiques succeed, then at best what follows is that we do not (yet!) have inferential justification for believing **N-O_{1.2}**. But it is conceivable that we have non-inferential justification for believing **N-O_{1.2}**.
+One way of defending **N-O<sub>1.2</sub>**— there is at least one evil e such that God’s permission of e is not necessary for some outweighing good—is inferentially, by giving an argument. Skeptical theists have critiqued various arguments for **N-O<sub>1.2</sub>**. But even if those critiques succeed, then at best what follows is that we do not (yet!) have inferential justification for believing **N-O<sub>1.2</sub>**. But it is conceivable that we have non-inferential justification for believing **N-O<sub>1.2</sub>**.
 
-However, a non-inferential argument from evil still needs to show that we do have non-inferential justification for believing **N-O_{1.2}** (or a similar kind of claim). While there might be a variety of ways of doing this (see Gellman 2013, 2017)[^gellman-2013][^gellman-2017], a simple and straightforward way is to appeal to epistemic principles of Common Sense Epistemology like Phenomenal Conservativism (see Tucker 2014: 58f; Ekstrom 2021: 103ff)[^ekstrom-2021][^tucker-2014]. However, this way of defending a non-inferential argument from evil gets embroiled in the issues of section IV.2. Specifically, some skeptical theists will simply reject the epistemic principles; others may concede them but argue that skeptical theistic critiques provide defeaters. Regardless, whether or not non-inferential arguments from evil avoid skeptical theistic critiques—and are otherwise successful—is one of the more active areas of research on this topic in recent years.
+However, a non-inferential argument from evil still needs to show that we do have non-inferential justification for believing **N-O<sub>1.2</sub>** (or a similar kind of claim). While there might be a variety of ways of doing this (see Gellman 2013, 2017)[^gellman-2013][^gellman-2017], a simple and straightforward way is to appeal to epistemic principles of Common Sense Epistemology like Phenomenal Conservativism (see Tucker 2014: 58f; Ekstrom 2021: 103ff)[^ekstrom-2021][^tucker-2014]. However, this way of defending a non-inferential argument from evil gets embroiled in the issues of section IV.2. Specifically, some skeptical theists will simply reject the epistemic principles; others may concede them but argue that skeptical theistic critiques provide defeaters. Regardless, whether or not non-inferential arguments from evil avoid skeptical theistic critiques—and are otherwise successful—is one of the more active areas of research on this topic in recent years.
 
 ### 7.2 Humean Arguments
 
@@ -347,20 +348,16 @@ Second, many skeptical theists are not simply theists; they are adherents to som
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skeptical-theism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/skeptical-theism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=skeptical-theism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/skeptical-theism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skeptical-theism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/skeptical-theism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=skeptical-theism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/skeptical-theism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Skeptical Theism](http://www.iep.utm.edu/skept-th/), entry in the *Internet Encyclopedia of Philosophy*.
-- Dougherty, Trent, “Skeptical Theism”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/skeptical-theism/](https://plato.stanford.edu/archives/win2022/entries/skeptical-theism/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skeptical-theism).]
+* [Skeptical Theism](http://www.iep.utm.edu/skept-th/), entry in the *Internet Encyclopedia of Philosophy*.
+* Dougherty, Trent, “Skeptical Theism”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/skeptical-theism/](../s/skeptical-theism.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skeptical-theism).]
 
 ## Related Entries
 
-atheism and agnosticism | evil: problem of | goodness, perfect | hiddenness of God | providence, divine
+[atheism and agnosticism](../a/atheism-agnosticism.md) | [evil: problem of](../e/evil.md) | [goodness, perfect](../p/perfect-goodness.md) | [hiddenness of God](../d/divine-hiddenness.md) | [providence, divine](../p/providence-divine.md)
 
 ### Acknowledgments
 

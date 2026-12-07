@@ -1,4 +1,5 @@
 # Philosophy of Sport
+
 **First published Tue Feb 4, 2020**
 
 *Devine, John William, Lopez Frias, Francisco Javier*
@@ -229,26 +230,22 @@ A further challenge to the idea that sport can be art is that art concerns somet
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sport). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sport/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sport&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sport/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sport" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sport/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sport&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sport/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Routledge Ethics and Sport Book Series](https://www.routledge.com/Ethics-and-Sport/book-series/EANDS)
-- [European Association for the Philosophy of Sport](http://philosophyofsport.eu/)
-- [Fair Play: Journal of Philosophy, Ethics and Sports Law](https://www.upf.edu/en/web/revistafairplay)
-- [International Association for the Philosophy of Sport](https://iaps.net/)
-- [Japan Society for the Philosophy of Sport and Physical](https://www.jspspe.jp/English/e_index.html)
-- [Journal of the Philosophy of Sport](https://www.tandfonline.com/journals/rjps20)
-- [Journal of the Philosophy of Sport and Physical Education](https://www.jstage.jst.go.jp/browse/jpspe)
-- [Sport, Ethics and Philosophy](https://www.tandfonline.com/journals/rsep20)
+* [The Routledge Ethics and Sport Book Series](https://www.routledge.com/Ethics-and-Sport/book-series/EANDS)
+* [European Association for the Philosophy of Sport](http://philosophyofsport.eu/)
+* [Fair Play: Journal of Philosophy, Ethics and Sports Law](https://www.upf.edu/en/web/revistafairplay)
+* [International Association for the Philosophy of Sport](https://iaps.net/)
+* [Japan Society for the Philosophy of Sport and Physical](https://www.jspspe.jp/English/e_index.html)
+* [Journal of the Philosophy of Sport](https://www.tandfonline.com/journals/rjps20)
+* [Journal of the Philosophy of Sport and Physical Education](https://www.jstage.jst.go.jp/browse/jpspe)
+* [Sport, Ethics and Philosophy](https://www.tandfonline.com/journals/rsep20)
 
 ## Related Entries
 
-dance, philosophy of | human enhancement | nature of law: interpretivist theories
+[dance, philosophy of](../d/dance.md) | [human enhancement](../e/enhancement.md) | [nature of law: interpretivist theories](../l/law-interpretivist.md)
 
 ## Notes（原文脚注）
 

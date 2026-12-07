@@ -2,7 +2,7 @@
 
 > （《simplicius》词条补充材料，源：plato.stanford.edu/entries/simplicius/commentaries.html）
 
-#### Supplement to Simplicius
+## Supplement to Simplicius
 
 ## The Commentaries of Simplicius
 
@@ -12,28 +12,28 @@ Given this context, it would have been interesting to know Simplicius’ view of
 
 Altogether, four complete Simplicius commentaries on Aristotle have come down to us: commentaries on Aristotle’s *Categories*, the *Physics*, the *De Caelo*, and the *De anima*. However, many scholars doubt that the last of these was composed by Simplicius himself (see §5). We can determine the relative chronology of the first three commentaries based on cross-references: Since the *Commentary on the Categories* refers to the one on the *Physics* and the *Commentary on the Physics* refers to the one on the *De caelo* , it is very likely that the *Commentary on the De caelo* was written first (Goulet & Coda 2016: 364). It is less clear, however, exactly when the commentaries would have been written. Most scholars today agree with I. Hadot that Simplicius composed these works after his journey to the Persian King. On the other hand, the *Commentary on the De anima* could just as well be an early work (see §5), and when the *Commentary on Epictetus’ Handbook* was written is a matter of debate.
 
-- 1. Commentary on Aristotle’s *Categories*
-- 1.1 A methodological premise (definition vs. description)
-- 1.2 Forms, soul, language
-- 1.3 Substance (*ousia*)
-- 2. Commentary on Aristotle’s *Physics*
-- 2.1 Neoplatonic theory of causes
-- 2.2 Aristotle’s *Physics* and Plato’s *Timaeus*
-- 2.3 Digressions (*parekbaseis*, from the running commentary)
-- 2.4 Criticism of the Presocratics
-- 2.5 The role of nature (*phusis*)
-- 2.6 The role of matter
-- 2.7 Aristotle’s criticism of Plato’s Theory of Forms
-- 2.8 Rival theories of movement?
-- 3. The Commentary on Aristotle’s *On the Heavens*
-- 3.1 The origin of the cosmos (from a Neoplatonic perspective)
-- 3.2 On the fifth element, against Philoponus
-- 4. The Commentary on Epictetus’ Handbook (*Encheiridion*)
-- 5. (Pseudo-?)Simplicius, Commentary on Aristotle’s *On the Soul*
-- 5.1 Definition and faculties of the human soul
-- 5.2 Self-alienation and self-knowledge
-- 5.3 Criticism of abstraction and the soul as the place of the forms (*topos eidôn*)
-- 5.4 Author of the *Commentary on De Anima*
+* 1\. Commentary on Aristotle’s *Categories*
+* 1.1 A methodological premise (definition vs. description)
+* 1.2 Forms, soul, language
+* 1.3 Substance (*ousia*)
+* 2\. Commentary on Aristotle’s *Physics*
+* 2.1 Neoplatonic theory of causes
+* 2.2 Aristotle’s *Physics* and Plato’s *Timaeus*
+* 2.3 Digressions (*parekbaseis*, from the running commentary)
+* 2.4 Criticism of the Presocratics
+* 2.5 The role of nature (*phusis*)
+* 2.6 The role of matter
+* 2.7 Aristotle’s criticism of Plato’s Theory of Forms
+* 2.8 Rival theories of movement?
+* 3\. The Commentary on Aristotle’s *On the Heavens*
+* 3.1 The origin of the cosmos (from a Neoplatonic perspective)
+* 3.2 On the fifth element, against Philoponus
+* 4\. The Commentary on Epictetus’ Handbook (*Encheiridion*)
+* 5\. (Pseudo-?)Simplicius, Commentary on Aristotle’s *On the Soul*
+* 5.1 Definition and faculties of the human soul
+* 5.2 Self-alienation and self-knowledge
+* 5.3 Criticism of abstraction and the soul as the place of the forms (*topos eidôn*)
+* 5.4 Author of the *Commentary on De Anima*
 
 ### 1. Commentary on Aristotle’s *Categories*
 

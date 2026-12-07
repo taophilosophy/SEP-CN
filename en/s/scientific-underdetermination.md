@@ -1,4 +1,5 @@
 # Underdetermination of Scientific Theory
+
 **First published Wed Aug 12, 2009; substantive revision Tue Apr 4, 2023**
 
 *Stanford, Kyle*
@@ -105,11 +106,7 @@ Stanford concedes that present theories are not transiently underdetermined by t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-underdetermination). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scientific-underdetermination/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scientific-underdetermination&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scientific-underdetermination/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-underdetermination" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scientific-underdetermination/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scientific-underdetermination&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scientific-underdetermination/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -117,7 +114,7 @@ Stanford concedes that present theories are not transiently underdetermined by t
 
 ## Related Entries
 
-confirmation | constructive empiricism | Duhem, Pierre | epistemology: naturalism in | feminist philosophy, interventions: epistemology and philosophy of science | Feyerabend, Paul | induction: problem of | Quine, Willard Van Orman | scientific knowledge: social dimensions of | scientific realism
+[confirmation](../c/confirmation.md) | [constructive empiricism](../c/constructive-empiricism.md) | [Duhem, Pierre](../d/duhem.md) | [epistemology: naturalism in](../e/epistemology-naturalized.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [Feyerabend, Paul](../f/feyerabend.md) | [induction: problem of](../i/induction-problem.md) | [Quine, Willard Van Orman](../q/quine.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md) | [scientific realism](../s/scientific-realism.md)
 
 ### Acknowledgments
 

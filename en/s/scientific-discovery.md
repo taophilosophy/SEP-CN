@@ -1,4 +1,5 @@
 # Scientific Discovery
+
 **First published Thu Mar 6, 2014; substantive revision Mon Oct 31, 2022**
 
 *Schickore, Jutta*
@@ -225,11 +226,7 @@ This essay has illustrated that philosophy of discovery has come full circle. Ph
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-discovery). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scientific-discovery/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scientific-discovery&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scientific-discovery/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-discovery" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scientific-discovery/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scientific-discovery&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scientific-discovery/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -237,7 +234,7 @@ This essay has illustrated that philosophy of discovery has come full circle. Ph
 
 ## Related Entries
 
-abduction | analogy and analogical reasoning | cognitive science | epistemology: social | knowledge: analysis of | Kuhn, Thomas | models in science | Newton, Isaac: *Philosophiae Naturalis Principia Mathematica* | Popper, Karl | rationality: historicist theories of | scientific method | scientific research and big data | Whewell, William
+[abduction](../a/abduction.md) | [analogy and analogical reasoning](../r/reasoning-analogy.md) | [cognitive science](../c/cognitive-science.md) | [epistemology: social](../e/epistemology-social.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [models in science](../m/models-science.md) | [Newton, Isaac: *Philosophiae Naturalis Principia Mathematica*](../n/newton-principia.md) | [Popper, Karl](../p/popper.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [scientific method](../s/scientific-method.md) | [scientific research and big data](../s/science-big-data.md) | [Whewell, William](../w/whewell.md)
 
 [^abraham-2019]: Abraham, A., 2019, *The Neuroscience of Creativity,* Cambridge: Cambridge University Press.
 
@@ -309,7 +306,7 @@ abduction | analogy and analogical reasoning | cognitive science | epistemology:
 
 [^gillies-2018]: –––, 2018 “Discovering Cures in Medicine” in Danks, D. & Ippoliti, E. (eds.), *Building Theories: Heuristics and Hypotheses in Sciences*, Cham: Springer, 83–100.
 
-[^goldman-2021]: Goldman, Alvin & O’Connor, C., 2021, “Social Epistemology”, The Stanford Encyclopedia of Philosophy (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/epistemology-social/](https://plato.stanford.edu/archives/win2021/entries/epistemology-social/)>.
+[^goldman-2021]: Goldman, Alvin & O’Connor, C., 2021, “Social Epistemology”, The Stanford Encyclopedia of Philosophy (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/epistemology-social/](../e/epistemology-social.md)>.
 
 [^gramelsberger-2011]: Gramelsberger, G., 2011, “What Do Numerical (Climate) Models Really Represent?” *Studies in History and Philosophy of Science* 42: 296–302.
 

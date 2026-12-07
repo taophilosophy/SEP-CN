@@ -1,4 +1,5 @@
 # Śāntarakṣita
+
 **First published Wed Dec 3, 2008; substantive revision Wed Apr 8, 2026**
 
 *Blumenthal, James, Apple, James*
@@ -44,7 +45,7 @@ In a variety of ways, virtually all Mādhyamikas reject the existence of an ulti
 After concluding that phenomena do not ultimately exist, Śāntarakṣita offers his concise summation and definition of a conventional truth in the sixty-third and sixty-fourth stanzas of MA:
 
 > Therefore, these entities are characterized only by conventionality. If someone accepts them as ultimate, what can I do for that person (vs. 63)?
-
+>
 > Those phenomena that are only agreeable when not put to the test of [ultimate] analysis, those phenomena that are generated and disintegrate, and those that have the ability to function are known to be of a conventional nature (vs. 64).
 
 Śāntarakṣita comments on these verses by clarifying that, “This [kind of] conventional is not an entity of mere verbal designation but since they are dependently arisen entities which are perceived and wished for, they are authentic conventionalities (*tathyasaṃṿrti*).” [^note-9]
@@ -130,11 +131,7 @@ The crux of Śāntarakṣita’s response, again, relies on his presentation of 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=saantarak-sita). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/saantarak-sita/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=saantarak-sita&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/saantarak-sita/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=saantarak-sita" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/saantarak-sita/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=saantarak-sita&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/saantarak-sita/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -142,7 +139,7 @@ The crux of Śāntarakṣita’s response, again, relies on his presentation of 
 
 ## Related Entries
 
-Buddha | Dharmakīrti | Early Modern India, analytic philosophy in | Madhyamaka | mind: in Indian Buddhist Philosophy | Nāgārjuna | Śrīgupta | Tibetan epistemology and philosophy of language | two truths in India, theory of | two truths in Tibet, theory of | Vasubandhu | Yogācāra
+[Buddha](../b/buddha.md) | [Dharmakīrti](../d/dharmakiirti.md) | [Early Modern India, analytic philosophy in](../e/early-modern-india.md) | [Madhyamaka](../m/madhyamaka.md) | [mind: in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md) | [Nāgārjuna](../n/nagarjuna.md) | [Śrīgupta](../s/srigupta.md) | [Tibetan epistemology and philosophy of language](../e/epistemology-language-tibetan.md) | [two truths in India, theory of](../t/twotruths-india.md) | [two truths in Tibet, theory of](../t/twotruths-tibet.md) | [Vasubandhu](../v/vasubandhu.md) | [Yogācāra](../y/yogacara.md)
 
 ## Notes（原文脚注）
 

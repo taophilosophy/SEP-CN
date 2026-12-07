@@ -1,4 +1,5 @@
 # Peter Frederick Strawson
+
 **First published Wed Sep 16, 2009; substantive revision Thu May 4, 2023**
 
 *Snowdon, Paul, Gomes, Anil*
@@ -155,19 +156,15 @@ Strawson did not seek to make disciples, nor did he write too much by way of def
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=strawson). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/strawson/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=strawson&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/strawson/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=strawson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/strawson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=strawson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/strawson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [P.F. Strawson, Oxford Bibliographies Online reading list ](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0429.xml)
+* [P.F. Strawson, Oxford Bibliographies Online reading list ](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0429.xml)
 
 ## Related Entries
 
-Austin, John Langshaw | descriptions | Grice, Paul | Kant, Immanuel | liberty: positive and negative | Quine, Willard Van Orman | reference | Russell, Bertrand | skepticism | truth
+[Austin, John Langshaw](../a/austin-jl.md) | [descriptions](../d/descriptions.md) | [Grice, Paul](../g/grice.md) | [Kant, Immanuel](../k/kant.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [Quine, Willard Van Orman](../q/quine.md) | [reference](../r/reference.md) | [Russell, Bertrand](../r/russell.md) | [skepticism](../s/skepticism.md) | [truth](../t/truth.md)
 
 ### Acknowledgments
 

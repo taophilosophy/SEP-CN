@@ -2,15 +2,15 @@
 
 > （《set-theory-constructive》词条补充材料，源：plato.stanford.edu/entries/set-theory-constructive/incompatible-set-axs.html）
 
-#### Supplement to Set Theory: Constructive and Intuitionistic ZF
+## Supplement to Set Theory: Constructive and Intuitionistic ZF
 
 ## Set-theoretic Principles Incompatible with Intuitionistic Logic
 
 In this supplementary document we show how two well-known set-theoretic principles, foundation and choice, are incompatible with Zermelo-Fraenkel set theories based on intuitionistic logic: the assumption of either of these principles implies constructively unacceptable instances of the principle of the excluded middle (EM). (See also the discussion on these principles in the main document: Constructive and intuitionistic ZF.) We also briefly discuss another principle (linearity of ordinals) that gives rise to exlcuded middle. For the sake of readabiliy, we use lower and upper case letters to denote sets.
 
-- Foundation implies instances of EM
-- The axiom of choice implies instances of EM
-- Constructive ordinals
+* Foundation implies instances of EM
+* The axiom of choice implies instances of EM
+* Constructive ordinals
 
 ### Foundation implies instances of EM
 
@@ -26,8 +26,8 @@ $A := \{y \in \{0,1\}: y = 1 \vee(y = 0 \wedge \psi)\}.$
 
 We can now easily derive the excluded middle for *ψ*. As $1 \in A$, the set $A$ is inhabited. By foundation there exists a minimal element $Y \in A$, that is, a $Y \in A$ such that for all $Z \in Y, Z$ does not belong to $A$. Since $Y$ is an element of $A$, we have either $Y = 1$ or $Y = 0 \wedge \psi$.
 
-- If $Y = 1$, then $0 \in Y$. Thus $\neg(0 \in A)$ because $Y$ is the $\in$-minimal of $A$. Hence, by the definition of $A, \neg(0 = 0 \wedge \psi)$. Thus $\neg \psi$.
-- If instead $Y = 0 \wedge \psi$, then clearly *ψ*.
+* If $Y = 1$, then $0 \in Y$. Thus $\neg(0 \in A)$ because $Y$ is the $\in$-minimal of $A$. Hence, by the definition of $A, \neg(0 = 0 \wedge \psi)$. Thus $\neg \psi$.
+* If instead $Y = 0 \wedge \psi$, then clearly *ψ*.
 
 In either case, we have $\psi \vee \neg \psi$.
 
@@ -45,15 +45,15 @@ where “$F: U \rightarrow V$” stands for a formula expressing the fact that $
 
 Let *φ* be a bounded formula and define the following sets (by bounded separation):
 
-- $A {:}= \{n \in \{0,1\} : n = 0 \vee(n = 1 \wedge \phi)\},$
-- $B {:}= \{n \in \{0,1\} : n = 1 \vee(n = 0 \wedge \phi)\}.$
+* $A {:}= \{n \in \{0,1\} : n = 0 \vee(n = 1 \wedge \phi)\},$
+* $B {:}= \{n \in \{0,1\} : n = 1 \vee(n = 0 \wedge \phi)\}.$
 
 We note that $(\forall z \in \{A,B\})(\exists n \in \{0,1\})(n \in z)$.
 
 By AC, there is a choice function $F: \{A,B\} \rightarrow \{0,1\}$, with $F(A) \in A$ and $F(B) \in B$. Here we need to use a crucial fact about the natural numbers. As the values of $F$ are natural numbers we can prove (by a bounded form of induction on the natural numbers) that either $F(A) = F(B)$ or $F(A) \ne F(B)$. Now we argue as follows.
 
-- If $F(A) = F(B)$, then *φ*, so $\phi \vee \neg \phi$.
-- If $F(A) \ne F(B)$, then we show $\neg \phi$. Suppose for a contradiction that *φ* holds. Then *by extensionality* $A = B$ so that $F(A) = F(B)$, contradicting the assumption. We thus have proved that the assumption of *φ* yields a contradiction, so that $\neg \phi$. Thus $\phi \vee \neg \phi$.
+* If $F(A) = F(B)$, then *φ*, so $\phi \vee \neg \phi$.
+* If $F(A) \ne F(B)$, then we show $\neg \phi$. Suppose for a contradiction that *φ* holds. Then *by extensionality* $A = B$ so that $F(A) = F(B)$, contradicting the assumption. We thus have proved that the assumption of *φ* yields a contradiction, so that $\neg \phi$. Thus $\phi \vee \neg \phi$.
 
 In either case, we have proved $\phi \vee \neg \phi$.
 

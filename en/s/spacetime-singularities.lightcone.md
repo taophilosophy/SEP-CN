@@ -2,7 +2,7 @@
 
 > （《spacetime-singularities》词条补充材料，源：plato.stanford.edu/entries/spacetime-singularities/lightcone.html）
 
-#### Supplement to Singularities and Black Holes
+## Supplement to Singularities and Black Holes
 
 ## Light Cones and Causal Structure
 

@@ -1,4 +1,5 @@
 # Alfred Schutz
+
 **First published Tue Oct 29, 2002; substantive revision Tue Dec 21, 2021**
 
 *Barber, Michael*
@@ -101,20 +102,16 @@ In 2016, the scholarly community in the Schutzian tradition commemorated both th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schutz). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schutz/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schutz&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/schutz/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schutz" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schutz/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schutz&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/schutz/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography of Secondary Sources on Alfred Schutz](https://web.archive.org/web/20131207050729/http://phenomenologycenter.org/about/specialized-bibliographies/schutz/), Center for Advanced Research in Phenomenology.
-- [Schutzian Research](http://www.zetabooks.com)
+* [Bibliography of Secondary Sources on Alfred Schutz](https://web.archive.org/web/20131207050729/http://phenomenologycenter.org/about/specialized-bibliographies/schutz/), Center for Advanced Research in Phenomenology.
+* [Schutzian Research](http://www.zetabooks.com)
 
 ## Related Entries
 
-atheism and agnosticism | existentialism | Habermas, Jürgen | Husserl, Edmund | Mead, George Herbert | phenomenology | Sartre, Jean-Paul | Scheler, Max | Weber, Max
+[atheism and agnosticism](../a/atheism-agnosticism.md) | [existentialism](../e/existentialism.md) | [Habermas, Jürgen](../h/habermas.md) | [Husserl, Edmund](../h/husserl.md) | [Mead, George Herbert](../m/mead.md) | [phenomenology](../p/phenomenology.md) | [Sartre, Jean-Paul](../s/sartre.md) | [Scheler, Max](../s/scheler.md) | [Weber, Max](../w/weber.md)
 
 [^schutz-1932]: 1932, *Der sinnhafte Aufbau der sozialen Welt: Eine Einleitung in die verstehenden Soziologie*, Vienna: Springer (also in 1960) and Frankfurt: Suhrkamp, 1974; English translation: *The Phenomenology of the Social World*, G. Walsh and F. Lehnert (trans.), Evanston: Northwestern University Press, 1967.
 

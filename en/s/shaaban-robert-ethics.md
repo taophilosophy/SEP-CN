@@ -1,4 +1,5 @@
 # Shaaban Robert’s Virtue Ethics
+
 **First published Thu Sep 24, 2026**
 
 *Masolo, Dismas*
@@ -197,11 +198,7 @@ Although it is set in colonial times and may probably have been conceived to add
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shaaban-robert-ethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/shaaban-robert-ethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=shaaban-robert-ethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/shaaban-robert-ethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shaaban-robert-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/shaaban-robert-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=shaaban-robert-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/shaaban-robert-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -209,7 +206,7 @@ Although it is set in colonial times and may probably have been conceived to add
 
 ## Related Entries
 
-African Philosophy: sage philosophy | colonialism | ethics: virtue | race | religion: and morality in western philosophy
+[African Philosophy: sage philosophy](../a/african-sage.md) | [colonialism](../c/colonialism.md) | [ethics: virtue](../e/ethics-virtue.md) | [race](../r/race.md) | [religion: and morality in western philosophy](../r/religion-morality.md)
 
 ## Notes（原文脚注）
 
@@ -241,7 +238,7 @@ African Philosophy: sage philosophy | colonialism | ethics: virtue | race | reli
 
 [^note-14]: Indeed, true to his style, Shaaban uses these names for (negative) moral character as personal names in the allegorical story to depict the struggle between virtues and vices.
 
-[^adili-2010]: [AN] *Adili na Nduguze*, New edition, Dar es Salaam: Mkuki na Nyota, 2010 (Also published by Tanzania Publishing House, 1977, 1st. edition, and 2010, as 14^{th }edition).
+[^adili-2010]: [AN] *Adili na Nduguze*, New edition, Dar es Salaam: Mkuki na Nyota, 2010 (Also published by Tanzania Publishing House, 1977, 1st. edition, and 2010, as 14<sup>th </sup>edition).
 
 [^koja-1969]: [KL] *Koja la Lugha*, Nairobi: Oxford University Press, 1969.
 

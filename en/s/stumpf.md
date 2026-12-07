@@ -1,4 +1,5 @@
 # Carl Stumpf
+
 **First published Wed Jan 28, 2009; substantive revision Tue Jan 29, 2019**
 
 *Fisette, Denis*
@@ -9,49 +10,49 @@ The name Carl Friedrich Stumpf (1848–1936) is historically associated with one
 
 Stumpf’s intellectual biography is rich and complex due to his long university career that lasted for more than 50 years, his academic achievements, and his philosophical work. To complete this biographical sketch, the reader is invited to consult Stumpf’s autobiography (published in 1924) and Sprung’s biography, published in German under the title *Carl Stumpf – Eine Biografie* (2006).
 
-- 1848 Carl Friedrich Stumpf was born on April 21, 1848 in *Wiesentheid* in Franconia, Germany.
-- 1859–1863 Attended the Gymnasium in Bamberg, studied music and composed several pieces.
-- 1864–1865 Attended the Gymnasium in Aschaffenburg where he studied Plato with Hocheder.
-- 1865 Entered the University of Würzburg and during his first year studied aesthetics and law
-- 1866 Met Franz Brentano on July 14, 1866 during the *disputatio* of his habilitation and then decided to study philosophy with Brentano. From 1867 to 1870 he attended Brentano’s lectures on the history of philosophy, metaphysics, Comte and positivism and logic.
-- 1867–1868 Because Brentano had not been habilitated to supervise dissertations, it was recommended that Stumpf study with Hermann Lotze in Göttingen. He attended Lotze’s lectures on psychology, history of philosophy since Kant, philosophy of nature, and practical philosophy. He also attended lectures from the physiologist G. Meissner and the physician W. Weber.
-- 1868 Graduated on August 13, 1868 with a dissertation on Plato and then returned to Würzburg to study with Brentano.
-- 1869–1870 Entered the ecclesiastical seminary in Würzburg and resigned in July 1870 due to the influence of Brentano and Lotze.
-- 1870 Returned to Göttingen to prepare his habilitation on mathematical axioms under the supervision of Lotze and successfully defended it in October 1870.
-- 1870–1873 Lectured at the University of Göttingen where he founded the Eskimo society along with his friend Felix Klein. He also met G. Fechner and probably G. Frege, who studied in Göttingen during this period.
-- 1873 Published an important treatise on the origin of space perception, and dedicated it to Lotze.
-- 1873–1879 Was appointed to his first professorship at the University of Würzburg at the age of 25 to replace Brentano, who moved to Vienna in 1874.
-- 1878 Married Hermine Biedermann (1849–1930).
-- 1879–1884 Moved to Prague and was joined there by his friend Anton Marty in 1880. He developed professional contacts with Mach and maintained a close relationship with Ewald Hering.
-- 1882 Was visited by William James in Prague and this encounter led to the beginning of a lasting friendship between both philosophers.
-- 1883 Published the first volume of *Tonpsychologie*.
-- 1884–1889 Replaced H. Ulrici at the University of Halle and became a colleague of Georg Cantor and J. E. Erdmann.
-- 1887 Husserl submitted his habilitation thesis on the origin of the concept of number under Stumpf’s supervision.
-- 1889–1894 Arrived in Munich in 1889 as the successor to K. Prantl.
-- 1890 Published the second volume of *Tonpsychologie.* He also worked with H. Ebbinghaus, H. von Helmholtz, and G. E. Müller, among others, on the prestigious journal *Zeitschrift für Psychologie und Physiologie der Sinnesorgane*, of which Stumpf was one of the founding editors.
-- 1891 Involved in a controversy with W. Wundt and his students on the use of experiments and on Fechner’s law.
-- 1894 Joined the philosophy faculty in Berlin after a long period of hesitation; marked the beginning of a new period in his intellectual life.
-- 1896 Presided along with T. Lipps the third International Congress of Psychology in Munich.
-- 1898 Joined the Academy of sciences in Berlin. Founded the journal *Beiträge zur Akustik und Musikwissenschaft*, which contains many treatises written by Stumpf and his students.
-- 1900 Founded the Institute of Psychology in Berlin, which gave rise to Gestalt Psychology; started the Phonogramm-Archiv in Berlin on the basis of some phonographic recordings of a Siamese company performing in Berlin; in the same year along with F. Kemsies he started the Berlin *Gesellschaft für Kinderpsychologie*.
-- 1900–1901 Husserl’s groundwork *Logical Investigations* was published and dedicated to Stumpf.
-- 1904 Asked by the Board of Education to investigate the well-known case of “clever Hans” and in 1907 the results of this investigation were published by Stumpf and his assistant O. Pfungst in the book *Clever Hans (The Horse of Mr. von Osten): A Contribution to Experimental Animal and Human Psychology*.
-- 1906–1907 Published three important treatises, which were extensively discussed by philosophers and psychologists: “Erscheinungen und psychische Funktionen,” “Zur Einteilung der Wissenschaften” and “Über Gefühlsempfindungen.”
-- 1907–1909 Accepted the honorific position of rector of the University of Berlin; pronounced his first address “Renaissance of Philosophy” on the state of philosophy in Germany since Lotze.
-- 1908 Robert Musil, the author of *The Man without Qualities*, wrote a dissertation on Mach under the supervision of Stumpf.
-- 1909 Wolfgang Köhler received his PhD with a dissertation under the supervision of Stumpf, which was published under the title “Akustische Untersuchungen I.” Trip to Cambridge to celebrate the 100ᵗʰ anniversary of Charles Darwin.
-- 1911 Published *Die Anfänge der Musik* in which he summarized the results of his research on ethnomusicology.
-- 1912–1913 Established a station for anthropoids in Tenerife by the Academy of Sciences; as a member of the Academy, Stumpf recommended his student W. Köhler as director of this station. Köhler began his investigations in 1913 and published the results in his classic book *The Mentality of Apes* (1917).
-- 1921 Was appointed professor emeritus in Berlin and continued to teach philosophy in Berlin until the summer 1923.
-- 1922 W. Köhler succeeded Stumpf as director of the Institute of Psychology in Berlin.
-- 1923 With his assistant E. M. von Horbostel, Stumpf edited four volumes of the classical *Sammelbände für vergleichende Musikwissenschaft.* The fourth volume contains a study on popular music in Romania by the well-known composer Béla Bartók.
-- 1923 *Festschrift* in honor of Stumpf’s 75th anniversary in the Gestaltist journal *Psychologische Forschung*; this volume includes contributions by his students A. Gelb, C. von Allesch, W. Köhler, K. Koffka, M. Wertheimer, and K. Lewin, among others.
-- 1926 Published the results of extensive research on the nature of vowels and the sounds of speech in *Die Sprachlaute; experimentell-phonetische Untersuchungen*.
-- 1927/1928 Published a short biography on his friend W. James, based on their correspondence: *William James nach seinen Briefen*.
-- 1928 Published *Gefühl und Gefühlsempfindung*, an important collection of papers on emotions and feelings.
-- 1928 Celebrated his 80ᵗʰ anniversary for which an allocution was given by his friend and colleague Max Planck.
-- 1936 Carl Stumpf died on December 25 in Berlin at the age of 88.
-- 1939–1940 With the recommendation of Max Planck, his son Felix Stumpf published the two volumes of his monumental work *Erkenntnislehre*.
+* 1848 Carl Friedrich Stumpf was born on April 21, 1848 in *Wiesentheid* in Franconia, Germany.
+* 1859–1863 Attended the Gymnasium in Bamberg, studied music and composed several pieces.
+* 1864–1865 Attended the Gymnasium in Aschaffenburg where he studied Plato with Hocheder.
+* 1865 Entered the University of Würzburg and during his first year studied aesthetics and law
+* 1866 Met Franz Brentano on July 14, 1866 during the *disputatio* of his habilitation and then decided to study philosophy with Brentano. From 1867 to 1870 he attended Brentano’s lectures on the history of philosophy, metaphysics, Comte and positivism and logic.
+* 1867–1868 Because Brentano had not been habilitated to supervise dissertations, it was recommended that Stumpf study with Hermann Lotze in Göttingen. He attended Lotze’s lectures on psychology, history of philosophy since Kant, philosophy of nature, and practical philosophy. He also attended lectures from the physiologist G. Meissner and the physician W. Weber.
+* 1868 Graduated on August 13, 1868 with a dissertation on Plato and then returned to Würzburg to study with Brentano.
+* 1869–1870 Entered the ecclesiastical seminary in Würzburg and resigned in July 1870 due to the influence of Brentano and Lotze.
+* 1870 Returned to Göttingen to prepare his habilitation on mathematical axioms under the supervision of Lotze and successfully defended it in October 1870.
+* 1870–1873 Lectured at the University of Göttingen where he founded the Eskimo society along with his friend Felix Klein. He also met G. Fechner and probably G. Frege, who studied in Göttingen during this period.
+* 1873 Published an important treatise on the origin of space perception, and dedicated it to Lotze.
+* 1873–1879 Was appointed to his first professorship at the University of Würzburg at the age of 25 to replace Brentano, who moved to Vienna in 1874.
+* 1878 Married Hermine Biedermann (1849–1930).
+* 1879–1884 Moved to Prague and was joined there by his friend Anton Marty in 1880. He developed professional contacts with Mach and maintained a close relationship with Ewald Hering.
+* 1882 Was visited by William James in Prague and this encounter led to the beginning of a lasting friendship between both philosophers.
+* 1883 Published the first volume of *Tonpsychologie*.
+* 1884–1889 Replaced H. Ulrici at the University of Halle and became a colleague of Georg Cantor and J. E. Erdmann.
+* 1887 Husserl submitted his habilitation thesis on the origin of the concept of number under Stumpf’s supervision.
+* 1889–1894 Arrived in Munich in 1889 as the successor to K. Prantl.
+* 1890 Published the second volume of *Tonpsychologie.* He also worked with H. Ebbinghaus, H. von Helmholtz, and G. E. Müller, among others, on the prestigious journal *Zeitschrift für Psychologie und Physiologie der Sinnesorgane*, of which Stumpf was one of the founding editors.
+* 1891 Involved in a controversy with W. Wundt and his students on the use of experiments and on Fechner’s law.
+* 1894 Joined the philosophy faculty in Berlin after a long period of hesitation; marked the beginning of a new period in his intellectual life.
+* 1896 Presided along with T. Lipps the third International Congress of Psychology in Munich.
+* 1898 Joined the Academy of sciences in Berlin. Founded the journal *Beiträge zur Akustik und Musikwissenschaft*, which contains many treatises written by Stumpf and his students.
+* 1900 Founded the Institute of Psychology in Berlin, which gave rise to Gestalt Psychology; started the Phonogramm-Archiv in Berlin on the basis of some phonographic recordings of a Siamese company performing in Berlin; in the same year along with F. Kemsies he started the Berlin *Gesellschaft für Kinderpsychologie*.
+* 1900–1901 Husserl’s groundwork *Logical Investigations* was published and dedicated to Stumpf.
+* 1904 Asked by the Board of Education to investigate the well-known case of “clever Hans” and in 1907 the results of this investigation were published by Stumpf and his assistant O. Pfungst in the book *Clever Hans (The Horse of Mr. von Osten): A Contribution to Experimental Animal and Human Psychology*.
+* 1906–1907 Published three important treatises, which were extensively discussed by philosophers and psychologists: “Erscheinungen und psychische Funktionen,” “Zur Einteilung der Wissenschaften” and “Über Gefühlsempfindungen.”
+* 1907–1909 Accepted the honorific position of rector of the University of Berlin; pronounced his first address “Renaissance of Philosophy” on the state of philosophy in Germany since Lotze.
+* 1908 Robert Musil, the author of *The Man without Qualities*, wrote a dissertation on Mach under the supervision of Stumpf.
+* 1909 Wolfgang Köhler received his PhD with a dissertation under the supervision of Stumpf, which was published under the title “Akustische Untersuchungen I.” Trip to Cambridge to celebrate the 100ᵗʰ anniversary of Charles Darwin.
+* 1911 Published *Die Anfänge der Musik* in which he summarized the results of his research on ethnomusicology.
+* 1912–1913 Established a station for anthropoids in Tenerife by the Academy of Sciences; as a member of the Academy, Stumpf recommended his student W. Köhler as director of this station. Köhler began his investigations in 1913 and published the results in his classic book *The Mentality of Apes* (1917).
+* 1921 Was appointed professor emeritus in Berlin and continued to teach philosophy in Berlin until the summer 1923.
+* 1922 W. Köhler succeeded Stumpf as director of the Institute of Psychology in Berlin.
+* 1923 With his assistant E. M. von Horbostel, Stumpf edited four volumes of the classical *Sammelbände für vergleichende Musikwissenschaft.* The fourth volume contains a study on popular music in Romania by the well-known composer Béla Bartók.
+* 1923 *Festschrift* in honor of Stumpf’s 75th anniversary in the Gestaltist journal *Psychologische Forschung*; this volume includes contributions by his students A. Gelb, C. von Allesch, W. Köhler, K. Koffka, M. Wertheimer, and K. Lewin, among others.
+* 1926 Published the results of extensive research on the nature of vowels and the sounds of speech in *Die Sprachlaute; experimentell-phonetische Untersuchungen*.
+* 1927/1928 Published a short biography on his friend W. James, based on their correspondence: *William James nach seinen Briefen*.
+* 1928 Published *Gefühl und Gefühlsempfindung*, an important collection of papers on emotions and feelings.
+* 1928 Celebrated his 80ᵗʰ anniversary for which an allocution was given by his friend and colleague Max Planck.
+* 1936 Carl Stumpf died on December 25 in Berlin at the age of 88.
+* 1939–1940 With the recommendation of Max Planck, his son Felix Stumpf published the two volumes of his monumental work *Erkenntnislehre*.
 
 ## 2. Historical Background
 
@@ -205,22 +206,18 @@ According to Stumpf, the cost for adhering to the native theory is nothing less 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stumpf). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/stumpf/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=stumpf&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/stumpf/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stumpf" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/stumpf/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=stumpf&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/stumpf/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Virtual Laboratory of Max Planck Institute for the History of Science, Berlin](http://vlp.mpiwg-berlin.mpg.de/people/data?id=per307), books, articles and manuscripts of Stumpf.
-- [Books of Stumpf](http://www.archive.org/search.php?query=stumpf%20AND%20mediatype%3Atexts), at the Internet Archive
-- [Carl Stumpf Gesellschaft](http://www.carl-stumpf.de/).
-- [Autobiography of Carl Stumpf](http://psychclassics.yorku.ca/Stumpf/murchison.htm), *Classics in the History of Psychology*
+* [Virtual Laboratory of Max Planck Institute for the History of Science, Berlin](http://vlp.mpiwg-berlin.mpg.de/people/data?id=per307), books, articles and manuscripts of Stumpf.
+* [Books of Stumpf](http://www.archive.org/search.php?query=stumpf%20AND%20mediatype%3Atexts), at the Internet Archive
+* [Carl Stumpf Gesellschaft](http://www.carl-stumpf.de/).
+* [Autobiography of Carl Stumpf](http://psychclassics.yorku.ca/Stumpf/murchison.htm), *Classics in the History of Psychology*
 
 ## Related Entries
 
-Brentano, Franz | Brentano, Franz: theory of judgement | Husserl, Edmund | Lotze, Hermann | Mally, Ernst | Marty, Anton | Meinong, Alexius | phenomenology | states of affairs
+[Brentano, Franz](../b/brentano.md) | [Brentano, Franz: theory of judgement](../b/brentano-judgement.md) | [Husserl, Edmund](../h/husserl.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [Mally, Ernst](../m/mally.md) | [Marty, Anton](../m/marty.md) | [Meinong, Alexius](../m/meinong.md) | [phenomenology](../p/phenomenology.md) | [states of affairs](../s/states-of-affairs.md)
 
 [^stumpf’s-2015]: A complete bibliography of Stumpf’s publications and manuscripts has been published in D. Fisette and R. Martinelli (eds.), 2015, *Philosophy from an Empirical Standpoint. Essays on Carl Stumpf*, Amsterdam: Rodopi.
 

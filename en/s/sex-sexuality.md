@@ -1,4 +1,5 @@
 # Sex and Sexuality
+
 **First published Thu Jul 5, 2018; substantive revision Fri May 5, 2023**
 
 *Halwani, Raja*
@@ -379,22 +380,18 @@ The following anthologies are crucial resources for someone studying the field o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sex-sexuality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sex-sexuality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sex-sexuality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sex-sexuality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sex-sexuality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sex-sexuality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sex-sexuality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sex-sexuality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Introduction: Sexual Orientation and Homosexuality](http://www.apa.org/topics/lgbt/orientation.aspx), American Psychological Association website, accessed January 23, 2018.
-- [Philosophy of Sexuality](https://www.iep.utm.edu/sexualit/), entry by Alan Soble’s in the *Internet Encyclopedia of Philosophy*.
-- [Philosophy of Sex and Love Blog](https://blog.apaonline.org/tag/philosophy-of-sex-and-love/), American Philosophical Association.
-- [Various Philosophers on Sex](https://shaunmiller.blog/2011/08/16/various-philosophers-on-sex/), Shaun Miller’s blog.
+* [Introduction: Sexual Orientation and Homosexuality](http://www.apa.org/topics/lgbt/orientation.aspx), American Psychological Association website, accessed January 23, 2018.
+* [Philosophy of Sexuality](https://www.iep.utm.edu/sexualit/), entry by Alan Soble’s in the *Internet Encyclopedia of Philosophy*.
+* [Philosophy of Sex and Love Blog](https://blog.apaonline.org/tag/philosophy-of-sex-and-love/), American Philosophical Association.
+* [Various Philosophers on Sex](https://shaunmiller.blog/2011/08/16/various-philosophers-on-sex/), Shaun Miller’s blog.
 
 ## Related Entries
 
-art: erotic | desire | feminist philosophy, topics: perspectives on objectification | feminist philosophy, topics: perspectives on rape | feminist philosophy, topics: perspectives on sex markets | feminist philosophy, topics: perspectives on trans issues | homosexuality | marriage and domestic partnership | pleasure | pornography: and censorship | trans philosophy
+[art: erotic](../e/erotic-art.md) | [desire](../d/desire.md) | [feminist philosophy, topics: perspectives on objectification](../f/feminism-objectification.md) | [feminist philosophy, topics: perspectives on rape](../f/feminism-rape.md) | [feminist philosophy, topics: perspectives on sex markets](../f/feminist-sex-markets.md) | [feminist philosophy, topics: perspectives on trans issues](../f/feminism-trans.md) | [homosexuality](../h/homosexuality.md) | [marriage and domestic partnership](../m/marriage.md) | [pleasure](../p/pleasure.md) | [pornography: and censorship](../p/pornography-censorship.md) | [trans philosophy](../t/trans.md)
 
 [^dli-2017]: DLI: *Desire, Love, and Identity: Philosophy of Sex and Love*, Gary Foster (ed.), Don Mills, Ontario: Oxford University Press, 2017.
 

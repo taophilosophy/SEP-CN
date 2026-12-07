@@ -1,4 +1,5 @@
 # Situations in Natural Language Semantics
+
 **First published Mon Feb 12, 2007; substantive revision Wed Oct 13, 2021**
 
 *Kratzer, Angelika*
@@ -24,7 +25,7 @@ Both (1) and (2) presuppose that Meryl fed the animals. But (1) and (2) still di
 **(3)**
 
 | Beryl saw Meryl sprinkle the white powder on Cheryl’s dinner. |
-| --- |
+| ------------------------------------------------------------- |
 | The white powder was the most deadly poison. |
 | Beryl saw Meryl sprinkle the most deadly poison on Cheryl’s dinner. |
 
@@ -33,7 +34,7 @@ In contrast to (3), the first sentence in (4) has an interpretation that renders
 **(4)**
 
 | Beryl saw that Meryl sprinkled the white powder on Cheryl’s dinner. |
-| --- |
+| ------------------------------------------------------------------- |
 | The white powder was the most deadly poison. |
 | Beryl saw that Meryl sprinkled the most deadly poison on Cheryl’s dinner. |
 
@@ -53,11 +54,11 @@ There is an actual past situation *s* that Beryl saw, and *s* supports the truth
 
 Beryl saw Meryl feed the animals hay.
 
-The publication of Barwise 1981 in the *Journal of Philosophy* was followed by two papers providing commentary: Higginbotham 1983 in the same journal, and Vlach 1983 in *Synthese*. The peer verdict on situations was that they were not needed for the semantics of direct perception reports: the facts could just as well be explained by Davidsonian event semantics. (Davidson 1967a, 1980. See the entries Donald Davidson and events.)[^davidson-1967a][^davidson-1980] In fact, Barwise’s argument showing that direct perception *see* selects a situation is very much like Davidson’s argument showing that the verb *cause* expresses a relation between events (Davidson 1967b, 1980)[^davidson-1967b][^davidson-1980]. Comparison with Davidsonian event semantics has been an issue for situation semantics throughout its history. The relation between situation semantics and Davidsonian event semantics will be taken up in section 9.
+The publication of Barwise 1981 in the *Journal of Philosophy* was followed by two papers providing commentary: Higginbotham 1983 in the same journal, and Vlach 1983 in *Synthese*. The peer verdict on situations was that they were not needed for the semantics of direct perception reports: the facts could just as well be explained by Davidsonian event semantics. (Davidson 1967a, 1980. See the entries [Donald Davidson](../d/davidson.md) and [events](../e/events.md).) In fact, Barwise’s argument showing that direct perception *see* selects a situation is very much like Davidson’s argument showing that the verb *cause* expresses a relation between events (Davidson 1967b, 1980)[^davidson-1967b][^davidson-1980]. Comparison with Davidsonian event semantics has been an issue for situation semantics throughout its history. The relation between situation semantics and Davidsonian event semantics will be taken up in section 9.
 
 ## 2. States of affairs, infons, and information content
 
-Later developments in situation semantics emphasized its role as a general theory of information content. The key concept is the notion of a state-of-affair or “infon” (see the entry states of affairs). State-of-affairs are non-linguistic formal objects that come in various stages of complexity (see Gawron & Peters 1990 for a brief overview, Devlin 1991, 2006 for a more detailed exposition, and Ginzburg & Sag 2000 for a system based on a richer ontology)[^devlin-1991][^devlin-2006][^gawron-1990][^ginzburg-2000][^gawron-1991]. The simplest kinds of state-of-affairs consist of a relation, individuals related by the relation, and a polarity, and might be represented as in (8):
+Later developments in situation semantics emphasized its role as a general theory of information content. The key concept is the notion of a state-of-affair or “infon” (see the entry [states of affairs](../s/states-of-affairs.md)). State-of-affairs are non-linguistic formal objects that come in various stages of complexity (see Gawron & Peters 1990 for a brief overview, Devlin 1991, 2006 for a more detailed exposition, and Ginzburg & Sag 2000 for a system based on a richer ontology)[^devlin-1991][^devlin-2006][^gawron-1990][^ginzburg-2000][^gawron-1991]. The simplest kinds of state-of-affairs consist of a relation, individuals related by the relation, and a polarity, and might be represented as in (8):
 
 **(8)**
 
@@ -77,7 +78,7 @@ Parameterized roles can be anchored to individuals. In (9), the parameterized bo
 
 **(10)**
 
-<< showering, *x* _{<< singing, *x*; yes >>}; no >>
+<< showering, *x* <sub><< singing, *x*; yes >></sub>; no >>
 
 Properties and relations can be produced from parameterized states-of-affairs by absorbing parameters:
 
@@ -85,17 +86,17 @@ Properties and relations can be produced from parameterized states-of-affairs by
 
 [ *x* | << bothering, *x*, Stella; no >>]
 
-Parameter absorption is the situation theory analogue of λ-abstraction. (11) corresponds to the property of not bothering Stella. There are additional operations that build complex states-of-affairs from simpler ones, including analogues of conjunction, disjunction, and existential and universal quantification (see Devlin 1991, 2006, and Ginzburg & Sag 2000)[^devlin-1991][^devlin-2006][^ginzburg-2000]. The ultimate goal is to provide the necessary tools for a theory of information content (see the entry semantic conceptions of information). Barwise 1988 mentions a wide range of applications, including “a theory of information to account for the role information pickup plays in the life of the frog, how the information it detects is related to the actions it takes, actions like flicking its tongue and hopping about” (Barwise 1988, 257)[^barwise-1988]. Other applications mentioned are theories of vision, databases, robot design, mathematical proofs, information exchange between speakers of particular language, and cognitive science as a whole. Finally, the theory should be able “to be turned on itself, and provide an account of its own information content, or rather, of the statements made by the theorist using the theory” (Barwise 1988, 258)[^barwise-1988].
+Parameter absorption is the situation theory analogue of λ-abstraction. (11) corresponds to the property of not bothering Stella. There are additional operations that build complex states-of-affairs from simpler ones, including analogues of conjunction, disjunction, and existential and universal quantification (see Devlin 1991, 2006, and Ginzburg & Sag 2000)[^devlin-1991][^devlin-2006][^ginzburg-2000]. The ultimate goal is to provide the necessary tools for a theory of information content (see the entry [semantic conceptions of information](../i/information-semantic.md)). Barwise 1988 mentions a wide range of applications, including “a theory of information to account for the role information pickup plays in the life of the frog, how the information it detects is related to the actions it takes, actions like flicking its tongue and hopping about” (Barwise 1988, 257)[^barwise-1988]. Other applications mentioned are theories of vision, databases, robot design, mathematical proofs, information exchange between speakers of particular language, and cognitive science as a whole. Finally, the theory should be able “to be turned on itself, and provide an account of its own information content, or rather, of the statements made by the theorist using the theory” (Barwise 1988, 258)[^barwise-1988].
 
-When Barwise and Perry started their joint work, a new, more fine-grained, notion of information content seemed to be urgently needed in natural language semantics, because of a known challenge facing possible worlds semantics, which, under the influence of Lewis 1972 and Montague 1974, was the framework of choice for most formal semanticists at the time (see the entry on possible worlds). In possible worlds semantics, propositions are identified with the set of possible worlds where they are true (see the entry propositions). Consequently, propositions that are true in the same possible worlds are identical, and we seem to predict wrongly that a person who believes a proposition *p* should also believe any proposition that is true in the same worlds as *p* (see the entry propositional attitude reports). To distinguish logically equivalent propositions, we seem to need a more fine-grained notion of what the information content of a sentence is, and the state-of-affairs or infons of situation semantics were marketed to provide just that.
+When Barwise and Perry started their joint work, a new, more fine-grained, notion of information content seemed to be urgently needed in natural language semantics, because of a known challenge facing possible worlds semantics, which, under the influence of Lewis 1972 and Montague 1974, was the framework of choice for most formal semanticists at the time (see the entry on [possible worlds](../p/possible-worlds.md)). In possible worlds semantics, propositions are identified with the set of possible worlds where they are true (see the entry [propositions](../p/propositions.md)). Consequently, propositions that are true in the same possible worlds are identical, and we seem to predict wrongly that a person who believes a proposition *p* should also believe any proposition that is true in the same worlds as *p* (see the entry [propositional attitude reports](../p/prop-attitude-reports.md)). To distinguish logically equivalent propositions, we seem to need a more fine-grained notion of what the information content of a sentence is, and the state-of-affairs or infons of situation semantics were marketed to provide just that.
 
-The solution that situation semantics offered for the puzzle of logically equivalents in attitude ascriptions encountered competition from the very start: state-of-affairs and infons looked suspiciously like structured propositions (see the entry structured propositions). Intensional versions of structured propositions had already been offered as remedies for the attitude ascription problem by Carnap 1947, Lewis 1972, Cresswell & von Stechow 1982, and were also appealed to for the analysis of information structure and intonational meaning. The structured meanings of Carnap, Lewis, and Cresswell & von Stechow are tree structures whose end nodes are intensions, rather than lexical items. They are thus objects that are independent of the vocabularies of particular languages, but are nevertheless hierarchically structured in the way sentences are. Differences between structured propositions in various frameworks and the state-of-affairs or infons of situation theory seem to largely boil down to foundational matters regarding the status of possibilia (see the entries on possible objects and possible worlds) and the nature of properties and relations (see properties).
+The solution that situation semantics offered for the puzzle of logically equivalents in attitude ascriptions encountered competition from the very start: state-of-affairs and infons looked suspiciously like structured propositions (see the entry [structured propositions](../p/propositions-structured.md)). Intensional versions of structured propositions had already been offered as remedies for the attitude ascription problem by Carnap 1947, Lewis 1972, Cresswell & von Stechow 1982, and were also appealed to for the analysis of information structure and intonational meaning. The structured meanings of Carnap, Lewis, and Cresswell & von Stechow are tree structures whose end nodes are intensions, rather than lexical items. They are thus objects that are independent of the vocabularies of particular languages, but are nevertheless hierarchically structured in the way sentences are. Differences between structured propositions in various frameworks and the state-of-affairs or infons of situation theory seem to largely boil down to foundational matters regarding the status of possibilia (see the entries on [possible objects](../p/possible-objects.md) and possible worlds) and the nature of properties and relations (see [properties](../p/properties.md)).
 
 There is currently no consensus about the semantics of attitude ascriptions, and it is not clear whether situation semantics has a privileged place in the family of accounts that have been proposed. Perhaps more importantly, for most empirical generalizations in linguistic semantics, propositions construed as sets of possible worlds or situations provide the right level of abstraction. There seems to be no need to posit unwieldy information contents in areas where simpler notions provide more elegant accounts. Since this article is not about theories of information, the concern to provide a general theory of information content will now have to be set aside, even though it is central to some areas in situation semantics and situation theory (Devlin 1991, 2006; Ginzburg and Sag 2000; see also Barwise & Seligman 1997)[^barwise-1997][^devlin-1991][^devlin-2006][^ginzburg-2000]. The remainder of this article will review situation-based accounts of selected topics that are currently under active investigation in linguistics and philosophy: Austinian topic situations, domain restrictions, donkey sentences, exhaustive interpretations, and Davidsonian event predication. None of those phenomena requires a more fine-grained notion of information content. The discussion will thus be cast within a possibilistic framework (Kratzer 1989, 2002, 2012; Elbourne 2005, 2013)[^elbourne-2005][^elbourne-2013][^kratzer-1989][^kratzer-2002][^kratzer-2012]. Possibilistic versions of situation semantics are conservative extensions of possible worlds semantics that construe propositions as sets of world parts, rather than complete possible worlds (see Barwise 1988, chapter 11, for an overview of the major branch points in situation semantics)[^barwise-1988]. There are many areas that situation semantics has contributed to that could not be reviewed here for reasons of space, including knowledge ascriptions, questions, discourse relations, counterfactuals, viewpoint aspect, gerunds, and implicit arguments. Stojanovich 2012 and Zucchi 2015 are recent general overviews of situation semantics. Additional references to work on various phenomena within a situation-based semantics are given below under the heading *references not mentioned in the text*.
 
 ## 3. Austinian topic situations
 
-A core feature of many actual analyses of natural language phenomena within situation semantics is the idea attributed to John L. Austin 1950 that utterances are about particular situations, with the actual world being the limiting case (see the entry on John Langshaw Austin.) Barwise & Etchemendy 1987 illustrate the idea with an imagined utterance of sentence (12):
+A core feature of many actual analyses of natural language phenomena within situation semantics is the idea attributed to John L. Austin 1950 that utterances are about particular situations, with the actual world being the limiting case (see the entry on [John Langshaw Austin](../a/austin-jl.md).) Barwise & Etchemendy 1987 illustrate the idea with an imagined utterance of sentence (12):
 
 **(12)**
 
@@ -133,13 +134,13 @@ It is surprising that there is a past tense in the second sentence, even though 
 
 \# There was a book on the table. It is in Russian.
 
-Translated into a situation semantics (Klein himself talks about topic times, rather than topic situations), Klein’s explanation is that tense relates utterance situations to topic situations, which do not necessarily coincide with the situations described by the main predication of a sentence. In Klein’s scenario, the topic situation for the second part of the witness’s answer was the past situation that she saw when she looked into the room. Since the topic situation was past, tense marking in the second sentence of (16) has to be past, too. Via their temporal locations, topic situations play an important role in the semantics of both tense and aspect (see the entry on tense and aspect; also Smith 1991, Kamp & Reyle 1993, and Cipria & Roberts 2000)[^cipria-2000][^kamp-1993][^smith-1991].
+Translated into a situation semantics (Klein himself talks about topic times, rather than topic situations), Klein’s explanation is that tense relates utterance situations to topic situations, which do not necessarily coincide with the situations described by the main predication of a sentence. In Klein’s scenario, the topic situation for the second part of the witness’s answer was the past situation that she saw when she looked into the room. Since the topic situation was past, tense marking in the second sentence of (16) has to be past, too. Via their temporal locations, topic situations play an important role in the semantics of both tense and aspect (see the entry on [tense and aspect](../t/tense-aspect.md); also Smith 1991, Kamp & Reyle 1993, and Cipria & Roberts 2000).
 
 If Austinian topic situations play a role in the grammars of natural languages, there should be grammatical devices in at least some languages that track them. Recent work by Andrew McKenzie (McKenzie 2012, 2015)[^mckenzie-2012][^mckenzie-2015] has suggested that certain Switch Reference systems in a number of genetically unrelated languages seem to track Austinian topic situations. For example, the North American language Kiowa (Tanoan, spoken in Oklahoma) uses different forms for certain sentential connectives (including conjunction), depending on whether the topic situations of the conjoined conjuncts changes or stays the same.
 
 ## 4. Situation semantics and implicit domain restrictions
 
-Among the most innovative ideas in Barwise & Perry 1983 is the proposal to exploit the Austinian perspective on utterances to account for implicit quantifier restrictions and so-called “incomplete” definite descriptions (see the entry descriptions):
+Among the most innovative ideas in Barwise & Perry 1983 is the proposal to exploit the Austinian perspective on utterances to account for implicit quantifier restrictions and so-called “incomplete” definite descriptions (see the entry [descriptions](../d/descriptions.md)):
 
 > Suppose that I am in a room full of people, some of whom are sleeping, some of whom are wide awake. If I say, “no one is sleeping,” have I told the truth or not? Again, it depends on which situation I am referring to. If I am referring to the whole situation including all the people in the room, then what I have said is false. However, one can well imagine situations where I am clearly referring only to a part of that situation. Imagine, for example, that I am conducting an experiment which requires an assistant to monitor sleeping people, and I look around the sleep lab to see if all of my assistants are awake and ready to go. Surely, then I may truly and informatively say, “No one is asleep. Let’s begin.” …. The crucial insight needed goes back to Austin … As Austin put it, a statement is true when the actual situation to which it refers is of the type described by the statement. (Barwise & Perry 1983, 160)[^barwise-1983]
 
@@ -163,11 +164,11 @@ The above conclusion might look inevitable, but it is not. It is true that on th
 
 **(18)**
 
-| a. | [[*might*]]^{*c*} | λ*p*λ*s* ∃*s*′[Acc_{*c*}(*s*)(*s*′) & *p*(*s*′)] |
-| --- | --- | --- |
-| b. | [[(17)]]^{*c*} | λ*s* ∃*s*′ [Acc_{*c*}(*s*)(*s*′) & grizzly(ι*x* bear(*x*)(*s*′))(*s*′)] |
+| a. | [[*might*]]<sup>*c*</sup> | λ*p*λ*s* ∃*s*′[Acc<sub>*c*</sub>(*s*)(*s*′) & *p*(*s*′)] |
+| -- | ------------------------- | -------------------------------------------------------- |
+| b. | [[(17)]]<sup>*c*</sup> | λ*s* ∃*s*′ [Acc<sub>*c*</sub>(*s*)(*s*′) & grizzly(ι*x* bear(*x*)(*s*′))(*s*′)] |
 
-(18) assumes an intensional semantics that is based on possible situations. In possible situation semantics, propositions are sets of possible situations, or characteristic functions of such sets, and all predicates are evaluated with respect to a possible situation. 18(b) is the proposition expressed by (17) in context *c*. That proposition is a property that is true of a situation *s* iff there is a situation *s*′ that is accessible from *s* and the unique bear in *s*′ is a grizzly in *s*′. The modal *might* introduces existential quantification over possible situations that are accessible from the evaluation situation *s* (see the entry modal logic). The kind of accessibility relation is determined by the lexical meaning of the modal in interaction with properties of the utterance context *c* (see the entry indexicals). In our example, the modality is a particular kind of epistemic modality that relates two situations *s* and *s*′ in a context *c* just in case *s* and *s*′ are equivalent with respect to the information available in *c*, that is, whatever evidence about *s* is available in *c* isn’t specific enough to distinguish between *s* and *s*′ (*epistemic contextualism*). Evidence that counts as available for epistemic modals might include the distributed knowledge of the discourse participants (see von Fintel & Gillies 2011)[^fintel-2011], other available sources of information like ship’s logs or computer printouts (Hacking 1967, von Fintel & Gillies 2011)[^fintel-2011][^hacking-1967], but, interestingly, not necessarily information that happens to be hidden from sight like test results in sealed envelopes (de Rose 1991)[^rose-1991], babies in wombs (Teller 1972)[^teller-1972], weather conditions behind drawn curtains (Gillies 2001)[^gillies-2001], or details of animals obscured by darkness. Suppose the actual bear in Bear Sighting is in fact a black bear, and not a grizzly. Since it is night and we can’t see the bear very well, the evidence we have about Bear Sighting when I utter (17) cannot distinguish the real situation from many merely possible ones, including some where the bear is a grizzly and not a black bear. This is what makes my utterance of (17) true.
+(18) assumes an intensional semantics that is based on possible situations. In possible situation semantics, propositions are sets of possible situations, or characteristic functions of such sets, and all predicates are evaluated with respect to a possible situation. 18(b) is the proposition expressed by (17) in context *c*. That proposition is a property that is true of a situation *s* iff there is a situation *s*′ that is accessible from *s* and the unique bear in *s*′ is a grizzly in *s*′. The modal *might* introduces existential quantification over possible situations that are accessible from the evaluation situation *s* (see the entry [modal logic](../l/logic-modal.md)). The kind of accessibility relation is determined by the lexical meaning of the modal in interaction with properties of the utterance context *c* (see the entry [indexicals](../i/indexicals.md)). In our example, the modality is a particular kind of epistemic modality that relates two situations *s* and *s*′ in a context *c* just in case *s* and *s*′ are equivalent with respect to the information available in *c*, that is, whatever evidence about *s* is available in *c* isn’t specific enough to distinguish between *s* and *s*′ (*epistemic contextualism*). Evidence that counts as available for epistemic modals might include the distributed knowledge of the discourse participants (see von Fintel & Gillies 2011)[^fintel-2011], other available sources of information like ship’s logs or computer printouts (Hacking 1967, von Fintel & Gillies 2011)[^fintel-2011][^hacking-1967], but, interestingly, not necessarily information that happens to be hidden from sight like test results in sealed envelopes (de Rose 1991)[^rose-1991], babies in wombs (Teller 1972)[^teller-1972], weather conditions behind drawn curtains (Gillies 2001)[^gillies-2001], or details of animals obscured by darkness. Suppose the actual bear in Bear Sighting is in fact a black bear, and not a grizzly. Since it is night and we can’t see the bear very well, the evidence we have about Bear Sighting when I utter (17) cannot distinguish the real situation from many merely possible ones, including some where the bear is a grizzly and not a black bear. This is what makes my utterance of (17) true.
 
 When I uttered (17), I claimed that the proposition in 18(b) was true of Bear Sighting. Applying 18(b) to Bear Sighting yields the desired attributive interpretation. Bear Sighting is exploited to provide implicit domain restrictions, but it doesn’t do so directly. We are considering epistemic alternatives of Bear Sighting. The epistemic alternatives are alternatives of Bear Sighting, hence are partial, just as Bear Sighting itself is. They have no more than a single bear in them. This suggests that the analysis of definite descriptions *is* facilitated by the kind of partiality that situation semantics provides. Austinian topic situations can give us domain restrictions for attributive definite descriptions.
 
@@ -181,9 +182,9 @@ If all quantifier domains were provided by Austinian topic situations, (19) woul
 
 **(20)**
 
-λ*s* ∀*x* [ [person(*x*)(*s*′) & *s*′ ≤_{*p*} *s*] → [asleep(*x*)(*s*) & ∃*y* [research-assistant(*y*)(*s*) & monitoring(*x*)(*y*)(*s*)] ] ]
+λ*s* ∀*x* [ [person(*x*)(*s*′) & *s*′ ≤<sub>*p*</sub> *s*] → [asleep(*x*)(*s*) & ∃*y* [research-assistant(*y*)(*s*) & monitoring(*x*)(*y*)(*s*)] ] ]
 
-When the doctor of the sleep lab utters (19), she claims that the proposition in (20) is true of a particular situation, call it “Sleep Lab”. Sleep Lab is the Austinian topic situation, but it is not the situation that picks out the sleepers. The sleepers might be recruited from a contextually salient (possibly scattered) situation *s*′ that is related to Sleep Lab via the part relation ≤_{*p*} and functions as a resource situation for the evaluation of the predicate *person* introduced by the quantifier phrase *everyone*. This situation could be the sum of the patients in the lab, for example.
+When the doctor of the sleep lab utters (19), she claims that the proposition in (20) is true of a particular situation, call it “Sleep Lab”. Sleep Lab is the Austinian topic situation, but it is not the situation that picks out the sleepers. The sleepers might be recruited from a contextually salient (possibly scattered) situation *s*′ that is related to Sleep Lab via the part relation ≤<sub>*p*</sub> and functions as a resource situation for the evaluation of the predicate *person* introduced by the quantifier phrase *everyone*. This situation could be the sum of the patients in the lab, for example.
 
 Neither topic nor resource situations have to be posited for the exclusive need of domain restriction. In a possibilistic situation semantics resource situations are the kind of entities that the evaluation of any predicate routinely depends on. Topic situations, too, are independently needed: they are the situations that assertions and beliefs are about, and they are key players in the semantics of tense and aspect. This means that the contribution of topic and resource situations to domain restriction comes entirely for free. Many instances of domain restrictions can thus be explained without positing any special devices. Some of the remaining cases might also be accounted for by independently attested mechanisms including syntactic ellipsis, presupposition projection and conversational implicatures. But there is also exaggeration, taboo related omissions, and some such. The implicit domain restriction in the following sentence, which appeared on a note posted in a bathroom in York (England), might very well fall in the last-mentioned category:
 
@@ -195,15 +196,15 @@ It is hard to see how any theory would want to literally prevent any kind of pra
 
 ## 5. Situation variables or unarticulated constituents?
 
-An important question in situation semantics is how exactly situations enter the semantic interpretation process. Are they articulated via syntactically represented variables, or are they “unarticulated constituents” (Perry 1986, Récanati 2002)[^perry-1986][^récanati-2002], possibly mere indices of evaluation? The issue is well explored for times and possible worlds (see the entry on ontological commitment). Kripke’s semantics for modal logic allows quantification over possible worlds only in the metalanguage (see the entry modal logic), for example. Likewise, in Prior’s tense logic (see the entry Arthur Prior), quantification over times is confined to the metalanguage (see the entry time).
+An important question in situation semantics is how exactly situations enter the semantic interpretation process. Are they articulated via syntactically represented variables, or are they “unarticulated constituents” (Perry 1986, Récanati 2002)[^perry-1986][^récanati-2002], possibly mere indices of evaluation? The issue is well explored for times and possible worlds (see the entry on [ontological commitment](../o/ontological-commitment.md)). Kripke’s semantics for modal logic allows quantification over possible worlds only in the metalanguage (see the entry [modal logic](../l/logic-modal.md)), for example. Likewise, in Prior’s tense logic (see the entry [Arthur Prior](../p/prior.md)), quantification over times is confined to the metalanguage (see the entry [time](../t/time.md)).
 
 **(22)**
 
-a. [[*must* α]]^{*w*} = 1 iff [[α]]^{*w*′} = 1 for all *w*′ that are accessible from *w*.
+a. [[*must* α]]<sup>*w*</sup> = 1 iff [[α]]<sup>*w*′</sup> = 1 for all *w*′ that are accessible from *w*.
 
 **b.**
 
-[[*past* α]]^{*t*} = 1 iff [[α]]^{*t*′} = 1 for some *t*′ that precedes *t*.
+[[*past* α]]<sup>*t*</sup> = 1 iff [[α]]<sup>*t*′</sup> = 1 for some *t*′ that precedes *t*.
 
 Montague’s language of intensional logic (Montague 1974) was developed in the tradition of Kripke and Prior, and does not have variables ranging over times or worlds: tense and modal operators shift evaluation indices, as illustrated in (22), but do not bind variables in the object language. Quantification over worlds and times is treated differently from quantification over individuals, then. The distinction was made deliberately because it predicts differences that were thought correct at the time. Once an evaluation index is shifted, it is gone for good, and can no longer be used for the evaluation of other expressions. This constrains temporal and modal anaphora. Until the early seventies anaphoric reference to times and worlds in natural languages was believed to be constrained in precisely the way predicted by the evaluation index approach. The belief was challenged by work on temporal anaphora (Kamp 1971, Partee 1973, Vlach 1973, van Benthem 1977)[^benthem-1977][^kamp-1971][^partee-1973][^vlach-1973], however. Cresswell 1990 presented parallel arguments for modal anaphora, and showed more generally that natural languages have the full expressive power of object language quantification over worlds and times. Quantification over worlds or times is thus no different from quantification over individuals, and should be accounted for in the same way.
 
@@ -223,7 +224,7 @@ It is not hard to see that we can complicate such examples indefinitely, and tha
 
 ## 6. Situations, minimality, and donkey sentences
 
-One of the most frequent uses of situation-based frameworks is in the analysis of “donkey” pronouns, that is, anaphoric pronouns that are interpreted as definite descriptions (see *descriptive theories of anaphora* under the entry descriptions and the entry anaphora).
+One of the most frequent uses of situation-based frameworks is in the analysis of “donkey” pronouns, that is, anaphoric pronouns that are interpreted as definite descriptions (see *descriptive theories of anaphora* under the entry [descriptions](../d/descriptions.md) and the entry [anaphora](../a/anaphora.md)).
 
 **(25)**
 
@@ -237,9 +238,9 @@ The pronoun *it* in 25(a) is an instance of a descriptive pronoun that is interp
 
 **(26)**
 
-λ*s* ∀*s*′ [ [*s*′ ≤_{*p*} *s* & *s*′ ∈ Min(λ*s* ∃*x* [donkey(*x*)(*s*) & appeared(*x*)(*s*)])] → ∃*s*″[ *s*′ ≤_{*p*} *s*″ & greeted-enthusiastically (ι*x* donkey(*x*)(*s*′))(*s*″)] ]
+λ*s* ∀*s*′ [ [*s*′ ≤<sub>*p*</sub> *s* & *s*′ ∈ Min(λ*s* ∃*x* [donkey(*x*)(*s*) & appeared(*x*)(*s*)])] → ∃*s*″[ *s*′ ≤<sub>*p*</sub> *s*″ & greeted-enthusiastically (ι*x* donkey(*x*)(*s*′))(*s*″)] ]
 
-(26) reflects the standard analysis of adverbs of quantification and descriptive pronouns in a possibilistic situation semantics (Berman 1987; Heim 1990; Portner 1992; von Fintel 1994, 2004b; Elbourne 2002, 2005, 2013, 2016)[^berman-1987][^elbourne-2002][^elbourne-2005][^elbourne-2013][^elbourne-2016][^fintel-1994][^fintel-2004b][^heim-1990][^portner-1992]. All resource situations that are introduced in (26) are directly or indirectly related to the topic situation via the part relation ≤_{*p*}. The topic situation is the ultimate anchor for all resource situations. It indirectly restricts the donkeys being talked about to those that are present in Donkey Parade. The antecedent of the conditional introduces a further restriction: we are considering only those subsituations of Donkey Parade that are minimal situations in which a donkey appeared. Those situations have just one donkey in them, and they can thus be used as resource situations for the definite description *the donkey* or a corresponding descriptive pronoun.
+(26) reflects the standard analysis of adverbs of quantification and descriptive pronouns in a possibilistic situation semantics (Berman 1987; Heim 1990; Portner 1992; von Fintel 1994, 2004b; Elbourne 2002, 2005, 2013, 2016)[^berman-1987][^elbourne-2002][^elbourne-2005][^elbourne-2013][^elbourne-2016][^fintel-1994][^fintel-2004b][^heim-1990][^portner-1992]. All resource situations that are introduced in (26) are directly or indirectly related to the topic situation via the part relation ≤<sub>*p*</sub>. The topic situation is the ultimate anchor for all resource situations. It indirectly restricts the donkeys being talked about to those that are present in Donkey Parade. The antecedent of the conditional introduces a further restriction: we are considering only those subsituations of Donkey Parade that are minimal situations in which a donkey appeared. Those situations have just one donkey in them, and they can thus be used as resource situations for the definite description *the donkey* or a corresponding descriptive pronoun.
 
 The crucial feature of any analysis of donkey sentences within a situation semantics is that quantification is over minimal situations satisfying conditions imposed by the antecedent of the conditional. The minimality condition is crucial for the analysis of descriptive pronouns. Without it, we wouldn’t be able to analyze those pronouns as definite descriptions:
 
@@ -267,11 +268,11 @@ Whenever nobody showed up, we canceled the class.
 
 28(a) raises the question whether there ever are minimal situations or events in which snow falls. But even if there are, we do not quantify over them in this case. We also do not seem to rely on discrete scales for measuring portions of Super Supper. But even if we did, this would not help with 28(b). This sentence does not necessarily quantify over situations in which a cat eats just a little more than a can of Super Supper. Minimality also doesn’t seem to play a role for 28(c). If 28(c) quantified over minimal situations that have between 20 and 2000 wedding guests, it would quantify over situations or events with exactly 20 wedding guests, and might very well be true. 28(d) is even more dramatic. What would a minimal situation or event look like in which nobody showed up? If any event- or situation-based analysis of donkey sentences is to succeed, then, it must keep the events or situations that are quantified over small enough to contain just one man and one donkey in cases like (27), but it has to accomplish this without minimizing the amount of snow, Super Supper, or wedding guests in cases like 28(a) to (c). And it should not mess with negative constructions at all. When we are quantifying over situations in donkey sentences, then, we need to relate possibly very complex sentences to exemplifying situations in a way that is responsive to the different behavior of different kinds of antecedents illustrated by (27) and 28(a) to (d).
 
-There are several proposals in the literature that elucidate the relation between a sentence and the situations or events that exemplify it by positing a special recursive mechanism that relates sentences to the set of exemplifying events or situations (see Schein 1993, chapters 9 and 10 for discussion of this issue)[^schein-1993]. Possibilistic versions of situation semantics typically start out with a recursive truth definition that relates utterances of sentences to the sets of possible situations in which the utterances are true, the propositions expressed. The situations or events that exemplify a proposition can then be defined as the “minimal” situations in which the proposition is true (see the entries on events, facts, states of affairs, and truthmakers). The challenge presented by sentences (27) and 28(a) to (d) is that they suggest that a naïve notion of minimality won’t do. A more flexible notion of minimality seems to be needed. The following section will document in some detail how the desired notion of minimality might emerge from a simple definition of exemplification in interaction with independently justified sentence denotations. The issue is under active investigation, however, and cannot be considered settled before a wide range of different constructions has been looked at. Whatever the ultimate outcome may be, the following discussion will provide the opportunity to illustrate how the shift from possible worlds to situations affects the denotations we might want to posit for an expression. In a situation semantics, there are often several ways of assigning denotations to an expression that are hard to distinguish on truth-conditional grounds. Looking at the situations that exemplify a sentence as well as its truth-conditions helps with the choice.
+There are several proposals in the literature that elucidate the relation between a sentence and the situations or events that exemplify it by positing a special recursive mechanism that relates sentences to the set of exemplifying events or situations (see Schein 1993, chapters 9 and 10 for discussion of this issue)[^schein-1993]. Possibilistic versions of situation semantics typically start out with a recursive truth definition that relates utterances of sentences to the sets of possible situations in which the utterances are true, the propositions expressed. The situations or events that exemplify a proposition can then be defined as the “minimal” situations in which the proposition is true (see the entries on [events](../e/events.md), facts, [states of affairs](../s/states-of-affairs.md), and truthmakers). The challenge presented by sentences (27) and 28(a) to (d) is that they suggest that a naïve notion of minimality won’t do. A more flexible notion of minimality seems to be needed. The following section will document in some detail how the desired notion of minimality might emerge from a simple definition of exemplification in interaction with independently justified sentence denotations. The issue is under active investigation, however, and cannot be considered settled before a wide range of different constructions has been looked at. Whatever the ultimate outcome may be, the following discussion will provide the opportunity to illustrate how the shift from possible worlds to situations affects the denotations we might want to posit for an expression. In a situation semantics, there are often several ways of assigning denotations to an expression that are hard to distinguish on truth-conditional grounds. Looking at the situations that exemplify a sentence as well as its truth-conditions helps with the choice.
 
 ## 7. Minimality and exemplification
 
-In possibilistic versions of situation semantics, possible situations are parts of possible worlds. Some authors also assume that the parts of a possible world *w* form a join semi-lattice with maximal element *w* (Bach 1986; Lasersohn 1988, 1990; Portner 1992; see also the entry mereology)[^bach-1986][^lasersohn-1988][^lasersohn-1990][^portner-1992][^lasersohn-1990-2]. The part relation ≤_{*p*} and the sum operation + are then related as usual: *s* ≤_{*p*} *s*′ iff *s* + *s*′ = *s*′. Propositions are sets of possible situations or their characteristic functions (see the entry propositions). The notion of a situation that exemplifies a proposition might be defined as in (29), which is a variation of a definition that appears in Kratzer 1990 (Other Internet Resources), 1998, 2002:
+In possibilistic versions of situation semantics, possible situations are parts of possible worlds. Some authors also assume that the parts of a possible world *w* form a join semi-lattice with maximal element *w* (Bach 1986; Lasersohn 1988, 1990; Portner 1992; see also the entry [mereology](../m/mereology.md)). The part relation ≤<sub>*p*</sub> and the sum operation + are then related as usual: *s* ≤<sub>*p*</sub> *s*′ iff *s* + *s*′ = *s*′. Propositions are sets of possible situations or their characteristic functions (see the entry [propositions](../p/propositions.md)). The notion of a situation that exemplifies a proposition might be defined as in (29), which is a variation of a definition that appears in Kratzer 1990 (Other Internet Resources), 1998, 2002:
 
 **(29)**
 
@@ -281,8 +282,7 @@ Intuitively, a situation that exemplifies a proposition *p* is one that does not
 
 **Case One: Mud**
 
-| ![mud (solid circle)](../assets/situations-semantics/mud.png) | Mud is a situation that consists of mud and only mud. |
-| --- | --- |
+<table> <tbody> <tr> <td> <img alt="mud (solid circle)" src="../assets/situations-semantics/mud.png" style="height:84px; width:90px" /> </td> <td>Mud is a situation that consists of mud and only mud.</td> </tr> </tbody> </table>
 
 Assuming that Mud and all of its parts are mud, Mud and all of its parts exemplify the proposition in 30(b), since there are no parts of Mud where there is no mud.
 
@@ -298,8 +298,7 @@ a. There is mud.
 
 **Case Two: Mud & Moss**
 
-| ![mud and moss (mixed circle)](../assets/situations-semantics/mudandmoss.png) | Mud & Moss is a situation that consists of some mud and some moss and nothing else. |
-| --- | --- |
+<table> <tbody> <tr> <td> <img alt="mud and moss (mixed circle)" src="../assets/situations-semantics/mudandmoss.png" style="height:84px; width:90px" /> </td> <td>Mud &amp; Moss is a situation that consists of some mud and some moss and nothing else.</td> </tr> </tbody> </table>
 
 Mud & Moss has parts where 30(b) is not true: the parts where there is only moss. But Mud & Moss is not a minimal situation in which 30(b) is true.
 
@@ -311,18 +310,17 @@ a. There are three teapots.
 
 **b.**
 
-λ*s* ∃*x* [*x* ≤_{*p*} *s* & |{*y*: *y* ≤_{*p*} *x* & teapot(*y*)(*w*_{*s*})}| = 3]
+λ*s* ∃*x* [*x* ≤<sub>*p*</sub> *s* & |{*y*: *y* ≤<sub>*p*</sub> *x* & teapot(*y*)(*w*<sub>*s*</sub>)}| = 3]
 
 31(b) describes situations *s* that have at least three teapots (individuals that are teapots in the world of *s*) in them. The proposition in 31(b) seems to be exemplified by the situation Teapots (Case Three below).
 
 **Case Three: Teapots**
 
-| ![teapots](../assets/situations-semantics/teapots.png) | Teapots has three teapots and nothing else in it. |
-| --- | --- |
+<table> <tbody> <tr> <td> <img alt="teapots" src="../assets/situations-semantics/teapots.png" style="height:115px; width:168px" /> </td> <td>Teapots has three teapots and nothing else in it.</td> </tr> </tbody> </table>
 
 There is no proper subsituation of Teapots in which 31(b) is true. Since Teapots has nothing but three teapots in it, any proper subsituation of Teapots would have to be one where a part of at least one of the three teapots is missing. But 31(b) is true in Teapots itself, and Teapots is thus a minimal situation in which 31(b) is true.
 
-There is a potential glitch in the above piece of reasoning. It assumes that when an individual is a teapot in a world, no proper part of that individual is also a teapot in that world. This assumption can be questioned, however. Following Geach 1980 (p. 215; see entries identity, problem of many), we might reason as follows: My teapot would remain a teapot if we chipped off a tiny piece. Chipping off pieces from teapots doesn’t create new teapots, so there must have been smaller teapots all along. We might feel that there is just a single teapot sitting on the table, but upon reflection we might have to acknowledge that there are in fact many overlapping entities that all have legitimate claims to teapothood. The unexpected multitude of teapots is a source of headaches when it comes to counting. A fundamental principle of counting says that a domain for counting cannot contain non-identical overlapping individuals (Casati & Varzi 1999, 112)[^casati-1999]:
+There is a potential glitch in the above piece of reasoning. It assumes that when an individual is a teapot in a world, no proper part of that individual is also a teapot in that world. This assumption can be questioned, however. Following Geach 1980 (p. 215; see entries [identity](../i/identity.md), [problem of many](../p/problem-of-many.md)), we might reason as follows: My teapot would remain a teapot if we chipped off a tiny piece. Chipping off pieces from teapots doesn’t create new teapots, so there must have been smaller teapots all along. We might feel that there is just a single teapot sitting on the table, but upon reflection we might have to acknowledge that there are in fact many overlapping entities that all have legitimate claims to teapothood. The unexpected multitude of teapots is a source of headaches when it comes to counting. A fundamental principle of counting says that a domain for counting cannot contain non-identical overlapping individuals (Casati & Varzi 1999, 112)[^casati-1999]:
 
 **(32)**
 
@@ -340,7 +338,7 @@ a. There are three teapots.
 
 **b.**
 
-λ*s* ∃*x* [*x* ≤_{*p*} *s* & |{*y*: *y* ≤_{*p*} *x* & numerical-teapot(*y*)(*w*_{*s*})}| = 3]
+λ*s* ∃*x* [*x* ≤<sub>*p*</sub> *s* & |{*y*: *y* ≤<sub>*p*</sub> *x* & numerical-teapot(*y*)(*w*<sub>*s*</sub>)}| = 3]
 
 If Teapots contains nothing but three individuals that are numerical teapots in the actual world, 33(b) is true in Teapots. But then none of the proper subsituations of Teapots can contain three individuals that are numerical teapots in the actual world. Any such situation contains at least one teapot that is a proper part of one of the teapots in Teapots, hence can no longer contain three numerical teapots.
 
@@ -348,8 +346,7 @@ In contrast to Teapots, Teapots & Scissors (Case Four below) does not exemplify 
 
 **Case Four: Teapots and Scissors**
 
-| ![teapots and scissors](../assets/situations-semantics/teapotsandscissors.png) | Teapots & Scissors has three teapots and a pair of scissors and nothing else in it. |
-| --- | --- |
+<table> <tbody> <tr> <td> <img alt="teapots and scissors" src="../assets/situations-semantics/teapotsandscissors.png" style="height:115px; width:168px" /> </td> <td>Teapots &amp; Scissors has three teapots and a pair of scissors and nothing else in it.</td> </tr> </tbody> </table>
 
 Definition (29) has the consequence that Teapots does not exemplify the proposition 34(b) below, even though 34(b) is true in Teapots.
 
@@ -359,7 +356,7 @@ a. There are two teapots.
 
 **b.**
 
-λ*s* ∃*x* [*x* ≤_{*p*} *s* & |{*y*: *y* ≤_{*p*} *x* & teapot(*y*)(*w*_{*s*})}| = 2]
+λ*s* ∃*x* [*x* ≤<sub>*p*</sub> *s* & |{*y*: *y* ≤<sub>*p*</sub> *x* & teapot(*y*)(*w*<sub>*s*</sub>)}| = 2]
 
 34(b) is true in Teapots, since Teapots contains a plural individual that contains exactly two teapots. However, 34(b) is not exemplified by Teapots. Teapots has parts in which 34(b) is not true without being a minimal situation in which 34(b) is true. More generally, if sentences of the form *there are n teapots* denote propositions of the kind illustrated by 34(b), then those propositions can only be exemplified by situations that have exactly *n* teapots. Likewise, if *there is a teapot* is interpreted as in 35(b) below, the proposition it expresses can only be exemplified by situations with exactly one teapot, even though it can be true in situations with more teapots.
 
@@ -369,11 +366,11 @@ a. There is a teapot.
 
 **b.**
 
-λ*s* ∃*x* [*x* ≤_{*p*} *s* & |{*y*: *y* ≤_{*p*} *x* & teapot(*y*)(*w*_{*s*})}| = 1]
+λ*s* ∃*x* [*x* ≤<sub>*p*</sub> *s* & |{*y*: *y* ≤<sub>*p*</sub> *x* & teapot(*y*)(*w*<sub>*s*</sub>)}| = 1]
 
 The predicted exemplification properties of sentences with numerals are welcome, since they suggest that (29) might indeed capture the relation between propositions and situations that we are after: The situations exemplifying the proposition expressed by *there is a teapot* are all situations that have a single teapot in them, hence are literally minimal situations containing a teapot. In contrast, the situations exemplifying the proposition expressed by *there is mud* are all situations that contain mud and nothing else, hence do not have to be minimal situations containing mud.
 
-The major consequence of (29) is that if a proposition has exemplifying situations at all, the set of its exemplifying situations must be either homogeneous or quantized in the sense of Krifka 1992. A set of situations is quantized iff it doesn’t contain both a situation *s* and a proper part of *s*. A set of situations is homogeneous iff it is closed under the parthood relation, that is, whenever it contains a situation *s*, it also contains all parts of *s*. As argued in Krifka’s work, algebraic notions like homogeneity and quantization might capture linguistically important aspectual distinctions like that illustrated in (36) (see the entry on tense and aspect).
+The major consequence of (29) is that if a proposition has exemplifying situations at all, the set of its exemplifying situations must be either homogeneous or quantized in the sense of Krifka 1992. A set of situations is quantized iff it doesn’t contain both a situation *s* and a proper part of *s*. A set of situations is homogeneous iff it is closed under the parthood relation, that is, whenever it contains a situation *s*, it also contains all parts of *s*. As argued in Krifka’s work, algebraic notions like homogeneity and quantization might capture linguistically important aspectual distinctions like that illustrated in (36) (see the entry on [tense and aspect](../t/tense-aspect.md)).
 
 **(36)**
 
@@ -423,7 +420,7 @@ In a situation semantics, it often happens that there are several options for as
 
 **(41)**
 
-λ*s* ∃*x* [*x* ≤_{*p*} *s* & [*x* = σ*z* mud(*z*)(*s*′)] & *f*ₜₒₙ(*x*) > 5]
+λ*s* ∃*x* [*x* ≤<sub>*p*</sub> *s* & [*x* = σ*z* mud(*z*)(*s*′)] & *f*ₜₒₙ(*x*) > 5]
 
 (41) is true in a situation *s* if it contains all the mud of some salient resource situation *s*′ (possibly the actual world as a whole), and that mud weighs more than 5 tons. (41) is exemplified by the mud in *s*′, provided it weighs more than five tons. Sentences may contain noun phrases that provide anchors for the maximalization condition. (42) is a case in question:
 
@@ -433,7 +430,7 @@ a. There is more than five tons of mud in this ditch.
 
 **b.**
 
-λ*s* ∃*x* [*x* ≤_{*p*} *s* & *x* = σ*z* [mud(*z*)(*w*_{*s*}) & in(this ditch)(*z*)(*w*_{*s*})] & *f*ₜₒₙ(*x*) > 5]
+λ*s* ∃*x* [*x* ≤<sub>*p*</sub> *s* & *x* = σ*z* [mud(*z*)(*w*<sub>*s*</sub>) & in(this ditch)(*z*)(*w*<sub>*s*</sub>)] & *f*ₜₒₙ(*x*) > 5]
 
 42(b) is exemplified by the mud in this ditch, as long as it weighs more than five tons.
 
@@ -453,7 +450,7 @@ a. There were between two and four teapots on this shelf.
 
 **b.**
 
-λ*s* ∃*x* [ *x* ≤_{*p*} *s* & *x* = σ*z* [teapots(*z*)(*w*_{*s*}) & on(this shelf)(*z*)(*w*_{*s*})] & 2 ≤ |{*z*: teapot(*z*)(*w*_{*s*}) & *z* ≤_{*p*} *x* }| ≤ 4]
+λ*s* ∃*x* [ *x* ≤<sub>*p*</sub> *s* & *x* = σ*z* [teapots(*z*)(*w*<sub>*s*</sub>) & on(this shelf)(*z*)(*w*<sub>*s*</sub>)] & 2 ≤ |{*z*: teapot(*z*)(*w*<sub>*s*</sub>) & *z* ≤<sub>*p*</sub> *x* }| ≤ 4]
 
 **c.**
 
@@ -499,7 +496,7 @@ a. When a cat eats more than one can of Super Supper in a day … When the amoun
 
 **b.**
 
-λ*s* ∃*x* ∃*y* [cat(*x*)(*s*) & *f*_{day}(*s*) = 1 & *y* = σ*z* [Super-Supper(*z*)(*w*_{*s*}) & eat(*z*)(*x*)(*s*)] & *f*_{can}(*y*) > 1]
+λ*s* ∃*x* ∃*y* [cat(*x*)(*s*) & *f*<sub>day</sub>(*s*) = 1 & *y* = σ*z* [Super-Supper(*z*)(*w*<sub>*s*</sub>) & eat(*z*)(*x*)(*s*)] & *f*<sub>can</sub>(*y*) > 1]
 
 48(b) restricts the situations quantified over to those whose temporal extension is a day, which could be a calendar day, or, more plausibly, a 24-hour period. The maximality condition can then pick out all the food eaten during such a period by the relevant cats, regardless of whether they ate just a little more than what comes in a can or much more than that. There is no pressure to keep the portions small. However, Fox & Hackl (2006) have drawn attention to a class of cases where there *is* pressure to keep amounts small in sentences with *more than n* noun phrases. (49) below would be such a case:
 
@@ -535,12 +532,12 @@ This section discussed and tested a particular possibilistic account of the rela
 
 ## 8. Exemplification and exhaustive interpretations
 
-Minimal interpretations of sentences are a common phenomenon and are not only found in the antecedents of donkey sentences. Among the most widely discussed cases are exhaustive answers to questions, or more generally, exhaustive interpretations (Groenendijk & Stokhof 1984, Bonomi & Casalegno 1993, Sevi 2005, Schulz and van Rooij 2006, Spector 2006, Fox 2007, Fox & Hackl 2006; see also the entry implicature)[^bonomi-1993][^fox-2007][^fox-2006][^groenendijk-1984][^schulz-2006][^sevi-2005][^spector-2006]. Here is an illustration.
+Minimal interpretations of sentences are a common phenomenon and are not only found in the antecedents of donkey sentences. Among the most widely discussed cases are exhaustive answers to questions, or more generally, exhaustive interpretations (Groenendijk & Stokhof 1984, Bonomi & Casalegno 1993, Sevi 2005, Schulz and van Rooij 2006, Spector 2006, Fox 2007, Fox & Hackl 2006; see also the entry [implicature](../i/implicature.md)). Here is an illustration.
 
 **(53)**
 
 | Josephine: | Who caught anything? |
-| --- | --- |
+| ---------- | -------------------- |
 | Beatrice: | Jason and Willie did. |
 
 We tend to understand Beatrice’s answer as suggesting that Jason and Willie were the only ones who caught something. This is the exhaustive interpretation of Beatrice’s answer. Non-exhaustive or “mention some” answers are often marked with special intonation or particles, as in (54), for example:
@@ -548,7 +545,7 @@ We tend to understand Beatrice’s answer as suggesting that Jason and Willie we
 **(54)**
 
 | Josephine: | Who caught anything? |
-| --- | --- |
+| ---------- | -------------------- |
 | Beatrice: | Jason and Willie did for sure. |
 
 In this case, Beatrice indicates that she does not mean her answer to be understood exhaustively. In combination with Groenendijk and Stokhof’s 1984 analysis of questions, the exemplification relation allows a strikingly simple characterization of exhaustive and non-exhaustive answers. If we import Groenendijk and Stokhof’s analysis into a situation semantics, the extension of Josephine’s question in (54) is the proposition in (55):
@@ -562,7 +559,7 @@ In this case, Beatrice indicates that she does not mean her answer to be underst
 **(56)**
 
 | **Question extension** | A proposition. The set of situations that answer the question in the same way as the actual world does. |
-| --- | --- |
+| ---------------------- | ------------------------------------------------------------------------------------------------------- |
 | **Austinian topic situations** | All actual situations that exemplify the question extension. |
 | **Exhaustive answers** | Propositional answers that are understood as exemplified by the topic situations. |
 | **Non-exhaustive answers** | Propositional answers that are understood as true in the topic situations. |
@@ -589,7 +586,7 @@ The examples discussed suggest that the notion of minimality that is needed for 
 
 ## 9. Situation semantics and Davidsonian event semantics
 
-Situations and events seem to be the same kinds of things. If situations are particulars, so are events. If situations are built from relations and individuals standing in those relations, so are events. We don’t seem to need both of those things. We don’t seem to need both situation semantics and Davidsonian event semantics (see entries Donald Davidson and events).
+Situations and events seem to be the same kinds of things. If situations are particulars, so are events. If situations are built from relations and individuals standing in those relations, so are events. We don’t seem to need both of those things. We don’t seem to need both situation semantics and Davidsonian event semantics (see entries [Donald Davidson](../d/davidson.md) and [events](../e/events.md)).
 
 The core of a Davidsonian event semantics are predications like the following:
 
@@ -615,7 +612,7 @@ If verbs have an event argument, as Davidson proposed, then simple sentences con
 
 **(60)**
 
-λ*s* [past(*s*) & ∃*e* [*e* ≤_{*p*} *s* & swim(Ewan)(*e*) & *f*ₕₒᵤᵣ(*e*) = 10] ]
+λ*s* [past(*s*) & ∃*e* [*e* ≤<sub>*p*</sub> *s* & swim(Ewan)(*e*) & *f*ₕₒᵤᵣ(*e*) = 10] ]
 
 The formula in (60) incorporates the usual notation for Davidsonian event predication. Within a situation semantics, this notation is just a convenient way to convey that *swim(Ewan)(e)* is to be interpreted in terms of exemplification: we are not talking about situations in which Ewan swims, but about situations that exemplify the proposition “Ewan swims”.
 
@@ -629,7 +626,7 @@ Whenever a man rides a donkey, the man gives a treat to the donkey.
 
 **(62)**
 
-λ*s* ∃*x* ∃*y* [man(*x*)(*s*) & donkey(*y*)(*s*) & ∃*e* [*e* ≤_{*p*} *s* & ride(*y*)(*x*)(*e*)] ]
+λ*s* ∃*x* ∃*y* [man(*x*)(*s*) & donkey(*y*)(*s*) & ∃*e* [*e* ≤<sub>*p*</sub> *s* & ride(*y*)(*x*)(*e*)] ]
 
 If the domain for the event quantifier in (62) is established on the basis of some suitable counting criterion, it could quantify over maximal spatiotemporally connected donkey rides. The proposition in (62) can then be exemplified by minimal situations that contain a single man *x* and a single donkey *y* and a maximal spatiotemporally connected event of riding *y* by *x*.
 
@@ -647,20 +644,16 @@ Additional suggestions are most welcome.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=situations-semantics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/situations-semantics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=situations-semantics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/situations-semantics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=situations-semantics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/situations-semantics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=situations-semantics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/situations-semantics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Evans, W., 2005, [*Small Worlds of Discourse and the Spectrum of Accommodation*](http://semanticsarchive.net/Archive/TY5MjVkZ/Evans_Smallworlds_2005.pdf), Honors Thesis, Linguistics Department, University of Massachusetts/Amherst.
-- Kratzer, A., 1990, “[How Specific is a Fact?](http://semanticsarchive.net/Archive/mQwZjBjO/facts.pdf),” delivered at the Conference on Theories of Partial Information, Austin, TX: Center for Cognitive Science, University of Texas/Austin.
+* Evans, W., 2005, [*Small Worlds of Discourse and the Spectrum of Accommodation*](http://semanticsarchive.net/Archive/TY5MjVkZ/Evans_Smallworlds_2005.pdf), Honors Thesis, Linguistics Department, University of Massachusetts/Amherst.
+* Kratzer, A., 1990, “[How Specific is a Fact?](http://semanticsarchive.net/Archive/mQwZjBjO/facts.pdf),” delivered at the Conference on Theories of Partial Information, Austin, TX: Center for Cognitive Science, University of Texas/Austin.
 
 ## Related Entries
 
-anaphora | Austin, John Langshaw | contextualism, epistemic | Davidson, Donald | descriptions | events | facts | identity | implicature | indexicals | information: semantic conceptions of | logic: modal | many, problem of | mereology | ontological commitment | possible objects | possible worlds | Prior, Arthur | properties | propositional attitude reports | propositions | propositions: structured | states of affairs | tense and aspect | time | truthmakers
+[anaphora](../a/anaphora.md) | [Austin, John Langshaw](../a/austin-jl.md) | [contextualism, epistemic](../c/contextualism-epistemology.md) | [Davidson, Donald](../d/davidson.md) | [descriptions](../d/descriptions.md) | [events](../e/events.md) | [facts](../f/facts.md) | [identity](../i/identity.md) | [implicature](../i/implicature.md) | [indexicals](../i/indexicals.md) | [information: semantic conceptions of](../i/information-semantic.md) | [logic: modal](../l/logic-modal.md) | [many, problem of](../p/problem-of-many.md) | [mereology](../m/mereology.md) | [ontological commitment](../o/ontological-commitment.md) | [possible objects](../p/possible-objects.md) | [possible worlds](../p/possible-worlds.md) | [Prior, Arthur](../p/prior.md) | [properties](../p/properties.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [propositions](../p/propositions.md) | [propositions: structured](../p/propositions-structured.md) | [states of affairs](../s/states-of-affairs.md) | [tense and aspect](../t/tense-aspect.md) | [time](../t/time.md) | [truthmakers](../t/truthmakers.md)
 
 [^austin-1950]: Austin, J. L., 1950, *Truth. Philosophical Papers* (3rd ed. 1979): 117–33. Oxford: Oxford University Press.
 

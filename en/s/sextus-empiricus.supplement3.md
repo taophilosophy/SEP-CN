@@ -2,7 +2,7 @@
 
 > （《sextus-empiricus》词条补充材料，源：plato.stanford.edu/entries/sextus-empiricus/supplement3.html）
 
-#### Supplement to Sextus Empiricus
+## Supplement to Sextus Empiricus
 
 ## Revisiting the texts which appeared to support interpretations 3.4.2 and 3.4.3
 

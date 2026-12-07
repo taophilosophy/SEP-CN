@@ -1,4 +1,5 @@
 # Margarete Susman
+
 **First published Sat Aug 20, 2022; substantive revision Fri Aug 21, 2026**
 
 *Goetschel, Willi*
@@ -251,19 +252,15 @@ Citations to Susman’s works given above reference the German editions and also
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=susman-margarete). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/susman-margarete/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=susman-margarete&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/susman-margarete/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=susman-margarete" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/susman-margarete/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=susman-margarete&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/susman-margarete/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [www.margaretesusman.com](http://margaretesusman.com/), German website maintained by Barbara Hahn.
+* [www.margaretesusman.com](http://margaretesusman.com/), German website maintained by Barbara Hahn.
 
 ## Related Entries
 
-Bloch, Ernst | Buber, Martin | Cohen, Hermann | Derrida, Jacques | Levinas, Emmanuel | Mendelssohn, Moses | Rosenzweig, Franz | Spinoza, Baruch
+[Bloch, Ernst](../b/bloch.md) | [Buber, Martin](../b/buber.md) | [Cohen, Hermann](../c/cohen.md) | [Derrida, Jacques](../d/derrida.md) | [Levinas, Emmanuel](../l/levinas.md) | [Mendelssohn, Moses](../m/mendelssohn.md) | [Rosenzweig, Franz](../r/rosenzweig.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^susman-margarete-1907]: [JuK] 1907, “Judentum und Kultur” (Judaism and Culture), *Frankfurter Zeitung*, 16 May 1907, 1–2.
 

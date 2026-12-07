@@ -1,4 +1,5 @@
 # Friedrich Daniel Ernst Schleiermacher
+
 **First published Wed Apr 17, 2002; substantive revision Thu May 19, 2022**
 
 *Forster, Michael*
@@ -352,11 +353,7 @@ A further useful resource is:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schleiermacher). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schleiermacher/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schleiermacher&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/schleiermacher/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schleiermacher" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schleiermacher/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schleiermacher&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/schleiermacher/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -364,7 +361,7 @@ A further useful resource is:
 
 ## Related Entries
 
-Hamann, Johann Georg | Hegel, Georg Wilhelm Friedrich: dialectics | Herder, Johann Gottfried von | hermeneutics | Jacobi, Friedrich Heinrich | Kant, Immanuel | Kant, Immanuel: moral philosophy | religion: philosophy of | Schlegel, Friedrich | Spinoza, Baruch
+[Hamann, Johann Georg](../h/hamann.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [Herder, Johann Gottfried von](../h/herder.md) | [hermeneutics](../h/hermeneutics.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [religion: philosophy of](../p/philosophy-religion.md) | [Schlegel, Friedrich](../s/schlegel.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^gesamtausgabe-1835]: [**SW**] *Gesamtausgabe der Werke Schleiermachers in drei Abteilungen* = *Friedrich Schleiermacher’s sämmtliche Werke*, Berlin: G. Reimer, 1835–62.
 

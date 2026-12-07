@@ -1,4 +1,5 @@
 # Simplicity
+
 **First published Fri Oct 29, 2004; substantive revision Mon May 16, 2022**
 
 *Baker, Alan*
@@ -229,7 +230,7 @@ Note that there is a wide range of very similar neutrino theories which can also
 
 and, more generally, for any positive integer $n$,
 
-**(H_{$n$})**
+**(H<sub>$n$</sub>)**
 
 $n$ neutrinos, each with a spin of ½ are emitted in each case of Beta decay.
 
@@ -290,19 +291,15 @@ Making the justificatory argument in the reverse direction, from simplicity to i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simplicity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/simplicity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=simplicity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/simplicity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simplicity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/simplicity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=simplicity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/simplicity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [David Dowe’s Occam’s Razor links](https://users.monash.edu/~dld/Occam.html) (Computer Science, Monash University)
+* [David Dowe’s Occam’s Razor links](https://users.monash.edu/~dld/Occam.html) (Computer Science, Monash University)
 
 ## Related Entries
 
-computability and complexity | induction: problem of | learning theory, formal | logic: inductive | naturalism | Ockham [Occam], William
+[computability and complexity](../c/computability.md) | [induction: problem of](../i/induction-problem.md) | [learning theory, formal](../l/learning-formal.md) | [logic: inductive](../l/logic-inductive.md) | [naturalism](../n/naturalism.md) | [Ockham \[Occam\], William](../o/ockham.md)
 
 ## Notes（原文脚注）
 
@@ -312,7 +309,7 @@ computability and complexity | induction: problem of | learning theory, formal |
 
 [^note-3]: This version of the distinction is reflected in some philosophers’ choice of terminology. See e.g. Gauch [2003, p. 270] who uses ‘epistemological parsimony’ to refer to elegance, and ‘ontological parsimony’ to refer to parsimony.
 
-[^note-4]: See Thornburn [1918] and the entry on William of Ockham for more historical and biographical details.
+[^note-4]: See Thornburn [1918] and the entry on [William of Ockham](../o/ockham.md) for more historical and biographical details.
 
 [^note-5]: Thus, for example, the hypothesis that the damage to my lawn was caused by 12 rabbits is less quantitatively parsimonious but more qualitatively parsimonious than the hypothesis that it was caused by 1 deer and 3 rabbits.
 

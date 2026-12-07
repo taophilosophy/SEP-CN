@@ -1,9 +1,10 @@
 # Sextus Empiricus
+
 **First published Fri Jan 17, 2014; substantive revision Thu Mar 12, 2026**
 
 *Morison, Benjamin*
 
-Sextus Empiricus was a Pyrrhonian Skeptic living probably in the second or third century CE, many of whose works survive, including the *Outlines of Pyrrhonism*, the best and fullest account we have of Pyrrhonian skepticism (a kind of skepticism named for Pyrrho (see entry on Ancient Skepticism)). Pyrrhonian skepticism involves having no beliefs about philosophical, scientific, or theoretical matters—and according to some interpreters, no beliefs at all, period. Whereas modern skepticism questions the possibility of knowledge, Pyrrhonian skepticism questions the rationality of belief: the Pyrrhonian skeptic has the skill of finding for every argument an equal and opposing argument, a skill whose employment will bring about suspension of judgment on any issue which is considered by the skeptic, and ultimately, tranquillity.
+Sextus Empiricus was a Pyrrhonian Skeptic living probably in the second or third century CE, many of whose works survive, including the *Outlines of Pyrrhonism*, the best and fullest account we have of Pyrrhonian skepticism (a kind of skepticism named for Pyrrho (see entry on [Ancient Skepticism](../s/skepticism-ancient.md))). Pyrrhonian skepticism involves having no beliefs about philosophical, scientific, or theoretical matters—and according to some interpreters, no beliefs at all, period. Whereas modern skepticism questions the possibility of knowledge, Pyrrhonian skepticism questions the rationality of belief: the Pyrrhonian skeptic has the skill of finding for every argument an equal and opposing argument, a skill whose employment will bring about suspension of judgment on any issue which is considered by the skeptic, and ultimately, tranquillity.
 
 ## 1. Life
 
@@ -209,10 +210,10 @@ Frede’s interpretation provides a neat way to sidestep the traditional charge 
 
 Many other texts in Sextus suggest that in fact, the Pyrrhonian Skeptic does have beliefs. Here are some.
 
-- we accept (παραλαμβάνομεν), from an everyday point of view, that piety is good and impiety bad (*PH* I 24).
-- we accept (ἀκούομεν) that there are such things as numbers (*PH* III 151).
-- in line with his [sc. the skeptic’s] ancestral customs and laws, he says (λέγων) that there are gods and does everything that tends to worship of and reverence towards them (*M* IX 49).
-- But in fact we ourselves judge (ἔγνωμεν) this way, assuming fire from smoke, a previous wound from a scar, death from previous trauma to the heart, and oil from a previous headband (*M* VIII 157).
+* we accept (παραλαμβάνομεν), from an everyday point of view, that piety is good and impiety bad (*PH* I 24).
+* we accept (ἀκούομεν) that there are such things as numbers (*PH* III 151).
+* in line with his [sc. the skeptic’s] ancestral customs and laws, he says (λέγων) that there are gods and does everything that tends to worship of and reverence towards them (*M* IX 49).
+* But in fact we ourselves judge (ἔγνωμεν) this way, assuming fire from smoke, a previous wound from a scar, death from previous trauma to the heart, and oil from a previous headband (*M* VIII 157).
 
 #### 3.4.2 No, the Skeptic doesn’t have beliefs
 
@@ -242,9 +243,9 @@ the Skeptic ‘drives on the right because that is the custom—not because he b
 
 Many texts in Sextus suggest that the Skeptic does not have any beliefs. Here are some.
 
-- The chief constitutive principle of Skepticism is the claim that to every account an equal account is opposed; for it is from this, we think, that we come to hold no beliefs (μὴ δογματίζειν) (*PH* I 12).
-- In uttering these phrases [the Skeptical phrases: see below 3.6] they say what is apparent to themselves and report their own feelings without holding opinions (ἀδοξάστως), affirming nothing about external objects (*PH* I 15).
-- We say all this [i.e., about the fourfold sources of appearances governing actions, listed in *PH* I 21–4] without holding any opinions (ἀδοξάστως) (*PH* I 24).
+* The chief constitutive principle of Skepticism is the claim that to every account an equal account is opposed; for it is from this, we think, that we come to hold no beliefs (μὴ δογματίζειν) (*PH* I 12).
+* In uttering these phrases [the Skeptical phrases: see below 3.6] they say what is apparent to themselves and report their own feelings without holding opinions (ἀδοξάστως), affirming nothing about external objects (*PH* I 15).
+* We say all this [i.e., about the fourfold sources of appearances governing actions, listed in *PH* I 21–4] without holding any opinions (ἀδοξάστως) (*PH* I 24).
 
 #### 3.4.3 Yes again.
 
@@ -311,10 +312,10 @@ This charming group of modes is attributed by Sextus in *PH* I 36 to unnamed ‘
 
 The point of the Ten Modes is to provide us with propositions to use against dogmatists who make their usual rash claims about the way the world is. They exploit the relativity at the heart of appearances to undermine these claims. There is a pattern underlying them, since they each supply us with two propositions: *x* (a thing) appears *F* in (situation) *S*, and *x* appears *F*\* (i.e., something incompatible with *F*) in another situation *S*\* (Annas and Barnes 1985: 24)[^annas-1985]. Here are some representative examples:
 
-- perfume appears very pleasant to humans but intolerable to dung-beetles and bees (first mode, *PH* I 55);
-- the same honey appears sweet to me, but bitter to people with jaundice (fourth mode, *PH* I 101);
-- the same tower appears from a distance round, but from close at hand square (fifth mode, *PH* I 118);
-- the poets represent the gods as committing adultery and indulging in homosexual acts, while with us the law forbids these things (tenth mode, *PH* I 159).
+* perfume appears very pleasant to humans but intolerable to dung-beetles and bees (first mode, *PH* I 55);
+* the same honey appears sweet to me, but bitter to people with jaundice (fourth mode, *PH* I 101);
+* the same tower appears from a distance round, but from close at hand square (fifth mode, *PH* I 118);
+* the poets represent the gods as committing adultery and indulging in homosexual acts, while with us the law forbids these things (tenth mode, *PH* I 159).
 
 What does the Skeptic *do* with the pair of propositions generated by an application of the Ten Modes? Annas and Barnes suggest that Skeptics propound to themselves instances of the following schema (1985: 25):
 
@@ -343,7 +344,7 @@ What does the Skeptic *do* with the pair of propositions generated by an applica
 (For similar stories, see Hankinson 1995: 156; Striker 1993: 120.)[^hankinson-1995][^striker-1993] This is an unattractive interpretation as it stands. The Skeptic surely cannot endorse premiss (3); this is a *dogma* of the forbidden kind. Also, the Skeptic’s suspension of judgment is not a *conclusion* to any argument (in the logical sense of the term), but something that happens to us when we are confronted by equal and opposing arguments (see e.g., Barnes 1982: 59)[^barnes-1982]. So an alternative interpretation would be to suppose that the Ten Modes are devices for generating precisely such equal and opposing *arguments*, and not merely a pair of propositions (Morison 2011: 287–93)[^morison-2011]. What would the two opposing arguments be? Schematically, they would be as follows:
 
 > | *x* appears *F* in *S* | *x* appears *F*\* in *S*\* |
-> | --- | --- |
+> | ---------------------- | -------------------------- |
 > | Therefore, *x* is *F* | Therefore, *x* is *F*\* |
 
 In the case of the application of the fourth mode that we saw above, it would generate these two arguments:
@@ -414,7 +415,7 @@ Barnes’ interpretation of what these three modes accomplish is unsatisfactory 
 
 > assembles arguments in favour of an affirmative answer, and arguments in favour of a negative answer. The two sets of arguments exactly balance one another. Ἐποχή [suspension of judgment] supervenes—ἐποχή directed towards the proposition that *P*. (Barnes 1982: 59)[^barnes-1982]
 
-Condemning a dogmatist’s argument for *P* does not involve taking into account *any* considerations for not-*P*. (Put it another way, Sextus seems to think that Pyrrhonists suspend judgment in the face of an argument for *P* and an *opposing* argument for not-*P*—not when they face an argument for *P* and considerations which *undercut* that argument—for this distinction in epistemology, see entries on Defeasible Reasoning and Evidence.) Third, Sextus never comes out and says that reciprocal and hypothetical arguments are actually bad arguments. In fact, strictly speaking, he doesn’t even say that infinitely regressive arguments are bad; he merely says that in such an argument, ‘we have no point from which to begin to establish anything’ (*PH* I 166), which could be taken as a straightforward *description* of what an infinitely regressive argument is, rather than philosophical *condemnation* of it.
+Condemning a dogmatist’s argument for *P* does not involve taking into account *any* considerations for not-*P*. (Put it another way, Sextus seems to think that Pyrrhonists suspend judgment in the face of an argument for *P* and an *opposing* argument for not-*P*—not when they face an argument for *P* and considerations which *undercut* that argument—for this distinction in epistemology, see entries on [Defeasible Reasoning](../r/reasoning-defeasible.md) and [Evidence](../e/evidence.md).) Third, Sextus never comes out and says that reciprocal and hypothetical arguments are actually bad arguments. In fact, strictly speaking, he doesn’t even say that infinitely regressive arguments are bad; he merely says that in such an argument, ‘we have no point from which to begin to establish anything’ (*PH* I 166), which could be taken as a straightforward *description* of what an infinitely regressive argument is, rather than philosophical *condemnation* of it.
 
 There are several responses possible to these objections. One could claim that Sextus is simply confused; his employment of the Five Modes is incompatible with his brand of Pyrrhonian Skepticism (perhaps because they derived from Agrippa and weren’t original to Sextus). Or, in response to the first objection, one could deny that Sextus is condemning these types of argument *in propria persona*, and that he instead is taking the criticisms levelled by certain dogmatists against these three types of arguments and using them against those dogmatists who persist in propounding arguments in those forms: Sextus’ Five Modes are
 
@@ -467,58 +468,58 @@ Sextus differentiates Pyrrhonian Skepticism from the philosophy of Heraclitus (2
 
 The contents of *PH* II and III closely shadow those of *M* VII–XI. For a table comparing *M* VII and VIII with *PH* II (and relevant passages in *M* I–VI), see Bett 2005: 193–5; for a similar table comparing *M* IX and X to *PH* III (and relevant passages in *M* I–VI), see Bett 2012: 161–64, and for discussion of *M* IX and X, see the papers in Algra and Ierodiakonou 2015; for discussion of the comparisons between *M* XI to *PH* III (and relevant passages in *M* I–VI), see Bett 1997. To get an idea of the scope of *PH* II and III, and thereby the corresponding parts of *M*, here is the list of contents of *PH* II and III (based on Annas and Barnes 2000: 66 and 142)[^annas-2000][^barnes-2000]:
 
-- *PH* II 1–12: Can Skeptics investigate what the Dogmatists talk about?
-- *PH* II 13: Where should the investigation of Dogmatism begin?
-- *PH* II 14–17: Standards (or criteria)
-- *PH* II 18–21: Is there a standard of truth?
-- *PH* II 22–47: That by which
-- *PH* II 48–69: That through which
-- *PH* II 70–79: That in virtue of which
-- *PH* II 80–84: Truths and Truth
-- *PH* II 85–96: Is anything true by nature?
-- *PH* II 97–103: Signs
-- *PH* II 104–133: Are there any indicative signs?
-- *PH* II 134–143: Proof
-- *PH* II 144–192: Are there any proofs?
-- *PH* II 193–203: Deductions
-- *PH* II 204: Induction
-- *PH* II 205–12: Definitions
-- *PH* II 213: Division
-- *PH* II 214: The division of a word into significations
-- *PH* II 215–18: Whole and part
-- *PH* II 219–27: Genera and species
-- *PH* II 228: Common attributes
-- *PH* II 229–59: Sophisms
-- *PH* III 1: The part concerned with physics; Active principles
-- *PH* III 2–12: God
-- *PH* III 13–16: Causes
-- *PH* III 17–29: Is anything a cause of anything?
-- *PH* III 30–37: Material Principles
-- *PH* III 38–55: Are bodies apprehensible?
-- *PH* III 56–62: Blending
-- *PH* III 63: Motion
-- *PH* III 64–81: Local motion
-- *PH* III 82–4: Increase and decrease
-- *PH* III 85–96: Subtraction and addition
-- *PH* III 97: Transposition
-- *PH* III 98–101: Whole and part
-- *PH* III 102–108: Natural change
-- *PH* III 109–114: Generation and destruction
-- *PH* III 115–18: Rest
-- *PH* III 119–35: Place
-- *PH* III 136–50: Time
-- *PH* III 151–67: Number
-- *PH* III 168: The ethical part of philosophy
-- *PH* III 169–78: Good, bad and indifferent things
-- *PH* III 179–238: Is anything by nature good, bad or indifferent?
-- *PH* III 239–249: Is there an expertise in living?
-- *PH* III 250–51: Is expertise in living found among people?
-- *PH* III 252: Can expertise in living be taught?
-- *PH* III 253–58: Is anything taught?
-- *PH* III 259–65: Are there any teachers and learners?
-- *PH* III 265–73: Is there a way of learning?
-- *PH* III 273–9: Does expertise in living benefit its possessor?
-- *PH* III 280–81: Why do Skeptics sometimes deliberately propound arguments of feeble plausibility?
+* *PH* II 1–12: Can Skeptics investigate what the Dogmatists talk about?
+* *PH* II 13: Where should the investigation of Dogmatism begin?
+* *PH* II 14–17: Standards (or criteria)
+* *PH* II 18–21: Is there a standard of truth?
+* *PH* II 22–47: That by which
+* *PH* II 48–69: That through which
+* *PH* II 70–79: That in virtue of which
+* *PH* II 80–84: Truths and Truth
+* *PH* II 85–96: Is anything true by nature?
+* *PH* II 97–103: Signs
+* *PH* II 104–133: Are there any indicative signs?
+* *PH* II 134–143: Proof
+* *PH* II 144–192: Are there any proofs?
+* *PH* II 193–203: Deductions
+* *PH* II 204: Induction
+* *PH* II 205–12: Definitions
+* *PH* II 213: Division
+* *PH* II 214: The division of a word into significations
+* *PH* II 215–18: Whole and part
+* *PH* II 219–27: Genera and species
+* *PH* II 228: Common attributes
+* *PH* II 229–59: Sophisms
+* *PH* III 1: The part concerned with physics; Active principles
+* *PH* III 2–12: God
+* *PH* III 13–16: Causes
+* *PH* III 17–29: Is anything a cause of anything?
+* *PH* III 30–37: Material Principles
+* *PH* III 38–55: Are bodies apprehensible?
+* *PH* III 56–62: Blending
+* *PH* III 63: Motion
+* *PH* III 64–81: Local motion
+* *PH* III 82–4: Increase and decrease
+* *PH* III 85–96: Subtraction and addition
+* *PH* III 97: Transposition
+* *PH* III 98–101: Whole and part
+* *PH* III 102–108: Natural change
+* *PH* III 109–114: Generation and destruction
+* *PH* III 115–18: Rest
+* *PH* III 119–35: Place
+* *PH* III 136–50: Time
+* *PH* III 151–67: Number
+* *PH* III 168: The ethical part of philosophy
+* *PH* III 169–78: Good, bad and indifferent things
+* *PH* III 179–238: Is anything by nature good, bad or indifferent?
+* *PH* III 239–249: Is there an expertise in living?
+* *PH* III 250–51: Is expertise in living found among people?
+* *PH* III 252: Can expertise in living be taught?
+* *PH* III 253–58: Is anything taught?
+* *PH* III 259–65: Are there any teachers and learners?
+* *PH* III 265–73: Is there a way of learning?
+* *PH* III 273–9: Does expertise in living benefit its possessor?
+* *PH* III 280–81: Why do Skeptics sometimes deliberately propound arguments of feeble plausibility?
 
 Notice the division of the discussions into the traditional Stoic division of philosophy (Ierodiakonou 1993)[^ierodiakonou-1993] into Logic (*PH* II), Physics (*PH* III 1–167), and Ethics (*PH* III 168–279).
 
@@ -570,9 +571,9 @@ In short, Barnes’ and Burnyeat’s appeal to the discussion of the criterion o
 
 Another pressing philosophical issue raised by *M* VII–IX is the alleged difference in the skepticism evident in *M* XI (‘Against the Ethicists’) as compared to *PH*. There can be no doubt that in *M*, Sextus is much more willing to give the counterargument to the Dogmatists’ positions without laying out the corresponding positive arguments that the Dogmatists gives. This lends an air of negative dogmatism to *M*. However, this is merely stylistic: there is also no doubt that Sextus frequently emphasizes in *M* that we shouldn’t take his arguments dogmatically, e.g. at *M* VII 444; VIII 159, 476 (Frede 1973: 808)[^frede-1973], or that the upshot of his argumentation is that one should suspend judgment e.g. *M* VII 443; VIII 298; IX 137: 191–2; X 168 (Bett 1997: xxix)[^bett-1997]. But there are some passages in ‘Against the Ethicists’ which are harder, at least at first sight, to bring into line with the doctrine of suspension of judgment in *PH*. Sextus stresses in the ethical section of *PH* III that one should suspend judgment as to whether anything is good or bad by nature (e.g. *PH* III 235), and so it is no surprise that ‘*M* XI argues for the conclusion that *nothing* is by nature good or bad’ (Bett 1997: xiv)[^bett-1997]—so much one would expect by way of counterarguments to the Dogmatists’ positive arguments. But Sextus gets perilously close to saying that the skeptic should *embrace* the conclusions of these counterarguments (Bett 1997: xiv)[^bett-1997]:
 
-- the freedom ‘from the trouble associated with the opinion that something bad or good is present’ will ‘come to him from his *thinking* nothing good or bad by nature’ (*M* XI 118; my emphasis);
-- ‘when reason has *established* that none of these things is by nature good or by nature bad, there will be a release from disturbance and a peaceful life will await us’ (*M* XI 130; my emphasis);
-- ‘It will only be possible to avoid this [sc. trouble], then, if we *show* to the person who is disturbed on account of his avoidance of the bad or his pursuit of the good, that there is not anything either good or bad by nature’ (*M* XI 140; my emphasis).
+* the freedom ‘from the trouble associated with the opinion that something bad or good is present’ will ‘come to him from his *thinking* nothing good or bad by nature’ (*M* XI 118; my emphasis);
+* ‘when reason has *established* that none of these things is by nature good or by nature bad, there will be a release from disturbance and a peaceful life will await us’ (*M* XI 130; my emphasis);
+* ‘It will only be possible to avoid this [sc. trouble], then, if we *show* to the person who is disturbed on account of his avoidance of the bad or his pursuit of the good, that there is not anything either good or bad by nature’ (*M* XI 140; my emphasis).
 
 The way to avoid saddling Sextus with an inconsistency is to see that Sextus is not suggesting that the Skeptic must *believe* that nothing is good or bad by nature, but rather that the Skeptic *must have equally convincing arguments up his sleeve that conclude* that nothing is by nature good or bad—once we have managed that, ‘there will be a release from disturbance and a peaceful life will await us’. (See further Morison 2020 and Bett 2020.)[^bett-2020][^morison-2020]
 
@@ -618,20 +619,16 @@ For the fascinating story of the rediscovery of Sextus’ writings in the Renais
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sextus-empiricus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sextus-empiricus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sextus-empiricus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sextus-empiricus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sextus-empiricus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sextus-empiricus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sextus-empiricus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sextus-empiricus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography on Skepticism](https://sites.google.com/site/diegomachuca/bibliography-on-skepticism), maintained by Diego E. Machuca.
-- [Podcast on Sextus Empiricus](http://www.historyofphilosophy.net/sextus), by Peter Adamson, Series: History of Philosophy Without Any Gaps.
+* [Bibliography on Skepticism](https://sites.google.com/site/diegomachuca/bibliography-on-skepticism), maintained by Diego E. Machuca.
+* [Podcast on Sextus Empiricus](http://www.historyofphilosophy.net/sextus), by Peter Adamson, Series: History of Philosophy Without Any Gaps.
 
 ## Related Entries
 
-belief | evidence | fallacies | moral skepticism | rationalism vs. empiricism | reasoning: defeasible | skepticism: ancient | skepticism: and content externalism | skepticism: medieval | Stoicism | truth
+[belief](../b/belief.md) | [evidence](../e/evidence.md) | [fallacies](../f/fallacies.md) | [moral skepticism](../s/skepticism-moral.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [reasoning: defeasible](../r/reasoning-defeasible.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [skepticism: and content externalism](../s/skepticism-content-externalism.md) | [skepticism: medieval](../s/skepticism-medieval.md) | [Stoicism](../s/stoicism.md) | [truth](../t/truth.md)
 
 [^annas-2000]: Annas, J., and J. Barnes, 2000, *Sextus Empiricus: Outlines of Scepticism* (Cambridge Texts in the History of Philosophy), Cambridge: Cambridge University Press, second edition.
 

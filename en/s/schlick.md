@@ -1,4 +1,5 @@
 # Moritz Schlick
+
 **First published Tue May 28, 2013; substantive revision Fri Mar 27, 2026**
 
 *Oberdan, Thomas, Stadler, Friedrich*
@@ -167,21 +168,17 @@ The aim was a fundamental philosophical penetration of all scientific discipline
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schlick). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schlick/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schlick&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/schlick/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schlick" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schlick/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schlick&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/schlick/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Vienna Circle Institute](https://wienerkreis.univie.ac.at/), University of Vienna
-- [Vienna Circle Society](https://vcs.univie.ac.at/).
-- [Moritz Schlick Forschungsstelle](https://www.iph.uni-rostock.de/forschung/moritz-schlick-forschungsstelle/), University of Rostock.
+* [Vienna Circle Institute](https://wienerkreis.univie.ac.at/), University of Vienna
+* [Vienna Circle Society](https://vcs.univie.ac.at/).
+* [Moritz Schlick Forschungsstelle](https://www.iph.uni-rostock.de/forschung/moritz-schlick-forschungsstelle/), University of Rostock.
 
 ## Related Entries
 
-Carnap, Rudolf | Comte, Auguste | Einstein, Albert: philosophy of science | empiricism: logical | general relativity: early philosophical interpretations of | Helmholtz, Hermann von | logical positivism | Mach, Ernst | Neurath, Otto | Poincaré, Henri | Reichenbach, Hans | Vienna Circle | Wittgenstein, Ludwig
+[Carnap, Rudolf](../c/carnap.md) | [Comte, Auguste](../c/comte.md) | [Einstein, Albert: philosophy of science](../e/einstein-philscience.md) | [empiricism: logical](../l/logical-empiricism.md) | [general relativity: early philosophical interpretations of](../g/genrel-early.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | logical positivism | [Mach, Ernst](../e/ernst-mach.md) | [Neurath, Otto](../n/neurath.md) | [Poincaré, Henri](../p/poincare.md) | [Reichenbach, Hans](../r/reichenbach.md) | [Vienna Circle](../v/vienna-circle.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ### Acknowledgments
 

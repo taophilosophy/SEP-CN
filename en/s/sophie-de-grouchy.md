@@ -1,4 +1,5 @@
 # Sophie de Grouchy
+
 **First published Thu Dec 5, 2019; substantive revision Thu Nov 9, 2023**
 
 *Berges, Sandrine*
@@ -203,21 +204,17 @@ Grouchy also argued that a heavily regulated market increased poverty, forcing t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sophie-de-grouchy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sophie-de-grouchy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sophie-de-grouchy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sophie-de-grouchy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sophie-de-grouchy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sophie-de-grouchy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sophie-de-grouchy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sophie-de-grouchy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [First edition of Les Lettres sur la Sympathie](https://books.google.com.tr/books?id=c-M_AAAAcAAJ&printsec=frontcover&dq=theorie+des+sentiments+moraux&hl=en&sa=X&ved=0ahUKEwi25Nb-ua_jAhUrxaYKHb5yCHwQ6AEIOjAC#v=onepage&q=theorie%20des%20sentiments%20moraux&f=false)
-- [“Reappearing Ink”](https://jhiblog.org/2018/06/25/reappearing-ink/) by Sandrine Berges. *Journal of the History of Ideas* blog, 25 June 2018, on Grouchy’s collaboration with Condorcet
-- [Letters on Sympathy in *Some Texts from Early Modern Philosophy* (pdf/epub/mobi/audio, in English)](https://www.earlymoderntexts.com/authors/degrouchy)
+* [First edition of Les Lettres sur la Sympathie](https://books.google.com.tr/books?id=c-M_AAAAcAAJ&printsec=frontcover&dq=theorie+des+sentiments+moraux&hl=en&sa=X&ved=0ahUKEwi25Nb-ua_jAhUrxaYKHb5yCHwQ6AEIOjAC#v=onepage&q=theorie%20des%20sentiments%20moraux&f=false)
+* [“Reappearing Ink”](https://jhiblog.org/2018/06/25/reappearing-ink/) by Sandrine Berges. *Journal of the History of Ideas* blog, 25 June 2018, on Grouchy’s collaboration with Condorcet
+* [Letters on Sympathy in *Some Texts from Early Modern Philosophy* (pdf/epub/mobi/audio, in English)](https://www.earlymoderntexts.com/authors/degrouchy)
 
 ## Related Entries
 
-Condillac, Étienne Bonnot de | Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism | republicanism | Wollstonecraft, Mary
+[Condillac, Étienne Bonnot de](../c/condillac.md) | [Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism](../h/histfem-condorcet.md) | [republicanism](../r/republicanism.md) | [Wollstonecraft, Mary](../w/wollstonecraft.md)
 
 [^sophie-de-grouchy-1798]: 1798, *Théorie des Sentiments Moraux, suivi d’une Dissertation sur l’Origine des Langues, par Adam Smith, traduit de l’Anglais sur la septième et dernière édition, par S. Grouchy, Ve Condorcet. Elle y a joint huit Lettres sur la Sympathie*, Tome II, Paris: Buisson.
 

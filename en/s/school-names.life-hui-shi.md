@@ -2,7 +2,7 @@
 
 > （《school-names》词条补充材料，源：plato.stanford.edu/entries/school-names/life-hui-shi.html）
 
-#### Supplement to School of Names
+## Supplement to School of Names
 
 ## Life of Hui Shi
 
@@ -10,7 +10,7 @@ Early sources present us with three distinct traditions about Hui Shi, which no 
 
 > King Hui of Wei said to Hui Shi, “To govern a state in previous ages, one needed to be a worthy. Now I am really not the equal of you, sir. I wish to hand over the state to you.” Hui Shi refused. The King again pressed his request, saying, “If I do not keep the state here for myself, but hand it over to a worthy, the people’s greedy and contentious mindset will stop. This is why I want you to obey me.” Hui Shi said, “If it is like what your majesty says, then I cannot obey. You are the lord of ten thousand chariots, yet your offering the state to another can bring this about. Now for me, a commoner, to have the chance to possess a state of ten thousand chariots yet *refuse* it, this would stop the greedy and contentious mindset even more.” (18.6/461)
 
-A second set of tales, confined to the *Zhuangzi,* famously depict him as a friend of and intellectual straight man for the carefree nonconformist Zhuang Zhou. One story about the friendship ties Hui Shi to his political role (Book 17) and two to his role as a disputer (Books 5 and 24), but none link all three roles. A separate mention of Hui Shi alone (Book 2) also ties him to disputation. No passage gives us any specific information about his philosophical views or his skill as a politician. Indeed, far from being an incisive disputer or a shrewd statesman, the Hui Shi of the *Zhuangzi* is almost totally colorless, a dull, pedestrian foil against which to highlight Zhuangzi’s wit and insight. The sharpest argument he gets to give is in their famous exchange about the happy fish, where Zhuangzi bests him by switching between senses of the word ‘whence’ (*an*):
+A second set of tales, confined to the *Zhuangzi,* famously depict him as a friend of and intellectual straight man for the carefree nonconformist [Zhuang Zhou](../z/zhuangzi.md). One story about the friendship ties Hui Shi to his political role (Book 17) and two to his role as a disputer (Books 5 and 24), but none link all three roles. A separate mention of Hui Shi alone (Book 2) also ties him to disputation. No passage gives us any specific information about his philosophical views or his skill as a politician. Indeed, far from being an incisive disputer or a shrewd statesman, the Hui Shi of the *Zhuangzi* is almost totally colorless, a dull, pedestrian foil against which to highlight Zhuangzi’s wit and insight. The sharpest argument he gets to give is in their famous exchange about the happy fish, where Zhuangzi bests him by switching between senses of the word ‘whence’ (*an*):
 
 > Zhuangzi and Hui Shi were strolling on the bridge above the Hao river. Zhuangzi said, “Out swim the minnows so free and easy, this is the happiness of fish.” Hui Shi said, “You are not a fish. Whence do you know the happiness of fish?” Zhuangzi said, “You are not me. Whence do you know I don’t know the happiness of fish?” Hui Shi said, “Granted that I am not you, I don’t know about you. Then granted that you are not a fish, the case for your not knowing the happiness of fish is complete.” Zhuangzi said, “Let’s trace back to the root of the issue. When you said, ‘*Whence* do you know the fish are happy?’, you asked me already knowing I knew it. I knew it from up above the Hao.” (cf. Graham 1981: 123)
 
@@ -25,7 +25,6 @@ If by chance both the statesman and disputer traditions about Hui Shi are true, 
 Unfortunately, since we lack any record of the details of Hui Shi’s arguments or his accounts of the myriad things, this potentially fascinating chapter in Chinese intellectual history seems closed to us forever.
 
 Return to School of Names
-
 
 ## Notes（原文脚注，引自主文）
 

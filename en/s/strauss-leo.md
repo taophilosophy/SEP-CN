@@ -1,4 +1,5 @@
 # Leo Strauss
+
 **First published Wed Dec 1, 2010; substantive revision Fri Apr 9, 2021**
 
 *Batnitzky, Leora*
@@ -166,7 +167,7 @@ In the end, how one evaluates the circular nature of Strauss’s questions and a
 ### Works by Strauss
 
 | PL | *The Argument and Action of Plato’s Laws*, Chicago: University of Chicago Press, 1975. |
-| --- | --- |
+| -- | -------------------------------------------------------------------------------------- |
 | CCM | “Correspondence Concerning Modernity,” trans. George Elliott Tucker, *Independent Journal of Philosophy*, 4 (1983): pp. 105–119 and 5/6 (1988): pp. 177–192. |
 | FPP | *Faith and Political Philosophy: The Correspondence Between Leo Strauss and Eric Voegelin,* 1934–1964, ed. and trans. Peter Emberley and Barry Cooper, University Park, PA: Pennsylvania State University Press, 2002. |
 | GS 3 | *Gesammelte Schriften*, vol. 3, ed. Heinrich Meier, Stuttgart: J.B. Metzler, 2001. |
@@ -187,20 +188,16 @@ For a complete bibliography of Strauss’s writings see the [Leo Strauss Center 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=strauss-leo). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/strauss-leo/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=strauss-leo&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/strauss-leo/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=strauss-leo" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/strauss-leo/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=strauss-leo&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/strauss-leo/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Leo Strauss Center](http://leostrausscenter.uchicago.edu/)
-- Robert Howse, [The Use and Abuse of Leo Strauss in the Schmitt Revival on the German Right—The Case of Heinrich Meier](http://www.law.nyu.edu/sites/default/files/ECM_PRO_060041.pdf), unpublished manuscript, NYU Law School.
+* [The Leo Strauss Center](http://leostrausscenter.uchicago.edu/)
+* Robert Howse, [The Use and Abuse of Leo Strauss in the Schmitt Revival on the German Right—The Case of Heinrich Meier](http://www.law.nyu.edu/sites/default/files/ECM_PRO_060041.pdf), unpublished manuscript, NYU Law School.
 
 ## Related Entries
 
-al-Farabi | Aquinas, Thomas | Arendt, Hannah | Aristotle | Cassirer, Ernst | Cicero | Cohen, Hermann | Epicureanism | Gadamer, Hans-Georg | Halevi, Judah | Heidegger, Martin | Hobbes, Thomas | Husserl, Edmund | Jacobi, Friedrich Heinrich | Jacob Klein | Julius Guttmann | Karl Barth | Kierkegaard, Søren | Machiavelli, Niccolò | Maimonides | Mendelssohn, Moses | moral skepticism | nature of law: legal positivism | nature of law: natural law theories | Nietzsche, Friedrich | Plato | praxis | rationalism | rationality: historicist theories of | relativism | rights | Rosenzweig, Franz | Schmitt, Carl | Socrates | Spinoza, Baruch | Thucydides | Weber, Max | Xenophon
+[al-Farabi](../a/al-farabi.md) | [Aquinas, Thomas](../a/aquinas.md) | [Arendt, Hannah](../a/arendt.md) | [Aristotle](../a/aristotle.md) | [Cassirer, Ernst](../c/cassirer.md) | [Cicero](../c/cicero.md) | [Cohen, Hermann](../c/cohen.md) | Epicureanism | [Gadamer, Hans-Georg](../g/gadamer.md) | [Halevi, Judah](../h/halevi.md) | [Heidegger, Martin](../h/heidegger.md) | [Hobbes, Thomas](../h/hobbes.md) | [Husserl, Edmund](../h/husserl.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | Jacob Klein | Julius Guttmann | Karl Barth | [Kierkegaard, Søren](../k/kierkegaard.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [Maimonides](../m/maimonides.md) | [Mendelssohn, Moses](../m/mendelssohn.md) | [moral skepticism](../s/skepticism-moral.md) | [nature of law: legal positivism](../l/legal-positivism.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Plato](../p/plato.md) | praxis | rationalism | [rationality: historicist theories of](../r/rationality-historicist.md) | [relativism](../r/relativism.md) | [rights](../r/rights.md) | [Rosenzweig, Franz](../r/rosenzweig.md) | [Schmitt, Carl](../s/schmitt.md) | [Socrates](../s/socrates.md) | [Spinoza, Baruch](../s/spinoza.md) | Thucydides | [Weber, Max](../w/weber.md) | Xenophon
 
 [^batnitzky-2006]: Batnitzky, Leora, 2006, *Leo Strauss and Emmanuel Levinas: Philosophy and the Politics of Revelation*, New York: Cambridge University Press.
 

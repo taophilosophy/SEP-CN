@@ -1,4 +1,5 @@
 # Conventionality of Simultaneity
+
 **First published Mon Aug 31, 1998; substantive revision Sat Jul 21, 2018**
 
 *Janis, Allen*
@@ -57,11 +58,7 @@ The debate about conventionality of simultaneity seems far from settled, althoug
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spacetime-convensimul). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spacetime-convensimul/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spacetime-convensimul&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/spacetime-convensimul/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spacetime-convensimul" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spacetime-convensimul/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spacetime-convensimul&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/spacetime-convensimul/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -69,7 +66,7 @@ The debate about conventionality of simultaneity seems far from settled, althoug
 
 ## Related Entries
 
-Einstein, Albert: philosophy of science | Reichenbach, Hans | Salmon, Wesley
+[Einstein, Albert: philosophy of science](../e/einstein-philscience.md) | [Reichenbach, Hans](../r/reichenbach.md) | [Salmon, Wesley](../w/wesley-salmon.md)
 
 [^anderson-1998]: Anderson, R., I. Vetharaniam, and G. Stedman, 1998. “Conventionality of Synchronisation, Gauge Dependence and Test Theories of Relativity,” *Physics Reports*, 295: 93–180.
 

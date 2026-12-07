@@ -2,7 +2,7 @@
 
 > （《self-knowledge-externalism》词条补充材料，源：plato.stanford.edu/entries/self-knowledge-externalism/supplement3.html）
 
-#### Supplement to Externalism and Self-Knowledge
+## Supplement to Externalism and Self-Knowledge
 
 ## Variations on Slow Switching
 
@@ -39,7 +39,6 @@ As a second complication, Oscar’s transition from English to Twin English is n
 An externalist can recommend some guidelines for untangling these knots. Most basically, they should be decided by one’s externalist metaphysics of meaning (of the sorts noted in section 1).[^note-supp3-note1] For instance, on Putnam’s (1975) externalist semantics, it is important that the environmental objects referred to“serve also as standard-setters by resemblance to which…other items deserve the same label” (Heal 1998, p. 103). (N.B., Putnam himself speaks of “stereotypes” vs. standard-setters.) Given that, “our practice of using natural kind terms can exist and have the features it does only because we have memories of and generally reliable abilities to re-identify particular specimens” (p. 104). Against this background, Heal concludes “[t]he ‘slow switching’ claim then amounts to this: after a while in the new environment a new set of (remembered and identifiable) specimens from the new environment will come to play the standard-setting role” (p. 104). The establishment of stereotypes and the acquisition of re-identification abilities are the crucial matters, for the externalist, in determining which concepts figure into which of Oscar’s thoughts, and at what times.
 
 Goldberg (2005b) adds further tentative guidelines on the matter. The default should be to interpret Oscar in relation to his current environment, unless there is a defeating condition, e.g., where Oscar has just been switched from Earth. Another defeating condition might be when Oscar’s *justification* for a belief is reasonable only if he is interpreted with respect to the earlier, Earthian environment. Thirdly, the default may also be overridden if Oscar *intends* to be reporting a particular event from memory, and the event de facto occurred on Earth. This can happen, e.g., if Oscar’s second use of ‘water’ in (W†) is intended “to pick out the stuff I mixed with gin many years ago.” (This intention describes Earthian water, even on its Twin Earth interpretation.) It may be unclear whether either of the latter two conditions is enough to override the default. Though Goldberg suggests that either *is* sufficient if, in addition, were Oscar informed of the slow switch, he would disavow Twin Earth interpretations of his utterances and beliefs (roughly put) (2005, p. 114).
-
 
 ## Notes（原文脚注，引自主文）
 

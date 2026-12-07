@@ -1,4 +1,5 @@
 # Baruch Spinoza
+
 **First published Fri Jun 29, 2001; substantive revision Wed Nov 8, 2023**
 
 *Nadler, Steven*
@@ -245,20 +246,16 @@ Note: There is an enormous body of literature on Spinoza in many languages, espe
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spinoza/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spinoza&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/spinoza/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spinoza/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spinoza&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/spinoza/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Necessarily Eternal: A Catablog of (All) Things Spinoza](http://perturbedintellect.typepad.com/necessarilyeternal/)
-- [Spinoza Bibliografie](http://www.spinoza-bibliography.de/) (in German), an online bibliography at the Spinoza Gesellschaft e.V..
+* [Necessarily Eternal: A Catablog of (All) Things Spinoza](http://perturbedintellect.typepad.com/necessarilyeternal/)
+* [Spinoza Bibliografie](http://www.spinoza-bibliography.de/) (in German), an online bibliography at the Spinoza Gesellschaft e.V..
 
 ## Related Entries
 
-Descartes, René | emotion: 17th and 18th century theories of | Leibniz, Gottfried Wilhelm | Spinoza, Baruch: modal metaphysics | Spinoza, Baruch: physical theory | Spinoza, Baruch: political philosophy | Spinoza, Baruch: psychological theory | Spinoza, Baruch: theory of attributes
+[Descartes, René](../d/descartes.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Spinoza, Baruch: modal metaphysics](../s/spinoza-modal.md) | [Spinoza, Baruch: physical theory](../s/spinoza-physics.md) | [Spinoza, Baruch: political philosophy](../s/spinoza-political.md) | [Spinoza, Baruch: psychological theory](../s/spinoza-psychological.md) | [Spinoza, Baruch: theory of attributes](../s/spinoza-attributes.md)
 
 [^spinoza-1925]: *Spinoza Opera*, edited by Carl Gebhardt, 5 volumes (Heidelberg: Carl Winter, 1925, 1972 [volume 5, 1987]). Abbreviated in SEP entry as G.
 

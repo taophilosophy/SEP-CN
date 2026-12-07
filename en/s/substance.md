@@ -1,4 +1,5 @@
 # Substance
+
 **First published Sun Oct 3, 2004; substantive revision Mon May 6, 2024**
 
 *Robinson, Howard, Weir, Ralph*
@@ -33,7 +34,7 @@ The following sections outline some landmark events in the history of the concep
 
 ## 2. History of the Philosophical Debate on Substance
 
-Almost all major philosophers have discussed the concept of substance and an attempt to cover all of this history would be unwieldy. This entry concentrates on those discussions that have the greatest continuing influence, while attempting to give a joined-up story. Although the focus is on the concept of substance in Western philosophy, which can be traced to Aristotle, some attention is also given to relevant ideas in non-Western philosophy. For more on these, see the entry on Analytic Philosophy in Early Modern India and Weir (2023b [Other Internet Resources]).
+Almost all major philosophers have discussed the concept of substance and an attempt to cover all of this history would be unwieldy. This entry concentrates on those discussions that have the greatest continuing influence, while attempting to give a joined-up story. Although the focus is on the concept of substance in Western philosophy, which can be traced to Aristotle, some attention is also given to relevant ideas in non-Western philosophy. For more on these, see the entry on [Analytic Philosophy in Early Modern India](../e/early-modern-india.md) and Weir (2023b [Other Internet Resources]).
 
 ### 2.1 Substance before Aristotle
 
@@ -41,7 +42,7 @@ The idea that there is some fundamental kind of entity underlying the cosmos, a 
 
 Another candidate for substance in the generic sense is identified by atomists such as Democritus and several early Indian schools including Nyaya-Vaisheshika and Jainism. These thinkers hold that the cosmos is ultimately composed of individual, indestructible objects, entities that therefore satisfy both the generic and the specific concepts of substance – the former, in being the fundamental entities, and the latter both in being objects that are do not belong to things as properties and in their relative permanence.
 
-In his identification of fire, “the least substantial and the most evanescent of elemental stuffs” as the principle underlying the cosmos, Heraclitus can be viewed as advancing a theory on which “the process of change is more real than the material substances that undergo change” (see the entry on Heraclitus). On this reading, Heraclitus is an early critic of the idea of substance as something permanent or unchanging, a criticism that recurs in early Buddhist philosophy, Hume, and Alfred North Whitehead (see section 2.6, Weir 2021b: § 2.c, Zycinski 1989)[^zycinski-1989].
+In his identification of fire, “the least substantial and the most evanescent of elemental stuffs” as the principle underlying the cosmos, Heraclitus can be viewed as advancing a theory on which “the process of change is more real than the material substances that undergo change” (see the entry on [Heraclitus](../h/heraclitus.md)). On this reading, Heraclitus is an early critic of the idea of substance as something permanent or unchanging, a criticism that recurs in early Buddhist philosophy, Hume, and Alfred North Whitehead (see section 2.6, Weir 2021b: § 2.c, Zycinski 1989)[^zycinski-1989].
 
 At the other end of the spectrum, Parmenides and his followers Zeno and Melissus appear to argue that reality really consists in one permanent, unchanging individual entity. This idea is a precursor to the thesis that reality consists of just one substance that appears, albeit in a more moderate form, in Descartes and Spinoza (see section 2.4).
 
@@ -99,13 +100,13 @@ The stronger, incompatibilist interpretation is that Aristotle did not believe t
 
 Aristotle is not the last ancient philosopher to discuss substance. On the contrary, most important philosophers of the ancient period made use of Aristotle’s concept, and the *Categories* became the first philosophical text standardly taught to students as part of a curriculum that dominated the Roman and post-Roman world for more than a millennium (Weir 2021: 276–7)[^weir-2021]. Nonetheless, Aristotle’s *is* the last work on the topic of substance in the Western tradition until the Middle Ages that retains a significant influence in contemporary philosophy.
 
-In the intervening period important discussions of the parallel notion of *Dravya* continue to be authored in the Indian tradition. As mentioned above, these include Buddhist criticisms of the concept which may have influenced Hume’s famous criticisms of the idea of substance in the Early Modern period (see the entry on Abhidharma). Meanwhile Aristotle’s account of substance in the *Categories* was transmitted to scholars in the Latin West in a translation by Boethius and underwent a revival in the Arabic-Islamic world beginning with Al Farabi (Druart 1987)[^druart-1987].
+In the intervening period important discussions of the parallel notion of *Dravya* continue to be authored in the Indian tradition. As mentioned above, these include Buddhist criticisms of the concept which may have influenced Hume’s famous criticisms of the idea of substance in the Early Modern period (see the entry on [Abhidharma](../a/abhidharma.md)). Meanwhile Aristotle’s account of substance in the *Categories* was transmitted to scholars in the Latin West in a translation by Boethius and underwent a revival in the Arabic-Islamic world beginning with Al Farabi (Druart 1987)[^druart-1987].
 
 In his *Book of Letters*, Al Farabi recapitulates Aristotle’s account of primary and secondary substance from *Categories*, both of which he classes as “absolute substance”. To these Al Farabi adds a third variety, consisting of that which makes known the quiddity or essence of a non-substance. This, he classes as substance “for something else”. Substance “for something else” stands to non-substances as secondary substance stands to primary substance.
 
 Al Farabi also evaluates alternative candidates for the title of “substance”, concluding that primary substances best merit the title because they are “more perfect” than other candidates. In his paraphrase of the *Categories*, Al Farabi explains this idea of being “more perfect” as a matter of being “more fitted to be ontologically self-sufficient and more fitted to be ontologically more independent from anything else”. (Druart 1987: 94)[^druart-1987] Al Farabi makes one exception, suggesting that a being that is not predicated of anything else and is not a subject of predication either will be more perfect still, and to that extent even more worthy of the title “substance”. Al Farabi nonetheless adds that it would be wrong to call such a being “substance” on the basis that it is “beyond the categories”.
 
-A second important contribution from the Arabic-Islamic world was made by the Jewish Neoplatonist, Solomon ibn Gabirol (see the entry on Solomon Ibn Gabirol [Avicebron]). Ibn Gabirol’s most important innovation, respecting our topic, is his claim that all substances, apart from God, are composed of form and matter. This contrasts with the ordinary Aristotelian hylomorphism, that leaves room for or affirms the existence soul or intellect as immaterial substances. Ibn Gabirol’s position is therefore, in a sense, an example of materialism. An important caveat, however, is that Ibn Gabirol distinguishes the “corporeal” matter of lower substances and the “spiritual” matter of higher substances. This spiritual matter counts as “matter” because of the role it plays in a substance – that of being the subject of form. It is not clear that spiritual matter counts as “matter” in a sense that would entail any kinship between Ibn Solomon’s position and ordinary materialism of the sort advocated by Democritus, Epicurus or Hobbes.
+A second important contribution from the Arabic-Islamic world was made by the Jewish Neoplatonist, Solomon ibn Gabirol (see the entry on [Solomon Ibn Gabirol \[Avicebron\]](../i/ibn-gabirol.md)). Ibn Gabirol’s most important innovation, respecting our topic, is his claim that all substances, apart from God, are composed of form and matter. This contrasts with the ordinary Aristotelian hylomorphism, that leaves room for or affirms the existence soul or intellect as immaterial substances. Ibn Gabirol’s position is therefore, in a sense, an example of materialism. An important caveat, however, is that Ibn Gabirol distinguishes the “corporeal” matter of lower substances and the “spiritual” matter of higher substances. This spiritual matter counts as “matter” because of the role it plays in a substance – that of being the subject of form. It is not clear that spiritual matter counts as “matter” in a sense that would entail any kinship between Ibn Solomon’s position and ordinary materialism of the sort advocated by Democritus, Epicurus or Hobbes.
 
 Ibn Gabirol’s claim that all created substances are composed of matter and form – “universal hylomorphism” as it is known – had a significant impact on Scholastic philosophy of the Latin West, convincing Bonaventure and other Franciscan philosophers. The most influential philosopher of this period was Thomas Acquinas. His principal contribution to the topic of substance consisted in the development of a sophisticated response to universal hylomorphism.
 
@@ -261,7 +262,7 @@ A third solution to the problem of formulating the identity criterion, which pur
 
 A problem for all three versions of the independence criterion is that they do not distinguish between substances and events. The performance of a symphony, for example, is an event, and it may possess the property, in one of its movements, of being allegro. It seems plausible that this particular case of something’s being allegro could not have been exemplified by another performance, but the performance might go on to be andante in another movement, so the event can continue to exist without that original property. Hence, it seems that the event is a substance.
 
-The idea that an event might be a substance is at odds with a second traditional criterion of substancehood: that of being a “continuant” rather than an “occurrent”. It does not seem natural to say that the same event was first allegro, then andante, because it is more natural to attribute the different properties to different parts of the event, which are themselves events (in this case, *movements*). This brings out a major difference between traditional examples of substances and events, namely that the temporal parts of events are themselves events in their own right, but the temporal parts of objects – meaning by that expression the temporal phases of an object’s existence – are not themselves objects. Indeed, it is not natural to talk of the temporal parts of objects, though some philosophers (led by David Lewis (1986)[^lewis-1986], but see also Sider (2001)[^sider-2001], Hawley (2001)[^hawley-2001] and the entry on temporal parts) think that there are compelling philosophical reasons for doing so.
+The idea that an event might be a substance is at odds with a second traditional criterion of substancehood: that of being a “continuant” rather than an “occurrent”. It does not seem natural to say that the same event was first allegro, then andante, because it is more natural to attribute the different properties to different parts of the event, which are themselves events (in this case, *movements*). This brings out a major difference between traditional examples of substances and events, namely that the temporal parts of events are themselves events in their own right, but the temporal parts of objects – meaning by that expression the temporal phases of an object’s existence – are not themselves objects. Indeed, it is not natural to talk of the temporal parts of objects, though some philosophers (led by David Lewis (1986)[^lewis-1986], but see also Sider (2001)[^sider-2001], Hawley (2001)[^hawley-2001] and the entry on [temporal parts](../t/temporal-parts.md)) think that there are compelling philosophical reasons for doing so.
 
 One solution to this further problem is to combine the independence criterion and a continuant criterion. On this view, we will treat independence as distinguishing substances and events from properties, while saying that events are those property-instantiators that, when they exist through time, are temporally composed of further things of the same category (i.e., events), whereas substances are those property-instantiators that, when they exist through time, are not temporally composed of things of the same category (i.e., of substances) but endure singly through the period. Alternatively, one might seek some other characteristic of events that distinguishes them from substances. For example, if events are structures of objects, properties/relations, and times, substances might be defined as those independent entities that are not structures of the relevant sort.
 
@@ -418,27 +419,23 @@ All non-relativist philosophical systems acknowledge substances in the most gene
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=substance). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/substance/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=substance&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/substance/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=substance" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/substance/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=substance&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/substance/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Koons, R.C., 2022, “[Sorting Out Aristotle](https://robkoons.net/uploads/1/3/5/2/135276253/sorting_out_aristotle_2022a.pdf)”, unpublished manuscript.
-- Weir, R.S., 2023b. “[Substance](https://www.iep.utm.edu/substance/)”, *Internet Encyclopedia of Philosophy*, James Fieser and Bradley Dowden (eds.).
-- Other articles on substance in the *Internet Encyclopedia of Philosophy*:
-- [17th Century Theories of Substance](https://www.iep.utm.edu/substanc/)
-- [Thales](https://www.iep.utm.edu/thales/)
-- [Aquinas](https://www.iep.utm.edu/aq-meta/)
-- [Spinoza](https://www.iep.utm.edu/spinoz-m/)
-- [Leibniz](https://www.iep.utm.edu/leib-met/)
-- [Descartes and the mind-body distinction](https://www.iep.utm.edu/descmind/)
+* Koons, R.C., 2022, “[Sorting Out Aristotle](https://robkoons.net/uploads/1/3/5/2/135276253/sorting_out_aristotle_2022a.pdf)”, unpublished manuscript.
+* Weir, R.S., 2023b. “[Substance](https://www.iep.utm.edu/substance/)”, *Internet Encyclopedia of Philosophy*, James Fieser and Bradley Dowden (eds.).
+* Other articles on substance in the *Internet Encyclopedia of Philosophy*:
+* [17th Century Theories of Substance](https://www.iep.utm.edu/substanc/)
+* [Thales](https://www.iep.utm.edu/thales/)
+* [Aquinas](https://www.iep.utm.edu/aq-meta/)
+* [Spinoza](https://www.iep.utm.edu/spinoz-m/)
+* [Leibniz](https://www.iep.utm.edu/leib-met/)
+* [Descartes and the mind-body distinction](https://www.iep.utm.edu/descmind/)
 
 ## Related Entries
 
-Aristotle | categories | form vs. matter | Hume, David | identity | Kant, Immanuel | Leibniz, Gottfried Wilhelm | Leibniz, Gottfried Wilhelm: on causation | Locke, John | properties | sortals
+[Aristotle](../a/aristotle.md) | [categories](../c/categories.md) | [form vs. matter](../f/form-matter.md) | [Hume, David](../h/hume.md) | [identity](../i/identity.md) | [Kant, Immanuel](../k/kant.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leibniz, Gottfried Wilhelm: on causation](../l/leibniz-causation.md) | [Locke, John](../l/locke.md) | [properties](../p/properties.md) | [sortals](../s/sortals.md)
 
 ### Acknowledgments
 

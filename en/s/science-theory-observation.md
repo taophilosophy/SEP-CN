@@ -1,4 +1,5 @@
 # Theory and Observation in Science
+
 **First published Tue Jan 6, 2009; substantive revision Mon Jan 12, 2026**
 
 *Boyd, Nora Mills, Bogen, James*
@@ -263,19 +264,15 @@ Recognizing the involvement of theory and values in the constitution and generat
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=science-theory-observation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/science-theory-observation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=science-theory-observation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/science-theory-observation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=science-theory-observation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/science-theory-observation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=science-theory-observation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/science-theory-observation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Confirmation](http://www.iep.utm.edu/c/conf-ind.htm), by Franz Huber, in the *Internet Encyclopedia of Philosophy*.
+* [Confirmation](http://www.iep.utm.edu/c/conf-ind.htm), by Franz Huber, in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Bacon, Francis | Bayes’ Theorem | constructive empiricism | Duhem, Pierre | empiricism: logical | epistemology: Bayesian | feminist philosophy, topics: perspectives on science | incommensurability: of scientific theories | Locke, John | measurement: in science | models in science | physics: experiment in | science: and pseudo-science | scientific objectivity | scientific research and big data | statistics, philosophy of
+[Bacon, Francis](../f/francis-bacon.md) | [Bayes’ Theorem](../b/bayes-theorem.md) | [constructive empiricism](../c/constructive-empiricism.md) | [Duhem, Pierre](../d/duhem.md) | [empiricism: logical](../l/logical-empiricism.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [feminist philosophy, topics: perspectives on science](../f/feminist-science.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [Locke, John](../l/locke.md) | [measurement: in science](../m/measurement-science.md) | [models in science](../m/models-science.md) | [physics: experiment in](../p/physics-experiment.md) | [science: and pseudo-science](../p/pseudo-science.md) | [scientific objectivity](../s/scientific-objectivity.md) | [scientific research and big data](../s/science-big-data.md) | [statistics, philosophy of](../s/statistics.md)
 
 [^anderson-2004]: Anderson, E., 2004, “Uses of Value Judgments in Science: A General Argument, with Lessons from a Case Study of Feminist Research on Divorce,” *Hypatia*, 19(1): 1–24.
 

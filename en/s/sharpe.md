@@ -1,4 +1,5 @@
 # Johannes Sharpe
+
 **First published Mon Sep 24, 2001; substantive revision Wed Dec 1, 2021**
 
 *Conti, Alessandro*
@@ -11,13 +12,13 @@ Johannes Sharpe (Scharp, Scharpe) was from the diocese of Münster in Westphalia
 
 He established a reputation as a philosopher and a theologian. The number of extant manuscripts of his works and their widespread distribution attest to his importance and notoriety throughout the 15ᵗʰ century. The following writings are attributed to him:
 
-- a treatise on universals (*Quaestio super universalia* [*QsU*] – his only edited work);
-- a commentary by questions on Aristotle’s *On the Soul* (*Quaestio super libros De anima* [*In De anima*] – 8 mss.; all references are to the ms. Oxford, New College 238);
-- a commentary by questions on Aristotle’s *On Physics* (*Quaestio super libros Physicorum* – 7 mss.);
-- a treatise on the properties of being (*De passionibus entis* – 3 mss.);
-- a treatise on formalities (*De formalitatibus* – one ms. only);
-- an abbreviation of Duns Scotus’ *Quodlibeta* (6 mss.);
-- a group of six short treatises on theological subjects (one ms. only).
+* a treatise on universals (*Quaestio super universalia* [*QsU*] – his only edited work);
+* a commentary by questions on Aristotle’s *On the Soul* (*Quaestio super libros De anima* [*In De anima*] – 8 mss.; all references are to the ms. Oxford, New College 238);
+* a commentary by questions on Aristotle’s *On Physics* (*Quaestio super libros Physicorum* – 7 mss.);
+* a treatise on the properties of being (*De passionibus entis* – 3 mss.);
+* a treatise on formalities (*De formalitatibus* – one ms. only);
+* an abbreviation of Duns Scotus’ *Quodlibeta* (6 mss.);
+* a group of six short treatises on theological subjects (one ms. only).
 
 ## 2. The Oxford Realists
 
@@ -63,14 +64,14 @@ In turn, mental concepts are common in four ways only, corresponding to the firs
 The fourth kind of general term deserves particular attention, since it is connected with Sharpe’s solution to the question of the semantic and ontological status of terms of second intention like ‘individual’ or ‘singular. This was a highly controversial question in Oxford at the end of the 14ᵗʰ century. The most common explanation was that proposed by Robert Alyngton, a fellow of Queen’s College in the 1380s. According to Alyngton, terms like ‘individual’ have to be considered singular expressions; more precisely they are “range-narrowed” expressions, like ‘this man’, because they identify a singular referent as a member of a given set of individuals. In fact, a term like ‘individual’ presupposes a general concept (that of being), the range of which is narrowed to a unique object among beings by an act of our intellect – to one object that is not common. Sharpe, however, argues that Alyngton’s answer goes against linguistic usage as well as an established fact: if Alyngton were right, then the following argument (which everybody will admit) would be formally incorrect:
 
 > | man runs | (*homo currit*) |
-> | --- | --- |
+> | -------- | --------------- |
 > | and not the universal-man | (*et non homo communis*) |
 > | therefore, an individual man runs | (*ergo homo singularis currit*) |
 
 just like this one:
 
 > | man runs | (*homo currit*) |
-> | --- | --- |
+> | -------- | --------------- |
 > | and not the universal-man | (*et non homo communis*) |
 > | therefore, Socrates runs | (*ergo Sortes currit*), |
 
@@ -132,8 +133,8 @@ Sharpe’s world counts many types of entities: universal and individual substan
 
 The sources of Sharpe’s psychological and epistemological theories are St. Thomas, Duns Scotus, and Ockham, although the latter is chiefly a polemical source, as Kennedy 1969 pointed out (pp. 253 and 270). Like Aquinas, Sharpe
 
-- maintains that the intellectual soul is the immediate form of the human body, so that the whole being of the latter totally depends on the former, although souls are individuated by bodies (*In De anima*, fols. 217v-218r), and
-- claims that each man has his own intellect, arguing against Averroes’ thesis of the unicity and separate character of the passive intellect for the whole human species (*ibid*., fols. 210r-212v).
+* maintains that the intellectual soul is the immediate form of the human body, so that the whole being of the latter totally depends on the former, although souls are individuated by bodies (*In De anima*, fols. 217v-218r), and
+* claims that each man has his own intellect, arguing against Averroes’ thesis of the unicity and separate character of the passive intellect for the whole human species (*ibid*., fols. 210r-212v).
 
 Like Duns Scotus, Sharpe thinks there is not a real distinction between the soul and its intellective faculties (i.e., the active intellect, the passive intellect, and the will) or among the intellective faculties themselves, but only a formal distinction. On the other hand, the soul’s corporeal powers (*potentiae incorporatae*), which depend on bodily organs for their operations, are really distinct from the soul and from each other (*ibid*., fol. 236v).
 
@@ -177,11 +178,7 @@ The last question (fols 201v-208v) is whether the perpetual motion of the heaven
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sharpe). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sharpe/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sharpe&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sharpe/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sharpe" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sharpe/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sharpe&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sharpe/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -189,7 +186,7 @@ The last question (fols 201v-208v) is whether the perpetual motion of the heaven
 
 ## Related Entries
 
-Alyngton, Robert | Burley [Burleigh], Walter | Duns Scotus, John | medieval philosophy | Paul of Venice | Penbygull, William | universals: the medieval problem of | Wyclif, John
+[Alyngton, Robert](../a/alyngton.md) | [Burley \[Burleigh\], Walter](../b/burley.md) | [Duns Scotus, John](../d/duns-scotus.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Paul of Venice](../p/paul-venice.md) | [Penbygull, William](../p/penbygull.md) | [universals: the medieval problem of](../u/universals-medieval.md) | [Wyclif, John](../w/wyclif.md)
 
 [^quaestio-1990]: *Quaestio super universalia*, A. D. Conti (ed.), Florence: Olschki, 1990, pp. 1–145.
 

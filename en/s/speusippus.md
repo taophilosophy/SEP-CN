@@ -1,4 +1,5 @@
 # Speusippus
+
 **First published Thu May 22, 2003; substantive revision Thu Aug 29, 2024**
 
 *Dancy, Russell, De Cesaris, Giulia*
@@ -95,7 +96,7 @@ The ancient commentators (see esp. Anonymous *In An. post*. 584.17–585.2, wher
 
 It is a version of what is sometimes called ‘holism’: knowing something involves knowing where it is located among everything else. In this particular context, knowing a thing appears to be a matter of knowing its definition, and its definition is something arrived at by the Platonic method of division (there is room for controversy here: see Falcon 2000)[^falcon-2000]. An example suggested by what Aristotle says elsewhere in this same chapter (96a24-b1, much simplified) might be an attempt to define the number 3 as follows:
 
-> (D_{triad}) a triad =_{df} a number, odd, prime
+> (D<sub>triad</sub>) a triad =<sub>df</sub> a number, odd, prime
 
 We reach this definition by successive divisions:
 
@@ -207,19 +208,15 @@ If that is right, and if Graeser’s suggestion that Plato in the *Parmenides* i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=speusippus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/speusippus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=speusippus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/speusippus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=speusippus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/speusippus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=speusippus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/speusippus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Menn, Stephen, manuscript, [*The Aim and the Argument of Aristotle’s Metaphysics*](https://www.philosophie.hu-berlin.de/de/lehrbereiche/antike/mitarbeiter/menn/contents).
+* Menn, Stephen, manuscript, [*The Aim and the Argument of Aristotle’s Metaphysics*](https://www.philosophie.hu-berlin.de/de/lehrbereiche/antike/mitarbeiter/menn/contents).
 
 ## Related Entries
 
-Academy, Plato’s | Aristotle | Cicero | doxography of ancient philosophy | Epicurus | Eudoxus | Iamblichus | Neoplatonism | Plato | Plotinus | Plutarch | Porphyry | Proclus | Pythagoreanism | Seneca | Sextus Empiricus | Xenocrates
+Academy, Plato’s | [Aristotle](../a/aristotle.md) | [Cicero](../c/cicero.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [Epicurus](../e/epicurus.md) | Eudoxus | [Iamblichus](../i/iamblichus.md) | [Neoplatonism](../n/neoplatonism.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [Plutarch](../p/plutarch.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md) | [Pythagoreanism](../p/pythagoreanism.md) | [Seneca](../s/seneca.md) | [Sextus Empiricus](../s/sextus-empiricus.md) | [Xenocrates](../x/xenocrates.md)
 
 ### Acknowledgments
 

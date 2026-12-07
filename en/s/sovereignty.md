@@ -1,4 +1,5 @@
 # Sovereignty
+
 **First published Sat May 31, 2003; substantive revision Tue Sep 17, 2024**
 
 *Philpott, Daniel*
@@ -105,20 +106,16 @@ The case for circumscribing sovereignty remains strong in the Catholic and other
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sovereignty). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sovereignty/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sovereignty&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sovereignty/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sovereignty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sovereignty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sovereignty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sovereignty/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Something Happened. Sovereignty and European Integration](http://www.iwm.at/publ-jvc/jc-11-02.pdf)”, by Adrián Tokár, preprint of article in *Extraordinary Times*, Institut für die Wissenschaften vom Menschen, Junior Visiting Fellows Conferences, Vol. 11: Vienna 2001
-- “[State sovereignty and the protection of fundamental human rights: an international law perspective](http://www.pugwash.org/reports/rc/pellet.htm)”, by Alain Pellet (University of Paris X-Nanterre, member and former Chairman of the International Law Commission of the United Nations)
+* “[Something Happened. Sovereignty and European Integration](http://www.iwm.at/publ-jvc/jc-11-02.pdf)”, by Adrián Tokár, preprint of article in *Extraordinary Times*, Institut für die Wissenschaften vom Menschen, Junior Visiting Fellows Conferences, Vol. 11: Vienna 2001
+* “[State sovereignty and the protection of fundamental human rights: an international law perspective](http://www.pugwash.org/reports/rc/pellet.htm)”, by Alain Pellet (University of Paris X-Nanterre, member and former Chairman of the International Law Commission of the United Nations)
 
 ## Related Entries
 
-authority | cosmopolitanism | Dante Alighieri | Hobbes, Thomas: moral and political philosophy | Maritain, Jacques | medieval philosophy | nationalism | rights: human | world government
+[authority](../a/authority.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [Dante Alighieri](../d/dante.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Maritain, Jacques](../m/maritain.md) | [medieval philosophy](../m/medieval-philosophy.md) | [nationalism](../n/nationalism.md) | [rights: human](../r/rights-human.md) | [world government](../w/world-government.md)
 
 [^atanassow-2023]: Atanassow, Ewa, Thomas Bartscherer, and David A. Bateman (eds.), 2023. *When the People Rule: Popular Sovereignty in Theory and Practice*, New York, NY: Cambridge University Press.
 

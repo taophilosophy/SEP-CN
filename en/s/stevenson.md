@@ -1,4 +1,5 @@
 # Charles Leslie Stevenson
+
 **First published Fri Apr 15, 2011; substantive revision Fri Jul 2, 2021**
 
 *Boisvert, Daniel, Toppinen, Teemu*
@@ -69,7 +70,7 @@ Stevenson accepts, then, *non-cognitivism*, a view according to which moral judg
 
 > Temporarily puzzled to understand him, we shall be likely to conclude, ‘This is his paradoxical way of abusing what he considers our outworn moral conventions. He means to say that it is really all right to do it, and that one ought to do it flagrantly in order to discredit the many people who *consider* it wrong’. But whatever we may make of his meaning (and there are several other interpretations possible) we shall scarcely take seriously his protestations of agreement. Were we not trying all along to make him disapprove of his action? Would not his ethical agreement with us require that he share our disfavor—that he agree with us in *attitude*? (1944, 16–17)
 
-Here Stevenson seems to appeal to *motivational internalism*, or to the idea that, roughly, a moral judgment is necessarily accompanied with having some motivation to act accordingly (see Section 3.2 of the entry on moral motivation), or with a favorable attitude toward acting in the relevant way. Indeed, elsewhere Stevenson notes that “‘goodness’ must have, so to speak, a magnetism”: a person who “recognizes X to be good must *ipso facto* acquire a stronger tendency to act in its favour” (1937, 16).
+Here Stevenson seems to appeal to *motivational internalism*, or to the idea that, roughly, a moral judgment is necessarily accompanied with having some motivation to act accordingly (see Section 3.2 of the entry on [moral motivation](../m/moral-motivation.md)), or with a favorable attitude toward acting in the relevant way. Indeed, elsewhere Stevenson notes that “‘goodness’ must have, so to speak, a magnetism”: a person who “recognizes X to be good must *ipso facto* acquire a stronger tendency to act in its favour” (1937, 16).
 
 Interestingly, Stevenson suggests that a point in favor of his non-cognitivist or emotivist view is that it allows us to recognize “the cognitive content of ethics [...] in its full variety”—that “an emotive conception of ethics, so often criticized for depriving ethics of its thoughtful, reflective elements, has actually just the opposite effect” (1950a, 60). The idea is a variation on Moore’s (1903)[^moore-1903] Open Question Argument: Let us suppose that being good may be identified, as a matter of conceptual or meaning analysis, with having some descriptive feature, *D*—being promotive of survival, say. If one now wishes to determine whether some action would be good, it turns out that one only needs to consider its impact on the instantiation of *D*ness. This may be part of what is cognitively relevant. But it is at least possible to deem all sorts of descriptive features as relevant to determining what is good. And so most non-emotive accounts (Stevenson grants that there are exceptions) will be too restrictive regarding what may be deemed to be cognitively relevant to ethics (1950a, 60–63). One type of non-emotive view that would escape this argument is Moorean non-naturalism, according to which moral judgments are beliefs concerning *sui generis*, non-natural properties. Stevenson applauds such views for recognizing “an added factor” to the meaning of moral language that “the purely scientific analyses of ethics are accustomed to ignore,” but takes them to unnecessarily intellectualize the “emotive meaning into an indefinable *quality*” (1944, 272).
 
@@ -121,9 +122,9 @@ Stevenson aims to clarify ethical language by using “tools” of analysis. One
 
 Two such models, labeled ‘(P₁)’ and ‘(P₄)’ below, receive a great deal of Stevenson’s attention, because they paradigmatically exemplify for the sentence ‘This is good’ what Stevenson calls respectively his “First Pattern” and “Second Pattern” of analysis (1944, chapters IV and IX). These patterns and, hence, (P₁) and (P₄) differ most importantly in descriptive richness and emotive force. (P₁)’s descriptive content is scant, conveying only information about the speaker’s attitude and, therefore, conveying only somewhat more information than is conveyed by (P₁)’s relatively strong emotive element; therefore, (P₁) well-models those uses of an ethical sentence at which front and center is a speaker’s attitude. (P₄)’s descriptive content conveys more complex, precise information about the qualities of which the speaker approves and merely characterizes ‘This is good’ as conveying emotive force; therefore, (P₄) well-models those uses of an ethical sentence at which front and center are a speaker’s moral standards.
 
-As models, (P₁) and (P₄) have different strengths and weaknesses, and while discussing them Stevenson suggests or implies several other models: (P₂ₐ)-(P_{3c}). Like (P₁), (P₂ₐ)-(P_{2c}) exemplify Stevenson’s First Pattern of Analysis, and, like (P₄), (P₃ₐ)-(P_{3c}) exemplify Stevenson’s Second Pattern of Analysis. Notice that each subset of models, and each model within each subset, is listed roughly in order of increasing descriptive richness and decreasing emotive force.
+As models, (P₁) and (P₄) have different strengths and weaknesses, and while discussing them Stevenson suggests or implies several other models: (P₂ₐ)-(P<sub>3c</sub>). Like (P₁), (P₂ₐ)-(P<sub>2c</sub>) exemplify Stevenson’s First Pattern of Analysis, and, like (P₄), (P₃ₐ)-(P<sub>3c</sub>) exemplify Stevenson’s Second Pattern of Analysis. Notice that each subset of models, and each model within each subset, is listed roughly in order of increasing descriptive richness and decreasing emotive force.
 
-Discussion begins with (P₁), returning later to (P₀ₐ)–(P_{0d}).
+Discussion begins with (P₁), returning later to (P₀ₐ)–(P<sub>0d</sub>).
 
 ‘This is good’ means:
 
@@ -131,15 +132,15 @@ Discussion begins with (P₁), returning later to (P₀ₐ)–(P_{0d}).
 
 Approve of this!
 
-**(P_{0b})**
+**(P<sub>0b</sub>)**
 
 Let’s all approve of this!
 
-**(P_{0c})**
+**(P<sub>0c</sub>)**
 
 Hooray for this!
 
-**(P_{0d})**
+**(P<sub>0d</sub>)**
 
 Hooray for this for being *X*, *Y*, and *Z*!
 
@@ -151,11 +152,11 @@ I approve of this; do so as well.
 
 I approve of this; let’s all do so!
 
-**(P_{2b})**
+**(P<sub>2b</sub>)**
 
 I approve of this; hooray for this!
 
-**(P_{2c})**
+**(P<sub>2c</sub>)**
 
 I approve of this; how I wish we would all do so!
 
@@ -163,11 +164,11 @@ I approve of this; how I wish we would all do so!
 
 This is *X*; hooray for this!
 
-**(P_{3b})**
+**(P<sub>3b</sub>)**
 
 This is *X*; hooray for things that are *X*!
 
-**(P_{3c})**
+**(P<sub>3c</sub>)**
 
 This is *X*, *Y*, and *Z*; hooray for things that are *X*, *Y*, and *Z*!
 
@@ -197,13 +198,13 @@ The declarative fails to model the possibility of disagreement in belief, which 
 
 The declarative implies, implausibly, that the full justification of a moral claim always requires the provision of reasons for *believing* that a speaker approves or disapproves of that to which she refers (1963b, 210–212).
 
-Models (P₂ₐ)–(P_{2c}) rectify Problems 1 and 2 to some degree. They lessen the blunt force and authoritativeness of the second-person imperative by using a more interpersonally agreeable first-person plural imperative, exclamative, and optative respectively. (P₂ₐ), because it retains an imperative, models better than (P_{2b}) and (P_{2c}) the dispositions of moral sentences to evoke an audience’s attitudes or behaviors. The latter two, containing instead an exclamative and optative respectively, model better than (P₂ₐ) the dispositions of moral sentences to express a speaker’s attitudes.
+Models (P₂ₐ)–(P<sub>2c</sub>) rectify Problems 1 and 2 to some degree. They lessen the blunt force and authoritativeness of the second-person imperative by using a more interpersonally agreeable first-person plural imperative, exclamative, and optative respectively. (P₂ₐ), because it retains an imperative, models better than (P<sub>2b</sub>) and (P<sub>2c</sub>) the dispositions of moral sentences to evoke an audience’s attitudes or behaviors. The latter two, containing instead an exclamative and optative respectively, model better than (P₂ₐ) the dispositions of moral sentences to express a speaker’s attitudes.
 
-Models (P₃ₐ)–(P_{3c}) rectify Problems 3-5 to some degree. Each suggests that the descriptive element in ethical sentences is more complex and perhaps more vague, suggesting as they do a more general description of an action, person, policy, etc. as exemplifying certain characteristics or properties, rather than the narrower and more precise description of a speaker as exemplifying a specific attitude. Thus, each allows that moral disagreement may be grounded in disagreement in belief—e.g., Smith and Jones can use ‘complimenting others is good’ and ‘complimenting others is not good’ respectively as a means of disagreeing in belief about whether complimenting others exemplifies property X (or Y or Z)—and, thereby, eliminates the implication that fully justifying a moral claim requires providing reasons for *believing* that a speaker has the particular attitude she is described as having.
+Models (P₃ₐ)–(P<sub>3c</sub>) rectify Problems 3-5 to some degree. Each suggests that the descriptive element in ethical sentences is more complex and perhaps more vague, suggesting as they do a more general description of an action, person, policy, etc. as exemplifying certain characteristics or properties, rather than the narrower and more precise description of a speaker as exemplifying a specific attitude. Thus, each allows that moral disagreement may be grounded in disagreement in belief—e.g., Smith and Jones can use ‘complimenting others is good’ and ‘complimenting others is not good’ respectively as a means of disagreeing in belief about whether complimenting others exemplifies property X (or Y or Z)—and, thereby, eliminates the implication that fully justifying a moral claim requires providing reasons for *believing* that a speaker has the particular attitude she is described as having.
 
-Stevenson’s (P₄), has a descriptive element that is more precise than (P₃ₐ)–(P_{3b}). It also removes even a *model* of the emotive element, leaving instead just a characterization to the effect that some emotive element is present. Thus, unlike (P₀ₐ)–(P₁), which place the dispositional relations between ethical terms and attitudes—i.e., emotive meaning—front and center, (P₄) instead places front and center the dispositional relations between ethical terms and beliefs—i.e., descriptive meaning. (P₄) thus captures the passive dispositions of ethical terms to be used as a result of a speaker or writer’s more specific cognitive states about the properties or characteristics of an action, person, etc., and the terms’ active dispositions to cause such cognitive states in an audience. Perhaps the more descriptive “thick” ethical terms, such as ‘cruel’, ‘kind’, or ‘courageous’ provide the best examples of terms that possess such dispositions.
+Stevenson’s (P₄), has a descriptive element that is more precise than (P₃ₐ)–(P<sub>3b</sub>). It also removes even a *model* of the emotive element, leaving instead just a characterization to the effect that some emotive element is present. Thus, unlike (P₀ₐ)–(P₁), which place the dispositional relations between ethical terms and attitudes—i.e., emotive meaning—front and center, (P₄) instead places front and center the dispositional relations between ethical terms and beliefs—i.e., descriptive meaning. (P₄) thus captures the passive dispositions of ethical terms to be used as a result of a speaker or writer’s more specific cognitive states about the properties or characteristics of an action, person, etc., and the terms’ active dispositions to cause such cognitive states in an audience. Perhaps the more descriptive “thick” ethical terms, such as ‘cruel’, ‘kind’, or ‘courageous’ provide the best examples of terms that possess such dispositions.
 
-Returning to (P₀ₐ)–(P_{0d}), these rectify to some degree an additional problem, one that encumbers all of (P₁)–(P₄).
+Returning to (P₀ₐ)–(P<sub>0d</sub>), these rectify to some degree an additional problem, one that encumbers all of (P₁)–(P₄).
 
 **Problem 6:**
 
@@ -213,7 +214,7 @@ The distinction between ‘strictly designates’ and ‘suggests’ is most pla
 
 > The distinction which the question presupposes, that between what ‘good’ *means* and what it *suggests*, is often beyond the precision of ordinary language. It is a distinction between descriptive dispositions of the term, one of which is preserved by linguistic rules and the other is not. In the rigorous discourse of science or mathematics, which avails itself of interrelated sets of definitions or formal postulates, the distinction is readily made. In the rough contexts of daily life, however, a great many rules are not stipulated, being imperfectly evident from people’s linguistic habits; and even those rules which are occasionally stipulated are not constantly followed. Certain rules, of course, *are* always observed; for ‘good’, whatever else, is ‘not bad’ and ‘not indifferent’. But many other rules remain as mere possibilities. If such a rule is specifically called to a person’s attention he may accept it—though usually only temporarily, for a given purpose. Not until a great many rules are permanently settled, though, do we get beyond the undecided region that separates descriptive meaning from suggestiveness. When rules are *in the course of becoming* generally accepted, there is a long period over which we may either accept or reject them without violence to conventional language. Our decision may settle the matter for our own usage, and determine what is *afterward* to be called the term’s descriptive meaning, and what is to be called its suggestiveness; but our finished product is by no means the same as the raw material. (1944, 86; see also 1948a, 154–158; 1963b, 208–210)
 
-Thus, Stevenson’s distinction between ‘strictly designates’ and ‘suggests’ is plausibly captured by the later Gricean distinction between that which is “said” or “conventionally implicated” on the one hand, and that which is “conversationally implicated” on the other (Grice 1975)[^grice-1975]. Models (P₀ₐ)–(P_{0d}), then, are useful for reminding us that the “strict” meaning of ethical terms *may* include only its emotive meaning; if so, however, its descriptive meaning is strongly suggested and, thus, always remains in linguistic play (1944, 95–96).
+Thus, Stevenson’s distinction between ‘strictly designates’ and ‘suggests’ is plausibly captured by the later Gricean distinction between that which is “said” or “conventionally implicated” on the one hand, and that which is “conversationally implicated” on the other (Grice 1975)[^grice-1975]. Models (P₀ₐ)–(P<sub>0d</sub>), then, are useful for reminding us that the “strict” meaning of ethical terms *may* include only its emotive meaning; if so, however, its descriptive meaning is strongly suggested and, thus, always remains in linguistic play (1944, 95–96).
 
 ### 4.2 Reason and Reasons
 
@@ -297,7 +298,7 @@ The Frege-Geach objection may ultimately undermine Stevenson’s theory of moral
 
 > No attempt has been made here to deal with one of the most difficult problems that meaning-theory includes—that of explaining how separate words, each one with its own meaning, can combine to yield sentence-meanings. It is feasible, perhaps, to take each word as having a disposition to affect cognition, just as the full sentence does. The problem reduces, then, to one of explaining the interplay of the dispositions of the several words, when realized conjointly. The analogy of the magnets will still serve, used now to illustrate the relationship of *meanings* rather than of *beliefs*. We may compare the meaning of each word with the disposition of some one of the magnets, and compare the meaning of the sentence with the disposition that may be assigned to the group of magnets. Each word has an independent meaning in the sense that if it is replaced by certain others in any context, there will be a typical sort of difference in the meaning of the context; but the precise way in which the word’s meaning is realized will depend on the meaning of the other words that accompany it. (1944, 67)
 
-Since Stevenson suggests that he might explain the compositionality of atomic sentences in terms of functions from the dispositions of a sentence’s parts to a set of resulting dispositions, it is plausible that he might also wish to extend his theory in a similar way to explain the compositionality of complex sentences. Whether such a theory could sustain additional scrutiny is debatable. For more in-depth but accessible discussion of emotivist and expressivist attempts to respond to the Frege-Geach Objection, see especially Schroeder 2008 and 2010 and the entry on moral cognitivism vs. non-cognitivism.
+Since Stevenson suggests that he might explain the compositionality of atomic sentences in terms of functions from the dispositions of a sentence’s parts to a set of resulting dispositions, it is plausible that he might also wish to extend his theory in a similar way to explain the compositionality of complex sentences. Whether such a theory could sustain additional scrutiny is debatable. For more in-depth but accessible discussion of emotivist and expressivist attempts to respond to the Frege-Geach Objection, see especially Schroeder 2008 and 2010 and the entry on [moral cognitivism vs. non-cognitivism](../m/moral-cognitivism.md).
 
 ## 6. Stevenson’s Legacy
 
@@ -320,21 +321,17 @@ These four ideas remain central to current day expressivists, such as Blackburn 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stevenson). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/stevenson/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=stevenson&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/stevenson/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stevenson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/stevenson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=stevenson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/stevenson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hickling, Alfred, 2004, “[Profile: Anne Stevenson](http://www.guardian.co.uk/books/2004/oct/02/featuresreviews.guardianreview14),” *The Guardian*, October 2, 2004, Guardian Review, p. 20. Article accessed November 16, 2010*.*
-- King, M. L, 1963, “[I Have a Dream—Address at March on Washington](http://www.americanrhetoric.com/speeches/mlkihaveadream.htm),” MLKOnline.net.
-- Marturano, Antonio, 2005, “[Non-Cognitivism in Ethics](http://www.iep.utm.edu/non-cogn/),” *Internet Encyclopedia of Philosophy*.
+* Hickling, Alfred, 2004, “[Profile: Anne Stevenson](http://www.guardian.co.uk/books/2004/oct/02/featuresreviews.guardianreview14),” *The Guardian*, October 2, 2004, Guardian Review, p. 20. Article accessed November 16, 2010*.*
+* King, M. L, 1963, “[I Have a Dream—Address at March on Washington](http://www.americanrhetoric.com/speeches/mlkihaveadream.htm),” MLKOnline.net.
+* Marturano, Antonio, 2005, “[Non-Cognitivism in Ethics](http://www.iep.utm.edu/non-cogn/),” *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Ayer, Alfred Jules | cognitivism vs. non-cognitivism, moral | Dewey, John: moral philosophy | dispositions | Hare, Richard Mervyn | intrinsic vs. extrinsic properties | metaethics | moral anti-realism | moral motivation | practical reason: and the structure of actions | Russell, Bertrand: moral philosophy
+[Ayer, Alfred Jules](../a/ayer.md) | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [Dewey, John: moral philosophy](../d/dewey-moral.md) | [dispositions](../d/dispositions.md) | [Hare, Richard Mervyn](../h/hare.md) | [intrinsic vs. extrinsic properties](../i/intrinsic-extrinsic.md) | [metaethics](../m/metaethics.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral motivation](../m/moral-motivation.md) | [practical reason: and the structure of actions](../p/practical-reason-action.md) | [Russell, Bertrand: moral philosophy](../r/russell-moral.md)
 
 ### Acknowledgments
 
@@ -486,6 +483,6 @@ The authors thank Giulio Pietroiusti for especially helpful discussion concernin
 
 [^urmson-1968]: Urmson, J., 1968, *The Emotive Theory of Ethics*, London: Hutchinson & Co.
 
-[^roojen-2009]: van Roojen, M., 2009, “Moral Cognitivism vs. Non-Cognitivism”, *The Stanford Encyclopedia of Philosophy (Fall 2009 Edition)*, Edward N. Zalta(ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/moral-cognitivism/](https://plato.stanford.edu/archives/fall2009/entries/moral-cognitivism/)>.
+[^roojen-2009]: van Roojen, M., 2009, “Moral Cognitivism vs. Non-Cognitivism”, *The Stanford Encyclopedia of Philosophy (Fall 2009 Edition)*, Edward N. Zalta(ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/moral-cognitivism/](../m/moral-cognitivism.md)>.
 
 [^warnock-1978]: Warnock, M., 1978, *Ethics Since 1900*, third edition, Oxford: Oxford University Press.

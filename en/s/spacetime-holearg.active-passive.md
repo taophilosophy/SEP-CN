@@ -2,7 +2,7 @@
 
 > （《spacetime-holearg》词条补充材料，源：plato.stanford.edu/entries/spacetime-holearg/active-passive.html）
 
-#### Supplement to The Hole Argument
+## Supplement to The Hole Argument
 
 ## Active and Passive Covariance
 

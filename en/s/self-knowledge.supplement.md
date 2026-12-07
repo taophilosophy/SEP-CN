@@ -2,11 +2,11 @@
 
 > （《self-knowledge》词条补充材料，源：plato.stanford.edu/entries/self-knowledge/supplement.html）
 
-#### Supplement to Self-Knowledge
+## Supplement to Self-Knowledge
 
 ## Knowledge of the Self
 
-The main entry focused on knowledge of one’s own mental states. Yet “self-knowledge” can also be used to refer to knowledge of the self and its nature. Issues about knowledge of the self include: (1) how it is that one distinguishes oneself from others, as the object of a self-attribution; (2) whether self-awareness yields knowledge of the material or non-material nature of the self; (3) whether self-awareness yields knowledge of one’s personal identity over time; and (4) what sort of self-understanding is required for rational or free agency. These issues are closely connected with referential semantics, the mind-body problem, the metaphysics of personal identity, and moral psychology, respectively. This section briefly sketches some prominent views about knowledge of the self arising from debates in these areas, especially as they related to self-knowledge of our mental states (for a differently oriented overview of these topics, see the entry on self-consciousness).
+The main entry focused on knowledge of one’s own mental states. Yet “self-knowledge” can also be used to refer to knowledge of the self and its nature. Issues about knowledge of the self include: (1) how it is that one distinguishes oneself from others, as the object of a self-attribution; (2) whether self-awareness yields knowledge of the material or non-material nature of the self; (3) whether self-awareness yields knowledge of one’s personal identity over time; and (4) what sort of self-understanding is required for rational or free agency. These issues are closely connected with referential semantics, the mind-body problem, the metaphysics of personal identity, and moral psychology, respectively. This section briefly sketches some prominent views about knowledge of the self arising from debates in these areas, especially as they related to self-knowledge of our mental states (for a differently oriented overview of these topics, see the entry on [self-consciousness](../s/self-consciousness.md)).
 
 ### Self-Identification
 
@@ -46,7 +46,7 @@ Broadly Cartesian objections to introspection-based arguments for materialism il
 
 ### Personal Identity
 
-The ontological views described in the previous subsection have no immediate consequences for personal identity. For it may be that the criteria of persistence through time, for persons, differ from the criteria of persistence for (other) material objects even if, as materialists contend, a person at a time is necessarily constituted by some matter or other. (See the entry on personal identity.) Knowledge of mental states is not usually thought to provide any special insight into one’s persistence through time, since it is typically assumed that one enjoys privileged access only to one’s current states. In particular, the individual has no special insight into whether her current apparent memories are veridical, and so has no special way to determine whether a particular prior experience was hers.
+The ontological views described in the previous subsection have no immediate consequences for personal identity. For it may be that the criteria of persistence through time, for persons, differ from the criteria of persistence for (other) material objects even if, as materialists contend, a person at a time is necessarily constituted by some matter or other. (See the entry on [personal identity](../i/identity-personal.md).) Knowledge of mental states is not usually thought to provide any special insight into one’s persistence through time, since it is typically assumed that one enjoys privileged access only to one’s current states. In particular, the individual has no special insight into whether her current apparent memories are veridical, and so has no special way to determine whether a particular prior experience was hers.
 
 Descartes’ meditator uses the proposition that there is thinking occurring, to which she purportedly has immediate (indubitable) introspective access, to establish her own existence with certainty. But this does not allow the meditator to grasp a persisting self. For Descartes, the self, like every other substance, is not directly apprehended; it is understood only through its properties.
 

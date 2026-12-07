@@ -2,19 +2,19 @@
 
 > （《set-theory-constructive》词条补充材料，源：plato.stanford.edu/entries/set-theory-constructive/axioms-CZF-IZF.html）
 
-#### Supplement to Set Theory: Constructive and Intuitionistic ZF
+## Supplement to Set Theory: Constructive and Intuitionistic ZF
 
 ## Axioms of CZF and IZF
 
-The theories Constructive Zermelo-Fraenkel (CZF) and Intuitionistic Zermelo-Fraenkel (IZF) are formulated on the basis of intuitionistic first order logic, $\mathbf{IQC}$ (see the entry on Intuitionistic Logic). As they are usually formulated, they include among the logical axioms the equality axioms, which state that equality, =, is reflexive and that equal terms can be substituted for one another in any formula. The language of CZF and IZF is the same as that of classical ZF, thus it has only the binary predicate symbol $\in$ (membership) as non-logical symbol. We recall that as we work in intuitionistic logic, all the binary connectives and the quantifiers $(\wedge , \vee , \rightarrow , \exists , \forall)$ are taken as primitive (none is defined in terms of any of the others). As is usual, we define negation by means of implication and the constant $\bot$ (absurdity): $\neg \phi$ abbreviates $\phi \rightarrow \bot$. We also write $\phi \leftrightarrow \psi$ for $\phi \rightarrow \psi \wedge \psi \rightarrow \phi$. We write $\forall X\in Y$ and $\exists X\in Y$ for $\forall X(X\in Y \rightarrow \ldots$) and $\exists X(X\in Y \wedge \ldots$), respectively.
+The theories Constructive Zermelo-Fraenkel (CZF) and Intuitionistic Zermelo-Fraenkel (IZF) are formulated on the basis of intuitionistic first order logic, $\mathbf{IQC}$ (see the entry on [Intuitionistic Logic](../l/logic-intuitionistic.md)). As they are usually formulated, they include among the logical axioms the equality axioms, which state that equality, =, is reflexive and that equal terms can be substituted for one another in any formula. The language of CZF and IZF is the same as that of classical ZF, thus it has only the binary predicate symbol $\in$ (membership) as non-logical symbol. We recall that as we work in intuitionistic logic, all the binary connectives and the quantifiers $(\wedge , \vee , \rightarrow , \exists , \forall)$ are taken as primitive (none is defined in terms of any of the others). As is usual, we define negation by means of implication and the constant $\bot$ (absurdity): $\neg \phi$ abbreviates $\phi \rightarrow \bot$. We also write $\phi \leftrightarrow \psi$ for $\phi \rightarrow \psi \wedge \psi \rightarrow \phi$. We write $\forall X\in Y$ and $\exists X\in Y$ for $\forall X(X\in Y \rightarrow \ldots$) and $\exists X(X\in Y \wedge \ldots$), respectively.
 
 In the following we first introduce all the axioms, with names, and then we define the two systems CZF and IZF. We also recall some choice principles which are compatible with constructive and intuitionistic ZF, and finally give two examples of very simple proofs in CZF. For the sake of readabiliy, we use lower and upper case letters to denote sets.
 
 This document is organised as follows:
 
-- Set-theoretic Axioms
-- Choice Principles
-- Two Examples
+* Set-theoretic Axioms
+* Choice Principles
+* Two Examples
 
 ### Set-theoretic Axioms
 

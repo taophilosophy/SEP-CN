@@ -2,7 +2,7 @@
 
 > （《set-theory》词条补充材料，源：plato.stanford.edu/entries/set-theory/basic-set-theory.html）
 
-#### Supplement to Set Theory
+## Supplement to Set Theory
 
 ## Basic Set Theory
 
@@ -12,31 +12,31 @@ We say that $A$ is a *subset* of $B$, written $A\subseteq B$, if every element o
 
 Given sets $A$ and $B$, one can perform some basic operations with them yielding the following sets:
 
-- The set $A\cup B$, called the *union* of $A$ and $B$, whose elements are the elements of $A$ and the elements of $B$.
-- The set $A\cap B$, called the *intersection* of $A$ and $B$, whose elements are the elements common to $A$ and $B$.
-- The set $A-B$, called the *difference* of $A$ and $B$, whose elements are those elements of $A$ that are not members of $B$.
+* The set $A\cup B$, called the *union* of $A$ and $B$, whose elements are the elements of $A$ and the elements of $B$.
+* The set $A\cap B$, called the *intersection* of $A$ and $B$, whose elements are the elements common to $A$ and $B$.
+* The set $A-B$, called the *difference* of $A$ and $B$, whose elements are those elements of $A$ that are not members of $B$.
 
 It is routine to check that those operations satisfy the following properties:
 
-- Associativity:
-- $A \cup (B\cup C)=(A\cup B)\cup C$
-- $A \cap (B\cap C)=(A\cap B)\cap C$
-- Commutativity:
-- $A \cup B=B\cup A$
-- $A \cap B=B\cap A$
-- Distributivity:
-- $A \cup (B\cap C)=(A\cup B)\cap (A\cup C)$
-- $A \cap (B\cup C)=(A\cap B)\cup (A\cap C)$
-- Idempotency:
-- $A \cup A=A$
-- $A \cap A=A$
-- 
-- $A \cup {\varnothing}=A$
-- $A\cap {\varnothing}={\varnothing}$
-- $A - A={\varnothing}$
-- If $A\subseteq B$, then
-- $A\cup B=A\cup (B-A)=B$
-- $A \cap B=A$
+* Associativity:
+* $A \cup (B\cup C)=(A\cup B)\cup C$
+* $A \cap (B\cap C)=(A\cap B)\cap C$
+* Commutativity:
+* $A \cup B=B\cup A$
+* $A \cap B=B\cap A$
+* Distributivity:
+* $A \cup (B\cap C)=(A\cup B)\cap (A\cup C)$
+* $A \cap (B\cup C)=(A\cap B)\cup (A\cap C)$
+* Idempotency:
+* $A \cup A=A$
+* $A \cap A=A$
+*
+* $A \cup {\varnothing}=A$
+* $A\cap {\varnothing}={\varnothing}$
+* $A - A={\varnothing}$
+* If $A\subseteq B$, then
+* $A\cup B=A\cup (B-A)=B$
+* $A \cap B=A$
 
 Given an object $a$ we can form the set that has $a$ as its only element. This set is denoted by $\{ a \}$. More generally, given $a,b,c,\ldots$, we can form the set having $a,b,c,\ldots$ as its elements, which we denote by $\{ a,b,c, \ldots\}$. Of course, we can actually write down all the elements of the set when there are not too many of them. In the case of infinite sets this is clearly not possible.
 
@@ -48,13 +48,13 @@ Having defined ordered pairs, one can now define *ordered triples* $(a,b,c)$ as 
 
 The Cartesian product $A_1 \times \ldots \times A_n$, of the sets $A_1,\ldots , A_n$ is the set of all $n$-tuples $(a_1,\ldots ,a_n)$ such that $a_i \in A_i$, for every $1\leq i\leq n$. In particular, for $n\geq 2$, the $n$-times Cartesian product of a set $A$, denoted by $A^n$, is the set of all $n$-tuples of elements of $A$.
 
-- 1. Relations
-- 2. Functions
-- 3. Sets and formulas
-- 4. Ordinals
-- 5. Countable and uncountable sets
-- 5.1 Cardinals
-- Further Readings
+* 1\. Relations
+* 2\. Functions
+* 3\. Sets and formulas
+* 4\. Ordinals
+* 5\. Countable and uncountable sets
+* 5.1 Cardinals
+* Further Readings
 
 ### 1. Relations
 
@@ -86,20 +86,20 @@ The formal *language of set theory* is the first-order language whose only non-l
 
 Given any formula $\varphi(x,y_1,\ldots ,y_n)$ of the language of set theory, and sets $A,B_1,\ldots ,B_n$, one can form the set of all those elements of $A$ that satisfy the formula $\varphi(x,B_1,\ldots ,B_n)$. This set is denoted by $\{ a\in A: \varphi(a,B_1,\ldots ,B_n)\}$. The following are some examples
 
-- ${\varnothing}=\{ a\in A: \neg a= a\}$
-- $A=\{ a\in A: a=a\}$
-- $A-B=\{ a\in A: \neg a \in B\}$.
-- $A\cap B=\{ a\in A: a\in B\}$.
+* ${\varnothing}=\{ a\in A: \neg a= a\}$
+* $A=\{ a\in A: a=a\}$
+* $A-B=\{ a\in A: \neg a \in B\}$.
+* $A\cap B=\{ a\in A: a\in B\}$.
 
 And if $B$ and $C$ are subsets of $A$, then
 
-- $B\cup C=\{ a\in A: a\in B \vee a\in C\}$.
+* $B\cup C=\{ a\in A: a\in B \vee a\in C\}$.
 
 Given a subset $C\subseteq A\times B$, the *projection* of $C$ (on the first coordinate) is the set
 
 > $\{ a\in A: \exists b\in B ((a,b)\in C)\}$.
 
-It is not the case, however, that given any formula $\varphi(x,y_1,\ldots ,y_n)$, and sets $B_1,\ldots ,B_n$, one can form the set of all those sets that satisfy the formula $\varphi(x,B_1,\ldots ,B_n)$. For let $\varphi(x)$ be the formula $\neg x \in x$. If $A$ were the set of all sets that satisfy the formula, then $A\in A$ if and only if $\neg A \in A$. A contradiction! This contradiction is known as *Russell’s paradox*, after Bertrand Russell, who discovered it in 1901 (see the entry on Russell’s paradox).
+It is not the case, however, that given any formula $\varphi(x,y_1,\ldots ,y_n)$, and sets $B_1,\ldots ,B_n$, one can form the set of all those sets that satisfy the formula $\varphi(x,B_1,\ldots ,B_n)$. For let $\varphi(x)$ be the formula $\neg x \in x$. If $A$ were the set of all sets that satisfy the formula, then $A\in A$ if and only if $\neg A \in A$. A contradiction! This contradiction is known as *Russell’s paradox*, after Bertrand Russell, who discovered it in 1901 (see the entry on [Russell’s paradox](../r/russell-paradox.md)).
 
 ### 4. Ordinals
 
@@ -107,11 +107,11 @@ The first ordinal number is ${\varnothing}$. Given an ordinal *α*, the next big
 
 In set theory the *natural numbers* are defined as the finite ordinals. Thus,
 
-- $0= {\varnothing}$
-- $1= {\varnothing}\cup \{ {\varnothing}\}=\{ {\varnothing}\}$
-- $2= \{ {\varnothing}\} \cup \{\{{\varnothing}\}\}=\{ {\varnothing}, \{ {\varnothing}\}\}$
-- $3= \{ {\varnothing}, \{ {\varnothing}\}\}\cup \{ \{ {\varnothing}, \{ {\varnothing}\}\}\} =\{ {\varnothing}, \{ {\varnothing}\}, \{ {\varnothing}, \{ {\varnothing}\}\}\}$
-- $\vdots$
+* $0= {\varnothing}$
+* $1= {\varnothing}\cup \{ {\varnothing}\}=\{ {\varnothing}\}$
+* $2= \{ {\varnothing}\} \cup \{\{{\varnothing}\}\}=\{ {\varnothing}, \{ {\varnothing}\}\}$
+* $3= \{ {\varnothing}, \{ {\varnothing}\}\}\cup \{ \{ {\varnothing}, \{ {\varnothing}\}\}\} =\{ {\varnothing}, \{ {\varnothing}\}, \{ {\varnothing}, \{ {\varnothing}\}\}\}$
+* $\vdots$
 
 Notice that $1=\{ 0\}$, $2=\{ 0,1\}$, $3=\{ 0,1,2\}$, and in general we have $n=\{ 0,1,2,\ldots ,n-1\}$. So, every natural number $n$ is just the set of its predecessors.
 
@@ -157,6 +157,6 @@ The cardinality of any set $A$, denoted by $|A|$, is the unique cardinal number 
 
 ### Further Readings
 
-- Devlin, K., 1979, *Fundamentals of Contemporary Set Theory*, Undergraduate Texts in Mathematics, Springer, Second edition 1993, The Joy of Sets: Fundamentals of Contemporary Set Theory. Undergraduate Texts in Mathematics, New York: Springer.
-- Enderton, H.B., 1977, *Elements of Set Theory*, New York: Academic Press.
-- Jech, T. and K. Hrbaček, 1978 [1999], *Introduction to set theory*, New York: Marcel Dekker, 3rd edition 1999.
+* Devlin, K., 1979, *Fundamentals of Contemporary Set Theory*, Undergraduate Texts in Mathematics, Springer, Second edition 1993, The Joy of Sets: Fundamentals of Contemporary Set Theory. Undergraduate Texts in Mathematics, New York: Springer.
+* Enderton, H.B., 1977, *Elements of Set Theory*, New York: Academic Press.
+* Jech, T. and K. Hrbaček, 1978 [1999], *Introduction to set theory*, New York: Marcel Dekker, 3rd edition 1999.

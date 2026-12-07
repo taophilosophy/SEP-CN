@@ -1,4 +1,5 @@
 # Friedrich Wilhelm Joseph von Schelling
+
 **First published Mon Oct 22, 2001; substantive revision Thu Feb 9, 2023**
 
 *Bowie, Andrew*
@@ -167,11 +168,7 @@ In this sense, Schelling can be seen as inaugurating the idea of a ‘dialectic 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schelling). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schelling/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schelling&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/schelling/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schelling" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schelling/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schelling&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/schelling/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -179,7 +176,7 @@ In this sense, Schelling can be seen as inaugurating the idea of a ‘dialectic 
 
 ## Related Entries
 
-Fichte, Johann Gottlieb | Hegel, Georg Wilhelm Friedrich | Heidegger, Martin | Jacobi, Friedrich Heinrich | Kant, Immanuel | Kierkegaard, Søren | Leibniz, Gottfried Wilhelm | Nietzsche, Friedrich | Novalis [Georg Friedrich Philipp von Hardenberg] | Schleiermacher, Friedrich Daniel Ernst | Spinoza, Baruch
+[Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Heidegger, Martin](../h/heidegger.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [Kant, Immanuel](../k/kant.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Novalis \[Georg Friedrich Philipp von Hardenberg\]](../n/novalis.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^friedrich-1856]: *Friedrich Wilhelm Joseph Schelling’s Sämmtliche Werke*, [**SW**], ed. K.F.A. Schelling, I Abtheilung Vols. 1–10, II Abtheilung Vols. 1–4, Stuttgart: Cotta, 1856–61. An easily accessible substantial selection of the complete works has been published, ed. M. Frank, as *Friedrich Wilhelm Joseph von Schelling, Ausgewählte Schriften*, 6 Vols., Frankfurt: Suhrkamp 1985.
 

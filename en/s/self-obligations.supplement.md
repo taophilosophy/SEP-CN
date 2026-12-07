@@ -2,7 +2,7 @@
 
 > （《self-obligations》词条补充材料，源：plato.stanford.edu/entries/self-obligations/supplement.html）
 
-#### Supplement to Obligations to Oneself
+## Supplement to Obligations to Oneself
 
 ## Kant on What We Owe to Ourselves
 

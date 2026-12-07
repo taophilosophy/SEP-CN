@@ -1,4 +1,5 @@
 # Solidarity in Social and Political Philosophy
+
 **First published Sat Mar 25, 2023**
 
 *Sangiovanni, Andrea, Viehoff, Juri*
@@ -150,7 +151,7 @@ On this reading, the ground of solidarity is, as in Bourgeois and Durkheim, an i
 
 In the late twentieth century, the predominant context in which solidarity has had a place are modern social movements, such as anticolonial, black, feminist, LGBTQ, and disabled struggles. It would take us too far afield to review how solidarity is deployed in each one of these movements. But it useful to give a sense of the kind of questions that have motivated those engaged in them. One of the central questions is the following: What should the *basis* of the black, anticolonial, women’s movements, and so on, be? Should, for example, the women’s movement be grounded in an idea of sisterhood—on what unites women *as* women—or on a commitment to the (feminist) cause (or both, or neither)? Should black solidarity (for example in the US) be based in a shared ethnocultural identity as a nation, or in common subjection to oppression (or both, or neither)? Should Indigenous anti-colonial movements in Canada be grounded in particular territorially-based shared ways of life, or in broader commitments to overthrowing European colonialism wherever it exists (or both, or neither)? (see, e.g., Coulthard 2014; Simpson 2017)[^coulthard-2014][^simpson-2017]. To give a sense of the debates, we will focus on black solidarity and the idea of sisterhood.
 
-Should solidarity among women *as* women be grounded in some kind of shared experience of womanhood? It has become a staple of the feminist literature that there is *no* shared experience of simply being a woman. The attempt to identify a canonical list of experiences that characterizes “being a woman” is likely to lead to subtle forms of exclusion. Previous such attempts, it is often argued, have reproduced the cis-gendered experiences of white, middle-class women, and have marginalized the experiences of women whose experiences do not fit on the list (Lorde 1984; Hill Collins 1990 [2000]; hooks 2000 [2015]; Combahee River Collective 1977/1983; Spelman 1988)[^combahee-1977][^hill-1990][^lorde-1984][^spelman-1988]. See also entry on feminist perspectives on sex and gender.
+Should solidarity among women *as* women be grounded in some kind of shared experience of womanhood? It has become a staple of the feminist literature that there is *no* shared experience of simply being a woman. The attempt to identify a canonical list of experiences that characterizes “being a woman” is likely to lead to subtle forms of exclusion. Previous such attempts, it is often argued, have reproduced the cis-gendered experiences of white, middle-class women, and have marginalized the experiences of women whose experiences do not fit on the list (Lorde 1984; Hill Collins 1990 [2000]; hooks 2000 [2015]; Combahee River Collective 1977/1983; Spelman 1988)[^combahee-1977][^hill-1990][^lorde-1984][^spelman-1988]. See also entry on [feminist perspectives on sex and gender](../f/feminism-gender.md).
 
 The alternative to grounding sisterhood in shared experience or shared oppression is to ground it in commitment to a *cause* or *coalition* against patriarchy. The trouble with this view is that it leaves open the question of how this defines a distinctive form of *sisterhood*, rather than a form of *feminist* solidarity. But is there anything distinctive about solidarity among women *as* women? If so, what are its grounds?
 
@@ -272,11 +273,7 @@ Do these responses answer all the possible objections of fairness and exclusion?
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=solidarity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/solidarity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up this entry topic](https://www.inphoproject.org/entity?sep=solidarity&redirect=True) at the [Internet Philosophy Ontology Project](https://www.inphoproject.org/) (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/solidarity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=solidarity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/solidarity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=solidarity&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/solidarity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -284,7 +281,7 @@ Do these responses answer all the possible objections of fairness and exclusion?
 
 ## Related Entries
 
-citizenship | common good | feminist philosophy, topics: perspectives on sex and gender | nationalism | responsibility: collective | socialism
+[citizenship](../c/citizenship.md) | [common good](../c/common-good.md) | [feminist philosophy, topics: perspectives on sex and gender](../f/feminism-gender.md) | [nationalism](../n/nationalism.md) | [responsibility: collective](../c/collective-responsibility.md) | [socialism](../s/socialism.md)
 
 ## Notes（原文脚注）
 

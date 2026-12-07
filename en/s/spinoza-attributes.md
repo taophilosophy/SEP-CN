@@ -1,4 +1,5 @@
 # Spinoza’s Theory of Attributes
+
 **First published Tue Feb 3, 2009; substantive revision Sat Jun 3, 2023**
 
 *Shein, Noa*
@@ -11,12 +12,7 @@ Spinoza defines the term “attribute” in Definition 4 of Part One of the *Eth
 
 Before discussing the theory of attributes in the *Ethics*, it will be helpful to keep in mind a rudimentary sketch of the general structure of Spinoza’s ontology:[^note-2]
 
-| Attributes/Substance: | Thought ––– God ––– Extension |   |   |
-| --- | --- | --- | --- |
-|   | \| |   | \| |
-| Infinite Modes: | Infinite Intellect |   | Motion and Rest |
-|   | \| |   | \| |
-| Finite Modes: | A Mind |   | A Body |
+<table> <tr> <td>Attributes/Substance:</td> <td colspan="3">Thought &ndash;&ndash;&ndash; God &ndash;&ndash;&ndash; Extension</td> </tr> <tr> <td></td> <td>&#124;</td> <td></td> <td>&#124;</td> </tr> <tr> <td>Infinite Modes:</td> <td>Infinite Intellect</td> <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td> <td>Motion and Rest</td> </tr> <tr> <td></td> <td>&#124;</td> <td></td> <td>&#124;</td> </tr> <tr> <td>Finite Modes:</td> <td>A Mind</td> <td></td> <td>A Body</td> </tr> </table>
 
 There is only an infinite substance (1P14), that is, there are no created substances. The infinite substance consists of infinite attributes (1D6). Every mode, be it finite or infinite, must be conceived through an attribute (1D5, 1P10Schol, 2P6 and 2P6Dem). Finally, what other philosophers consider to be “created substances,” such as my mind (as well as my body), are finite modes for Spinoza (1P11).[^note-3]
 
@@ -36,7 +32,7 @@ Spinoza makes a very important claim about attributes in the Scholium to Proposi
 
 To understand why this scholium is so important, it is helpful to recall Descartes’ definition of a “real distinction.” In the *Principles of Philosophy,* Descartes says: “Strictly speaking, a *real distinction* exists only between two or more substances; and we can perceive that two substances are really distinct simply from the fact that we can clearly and distinctly understand one apart from the other” (*Principles*, I, §60, CSM, I, p. 213, AT 28). For Descartes, this anchors the strict epistemological and ontological separation between mind and body. One of the things we learn from going through the *Meditations* is that we are capable of clearly and distinctly perceiving ourselves without a body—the *cogito* in the *Second Meditation*, and we clearly and distinctly perceive body without thinking in the *Fifth Meditation.* (Of course, in retrospect, we realize that we already did this in a sense with the wax as well). Descartes thus concludes that mind and body are really distinct, that is, one can *exist* without the other.
 
-One important implication of this distinction is that it allows for a fully mechanistic explanation of the physical world. To explain the interaction between two bodies requires alluding only to their physical properties (size, shape and motion) without the need to take recourse to any Aristotelian explanation involving final causes. Making room for mechanistic explanations, that is, for the New Science, was one of Descartes’ chief motivations for writing the *Meditations*. Spinoza preserves this aspect of Cartesian doctrine (cf. appendix to Part One of the *Ethics* and discussion below).
+One important implication of this distinction is that it allows for a fully mechanistic explanation of the physical world. To explain the interaction between two bodies requires alluding only to their physical properties (size, shape and motion) without the need to take recourse to any Aristotelian explanation involving [final causes](../a/aristotle-causality.md). Making room for mechanistic explanations, that is, for the New Science, was one of Descartes’ chief motivations for writing the *Meditations*. Spinoza preserves this aspect of Cartesian doctrine (cf. appendix to Part One of the *Ethics* and discussion below).
 
 Having separated the mind so sharply from the body, Descartes is left with having to explain their evident unity. More specifically, he is burdened with trying to explain how two really distinct substances seem to interact causally. Their causal interaction seems problematic because, according to Descartes, each substance is independent; the infinite substance depends on nothing but itself (*Principles*, I, §51, CSM, I, p. 210, AT 24), while created substances depend on *nothing but God* for their existence (*Principles*, I, §52, CSM I, p. 210, AT 25). If distinct substances interact causally then they seem to depend on one another, and this would go against their nature *qua* substances. This is why the *union* of the mind and body is a thorny issue for Descartes, and was and continues to be a source of much debate (Cf. for example, Hoffman, 1986)[^hoffman-1986]. For some, a version of this problem translates into Spinoza’s metaphysics (cf. Section 1.9.4). The issue of the nature of the “real distinction” for Spinoza is discussed in the subsequent section.
 
@@ -72,7 +68,7 @@ A very important characteristic regarding attributes is established in 2P7 and i
 
 > For example, a circle existing in Nature and the idea of the existing circle, which is also in God, are one and the same thing, which is explained through different attributes…Therefore, whether we conceive Nature under the attribute of extension, or under the attribute of thought, or under any attribute, we shall find one and the same order, or one and the same connection of causes, that is, that the same things follow one another.
 
-Spinoza is claiming here that a mode *X* under the attribute of Thought is one and the same as mode *X* under Attribute_{*y*}. A good way to get some intuitive sense of this is to see how this works with respect to ourselves. Under the attribute of Thought, I am a finite mode—an idea or mind. Under the attribute of Extension, I am a finite mode, that is, a body. The claim in 2P7 and its scholium is that my mind (a mode of Thought) and my body (a mode of Extension) are one and the same. This is the case for all modes. Furthermore, whatever causal relation my body, say, bears to other modes of Extension, my mind will bear to the other modes of Thought. The understanding of this doctrine and its implications in more depth depends, probably more than any other doctrine, on how one construes other central elements of Spinoza’s theory of attributes (e.g. the number of attributes). In Section 1.9.2 different directions of interpretation are considered regarding 2P7 and its scholium.
+Spinoza is claiming here that a mode *X* under the attribute of Thought is one and the same as mode *X* under Attribute<sub>*y*</sub>. A good way to get some intuitive sense of this is to see how this works with respect to ourselves. Under the attribute of Thought, I am a finite mode—an idea or mind. Under the attribute of Extension, I am a finite mode, that is, a body. The claim in 2P7 and its scholium is that my mind (a mode of Thought) and my body (a mode of Extension) are one and the same. This is the case for all modes. Furthermore, whatever causal relation my body, say, bears to other modes of Extension, my mind will bear to the other modes of Thought. The understanding of this doctrine and its implications in more depth depends, probably more than any other doctrine, on how one construes other central elements of Spinoza’s theory of attributes (e.g. the number of attributes). In Section 1.9.2 different directions of interpretation are considered regarding 2P7 and its scholium.
 
 ### 1.7 The Two Known Attributes
 
@@ -132,7 +128,7 @@ A crucial role in Spinoza’s system is played by 2P7 and its scholium, since th
 
 However, if one takes there to be more than two attributes, the structure gets quite a bit more complex. One option that has been advanced is that Thought is a special attribute and encompasses ideas of all the modes in all the other attributes (Cf. for example Curley, 1969, 146; and more recently, Melamed, 2009, Chapters 1–2)[^curley-1969]. Thought turns out to be “special” in this kind of interpretation because there are many more modes (ideas) or facets of modes in Thought than there are under any other attribute. Another way of expressing this is by saying that 2P7 is not a biconditional. The requirement of an associated mode goes only in one direction from any mode in any attribute to a mode in Thought. The burden on this type of view is that it must account for the favoring of Thought over the other attributes, and perhaps also for the relation between all the non-Thought modes in the other attributes.
 
-Another option (or class of options) that is available is to claim that attributes come in pairs: an object-like attribute coupled with a thought-like attribute (Curley entertains this option as well; Curley, 1969, 146)[^curley-1969]. Under this type of interpretation we would get Thought and Extension following the structure of the first alternative, that is, each idea in Thought is associated with (one and the same) a mode in Extension. Taking there to be more than just two attributes, we also get Thoughtₓ coupled with Extensionₓ in which each ideaₓ is one and the same as bodyₓ under Extensionₓ, and Thought_{y} coupled with Extension_{y}, and so on. Letter 66 provides some support for this view. This kind of account has to be supplemented, of course, with an account of the relations among these Thought-like / Extension-like pairs of attributes.
+Another option (or class of options) that is available is to claim that attributes come in pairs: an object-like attribute coupled with a thought-like attribute (Curley entertains this option as well; Curley, 1969, 146)[^curley-1969]. Under this type of interpretation we would get Thought and Extension following the structure of the first alternative, that is, each idea in Thought is associated with (one and the same) a mode in Extension. Taking there to be more than just two attributes, we also get Thoughtₓ coupled with Extensionₓ in which each ideaₓ is one and the same as bodyₓ under Extensionₓ, and Thought<sub>y</sub> coupled with Extension<sub>y</sub>, and so on. Letter 66 provides some support for this view. This kind of account has to be supplemented, of course, with an account of the relations among these Thought-like / Extension-like pairs of attributes.
 
 #### 1.9.3 The Nature of the Identification of Substance and the Attributes
 
@@ -182,19 +178,15 @@ With the collapse of the divide between created substances and the infinite subs
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-attributes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spinoza-attributes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spinoza-attributes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/spinoza-attributes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spinoza-attributes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spinoza-attributes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spinoza-attributes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/spinoza-attributes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Necessarily Eternal: A Catablog of All Things Spinoza](http://www.perturbedintellect.typepad.com/necessarilyeternal/)
+* [Necessarily Eternal: A Catablog of All Things Spinoza](http://www.perturbedintellect.typepad.com/necessarilyeternal/)
 
 ## Related Entries
 
-Descartes, René | Descartes, René: physics | dualism | Spinoza, Baruch | Spinoza, Baruch: modal metaphysics | Spinoza, Baruch: physical theory | Spinoza, Baruch: psychological theory | substance
+[Descartes, René](../d/descartes.md) | [Descartes, René: physics](../d/descartes-physics.md) | [dualism](../d/dualism.md) | [Spinoza, Baruch](../s/spinoza.md) | [Spinoza, Baruch: modal metaphysics](../s/spinoza-modal.md) | [Spinoza, Baruch: physical theory](../s/spinoza-physics.md) | [Spinoza, Baruch: psychological theory](../s/spinoza-psychological.md) | [substance](../s/substance.md)
 
 ## Notes（原文脚注）
 

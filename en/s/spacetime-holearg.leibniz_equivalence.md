@@ -2,7 +2,7 @@
 
 > （《spacetime-holearg》词条补充材料，源：plato.stanford.edu/entries/spacetime-holearg/leibniz_equivalence.html）
 
-#### Supplement to The Hole Argument
+## Supplement to The Hole Argument
 
 ## Visualizing Leibniz Equivalence Through Map Projections
 
@@ -20,8 +20,8 @@ We learn pretty quickly how to read these projections. The key idea is not to ta
 
 To start the analogy to spacetime theories:
 
-- The *paper* is analogous to the spacetime *manifold*: the paper just provides points that will be used to describe the earth. We don't take the distance between the points seriously.
-- The *grid of inked lines* printed on the paper is analogous to the *metric field*. Those inked lines tell us what the real distances are between different points on the map. If we know how to read them, we quickly see that Greenland is not really as big as Africa.
+* The *paper* is analogous to the spacetime *manifold*: the paper just provides points that will be used to describe the earth. We don't take the distance between the points seriously.
+* The *grid of inked lines* printed on the paper is analogous to the *metric field*. Those inked lines tell us what the real distances are between different points on the map. If we know how to read them, we quickly see that Greenland is not really as big as Africa.
 
 Different map projections are possible and cartographers have been trying to devise ones that will render more correctly the different areas of the land masses. Here are two more.
 

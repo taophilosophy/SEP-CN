@@ -2,7 +2,7 @@
 
 > （《self-knowledge-externalism》词条补充材料，源：plato.stanford.edu/entries/self-knowledge-externalism/supplement2.html）
 
-#### Supplement to Externalism and Self-Knowledge
+## Supplement to Externalism and Self-Knowledge
 
 ## A Problem with Critical Reasoning
 
@@ -46,11 +46,10 @@ Regardless, in this setting, some compatibilists respond that the Peter example 
 
 Of course, many would take exception to this attributor-relative view of content. Some say it is viciously circular to identify Peter’s mental content by what someone attributes to him; after all, an attribution of content is itself a contentful mental state (Boghossian 2010; cf. Kriegel 2010). As a second matter, one needs *some* constraints on what can be attributed to Peter, yet it is unclear what these would be (Boghossian 2010). So it remains unclear whether the “interpretivist” response to Peter remains viable.
 
-
 ## Notes（原文脚注，引自主文）
 
 [^note-supp2-note1]: 1\. Some externalists try to elude this inconsistency, arguing that the addition of Fregean sense to externalist contents allows them to do so. See, e.g., Brown (2004), ch. 6; Wikfoss (2006). This literature is especially difficult to get clear on, however, and given our introductory aims, it is thus omitted.
 
 [^note-supp2-note2]: 2\. Though we have discussed occurrent second-order judgments mainly via Burge’s (1988) view, Boghossian’s (1992a) and (1994) are addressed to Heil (1988) and to Davidson (1987; 1988), respectively. Boghossian’s official reply to Burge consists in the memory argument, noted at the start of section 3.
 
-#### Supplement 3
+### Supplement 3

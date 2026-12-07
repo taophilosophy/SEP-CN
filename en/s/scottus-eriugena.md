@@ -1,9 +1,10 @@
 # John Scottus Eriugena
+
 **First published Thu Aug 28, 2003; substantive revision Wed Oct 30, 2019**
 
 *Moran, Dermot, Guiu, Adrian*
 
-Johannes (c.800–c.877), who signed himself as “Eriugena” in one manuscript, and who was referred to by his contemporaries as “the Irishman” (*scottus*—in the ninth century Ireland was referred to as “*Scotia Maior*” and its inhabitants as “*scotti*”) is the most significant Irish intellectual of the early monastic period. He is generally recognized to be both the most outstanding philosopher (in terms of originality) of the Carolingian era and of the whole period of Latin philosophy stretching from Boethius to Anselm. Eriugena is, also, though this parallel remains to be explored, more or less a contemporary of the Arab Neoplatonist Al-Kindi. Since the seventeenth century, it has become usual to refer to this Irish philosopher as John Scottus (or “Scotus”) Eriugena to distinguish him from the thirteenth-century John Duns Scotus (see entry).
+Johannes (c.800–c.877), who signed himself as “Eriugena” in one manuscript, and who was referred to by his contemporaries as “the Irishman” (*scottus*—in the ninth century Ireland was referred to as “*Scotia Maior*” and its inhabitants as “*scotti*”) is the most significant Irish intellectual of the early monastic period. He is generally recognized to be both the most outstanding philosopher (in terms of originality) of the Carolingian era and of the whole period of Latin philosophy stretching from Boethius to Anselm. Eriugena is, also, though this parallel remains to be explored, more or less a contemporary of the Arab Neoplatonist Al-Kindi. Since the seventeenth century, it has become usual to refer to this Irish philosopher as John Scottus (or “Scotus”) Eriugena to distinguish him from the thirteenth-century [John Duns Scotus (see entry)](../d/duns-scotus.md).
 
 Eriugena’s uniqueness lies in the fact that, quite remarkably for a scholar in Western Europe in the Carolingian era, he had considerable familiarity with the Greek language, affording him access to the Greek Christian theological tradition, from the Cappadocians to Gregory of Nyssa, hitherto almost entirely unknown in the Latin West. He also produced a complete, if somewhat imperfect, Latin translation of the *Corpus Dionysii*, the works of the obscure, possibly Syrian, Christian Neoplatonist, Pseudo-Dionysius the Areopagite, a follower of Proclus. In addition, Eriugena translated Gregory of Nyssa’s *De hominis opificio* and Maximus Confessor’s *Ambigua ad Iohannem*, and possibly other works, such as Epiphanius’ *Anchoratus*.
 
@@ -239,20 +240,16 @@ PL stands for *Patrologia Latina* (in Latin) and PG for *Patrologia Graeca* (Gre
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scottus-eriugena). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scottus-eriugena/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scottus-eriugena&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scottus-eriugena/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scottus-eriugena" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scottus-eriugena/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scottus-eriugena&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scottus-eriugena/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*John Scotus-Eriugena*, entry by William Turner](http://www.newadvent.org/cathen/05519a.htm), in The Catholic Encyclopedia, 1909.
-- [The Works of Eriugena: Editions and Translations](https://www.ontology.co/biblio/eriugena-editions.htm)
+* [*John Scotus-Eriugena*, entry by William Turner](http://www.newadvent.org/cathen/05519a.htm), in The Catholic Encyclopedia, 1909.
+* [The Works of Eriugena: Editions and Translations](https://www.ontology.co/biblio/eriugena-editions.htm)
 
 ## Related Entries
 
-al-Kindi | Augustine of Hippo | Boethius, Anicius Manlius Severinus | Christian theology, philosophy and | existence | God: and other ultimates | idealism | Neoplatonism | Proclus | Pseudo-Dionysius the Areopagite | soul, ancient theories of
+[al-Kindi](../a/al-kindi.md) | [Augustine of Hippo](../a/augustine.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [existence](../e/existence.md) | [God: and other ultimates](../g/god-ultimates.md) | [idealism](../i/idealism.md) | [Neoplatonism](../n/neoplatonism.md) | [Proclus](../p/proclus.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [soul, ancient theories of](../a/ancient-soul.md)
 
 [^scottus-eriugena-nd]: [https://www.ontology.co/biblio/eriugena-biblio-one.htm](https://www.ontology.co/biblio/eriugena-biblio-one.htm)
 

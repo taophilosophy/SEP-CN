@@ -1,4 +1,5 @@
 # Susan Stebbing
+
 **First published Mon May 8, 2017; substantive revision Fri Jul 24, 2026**
 
 *Beaney, Michael, Chapman, Siobhan*
@@ -149,11 +150,7 @@ Stebbing played a major role in the development of analytic philosophy in the 19
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stebbing). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/stebbing/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=stebbing&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/stebbing/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stebbing" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/stebbing/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=stebbing&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/stebbing/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -161,7 +158,7 @@ Stebbing played a major role in the development of analytic philosophy in the 19
 
 ## Related Entries
 
-analysis | Carnap, Rudolf | empiricism: logical | logical constructions | logical positivism | Moore, George Edward | Schlick, Moritz | Vienna Circle
+[analysis](../a/analysis.md) | [Carnap, Rudolf](../c/carnap.md) | [empiricism: logical](../l/logical-empiricism.md) | [logical constructions](../l/logical-construction.md) | logical positivism | [Moore, George Edward](../m/moore.md) | [Schlick, Moritz](../s/schlick.md) | [Vienna Circle](../v/vienna-circle.md)
 
 [^stebbing-1914]: 1914, *Pragmatism and French Voluntarism*, Cambridge: Cambridge University Press.
 

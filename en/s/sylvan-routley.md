@@ -1,4 +1,5 @@
 # Richard Sylvan [Routley]
+
 **First published Mon Dec 9, 2019; substantive revision Thu Jan 18, 2024**
 
 *Hyde, Dominic, Casati, Filippo, Weber, Zach*
@@ -43,7 +44,7 @@ He died in June 1996 aged 60, while entering a sacred temple in Bali to discuss 
 
 This section describes Sylvan’s work in logic. As in other areas of his philosophy, Sylvan was notable for his staunch defence of highly controversial and radical views—most strikingly, that classical logic is wrong, that non-classical logic is right, and that some contradictions may be *true* (see: dialetheism). What makes his work worth remembering is that he backed up such claims with rigorous (if contentious) arguments and mathematical details.
 
-Sylvan’s work in logic can be viewed in part as a response to a wide range of *paradoxes*, such as the paradoxes of self-reference (like the Liar Paradox). He was equally focused on *paradoxes of implication*, and so was a leading developer of *relevant logics*, logics characterized by their concern that there be a meaningful connection between the antecedent and consequent of a conditional. These topics would lead him to be one of the founders of the so-called “Australasian school” of *paraconsistent logic*, logics that tolerate inconsistency without incoherence (Hyde 2014, 71 and see the entry on paraconsistent logic)[^hyde-2014]. He was perennially concerned with the *universality* of logic. Along with intrinsic interest, his logical research was always motivated by its eventual application to issues in metaphysics, ethics, and beyond.
+Sylvan’s work in logic can be viewed in part as a response to a wide range of *paradoxes*, such as the paradoxes of self-reference (like the Liar Paradox). He was equally focused on *paradoxes of implication*, and so was a leading developer of *relevant logics*, logics characterized by their concern that there be a meaningful connection between the antecedent and consequent of a conditional. These topics would lead him to be one of the founders of the so-called “Australasian school” of *paraconsistent logic*, logics that tolerate inconsistency without incoherence (Hyde 2014, 71 and see the entry on [paraconsistent logic](../l/logic-paraconsistent.md)). He was perennially concerned with the *universality* of logic. Along with intrinsic interest, his logical research was always motivated by its eventual application to issues in metaphysics, ethics, and beyond.
 
 ### 2.1 Early work
 
@@ -92,8 +93,8 @@ $$\begin{array}{c|c|c|c} \lor & t & n & f \\ \hline t & t & n & t \\ \hline n & 
 
 The intermediate value, $n$ (for ‘nonsense’), is to be read as, not a truth-value, but rather as a kind of meaninglessness. These matrices respect two basic conditions laid down in (Goddard and Routley 1973, 260)[^goddard-1973][^routley-1973], that
 
-- in the case of classical truth values $t$ and $f$, the tables just are those of classical logic, so that this is a generalization of the classical case
-- any sentence with a non-significant component itself becomes non-significant
+* in the case of classical truth values $t$ and $f$, the tables just are those of classical logic, so that this is a generalization of the classical case
+* any sentence with a non-significant component itself becomes non-significant
 
 An argument is *valid* on this logic iff there is no evaluation that interprets all the premises as true (value $t$) but the conclusion untrue (values $f$ and $n$). This logic was further investigated by Brady (1980)[^brady-1980] and Bunder (1979, 1980a, 1980b)[^bunder-1979][^bunder-1980a][^bunder-1980b]. For criticism, see Lambert (1968)[^lambert-1968] and Haack (1971, 1975)[^haack-1971][^haack-1975].
 
@@ -124,7 +125,7 @@ Two possible misinterpretations of this “universalist” project should be fla
 
 #### 2.2.2 Implication
 
-Faced with the limitations of classical logic, Sylvan joined in the project of refining C.I. Lewis’s *strict implication* to overcome various paradoxes of the conditional. (See the encyclopedia entry on indicative conditionals.) For, according to the classical account of material implication $\supset$, for any three random declarative sentences $p$, $q$, $r$ you find on the Internet, $ (p \supset q) \lor (q \supset r) $ is valid (to take just one example; see Routley *et al.* 1982, 6–7)[^routley-1982][^routley-1982-2][^routley-1982-3]. One diagnosis of the problem here is that all these conditionals, of the form ‘if $p$ then $q$’, display *irrelevance*: the antecedent $p$ need not have anything “to do with” the consequent $q$, whereas correct natural language conditionals (so the argument goes) always respect some kind of relevant connection. The problem may be resolved by turning to an appropriate relevant logic. (See the related entry on relevance logic.)
+Faced with the limitations of classical logic, Sylvan joined in the project of refining C.I. Lewis’s *strict implication* to overcome various paradoxes of the conditional. (See the encyclopedia entry on [indicative conditionals](../c/conditionals.md).) For, according to the classical account of material implication $\supset$, for any three random declarative sentences $p$, $q$, $r$ you find on the Internet, $ (p \supset q) \lor (q \supset r) $ is valid (to take just one example; see Routley *et al.* 1982, 6–7)[^routley-1982][^routley-1982-2][^routley-1982-3]. One diagnosis of the problem here is that all these conditionals, of the form ‘if $p$ then $q$’, display *irrelevance*: the antecedent $p$ need not have anything “to do with” the consequent $q$, whereas correct natural language conditionals (so the argument goes) always respect some kind of relevant connection. The problem may be resolved by turning to an appropriate relevant logic. (See the related entry on [relevance logic](../l/logic-relevance.md).)
 
 Sylvan is explicit, though, that his “main concern is not really relevance at all—the appropriate sort of relevance is a by-product of any good implication relation, which comes out in the wash” (Routley *et al.* 1982, x)[^routley-1982][^routley-1982-2][^routley-1982-3] after a deeper diagnosis of the paradoxes. He emphasizes that what is really at issue for a successful account of a conditional is *absolute sufficiency*—that when $p$ really does imply $q$, this means that $p$ is all that is needed for $q$.
 
@@ -152,18 +153,18 @@ The logics being proposed here, then, are naturally *paraconsistent*: they do no
 
 The first relevant logics were presented proof theoretically, in terms of axioms and closure under rules. The need for a model theoretic interpretation (given in a classical metatheory) resulted in Sylvan’s co-development with Plumwood of ternary relation semantics for first degree entailment relevant logics (Routley and Routley 1972)[^routley-1972] and the ensuing Routley-Meyer partnership that proved and extended a range of results for relevant logics (cf. Routley, Meyer, *et al.* 1982; and Brady 2003)[^brady-2003][^routley-1982][^routley-1982-2][^routley-1982-3]. (Cf. Fine 1974; Urquhart 1972.)[^fine-1974][^urquhart-1972] A *Routley-Meyer frame* $\langle W, N, 0, R, {}^* \rangle$ consists of:
 
-- a set of worlds $W$,
-- among which are the normal worlds $N$, the others being non-normal;
-- a distinguished world $0$, thought of as our actual world;
-- a three-place relation between worlds $R$;
-- and a function $^*$ from worlds to worlds called the *Routley Star*.
+* a set of worlds $W$,
+* among which are the normal worlds $N$, the others being non-normal;
+* a distinguished world $0$, thought of as our actual world;
+* a three-place relation between worlds $R$;
+* and a function $^*$ from worlds to worlds called the *Routley Star*.
 
 An evaluation then assigns formulas a truth-value at each world; so some $p$ may be true at one world but false at another. With the Routley star, these may even be the same world. The conditions on implication and negation are as follows:
 
-- $A \rightarrow B$ is true at world $x$ iff for all $y, z$ such that $R(xyz)$: if $A$ is true at $y$, then $B$ is true at $z$
-- $\twiddle A$ is true at world $x$ iff $A$ is false at world $x^{*}$.
+* $A \rightarrow B$ is true at world $x$ iff for all $y, z$ such that $R(xyz)$: if $A$ is true at $y$, then $B$ is true at $z$
+* $\twiddle A$ is true at world $x$ iff $A$ is false at world $x^{*}$.
 
-Nothing prevents both $A$ and $\twiddle A$ being true at some worlds; indeed, respecting relevance demands it. These conditions can be seen as *generalizations* of more standard ones: in the case of implication, if $y = z$ then this is just a modalized material conditional in a Kripke frame; in the case of negation, if $x = x^*$ then this is just the clause for negation in classical logic. For further details, see the entry on relevance logic, Mares (2004)[^mares-2004], and Priest (2008, ch. 10). On the Routley star see Restall (1999)[^restall-1999].
+Nothing prevents both $A$ and $\twiddle A$ being true at some worlds; indeed, respecting relevance demands it. These conditions can be seen as *generalizations* of more standard ones: in the case of implication, if $y = z$ then this is just a modalized material conditional in a Kripke frame; in the case of negation, if $x = x^*$ then this is just the clause for negation in classical logic. For further details, see the entry on [relevance logic](../l/logic-relevance.md), Mares (2004)[^mares-2004], and Priest (2008, ch. 10). On the Routley star see Restall (1999)[^restall-1999].
 
 Routley/Myer semantics has generated an enormous secondary literature (cf. the secondary literature section of the bibliography), for example Copeland 1979, 1983, Thomas 2015. Debates have surrounded: the interpretation of the semantics (e.g., the ternary relation, the Routley-star operator, non-normal worlds); alternative semantics for relevant logics; the adequacy of non-classical responses to semantic and set-theoretic paradoxes; dialetheism; and naïve set theory. For recent work about the ternary relation see Beall et al 2012; for a recent exchange about the Routley star and negation, see Berto 2015, De and Omori 2018, and Berto and Restall 2019.
 
@@ -175,11 +176,11 @@ When Graham Priest arrived in Australia and presented his ‘Logic of Paradox’
 
 > The liberating effect of giving up the classical faith … is immense: … one is free to return to something like the grand simplicity of naive set theory, to semantically closed natural languages (having abandoned the towering but ill-constructed and mostly unfinished hierarchies of formal languages), and to intuitive accounts of truth, of proof, and of many other intensional notions (1979b, 302).
 
-Dialetheism, especially due to Priest, has prompted a long and growing discussion (see Priest 1987 [2006] and Beall 2009 for defences and e.g., Field 2008 for some useful criticism; see the bibliography in the entry on dialetheism for more)[^beall-2009][^field-2008][^priest-1987].
+Dialetheism, especially due to Priest, has prompted a long and growing discussion (see Priest 1987 [2006] and Beall 2009 for defences and e.g., Field 2008 for some useful criticism; see the bibliography in the entry on [dialetheism](../d/dialetheism.md) for more).
 
 Sylvan’s thinking about contradictions evolved, depending on his co-author, even over the course of a book. In *Relevant Logics and their Rivals* (1982), early chapters float dialetheism as a hypothesis, in an “agnostic” spirit (61), or that of taking precautions; whereas later in the book, it states bluntly that “mathematics is inconsistent” (255). (The shift is criticized by Urquhart in a 1988 review (Brady 2003, 2)[^brady-2003].)
 
-As mentioned in the quote above, Sylvan saw that something like the “dialectical logic” *DL* could be used to underwrite inconsistent but non-trivial mathematical and scientific theories, which had been of interest to him since the start. Of particular note is naïve set theory, used by Cantor, Dedekind, and Frege in the foundations of mathematics (see the entry on the early development of set theory), but dealt an apparently fatal blow by Russell’s paradox circa 1900. Building from work by Brady (1971)[^brady-1971], naïve set theory as formulated with the implication connective ‘$\rightarrow$’ of *DL* (or the slightly weaker *DK*) takes as axioms that there is a set for every property $A$, i.e.,
+As mentioned in the quote above, Sylvan saw that something like the “dialectical logic” *DL* could be used to underwrite inconsistent but non-trivial mathematical and scientific theories, which had been of interest to him since the start. Of particular note is naïve set theory, used by Cantor, Dedekind, and Frege in the foundations of mathematics (see the entry on [the early development of set theory](../s/settheory-early.md)), but dealt an apparently fatal blow by Russell’s paradox circa 1900. Building from work by Brady (1971)[^brady-1971], naïve set theory as formulated with the implication connective ‘$\rightarrow$’ of *DL* (or the slightly weaker *DK*) takes as axioms that there is a set for every property $A$, i.e.,
 
 $$ \mathrm{P}y \mathrm{U}x (x \in y \leftrightarrow A(x)) $$
 
@@ -191,9 +192,9 @@ On the basis of these axioms, *comprehension* and *extensionality*, in Routley (
 
 A basic derivation in this set theory is that the Russell set exists, and is both a member of itself and not a member of itself. The paradoxes, in other words, are *proofs*, and the resulting contradictions are *theorems* (1979b, 302). Sylvan sketches the further work needed to show that elementary principles such as the Zermelo-Fraenkel axioms and their immediate consequences can be derived. And he speculates, much more ambitiously, that the Axiom of Choice and the Continuum Hypothesis could be decided as well; see Weber (2012)[^weber-2012]. Priest 2006, chapter 18 is a discussion of *paraconsistent set theory* in this tradition.
 
-The project was given an essential boost when Brady confirmed the non-triviality of the theory in the late 70s, i.e., that there are (absurd) sentences that *cannot* be proved in this theory, results which appeared as Brady (1989)[^brady-1989]; see (Brady 2006)[^brady-2006]. Further work in relevant arithmetic, by Routley, Meyer, Mortensen, Dunn, Priest, Restall, and others, followed. This led to the area now known as *inconsistent mathematics*, carried forward especially by Mortensen (1995, 2010)[^mortensen-1995][^mortensen-2010], where e.g., the Routley star is used as a *functor* to great effect; see the entry on inconsistent mathematics for further references, and Weber 2022.
+The project was given an essential boost when Brady confirmed the non-triviality of the theory in the late 70s, i.e., that there are (absurd) sentences that *cannot* be proved in this theory, results which appeared as Brady (1989)[^brady-1989]; see (Brady 2006)[^brady-2006]. Further work in relevant arithmetic, by Routley, Meyer, Mortensen, Dunn, Priest, Restall, and others, followed. This led to the area now known as *inconsistent mathematics*, carried forward especially by Mortensen (1995, 2010)[^mortensen-1995][^mortensen-2010], where e.g., the Routley star is used as a *functor* to great effect; see the entry on [inconsistent mathematics](../m/mathematics-inconsistent.md) for further references, and Weber 2022.
 
-Sylvan saw relevant logics as only one type of what he termed *sociative logics*, logics that require some meaningful association or connection between premises and conclusions of valid arguments, or antecedents and consequents of valid implications. Along these lines, he contributed to the development of *connexive* logics, systems that include principles like so-called Aristotle’s thesis, $\twiddle (A \rightarrow \twiddle A)$. Standard relevant logics and non-classical logics more generally usually only deny some classically valid principle. Connexive logics are in some ways even more radical than relevant logics, because they are *contra-classical*—e.g. since Aristotle’s thesis is invalid according to classical logic. See the entry on connexive logic and Sylvan 2000a.
+Sylvan saw relevant logics as only one type of what he termed *sociative logics*, logics that require some meaningful association or connection between premises and conclusions of valid arguments, or antecedents and consequents of valid implications. Along these lines, he contributed to the development of *connexive* logics, systems that include principles like so-called Aristotle’s thesis, $\twiddle (A \rightarrow \twiddle A)$. Standard relevant logics and non-classical logics more generally usually only deny some classically valid principle. Connexive logics are in some ways even more radical than relevant logics, because they are *contra-classical*—e.g. since Aristotle’s thesis is invalid according to classical logic. See the entry on [connexive logic](../l/logic-connexive.md) and Sylvan 2000a.
 
 ### 2.3 Applications
 
@@ -213,7 +214,7 @@ which would similarly be confirmed by any non-black non-raven; but since e.g., a
 
 #### 2.3.2 Computation
 
-Along other lines, Sylvan made tentative steps in the foundations of recursion theory, towards a non-classical theory of computation (cf. Copeland and Sylvan 1999; Sylvan 2000a)[^copeland-1999][^sylvan-2000a]. According to work by Turing, Church, and Gödel in the 1930s, computers face logical limits on what they can compute (see the entry on The Church-Turing Thesis and the entry on computability and complexity). Uncomputability proofs, though, bear a very strong resemblance to the derivations of Russell’s paradox and other diagonal paradoxes. If “dialectical” logic can be used to solve those paradoxes, though—essentially, by accepting that they have truly contradictory conclusions (see Section 2.2 above)—then could the same be done in the case of computers? Then the conclusion would be, *not* that there are uncomputable algorithms, but rather “there are more algorithmic functions than all algorithmic functions” (2000a, 195). Sylvan envisions “dialeth[e]ic machines”; cf. Weber (2016)[^weber-2016].
+Along other lines, Sylvan made tentative steps in the foundations of recursion theory, towards a non-classical theory of computation (cf. Copeland and Sylvan 1999; Sylvan 2000a)[^copeland-1999][^sylvan-2000a]. According to work by Turing, Church, and Gödel in the 1930s, computers face logical limits on what they can compute (see the entry on [The Church-Turing Thesis](../c/church-turing.md) and the entry on [computability and complexity](../c/computability.md)). Uncomputability proofs, though, bear a very strong resemblance to the derivations of Russell’s paradox and other diagonal paradoxes. If “dialectical” logic can be used to solve those paradoxes, though—essentially, by accepting that they have truly contradictory conclusions (see Section 2.2 above)—then could the same be done in the case of computers? Then the conclusion would be, *not* that there are uncomputable algorithms, but rather “there are more algorithmic functions than all algorithmic functions” (2000a, 195). Sylvan envisions “dialeth[e]ic machines”; cf. Weber (2016)[^weber-2016].
 
 ### 2.4 Summary
 
@@ -314,7 +315,7 @@ Sistology, which is only sketched by Sylvan, nevertheless anticipates some of th
 
 ### 3.3 Plural(l)ism
 
-In the current philosophical landscape, there are many different forms of pluralism on offer. For instance, there is an *ontological* form of pluralism (there are different ways of being), *truth* pluralism (there are different ways of being true), and there is a *logical* form of pluralism (there is more than one correct logic; see the entry on logical pluralism). However, it is almost universally assumed, if mostly unstated, that there can be no pluralism about the *actual world*—this one is the only *actual* one. As should appear clear from this entry, though, Sylvan was accustomed to challenging the philosophical consensus. He began by attacking classical logic, he continued by questioning the so-called Ontological Assumption and, late in his career, he decided to challenge what he calls *one-world-ism*, that is, the idea that there is only one actual world. (For another example of a philosophical position which considers a plurality of actual worlds, see Goodman (1978)[^goodman-1978].)
+In the current philosophical landscape, there are many different forms of pluralism on offer. For instance, there is an *ontological* form of pluralism (there are different ways of being), *truth* pluralism (there are different ways of being true), and there is a *logical* form of pluralism (there is more than one correct logic; see the entry on [logical pluralism](../l/logical-pluralism.md)). However, it is almost universally assumed, if mostly unstated, that there can be no pluralism about the *actual world*—this one is the only *actual* one. As should appear clear from this entry, though, Sylvan was accustomed to challenging the philosophical consensus. He began by attacking classical logic, he continued by questioning the so-called Ontological Assumption and, late in his career, he decided to challenge what he calls *one-world-ism*, that is, the idea that there is only one actual world. (For another example of a philosophical position which considers a plurality of actual worlds, see Goodman (1978)[^goodman-1978].)
 
 Sylvan argues that there is a plurality of actual worlds we all live in. In his *Transcendental Metaphysics* (1997) he claims:
 
@@ -338,7 +339,7 @@ In many ways, Sylvan’s philosophical and logical research is devoted to the at
 
 ## 4. Moral Philosophy
 
-In this section we describe Sylvan’s work in moral philosophy. His seminal and frequently reprinted (1973; see also the entry on environmental ethics Section 2) was, alongside Naess (1973)[^naess-1973], the first published work in environmental ethics and began a central debate in the area, one concerned with intrinsic value in nature. Elaborated on in Routley and Routley (1979b)[^routley-1979b][^routley-1979b-2] and (1980a), this work developed arguments against what he termed “human chauvinism”—the view that humans are exceptional in being the sole locus of intrinsic value, all else having merely instrumental value. Alongside this work in environmental ethics more broadly, which was to continue until his death, he also published in defence of pacifism, against nuclear war, and was one of the first philosophers to point to the emerging moral issues associated with anthropogenic global warming.
+In this section we describe Sylvan’s work in moral philosophy. His seminal and frequently reprinted (1973; see also the entry on [environmental ethics](../e/ethics-environmental.md) Section 2) was, alongside Naess (1973)[^naess-1973], the first published work in environmental ethics and began a central debate in the area, one concerned with intrinsic value in nature. Elaborated on in Routley and Routley (1979b)[^routley-1979b][^routley-1979b-2] and (1980a), this work developed arguments against what he termed “human chauvinism”—the view that humans are exceptional in being the sole locus of intrinsic value, all else having merely instrumental value. Alongside this work in environmental ethics more broadly, which was to continue until his death, he also published in defence of pacifism, against nuclear war, and was one of the first philosophers to point to the emerging moral issues associated with anthropogenic global warming.
 
 ### 4.1 The Last Man Example
 
@@ -440,19 +441,15 @@ Sylvan’s program was left unfinished when he died. Whatever one thinks of his 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sylvan-routley). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sylvan-routley/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sylvan-routley&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sylvan-routley/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sylvan-routley" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sylvan-routley/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sylvan-routley&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sylvan-routley/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Orton, D., 2005, “[Ten Influential Environmental Books](http://home.ca.inter.net/~greenweb/Ten_Books.html)”.
+* Orton, D., 2005, “[Ten Influential Environmental Books](http://home.ca.inter.net/~greenweb/Ten_Books.html)”.
 
 ## Related Entries
 
-Church-Turing Thesis | computability and complexity | conditionals | dialetheism | ethics: environmental | fiction | logic: deontic | logic: paraconsistent | logic: relevance | logical pluralism | mathematics: inconsistent | set theory: early development
+[Church-Turing Thesis](../c/church-turing.md) | [computability and complexity](../c/computability.md) | [conditionals](../c/conditionals.md) | [dialetheism](../d/dialetheism.md) | [ethics: environmental](../e/ethics-environmental.md) | [fiction](../f/fiction.md) | [logic: deontic](../l/logic-deontic.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [logic: relevance](../l/logic-relevance.md) | [logical pluralism](../l/logical-pluralism.md) | [mathematics: inconsistent](../m/mathematics-inconsistent.md) | [set theory: early development](../s/settheory-early.md)
 
 ### Acknowledgments
 

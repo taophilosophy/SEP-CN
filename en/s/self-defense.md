@@ -1,4 +1,5 @@
 # Self-Defense
+
 **First published Tue Jun 29, 2021; substantive revision Fri Sep 18, 2026**
 
 *Frowe, Helen, Parry, Jonathan*
@@ -85,7 +86,7 @@ Though it is a claimed virtue of the moral status account that it attributes lia
 
 As these various challenges show, the intuitive connection between moral responsibility and liability to harm is far from straightforward. As Victor Tadros has suggested, it may well be that the role of responsibility within a theory of defensive harm is complex and multiple (Tadros 2020: 159)[^tadros-2020].
 
-Despite their differences all the accounts of liability canvassed above share an assumption that liability to defensive harm requires threatening to wrong someone by transgressing her rights against harm. Joseph Bowen and James Goodrich challenge this *Wrong Restriction* on liability, arguing that liability requires only that a threatener acts all-things-considered impermissibly (the *Impermissibility Restriction*), which need not involve threatening rights (Bowen and Goodrich 2025)[^bowen-2025]. For example, some identity-affecting actions seem intuitively capable of grounding liability even though they do not wrong anyone, since they create people with lives worth living who otherwise would not have existed (on the puzzles raised by identity-affecting actions, see the entry on the nonidentity problem). The *Impermissibility Restriction* can also explain why someone who threatens a consenting victim can be liable to defensive harm and why harming animals might ground liability even if we deny that animals have rights against harm.
+Despite their differences all the accounts of liability canvassed above share an assumption that liability to defensive harm requires threatening to wrong someone by transgressing her rights against harm. Joseph Bowen and James Goodrich challenge this *Wrong Restriction* on liability, arguing that liability requires only that a threatener acts all-things-considered impermissibly (the *Impermissibility Restriction*), which need not involve threatening rights (Bowen and Goodrich 2025)[^bowen-2025]. For example, some identity-affecting actions seem intuitively capable of grounding liability even though they do not wrong anyone, since they create people with lives worth living who otherwise would not have existed (on the puzzles raised by identity-affecting actions, see the entry on [the nonidentity problem](../n/nonidentity-problem.md)). The *Impermissibility Restriction* can also explain why someone who threatens a consenting victim can be liable to defensive harm and why harming animals might ground liability even if we deny that animals have rights against harm.
 
 ### 1.3 Liability and Causation
 
@@ -213,11 +214,11 @@ Quong argues that it is counter-intuitive to think that there is some amount of 
 
 In addition to the questions of *who* is harmed and *by how much*, it has also been suggested that proportionality judgments are sensitive to *the* *way in which* harm is brought about (the “mode of agency”). For example, non-consequentialists typically endorse at least some of the following claims:
 
-- Causing harm is harder to justify than allowing harm to occur.
-- Intentionally causing harm is harder to justify than causing harm as an unintended side-effect.
-- Harming a person in a way that uses that person as a means is harder to justify than harming a person in way that does not use them as a means.
-- Directly causing harm is harder to justify than enabling other people to cause harm.
-- Causing harm is harder to justify than preventing harm from being prevented.
+* Causing harm is harder to justify than allowing harm to occur.
+* Intentionally causing harm is harder to justify than causing harm as an unintended side-effect.
+* Harming a person in a way that uses that person as a means is harder to justify than harming a person in way that does not use them as a means.
+* Directly causing harm is harder to justify than enabling other people to cause harm.
+* Causing harm is harder to justify than preventing harm from being prevented.
 
 If any of these moral asymmetries are plausible, then it seems natural to weight them in proportionality assessments (Rodin, 2011; McMahan 2014b)[^mcmahan-2014b]. On this view, it may be proportionate to cause harm via one mode of agency, but disproportionate to cause an identical level of harm to the same person(s) via a different mode.
 
@@ -415,21 +416,17 @@ In this entry, for reasons of space, we have focused primarily on the moral prin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-defense). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/self-defense/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=self-defense&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/self-defense/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-defense" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-defense/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-defense&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-defense/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Podcast: Jonathan Quong on Self-Defense](https://publicethicsradio.wordpress.com/2012/09/26/episode-21-jon-quong-on-self-defense/)
-- [Podcast: Helen Frowe on Self-Defense](https://www.philosophy247.org/podcasts/self-defence/)
-- [Podcast: Michael Otsuka on Trolleys, Killing, and the Doctrine of Double Effect](https://www.open.edu/openlearn/history-the-arts/culture/philosophy/trolleys-killing-and-the-doctrine-double-effect)
+* [Podcast: Jonathan Quong on Self-Defense](https://publicethicsradio.wordpress.com/2012/09/26/episode-21-jon-quong-on-self-defense/)
+* [Podcast: Helen Frowe on Self-Defense](https://www.philosophy247.org/podcasts/self-defence/)
+* [Podcast: Michael Otsuka on Trolleys, Killing, and the Doctrine of Double Effect](https://www.open.edu/openlearn/history-the-arts/culture/philosophy/trolleys-killing-and-the-doctrine-double-effect)
 
 ## Related Entries
 
-causation: in the law | doing vs. allowing harm | double effect, doctrine of | ethics: deontological | moral responsibility | paternalism | punishment, legal | war
+[causation: in the law](../c/causation-law.md) | [doing vs. allowing harm](../d/doing-allowing.md) | [double effect, doctrine of](../d/double-effect.md) | [ethics: deontological](../e/ethics-deontological.md) | [moral responsibility](../m/moral-responsibility.md) | [paternalism](../p/paternalism.md) | [punishment, legal](../l/legal-punishment.md) | [war](../w/war.md)
 
 [^alexander-2005]: Alexander, Larry, 2005, “Lesser Evils: A Closer Look at the Paradigmatic Justification”, *Law and Philosophy*, 24(6): 611–643. doi:10.1007/s10982-005-0844-9
 
@@ -491,7 +488,7 @@ causation: in the law | doing vs. allowing harm | double effect, doctrine of | e
 
 [^draper-2016]: –––, 2016, *War and Individual Rights: The Foundations of Just War Theory*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780199388899.001.0001
 
-[^dworkin-2002]: Dworkin, Gerald, 2002 [2020], “Paternalism”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL= < [https://plato.stanford.edu/archives/fall2020/entries/paternalism/](https://plato.stanford.edu/archives/fall2020/entries/paternalism/)>
+[^dworkin-2002]: Dworkin, Gerald, 2002 [2020], “Paternalism”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL= < [https://plato.stanford.edu/archives/fall2020/entries/paternalism/](../p/paternalism.md)>
 
 [^fabre-2007]: Fabre, Cécile, 2007, “Mandatory Rescue Killings”, *Journal of Political Philosophy*, 15(4): 363–384. doi:10.1111/j.1467-9760.2007.00282.x
 

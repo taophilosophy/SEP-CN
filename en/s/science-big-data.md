@@ -1,4 +1,5 @@
 # Scientific Research and Big Data
+
 **First published Fri May 29, 2020**
 
 *Leonelli, Sabina*
@@ -28,11 +29,11 @@ Volume and velocity are also, however, the most disputed features of big data. W
 
 An alternative is to define big data not by reference to their physical attributes, but rather by virtue of what can and cannot be done with them. In this view, big data is a heterogeneous ensemble of data collected from a variety of different sources, typically (but not always) in digital formats suitable for algorithmic processing, in order to generate new knowledge. For example boyd and Crawford (2012: 663) identify big data with “the capacity to search, aggregate and cross-reference large datasets”, while O’Malley and Soyer (2012) focus on the ability to interrogate and interrelate diverse types of data, with the aim to be able to consult them as a single body of evidence. The examples of transformative “big data research” given above are all easily fitted into this view: it is not the mere fact that lots of data are available that makes a different in those cases, but rather the fact that lots of data can be mobilised from a wide variety of sources (medical records, environmental surveys, weather measurements, consumer behaviour). This account makes sense of other characteristic “v-words” that have been associated with big data, including:
 
-- *Variety* in the formats and purposes of data, which may include objects as different as samples of animal tissue, free-text observations, humidity measurements, GPS coordinates, and the results of blood tests;
-- *Veracity*, understood as the extent to which the quality and reliability of big data can be guaranteed. Data with high volume, velocity and variety are at significant risk of containing inaccuracies, errors and unaccounted-for bias. In the absence of appropriate validation and quality checks, this could result in a misleading or outright incorrect evidence base for knowledge claims (Floridi & Illari 2014; Cai & Zhu 2015; Leonelli 2017)[^cai-2015][^floridi-2014][^floridi-2014-2][^leonelli-2017];
-- *Validity*, which indicates the selection of appropriate data with respect to the intended use. The choice of a specific dataset as evidence base requires adequate and explicit justification, including recourse to relevant background knowledge to ground the identification of what counts as data in that context (e.g., Loettgers 2009, Bogen 2010)[^bogen-2010][^loettgers-2009];
-- *Volatility*, i.e., the extent to which data can be relied upon to remain available, accessible and re-interpretable despite changes in archival technologies. This is significant given the tendency of formats and tools used to generate and analyse data to become obsolete, and the efforts required to update data infrastructures so as to guarantee data access in the long term (Bowker 2006; Edwards 2010; Lagoze 2014; Borgman 2015)[^borgman-2015][^bowker-2006][^edwards-2010][^lagoze-2014];
-- *Value*, i.e., the multifaceted forms of significance attributed to big data by different sections of society, which depend as much on the intended use of the data as on historical, social and geographical circumstances (Leonelli 2016, D’Ignazio and Klein 2020)[^d’ignazio-2020][^leonelli-2016]. Alongside scientific value, researchers may impute financial, ethical, reputational and even affective value to data, depending on their intended use as well as the historical, social and geographical circumstances of their use. The institutions involved in governing and funding research also have ways of valuing data, which may not always overlap with the priorities of researchers (Tempini 2017)[^tempini-2017].
+* *Variety* in the formats and purposes of data, which may include objects as different as samples of animal tissue, free-text observations, humidity measurements, GPS coordinates, and the results of blood tests;
+* *Veracity*, understood as the extent to which the quality and reliability of big data can be guaranteed. Data with high volume, velocity and variety are at significant risk of containing inaccuracies, errors and unaccounted-for bias. In the absence of appropriate validation and quality checks, this could result in a misleading or outright incorrect evidence base for knowledge claims (Floridi & Illari 2014; Cai & Zhu 2015; Leonelli 2017)[^cai-2015][^floridi-2014][^floridi-2014-2][^leonelli-2017];
+* *Validity*, which indicates the selection of appropriate data with respect to the intended use. The choice of a specific dataset as evidence base requires adequate and explicit justification, including recourse to relevant background knowledge to ground the identification of what counts as data in that context (e.g., Loettgers 2009, Bogen 2010)[^bogen-2010][^loettgers-2009];
+* *Volatility*, i.e., the extent to which data can be relied upon to remain available, accessible and re-interpretable despite changes in archival technologies. This is significant given the tendency of formats and tools used to generate and analyse data to become obsolete, and the efforts required to update data infrastructures so as to guarantee data access in the long term (Bowker 2006; Edwards 2010; Lagoze 2014; Borgman 2015)[^borgman-2015][^bowker-2006][^edwards-2010][^lagoze-2014];
+* *Value*, i.e., the multifaceted forms of significance attributed to big data by different sections of society, which depend as much on the intended use of the data as on historical, social and geographical circumstances (Leonelli 2016, D’Ignazio and Klein 2020)[^d’ignazio-2020][^leonelli-2016]. Alongside scientific value, researchers may impute financial, ethical, reputational and even affective value to data, depending on their intended use as well as the historical, social and geographical circumstances of their use. The institutions involved in governing and funding research also have ways of valuing data, which may not always overlap with the priorities of researchers (Tempini 2017)[^tempini-2017].
 
 This list of features, though not exhaustive, highlights how big data is not simply “a lot of data”. The epistemic power of big data lies in their capacity to bridge between different research communities, methodological approaches and theoretical frameworks that are difficult to link due to conceptual fragmentation, social barriers and technical difficulties (Leonelli 2019a)[^leonelli-2019a]. And indeed, appeals to big data often emerge from situations of inquiry that are at once technically, conceptually and socially challenging, and where existing methods and resources have proved insufficient or inadequate (Sterner & Franz 2017; Sterner, Franz, & Witteveen 2020)[^sterner-2017][^sterner-2020].
 
@@ -250,11 +251,7 @@ Big data analysis may therefore constitute the ultimate instance of a distribute
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=science-big-data). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/science-big-data/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=science-big-data&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/science-big-data/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=science-big-data" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/science-big-data/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=science-big-data&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/science-big-data/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -262,7 +259,7 @@ Big data analysis may therefore constitute the ultimate instance of a distribute
 
 ## Related Entries
 
-artificial intelligence | Bacon, Francis | biology: experiment in | computer science, philosophy of | empiricism: logical | evidence | human genome project | models in science | Popper, Karl | science: theory and observation in | scientific explanation: 20th century theories | scientific explanation: causal approaches to | scientific method | scientific theories: structure of | statistics, philosophy of
+[artificial intelligence](../a/artificial-intelligence.md) | [Bacon, Francis](../f/francis-bacon.md) | [biology: experiment in](../b/biology-experiment.md) | [computer science, philosophy of](../c/computer-science.md) | [empiricism: logical](../l/logical-empiricism.md) | [evidence](../e/evidence.md) | [human genome project](../h/human-genome.md) | [models in science](../m/models-science.md) | [Popper, Karl](../p/popper.md) | [science: theory and observation in](../s/science-theory-observation.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific explanation: causal approaches to](../c/causal-explanation-science.md) | [scientific method](../s/scientific-method.md) | [scientific theories: structure of](../s/structure-scientific-theories.md) | [statistics, philosophy of](../s/statistics.md)
 
 ### Acknowledgments
 
@@ -290,7 +287,7 @@ The research underpinning this entry was funded by the European Research Council
 
 [^bezuidenhout-2017]: Bezuidenhout, Louise, Leonelli, Sabina, Kelly, Ann and Rappert, Brian, 2017, “Beyond the Digital Divide: Towards a Situated Approach to Open Data”. *Science and Public Policy*, 44(4): 464–475. doi: 10.1093/scipol/scw036
 
-[^bogen-2009]: Bogen, Jim, 2009 [2013], “Theory and Observation in Science”, in *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/science-theory-observation/](https://plato.stanford.edu/archives/spr2013/entries/science-theory-observation/)>.
+[^bogen-2009]: Bogen, Jim, 2009 [2013], “Theory and Observation in Science”, in *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/science-theory-observation/](../s/science-theory-observation.md)>.
 
 [^bogen-2010]: –––, 2010, “Noise in the World”, *Philosophy of Science*, 77(5): 778–791. doi:10.1086/656006
 
@@ -310,7 +307,7 @@ The research underpinning this entry was funded by the European Research Council
 
 [^bowker-2006]: Bowker, Geoffrey C., 2006, *Memory Practices in the Sciences*, Cambridge, MA: The MIT Press.
 
-[^bringsjord-2018]: Bringsjord, Selmer and Naveen Sundar Govindarajulu, 2018, “Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/artificial-intelligence/](https://plato.stanford.edu/archives/fall2018/entries/artificial-intelligence/)>.
+[^bringsjord-2018]: Bringsjord, Selmer and Naveen Sundar Govindarajulu, 2018, “Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/artificial-intelligence/](../a/artificial-intelligence.md)>.
 
 [^british-2017]: British Academy & Royal Society, 2017, *Data Management and Use: Governance in the 21st Century. A Joint Report of the Royal Society and the British Academy*, [British Academy & Royal Society 2017 available online (see Report).](https://royalsociety.org/topics-policy/projects/data-governance/)
 
@@ -366,7 +363,7 @@ The research underpinning this entry was funded by the European Research Council
 
 [^frigg-2009]: Frigg, Roman and Julian Reiss, 2009, “The Philosophy of Simulation: Hot New Issues or Same Old Stew?”, *Synthese*, 169(3): 593–613. doi:10.1007/s11229-008-9438-z
 
-[^frigg-2016]: Frigg, Roman and Stephan Hartmann, 2016, “Models in Science”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/models-science/](https://plato.stanford.edu/archives/win2016/entries/models-science/)>.
+[^frigg-2016]: Frigg, Roman and Stephan Hartmann, 2016, “Models in Science”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/models-science/](../m/models-science.md)>.
 
 [^gooding-1990]: Gooding, David C., 1990, *Experiment and the Making of Meaning*, Dordrecht & Boston: Kluwer.
 
@@ -386,7 +383,7 @@ The research underpinning this entry was funded by the European Research Council
 
 [^karaca-2018]: Karaca, Koray, 2018, “Lessons from the Large Hadron Collider for Model-Based Experimentation: The Concept of a Model of Data Acquisition and the Scope of the Hierarchy of Models”, *Synthese*, 195(12): 5431–5452. doi:10.1007/s11229-017-1453-5
 
-[^kelly-2016]: Kelly, Thomas, 2016, “Evidence”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/evidence/](https://plato.stanford.edu/archives/win2016/entries/evidence/)>.
+[^kelly-2016]: Kelly, Thomas, 2016, “Evidence”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/evidence/](../e/evidence.md)>.
 
 [^kitchin-2013]: Kitchin, Rob, 2013, *The Data Revolution: Big Data, Open Data, Data Infrastructures & Their Consequences*, Los Angeles: Sage.
 
@@ -500,7 +497,7 @@ The research underpinning this entry was funded by the European Research Council
 
 [^rheinberger-2011]: Rheinberger, Hans-Jörg, 2011, “Infra-Experimentality: From Traces to Data, from Data to Patterning Facts”, *History of Science*, 49(3): 337–348. doi:10.1177/007327531104900306
 
-[^romeijn-2017]: Romeijn, Jan-Willem, 2017, “Philosophy of Statistics”, in *The Stanford Encyclopedia of Philosophy* (Spring 2017), Edward N. Zalta (ed.), URL: [https://plato.stanford.edu/archives/spr2017/entries/statistics/](https://plato.stanford.edu/archives/spr2017/entries/statistics/).
+[^romeijn-2017]: Romeijn, Jan-Willem, 2017, “Philosophy of Statistics”, in *The Stanford Encyclopedia of Philosophy* (Spring 2017), Edward N. Zalta (ed.), URL: [https://plato.stanford.edu/archives/spr2017/entries/statistics/](../s/statistics.md).
 
 [^sepkoski-2013]: Sepkoski, David, 2013, “Toward ‘a natural history of data’: Evolving practices and epistemologies of data in paleontology, 1800–2000”, *Journal of the History of Biology*, 46: 401–444.
 
@@ -530,7 +527,7 @@ The research underpinning this entry was funded by the European Research Council
 
 [^toulmin-1958]: Toulmin, Stephen, 1958, *The Uses of Arguments*, Cambridge: Cambridge University Press.
 
-[^turner-2019]: Turner, Raymond and Nicola Angius, 2019, “The Philosophy of Computer Science”, in *The Stanford Encyclopedia of Philosophy* (Spring 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/computer-science/](https://plato.stanford.edu/archives/spr2019/entries/computer-science/)>.
+[^turner-2019]: Turner, Raymond and Nicola Angius, 2019, “The Philosophy of Computer Science”, in *The Stanford Encyclopedia of Philosophy* (Spring 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/computer-science/](../c/computer-science.md)>.
 
 [^van-2008]: Van Fraassen, Bas C., 2008, *Scientific Representation: Paradoxes of Perspective*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199278220.001.0001
 

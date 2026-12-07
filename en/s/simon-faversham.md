@@ -1,4 +1,5 @@
 # Simon of Faversham
+
 **First published Thu Feb 8, 2018; substantive revision Tue Oct 15, 2024**
 
 *Mora-Márquez, Ana María*
@@ -13,30 +14,30 @@ Simon of Faversham was born circa 1260 in Faversham, a seaport town in Kent, Eng
 
 Simon’s philosophical corpus consists mostly of commentaries on the *Corpus Aristotelicum*. His logical works are undoubtedly the most thoroughly studied, and consist of the following commentaries:
 
-- 1. *Quaestiones libri Porphyrii* (=*In Isag.*)
-- 2. *Quaestiones super librum Praedicamentorum* (=*In Cat.*)
-- 3. *Quaestiones libri Perihermenias* (=*In Perih.*)
-- 4. *Quaestiones super librum Priorum*
-- 5. *Quaestiones super librum Posteriorum* (two redactions)
-- 6. *Dicta super librum Topicorum*
-- 7. *Quaestiones super librum Elenchorum* (two series of questions)
-- 8. *Sophisma ‘Universale est intentio’*
-- 9. *Quaestiones super universalia*
+* 1\. *Quaestiones libri Porphyrii* (=*In Isag.*)
+* 2\. *Quaestiones super librum Praedicamentorum* (=*In Cat.*)
+* 3\. *Quaestiones libri Perihermenias* (=*In Perih.*)
+* 4\. *Quaestiones super librum Priorum*
+* 5\. *Quaestiones super librum Posteriorum* (two redactions)
+* 6\. *Dicta super librum Topicorum*
+* 7\. *Quaestiones super librum Elenchorum* (two series of questions)
+* 8\. *Sophisma ‘Universale est intentio’*
+* 9\. *Quaestiones super universalia*
 
 Most of these are edited. 4, 6 and 9 are only extant in manuscript form, but there are partial editions of 4 and 6.[^note-2]
 
 Simon’s works on Aristotle’s natural philosophy are considerably less studied, and consist of the following commentaries:
 
-- 10. *Quaestiones super libro Physicorum* (two series of questions)
-- 11. *Quaestiones super librum De anima* (=*In De an.*)
-- 12. *Quaestiones super parva naturalia* herein
-- 12.1 *Quaestiones super librum De somno et vigilia;*
-- 12.2 *Quaestiones super libro De longitudine et brevitate vitae;*
-- 12.3 *Quaestiones super libro De iuventute et senectute;*
-- 12.4 *Quaestiones super libro De inspiratione et respiratione*
-- 13. *Recollectiones super librum Meteorum*
-- 14. *In De generatione et corruptione* (doubtful)
-- 15. *Quaestiones super librum De motu animalium*
+* 10\. *Quaestiones super libro Physicorum* (two series of questions)
+* 11\. *Quaestiones super librum De anima* (=*In De an.*)
+* 12\. *Quaestiones super parva naturalia* herein
+* 12.1 *Quaestiones super librum De somno et vigilia;*
+* 12.2 *Quaestiones super libro De longitudine et brevitate vitae;*
+* 12.3 *Quaestiones super libro De iuventute et senectute;*
+* 12.4 *Quaestiones super libro De inspiratione et respiratione*
+* 13\. *Recollectiones super librum Meteorum*
+* 14\. *In De generatione et corruptione* (doubtful)
+* 15\. *Quaestiones super librum De motu animalium*
 
 Most of these are extant only in manuscript form. Only 12.1 has been fully edited (Ebbesen 2013)[^ebbesen-2013]. The questions on *De anima* III (Sharp 1934)[^sharp-1934] are also edited, although only from one manuscript. Finally, there are partial editions of 10 and 15.[^note-3]
 
@@ -184,21 +185,17 @@ Finally, in question 27 of his commentary on the *Categories*, Simon straightfor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simon-faversham). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/simon-faversham/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=simon-faversham&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/simon-faversham/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simon-faversham" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/simon-faversham/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=simon-faversham&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/simon-faversham/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Longeway, John, “Simon of Faversham,” *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/simon-faversham/](https://plato.stanford.edu/archives/win2017/entries/simon-faversham/)>. [This was the previous entry on Simon of Faversham in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simon-faversham).]
-- [Cahiers de l’Institut du Moyen-Âge Grec et Latin (CIMAGL)](http://cimagl.saxo.ku.dk/access/)
-- [Faversham](http://web.archive.org/web/20120211225033/http://homepages.uwp.edu/longeway/faversham.htm), Translations of many of the works of Simon of Faversham, by John Longeway (University of Wisconsin/Parkside).
+* Longeway, John, “Simon of Faversham,” *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/simon-faversham/](../s/simon-faversham.md)>. [This was the previous entry on Simon of Faversham in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simon-faversham).]
+* [Cahiers de l’Institut du Moyen-Âge Grec et Latin (CIMAGL)](http://cimagl.saxo.ku.dk/access/)
+* [Faversham](http://web.archive.org/web/20120211225033/http://homepages.uwp.edu/longeway/faversham.htm), Translations of many of the works of Simon of Faversham, by John Longeway (University of Wisconsin/Parkside).
 
 ## Related Entries
 
-Albert the Great [= Albertus Magnus] | Aquinas, Thomas | Aristotle, General Topics: logic | Giles of Rome | Henry of Ghent | Radulphus Brito | semiotics: medieval | Thomas of Erfurt
+[Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [Aquinas, Thomas](../a/aquinas.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Giles of Rome](../g/giles.md) | [Henry of Ghent](../h/henry-ghent.md) | [Radulphus Brito](../r/radulphus-brito.md) | [semiotics: medieval](../s/semiotics-medieval.md) | [Thomas of Erfurt](../e/erfurt.md)
 
 ### Acknowledgments
 

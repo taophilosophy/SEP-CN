@@ -1,4 +1,5 @@
 # States of Affairs
+
 **First published Tue Mar 27, 2012; substantive revision Fri Dec 5, 2025**
 
 *Textor, Mark*
@@ -23,9 +24,9 @@ Can one base our understanding of what states of affairs are on features of how 
 
 Pollock holds that we normally refer to states of affairs by gerund clauses such as *Kareem Abdul-Jabbar’s being more than seven feet tall* or *Spiro Agnew’s being President of Yale University* (see Pollock 1984b: 121)[^pollock-1984b]. However, while the referents of such gerund clauses seem not to be propositions—“*Kareem Abdul-Jabbar’s being more than seven feet tall* is true” does not sound right—these clauses are referentially flexible. For the gerund clauses in the following sentences seem to refer to facts or events, the relata of causal relations and objects of knowledge (the first two examples are from Pollock 1984b: 122)[^pollock-1984b]:
 
-- *Charlie’s eloping with Ginger* was surprising.
-- *Mary’s divorcing Charlie* caused *Charlie’s demise.*
-- *Kareem Abdul-Jabbar’s being more than seven feet tall* is well-known.
+* *Charlie’s eloping with Ginger* was surprising.
+* *Mary’s divorcing Charlie* caused *Charlie’s demise.*
+* *Kareem Abdul-Jabbar’s being more than seven feet tall* is well-known.
 
 Now facts may be nothing but states of affairs that obtain and events states of affairs that obtain at some times and not at others. If this were right, the gerund clauses above would refer to states of affairs. But we need to get an independent grip on the notion of states of affairs before settling the question whether facts and events are a kind of state of affairs. For this purpose we can neither pick out states of affairs as the things that obtain or nor say that they are the referents of gerund clauses of the kind considered above.
 
@@ -233,7 +234,7 @@ States of affairs contain particulars and properties; facts tie them. This simil
 
 A non-obtaining state of affairs cannot be a fact. But can every state of affairs be a recombination of particulars and properties that are combined in some facts? Combinatorialists answer Yes (see, for example, Skyrms 1981; Armstrong 1989: 45ff; Bigelow 1988; Forbes 1989: 137)[^armstrong-1989][^bigelow-1988][^forbes-1989][^skyrms-1981]. This idea has two main varieties:
 
-*Fictionalism*: Like ideal gases or frictionless surfaces, possible states of affairs are (useful) fictions; only facts exist. Assume that *a* is not *F*. There exists no possible state of affairs *a*’s being *F*. But there is the fiction of possible states of affairs according to which there is the state of affairs *a*’s being *F* if, and only if, *a* and *being F* are contained in some facts (see Armstrong 1989: 46 and 49ff and the entry on modal fictionalism for a detailed overview)[^armstrong-1989].
+*Fictionalism*: Like ideal gases or frictionless surfaces, possible states of affairs are (useful) fictions; only facts exist. Assume that *a* is not *F*. There exists no possible state of affairs *a*’s being *F*. But there is the fiction of possible states of affairs according to which there is the state of affairs *a*’s being *F* if, and only if, *a* and *being F* are contained in some facts (see Armstrong 1989: 46 and 49ff and the entry on [modal fictionalism](../f/fictionalism-modal.md) for a detailed overview).
 
 *Representationalism*: there are no possible states of affairs, only representations of possible states of affairs (see Lewis 1986: 146 who ascribes this view to Skyrms)[^lewis-1986]. These representations are set-theoretic constructs that contain as their members particulars and universals that occur in some facts. For example, if *a*’s being *F* and *b*’s being *G* are both facts, but the sentence “*a* is *G*” is false, there is no state of affairs *a*’s being *G*, but there is an ordered-pair that contains *a* and *being G* as its members.
 
@@ -323,7 +324,7 @@ Ordered n-tuples have members. Are states of affairs n-tuples that have objects 
 
 We can model states of affairs as ordered n-tuples in many different ways. But there seems no way to decide between $\langle$Socrates, being wise$\rangle$ and $\langle$being wise, Socrates$\rangle$ as the right model for the state of affairs. Hence, the state of affairs is not identical with either ordered pair (see Pollock 1984b: 138)[^pollock-1984b].
 
-Some philosophers spell out “involvement” as containment: A state of affairs is a complex that contains properties and particulars as *parts*. In order to assess this proposal, let us first sharpen our understanding of the part-of relation. It is controversial weather the relation we aim to pick out with “part-of” is reflexive (everything is part of itself) or not. But it is not controversial that the relation is transitive (if *x* is a part of *y,* and *y* is a part of *z*, *x* is a part of *z*) and antisymmetrical (if *x* is part of *y*, and *y* is a part of *x*, *x* is identical to *y*) (see the entry on mereology, sect. 2 and 3). A further plausible principle governing our part-of relation is the supplementation principle: if *x* is a part of *y*, there is an object *z* that is part of *y* and *z* does overlap, that is, have a part in common, with *x*. The supplementation principle implies the intuitively plausible view that nothing can have a single proper part. The supplementation principle together with the uncontroversial axioms for the (proper) part-of relation also implies the more controversial thesis that complex objects with the same parts are identical (see entry on mereology, 3.2).
+Some philosophers spell out “involvement” as containment: A state of affairs is a complex that contains properties and particulars as *parts*. In order to assess this proposal, let us first sharpen our understanding of the part-of relation. It is controversial weather the relation we aim to pick out with “part-of” is reflexive (everything is part of itself) or not. But it is not controversial that the relation is transitive (if *x* is a part of *y,* and *y* is a part of *z*, *x* is a part of *z*) and antisymmetrical (if *x* is part of *y*, and *y* is a part of *x*, *x* is identical to *y*) (see the entry on [mereology](../m/mereology.md), sect. 2 and 3). A further plausible principle governing our part-of relation is the supplementation principle: if *x* is a part of *y*, there is an object *z* that is part of *y* and *z* does overlap, that is, have a part in common, with *x*. The supplementation principle implies the intuitively plausible view that nothing can have a single proper part. The supplementation principle together with the uncontroversial axioms for the (proper) part-of relation also implies the more controversial thesis that complex objects with the same parts are identical (see entry on [mereology](../m/mereology.md), 3.2).
 
 The transitivity of part-of immediately gives rise to problems. For instance, Frege wrote to Wittgenstein:
 
@@ -339,7 +340,7 @@ The principles for the (proper) part-of relation imply that complexes with the s
 
 The last point cuts both ways. Why not say that different complex objects can have the same parts? Armstrong (1997: 118)[^armstrong-1997] answered this question positively and argued that facts are non-mereological composites. Lewis has denied that there is room for non-mereological composition (see Lewis 1992: 213; for discussion McDaniel 2009)[^lewis-1992][^mcdaniel-2009]. However, independently of considerations about states of affairs we allow for different wholes that share all their parts. For instance, the sentences “John loves Mary” and “Mary loves John” both consist of the same words “John”, “Mary” and “loves”, yet they are clearly different sentences.
 
-But our intuitive notion of part does not allow for wholes with only one part: if something *x* is part of a whole *W*, there is a remainder of *W* that is not identical with *x*. To illustrate: If you tell me that this slice is part of your cake, but there is no distinct, further part of your cake, I will take you to make joke or to be confused. The remainder principle is implied by the supplementation principle of mereology, but not the other way around (see mereology entry, sect. 3.2) Hence, we can draw on the remainder principle without endorsing the stronger supplementation principle. Now there seem to be states of affairs that “contain” only one property (see Bynoe 2011 who argues the following point in detail)[^bynoe-2011]. Bradley’s Regress which was discussed in section 3.1 seems to show that the state of affairs *Socrates’ being wise* consists only of Socrates and *being wise*. There is no relation that ties them to a state of affairs. Otherwise the question would arise what relates this relation to Socrates and *being wise*. Now some properties instantiate themselves: identity is self-identical. Hence, the state of affairs *identity’s being self-identical* obtains. But this state of affairs contains only the property of identity. There seems to be no intuitively acceptable sense of “part” in which such states of affairs have parts.
+But our intuitive notion of part does not allow for wholes with only one part: if something *x* is part of a whole *W*, there is a remainder of *W* that is not identical with *x*. To illustrate: If you tell me that this slice is part of your cake, but there is no distinct, further part of your cake, I will take you to make joke or to be confused. The remainder principle is implied by the supplementation principle of mereology, but not the other way around (see [mereology](../m/mereology.md) entry, sect. 3.2) Hence, we can draw on the remainder principle without endorsing the stronger supplementation principle. Now there seem to be states of affairs that “contain” only one property (see Bynoe 2011 who argues the following point in detail)[^bynoe-2011]. Bradley’s Regress which was discussed in section 3.1 seems to show that the state of affairs *Socrates’ being wise* consists only of Socrates and *being wise*. There is no relation that ties them to a state of affairs. Otherwise the question would arise what relates this relation to Socrates and *being wise*. Now some properties instantiate themselves: identity is self-identical. Hence, the state of affairs *identity’s being self-identical* obtains. But this state of affairs contains only the property of identity. There seems to be no intuitively acceptable sense of “part” in which such states of affairs have parts.
 
 We are back then to the problem of how to make sense of how a state of affairs involves properties and particulars. In order to solve it, we need to find a relation between the state of affairs *a*’s being *F* and *a* and *being F* that (i) does not make *a* and *being F* parts of the state of affairs, (ii) allows one to distinguish between necessarily co-obtaining states of affairs, and (iii) distinguishes the state of affairs *a*’s being *F* from other objects that, intuitively speaking, involve *a* and *being F*.
 
@@ -355,7 +356,7 @@ Ontological dependence helps us to get around the temporal problems raised by th
 
 (ii) Fine’s proposal suggests that states of affairs are individuated in terms of the objects and relations in virtue of which they exist:
 
-- (Same2) If $S_1$ and $S_2$ are states of affairs, $S_1 = S_2$ if, and only if, $S_1$ and $S_2$ exist in virtue of the same properties predicated of the same particulars.
+* (Same2) If $S_1$ and $S_2$ are states of affairs, $S_1 = S_2$ if, and only if, $S_1$ and $S_2$ exist in virtue of the same properties predicated of the same particulars.
 
 This criterion of identity for states of affairs distinguishes between the necessarily co-obtaining states of affairs *Hesperus’s being self-identical* and *Socrates’ being self-identical* because they ontologically depend on different things. Hence, they come out as different. In turn, *Hesperus’s being a planet* and *Phosphorus’s being a planet* come out, as it is desirable, as the same state of affairs.
 
@@ -469,19 +470,15 @@ Does one need states of affairs in addition to facts and thoughts? Yes, there se
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=states-of-affairs). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/states-of-affairs/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=states-of-affairs&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/states-of-affairs/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=states-of-affairs" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/states-of-affairs/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=states-of-affairs&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/states-of-affairs/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Wetzel, Thomas, “States of Affairs”, *Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.) URL = <[https://plato.stanford.edu/archives/fall2008/entries/states-of-affairs/](https://plato.stanford.edu/archives/fall2008/entries/states-of-affairs/)>. [This was the previous entry on states of affairs in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=states-of-affairs).]
+* Wetzel, Thomas, “States of Affairs”, *Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.) URL = <[https://plato.stanford.edu/archives/fall2008/entries/states-of-affairs/](../s/states-of-affairs.md)>. [This was the previous entry on states of affairs in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=states-of-affairs).]
 
 ## Related Entries
 
-facts | fictionalism: modal | logical atomism: Russell’s | mereology | possible worlds | probability, interpretations of | Russell, Bertrand | truthmakers | Wittgenstein, Ludwig
+[facts](../f/facts.md) | [fictionalism: modal](../f/fictionalism-modal.md) | [logical atomism: Russell’s](../l/logical-atomism.md) | [mereology](../m/mereology.md) | [possible worlds](../p/possible-worlds.md) | [probability, interpretations of](../p/probability-interpret.md) | [Russell, Bertrand](../r/russell.md) | [truthmakers](../t/truthmakers.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ### Acknowledgments
 

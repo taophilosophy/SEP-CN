@@ -1,4 +1,5 @@
 # Alternative Axiomatic Set Theories
+
 **First published Tue May 30, 2006; substantive revision Tue Sep 21, 2021**
 
 *Holmes, M. Randall*
@@ -731,22 +732,18 @@ We have presented a wide range of theories here. The theories motivated by essen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=settheory-alternative). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/settheory-alternative/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=settheory-alternative&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/settheory-alternative/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=settheory-alternative" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/settheory-alternative/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=settheory-alternative&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/settheory-alternative/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Aczel, Peter and Michael Rathjen, 2001, “[Notes on Constructive Set Theory](https://web.archive.org/web/20110725092152/http://www.ml.kva.se/preprints/archive/2000-2001/2000-2001-40.pdf)”, Technical Report No. 40, 2000/2001, Institut Mittag-Leffler, The Royal Swedish Academy of Sciences.
-- Holmes, Randall, 2021, [Review of D. Booth and R. Ziegler (eds.), *Finsler Set Theory: Platonism and Circularity*](https://randall-holmes.github.io/Drafts/finslerreview.pdf) (PDF), manuscript, 19 September 2021.
-- Holmes, Randall and Sky Wilshaw, 2025, “[New Foundations is Consistent](https://arxiv.org/pdf/1503.01406)”, a claimed proof of the consistency of New Foundations, at arXiv.org.
-- “[New Foundations is consistent A digitisation of Randall Holmes’ proof](https://leanprover-community.github.io/con-nf/)”, the landing page for a formalization in Lean of the central construction of the claimed consistency proof.
+* Aczel, Peter and Michael Rathjen, 2001, “[Notes on Constructive Set Theory](https://web.archive.org/web/20110725092152/http://www.ml.kva.se/preprints/archive/2000-2001/2000-2001-40.pdf)”, Technical Report No. 40, 2000/2001, Institut Mittag-Leffler, The Royal Swedish Academy of Sciences.
+* Holmes, Randall, 2021, [Review of D. Booth and R. Ziegler (eds.), *Finsler Set Theory: Platonism and Circularity*](https://randall-holmes.github.io/Drafts/finslerreview.pdf) (PDF), manuscript, 19 September 2021.
+* Holmes, Randall and Sky Wilshaw, 2025, “[New Foundations is Consistent](https://arxiv.org/pdf/1503.01406)”, a claimed proof of the consistency of New Foundations, at arXiv.org.
+* “[New Foundations is consistent A digitisation of Randall Holmes’ proof](https://leanprover-community.github.io/con-nf/)”, the landing page for a formalization in Lean of the central construction of the claimed consistency proof.
 
 ## Related Entries
 
-Brouwer, Luitzen Egbertus Jan | choice, axiom of | continuity and infinitesimals | Frege, Gottlob | Frege, Gottlob: theorem and foundations for arithmetic | logic: intuitionistic | mathematics: constructive | *Principia Mathematica* | Quine, Willard Van Orman: New Foundations | Russell’s paradox | set theory | type theory
+[Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [choice, axiom of](../a/axiom-choice.md) | [continuity and infinitesimals](../c/continuity.md) | [Frege, Gottlob](../f/frege.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [Quine, Willard Van Orman: New Foundations](../q/quine-nf.md) | [Russell’s paradox](../r/russell-paradox.md) | [set theory](../s/set-theory.md) | [type theory](../t/type-theory.md)
 
 [^aczel-1978]: Aczel, Peter, 1978, “The Type Theoretic Interpretation of Constructive Set Theory”, in A. MacIntyre, L. Pacholski, J. Paris (eds.), *Logic Colloquium ‘77*, (Studies in Logic and the Foundations of Mathematics, 96), Amsterdam: North-Holland, pp. 55–66. doi:10.1016/S0049-237X(08)71989-X
 

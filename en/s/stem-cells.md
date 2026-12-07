@@ -1,4 +1,5 @@
 # Ethics of Stem Cell Research
+
 **First published Fri Apr 25, 2008; substantive revision Wed Dec 19, 2018**
 
 *Siegel, Andrew*
@@ -97,31 +98,27 @@ With respect to gastruloids and synthetic embryos (if the latter are successfull
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stem-cells). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/stem-cells/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=stem-cells&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/stem-cells/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stem-cells" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/stem-cells/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=stem-cells&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/stem-cells/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Cited Resources
 
-- President’s Council on Bioethics, 2002, [Human Cloning and Human Dignity: An Ethical Inquiry](http://bioethics.georgetown.edu/pcbe/reports/cloningreport/)
-- U.S. Conference of Catholic Bishops, 2001, [Fact Sheet: President Bush’s Stem Cell Decision](http://web.archive.org/web/20020616170740/http://www.nccbuscc.org/prolife/issues/bioethic/fact801.htm)
+* President’s Council on Bioethics, 2002, [Human Cloning and Human Dignity: An Ethical Inquiry](http://bioethics.georgetown.edu/pcbe/reports/cloningreport/)
+* U.S. Conference of Catholic Bishops, 2001, [Fact Sheet: President Bush’s Stem Cell Decision](http://web.archive.org/web/20020616170740/http://www.nccbuscc.org/prolife/issues/bioethic/fact801.htm)
 
 ### Other Resources
 
-- [International Society for Stem Cell Research](http://www.isscr.org/)
-- [Stem Cell Resources](http://www.aaas.org/news/stem-cell-resources) from the American Association for the Advancement of Science
-- [Stem Cell Research and Applications](http://www.aaas.org/sites/default/files/content_files/Stem%20Cell%20Research%20and%20Applications%20Report.pdf), recommendations and findings from the AAAS and the Institute for Civil Society.
-- [Medline Plus: Stem Cells](http://www.nlm.nih.gov/medlineplus/stemcells.html)
-- [The Pew Forum on Religion and Public Life: Bioethics](http://www.pewforum.org/topics/bioethics/)
-- [The Hinxton Group: An International Consortium on Stem Cell, Ethics, and Law](http://www.hinxtongroup.org/)
+* [International Society for Stem Cell Research](http://www.isscr.org/)
+* [Stem Cell Resources](http://www.aaas.org/news/stem-cell-resources) from the American Association for the Advancement of Science
+* [Stem Cell Research and Applications](http://www.aaas.org/sites/default/files/content_files/Stem%20Cell%20Research%20and%20Applications%20Report.pdf), recommendations and findings from the AAAS and the Institute for Civil Society.
+* [Medline Plus: Stem Cells](http://www.nlm.nih.gov/medlineplus/stemcells.html)
+* [The Pew Forum on Religion and Public Life: Bioethics](http://www.pewforum.org/topics/bioethics/)
+* [The Hinxton Group: An International Consortium on Stem Cell, Ethics, and Law](http://www.hinxtongroup.org/)
 
 ## Related Entries
 
-abortion, ethics of | cloning | double effect, doctrine of | ethics, biomedical: chimeras, human/non-human | parenthood and procreation | systems and synthetic biology, philosophy of
+[abortion, ethics of](../a/abortion.md) | [cloning](../c/cloning.md) | [double effect, doctrine of](../d/double-effect.md) | [ethics, biomedical: chimeras, human/non-human](../c/chimeras.md) | [parenthood and procreation](../p/parenthood.md) | [systems and synthetic biology, philosophy of](../s/systems-synthetic-biology.md)
 
 [^annas-1996]: Annas, G., Caplan, A., and Elias, S., 1996, “The Politics of Human-Embryo Research—Avoiding Ethical Gridlock,” *New England Journal of Medicine*, 334: 1329–32.
 

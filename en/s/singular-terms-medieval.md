@@ -1,4 +1,5 @@
 # Medieval Theories of Singular Terms
+
 **First published Thu Sep 25, 2003; substantive revision Mon Jul 22, 2024**
 
 *Brumberg-Chaumont, Julie, Ashworth, E. Jennifer*
@@ -175,19 +176,15 @@ In the last redaction of his commentary on Aristotle’s *Physics* (I,10), Burid
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=singular-terms-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/singular-terms-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=singular-terms-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/singular-terms-medieval/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=singular-terms-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/singular-terms-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=singular-terms-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/singular-terms-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Paul Vincent Spade’s Mediaeval Logic and Philosophy pages](http://pvspade.com/Logic/index.html)
+* [Paul Vincent Spade’s Mediaeval Logic and Philosophy pages](http://pvspade.com/Logic/index.html)
 
 ## Related Entries
 
-analogy: medieval theories of | Buridan, John [Jean] | haecceity: medieval theories of | Lambert of Auxerre | terms, properties of: medieval theories of | Thomas of Erfurt
+[analogy: medieval theories of](../a/analogy-medieval.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [haecceity: medieval theories of](../m/medieval-haecceity.md) | [Lambert of Auxerre](../l/lambert-auxerre.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md) | [Thomas of Erfurt](../e/erfurt.md)
 
 [^albert-1988]: Albert of Saxony. *Quaestiones in artem veterem*, ed. A. Munoz Garcia, Maracaibo, 1988.
 

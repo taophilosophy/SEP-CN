@@ -1,4 +1,5 @@
 # Suhrawardi
+
 **First published Wed Dec 26, 2007; substantive revision Fri Mar 29, 2019**
 
 *Marcotte, Roxanne*
@@ -207,19 +208,15 @@ Since the 1990s, interest in Suhrawardi’s work and *ishraqi* philosophical sys
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=suhrawardi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/suhrawardi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=suhrawardi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/suhrawardi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=suhrawardi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/suhrawardi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=suhrawardi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/suhrawardi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Suhrawardi Bibliography I](http://hurqalya.ucmerced.edu/node/234) and [Suhrawardi Bibliography II](http://hurqalya.ucmerced.edu/node/346) (maintained by Stephen N. Lambden).
+* [Suhrawardi Bibliography I](http://hurqalya.ucmerced.edu/node/234) and [Suhrawardi Bibliography II](http://hurqalya.ucmerced.edu/node/346) (maintained by Stephen N. Lambden).
 
 ## Related Entries
 
-al-Razi, Fakhr al-Din | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought | Arabic and Islamic Philosophy, special topics in: mysticism | Ibn Kammūna | Ibn Sina [Avicenna] | Mulla Sadra
+[al-Razi, Fakhr al-Din](../a/al-din-al-razi.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought](../a/arabic-islamic-judaic.md) | [Arabic and Islamic Philosophy, special topics in: mysticism](../a/arabic-islamic-mysticism.md) | [Ibn Kammūna](../i/ibn-kammuna.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Mulla Sadra](../m/mulla-sadra.md)
 
 ### **Acknowledgement**
 
@@ -391,7 +388,7 @@ The author would like to thank both Professor Saeed Anvari for his invaluable su
 
 [^langermann-2005]: Langermann, Y. Tzvi, 2005, “Ibn Kammuna and the ‘New Wisdom’ of the Thirteenth Century,” *Arabic Sciences and Philosophy*, 15: 277–327.
 
-[^lizzini-2016]: Lizzini, Olga, 2016, “Ibn Sina’s Metaphysics,”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2016 edition), URL = <[https://plato.stanford.edu/archives/fall2016/entries/ibn-sina-metaphysics/](https://plato.stanford.edu/archives/fall2016/entries/ibn-sina-metaphysics/)>.
+[^lizzini-2016]: Lizzini, Olga, 2016, “Ibn Sina’s Metaphysics,”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2016 edition), URL = <[https://plato.stanford.edu/archives/fall2016/entries/ibn-sina-metaphysics/](../i/ibn-sina-metaphysics.md)>.
 
 [^marcotte-nd]: Marcotte, Roxanne D., forthcoming, “La noétique de Shihab al-Din al-Suhrawardi (mort en 587/1191),” in Meryem Sebti and Daniel De Smet (eds), *Noétique et théorie de la connaissance dans la philosophie arabo-musulmane des IXᵉ-XVIIᵉ siècles*, Paris: Vrin.
 
@@ -407,7 +404,7 @@ The author would like to thank both Professor Saeed Anvari for his invaluable su
 
 [^marcotte-2001b]: –––, 2001b, “L’anthropologie philosophique de Shams al-Dîn Shahrazûrî et ses racines suhrawardiennes — les facultés internes,” *Quaderni di Studi Arabi*, 19: 135–46.
 
-[^martini-2015]: Martini Bonadeo, Cecilia, 2015, “‘Abd al-Latif al-Baghdadi,” in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2015 Edition), URL = <[https://plato.stanford.edu/archives/fall2015/entries/al-baghdadi/](https://plato.stanford.edu/archives/fall2015/entries/al-baghdadi/)>.
+[^martini-2015]: Martini Bonadeo, Cecilia, 2015, “‘Abd al-Latif al-Baghdadi,” in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2015 Edition), URL = <[https://plato.stanford.edu/archives/fall2015/entries/al-baghdadi/](../a/al-baghdadi.md)>.
 
 [^martini-2013]: –––, 2013, *‘Abd al-Latif al-Badgadi’s Philosophical Journey. From Aristotles’s Metaphysics to the ‘Metaphysical Science’*, Leiden: Brill.
 
@@ -439,7 +436,7 @@ The author would like to thank both Professor Saeed Anvari for his invaluable su
 
 [^ritter-1938]: Ritter, Helmut, 1938, “Philologika IX. Die vier Suhrawardi. Ihre Werke in Stambuler Handschriften,” *Der Islam*, 24: 36–46.
 
-[^rizvi-2019]: Rizvi, Sajjad H., 2019, “Mulla Sadra”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), URL = <[https://plato.stanford.edu/archives/spr2019/entries/mulla-sadra/](https://plato.stanford.edu/archives/spr2019/entries/mulla-sadra/)>.
+[^rizvi-2019]: Rizvi, Sajjad H., 2019, “Mulla Sadra”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), URL = <[https://plato.stanford.edu/archives/spr2019/entries/mulla-sadra/](../m/mulla-sadra.md)>.
 
 [^rizvi-2009]: –––, 2009, *Mulla Sadra and Metaphysics: Modulation of Being*, London: Routledge.
 

@@ -1,4 +1,5 @@
 # Śāntideva
+
 **First published Mon Sep 19, 2016**
 
 *Goodman, Charles*
@@ -274,11 +275,7 @@ The *BCA* and the *ŚS* contain some of the best poetry and some of the most acc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shantideva). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/shantideva/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=shantideva&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/shantideva/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shantideva" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/shantideva/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=shantideva&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/shantideva/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -286,7 +283,7 @@ The *BCA* and the *ŚS* contain some of the best poetry and some of the most acc
 
 ## Related Entries
 
-Buddha | ethics: in Indian Buddhism | Madhyamaka | Nāgārjuna | Śāntarakṣita | two truths in India, theory of | utilitarianism: history of
+[Buddha](../b/buddha.md) | [ethics: in Indian Buddhism](../e/ethics-indian-buddhism.md) | [Madhyamaka](../m/madhyamaka.md) | [Nāgārjuna](../n/nagarjuna.md) | [Śāntarakṣita](../s/saantarak-sita.md) | [two truths in India, theory of](../t/twotruths-india.md) | [utilitarianism: history of](../u/utilitarianism-history.md)
 
 [^bodhicaryāvatāra-1988]: *Bodhicaryāvatāra of Śāntideva with the Commentary Pañjikā of Prajñākaramati*, first edition, P.L. Vaidya (ed.); second edition, Sridhar Tripathi (ed.), Darbhanga: Mithila Institute, 1988.
 

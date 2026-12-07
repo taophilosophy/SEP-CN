@@ -1,4 +1,5 @@
 # Self-Deception
+
 **First published Tue Oct 17, 2006; substantive revision Mon Mar 13, 2023**
 
 *Deweese-Boyd, Ian*
@@ -218,11 +219,7 @@ Given the capacity of collective self-deception to entrench false beliefs and to
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-deception). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/self-deception/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=self-deception&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/self-deception/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-deception" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-deception/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-deception&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-deception/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -230,7 +227,7 @@ Given the capacity of collective self-deception to entrench false beliefs and to
 
 ## Related Entries
 
-action | belief | Davidson, Donald | delusion | lying and deception: definition of | moral responsibility | Sartre, Jean-Paul | self-knowledge | weakness of will
+[action](../a/action.md) | [belief](../b/belief.md) | [Davidson, Donald](../d/davidson.md) | [delusion](../d/delusion.md) | [lying and deception: definition of](../l/lying-definition.md) | [moral responsibility](../m/moral-responsibility.md) | [Sartre, Jean-Paul](../s/sartre.md) | [self-knowledge](../s/self-knowledge.md) | [weakness of will](../w/weakness-will.md)
 
 ### Acknowledgments
 

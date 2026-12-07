@@ -1,4 +1,5 @@
 # Phenomenological Approaches to Self-Consciousness
+
 **First published Sat Feb 19, 2005; substantive revision Tue Dec 19, 2023**
 
 *Gallagher, Shaun, Zahavi, Dan*
@@ -36,7 +37,7 @@ The phenomenological alternative avoids both vacuity and regress. As Sartre writ
 There are also lines of argumentation in contemporary analytical philosophy of mind that are close to and consistent with the phenomenological conception of prereflective self-consciousness. Consider for instance the following quotes from Alvin Goldman and Harry Frankfurt:
 
 > [Consider] the case of thinking about *x* or attending to *x*. In the process of thinking about *x* there is already an implicit awareness that one is thinking about *x*. There is no need for reflection here, for taking a step back from thinking about *x* in order to examine it…When we are thinking about *x*, the mind is focused on *x*, not on our thinking of *x*. Nevertheless, the process of thinking about *x* carries with it a non-reflective self-awareness (Goldman 1970, 96)[^goldman-1970].
-
+>
 > An instance of exclusively primary and unreflexive consciousness would not be an instance of what we ordinarily think of as consciousness at all. For what would it be like to be conscious of something without being aware of this consciousness? It would mean having an experience with no awareness whatever of its occurrence. This would be, precisely, a case of unconscious experience. It appears, then, that being conscious is identical with being self-conscious. Consciousness *is* self-consciousness. The claim that waking consciousness is self-consciousness does not mean that consciousness is invariably dual in the sense that every instance of it involves both a primary awareness and another instance of consciousness which is somehow distinct and separable from the first and which has the first as its object. That would threaten an intolerably infinite proliferation of instances of consciousness. Rather, the self-consciousness in question is a sort of *immanent reflexivity* by virtue of which every instance of being conscious grasps not only that of which it is an awareness but also the awareness of it. It is like a source of light which, in addition to illuminating whatever other things fall within its scope, renders itself visible as well (Frankfurt 1988, 161–162)[^frankfurt-1988].
 
 A related view has been defended by Owen Flanagan, who not only argues that consciousness involves self-consciousness in the weak sense that there is something it is like for the subject to have the experience, but also speaks of the low-level self-consciousness involved in experiencing my experiences as mine (Flanagan 1992, 194)[^flanagan-1992]. As Flanagan quite correctly points out, this primary type of self-consciousness should not be confused with the much stronger notion of self-consciousness that is in play when we are thinking about our own narrative self. The latter form of reflective self-consciousness presupposes both conceptual knowledge and narrative competence. It requires maturation and socialization, and the ability to access and issue reports about the states, traits, dispositions that make one the person one is. Other philosophers who have defended comparable views, include José Luis Bermúdez (1998)[^bermúdez-1998], who has argued that that there are a variety of nonconceptual forms of self-consciousness that are “logically and ontogenetically more primitive than the higher forms of self-consciousness that are usually the focus of philosophical debate” (1998, 274), and Uriah Kriegel (2009)[^kriegel-2009] who has argued that there is a type of self-consciousness that is intrinsic to and inherent in phenomenal consciousness. We will return to Kriegel’s self-representationalism in a section 2. Across a variety of philosophical studies, then, one finds support for the phenomenological conception of prereflective self-consciousness.
@@ -143,21 +144,17 @@ The notion of self-consciousness has been the subject of a rich and complex anal
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-consciousness-phenomenological). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/self-consciousness-phenomenological/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=self-consciousness-phenomenological&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/self-consciousness-phenomenological/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-consciousness-phenomenological" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-consciousness-phenomenological/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-consciousness-phenomenological&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-consciousness-phenomenological/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography on Self-Consciousness](http://philpapers.org/browse/self-consciousness/), at PhilPapers.org.
-- [ARHB Project on Consciousness and Self Consciousness](https://warwick.ac.uk/fac/soc/philosophy/research/researchcentres/wma/selfconsciousness/), Warwick Mind and Action Research Centre, Naomi Eilan (Warwick University).
-- [Center for Subjectivity Research](http://cfs.ku.dk), Dan Zahavi (University of Copenhagen).
+* [Bibliography on Self-Consciousness](http://philpapers.org/browse/self-consciousness/), at PhilPapers.org.
+* [ARHB Project on Consciousness and Self Consciousness](https://warwick.ac.uk/fac/soc/philosophy/research/researchcentres/wma/selfconsciousness/), Warwick Mind and Action Research Centre, Naomi Eilan (Warwick University).
+* [Center for Subjectivity Research](http://cfs.ku.dk), Dan Zahavi (University of Copenhagen).
 
 ## Related Entries
 
-bodily awareness | consciousness | consciousness: higher-order theories | Husserl, Edmund | Merleau-Ponty, Maurice | phenomenology | Sartre, Jean-Paul | self-consciousness | self-knowledge
+[bodily awareness](../b/bodily-awareness.md) | [consciousness](../c/consciousness.md) | [consciousness: higher-order theories](../c/consciousness-higher.md) | [Husserl, Edmund](../h/husserl.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [phenomenology](../p/phenomenology.md) | [Sartre, Jean-Paul](../s/sartre.md) | [self-consciousness](../s/self-consciousness.md) | [self-knowledge](../s/self-knowledge.md)
 
 ## Notes（原文脚注）
 

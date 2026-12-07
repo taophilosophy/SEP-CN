@@ -1,4 +1,5 @@
 # Sakya Paṇḍita [sa skya paṇ ḍi ta]
+
 **First published Fri Dec 1, 2017**
 
 *Gold, Jonathan C.*
@@ -142,21 +143,17 @@ In the section on debate, Sapaṇ again explained a number of points of particul
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sakya-pandita). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sakya-pandita/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sakya-pandita&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/sakya-pandita/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sakya-pandita" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sakya-pandita/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sakya-pandita&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/sakya-pandita/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Sakya Paṇḍita Kunga Gyeltsen](https://treasuryoflives.org/biographies/view/Sakya-Pandita-Kunga-Gyeltsen/2137),” by Dominique Townsend (Barnard), at the Treasury of Lives: A Biographical Encyclopedia of Tibet, 2010.
-- “[Sakya Paṇḍita (Sa skya Paṇḍita)](http://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sakya-pandita-sa-skya-pandita),” by Matthew T. Kapstein (University of Chicago & École Pratique des Hautes Études), *Encyclopedia of Religion*, 2005.
-- “[Teacher: Sakya Pandita, Kunga Gyaltsen](https://www.himalayanart.org/search/set.cfm?setID=325),” Historical Background section by Jeff Watt, *Himalayan Art* website, 2017.
+* “[Sakya Paṇḍita Kunga Gyeltsen](https://treasuryoflives.org/biographies/view/Sakya-Pandita-Kunga-Gyeltsen/2137),” by Dominique Townsend (Barnard), at the Treasury of Lives: A Biographical Encyclopedia of Tibet, 2010.
+* “[Sakya Paṇḍita (Sa skya Paṇḍita)](http://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sakya-pandita-sa-skya-pandita),” by Matthew T. Kapstein (University of Chicago & École Pratique des Hautes Études), *Encyclopedia of Religion*, 2005.
+* “[Teacher: Sakya Pandita, Kunga Gyaltsen](https://www.himalayanart.org/search/set.cfm?setID=325),” Historical Background section by Jeff Watt, *Himalayan Art* website, 2017.
 
 ## Related Entries
 
-Dharmakīrti | Gorampa [go rams pa] | Indian Philosophy (Classical): epistemology | Śāntarakṣita | Tibetan epistemology and philosophy of language | Tsongkhapa | two truths in Tibet, theory of | Vasubandhu
+[Dharmakīrti](../d/dharmakiirti.md) | [Gorampa \[go rams pa\]](../g/gorampa.md) | [Indian Philosophy (Classical): epistemology](../e/epistemology-india.md) | [Śāntarakṣita](../s/saantarak-sita.md) | [Tibetan epistemology and philosophy of language](../e/epistemology-language-tibetan.md) | [Tsongkhapa](../t/tsongkhapa.md) | [two truths in Tibet, theory of](../t/twotruths-tibet.md) | [Vasubandhu](../v/vasubandhu.md)
 
 ## Notes（原文脚注）
 

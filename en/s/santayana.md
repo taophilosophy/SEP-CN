@@ -1,4 +1,5 @@
 # George Santayana
+
 **First published Mon Feb 11, 2002; substantive revision Mon Sep 23, 2024**
 
 *Saatkamp, Herman, Coleman, Martin*
@@ -186,21 +187,17 @@ Consciousness essentially is only awareness, an attention to what is given, rath
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=santayana). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/santayana/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=santayana&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/santayana/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=santayana" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/santayana/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=santayana&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/santayana/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Web pages of the Santayana Edition](http://santayana.iupui.edu/) (Indiana University/Purdue University)
-- [*Overheard in Seville*](http://www.iupui.edu/~santedit/sant/santayana-society/bulletin/), Bulletin of the Santayana Society, Indianapolis: Indiana University–Purdue University Indianapolis.
-- [The Santayana Edition Annotated Bibliography](http://www.iupui.edu/~santedit/sant/resources-links/bibliographies/).
+* [Web pages of the Santayana Edition](http://santayana.iupui.edu/) (Indiana University/Purdue University)
+* [*Overheard in Seville*](http://www.iupui.edu/~santedit/sant/santayana-society/bulletin/), Bulletin of the Santayana Society, Indianapolis: Indiana University–Purdue University Indianapolis.
+* [The Santayana Edition Annotated Bibliography](http://www.iupui.edu/~santedit/sant/resources-links/bibliographies/).
 
 ## Related Entries
 
-Dewey, John | epiphenomenalism | James, William | Peirce, Charles Sanders
+[Dewey, John](../d/dewey.md) | [epiphenomenalism](../e/epiphenomenalism.md) | [James, William](../j/james.md) | [Peirce, Charles Sanders](../p/peirce.md)
 
 [^volume-1986]: Volume I (1986), *Persons and Places: Fragments of Autobiography*, edited by William G. Holzberger and Herman J. Saatkamp, Jr., Introduction by Richard C. Lyon.
 

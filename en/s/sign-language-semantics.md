@@ -1,4 +1,5 @@
 # Sign Language Semantics
+
 **First published Mon Sep 9, 2024**
 
 *Schlenker, Philippe, Lamberton, Jonathan, Kuhn, Jeremy*
@@ -35,19 +36,19 @@ In English and other languages, sentences such as (2a) and (3a) can be read in t
 
 **(2)**
 
-a. Sarkozy_{*i*} told Obama_{*k*} that he_{*i/k/m*} would be re-elected.
+a. Sarkozy<sub>*i*</sub> told Obama<sub>*k*</sub> that he<sub>*i/k/m*</sub> would be re-elected.
 
 **b.**
 
-Sarkozy $\lambda i$ Obama $\lambda k\, t_i$ told $t_k$ that he_{*i/k/m*} would be re-elected.
+Sarkozy $\lambda i$ Obama $\lambda k\, t_i$ told $t_k$ that he<sub>*i/k/m*</sub> would be re-elected.
 
 **(3)**
 
-a. [A representative]_{*i*} told [a senator]_{*k*} that he_{*i/k/m*} would be re-elected.
+a. [A representative]<sub>*i*</sub> told [a senator]<sub>*k*</sub> that he<sub>*i/k/m*</sub> would be re-elected.
 
 **b.**
 
-[a representative]_{*i*} $\lambda i$ [a senator]_{*k*} $\lambda k\, t_i$ told $t_k$ that he_{*i/k/m*} would be re-elected
+[a representative]<sub>*i*</sub> $\lambda i$ [a senator]<sub>*k*</sub> $\lambda k\, t_i$ told $t_k$ that he<sub>*i/k/m*</sub> would be re-elected
 
 A claim of Logical Visibility relative to variables has been made in sign because one can introduce a separate position in signing space, or ‘locus’ (plural ‘loci’), for each of the antecedents (e.g., Sarkozy on the left and Obama on the right for (2)), and one can then point towards these loci (towards the left or towards the right) to realize the pronoun: loci thus mirror the role of variables in these examples.
 
@@ -65,15 +66,15 @@ We focus on the description of loci in American Sign Language (ASL) and French S
 
 An object agreement verb in ASL ![start of 'I tell you'. In a human picture, dominant hand's index finger extended and near mouth.](../assets/sign-language-semantics/image002.jpg) ![end of 'I tell you'. the dominant hand with index finger extended, palm up, is pointing to a point in front of the signer.](../assets/sign-language-semantics/image003.png) (a) I tell you. ![start of 'I tell him/her'. In a human picture, dominant hand's index finger extended and near mouth.](../assets/sign-language-semantics/image004.png) ![end of 'I tell him/her'. the hand with index finger extended, palm up, is pointing to a point to the side of the signer.](../assets/sign-language-semantics/image005.png) (b) I tell him/her *Credits:* © Dr. Bill Vicars: [TELL in ASL (description with short video clip, no audio)](https://www.lifeprint.com/asl101/pages-signs/t/tell.htm)
 
-Loci often make it possible to disambiguate pronominal reference. For instance, the ambiguity of the example in (2) can be removed in LSF, where the sentence comes in two versions. In both, Sarkozy is assigned a locus on the signer’s left (by way of the index of the left hand held upright, ‘👆_{left}’ below), and Obama a locus on the right (using the index of the right hand held upright, ‘👆_{right}’ below). The verb *tell* in *he (Sarkozy) tells him (Obama)* is realized as a single sign linking the Sarkozy locus on the left to the Obama locus on the right (unlike the ASL version, which just displays object agreement, the LSF version displays both subject and object agreement: ‘_{left}TELL_{right}’ indicates that the sign moves from the Sarkozy locus on the left to the Obama locus on the right). If *he* refers to Sarkozy, the signer points towards the Sarkozy locus on the left (‘👉_{left}’); if *he* refers to Obama, the signer points towards the Obama locus on the right (‘👉_{right}’).
+Loci often make it possible to disambiguate pronominal reference. For instance, the ambiguity of the example in (2) can be removed in LSF, where the sentence comes in two versions. In both, Sarkozy is assigned a locus on the signer’s left (by way of the index of the left hand held upright, ‘👆<sub>left</sub>’ below), and Obama a locus on the right (using the index of the right hand held upright, ‘👆<sub>right</sub>’ below). The verb *tell* in *he (Sarkozy) tells him (Obama)* is realized as a single sign linking the Sarkozy locus on the left to the Obama locus on the right (unlike the ASL version, which just displays object agreement, the LSF version displays both subject and object agreement: ‘<sub>left</sub>TELL<sub>right</sub>’ indicates that the sign moves from the Sarkozy locus on the left to the Obama locus on the right). If *he* refers to Sarkozy, the signer points towards the Sarkozy locus on the left (‘👉<sub>left</sub>’); if *he* refers to Obama, the signer points towards the Obama locus on the right (‘👉<sub>right</sub>’).
 
 **(6)**
 
-SARKOZY 👆_{left} OBAMA 👆_{right} _{left}TELL_{right} ‘Sarkozy told Obama… a. 👉_{left} WILL WIN ELECTION. that he, Sarkozy, would win the election.’
+SARKOZY 👆<sub>left</sub> OBAMA 👆<sub>right</sub> <sub>left</sub>TELL<sub>right</sub> ‘Sarkozy told Obama… a. 👉<sub>left</sub> WILL WIN ELECTION. that he, Sarkozy, would win the election.’
 
 **b.**
 
-👉_{right} WILL WIN ELECTION. that he, Obama, would win the election.’
+👉<sub>right</sub> WILL WIN ELECTION. that he, Obama, would win the election.’
 
 [Short video clip of the sentence, no audio](https://youtu.be/4u8GoVjvn4g)
 
@@ -81,13 +82,13 @@ In sign language linguistics, signs are transcribed in capital letters, as was t
 
 **(7)**
 
-SARKOZY CL_{*b*} OBAMA CL_{*a*} *b*-TELL-*a* {IX-*b* / IX-*a*} WILL WIN ELECTION. ‘Sarkozy told Obama that he, {Sarkozy/Obama}, would win the election.’ (LSF 4, 235)
+SARKOZY CL<sub>*b*</sub> OBAMA CL<sub>*a*</sub> *b*-TELL-*a* {IX-*b* / IX-*a*} WILL WIN ELECTION. ‘Sarkozy told Obama that he, {Sarkozy/Obama}, would win the election.’ (LSF 4, 235)
 
 The ambiguity of quantified sentences such as (3) can also be removed in sign, as illustrated in an LSF sentence in (8).
 
 **(8)**
 
-DEPUTY_{*b*} SENATOR_{*a*} CL_{*b*}-CL_{*a*} IX-*b* *a*-TELL-*b* {IX-*a* / IX-*b*} WIN ELECTION ‘An MP_{*b*} told a senator_{*a*} that he_{*a*} / he_{*b*} (= the deputy) would win the election.’ (LSF 4, 233)
+DEPUTY<sub>*b*</sub> SENATOR<sub>*a*</sub> CL<sub>*b*</sub>-CL<sub>*a*</sub> IX-*b* *a*-TELL-*b* {IX-*a* / IX-*b*} WIN ELECTION ‘An MP<sub>*b*</sub> told a senator<sub>*a*</sub> that he<sub>*a*</sub> / he<sub>*b*</sub> (= the deputy) would win the election.’ (LSF 4, 233)
 
 In light of these data, the claim of Logical Visibility is that sign language loci (when used—for they need not be) are an overt realization of logical variables.
 
@@ -113,7 +114,7 @@ A temporal example appears in (9). In the first sentence, *SOMETIMES WIN* is sig
 
 **(9)**
 
-*Context:* Every week I play in a lottery. IX-1 [SOMETIMES WIN]_{*a*}. IX-*a*ʳᵉ IX-1 HAPPY. ‘Sometimes I win. Then I am happy.’ (ASL 7, 202)
+*Context:* Every week I play in a lottery. IX-1 [SOMETIMES WIN]<sub>*a*</sub>. IX-*a*ʳᵉ IX-1 HAPPY. ‘Sometimes I win. Then I am happy.’ (ASL 7, 202)
 
 Formally, *SOMETIMES* can be seen as an existential quantifier over temporal situations, so the first sentence is semantically existential: *there are situations in which I win*. The pointing sign thus displays cross-sentential anaphora, depending on a temporal existential quantifier that appears in a preceding sentence. A further point made by Chinese Sign Language (but not by the ASL example above) is that loci may be ordered on a temporal line, with the result that not just the loci but also their ordering can be made visible (Lin et al. 2021)[^lin-2021].
 
@@ -121,7 +122,7 @@ A related argument can be made about anaphoric reference to modal situations: in
 
 **(10)**
 
-FLU SPREAD. IX-1 POSSIBLE INFECTED_{*a*}. IX-*a*ʳᵉ IX-1 PROBLEM. ‘There was a flu outbreak. I might get infected. Then I have a problem.’ (ASL 7, 186)
+FLU SPREAD. IX-1 POSSIBLE INFECTED<sub>*a*</sub>. IX-*a*ʳᵉ IX-1 PROBLEM. ‘There was a flu outbreak. I might get infected. Then I have a problem.’ (ASL 7, 186)
 
 In sum, temporal and modal loci make two points. First, theory-neutrally, the pointing sign can have both the use of English pronouns and of temporal and modal readings of the word *then*, suggesting that a single system of reference underlies individual, temporal and modal reference. Second, on the assumption that loci are the overt realization of some logical variables, sign languages provide a morphological argument for the existence of temporal and modal variables alongside individual variables.
 
@@ -237,11 +238,7 @@ As in spoken language, it is possible to modulate some conventional words in an 
 
 Different iconic modulations of the sign *GROW* in ASL (*Picture credits:* M. Bonnet)
 
-|   |   | **Slow movement** | **Fast movement** |
-| --- | --- | --- | --- |
-| **Narrow endpoints** | ![two drawings of a human with the first showing their left hand clasping the clenched fist of the right in front of the upper chest region and the second with the two hands spread and separated horizontally but still in front of the chest.](../assets/sign-language-semantics/image012-crop.png) | small amount, slowly | small amount, quickly |
-| **Medium endpoints** | ![two drawings of a human with the first showing their left hand clasping the clenched fist of the right in front of the upper chest region and the second with the two hands spread and separated horizontally and in front of the shoulders.](../assets/sign-language-semantics/image013-crop.png) | medium amount, slowly | medium amount, quickly |
-| **Broad endpoints** | ![two drawings of a human with the first showing their left hand clasping the clenched fist of the right in front of the upper chest region and the second with the two hands spread and separated horizontally and far outside the chest region.](../assets/sign-language-semantics/image014-crop.png) | large amount, slowly | large amount, quickly |
+<table class="smaller"> <thead> <tr> <td></td> <td></td> <th><strong>Slow movement</strong></th> <th><strong>Fast movement</strong></th> </tr> </thead> <tbody> <tr> <th><strong>Narrow <br /> endpoints</strong></th> <td> <img src="../assets/sign-language-semantics/image012-crop.png" style="height:6em" alt="two drawings of a human with the first showing their left hand clasping the clenched fist of the right in front of the upper chest region and the second with the two hands spread and separated horizontally but still in front of the chest." /> </td> <td>small amount, <br /> slowly </td> <td>small amount, <br /> quickly</td> </tr> <tr> <th><strong>Medium <br /> endpoints</strong></th> <td> <img src="../assets/sign-language-semantics/image013-crop.png" style="height:6em" alt="two drawings of a human with the first showing their left hand clasping the clenched fist of the right in front of the upper chest region and the second with the two hands spread and separated horizontally and in front of the shoulders." /> </td> <td>medium amount, <br /> slowly</td> <td>medium amount, <br /> quickly</td> </tr> <tr> <th><strong>Broad <br /> endpoints</strong></th> <td> <img src="../assets/sign-language-semantics/image014-crop.png" style="height:6em" alt="two drawings of a human with the first showing their left hand clasping the clenched fist of the right in front of the upper chest region and the second with the two hands spread and separated horizontally and far outside the chest region." /> </td> <td>large amount, <br /> slowly</td> <td>large amount, <br /> quickly </td> </tr> </tbody> </table>
 
 In English, iconic modulations can arguably be at-issue and thus interpreted in the scope of grammatical operators. An example is the following sentence: *If the talk is loooong*, *I’ll leave before the end*. This means that if the talk is very long, I’ll leave before the end (but if it’s only moderately long, maybe not); here, the iconic contribution is interpreted in the scope of the *if-*clause, just like normal at-issue contributions. The iconic modulation of *GROW* has similarly been argued to be at-issue (Schlenker 2018b)[^schlenker-2018b]. (See Section 5.2 for further discussion on the at-issue vs. non-at-issue semantic contributions.)
 
@@ -360,11 +357,11 @@ Semantically, the difference between the two forms is that only the classifier g
 
 **(27)**
 
-HERE ANYTIME __ SAME-TIME TAKE-OFF, DANGEROUS. ‘Here, whenever ___ take off at the same time, there is danger.’ a. ⁷PLANE_{*a*} PLANE_{*b*} ‘two planes’
+HERE ANYTIME __ SAME-TIME TAKE-OFF, DANGEROUS. ‘Here, whenever ___ take off at the same time, there is danger.’ a. ⁷PLANE<sub>*a*</sub> PLANE<sub>*b*</sub> ‘two planes’
 
 **b.**
 
-⁷PLANE-cl_{*a*} PLANE-cl_{*b*} ‘two planes side by side/next to each other’
+⁷PLANE-cl<sub>*a*</sub> PLANE-cl<sub>*b*</sub> ‘two planes side by side/next to each other’
 
 (ASL, 35, 1916, 4 judgments; [short video clip of the sentences, no audio](https://youtu.be/Wyt1AsP6ASk))
 
@@ -372,13 +369,13 @@ To capture these differences, one can posit the following lexical entries for th
 
 **(28)**
 
-For a context *c*, time of evaluation *t* and world of evaluation *w*: a. PLANE, normal noun [[PLANE]] ^{*c,t,w*} = $\lambda x_{e}$ . plane'_{*t,w*}(*x*)
+For a context *c*, time of evaluation *t* and world of evaluation *w*: a. PLANE, normal noun [[PLANE]] <sup>*c,t,w*</sup> = $\lambda x_{e}$ . plane'<sub>*t,w*</sub>(*x*)
 
 **b.**
 
-PLANE-cl$_{\Phi}$, classifier predicate [token with phonetic realization *Φ*] [[PLANE-cl$_{\Phi}$]]^{*c,t,w*} = $\lambda x_{e}$ . plane'_{*t,w*}(x) and $\boldsymbol{\textbf{proj}(x, \pi_{c}, t, w) = \Phi}$
+PLANE-cl$_{\Phi}$, classifier predicate [token with phonetic realization *Φ*] [[PLANE-cl$_{\Phi}$]]<sup>*c,t,w*</sup> = $\lambda x_{e}$ . plane'<sub>*t,w*</sub>(x) and $\boldsymbol{\textbf{proj}(x, \pi_{c}, t, w) = \Phi}$
 
-Evaluation is relative to a context c that provides the viewpoint, $\pi_{c}$. In the lexical entry for the normal noun in (28a), *plane'_{t,w}* is a (metalanguage) predicate of individuals that applies to anything that is an airplane at *t* in *w*. The classifier predicate has the lexical entry in (28b). It has the same conventional component as the normal noun, but adds to it an (iconic) projective condition: for a token of the predicate *PLANE-cl* to be true of an object *x*, *x* should project onto this very token.
+Evaluation is relative to a context c that provides the viewpoint, $\pi_{c}$. In the lexical entry for the normal noun in (28a), *plane'<sub>t,w</sub>* is a (metalanguage) predicate of individuals that applies to anything that is an airplane at *t* in *w*. The classifier predicate has the lexical entry in (28b). It has the same conventional component as the normal noun, but adds to it an (iconic) projective condition: for a token of the predicate *PLANE-cl* to be true of an object *x*, *x* should project onto this very token.
 
 ### 4.3 Comparison and refinements
 
@@ -398,7 +395,7 @@ The interaction between iconic representations and the sentences they appear in 
 
 **(30)**
 
-always $\exists\pi$ there-is student person-walk-cl^{π}
+always $\exists\pi$ there-is student person-walk-cl<sup>π</sup>
 
 A second refinement pertains to the syntax. Across sign languages, classifier constructions have been shown to sometimes override the basic word order of the language; for instance, ASL normally has the default word order SVO (Subject Verb Object), but classifier predicates usually prefer preverbal objects instead. One possible explanation is that the non-standard syntax of classifiers arises at least in part from their iconic semantics; we revisit this point in Section 5.3.
 
@@ -512,20 +509,16 @@ On a theoretical level, the traditional view of human language as a discrete sys
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sign-language-semantics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sign-language-semantics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sign-language-semantics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sign-language-semantics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sign-language-semantics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sign-language-semantics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sign-language-semantics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sign-language-semantics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Cable, Seth, 2011, “[Understudied and Endangered Languages at the Semantics/Syntax Interface](http://ling50.mit.edu/wp-content/uploads/Cable-handout.pdf)” (slides), presented at 50 Years of Linguistics at MIT: A Scientific Reunion, 10 December 2011.
-- Ebert, Cornelia and Christian Ebert, 2014, “[Gestures, Demonstratives, and the Attributive/Referential Distinction](https://www.semanticsarchive.net/Archive/GJjYzkwN/EbertEbert-SPE-2014-slides.pdf)”, slides of talk at Semantics and Philosophy in Europe 7, ZAS, Berlin.
+* Cable, Seth, 2011, “[Understudied and Endangered Languages at the Semantics/Syntax Interface](http://ling50.mit.edu/wp-content/uploads/Cable-handout.pdf)” (slides), presented at 50 Years of Linguistics at MIT: A Scientific Reunion, 10 December 2011.
+* Ebert, Cornelia and Christian Ebert, 2014, “[Gestures, Demonstratives, and the Attributive/Referential Distinction](https://www.semanticsarchive.net/Archive/GJjYzkwN/EbertEbert-SPE-2014-slides.pdf)”, slides of talk at Semantics and Philosophy in Europe 7, ZAS, Berlin.
 
 ## Related Entries
 
-anaphora | innateness: and language | logical form | ontology, natural language | plural quantification | presupposition | quotation | semantics: dynamic | tense and aspect
+[anaphora](../a/anaphora.md) | [innateness: and language](../i/innateness-language.md) | [logical form](../l/logical-form.md) | [ontology, natural language](../n/natural-language-ontology.md) | [plural quantification](../p/plural-quant.md) | [presupposition](../p/presupposition.md) | [quotation](../q/quotation.md) | [semantics: dynamic](../d/dynamic-semantics.md) | [tense and aspect](../t/tense-aspect.md)
 
 ### Acknowledgments
 

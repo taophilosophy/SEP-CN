@@ -2,7 +2,7 @@
 
 > （《self-consciousness》词条补充材料，源：plato.stanford.edu/entries/self-consciousness/scepticism-indexicality.html）
 
-#### Supplement to Self-Consciousness
+## Supplement to Self-Consciousness
 
 ## Scepticism About Essential Indexicality & Agency
 

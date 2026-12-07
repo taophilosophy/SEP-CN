@@ -1,4 +1,5 @@
 # The Structure of Scientific Theories
+
 **First published Thu Mar 5, 2015; substantive revision Tue Dec 29, 2020**
 
 *Winther, Rasmus Grønfeldt*
@@ -89,13 +90,7 @@ The total domain language of science consists of two languages: the theoretical 
 
 Table 1 summarizes the Syntactic View’s account of theory structure:
 
-*Table 1*
-
-|   | ***Theory*** | ***Observation*** |   |
-| --- | --- | --- | --- |
-| Sentence Type | $T_S$ | $C_S$ | $O_S$ |
-| Term (or vocabulary) | Theoretical & logical | Theoretical, logical & observational | Observational & logical |
-| Language | $L_T$ | $L_T$ & $L_O$ | $L_O$ |
+<table> <caption>Table 1</caption> <tr> <td></td> <td colspan="2"><strong><em>Theory</em></strong></td> <td><strong><em>Observation</em></strong></td> </tr> <tr> <td>Sentence Type</td> <td>$T_S$</td> <td>$C_S$</td> <td>$O_S$</td> </tr> <tr> <td>Term (or vocabulary)</td> <td>Theoretical &amp; logical</td> <td>Theoretical, logical &amp; observational</td> <td>Observational &amp; logical</td> </tr> <tr> <td>Language</td> <td>$L_T$</td> <td>$L_T$ &amp; $L_O$</td> <td>$L_O$</td> </tr> </table>
 
 The salient divide is between theory and observation. Building on Table 1, there are three different levels of scientific knowledge, according to the Syntactic View:
 
@@ -387,11 +382,7 @@ The structure of scientific theories is a rich topic. Theorizing and modeling ar
 
 A table helps summarize general aspects of the three views’ analyses of the structure of scientific theories:
 
-|   | **Syntactic View** | **Semantic View** | **Pragmatic View** |
-| --- | --- | --- | --- |
-| Theory Structure | Uninterpreted axiomatic system | (i) State-space, (ii) Model-/set-theoretic | Internal and external pluralism |
-| Theory Interpretation | Correspondence rules | (i) Hierarchy of models, (ii) Similarity, (iii) Isomorphism | (i) Structure already inflected by practice, function, and application (ii) Pragmatic virtues |
-| Is theory interpretation an aspect of theory structure? | Yes | No | Yes, although the distinction is hard to make. |
+<table> <tr> <td style="width:25%;"></td> <td style="width:25%;"><strong>Syntactic View</strong></td> <td style="width:25%;"><strong>Semantic View</strong></td> <td style="width:25%;"><strong>Pragmatic View</strong></td> </tr> <tr> <td>Theory Structure</td> <td>Uninterpreted axiomatic system</td> <td>(i) State-space, <br /> (ii) Model-/set-theoretic</td> <td>Internal and external pluralism</td> </tr> <tr> <td>Theory Interpretation</td> <td>Correspondence rules</td> <td>(i) Hierarchy of models, <br /> (ii) Similarity, <br /> (iii) Isomorphism</td> <td>(i) Structure already inflected by practice, function, and application <br /> (ii) Pragmatic virtues</td> </tr> <tr> <td>Is theory interpretation an aspect of theory structure?</td> <td>Yes</td> <td>No</td> <td>Yes, although the distinction is hard to make.</td> </tr> </table>
 
 *Table 2.* General aspects of each view’s analysis of the structure of scientific theories.
 
@@ -405,24 +396,20 @@ How are these three views ultimately related? A standard philosophical move is t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=structure-scientific-theories). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/structure-scientific-theories/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=structure-scientific-theories&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/structure-scientific-theories/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=structure-scientific-theories" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/structure-scientific-theories/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=structure-scientific-theories&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/structure-scientific-theories/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Koellner, P., ms., “[Carnap on the Foundations of Logic and Mathematics](http://logic.harvard.edu/koellner/CFLM.pdf),” unpublished.
-- [Browse Philpapers on The Nature of Theories](http://philpapers.org/browse/the-nature-of-theories)
-- [Browse Philpapers on Theoretical Virtues](http://philpapers.org/browse/theoretical-virtues)
-- [Browser Philpapers on Models and Idealization](http://philpapers.org/browse/models-and-idealization)
-- [Evolution Resources from the National Academies](http://nationalacademies.org/evolution/index.html)
-- [Definitions of Fact, Theory, and Law in Scientific Work](http://ncse.com/evolution/education/definitions-fact-theory-law-scientific-work), National Center for Science Education (NCSE).
+* Koellner, P., ms., “[Carnap on the Foundations of Logic and Mathematics](http://logic.harvard.edu/koellner/CFLM.pdf),” unpublished.
+* [Browse Philpapers on The Nature of Theories](http://philpapers.org/browse/the-nature-of-theories)
+* [Browse Philpapers on Theoretical Virtues](http://philpapers.org/browse/theoretical-virtues)
+* [Browser Philpapers on Models and Idealization](http://philpapers.org/browse/models-and-idealization)
+* [Evolution Resources from the National Academies](http://nationalacademies.org/evolution/index.html)
+* [Definitions of Fact, Theory, and Law in Scientific Work](http://ncse.com/evolution/education/definitions-fact-theory-law-scientific-work), National Center for Science Education (NCSE).
 
 ## Related Entries
 
-Carnap, Rudolf | cognitive science | confirmation | Darwinism | empiricism: logical | feminist philosophy, interventions: epistemology and philosophy of science | Feyerabend, Paul | genetics: population | incommensurability: of scientific theories | Kuhn, Thomas | models in science | model theory | paradox: Skolem’s | physics: structuralism in | pragmatism | rationality: historicist theories of | reduction, scientific | science: theory and observation in | scientific explanation: 20th century theories | scientific explanation: causal approaches to | scientific realism | scientific representation | simulations in science | statistical physics: philosophy of statistical mechanics | structural realism | style: in mathematics | theoretical terms in science | underdetermination, of scientific theories | Vienna Circle
+[Carnap, Rudolf](../c/carnap.md) | [cognitive science](../c/cognitive-science.md) | [confirmation](../c/confirmation.md) | [Darwinism](../d/darwinism.md) | [empiricism: logical](../l/logical-empiricism.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [Feyerabend, Paul](../f/feyerabend.md) | [genetics: population](../p/population-genetics.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [models in science](../m/models-science.md) | [model theory](../m/model-theory.md) | [paradox: Skolem’s](../p/paradox-skolem.md) | [physics: structuralism in](../p/physics-structuralism.md) | [pragmatism](../p/pragmatism.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [reduction, scientific](../s/scientific-reduction.md) | [science: theory and observation in](../s/science-theory-observation.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific explanation: causal approaches to](../c/causal-explanation-science.md) | [scientific realism](../s/scientific-realism.md) | [scientific representation](../s/scientific-representation.md) | [simulations in science](../s/simulations-science.md) | [statistical physics: philosophy of statistical mechanics](../s/statphys-statmech.md) | [structural realism](../s/structural-realism.md) | [style: in mathematics](../m/mathematical-style.md) | [theoretical terms in science](../t/theoretical-terms-science.md) | [underdetermination, of scientific theories](../s/scientific-underdetermination.md) | [Vienna Circle](../v/vienna-circle.md)
 
 ### Acknowledgments
 
@@ -444,13 +431,13 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^bartha-2010]: Bartha, P.F.A., 2010, *By Parallel Reasoning: The Construction and Evaluation of Analogical Arguments*, New York: Oxford University Press
 
-[^bays-2014]: Bays, T., 2014, “Skolem’s Paradox”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/paradox-skolem/](https://plato.stanford.edu/archives/spr2014/entries/paradox-skolem/)>.
+[^bays-2014]: Bays, T., 2014, “Skolem’s Paradox”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/paradox-skolem/](../p/paradox-skolem.md)>.
 
 [^beatty-1981]: Beatty, J., 1981, “What’s Wrong with the Received View of Evolutionary Theory?” *PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association 1980*, (2): 397–426.
 
 [^bergstrom-2012]: Bergstrom, C. and L. Dugatkin, 2012, *Evolution*, New York: Norton.
 
-[^bird-2013]: Bird, A., 2013, “Thomas Kuhn”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/thomas-kuhn/](https://plato.stanford.edu/archives/fall2013/entries/thomas-kuhn/)>.
+[^bird-2013]: Bird, A., 2013, “Thomas Kuhn”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/thomas-kuhn/](../t/thomas-kuhn.md)>.
 
 [^blatti-2016]: Blatti, S. and S. Lapointe (eds.), 2016, *Ontology After Carnap*, Oxford: Oxford University Press.
 
@@ -508,7 +495,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^carus-2007]: Carus, A.W., 2007, *Carnap and Twentieth-Century Thought: Explication as Enlightenment*, Cambridge: Cambridge University Press.
 
-[^cat-2014]: Cat, J., 2014, “The Unity of Science”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/scientific-unity/](https://plato.stanford.edu/archives/win2014/entries/scientific-unity/)>.
+[^cat-2014]: Cat, J., 2014, “The Unity of Science”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/scientific-unity/](../s/scientific-unity.md)>.
 
 [^chakravartty-2001]: Chakravartty, A., 2001, “The Semantic or Model-Theoretic View of Theories and Scientific Realism,” *Synthese*, 127 (3): 325–345.
 
@@ -526,7 +513,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^creath-1987]: Creath, R., 1987, “The Initial Reception of Carnap’s Doctrine of Analyticity,” *Noûs*, 21 (4): 477–499.
 
-[^creath-2014]: –––, 2014, “Logical Empiricism”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/logical-empiricism/](https://plato.stanford.edu/archives/spr2014/entries/logical-empiricism/)>.
+[^creath-2014]: –––, 2014, “Logical Empiricism”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/logical-empiricism/](../l/logical-empiricism.md)>.
 
 [^crombie-1994]: Crombie, A.C., 1994, *Styles of Scientific Thinking in the European Tradition* (Volumes 1–3), London: Duckworth.
 
@@ -556,7 +543,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^downes-1992]: Downes, S., 1992, “The Importance of Models in Theorizing: A Deflationary Semantic View,” *PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association 1992*, (1): 142–153.
 
-[^downes-2014]: –––, “Heritability,” *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/heredity/](https://plato.stanford.edu/archives/spr2014/entries/heredity/)>.
+[^downes-2014]: –––, “Heritability,” *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/heredity/](../h/heredity.md)>.
 
 [^dreyfus-1986]: Dreyfus, H., 1986, “Why Studies of Human Capacities Modeled on Ideal Natural Science Can Never Achieve their Goal,” in *Rationality, Relativism, and the Human Sciences*, J. Margolis, M. Krausz, and R. Burian (eds.), Dordrecht: Martinus Nijhoff, pp. 3–22.
 
@@ -602,7 +589,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^friedman-2013]: –––, 2013, *Kant’s Construction of Nature: A Reading of the Metaphysical Foundations of Natural Science*, Cambridge: Cambridge University Press.
 
-[^frigg-2012]: Frigg, R. and S. Hartmann, 2012, “Models in Science”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2012/entries/models-science/](https://plato.stanford.edu/archives/fall2012/entries/models-science/)>.
+[^frigg-2012]: Frigg, R. and S. Hartmann, 2012, “Models in Science”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2012/entries/models-science/](../m/models-science.md)>.
 
 [^frigg-2011]: Frigg, R. and I. Votsis, 2011, “Everything You Always Wanted to Know about Structural Realism but Were Afraid to Ask,” *European Journal for Philosophy of Science*, 1 (2): 227–276.
 
@@ -686,13 +673,13 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^hodges-1997]: Hodges, W., 1997, *A Shorter Model Theory*, New York: Cambridge University Press.
 
-[^hodges-2013]: –––, 2013, “Model Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/model-theory/](https://plato.stanford.edu/archives/fall2013/entries/model-theory/)>.
+[^hodges-2013]: –––, 2013, “Model Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/model-theory/](../m/model-theory.md)>.
 
 [^hoffman-1980]: Hoffman, R., 1980, “Metaphor in Science,” in *Cognition and Figurative Language*, R. Honeck (ed.), Hillsdale: Lawrence Erlbaum Associates, pp. 393–423.
 
 [^holton-1988]: Holton, G., 1988, *Thematic Origins of Scientific Thought: Kepler to Einstein*, Cambridge, MA: Harvard University Press, 2ⁿᵈ edition.
 
-[^hookway-2013]: Hookway, C., 2013, “Pragmatism”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/pragmatism/](https://plato.stanford.edu/archives/win2013/entries/pragmatism/)>.
+[^hookway-2013]: Hookway, C., 2013, “Pragmatism”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/pragmatism/](../p/pragmatism.md)>.
 
 [^hull-1975]: Hull, D., 1975, “Central Subjects and Historical Narratives,” *History & Theory*, 14 (3): 253–274.
 
@@ -718,7 +705,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^kuhn-1977]: –––, 1977, “Objectivity, Value Judgment, and Theory Choice,” in *The Essential Tension: Selected Studies in Scientific Tradition and Change*, T.S. Kuhn (ed.), Chicago: University of Chicago Press, pp. 320–339.
 
-[^ladyman-2014]: Ladyman, J., 2014, “Structural Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/structural-realism/](https://plato.stanford.edu/archives/spr2014/entries/structural-realism/)>.
+[^ladyman-2014]: Ladyman, J., 2014, “Structural Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/structural-realism/](../s/structural-realism.md)>.
 
 [^ladyman-2011]: Ladyman, J., O. Bueno, M. Suárez, and B. van Fraassen, 2011, “Scientific Representation: A Long Journey from Pragmatics to Pragmatics,” *Metascience*, 20 (3): 417–442.
 
@@ -768,7 +755,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^lutz-2017]: –––, 2017, What “Was the Syntax-Semantics Debate in the Philosophy of Science About?,” *Philosophy and Phenomenological Research*, 95 (2): 319–352.
 
-[^mancosu-2010]: Mancosu, P., 2010, “Mathematical Style”, *The Stanford Encyclopedia of Philosophy* (Spring 2010 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/mathematical-style/](https://plato.stanford.edu/archives/spr2010/entries/mathematical-style/)>.
+[^mancosu-2010]: Mancosu, P., 2010, “Mathematical Style”, *The Stanford Encyclopedia of Philosophy* (Spring 2010 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/mathematical-style/](../m/mathematical-style.md)>.
 
 [^margenau-1950]: Margenau, H., 1950, *The Nature of Physical Reality: A Philosophy of Modern Physics*, New York: McGraw-Hill.
 
@@ -778,7 +765,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^martínez-2014]: –––, 2014, “Technological Scaffolds for Culture and Cognition,” in *Developing Scaffolds in Evolution, Culture and Cognition*, L. Caporael, J. Griesemer, and W. Wimsatt (eds.), Cambridge, MA: MIT Press, pp. 249–264.
 
-[^matheson-2014]: Matheson, C. and J. Dallmann, 2014, “Historicist Theories of Scientific Rationality”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/rationality-historicist/](https://plato.stanford.edu/archives/fall2014/entries/rationality-historicist/)>.
+[^matheson-2014]: Matheson, C. and J. Dallmann, 2014, “Historicist Theories of Scientific Rationality”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/rationality-historicist/](../r/rationality-historicist.md)>.
 
 [^mckinsey-1953]: McKinsey, J.C.C., A.C. Sugar, and P. Suppes, 1953, “Axiomatic Foundations of Classical Particle Mechanics,” *Journal of Rational Mechanics and Analysis*, 2 (2): 253–272.
 
@@ -806,7 +793,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^nolte-2010]: Nolte, D.D., 2010, “The Tangled Tale of Phase Space,” *Physics Today*, April: 33–38.
 
-[^okasha-2012]: Okasha, S., 2012, “Population Genetics”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2012/entries/population-genetics/](https://plato.stanford.edu/archives/fall2012/entries/population-genetics/)>.
+[^okasha-2012]: Okasha, S., 2012, “Population Genetics”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2012/entries/population-genetics/](../p/population-genetics.md)>.
 
 [^oppenheimer-1956]: Oppenheimer, J.R., 1956, “Analogy in Science,” *American Psychologist*, 11 (3): 127–135.
 
@@ -822,7 +809,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^pritchard-2000]: Pritchard J.K., M. Stephens, and P. Donnelly, 2000, “Inference of Population Structure Using Multilocus Genotype Data,” *Genetics*, 155 (2): 945–959.
 
-[^preston-2012]: Preston, J., 2012, “Paul Feyerabend”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/feyerabend/](https://plato.stanford.edu/archives/win2012/entries/feyerabend/)>.
+[^preston-2012]: Preston, J., 2012, “Paul Feyerabend”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/feyerabend/](../f/feyerabend.md)>.
 
 [^przełęcki-1969]: Przełęcki, M., 1969, *The Logic of Empirical Theories*, London: Routledge & Kegan Paul.
 
@@ -864,7 +851,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^schlick-1934]: –––, 1934, “Über das Fundament der Erkenntnis,” *Erkenntnis*, 4 (1): 79–99.
 
-[^schmidt-2014]: Schmidt, H.-J., 2014, “Structuralism in Physics”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/physics-structuralism/](https://plato.stanford.edu/archives/spr2014/entries/physics-structuralism/)>.
+[^schmidt-2014]: Schmidt, H.-J., 2014, “Structuralism in Physics”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/physics-structuralism/](../p/physics-structuralism.md)>.
 
 [^shapin-1985]: Shapin, S. and S. Schaffer, 1985, *Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life*, Princeton: Princeton University Press.
 
@@ -912,7 +899,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^suppes-2002]: –––, 2002, *Representation and Invariance of Scientific Structures*, Stanford, CA: CSLI Publications.
 
-[^swoyer-2014]: Swoyer, C., 2014, “Relativism”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/relativism/](https://plato.stanford.edu/archives/win2014/entries/relativism/)>.
+[^swoyer-2014]: Swoyer, C., 2014, “Relativism”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/relativism/](../r/relativism.md)>.
 
 [^thompson-1989]: Thompson, P., 1989, *The Structure of Biological Theories*, Albany: SUNY Press.
 
@@ -928,7 +915,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^tversky-1977]: Tversky, A., 1977, “Features of Similarity,” *Psychological Review*, 84 (4): 327–352.
 
-[^uebel-2014]: Uebel, T., 2014, “Vienna Circle”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/vienna-circle/](https://plato.stanford.edu/archives/spr2014/entries/vienna-circle/)>.
+[^uebel-2014]: Uebel, T., 2014, “Vienna Circle”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/vienna-circle/](../v/vienna-circle.md)>.
 
 [^benthem-2012]: van Benthem J., 2012, “The Logic of Empirical Theories Revisited,” *Synthese*, 186 (3): 775–792.
 
@@ -944,7 +931,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^fraassen-2008]: –––, 2008, *Scientific Representation: Paradoxes of Perspective*, New York: Oxford University Press.
 
-[^riel-2014]: van Riel, R. and R. Van Gulick, 2014, “Scientific Reduction”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/scientific-reduction/](https://plato.stanford.edu/archives/sum2014/entries/scientific-reduction/)>.
+[^riel-2014]: van Riel, R. and R. Van Gulick, 2014, “Scientific Reduction”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/scientific-reduction/](../s/scientific-reduction.md)>.
 
 [^van-1976]: Van Valen, L., 1976, “Domains, Deduction, the Predictive Method, and Darwin,” *Evolutionary Theory*, 1: 231–245.
 
@@ -996,6 +983,6 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^wright-1969]: Wright, S., 1969, *Evolution and the Genetics of Populations: A Treatise in Four Volumes* (Volume 2: The Theory of Gene Frequencies), Chicago: University of Chicago Press.
 
-[^zach-2009]: Zach, R., 2009, “Hilbert’s Program”, *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/hilbert-program/](https://plato.stanford.edu/archives/spr2009/entries/hilbert-program/)>.
+[^zach-2009]: Zach, R., 2009, “Hilbert’s Program”, *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/hilbert-program/](../h/hilbert-program.md)>.
 
 [^ziman-2000]: Ziman, J., 2000, *Real Science: What It Is, and What It Means*, Cambridge: Cambridge University Press.

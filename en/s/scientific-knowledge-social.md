@@ -1,4 +1,5 @@
 # The Social Dimensions of Scientific Knowledge
+
 **First published Fri Apr 12, 2002; substantive revision Fri Jan 24, 2025**
 
 *Longino, Helen*
@@ -165,11 +166,7 @@ Partly in response to the work of scholars in the social studies of science, par
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-knowledge-social). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scientific-knowledge-social/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scientific-knowledge-social&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scientific-knowledge-social/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-knowledge-social" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scientific-knowledge-social/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scientific-knowledge-social&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scientific-knowledge-social/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -177,7 +174,7 @@ Partly in response to the work of scholars in the social studies of science, par
 
 ## Related Entries
 
-contextualism-epistemic | epistemology: evolutionary | epistemology: social | ethics: environmental | feminist philosophy, interventions: epistemology and philosophy of science | feminist philosophy, topics: perspectives on science | Kuhn, Thomas | Mill, John Stuart | naturalism | Peirce, Charles Sanders | Popper, Karl | pragmatism | Quine, Willard Van Orman | rationality: historicist theories of | science: unity of | scientific objectivity | scientific revolutions | testimony: epistemological problems of
+contextualism-epistemic | [epistemology: evolutionary](../e/epistemology-evolutionary.md) | [epistemology: social](../e/epistemology-social.md) | [ethics: environmental](../e/ethics-environmental.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, topics: perspectives on science](../f/feminist-science.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [Mill, John Stuart](../m/mill.md) | [naturalism](../n/naturalism.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Popper, Karl](../p/popper.md) | [pragmatism](../p/pragmatism.md) | [Quine, Willard Van Orman](../q/quine.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [science: unity of](../s/scientific-unity.md) | [scientific objectivity](../s/scientific-objectivity.md) | [scientific revolutions](../s/scientific-revolutions.md) | [testimony: epistemological problems of](../t/testimony-episprob.md)
 
 [^andersen-2023]: Andersen, Holly K. and Sandra Mitchell (eds.), 2023. *The Pragmatist Challenge: Pragmatist Metaphysics for Philosophy of Science*, New York: Oxford University Press.
 
@@ -365,9 +362,9 @@ contextualism-epistemic | epistemology: evolutionary | epistemology: social | et
 
 [^lee-2013]: Lee, Carole J., Cassidy R. Sugimoto, Guo Zhang, and Blaise Cronin, 2013, “Bias in Peer Review,” *Journal of the American Society for Information Science and Technology*, 64(1): 2–17.
 
-[^leonard-2023]: Leonard, Nick, 2023, “Epistemological Problems of Testimony,” *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/testimony-episprob/](https://plato.stanford.edu/archives/spr2023/entries/testimony-episprob/)>.
+[^leonard-2023]: Leonard, Nick, 2023, “Epistemological Problems of Testimony,” *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/testimony-episprob/](../t/testimony-episprob.md)>.
 
-[^leonelli-2020]: Leonelli, Sabina. 2020. “Scientific Research and Big Data”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/science-big-data/](https://plato.stanford.edu/archives/sum2020/entries/science-big-data/)>.
+[^leonelli-2020]: Leonelli, Sabina. 2020. “Scientific Research and Big Data”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/science-big-data/](../s/science-big-data.md)>.
 
 [^leonelli-2023]: –––, 2023. *Open Science*, Cambridge: Cambridge University Press.
 
@@ -393,7 +390,7 @@ contextualism-epistemic | epistemology: evolutionary | epistemology: social | et
 
 [^ludwig-2018]: Ludwig, David, and Luana Poliseli, 2018. “Relating Traditional and Academic Ecological Knowledge,” *Biology and Philosophy*, 33: 43. doi:10.1007/s10539-018-9655-x.
 
-[^ludwig-2020]: Ludwig, David, and Stéphanie Ruphy, 2020 “Scientific Pluralism”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/scientific-pluralism/](https://plato.stanford.edu/archives/fall2024/entries/scientific-pluralism/)>.
+[^ludwig-2020]: Ludwig, David, and Stéphanie Ruphy, 2020 “Scientific Pluralism”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/scientific-pluralism/](../s/scientific-pluralism.md)>.
 
 [^massimi-2022]: Massimi, Michela, 2022. *Perspectival Realism*, Oxford: Oxford University Press.
 

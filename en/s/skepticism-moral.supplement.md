@@ -2,7 +2,7 @@
 
 > （《skepticism-moral》词条补充材料，源：plato.stanford.edu/entries/skepticism-moral/supplement.html）
 
-#### Supplement to Moral Skepticism
+## Supplement to Moral Skepticism
 
 ## Practical Moral Skepticism
 

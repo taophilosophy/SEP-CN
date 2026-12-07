@@ -1,4 +1,5 @@
 # Song-Ming Confucianism
+
 **First published Thu Mar 19, 2020; substantive revision Wed Apr 30, 2025**
 
 *Tiwald, Justin*
@@ -161,20 +162,16 @@ In certain respects it is unsurprising that Song-Ming Confucianism has loomed so
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=song-ming-confucianism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/song-ming-confucianism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=song-ming-confucianism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/song-ming-confucianism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=song-ming-confucianism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/song-ming-confucianism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=song-ming-confucianism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/song-ming-confucianism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Neo-Confucianism](https://neo-confucianism.com/), a blog and support website for *Neo-Confucianism: A Philosophical Introduction*
-- [Song-Ming Neo-Confucianism](https://philpapers.org/browse/song-ming-neo-confucianism), a bibliography at PhilPapers.org, maintained by JeeLoo Liu
+* [Neo-Confucianism](https://neo-confucianism.com/), a blog and support website for *Neo-Confucianism: A Philosophical Introduction*
+* [Song-Ming Neo-Confucianism](https://philpapers.org/browse/song-ming-neo-confucianism), a bibliography at PhilPapers.org, maintained by JeeLoo Liu
 
 ## Related Entries
 
-Chinese Philosophy: Chan Buddhism | Chinese Philosophy: epistemology | Chinese Philosophy: ethics | Chinese Philosophy: Qing philosophy | Chinese Philosophy: social and political thought | Mencius | Wang Yangming | Zhu Xi
+[Chinese Philosophy: Chan Buddhism](../b/buddhism-chan.md) | [Chinese Philosophy: epistemology](../c/chinese-epistemology.md) | [Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: Qing philosophy](../q/qing-philosophy.md) | [Chinese Philosophy: social and political thought](../c/chinese-social-political.md) | [Mencius](../m/mencius.md) | [Wang Yangming](../w/wang-yangming.md) | [Zhu Xi](../z/zhu-xi.md)
 
 ### Acknowledgments
 

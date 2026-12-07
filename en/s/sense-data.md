@@ -1,4 +1,5 @@
 # Sense Data
+
 **First published Mon Aug 2, 2021; substantive revision Thu Aug 13, 2026**
 
 *Hatfield, Gary*
@@ -356,19 +357,15 @@ Theories that distinguish impoverished sense perception from object perception a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sense-data). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sense-data/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sense-data&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sense-data/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sense-data" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sense-data/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sense-data&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sense-data/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [“Sense-Data”, Internet Encyclopedia of Philosophy](https://iep.utm.edu/sense-da/#H2)
+* [“Sense-Data”, Internet Encyclopedia of Philosophy](https://iep.utm.edu/sense-da/#H2)
 
 ## Related Entries
 
-Ayer, Alfred Jules | Broad, Charlie Dunbar | Carnap, Rudolf | color | Hume, David | idealism | intentionality | knowledge: by acquaintance vs. description | mental representation | Moore, George Edward | neutral monism | perception: epistemological problems of | perception: the contents of | perception: the problem of | Price, Henry Habberley | qualia | realism | Reid, Thomas | Russell, Bertrand | Sellars, Wilfrid
+[Ayer, Alfred Jules](../a/ayer.md) | [Broad, Charlie Dunbar](../b/broad.md) | [Carnap, Rudolf](../c/carnap.md) | [color](../c/color.md) | [Hume, David](../h/hume.md) | [idealism](../i/idealism.md) | [intentionality](../i/intentionality.md) | [knowledge: by acquaintance vs. description](../k/knowledge-acquaindescrip.md) | [mental representation](../m/mental-representation.md) | [Moore, George Edward](../m/moore.md) | [neutral monism](../n/neutral-monism.md) | [perception: epistemological problems of](../p/perception-episprob.md) | [perception: the contents of](../p/perception-contents.md) | [perception: the problem of](../p/perception-problem.md) | [Price, Henry Habberley](../p/price.md) | [qualia](../q/qualia.md) | [realism](../r/realism.md) | [Reid, Thomas](../r/reid.md) | [Russell, Bertrand](../r/russell.md) | [Sellars, Wilfrid](../s/sellars.md)
 
 ### Acknowledgments
 
@@ -460,7 +457,7 @@ and ultimately endorses (1994, ch. 7; further elaboration in 2022, 33–34).
 
 [^chisholm-1957]: Chisholm, Roderick M., 1957, *Perceiving: A Philosophical Study*, Ithaca, NY: Cornell University Press.
 
-[^crane-2015]: Crane, Tim and Craig French, 2015 [2021], “The Problem of Perception”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/perception-problem/](https://plato.stanford.edu/archives/spr2021/entries/perception-problem/)>
+[^crane-2015]: Crane, Tim and Craig French, 2015 [2021], “The Problem of Perception”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/perception-problem/](../p/perception-problem.md)>
 
 [^descartes-1637]: Descartes, René, 1637 [1965], *La Dioptrique*, in *Discours de la methode pour bien conduire sa raison, & chercher la verité dans les sciences, plus La Dioptrique, Les Meteores, et La Geometrie*, Leiden: Maire. [[*La Dioptrique* available online](https://classiques.uqam.ca/classiques/Descartes/dioptrique/dioptrique.html)] Translated as *Discourse on the Method, Optics, Geometry, and Meterology*, Paul J. Olscamp (ed. and trans.), Indianapolis: Bobbs-Merrill, 1965.
 
@@ -510,7 +507,7 @@ and ultimately endorses (1994, ch. 7; further elaboration in 2022, 33–34).
 
 [^jackson-1977]: Jackson, Frank, 1977, *Perception: A Representative Theory*, Cambridge: Cambridge University Press.
 
-[^jacob-2003]: Jacob, Pierre, 2003 [2019], “Intentionality”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/intentionality/](https://plato.stanford.edu/archives/win2019/entries/intentionality/)>.
+[^jacob-2003]: Jacob, Pierre, 2003 [2019], “Intentionality”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/intentionality/](../i/intentionality.md)>.
 
 [^james-1887]: James, William, 1887, “The Perception of Space (I)”, *Mind*, old series 12(45): 1–30. doi:10.1093/mind/os-12.45.1
 
@@ -522,7 +519,7 @@ and ultimately endorses (1994, ch. 7; further elaboration in 2022, 33–34).
 
 [^köhler-1929]: Köhler, Wolfgang, 1929 [1947], *Gestalt Psychology*, New York: Liveright. Second edition, 1947.
 
-[^leitgeb-2020]: Leitgeb, Hannes and André Carus, 2020, “Rudolf Carnap”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/carnap/](https://plato.stanford.edu/archives/fall2020/entries/carnap/)>.
+[^leitgeb-2020]: Leitgeb, Hannes and André Carus, 2020, “Rudolf Carnap”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/carnap/](../c/carnap.md)>.
 
 [^lewis-1929]: Lewis, Clarence Irving, 1929, *Mind and the World-Order: Outline of a Theory of Knowledge*, New York: Charles Scribner’s Sons. [[*Mind and the World-Order* available online](https://archive.org/details/mindtheworldorde007547mbp/page/n17/mode/2up)]
 
@@ -558,7 +555,7 @@ and ultimately endorses (1994, ch. 7; further elaboration in 2022, 33–34).
 
 [^newton-1718]: Newton, Isaac, 1718, *Opticks: Or, A Treatise of the Reflections, Refractions, Inflections and Colours of Light*, second edition, London: Innys.
 
-[^nichols-2014]: Nichols, Ryan and Gideon Yaffe, 2014 [2016], “Thomas Reid”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/reid/](https://plato.stanford.edu/archives/win2016/entries/reid/)>.
+[^nichols-2014]: Nichols, Ryan and Gideon Yaffe, 2014 [2016], “Thomas Reid”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/reid/](../r/reid.md)>.
 
 [^noë-2004]: Noë, Alva, 2004, *Action in Perception*, Cambridge, MA: MIT Press.
 

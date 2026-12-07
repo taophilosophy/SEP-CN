@@ -2,7 +2,7 @@
 
 > （《substance》词条补充材料，源：plato.stanford.edu/entries/substance/wiggins.html）
 
-#### Supplement to Substance
+## Supplement to Substance
 
 ## Wiggins, Substances, and Sortals
 
@@ -42,6 +42,6 @@ We saw, briefly, in section 3.3.1, why Wiggins and Ayers think as they do. Altho
 
 How might we choose between sortalism and somatism? The dispute between them can seem difficult to pin down. Perhaps an irenic compromise is possible. Metaphysically, this compromise favours the somatist, but seems to give the sortalist everything he should want. The principle of the compromise is that Wiggins’s formal argument is correct: and hence it is necessarily true that Relative Identity is not possible. But it is only a contingent truth that the terms that can substitute for *F* in his formal proof are generally—but not always—sortals of an Aristotelian kind. Anything can be substituted for *F* that picks the object out as a unified body.
 
-Take Wiggins’s formula, *a* =_{*F*} *b*, where it is assumed that the *F* is a material object (not God or a spirit etc). The following theses might plausibly be maintained.
+Take Wiggins’s formula, *a* =<sub>*F*</sub> *b*, where it is assumed that the *F* is a material object (not God or a spirit etc). The following theses might plausibly be maintained.
 
 The account given in these five points has the advantage that it is compatible with the fact that most identities involving reidentification are categorisable under sortals, but that there are other cases—such as ‘piece of…’, ‘hunk of…’—where this is not so. It also avoids the need to employ the ‘“is” of constitution’ to link sortals and particulars, like lumps and hunks, rather than just mass terms, such as ‘clay’ or ‘gold’. The case where the lump and the sortally individuated object do not coincide, applies only to some problematic artefactual cases, and in those cases the sortal name of the artefact will not be suitable substitute for *F*, but the ‘lump’ expression will be. In that way, it will be possible to avoid the need to have two material objects in the same place.

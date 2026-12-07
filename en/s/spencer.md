@@ -1,4 +1,5 @@
 # Herbert Spencer
+
 **First published Sun Dec 15, 2002; substantive revision Thu Nov 5, 2026**
 
 *Weinstein, David*
@@ -147,22 +148,18 @@ Spencer’s utilitarianism also has much to recommend for it simply for its much
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spencer). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spencer/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spencer&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/spencer/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spencer" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spencer/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spencer&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/spencer/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Herbert Spencer](http://www.victorianweb.org/philosophy/spencer/spencer.html) (by William Sweet from The Victorian Web)
-- [The Development of Herbert Spencer’s Concept of Evolution](https://web.archive.org/web/20161106150535/http://www.human-nature.com/rmyoung/papers/spencer1.html) (by Robert M. Young)
-- [Jean-Baptiste Lamarck](http://www.victorianweb.org/science/lamarck1.html) (from The Victorian Web)
-- [The History of Phrenology on the Web](http://www.historyofphrenology.org.uk/), by John van Wyhe (National University of Singapore).
+* [Herbert Spencer](http://www.victorianweb.org/philosophy/spencer/spencer.html) (by William Sweet from The Victorian Web)
+* [The Development of Herbert Spencer’s Concept of Evolution](https://web.archive.org/web/20161106150535/http://www.human-nature.com/rmyoung/papers/spencer1.html) (by Robert M. Young)
+* [Jean-Baptiste Lamarck](http://www.victorianweb.org/science/lamarck1.html) (from The Victorian Web)
+* [The History of Phrenology on the Web](http://www.historyofphrenology.org.uk/), by John van Wyhe (National University of Singapore).
 
 ## Related Entries
 
-Bentham, Jeremy | consequentialism | consequentialism: rule | Darwinism | evolution | evolution: concept before Darwin | liberalism | Mill, John Stuart | Sidgwick, Henry | sociobiology
+[Bentham, Jeremy](../b/bentham.md) | [consequentialism](../c/consequentialism.md) | [consequentialism: rule](../c/consequentialism-rule.md) | [Darwinism](../d/darwinism.md) | [evolution](../e/evolution.md) | [evolution: concept before Darwin](../e/evolution-before-darwin.md) | [liberalism](../l/liberalism.md) | [Mill, John Stuart](../m/mill.md) | [Sidgwick, Henry](../s/sidgwick.md) | [sociobiology](../s/sociobiology.md)
 
 ## Notes（原文脚注）
 

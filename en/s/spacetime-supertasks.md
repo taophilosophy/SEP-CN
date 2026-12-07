@@ -1,4 +1,5 @@
 # Supertasks
+
 **First published Tue Apr 5, 2016; substantive revision Tue May 31, 2022**
 
 *Manchak, JB, Roberts, Bryan W.*
@@ -17,7 +18,7 @@ One might take such unusual results as evidence against the possibility of super
 
 ### 1.1 Missing final and initial steps: The Zeno walk
 
-Supertasks often lack a final or initial step. A famous example is the first of Zeno’s Paradoxes, the Paradox of the Dichotomy. The runner Achilles begins at the starting line of a track and runs ½ of the distance to the finish line. He then runs half of the remaining distance, or ¼ of the total. He then runs half the remaining distance again, or ⅛ of the total. And he continues in this way ad infinitum, getting ever-closer to the finish line (Figure 1.1.1). But there is no final step in this task.
+Supertasks often lack a final or initial step. A famous example is the first of [Zeno’s Paradoxes](../p/paradox-zeno.md), the Paradox of the Dichotomy. The runner Achilles begins at the starting line of a track and runs ½ of the distance to the finish line. He then runs half of the remaining distance, or ¼ of the total. He then runs half the remaining distance again, or ⅛ of the total. And he continues in this way ad infinitum, getting ever-closer to the finish line (Figure 1.1.1). But there is no final step in this task.
 
 ![The Zeno Dichotomy supertask](../assets/spacetime-supertasks/fig111.gif)
 
@@ -114,8 +115,8 @@ but not both. The example thus seems to require a physical quantity to be discon
 
 A variation of the Littlewood-Ross example has been posed as a puzzle for decision theory by Barrett and Arntzenius (1999, 2002). They propose a game involving an infinite number of \$1 bills, each numbered by a serial number 1, 2, 3, …, and in which a person begins with \$0. The person must then choose between the following two options.
 
-- Option A: accept \$1; or
-- Option B: first accept \$2^{*n*+1}, where *n* is the number of times the offer has been made, and then return whatever bill the player holds with the smallest serial number.
+* Option A: accept \$1; or
+* Option B: first accept \$2<sup>*n*+1</sup>, where *n* is the number of times the offer has been made, and then return whatever bill the player holds with the smallest serial number.
 
 At each finite stage of the game it appears to be rational to choose Option B. For example, at stage *n*=1 Option B returns \$3, while Option A returns \$1. At stage *n*=2 Option B returns \$7 while Option A returns \$1. And so on.
 
@@ -279,20 +280,16 @@ We conclude with one final potential problem which threatens to render all Malam
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spacetime-supertasks). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spacetime-supertasks/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spacetime-supertasks&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/spacetime-supertasks/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spacetime-supertasks" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spacetime-supertasks/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spacetime-supertasks&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/spacetime-supertasks/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Malament, D., 2009, “[Note on Carnap’s ‘On the Dependence of the Properties of Space Upon Those of Time’”](http://philsci-archive.pitt.edu/4909/), unpublished manuscript, PhilSci-Archive.
-- Laraudogoitia, Jon Pérez, “Supertasks,” *Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/spacetime-supertasks/](https://plato.stanford.edu/archives/spr2016/entries/spacetime-supertasks/)>. [This was the previous entry on supertasks in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spacetime-supertasks).]
+* Malament, D., 2009, “[Note on Carnap’s ‘On the Dependence of the Properties of Space Upon Those of Time’”](http://philsci-archive.pitt.edu/4909/), unpublished manuscript, PhilSci-Archive.
+* Laraudogoitia, Jon Pérez, “Supertasks,” *Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/spacetime-supertasks/](../s/spacetime-supertasks.md)>. [This was the previous entry on supertasks in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spacetime-supertasks).]
 
 ## Related Entries
 
-Church-Turing Thesis | computability and complexity | computation: in physical systems | determinism: causal | truth: revision theory of | Zeno of Elea: Zeno’s paradoxes
+[Church-Turing Thesis](../c/church-turing.md) | [computability and complexity](../c/computability.md) | [computation: in physical systems](../c/computation-physicalsystems.md) | [determinism: causal](../d/determinism-causal.md) | [truth: revision theory of](../t/truth-revision.md) | [Zeno of Elea: Zeno’s paradoxes](../p/paradox-zeno.md)
 
 [^andréka-2018]: Andréka, H., Madarász, J., Németi, I., Németi, P. and G. Székely, 2018, “Relativistic Computation”, in M. Cuffaro and S. Fletcher (eds.), *Physical Perspectives on Computation, Computational Perspectives on Physics*, Cambridge: Cambridge University Press, 195–215.
 
@@ -332,7 +329,7 @@ Church-Turing Thesis | computability and complexity | computation: in physical s
 
 [^carl-2010]: Carl, M., Fischbach, T., Koepke, P., Miller, R., Nasfi, M. and Weckbecker, G., 2010, “The basic theory of infinite time register machines”, *Archive for Mathematical Logic* 49(2): 249–273.
 
-[^copeland-2015]: Copeland, B. J., 2015, “The Church-Turing Thesis”, The Stanford Encyclopedia of Philosophy (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/church-turing/](https://plato.stanford.edu/archives/sum2015/entries/church-turing/)>.
+[^copeland-2015]: Copeland, B. J., 2015, “The Church-Turing Thesis”, The Stanford Encyclopedia of Philosophy (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/church-turing/](../c/church-turing.md)>.
 
 [^deolalikar-2005]: Deolalikar, V., Hamkins, J.D. and Schindler, R., 2005, “P ≠ NP ∩ co-NP for infinite time Turing machines”, *Journal of Logic and Computation*, 15(5): 577–592.
 
@@ -350,7 +347,7 @@ Church-Turing Thesis | computability and complexity | computation: in physical s
 
 [^earman-1996]: –––, 1996, “Infinite Pains: the Trouble with Supertasks”, in A. Morton and S. Stich (eds), *Benacerraf and His Critics*, Oxford: Blackwell, 231–261.
 
-[^earman-2016]: Earman, J., Wüthrich, C., and J. Manchak, 2016, “Time Machines”, The Stanford Encyclopedia of Philosophy (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/time-machine/](https://plato.stanford.edu/archives/win2016/entries/time-machine/)>.
+[^earman-2016]: Earman, J., Wüthrich, C., and J. Manchak, 2016, “Time Machines”, The Stanford Encyclopedia of Philosophy (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/time-machine/](../t/time-machine.md)>.
 
 [^etesi-2002]: Etesi, G. and I. Németi, 2002, “Non-Turing Computations Via Malament-Hogarth Space-Times”, *International Journal of Theoretical Physics*, 41: 341–370.
 
@@ -376,7 +373,7 @@ Church-Turing Thesis | computability and complexity | computation: in physical s
 
 [^hogarth-1994]: Hogarth, M., 1994, “Non-Turing Computers and Non-Turing Computability”, *PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association*, 1: 126–138.
 
-[^immerman-2016]: Immerman, N., 2016, “Computability and Complexity”, The Stanford Encyclopedia of Philosophy (Spring 2016 Edition), Edward N. Zalta (ed.), forthcoming URL = <[https://plato.stanford.edu/archives/spr2016/entries/computability/](https://plato.stanford.edu/archives/spr2016/entries/computability/)>.
+[^immerman-2016]: Immerman, N., 2016, “Computability and Complexity”, The Stanford Encyclopedia of Philosophy (Spring 2016 Edition), Edward N. Zalta (ed.), forthcoming URL = <[https://plato.stanford.edu/archives/spr2016/entries/computability/](../c/computability.md)>.
 
 [^koepke-2005]: Koepke, P., 2005, “Turing computations on ordinals” *Bulletin of Symbolic Logic*, 11(3): 377–397.
 
@@ -388,7 +385,7 @@ Church-Turing Thesis | computability and complexity | computation: in physical s
 
 [^koepke-2009-2]: Koepke, P. and Seyfferth, B., 2009, “Ordinal machines and admissible recursion theory”, *Annals of Pure and Applied Logic*, 160(3): 310–318.
 
-[^kremer-2015]: Kremer, P., 2015, “The Revision Theory of Truth”, The Stanford Encyclopedia of Philosophy (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/truth-revision/](https://plato.stanford.edu/archives/sum2015/entries/truth-revision/)>.
+[^kremer-2015]: Kremer, P., 2015, “The Revision Theory of Truth”, The Stanford Encyclopedia of Philosophy (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/truth-revision/](../t/truth-revision.md)>.
 
 [^kühnberger-2005]: Kühnberger, K.-U., Löwe, B., Möllerfeld, M. and Welch, P.D., 2005, “Comparing inductive and circular definitions: parameters, complexities and games”, *Studia Logica*, 81: 79–98.
 

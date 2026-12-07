@@ -1,4 +1,5 @@
 # Sounds
+
 **First published Thu Jul 14, 2005; substantive revision Fri Apr 10, 2020**
 
 *Casati, Roberto, Dokic, Jerome, Di Bona, Elvira*
@@ -9,7 +10,7 @@ What makes sounds worth of philosophical analysis is that they are not only an i
 
 The main issues which are on the table concern the nature of sounds. Sounds enter the content of auditory perception. But what are they? Are sounds individuals? Are they events? Are they properties of sounding objects? If they are events, what type of event are they? What is the relation between sounds and sounding objects? Temporal and causal features of sounds will be important in deciding these and related questions. However, it turns out that a fruitful way to organize these issues deals with the spatial properties of sounds.
 
-Indeed, the various philosophical pronouncements about the nature of sounds can be rather neatly classified according to the spatial status each of them assigns to sounds. Where are sounds? Are they anywhere? The main relevant families of answers include proximal, medial, distal, and aspatial theories. Proximal theories would claim that sounds are where the hearer is. Medial theories—exemplified by mainstream acoustics—locate sounds in the medium between the resonating object and the hearer. Distal theories consider sounds to be located at the resonating object. Finally, aspatial theories deny spatial relevance to sounds. There are significant variants of each of these. Sound theories can also be classified according to other dimensions, such as the metaphysical status they accord to sounds (for instance, as occurring events as opposed to properties or dispositions). We shall see some of the interactions between these different accounts. For a discussion that is more focused on perception, see the entry on auditory perception.
+Indeed, the various philosophical pronouncements about the nature of sounds can be rather neatly classified according to the spatial status each of them assigns to sounds. Where are sounds? Are they anywhere? The main relevant families of answers include proximal, medial, distal, and aspatial theories. Proximal theories would claim that sounds are where the hearer is. Medial theories—exemplified by mainstream acoustics—locate sounds in the medium between the resonating object and the hearer. Distal theories consider sounds to be located at the resonating object. Finally, aspatial theories deny spatial relevance to sounds. There are significant variants of each of these. Sound theories can also be classified according to other dimensions, such as the metaphysical status they accord to sounds (for instance, as occurring events as opposed to properties or dispositions). We shall see some of the interactions between these different accounts. For a discussion that is more focused on perception, see the entry on [auditory perception](../p/perception-auditory.md).
 
 ## 1. Proximal Theories of Sounds
 
@@ -63,10 +64,10 @@ Contemporary philosophers of perception of the physicalist strand tend to align 
 
 Many perceptual properties of sounds are neatly explained by the presence of strong correlations with properties of waves, in particular pitch and intensity (i.e., volume).
 
-- The felt quality of high pitch is correlated with high frequencies; low pitch is correlated with low frequencies;
-- High volumes are correlated with high, low volumes with low, amplitudes.
-- The directionality of sounds (the fact that they appear to be “in a direction”) is related to the fact that the hearer is located on a propagation line from the source.
-- Even more accomplished is the explanation of particular auditory effects, such as the Doppler effect, whereby the speed of a sounding object in motion contributes to a change in the sound’s heard pitch (so that the whistle of an engine passing by is heard to drop in pitch as it travels past us).
+* The felt quality of high pitch is correlated with high frequencies; low pitch is correlated with low frequencies;
+* High volumes are correlated with high, low volumes with low, amplitudes.
+* The directionality of sounds (the fact that they appear to be “in a direction”) is related to the fact that the hearer is located on a propagation line from the source.
+* Even more accomplished is the explanation of particular auditory effects, such as the Doppler effect, whereby the speed of a sounding object in motion contributes to a change in the sound’s heard pitch (so that the whistle of an engine passing by is heard to drop in pitch as it travels past us).
 
 Interestingly enough, the reduction of sounds to waves in a medium is arguably more successful than the corresponding attempt to reduce colors to properties of electromagnetic waves. The latter attempt is affected by some major problems, such as the existence of non-spectral colors like purple, or the fact that some spectral monochromatic colors such as orange are seen as being composed colors.
 
@@ -372,23 +373,19 @@ We have suggested that a fruitful way to classify the various accounts of sounds
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sounds). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/sounds/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=sounds&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/sounds/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sounds" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sounds/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sounds&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sounds/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Conceptual map of sounds](http://hyperphysics.phy-astr.gsu.edu/hbase/sound/soucon.html), HyperPhysics pages, maintained by Carl R. Nave, Physics/Georgia State University.
-- [Acoustics.org](https://acousticalsociety.org/), website of the Acoustical Society of America, with useful pages of FAQs, resources and links
-- [International Computer Music Association](http://www.computermusic.org/)
-- [The Society for Electro-Acoustic Music in the United States](https://www.seamusonline.org/)
-- [Ircam](https://www.ircam.fr/) (in French), a pioneering lab in high-tech music, at Centre Pompidou, Paris.
+* [Conceptual map of sounds](http://hyperphysics.phy-astr.gsu.edu/hbase/sound/soucon.html), HyperPhysics pages, maintained by Carl R. Nave, Physics/Georgia State University.
+* [Acoustics.org](https://acousticalsociety.org/), website of the Acoustical Society of America, with useful pages of FAQs, resources and links
+* [International Computer Music Association](http://www.computermusic.org/)
+* [The Society for Electro-Acoustic Music in the United States](https://www.seamusonline.org/)
+* [Ircam](https://www.ircam.fr/) (in French), a pioneering lab in high-tech music, at Centre Pompidou, Paris.
 
 ## Related Entries
 
-causation: the metaphysics of | color | Davidson, Donald | events | perception: auditory
+[causation: the metaphysics of](../c/causation-metaphysics.md) | [color](../c/color.md) | [Davidson, Donald](../d/davidson.md) | [events](../e/events.md) | [perception: auditory](../p/perception-auditory.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Scottish Philosophy in the 19th Century
+
 **First published Tue Jan 29, 2002; substantive revision Mon Apr 29, 2024**
 
 *Graham, Gordon*
@@ -179,23 +180,19 @@ McCosh was correct in claiming that neither the empirical psychology of Bain, no
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scottish-19th). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scottish-19th/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scottish-19th&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scottish-19th/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scottish-19th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scottish-19th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scottish-19th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scottish-19th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [William Hamilton](http://www.iep.utm.edu/hamilton/), entry in *Internet Encyclopedia of Philosophy*.
-- [Frederick Ferrier](http://www.iep.utm.edu/ferrier/), entry in *Internet Encyclopedia of Philosophy*.
-- [Edward Caird](http://www.iep.utm.edu/caird/), entry in *Internet Encyclopedia of Philosophy*.
-- [Alexander Bain](http://www.human-nature.com/mba/chap3.html), chapter in *Mind, Brain and Adaptation in the Nineteenth Century*, by Robert M. Young.
-- [International Association for Scottish Philosophy](http://www.scottishphilosophy.org), offers information about the general historical context.
+* [William Hamilton](http://www.iep.utm.edu/hamilton/), entry in *Internet Encyclopedia of Philosophy*.
+* [Frederick Ferrier](http://www.iep.utm.edu/ferrier/), entry in *Internet Encyclopedia of Philosophy*.
+* [Edward Caird](http://www.iep.utm.edu/caird/), entry in *Internet Encyclopedia of Philosophy*.
+* [Alexander Bain](http://www.human-nature.com/mba/chap3.html), chapter in *Mind, Brain and Adaptation in the Nineteenth Century*, by Robert M. Young.
+* [International Association for Scottish Philosophy](http://www.scottishphilosophy.org), offers information about the general historical context.
 
 ## Related Entries
 
-Enlightenment | Hume, David | Kant, Immanuel: and Hume on causality | Mill, John Stuart | Reid, Thomas | Scottish Philosophy: in the 18th Century | Shepherd, Mary
+[Enlightenment](../e/enlightenment.md) | [Hume, David](../h/hume.md) | [Kant, Immanuel: and Hume on causality](../k/kant-hume-causality.md) | [Mill, John Stuart](../m/mill.md) | [Reid, Thomas](../r/reid.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shepherd, Mary](../m/mary-shepherd.md)
 
 [^bain-1903]: Bain, Alexander, 1903, *Dissertations on Leading Philosophical Topics*, New York and Bombay: Longmans, Green, and Co.
 

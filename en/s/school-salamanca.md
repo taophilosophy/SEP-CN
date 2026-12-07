@@ -1,4 +1,5 @@
 # School of Salamanca
+
 **First published Fri Mar 22, 2019; substantive revision Thu Sep 7, 2023**
 
 *Izbicki, Thomas, Kaufmann, Matthias*
@@ -222,20 +223,16 @@ A large number of texts by authors of the School of Salamanca can be found in di
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=school-salamanca). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/school-salamanca/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=school-salamanca&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/school-salamanca/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=school-salamanca" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/school-salamanca/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=school-salamanca&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/school-salamanca/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*The School of Salamanca: A Digital Collection of Sources and a Dictionary of Its Juridical-Political Language*](https://www.salamanca.school/en/works.html)
-- Kaufmann, Matthias and Simmermacher Danaë, “Luís de Molina, De Iustitita et Iure (1593–1609)”, *Conimbricenses.org Encyclopedia*, Mário Santiago de Carvalho, Simone Guidi (eds.), doi:10.5281/zenodo.7098207, URL = [http://www.conimbricenses.org/encyclopedia/luis-de-molina-de-iustitia-et-iure/](http://www.conimbricenses.org/encyclopedia/luis-de-molina-de-iustitia-et-iure/), latest revision: 28 September 2022.
+* [*The School of Salamanca: A Digital Collection of Sources and a Dictionary of Its Juridical-Political Language*](https://www.salamanca.school/en/works.html)
+* Kaufmann, Matthias and Simmermacher Danaë, “Luís de Molina, De Iustitita et Iure (1593–1609)”, *Conimbricenses.org Encyclopedia*, Mário Santiago de Carvalho, Simone Guidi (eds.), doi:10.5281/zenodo.7098207, URL = [http://www.conimbricenses.org/encyclopedia/luis-de-molina-de-iustitia-et-iure/](http://www.conimbricenses.org/encyclopedia/luis-de-molina-de-iustitia-et-iure/), latest revision: 28 September 2022.
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle | ethics: natural law tradition | free will | Grotius, Hugo | metaphysics | nature of law: natural law theories | nominalism: medieval versions of | Ockham [Occam], William | political philosophy: medieval | reasoning: moral | rights: human | semiotics: medieval | Suárez, Francisco | war
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [free will](../f/freewill.md) | [Grotius, Hugo](../g/grotius.md) | [metaphysics](../m/metaphysics.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | nominalism: medieval versions of | [Ockham \[Occam\], William](../o/ockham.md) | [political philosophy: medieval](../m/medieval-political.md) | [reasoning: moral](../r/reasoning-moral.md) | [rights: human](../r/rights-human.md) | [semiotics: medieval](../s/semiotics-medieval.md) | [Suárez, Francisco](../s/suarez.md) | [war](../w/war.md)
 
 [^avendaño-1668]: Avendaño, Diego de, 1668–1686, *Thesaurus Indicus*, 6 volumes, Antwerp: Jacobus Meursius. Cited by volume (*Liber*), *Titulus*, and *Caput*. Spanish translation of Lib. I Tit I–III as *Thesaurus indicus (1668)*, Angel Muñoz García (trans.), (Colección de pensamiento medieval y renacentista, 16), Pamplona: Ediciones Universidad de Navarra, 2001.
 

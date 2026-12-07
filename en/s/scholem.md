@@ -1,4 +1,5 @@
 # Gershom Scholem
+
 **First published Tue Apr 14, 2026**
 
 *Weidner, Daniel*
@@ -185,24 +186,20 @@ These Monographs are supplemented by a number of other useful resources. Jay How
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scholem). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scholem/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scholem&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scholem/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scholem" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scholem/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scholem&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scholem/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Magid, Shaul, “Gershom Scholem”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/scholem/](https://plato.stanford.edu/archives/spr2026/entries/scholem/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scholem).]
-- [Biography of Scholem](https://www.deutsche-biographie.de/gnd118610295.html#ndbcontent) (in German), at Deutsche Biographie.
-- National Library of Israel
-- [Gershom Scholem](https://www.nli.org.il/en/discover/judaism/figures/gershom-scholem)
-- [The Gershom Scholem Collection](https://www.nli.org.il/en/at-your-service/who-we-are/collections/scholem-collection)
-- [Poetics and Jewish Philosophy. Gershom Scholem Edition](https://www.zfl-berlin.org/project/poetics-and-jewish-philosophy.html) Leibniz Center for Literary and Cultural Research (ZfL).
+* Magid, Shaul, “Gershom Scholem”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/scholem/](../s/scholem.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scholem).]
+* [Biography of Scholem](https://www.deutsche-biographie.de/gnd118610295.html#ndbcontent) (in German), at Deutsche Biographie.
+* National Library of Israel
+* [Gershom Scholem](https://www.nli.org.il/en/discover/judaism/figures/gershom-scholem)
+* [The Gershom Scholem Collection](https://www.nli.org.il/en/at-your-service/who-we-are/collections/scholem-collection)
+* [Poetics and Jewish Philosophy. Gershom Scholem Edition](https://www.zfl-berlin.org/project/poetics-and-jewish-philosophy.html) Leibniz Center for Literary and Cultural Research (ZfL).
 
 ## Related Entries
 
-Arendt, Hannah | Benjamin, Walter | Buber, Martin | Cohen, Hermann | Rosenzweig, Franz
+[Arendt, Hannah](../a/arendt.md) | [Benjamin, Walter](../b/benjamin.md) | [Buber, Martin](../b/buber.md) | [Cohen, Hermann](../c/cohen.md) | [Rosenzweig, Franz](../r/rosenzweig.md)
 
 [^briefe-1994]: *Briefe*, Itta Shedletzky and Thomas Sparr (eds), 3 volumes, Munich: Beck, 1994–1999.
 

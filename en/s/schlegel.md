@@ -1,4 +1,5 @@
 # Friedrich Schlegel
+
 **First published Mon Mar 19, 2007; substantive revision Mon Mar 17, 2025**
 
 *Speight, Allen*
@@ -96,7 +97,7 @@ There is, to be sure, a rather different style and tone evident in many of Schle
 #### Schlegel’s writings available in English translation
 
 | 1847 | *The Philosophy of Life and Philosophy of Language in a Course of Lectures*, A. Morrison (trans.), London: H. G. Bohn. |
-| --- | --- |
+| ---- | ---------------------------------------------------------------------------------------------------------------------- |
 | 1849a | “Lectures on Christian Art,” “An Essay on Gothic Architecture,” “Remarks on the Romance-Poetry of the Middle Ages and on Shakespeare,” “On the Limits of the Beautiful,” “On the Language and Wisdom of the Indians,” in *The Aesthetic and Miscellaneous Works of Friedrich von Schlegel*, E. Millington (trans.), London: H. G. Bohn. |
 | 1849b | *A Course of Lectures on Modern History*, L. Purcell and R. H. Whitelock (trans.), London: H. G. Bohn. |
 | 1859a | *Lectures on the History of Literature, Ancient and Modern*, H. G. Bohn et al. (trans.), London: H. G. Bohn. |
@@ -114,20 +115,16 @@ There is, to be sure, a rather different style and tone evident in many of Schle
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schlegel). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schlegel/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schlegel&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/schlegel/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schlegel" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schlegel/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schlegel&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/schlegel/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Die Friedrich Schlegel-Gesellschaft e. V.](http://www.schlegel-gesellschaft.de/) (in German).
-- [Schlegel, Friedrich](http://www.zeno.org/Literatur/M/Schlegel,+Friedrich), at zeno.org.
+* [Die Friedrich Schlegel-Gesellschaft e. V.](http://www.schlegel-gesellschaft.de/) (in German).
+* [Schlegel, Friedrich](http://www.zeno.org/Literatur/M/Schlegel,+Friedrich), at zeno.org.
 
 ## Related Entries
 
-Fichte, Johann Gottlieb | Hegel, Georg Wilhelm Friedrich | Herder, Johann Gottfried von | hermeneutics | Jacobi, Friedrich Heinrich | Kant, Immanuel: aesthetics and teleology | Novalis [Georg Friedrich Philipp von Hardenberg] | Schelling, Friedrich Wilhelm Joseph von | Schleiermacher, Friedrich Daniel Ernst
+[Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Herder, Johann Gottfried von](../h/herder.md) | [hermeneutics](../h/hermeneutics.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Novalis \[Georg Friedrich Philipp von Hardenberg\]](../n/novalis.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md)
 
 [^schlegel-1958]: 1958–2002, *Kritische Friedrich-Schlegel-Ausgabe*, E. Behler et al. (eds.), 35 vols., Munich: F. Schöningh. (The standard critical edition of Schlegel’s works.)
 

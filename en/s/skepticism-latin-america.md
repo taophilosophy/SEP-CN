@@ -1,4 +1,5 @@
 # Skepticism in Latin America
+
 **First published Fri Feb 12, 2016**
 
 *Smith, Plínio Junqueira, Bueno, Otávio*
@@ -200,7 +201,7 @@ Perhaps it should also be mentioned some other studies on the history of skeptic
 ### Multiply Cited Edited Collections
 
 | [TFM] | Bahr, Fernando (ed.), 2010, *Tradición clásica y Filosofía Moderna: el juego de las influencias*, Santa Fe, Universidad Nacional del Litoral. |
-| --- | --- |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | [LCM] | Beltrán, Julio, and Carlos Pereda (eds.), 2002, *La certeza, un mito?* Mexico: Universidad Nacional Autónoma de México. |
 | [CNA] | Brunsteins, Patricia and Ana Testa (eds.), 2007, *Conocimiento, normatividad y acción*, Córdoba, Universidad Nacional de Córdoba. |
 | [SEC] | Charles, Sébastien and Plínio Junqueira Smith (eds.), 2013, *Skepticism in the Eighteenth Century: Enlightenment, Lumières, Aufklärung*, Dordrecht: Springer. |
@@ -223,19 +224,15 @@ Perhaps it should also be mentioned some other studies on the history of skeptic
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skepticism-latin-america). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/skepticism-latin-america/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=skepticism-latin-america&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/skepticism-latin-america/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skepticism-latin-america" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/skepticism-latin-america/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=skepticism-latin-america&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/skepticism-latin-america/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Aporia](http://blogaporia.blogspot.com/), a blog on skepticism.
+* [Aporia](http://blogaporia.blogspot.com/), a blog on skepticism.
 
 ## Related Entries
 
-Bacon, Francis | Bayle, Pierre | contextualism, epistemic | Descartes, René | Hume, David | Kant, Immanuel | Montaigne, Michel de | Pascal, Blaise | rationalism vs. empiricism | Sextus Empiricus | skepticism: ancient | skepticism: and content externalism | transcendental arguments | Wittgenstein, Ludwig
+[Bacon, Francis](../f/francis-bacon.md) | [Bayle, Pierre](../b/bayle.md) | [contextualism, epistemic](../c/contextualism-epistemology.md) | [Descartes, René](../d/descartes.md) | [Hume, David](../h/hume.md) | [Kant, Immanuel](../k/kant.md) | [Montaigne, Michel de](../m/montaigne.md) | [Pascal, Blaise](../p/pascal.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [Sextus Empiricus](../s/sextus-empiricus.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [skepticism: and content externalism](../s/skepticism-content-externalism.md) | [transcendental arguments](../t/transcendental-arguments.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ### Acknowledgments
 

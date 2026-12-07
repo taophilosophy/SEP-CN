@@ -1,4 +1,5 @@
 # Śaṅkara
+
 **First published Mon Oct 4, 2021**
 
 *Dalal, Neil*
@@ -163,7 +164,7 @@ Yogic and ethical practices, as well as analyses of the limitations of goals lik
 
 *Mahāvākyas* like “I am Brahman” (BṛU 1.4.10: *ahaṃ brahmāsmi*) or “You are that” (ChU 6.8.7: *tat tvam asi*) are identity statements that form an equation consisting of two or more co-referential terms in grammatical apposition. The equation’s lack of logical congruence—identifying the limited individual (*aham*) with nondual *brahman*, or you (*tvam*) with that (*tat*) universe for example—contradict syntactical expectancy. This prods the reader to use the *anvaya* and *vyatireka* method to resolve the equation. In the case of “You are that”, *tvam* negates the mediacy of *tat* as existence external to one’s Self. And *tat* negates any subjective limitations to the consciousness referred to in *tvam*. The apposition thus restricts what does not persist between the two terms to reveal what is continuous and numerically identical—namely pure consciousness and undifferentiated existence. The identity statement reveals that you (*tvam*), the pure consciousness which is the underlying existence of the individual, is that (*tat*) pure existence which is the metaphysical ground of all objects. Existence and consciousness are one, not two. There is no distinction between the am-ness of one’s self and the is-ness of objects. (See ChUBh ch.6 and US ch.18 for Śaṅkara’s interpretation of “You are that”).
 
-*Lakṣaṇā’s* indirect implication employs a theory of metonymy which distinguishes between literal denotative meanings and implied connotative meanings. The contradictory juxtaposition of an identity statement such as “You are that” triggers a particular form of secondary implication in which a portion of the primary meaning is rejected while another part is retained. The canonical Advaita example is, “This (person that you see now) is that Devadatta (whom you knew in the past)”. Here, the primary referents of “this” and “that” cannot be identical because “this” and “that” refer to different locations and times, Devadatta in the past somewhere else and Devadatta here and now. The two Devadattas are not completely identical because of their relationships to time and place, nor are they completely separate. The import of the sentence creates a cognition of a single Devadatta substantive that is not connected to a specific time or place. (See Lipner 1997; Bartley 2002: 111–23; Suthren Hirst 2005: 145–51; Kunjunni Raja 1969: 251–54, and the entry on the literal-nonliteral distinction for further discussions of indirect implication)[^bartley-2002][^lipner-1997][^suthren-2005].
+*Lakṣaṇā’s* indirect implication employs a theory of metonymy which distinguishes between literal denotative meanings and implied connotative meanings. The contradictory juxtaposition of an identity statement such as “You are that” triggers a particular form of secondary implication in which a portion of the primary meaning is rejected while another part is retained. The canonical Advaita example is, “This (person that you see now) is that Devadatta (whom you knew in the past)”. Here, the primary referents of “this” and “that” cannot be identical because “this” and “that” refer to different locations and times, Devadatta in the past somewhere else and Devadatta here and now. The two Devadattas are not completely identical because of their relationships to time and place, nor are they completely separate. The import of the sentence creates a cognition of a single Devadatta substantive that is not connected to a specific time or place. (See Lipner 1997; Bartley 2002: 111–23; Suthren Hirst 2005: 145–51; Kunjunni Raja 1969: 251–54, and the entry on the [literal-nonliteral distinction](../l/literal-nonliteral-india.md) for further discussions of indirect implication).
 
 *Neti neti* (negative language) literally means “not (this), not (this)”. Its negation targets the discontinuity aspect by stripping away all qualifications to personal identity and the external world. This process removes false superimpositions of body, senses, and mind previously attributed to *brahman*. Negative language attempts to avoid defining absolute reality as a thing in the world. It denies any nameability of *brahman*, its grammatical object. This is directly tied to *brahman’s* unobjectifiable status, for the hermeneutical premise of Śaṅkara’s negative language is the inability of predicates to apply to absolute reality. To give positive predicates would reify the absolute to a finite entity (on this see BṛUBh 2.3.6).
 
@@ -190,7 +191,7 @@ A lucid dream experience is an ideal illustration of Śaṅkara’s liberation, 
 ### Abbreviations
 
 | Bh | *bhāṣya* (commentary of Śaṅkara) |
-| --- | --- |
+| -- | -------------------------------- |
 | BhG | *Bhagavadgītā* |
 | BrSū | *Brahmasūtra* |
 | BṛU | *Bṛhadāraṇyaka Upaniṣad* |
@@ -209,11 +210,7 @@ Note that ‘Bh’ is appended to the other abbreviations to indicate Śaṅkara
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shankara). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/shankara/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=shankara&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/shankara/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shankara" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/shankara/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=shankara&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/shankara/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -221,7 +218,7 @@ Note that ‘Bh’ is appended to the other abbreviations to indicate Śaṅkara
 
 ## Related Entries
 
-Indian Philosophy (Classical): epistemology | Indian Philosophy (Classical): literal-nonliteral distinction | Indian Philosophy (Classical): perceptual experience and concepts
+[Indian Philosophy (Classical): epistemology](../e/epistemology-india.md) | [Indian Philosophy (Classical): literal-nonliteral distinction](../l/literal-nonliteral-india.md) | [Indian Philosophy (Classical): perceptual experience and concepts](../p/perception-india.md)
 
 [^gambhirananda-1992]: Gambhirananda, Swami, 1992, *Chāndogya Upaniṣad With the Commentary of Śaṅkarācārya*, Calcutta: Advaita Ashram.
 

@@ -2,7 +2,7 @@
 
 > （《spacetime-singularities》词条补充材料，源：plato.stanford.edu/entries/spacetime-singularities/holes-in-spacetime.html）
 
-#### Supplement to Singularities and Black Holes
+## Supplement to Singularities and Black Holes
 
 ## Spacetimes With Holes
 

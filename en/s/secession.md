@@ -1,4 +1,5 @@
 # Secession
+
 **First published Fri Feb 7, 2003; substantive revision Tue Mar 10, 2026**
 
 *Buchanan, Allen, Levinson, Elizabeth*
@@ -135,7 +136,7 @@ The second type of justification for the view that nations are entitled to their
 
 Mill apparently based his judgment that multination states are incompatible with democracy on historical experience. However, some would argue that there are cases of multinational democratic states: Canada, Belgium, and perhaps Switzerland (depending upon whether one regards the last as multinational or merely multi-ethnic). One might also add the United States, since most Indian tribes have a legal status that approaches sovereignty.
 
-Of course, modern proponents of Mill’s argument would be quick to point out that the continued existence of Belgium and Canada are in doubt due to nationalist secession movements. (However, at present the secession of Quebec seems very unlikely). On the other hand, it could be argued that Mill’s generalization is prematurely pessimistic: genuine democracies are a very recent phenomenon and until even more recently there have been almost no serious attempts, even on the part of democratic states, to recognize the claims of nations within states, through various forms of autonomy arrangements.^{[}[^{ 9}](https://plato.stanford.edu/entries/secession/notes.html#note-9)^{]} So as a justification for acknowledging a right to independent statehood for all nations, with the risk of instability and violence this might entail, Mill’s pessimism about multinational democracies may seem to some to be premature. The most reasonable strategy would seem to be to do more to ensure that states respect the human rights of their minorities and to encourage intrastate autonomy agreements rather than giving up on the idea of multinational states.
+Of course, modern proponents of Mill’s argument would be quick to point out that the continued existence of Belgium and Canada are in doubt due to nationalist secession movements. (However, at present the secession of Quebec seems very unlikely). On the other hand, it could be argued that Mill’s generalization is prematurely pessimistic: genuine democracies are a very recent phenomenon and until even more recently there have been almost no serious attempts, even on the part of democratic states, to recognize the claims of nations within states, through various forms of autonomy arrangements.<sup>[</sup>[<sup> 9</sup>](https://plato.stanford.edu/entries/secession/notes.html#note-9)<sup>]</sup> So as a justification for acknowledging a right to independent statehood for all nations, with the risk of instability and violence this might entail, Mill’s pessimism about multinational democracies may seem to some to be premature. The most reasonable strategy would seem to be to do more to ensure that states respect the human rights of their minorities and to encourage intrastate autonomy agreements rather than giving up on the idea of multinational states.
 
 The second version of the “states need to be mono-national” argument also faces serious objections. First, whether or not nationalism will facilitate or instead block large-scale redistribution of wealth will depend upon the character of the nationalism in question. Nationalist solidarity may not extend to willingness to redistribute wealth. As socialists from Marx onward have observed, the privileged minority has often been quite adept at appealing to nationalism to counteract the redistributive impulse. Second, even in cases where nationalist sentiment facilitates redistribution, one must ask: what else does it facilitate? Miller appears to argue from the fact that a morally pristine, highly idealized nationalism would facilitate distributive justice (or democracy) to the conclusion that nations as such are entitled to their own states or at least to a presumption thereof. But there are many historical instances in which the national unity that Miller assumes will be harnessed for the pursuit of distributive justice has been ferociously directed toward conquest and against non-nationals and dissenting members of the nation itself.
 
@@ -265,19 +266,15 @@ Philosophical work on secession falls into three main categories: (1) attempts t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=secession). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/secession/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=secession&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/secession/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=secession" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/secession/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=secession&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/secession/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Liechtenstein Institute on Self-Determination](http://www.princeton.edu/~lisd/), Princeton University, [This site links to numerous academic centers, think tanks, international organizations, government agencies, NGOs, journals and news organizations dealing with self-determination and secession.]
+* [The Liechtenstein Institute on Self-Determination](http://www.princeton.edu/~lisd/), Princeton University, [This site links to numerous academic centers, think tanks, international organizations, government agencies, NGOs, journals and news organizations dealing with self-determination and secession.]
 
 ## Related Entries
 
-citizenship | constitutionalism | democracy | federalism | identity politics | legal obligation and authority | sovereignty
+[citizenship](../c/citizenship.md) | [constitutionalism](../c/constitutionalism.md) | [democracy](../d/democracy.md) | [federalism](../f/federalism.md) | [identity politics](../i/identity-politics.md) | [legal obligation and authority](../l/legal-obligation.md) | [sovereignty](../s/sovereignty.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Lord Shaftesbury [Anthony Ashley Cooper, 3rd Earl of Shaftesbury]
+
 **First published Wed Mar 13, 2002; substantive revision Sun Nov 2, 2025**
 
 *Gill, Michael B.*
@@ -387,22 +388,18 @@ The following are works referenced in this entry:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shaftesbury). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/shaftesbury/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=shaftesbury&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/shaftesbury/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shaftesbury" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/shaftesbury/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=shaftesbury&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/shaftesbury/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Shaftesbury Project](http://www.anglistik.phil.uni-erlangen.de/shaftesbury/index.html), hosted by Friedrich-Alexander-University (Erlangen) and funded with the help of the German Research Foundation.
-- [Shaftesbury’s *Characteristics*](http://oll.libertyfund.org/title/1851), Liberty Fund edition, edited by Douglas Den Uyl.
-- [Earl of Shaftesbury](http://www.iep.utm.edu/s/shaftes.htm) entry in the *Internet Encyclopedia of Philosophy* (general account of Shaftesbury’s thought).
-- [Deism](http://www.newadvent.org/cathen/04679b.htm), entry by Francis Aveling in the *Catholic Encyclopedia* (contains paragraphs and subsections on Shaftesbury’s relationship to Deism).
+* [The Shaftesbury Project](http://www.anglistik.phil.uni-erlangen.de/shaftesbury/index.html), hosted by Friedrich-Alexander-University (Erlangen) and funded with the help of the German Research Foundation.
+* [Shaftesbury’s *Characteristics*](http://oll.libertyfund.org/title/1851), Liberty Fund edition, edited by Douglas Den Uyl.
+* [Earl of Shaftesbury](http://www.iep.utm.edu/s/shaftes.htm) entry in the *Internet Encyclopedia of Philosophy* (general account of Shaftesbury’s thought).
+* [Deism](http://www.newadvent.org/cathen/04679b.htm), entry by Francis Aveling in the *Catholic Encyclopedia* (contains paragraphs and subsections on Shaftesbury’s relationship to Deism).
 
 ## Related Entries
 
-aesthetics: British, in the 18th century | Cambridge Platonists | contractarianism | creationism | deism | egoism | emotion: 17th and 18th century theories of | Hobbes, Thomas | Hume, David | Locke, John | Scottish Philosophy: in the 18th Century | Stoicism | teleology: teleological arguments for God’s existence
+[aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [contractarianism](../c/contractarianism.md) | [creationism](../c/creationism.md) | deism | [egoism](../e/egoism.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [Locke, John](../l/locke.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Stoicism](../s/stoicism.md) | [teleology: teleological arguments for God’s existence](../t/teleological-arguments.md)
 
 [^shaftesbury’s-1981]: The most comprehensive collection of Shaftesbury’s writings is *Standard Edition: Complete Works, Selected Letters and Posthumous Writings*, edited by Wolfram Benda et al., Stuttgard-Bad Cannstatt: Frommann-Holzboog, 1981–present. Information on the *Standard Edition* can be found at: http://www.dozenten.anglistik/phil.uni-erlangen.de/shaftesbury/standard.html.
 
@@ -504,7 +501,7 @@ aesthetics: British, in the 18th century | Cambridge Platonists | contractariani
 
 [^den-1998]: Den Uyl, D.J., 1998, “Shaftesbury and the Modern Problem of Virtue,” *Social Philosophy and Policy Journal*, 15: 275–316.
 
-[^driver-2014]: Driver, Julia, 2014, “The History of Utilitarianism,” *Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/](https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/)>.
+[^driver-2014]: Driver, Julia, 2014, “The History of Utilitarianism,” *Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/](../u/utilitarianism-history.md)>.
 
 [^echlin-2016]: Echlin, Alexander and Kelley, William, 2016, “A Shaftesburian Agenda? Lord Burlington, Lord Shaftesbury and the Intellectual Origins of English Palladianism,” *Architectural History*, 59: 221–252.
 

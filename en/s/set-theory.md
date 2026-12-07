@@ -1,4 +1,5 @@
 # Set Theory
+
 **First published Wed Oct 8, 2014; substantive revision Tue Jan 31, 2023**
 
 *Bagaria, Joan*
@@ -11,7 +12,7 @@ Both aspects of set theory, namely, as the mathematical science of the infinite,
 
 ## 1. The origins
 
-Set theory, as a separate mathematical discipline, begins in the work of Georg Cantor. One might say that set theory was born in late 1873, when he made the amazing discovery that the linear continuum, that is, the real line, is not countable, meaning that its points cannot be counted using the natural numbers. So, even though the set of natural numbers and the set of real numbers are both infinite, there are more real numbers than there are natural numbers, which opened the door to the investigation of the different sizes of infinity. See the entry on the early development of set theory for a discussion of the origin of set-theoretic ideas and their use by different mathematicians and philosophers before and around Cantor’s time.
+Set theory, as a separate mathematical discipline, begins in the work of Georg Cantor. One might say that set theory was born in late 1873, when he made the amazing discovery that the linear continuum, that is, the real line, is not countable, meaning that its points cannot be counted using the natural numbers. So, even though the set of natural numbers and the set of real numbers are both infinite, there are more real numbers than there are natural numbers, which opened the door to the investigation of the different sizes of infinity. See the entry on the [early development of set theory](../s/settheory-early.md) for a discussion of the origin of set-theoretic ideas and their use by different mathematicians and philosophers before and around Cantor’s time.
 
 According to Cantor, two sets $A$ and $B$ have the same size, or *cardinality*, if they are bijectable, i.e., the elements of $A$ can be put in a one-to-one correspondence with the elements of $B$. Thus, the set $\mathbb{N}$ of natural numbers and the set $\mathbb{R}$ of real numbers have different cardinalities. In 1878 Cantor formulated the famous *Continuum Hypothesis* (CH), which asserts that every infinite set of real numbers is either countable, i.e., it has the same cardinality as $\mathbb{N}$, or has the same cardinality as $\mathbb{R}$. In other words, there are only two possible sizes of infinite sets of real numbers. The CH is the most famous problem of set theory. Cantor himself devoted much effort to it, and so did many other leading mathematicians of the first half of the twentieth century, such as Hilbert, who listed the CH as the first problem in his celebrated list of 10 (later expanded to 23 in the published version) unsolved mathematical problems presented in 1900 at the Second International Congress of Mathematicians, in Paris. The attempts to prove the CH led to major discoveries in set theory, such as the theory of constructible sets, and the forcing technique, which showed that the CH can neither be proved nor disproved from the usual axioms of set theory. To this day, the CH remains open.
 
@@ -39,21 +40,21 @@ for a formalized version of the axioms and further comments. We state below the 
 
 ### 2.1 The axioms of ZFC
 
-- *Extensionality*: If two sets $A$ and $B$ have the same elements, then they are equal.
-- *Null Set*: There exists a set, denoted by ${\varnothing}$ and called the *empty set*, which has no elements.
-- *Pair*: Given any sets $A$ and $B$, there exists a set, denoted by $\{ A,B\}$, which contains $A$ and $B$ as its only elements. In particular, there exists the set $\{ A\}$ which has $A$ as its only element.
-- *Power Set*: For every set $A$ there exists a set, denoted by $\mathcal{P}(A)$ and called the *power set* of $A$, whose elements are all the subsets of $A$.
-- *Union*: For every set $A$, there exists a set, denoted by $\bigcup A$ and called the *union* of $A$, whose elements are all the elements of the elements of $A$.
-- *Infinity:* There exists an infinite set. In particular, there exists a set $Z$ that contains ${\varnothing}$ and such that if $A\in Z$, then $\bigcup\{ A, \{ A\}\}\in Z$.
-- *Separation*: For every set $A$ and every given property, there is a set containing exactly the elements of $A$ that have that property. A *property* is given by a formula *φ* of the first-order language of set theory. Thus, Separation is not a single axiom but an axiom schema, that is, an infinite list of axioms, one for each formula *φ*.
-- *Replacement*: For every given *definable function* with domain a set $A$, there is a set whose elements are all the values of the function. Replacement is also an axiom schema, as definable functions are given by formulas.
-- *Foundation*: Every non-empty set $A$ contains an $\in$-minimal element, that is, an element such that no element of $A$ belongs to it.
+* *Extensionality*: If two sets $A$ and $B$ have the same elements, then they are equal.
+* *Null Set*: There exists a set, denoted by ${\varnothing}$ and called the *empty set*, which has no elements.
+* *Pair*: Given any sets $A$ and $B$, there exists a set, denoted by $\{ A,B\}$, which contains $A$ and $B$ as its only elements. In particular, there exists the set $\{ A\}$ which has $A$ as its only element.
+* *Power Set*: For every set $A$ there exists a set, denoted by $\mathcal{P}(A)$ and called the *power set* of $A$, whose elements are all the subsets of $A$.
+* *Union*: For every set $A$, there exists a set, denoted by $\bigcup A$ and called the *union* of $A$, whose elements are all the elements of the elements of $A$.
+* *Infinity:* There exists an infinite set. In particular, there exists a set $Z$ that contains ${\varnothing}$ and such that if $A\in Z$, then $\bigcup\{ A, \{ A\}\}\in Z$.
+* *Separation*: For every set $A$ and every given property, there is a set containing exactly the elements of $A$ that have that property. A *property* is given by a formula *φ* of the first-order language of set theory. Thus, Separation is not a single axiom but an axiom schema, that is, an infinite list of axioms, one for each formula *φ*.
+* *Replacement*: For every given *definable function* with domain a set $A$, there is a set whose elements are all the values of the function. Replacement is also an axiom schema, as definable functions are given by formulas.
+* *Foundation*: Every non-empty set $A$ contains an $\in$-minimal element, that is, an element such that no element of $A$ belongs to it.
 
 These are the axioms of Zermelo-Fraenkel set theory, or ZF. The axioms of Null Set and Pair follow from the other ZF axioms, so they may be omitted. Also, Replacement implies Separation.
 
 Finally, there is the Axiom of Choice (AC):
 
-- *Choice:* For every set $A$ of pairwise-disjoint non-empty sets, there exists a set that contains exactly one element from each set in $A$.
+* *Choice:* For every set $A$ of pairwise-disjoint non-empty sets, there exists a set that contains exactly one element from each set in $A$.
 
 The AC was, for a long time, a controversial axiom. On the one hand, it is very useful and of wide use in mathematics. On the other hand, it has rather unintuitive consequences, such as the Banach-Tarski Paradox, which says that the unit ball can be partitioned into finitely-many pieces, which can then be rearranged to form two unit balls. The objections to the axiom arise from the fact that it asserts the existence of sets that cannot be explicitly defined. But Gödel’s 1938 proof of its consistency, relative to the consistency of ZF, dispelled any suspicions left about it.
 
@@ -97,9 +98,9 @@ In the case of exponentiation of singular cardinals, ZFC has a lot more to say. 
 
 *A posteriori*, the ZF axioms other than Extensionality—which needs no justification because it just states a defining property of sets—may be justified by their use in building the *cumulative hierarchy of sets*. Namely, in ZF we define using transfinite recursion the class-function that assigns to each ordinal *α* the set $V_\alpha$, given as follows:
 
-- $V_0={\varnothing}$
-- $V_{\alpha +1}=\mathcal{P}(V_\alpha)$
-- $V_\alpha =\bigcup \{ V_\beta : \beta <\alpha \}$, whenever *α* is a limit ordinal.
+* $V_0={\varnothing}$
+* $V_{\alpha +1}=\mathcal{P}(V_\alpha)$
+* $V_\alpha =\bigcup \{ V_\beta : \beta <\alpha \}$, whenever *α* is a limit ordinal.
 
 The Power Set axiom is used to obtain $V_{\alpha +1}$ from $V_\alpha$. Replacement and Union allow one to form $V_\alpha$ for *α* a limit ordinal. Indeed, consider the function that assigns to each $\beta <\alpha$ the set $V_\beta$. By Replacement, the collection of all the $V_\beta$, for $\beta <\alpha$, is a set, hence the Union axiom applied to that set yields $V_\alpha$. The axiom of Infinity is needed to prove the existence of *ω* and hence of the transfinite sequence of ordinals. Finally, the axiom of Foundation is equivalent, assuming the other axioms, to the statement that every set belongs to some $V_\alpha$, for some ordinal *α*. Thus, ZF proves that the set theoretic universe, denoted by $V$, is the union of all the $V_\alpha$, *α* an ordinal.
 
@@ -157,7 +158,7 @@ $$A=\{ x\in \mathbb{R}: \mathcal{R}\models \varphi(x,r_1,\ldots ,r_n)\}.$$
 
 ZFC proves that every analytic set, and therefore every co-analytic set, is Lebesgue measurable and has the Baire property. It also proves that every analytic set has the perfect set property. But the perfect set property for co-analytic sets implies that the first uncountable cardinal, $\aleph_1$, is a large cardinal in the constructible universe $L$ (see Section 7), namely a so-called inaccessible cardinal (see Section 10), which implies that one cannot prove in ZFC that every co-analytic set has the perfect set property.
 
-The theory of projective sets of complexity greater than co-analytic is completely undetermined by ZFC. For example, in $L$ there is a $\mathbf{\Sigma}^1_2$ set that is not Lebesgue measurable and does not have the Baire property, whereas if Martin’s axiom holds (see Section 11), every such set has those regularity properties. There is, however, an axiom, called the axiom of Projective Determinacy, or PD, that is consistent with ZFC, modulo the consistency of some large cardinals (in fact, it follows from the existence of some large cardinals), and implies that all projective sets are regular. Moreover, PD settles essentially all questions about the projective sets. See the entry on large cardinals and determinacy for further details.
+The theory of projective sets of complexity greater than co-analytic is completely undetermined by ZFC. For example, in $L$ there is a $\mathbf{\Sigma}^1_2$ set that is not Lebesgue measurable and does not have the Baire property, whereas if Martin’s axiom holds (see Section 11), every such set has those regularity properties. There is, however, an axiom, called the axiom of Projective Determinacy, or PD, that is consistent with ZFC, modulo the consistency of some large cardinals (in fact, it follows from the existence of some large cardinals), and implies that all projective sets are regular. Moreover, PD settles essentially all questions about the projective sets. See the entry on [large cardinals and determinacy](../l/large-cardinals-determinacy.md) for further details.
 
 ### 6.2 Determinacy
 
@@ -165,9 +166,7 @@ A regularity property of sets that subsumes all other classical regularity prope
 
 Given $A\subseteq \mathcal{N}$, the *game* associated to $A$, denoted by ${\mathcal G}_A$, has two players, I and II, who play alternatively $n_i\in \mathbb{N}$: I plays $n_0$, then II plays $n_1$, then I plays $n_2$, and so on. So, at stage $2k$, player I plays $n_{2k}$ and at stage $2k+1$, player II plays $n_{2k+1} $. We may visualize a run of the game as follows:
 
-| $\mathbf{I}$ | $n_0$ |   | $n_2$ |   | $n_4$ |   | $\cdots$ |   | $n_{2k}$ |   | $\cdots$ |   |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $\mathbf{II}$ |   | $n_1$ |   | $n_3$ |   | $\cdots$ |   | $\cdots$ |   | $n_{2k+1}$ |   | $\cdots$ |
+<table> <tr> <td>$\mathbf{I}$</td> <td>$n_0$</td> <td></td> <td>$n_2$</td> <td></td> <td>$n_4$</td> <td></td> <td>$\cdots$</td> <td></td> <td>$n_{2k}$</td> <td></td> <td>$\cdots$</td> <td></td> </tr> <tr> <td>$\mathbf{II}$</td> <td></td> <td>$n_1$</td> <td></td> <td>$n_3$</td> <td></td> <td>$\cdots$</td> <td></td> <td>$\cdots$</td> <td></td> <td>$n_{2k+1}$</td> <td></td> <td>$\cdots$</td> </tr> </table>
 
 After infinitely many moves, the two players produce an infinite sequence $n_0, n_1,n_2,\ldots$ of natural numbers. Player I wins the game if the sequence belongs to $A$. Otherwise, player II wins.
 
@@ -185,15 +184,15 @@ Cantor proved in 1883 that closed sets of real numbers have the perfect set prop
 
 In 1938 Gödel proved the consistency of the CH with ZFC. Assuming that ZF is consistent, he built a model of ZFC, known as the *constructible universe*, in which the CH holds. Thus, the proof shows that if ZF is consistent, then so is ZF together with the AC and the CH. Hence, assuming ZF is consistent, the AC cannot be disproved in ZF and the CH cannot be disproved in ZFC.
 
-See the entry on the continuum hypothesis for the current status of the problem.
+See the entry on the [continuum hypothesis](../c/continuum-hypothesis.md) for the current status of the problem.
 
 ## 7. Gödel’s constructible universe
 
 Gödel’s constructible universe, denoted by $L$, is defined by transfinite recursion on the ordinals, similarly as $V$, but at successor steps, instead of taking the power set of $V_\alpha$ to obtain $V_{\alpha +1}$, one only takes the set of those subsets of $L_\alpha$ that are definable in $L_\alpha$, using elements of $L_\alpha$ as parameters. Thus, letting $\mathcal{P}^{Def}(X)$ to denote the set of all the subsets of $X$ that are definable in the structure $(X,\in )$ by a formula of the language of set theory, using elements of $X$ as parameters of the definition, we let
 
-- $L_0={\varnothing}$
-- $L_{\alpha +1}=\mathcal{P}^{Def}(L_\alpha)$
-- $L_\lambda =\bigcup \{L_\alpha :\alpha <\lambda\}$, whenever *λ* is a limit ordinal.
+* $L_0={\varnothing}$
+* $L_{\alpha +1}=\mathcal{P}^{Def}(L_\alpha)$
+* $L_\lambda =\bigcup \{L_\alpha :\alpha <\lambda\}$, whenever *λ* is a limit ordinal.
 
 Then $L$ is the union of all the $L_\alpha$, for *α* an ordinal.
 
@@ -229,7 +228,7 @@ Among other famous mathematical problems that have been shown undecidable in ZFC
 
 As a result of 60 years of development of the forcing technique, and its applications to many open problems in mathematics, there are now literally hundreds of problems and questions, in practically all areas of mathematics, that have been shown independent of ZFC. These include almost all important questions about the structure of uncountable sets. One might say that the undecidability phenomenon is pervasive, to the point that the investigation of the uncountable has been rendered nearly impossible in ZFC alone (see however Shelah (1994)[^shelah-1994] for remarkable exceptions).
 
-This prompts the question about the truth-value of the statements that are undecided by ZFC. Should one be content with them being undecidable? Does it make sense at all to ask for their truth-value? There are several possible reactions to this. One is the skeptic’s position: the statements that are undecidable in ZFC have no definite answer; and they may even be inherently vague. Another, the common one among mathematicians, is Gödel’s position: the undecidability only shows that the ZFC system is too weak to answer those questions, and therefore one should search for new axioms that once added to ZFC would answer them. The search for new axioms has been known as *Gödel’s Program*. See Hauser (2006)[^hauser-2006] for a thorough philosophical discussion of the Program, and also the entry on large cardinals and determinacy for philosophical considerations on the justification of new axioms for set theory.
+This prompts the question about the truth-value of the statements that are undecided by ZFC. Should one be content with them being undecidable? Does it make sense at all to ask for their truth-value? There are several possible reactions to this. One is the skeptic’s position: the statements that are undecidable in ZFC have no definite answer; and they may even be inherently vague. Another, the common one among mathematicians, is Gödel’s position: the undecidability only shows that the ZFC system is too weak to answer those questions, and therefore one should search for new axioms that once added to ZFC would answer them. The search for new axioms has been known as *Gödel’s Program*. See Hauser (2006)[^hauser-2006] for a thorough philosophical discussion of the Program, and also the entry on [large cardinals and determinacy](../l/large-cardinals-determinacy.md) for philosophical considerations on the justification of new axioms for set theory.
 
 A central theme of set theory is thus the search and classification of new axioms. These fall currently into two main types: the axioms of large cardinals and the forcing axioms.
 
@@ -237,7 +236,7 @@ A central theme of set theory is thus the search and classification of new axiom
 
 One cannot prove in ZFC that there exists a regular limit cardinal *κ*, for if *κ* is such a cardinal, then $L_\kappa$ is a model of ZFC, and so ZFC would prove its own consistency, contradicting Gödel’s second incompleteness theorem. Thus, the existence of a regular limit cardinal must be postulated as a new axiom. Such a cardinal is called *weakly inaccessible*. If, in addition *κ* is a strong limit, i.e., $2^\lambda <\kappa$, for every cardinal $\lambda <\kappa$, then *κ* is called *strongly inaccessible*. A cardinal *κ* is strongly inaccessible if and only if it is regular and $V_\kappa $ is a model of ZFC. If the GCH holds, then every weakly inaccessible cardinal is strongly inaccessible.
 
-Large cardinals are uncountable cardinals satisfying some properties that make them very large, and whose existence cannot be proved in ZFC. The first weakly inaccessible cardinal is just the smallest of all large cardinals. Beyond inaccessible cardinals there is a rich and complex variety of large cardinals, which form a linear hierarchy in terms of consistency strength, and in many cases also in terms of outright implication. See the entry on independence and large cardinals for more details.
+Large cardinals are uncountable cardinals satisfying some properties that make them very large, and whose existence cannot be proved in ZFC. The first weakly inaccessible cardinal is just the smallest of all large cardinals. Beyond inaccessible cardinals there is a rich and complex variety of large cardinals, which form a linear hierarchy in terms of consistency strength, and in many cases also in terms of outright implication. See the entry on [independence and large cardinals](../i/independence-large-cardinals.md) for more details.
 
 To formulate the next stronger large-cardinal notion, let us say that a subset $C$ of an infinite cardinal *κ* is *closed* if every limit of elements of $C$ which is less than *κ* is also in $C$; and is *unbounded* if for every $\alpha <\kappa$ there exists $\beta\in C$ greater than *α*. For example, the set of limit ordinals less than *κ* is closed and unbounded. Also, a subset $S$ of *κ* is called *stationary* if it intersects every closed unbounded subset of *κ*. If *κ* is regular and uncountable, then the set of all ordinals less than *κ* of cofinality *ω* is an example of a stationary set. A regular cardinal *κ* is called *Mahlo* if the set of strongly inaccessible cardinals smaller than *κ* is stationary. Thus, the first Mahlo cardinal is much larger than the first strongly inaccessible cardinal, as there are *κ*-many strongly inaccessible cardinals smaller than *κ*.
 
@@ -263,14 +262,14 @@ Kunen’s theorem about the non-existence of a non-trivial elementary embedding 
 
 The strongest large cardinal notions not known to be inconsistent, modulo ZFC, are the following:
 
-- There exists an elementary embedding $j:V_{\lambda +1}\to V_{\lambda +1}$ different from the identity.
-- There exists an elementary embedding $j:L(V_{\lambda +1})\to L(V_{\lambda +1})$ different from the identity.
+* There exists an elementary embedding $j:V_{\lambda +1}\to V_{\lambda +1}$ different from the identity.
+* There exists an elementary embedding $j:L(V_{\lambda +1})\to L(V_{\lambda +1})$ different from the identity.
 
-Large cardinals form a linear hierarchy of increasing consistency strength. In fact they are the stepping stones of the interpretability hierarchy of mathematical theories. See the entry on independence and large cardinals for more details. Typically, given any sentence *φ* of the language of set theory, exactly one the following three possibilities holds about the theory ZFC plus *φ*:
+Large cardinals form a linear hierarchy of increasing consistency strength. In fact they are the stepping stones of the interpretability hierarchy of mathematical theories. See the entry on [independence and large cardinals](../i/independence-large-cardinals.md) for more details. Typically, given any sentence *φ* of the language of set theory, exactly one the following three possibilities holds about the theory ZFC plus *φ*:
 
-- ZFC plus *φ* is inconsistent.
-- ZFC plus *φ* is equiconsistent with ZFC (i.e., ZFC is consistent if and only if so is ZFC plus *φ*).
-- ZFC plus *φ* is equiconsistent with ZFC plus the existence of some large cardinal.
+* ZFC plus *φ* is inconsistent.
+* ZFC plus *φ* is equiconsistent with ZFC (i.e., ZFC is consistent if and only if so is ZFC plus *φ*).
+* ZFC plus *φ* is equiconsistent with ZFC plus the existence of some large cardinal.
 
 Thus, large cardinals can be used to prove that a given sentence *φ* does not imply another sentence *ψ*, modulo ZFC, by showing that ZFC plus *ψ* implies the consistency of some large cardinal, whereas ZFC plus *φ* is consistent assuming the existence of a smaller large cardinal, or just assuming the consistency of ZFC. In other words, *ψ* has higher consistency strength than *φ*, modulo ZFC. Then, by Gödel’s second incompleteness theorem, ZFC plus *φ* cannot prove *ψ*, assuming ZFC plus *φ* is consistent.
 
@@ -293,7 +292,7 @@ The existence of large cardinals has dramatic consequences, even for simply-defi
 1. There are infinitely many Woodin cardinals.
 2. $AD^{L({\Bbb R})}$.
 
-are equiconsistent, i.e., ZFC plus 1 is consistent if and only if ZFC plus 2 is consistent. See the entry on large cardinals and determinacy for more details and related results.
+are equiconsistent, i.e., ZFC plus 1 is consistent if and only if ZFC plus 2 is consistent. See the entry on [large cardinals and determinacy](../l/large-cardinals-determinacy.md) for more details and related results.
 
 Another area in which large cardinals play an important role is the exponentiation of singular cardinals. The so-called *Singular Cardinal Hypothesis* (SCH) completely determines the behavior of the exponentiation for singular cardinals, modulo the exponentiation for regular cardinals. The SCH follows from the GCH, and so it holds in $L$. A consequence of the SCH is that if $2^{\aleph_n}<\aleph_\omega$, for all finite $n$, then $2^{\aleph_{\omega}}=\aleph_{\omega +1}$. Thus, if the GCH holds for cardinals smaller than $\aleph_\omega$, then it also holds at $\aleph_\omega$. The SCH holds above the first supercompact cardinal (Solovay). But Magidor (1977)[^magidor-1977] showed that, remarkably, assuming the existence of large cardinals it is possible to build a model of ZFC where the GCH first fails at $\aleph_\omega$, hence the SCH fails. Large cardinals stronger than measurable are actually needed for this. In contrast, however, ZFC alone suffices to prove that if the SCH holds for all cardinals smaller than $\aleph_{\omega_1}$, then it also holds for $\aleph_{\omega_1}$. Moreover, if the SCH holds for all singular cardinals of countable cofinality, then it holds for all singular cardinals (Silver).
 
@@ -327,19 +326,15 @@ A different forcing axiom is Woodin’s Axiom $(\ast)$, which resulted from his 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=set-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/set-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=set-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/set-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=set-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/set-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=set-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/set-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Jech, Thomas, “Set Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/set-theory/](https://plato.stanford.edu/archives/fall2014/entries/set-theory/)>. [This was the previous entry on set theory in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=set-theory).]
+* Jech, Thomas, “Set Theory”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/set-theory/](../s/set-theory.md)>. [This was the previous entry on set theory in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=set-theory).]
 
 ## Related Entries
 
-set theory: continuum hypothesis | set theory: early development | set theory: independence and large cardinals | set theory: large cardinals and determinacy
+[set theory: continuum hypothesis](../c/continuum-hypothesis.md) | [set theory: early development](../s/settheory-early.md) | [set theory: independence and large cardinals](../i/independence-large-cardinals.md) | [set theory: large cardinals and determinacy](../l/large-cardinals-determinacy.md)
 
 [^asperó-2021]: Asperó, D. and Schindler, R. D., 2021, “Martin’s Maximum$^{++}$ implies Woodin’s Axiom $(\ast)$”, *Annals of Mathematics*, 193(3): 793–835.
 

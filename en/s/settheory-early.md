@@ -1,4 +1,5 @@
 # The Early Development of Set Theory
+
 **First published Tue Apr 10, 2007; substantive revision Wed Dec 3, 2025**
 
 *Ferreirós, José*
@@ -115,7 +116,7 @@ The Axiom of Choice states: For every set $A$ of non-empty sets, there exists a 
 
 Choice was, for a long time, a controversial axiom. On the one hand, it is of wide use in mathematics and, indeed, it’s key to many important theorems of analysis (this became gradually clear with works such as Sierpiński [1918]). On the other hand, it has rather unintuitive consequences, such as the Banach-Tarski Paradox, which says that the unit ball can be partitioned into finitely-many ‘pieces’ (subsets), which can then be rearranged to form two unit balls (see Tomkowicz & Wagon [2019]). The objections to the axiom arise from the fact that it asserts the existence of sets that cannot be explicitly defined. During the 1920s and 1930s, there existed the ritual practice of mentioning it explicitly, whenever a theorem would depend on the axiom. This stopped only after Gödel’s proof of relative consistency, discussed below.
 
-The impressive polemics which surrounded his Well-Ordering Theorem, and the most interesting and difficult problem posed by the foundations of mathematics, led Zermelo to concentrate on axiomatic set theory. As a result of his incisive analysis, in 1908 he published his axiom system, showing how it blocked the known paradoxes and yet allowed for a masterful development of the theory of cardinals and ordinals. This, however, is the topic of the entry Zermelo’s axiomatization of set theory; also, on the life and work of Zermelo, see Ebbinghaus 2015.
+The impressive polemics which surrounded his Well-Ordering Theorem, and the most interesting and difficult problem posed by the foundations of mathematics, led Zermelo to concentrate on axiomatic set theory. As a result of his incisive analysis, in 1908 he published his axiom system, showing how it blocked the known paradoxes and yet allowed for a masterful development of the theory of cardinals and ordinals. This, however, is the topic of the entry [Zermelo’s axiomatization of set theory](../z/zermelo-set-theory.md); also, on the life and work of Zermelo, see Ebbinghaus 2015.
 
 ## 4. From Zermelo to Gödel
 
@@ -153,21 +154,17 @@ Ever since, “set theory” has generally been identified with the branch of ma
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=settheory-early). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/settheory-early/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=settheory-early&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/settheory-early/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=settheory-early" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/settheory-early/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=settheory-early&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/settheory-early/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [A History of Set Theory](https://mathshistory.st-andrews.ac.uk/HistTopics/Beginnings_of_set_theory/), by J.J. O’Connor and E.F. Robertson, in The MacTutor History of Mathematics archive. Note that their reconstruction conflicts at some points with the one provided here.
-- [Godel’s Program](http://math.berkeley.edu/~steel/talks/wikotalk.ppt) (PowerPoint), an interesting talk by John R. Steel (Mathematics, U.C./Berkeley).
-- [A Home Page for the Axiom of Choice](http://www.math.vanderbilt.edu/~schectex/ccc/choice.html), maintained by Eric Schechter (Mathematics, Vanderbilt University).
+* [A History of Set Theory](https://mathshistory.st-andrews.ac.uk/HistTopics/Beginnings_of_set_theory/), by J.J. O’Connor and E.F. Robertson, in The MacTutor History of Mathematics archive. Note that their reconstruction conflicts at some points with the one provided here.
+* [Godel’s Program](http://math.berkeley.edu/~steel/talks/wikotalk.ppt) (PowerPoint), an interesting talk by John R. Steel (Mathematics, U.C./Berkeley).
+* [A Home Page for the Axiom of Choice](http://www.math.vanderbilt.edu/~schectex/ccc/choice.html), maintained by Eric Schechter (Mathematics, Vanderbilt University).
 
 ## Related Entries
 
-category theory | choice, axiom of | continuity and infinitesimals | Dedekind, Richard: contributions to the foundations of mathematics | Frege, Gottlob | Hilbert, David: program in the foundations of mathematics | logicism and neologicism | mathematics, philosophy of: intuitionism | *Principia Mathematica* | Russell, Bertrand | Russell’s paradox | set theory | set theory: continuum hypothesis | set theory: Zermelo’s axiomatization of | Whitehead, Alfred North
+[category theory](../c/category-theory.md) | [choice, axiom of](../a/axiom-choice.md) | [continuity and infinitesimals](../c/continuity.md) | [Dedekind, Richard: contributions to the foundations of mathematics](../d/dedekind-foundations.md) | [Frege, Gottlob](../f/frege.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [logicism and neologicism](../l/logicism.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [Russell, Bertrand](../r/russell.md) | [Russell’s paradox](../r/russell-paradox.md) | [set theory](../s/set-theory.md) | [set theory: continuum hypothesis](../c/continuum-hypothesis.md) | [set theory: Zermelo’s axiomatization of](../z/zermelo-set-theory.md) | [Whitehead, Alfred North](../w/whitehead.md)
 
 [^alexandroff-1916]: Alexandroff, Pavel, 1916, “Sur la puissance des ensembles mesurables B”, *Comptes Rendus Acad. Sci. Paris*, 162: 323–325.
 

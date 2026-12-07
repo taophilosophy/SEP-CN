@@ -1,4 +1,5 @@
 # Carl Schmitt
+
 **First published Sat Aug 7, 2010; substantive revision Thu Mar 6, 2025**
 
 *Vinx, Lars*
@@ -110,7 +111,7 @@ It should be obvious that Schmitt’s theory of the presuppositions of internati
 #### Works by Carl Schmitt
 
 | [GU] | *Statute and Judgment. An Investigation into the Problem of Legal Practice* (1912), in Carl Schmitt, *Carl Schmitt’s Early Legal-Theoretical Writings*, trans. by L. Vinx and S.G. Zeitlin, Cambridge: Cambridge University Press, pp. 39–155. |
-| --- | --- |
+| ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [WS] | *The Value of the State and the Significance of the Individual* (1914), in Carl Schmitt, *Carl Schmitt’s Early Legal-Theoretical Writings*, trans. by L. Vinx and S.G. Zeitlin, Cambridge: Cambridge University Press, pp. 159–242. |
 | [PR] | *Political Romanticism* (1919), trans. by Guy Oakes, Cambridge, MA: MIT Press, 1986. |
 | [D] | *Dictatorship. From the Origin of the Modern Concept of Sovereignty to Proletarian Class Struggle* (1921), trans. by M. Hoelzl and G. Ward, Cambridge: Polity Press, 2014. |
@@ -150,19 +151,15 @@ It should be obvious that Schmitt’s theory of the presuppositions of internati
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schmitt). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schmitt/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schmitt&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/schmitt/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schmitt" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schmitt/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schmitt&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/schmitt/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Web-presence of the Carl Schmitt Gesellschaft: [Carl Schmitt Gesellschaft e.V. - Forschung und Dokumente](https://www.carl-schmitt.de/en/)
+* Web-presence of the Carl Schmitt Gesellschaft: [Carl Schmitt Gesellschaft e.V. - Forschung und Dokumente](https://www.carl-schmitt.de/en/)
 
 ## Related Entries
 
-constitutionalism | cosmopolitanism | democracy | legitimacy, political | liberalism | sovereignty | war
+[constitutionalism](../c/constitutionalism.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [democracy](../d/democracy.md) | [legitimacy, political](../l/legitimacy.md) | [liberalism](../l/liberalism.md) | [sovereignty](../s/sovereignty.md) | [war](../w/war.md)
 
 [^for-2003]: For full bibliographical information on Schmitt’s works see Alain de Benoist, *Carl Schmitt. Bibliographie seiner Schriften und Korrespondenzen*, Berlin: Akademie Verlag, 2003. In the list of Schmitt’s works, a date in parentheses after the title refers to the year of first publication in German or (in case of posthumously published material) to the year in which the text in question was written.
 

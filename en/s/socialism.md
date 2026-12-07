@@ -1,4 +1,5 @@
 # Socialism
+
 **First published Mon Jul 15, 2019; substantive revision Sat May 25, 2024**
 
 *Gilabert, Pablo, O’Neill, Martin*
@@ -195,26 +196,22 @@ Other significant issues regarding dimension DIII of socialism are the identific
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=socialism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/socialism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=socialism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/socialism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=socialism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/socialism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=socialism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/socialism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Albert, Michael, 2016, “What’s Next? Parecon, or Participatory Economics”. [[Albert 2016 available online](http://thenextsystem.org/whats-next-parecon-participatory-economics/)]
-- Arnold, Samuel, n.d., “Socialism”, *Internet Encyclopedia of Philosophy*, Accessed 20 June 2019. [[Arnold n.d. available online](https://www.iep.utm.edu/socialis/)]
-- O’Neill, Martin, 2015, “James Meade and Predistribution: 50 Years Before his Time”, *Policy Network: Classics of Social Democratic Thought*, 28 May 2015. [[O’Neill 2015 available online](https://web.archive.org/web/20170312125656/http://www.policy-network.net/pno_detail.aspx?ID=4909&title=James-Meade-and-predistribution-50-years-before-his-time)]
-- Schweickart, David, 2016, “Economic Democracy: An Ethically Desirable Socialism That Is Economically Viable”, *The Next System Project*, October. URL = <[https://thenextsystem.org/economic-democracy](https://thenextsystem.org/economic-democracy)>
-- [Marxists Internet Archive](https://www.marxists.org/), (primary texts from various Marxist thinkers)
-- [Marx-Engels Gesamtausgabe](http://megadigital.bbaw.de/) (German), includes much of Marx’s and Engels’s correspondence
-- [New Left Review](https://newleftreview.org/)
-- [Marx bibliography](http://users.sussex.ac.uk/~sefd0/bib/marx.htm), maintained by Andrew Chitty (University of Sussex)
+* Albert, Michael, 2016, “What’s Next? Parecon, or Participatory Economics”. [[Albert 2016 available online](http://thenextsystem.org/whats-next-parecon-participatory-economics/)]
+* Arnold, Samuel, n.d., “Socialism”, *Internet Encyclopedia of Philosophy*, Accessed 20 June 2019. [[Arnold n.d. available online](https://www.iep.utm.edu/socialis/)]
+* O’Neill, Martin, 2015, “James Meade and Predistribution: 50 Years Before his Time”, *Policy Network: Classics of Social Democratic Thought*, 28 May 2015. [[O’Neill 2015 available online](https://web.archive.org/web/20170312125656/http://www.policy-network.net/pno_detail.aspx?ID=4909&title=James-Meade-and-predistribution-50-years-before-his-time)]
+* Schweickart, David, 2016, “Economic Democracy: An Ethically Desirable Socialism That Is Economically Viable”, *The Next System Project*, October. URL = <[https://thenextsystem.org/economic-democracy](https://thenextsystem.org/economic-democracy)>
+* [Marxists Internet Archive](https://www.marxists.org/), (primary texts from various Marxist thinkers)
+* [Marx-Engels Gesamtausgabe](http://megadigital.bbaw.de/) (German), includes much of Marx’s and Engels’s correspondence
+* [New Left Review](https://newleftreview.org/)
+* [Marx bibliography](http://users.sussex.ac.uk/~sefd0/bib/marx.htm), maintained by Andrew Chitty (University of Sussex)
 
 ## Related Entries
 
-alienation | common good | critical theory | democracy | domination | economics [normative] and economic justice | egalitarianism | equality | exploitation | feminist philosophy, topics: perspectives on class and work | justice | justice: distributive | liberty: positive and negative | markets | Marx, Karl | Marxism, analytical | Mill, John Stuart | Mill, John Stuart: moral and political philosophy | property and ownership | revolution
+[alienation](../a/alienation.md) | [common good](../c/common-good.md) | [critical theory](../c/critical-theory.md) | [democracy](../d/democracy.md) | [domination](../d/domination.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [egalitarianism](../e/egalitarianism.md) | [equality](../e/equality.md) | [exploitation](../e/exploitation.md) | [feminist philosophy, topics: perspectives on class and work](../f/feminism-class.md) | [justice](../j/justice.md) | [justice: distributive](../j/justice-distributive.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [markets](../m/markets.md) | [Marx, Karl](../m/marx.md) | [Marxism, analytical](../m/marxism-analytical.md) | [Mill, John Stuart](../m/mill.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [property and ownership](../p/property.md) | [revolution](../r/revolution.md)
 
 ### Acknowledgments
 
@@ -464,9 +461,9 @@ For helpful discussion, comments and suggestions we thank the Editors and two re
 
 [^le-1997]: Le Bot, Yvon, 1997, *Subcomandante Marcos. El sueño Zapatista. Entrevistas con el Subcomandante Marcos, el mayor Moisés y el comandante Tacho, del Ejército Zapatista de Liberación Nacional*, Barcelona: Plaza & Janés.
 
-[^leopold-2022a]: Leopold, David, 2022a, "Alienation", The Stanford Encyclopedia of Philosophy (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/alienation/](https://plato.stanford.edu/archives/win2022/entries/alienation/)>.
+[^leopold-2022a]: Leopold, David, 2022a, "Alienation", The Stanford Encyclopedia of Philosophy (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/alienation/](../a/alienation.md)>.
 
-[^leopold-2022b]: –––, 2022b, "Analytical Marxism", The Stanford Encyclopedia of Philosophy (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/marxism-analytical/](https://plato.stanford.edu/archives/fall2022/entries/marxism-analytical/)>.
+[^leopold-2022b]: –––, 2022b, "Analytical Marxism", The Stanford Encyclopedia of Philosophy (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/marxism-analytical/](../m/marxism-analytical.md)>.
 
 [^lewis-2019]: Lewis, Su Lin, 2019, “Asian Socialists and the Forgotten Architects of Post-Colonial Freedom, 1952–56”, *Journal of World History*, 30 (1&2): 55–88.
 

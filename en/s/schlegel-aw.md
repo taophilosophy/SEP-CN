@@ -1,4 +1,5 @@
 # August Wilhelm von Schlegel
+
 **First published Thu Jan 14, 2010; substantive revision Mon Nov 18, 2024**
 
 *Hay, Katia D.*
@@ -197,19 +198,15 @@ The abbreviations used for references to, or quotations of, A.W. Schlegel are in
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schlegel-aw). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schlegel-aw/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schlegel-aw&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/schlegel-aw/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schlegel-aw" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schlegel-aw/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schlegel-aw&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/schlegel-aw/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Digitale Edition der Korrespondenz August Wilhelm Schlegels](https://august-wilhelm-schlegel.de/briefedigital/sitenotice) [Version-01-22].
+* [Digitale Edition der Korrespondenz August Wilhelm Schlegels](https://august-wilhelm-schlegel.de/briefedigital/sitenotice) [Version-01-22].
 
 ## Related Entries
 
-aesthetics: German, in the 18th century | Herder, Johann Gottfried von | Novalis [Georg Friedrich Philipp von Hardenberg] | Schelling, Friedrich Wilhelm Joseph von | Schlegel, Friedrich
+[aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Herder, Johann Gottfried von](../h/herder.md) | [Novalis \[Georg Friedrich Philipp von Hardenberg\]](../n/novalis.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schlegel, Friedrich](../s/schlegel.md)
 
 [^schlegel-aw-1798]: 1798–1800, *Athenaeum* [**A**], 3 vols., co-edited with Friedrich Schlegel, Berlin: Vieweg (vol. 1), Berlin: Frölich (vols. 2 and 3); reprinted in 1989, Dortmund : Harenberg.
 

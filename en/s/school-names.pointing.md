@@ -2,7 +2,7 @@
 
 > （《school-names》词条补充材料，源：plato.stanford.edu/entries/school-names/pointing.html）
 
-#### Supplement to School of Names
+## Supplement to School of Names
 
 ## Indicating and Things
 

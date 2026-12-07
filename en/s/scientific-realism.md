@@ -1,4 +1,5 @@
 # Scientific Realism
+
 **First published Wed Apr 27, 2011; substantive revision Mon Jun 12, 2017**
 
 *Chakravartty, Anjan*
@@ -161,20 +162,16 @@ Different assumptions *ab initio* regarding what sorts of inferences are legitim
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-realism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scientific-realism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scientific-realism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/scientific-realism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-realism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scientific-realism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scientific-realism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/scientific-realism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Boyd, Richard, “Scientific Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/scientific-realism/](https://plato.stanford.edu/archives/sum2010/entries/scientific-realism/)>. [This was the previous entry on scientific realism in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-realism).]
-- Worrall, John, “[Miracles, Pessimism, and Scientific Realism](http://philpapers.org/rec/WORMPA), unpublished manuscript.
+* Boyd, Richard, “Scientific Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/scientific-realism/](../s/scientific-realism.md)>. [This was the previous entry on scientific realism in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-realism).]
+* Worrall, John, “[Miracles, Pessimism, and Scientific Realism](http://philpapers.org/rec/WORMPA), unpublished manuscript.
 
 ## Related Entries
 
-abduction | constructive empiricism | empiricism: logical | feminist philosophy, interventions: epistemology and philosophy of science | feminist philosophy, topics: perspectives on science | incommensurability: of scientific theories | Kuhn, Thomas | models in science | rationality: historicist theories of | science: theory and observation in | scientific explanation: 20th century theories | scientific knowledge: social dimensions of | scientific objectivity | scientific progress | scientific revolutions | structural realism | theoretical terms in science | truthlikeness | underdetermination, of scientific theories | Vienna Circle
+[abduction](../a/abduction.md) | [constructive empiricism](../c/constructive-empiricism.md) | [empiricism: logical](../l/logical-empiricism.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, topics: perspectives on science](../f/feminist-science.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [models in science](../m/models-science.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [science: theory and observation in](../s/science-theory-observation.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md) | [scientific objectivity](../s/scientific-objectivity.md) | [scientific progress](../s/scientific-progress.md) | [scientific revolutions](../s/scientific-revolutions.md) | [structural realism](../s/structural-realism.md) | [theoretical terms in science](../t/theoretical-terms-science.md) | [truthlikeness](../t/truthlikeness.md) | [underdetermination, of scientific theories](../s/scientific-underdetermination.md) | [Vienna Circle](../v/vienna-circle.md)
 
 ### Acknowledgments
 

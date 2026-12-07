@@ -1,4 +1,5 @@
 # Scientific Pluralism
+
 **First published Wed Nov 3, 2021; substantive revision Sun Feb 22, 2026**
 
 *Ludwig, David, Ruphy, Stéphanie*
@@ -173,10 +174,10 @@ While the moderate pluralism of well-ordered science has been widely discussed i
 
 In science governance, “responsible research and innovation” (RRI) has emerged as an increasingly influential approach for addressing stakeholder plurality and public deliberation under such non-ideal conditions (Doezema et al. 2019; von Schomberg 2013; Wittrock et al. 2021)[^doezema-2019][^schomberg-2013][^wittrock-2021]. RRI approaches such as the AIRR framework aim to align science and society through governance that is oriented through four dimensions of
 
-- (A) anticipation,
-- (I) inclusion,
-- (R) reflexivity and
-- (R) responsiveness. (Stilgoe, Owen, & Macnaghten 2013)[^stilgoe-2013]
+* (A) anticipation,
+* (I) inclusion,
+* (R) reflexivity and
+* (R) responsiveness. (Stilgoe, Owen, & Macnaghten 2013)[^stilgoe-2013]
 
 For example, anticipatory exercises such as scenario building and reflexive practices such as focus group discussions aim to open-up imagination about different scientific agendas. Inclusion is approached through a wide variety of institutional mechanisms from affirmative action to open access requirements as well as inclusive strategies of organizing research processes through citizen science, participatory research, or transdisciplinarity.
 
@@ -190,11 +191,7 @@ In contrast, “co-production” models (Macnaghten 2020)[^macnaghten-2020] refl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-pluralism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/scientific-pluralism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=scientific-pluralism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/scientific-pluralism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-pluralism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scientific-pluralism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scientific-pluralism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scientific-pluralism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -202,7 +199,7 @@ In contrast, “co-production” models (Macnaghten 2020)[^macnaghten-2020] refl
 
 ## Related Entries
 
-monism | reduction, scientific | reduction, scientific: in biology | science: unity of | scientific knowledge: social dimensions of | scientific method | scientific objectivity
+[monism](../m/monism.md) | [reduction, scientific](../s/scientific-reduction.md) | [reduction, scientific: in biology](../r/reduction-biology.md) | [science: unity of](../s/scientific-unity.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md) | [scientific method](../s/scientific-method.md) | [scientific objectivity](../s/scientific-objectivity.md)
 
 [^abel-1993]: Abel, Günter, 1993, *Interpretationswelten Gegenwartsphilosophie Jenseits von Essentialismus und Relativismus*, Frankfurt: Suhrkamp.
 

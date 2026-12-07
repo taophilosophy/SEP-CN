@@ -1,4 +1,5 @@
 # Social Institutions
+
 **First published Thu Jan 4, 2007; substantive revision Wed Oct 22, 2025**
 
 *Miller, Seumas*
@@ -205,19 +206,15 @@ Doubtless, unintended consequences—or, more precisely, consequences not aimed 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=social-institutions). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/social-institutions/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=social-institutions&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/social-institutions/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=social-institutions" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/social-institutions/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=social-institutions&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/social-institutions/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Dead Sociologists Index](https://web.archive.org/web/20140531083013/http://media.pfeiffer.edu/lridener/DSS/), maintained by Larry R. Ridener at Pfeiffer University
+* [Dead Sociologists Index](https://web.archive.org/web/20140531083013/http://media.pfeiffer.edu/lridener/DSS/), maintained by Larry R. Ridener at Pfeiffer University
 
 ## Related Entries
 
-agency: shared | autonomy: personal | intentionality: collective | justice: distributive | legal philosophy: economic analysis of law | responsibility: collective | rights: human
+[agency: shared](../s/shared-agency.md) | [autonomy: personal](../p/personal-autonomy.md) | [intentionality: collective](../c/collective-intentionality.md) | [justice: distributive](../j/justice-distributive.md) | [legal philosophy: economic analysis of law](../l/legal-econanalysis.md) | [responsibility: collective](../c/collective-responsibility.md) | [rights: human](../r/rights-human.md)
 
 [^althusser-1971]: Althusser, Louis, 1971, *Lenin and Philosophy and Other Essays* trans. Ben Brewster, London: New Left Books.
 

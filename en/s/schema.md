@@ -1,4 +1,5 @@
 # Schema
+
 **First published Fri May 28, 2004; substantive revision Tue Aug 2, 2016**
 
 *Corcoran, John, Hamid, Idris Samawi*
@@ -152,19 +153,15 @@ As Church has emphasized (e.g., 1956: 59), metamathematical treatment of schemas
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schema). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/schema/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=schema&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/schema/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=schema" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/schema/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=schema&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/schema/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Axiom Schema](http://mathworld.wolfram.com/AxiomSchema.html), at mathworld.wolfram.com.
+* [Axiom Schema](http://mathworld.wolfram.com/AxiomSchema.html), at mathworld.wolfram.com.
 
 ## Related Entries
 
-argument and argumentation | Aristotle, General Topics: logic | logical constants | ontological commitment | Quine, Willard Van Orman | Russell, Bertrand | Tarski, Alfred
+[argument and argumentation](../a/argument.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [logical constants](../l/logical-constants.md) | [ontological commitment](../o/ontological-commitment.md) | [Quine, Willard Van Orman](../q/quine.md) | [Russell, Bertrand](../r/russell.md) | [Tarski, Alfred](../t/tarski.md)
 
 [^church-1956]: Church, A., 1956, *Introduction to Mathematical Logic*, Princeton: Princeton University Press.
 

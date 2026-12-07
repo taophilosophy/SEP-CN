@@ -2,7 +2,7 @@
 
 > （《socrates》词条补充材料，源：plato.stanford.edu/entries/socrates/socratic-problem.html）
 
-#### Supplement to Socrates
+## Supplement to Socrates
 
 ## Early Attempts to Solve the Socratic Problem
 

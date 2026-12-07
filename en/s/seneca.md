@@ -1,4 +1,5 @@
 # Seneca
+
 **First published Wed Oct 17, 2007; substantive revision Tue Feb 13, 2024**
 
 *Vogt, Katja*
@@ -183,20 +184,16 @@ Like other ancient philosophers, Seneca discusses virtue as the ideal of “beco
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=seneca). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/seneca/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=seneca&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/seneca/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=seneca" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/seneca/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=seneca&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/seneca/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Seneca’s works in Latin](http://www.thelatinlibrary.com/sen.html), from The Latin Library at Ad Fontes Academy
-- [Seneca](http://www.historyofphilosophy.net/seneca/), a short podcast by Peter Adamson
+* [Seneca’s works in Latin](http://www.thelatinlibrary.com/sen.html), from The Latin Library at Ad Fontes Academy
+* [Seneca](http://www.historyofphilosophy.net/seneca/), a short podcast by Peter Adamson
 
 ## Related Entries
 
-cosmopolitanism | death | ethics: ancient | ethics: natural law tradition | Foucault, Michel | intentionality: in ancient philosophy | soul, ancient theories of | Stoicism
+[cosmopolitanism](../c/cosmopolitanism.md) | [death](../d/death.md) | [ethics: ancient](../e/ethics-ancient.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [Foucault, Michel](../f/foucault.md) | [intentionality: in ancient philosophy](../i/intentionality-ancient.md) | [soul, ancient theories of](../a/ancient-soul.md) | [Stoicism](../s/stoicism.md)
 
 ### Acknowledgments
 

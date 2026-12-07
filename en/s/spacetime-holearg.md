@@ -1,4 +1,5 @@
 # The Hole Argument
+
 **First published Mon Feb 1, 1999; substantive revision Tue Jun 6, 2023**
 
 *Norton, John D., Pooley, Oliver, Read, James*
@@ -65,9 +66,9 @@ Figure 5 illustrates a second way:
 
 We shall call the transformation between the two spreadings a “hole transformation.” The dotted region is The Hole. The first distribution of metric and matter fields is transformed into the second in a way that
 
-- leaves the fields unchanged outside the hole;
-- within the hole they are spread differently;
-- and the spreadings inside and outside the hole join smoothly.[^note-3]
+* leaves the fields unchanged outside the hole;
+* within the hole they are spread differently;
+* and the spreadings inside and outside the hole join smoothly.[^note-3]
 
 Importantly, both the pre- and post-transformed states in Figure 5 are solutions of Einstein’s field equations of general relativity—meaning that they both represent possible ways for the world to be, according to the theory.
 
@@ -135,7 +136,7 @@ Similarly, an acceleration vector along the galaxy’s worldline determines whet
 
 (b) *Determinism*. The physical theory of relativistic cosmology is unable to pick between the two cases. This is manifested as an indeterminism of the theory. We can specify the distribution of metric and material fields throughout the manifold of events, excepting within the region designated as The Hole. Then the theory is unable to tell us how the fields will develop into The Hole. Both the original and the transformed distribution are legitimate extensions of the metric and matter fields outside The Hole into The Hole, since each satisfies all the laws of the theory of relativistic cosmology. The theory has no resources which allow us to insist that one only is admissible.
 
-It is important to see that the unhappy consequence does not consist merely of a failure of determinism. We are all too familiar with such failures and it is certainly not automatic grounds for dismissal of a physical theory. The best known instance of a widely celebrated, indeterministic theory is quantum theory, where, in the standard interpretation, the measurement of a system can lead to an indeterministic collapse onto one of many possible outcomes. Less well known is that it is possible to devise indeterministic systems in classical physics as well. Most examples involves oddities such as bodies materializing at unbounded speed from spatial infinity, so called “space invaders.” (Earman, 1986a, Ch. III; see also determinism: causal)[^earman-1986a] Or they may arise through the interaction of infinitely many bodies in a supertask (Supertasks). More recently, an extremely simple example has emerged in which a single mass sits atop a dome and spontaneously sets itself into motion after an arbitrary time delay and in an arbitrary direction (Norton, 2003, Section 3)[^norton-2003].
+It is important to see that the unhappy consequence does not consist merely of a failure of determinism. We are all too familiar with such failures and it is certainly not automatic grounds for dismissal of a physical theory. The best known instance of a widely celebrated, indeterministic theory is quantum theory, where, in the standard interpretation, the measurement of a system can lead to an indeterministic collapse onto one of many possible outcomes. Less well known is that it is possible to devise indeterministic systems in classical physics as well. Most examples involves oddities such as bodies materializing at unbounded speed from spatial infinity, so called “space invaders.” (Earman, 1986a, Ch. III; see also [determinism: causal](../d/determinism-causal.md)) Or they may arise through the interaction of infinitely many bodies in a supertask ([Supertasks](../s/spacetime-supertasks.md)). More recently, an extremely simple example has emerged in which a single mass sits atop a dome and spontaneously sets itself into motion after an arbitrary time delay and in an arbitrary direction (Norton, 2003, Section 3)[^norton-2003].
 
 The problem with the failure of determinism in the hole argument is not the fact of failure but the way that it fails. If we deny manifold substantivalism and accept Leibniz Equivalence, then the indeterminism induced by a hole transformation is eradicated. While there are uncountably many mathematically distinct developments of the fields into the hole, under Leibniz Equivalence, they are all physically the same. That is, there is a unique development of the physical fields into the hole after all. Thus the indeterminism is a direct consequence of the substantivalist’s metaphysical commitments. Similarly, if we accept Leibniz Equivalence, then we are no longer troubled that the two distributions cannot be distinguished by any possible observation. They are merely different mathematical descriptions of the same physical reality and so should agree on all observables.
 
@@ -225,9 +226,9 @@ Appealing as this view is, the hole argument shows that some limits must be plac
 
 One of the most tenacious problems in modern theoretical physics is the quantization of gravity. While Einstein’s 1915 general theory of relativity produced a revolutionary new way of thinking of gravitation in terms of the curvature of spacetime, it is generally agreed now that it cannot be the final account of gravity. The reason is that it is still a classical theory. It does not treat matter in accord with the quantum theory.
 
-The problem of bringing quantum theory and general relativity together in a single theory remains unsolved. (See Quantum Gravity.) There are many contenders, notably string theory and loop quantum gravity. One of the issues that has been raised is that the hole argument has shown us (so goes the claim) that no successful theory of quantum gravity can be set against an independent, container spacetime. John Stachel was an early proponent of this outcome of the hole argument. See Stachel (2006)[^stachel-2006]. This issue has often been raised by loop quantum gravity theorists specifically as a criticism of string theoretic approaches, for string theoretic approaches have such a background spacetime. See Rovelli and Gaul (2000) and Smolin (2006)[^smolin-2006]; for philosophical engagement with these issues of “background independence”, see Pooley (2017)[^pooley-2017] and Read (2023)[^read-2023].
+The problem of bringing quantum theory and general relativity together in a single theory remains unsolved. (See [Quantum Gravity](../q/quantum-gravity.md).) There are many contenders, notably string theory and loop quantum gravity. One of the issues that has been raised is that the hole argument has shown us (so goes the claim) that no successful theory of quantum gravity can be set against an independent, container spacetime. John Stachel was an early proponent of this outcome of the hole argument. See Stachel (2006)[^stachel-2006]. This issue has often been raised by loop quantum gravity theorists specifically as a criticism of string theoretic approaches, for string theoretic approaches have such a background spacetime. See Rovelli and Gaul (2000) and Smolin (2006)[^smolin-2006]; for philosophical engagement with these issues of “background independence”, see Pooley (2017)[^pooley-2017] and Read (2023)[^read-2023].
 
-In a related development, Gryb and Thébault (2016) have argued that the problem of the hole argument and the “problem of time” of quantum gravity are essentially the same, given suitable assumptions. For more, see Problem of Time in the article on quantum gravity.
+In a related development, Gryb and Thébault (2016) have argued that the problem of the hole argument and the “problem of time” of quantum gravity are essentially the same, given suitable assumptions. For more, see [Problem of Time](../q/quantum-gravity.md) in the article on quantum gravity.
 
 ### 10.3 The Hole Argument and Gauge Freedoms
 
@@ -239,26 +240,22 @@ The hole argument has played a role in the growing recognition in philosophy of 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spacetime-holearg). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/spacetime-holearg/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=spacetime-holearg&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/spacetime-holearg/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=spacetime-holearg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/spacetime-holearg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=spacetime-holearg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/spacetime-holearg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Preprints
 
-- Iftime, Mihaela, 2006, “[Gauge and the Hole Argument](http://arxiv.org/abs/gr-qc/0612141),” [Preprint at arXiv.org]
-- Lyre, Holger, 1999, “[Gauges, Holes, and their ‘Connections’](http://arxiv.org/abs/gr-qc/9904036v1),” [Preprint at arXiv.org]
+* Iftime, Mihaela, 2006, “[Gauge and the Hole Argument](http://arxiv.org/abs/gr-qc/0612141),” [Preprint at arXiv.org]
+* Lyre, Holger, 1999, “[Gauges, Holes, and their ‘Connections’](http://arxiv.org/abs/gr-qc/9904036v1),” [Preprint at arXiv.org]
 
 ### Other Resources
 
-- [John Norton’s “Goodies” Pages](http://www.pitt.edu/~jdnorton/Goodies/index.html)
+* [John Norton’s “Goodies” Pages](http://www.pitt.edu/~jdnorton/Goodies/index.html)
 
 ## Related Entries
 
-determinism: causal | Einstein, Albert: philosophy of science | general relativity: early philosophical interpretations of | physics: symmetry and symmetry breaking | substance
+[determinism: causal](../d/determinism-causal.md) | [Einstein, Albert: philosophy of science](../e/einstein-philscience.md) | [general relativity: early philosophical interpretations of](../g/genrel-early.md) | [physics: symmetry and symmetry breaking](../s/symmetry-breaking.md) | [substance](../s/substance.md)
 
 ### Acknowledgments
 

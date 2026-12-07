@@ -1,4 +1,5 @@
 # Philosophy of Systems and Synthetic Biology
+
 **First published Thu Jun 8, 2017; substantive revision Wed May 11, 2022**
 
 *Green, Sara*
@@ -237,30 +238,26 @@ Since this entry has examined the philosophical implications of both systems bio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=systems-synthetic-biology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/systems-synthetic-biology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=systems-synthetic-biology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/systems-synthetic-biology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=systems-synthetic-biology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/systems-synthetic-biology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=systems-synthetic-biology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/systems-synthetic-biology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Cancer Genome Atlas](https://cancergenome.nih.gov/)
-- [Elowitz Lab](http://www.elowitz.caltech.edu/research.html)
-- [Gene Ontology Resource](http://geneontology.org/)
-- [GWAS catalogue](https://www.ebi.ac.uk/gwas/)
-- [International Genetically Engineered Machine Competition](http://igem.org/Main_Page)
-- [Network Motifs](http://www.weizmann.ac.il/mcb/UriAlon/research/network-motifs), Uri Alon Lab, Molecular Cell Biology, Weizmann Institute of Science.
-- [International Society for Systems Biology](http://www.issb.org/)
-- [J. Craig Venter Institute](https://www.jcvi.org/)
-- [Open WetWare](http://www.openwetware.org/wiki/Main_Page)
-- [Physiome Project](http://physiomeproject.org/)
-- [Virtual Cell](http://vcell.org/)
-- [VPH Institute](http://www.vph-institute.org/what-is-vph-institute.html) (Virtual Physiological Human)
+* [Cancer Genome Atlas](https://cancergenome.nih.gov/)
+* [Elowitz Lab](http://www.elowitz.caltech.edu/research.html)
+* [Gene Ontology Resource](http://geneontology.org/)
+* [GWAS catalogue](https://www.ebi.ac.uk/gwas/)
+* [International Genetically Engineered Machine Competition](http://igem.org/Main_Page)
+* [Network Motifs](http://www.weizmann.ac.il/mcb/UriAlon/research/network-motifs), Uri Alon Lab, Molecular Cell Biology, Weizmann Institute of Science.
+* [International Society for Systems Biology](http://www.issb.org/)
+* [J. Craig Venter Institute](https://www.jcvi.org/)
+* [Open WetWare](http://www.openwetware.org/wiki/Main_Page)
+* [Physiome Project](http://physiomeproject.org/)
+* [Virtual Cell](http://vcell.org/)
+* [VPH Institute](http://www.vph-institute.org/what-is-vph-institute.html) (Virtual Physiological Human)
 
 ## Related Entries
 
-[artificial intelligence](https://plato.stanford.edu/entries/artificial-intelligence/)  | adaptationism | biology: philosophy of | cancer | emergent properties | genetics: molecular | genomics and postgenomics | mechanism in science | molecular biology | reduction, scientific: in biology | scientific explanation: 20th century theories | scientific explanation: causal approaches to
+[artificial intelligence](../a/artificial-intelligence.md)  | [adaptationism](../a/adaptationism.md) | [biology: philosophy of](../b/biology-philosophy.md) | [cancer](../c/cancer.md) | [emergent properties](../p/properties-emergent.md) | [genetics: molecular](../m/molecular-genetics.md) | [genomics and postgenomics](../g/genomics.md) | [mechanism in science](../s/science-mechanisms.md) | [molecular biology](../m/molecular-biology.md) | [reduction, scientific: in biology](../r/reduction-biology.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific explanation: causal approaches to](../c/causal-explanation-science.md)
 
 ### Acknowledgments
 
@@ -386,7 +383,7 @@ Lucy Holt, Maria Serban, Sune Holm, William Bechtel, Fridolin Gross, Mikkel W. J
 
 [^brigandt-2015]: Brigandt, Ingo, 2015, “Evolutionary Developmental Biology and the Limits of Philosophical Accounts of Mechanistic Explanation”, in Braillard & Malaterre 2015: 135–173.
 
-[^brigandt-2017]: Brigandt, Ingo & Alan Love, 2017, “Reductionism in Biology”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2017/entries/reduction-biology/](https://plato.stanford.edu/archives/spr2017/entries/reduction-biology/)>.
+[^brigandt-2017]: Brigandt, Ingo & Alan Love, 2017, “Reductionism in Biology”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2017/entries/reduction-biology/](../r/reduction-biology.md)>.
 
 [^brigandt-2018]: Brigandt, Ingo, Sara Green, & Maureen O’Malley, 2018, “Systems Biology and Mechanistic Explanation”, in Glennan & Illari 2018: 362–374.
 
@@ -434,7 +431,7 @@ Lucy Holt, Maria Serban, Sune Holm, William Bechtel, Fridolin Gross, Mikkel W. J
 
 [^craver-2016]: Craver, Carl F., 2016. “The Explanatory Power of Network Models”, *Philosophy of Science*, 83(5): 698–709. doi:10.1086/687856
 
-[^craver-2015]: Craver, Carl & James Tabery 2015, “Mechanisms in Science”, *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta (ed.). URL= <[https://plato.stanford.edu/archives/spr2017/entries/science-mechanisms/](https://plato.stanford.edu/archives/spr2017/entries/science-mechanisms/)>
+[^craver-2015]: Craver, Carl & James Tabery 2015, “Mechanisms in Science”, *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta (ed.). URL= <[https://plato.stanford.edu/archives/spr2017/entries/science-mechanisms/](../s/science-mechanisms.md)>
 
 [^csete-2002]: Csete, Marie E. & John C. Doyle, 2002, “Reverse Engineering of Biological Complexity”, *Science*, 295(5560): 1664–1669. doi:10.1126/science.1069981
 
@@ -532,7 +529,7 @@ Lucy Holt, Maria Serban, Sune Holm, William Bechtel, Fridolin Gross, Mikkel W. J
 
 [^güttinger-2013]: Güttinger, Stephan, 2013, “Creating Parts that Allow for Rational Design: Synthetic Biology and the Problem of Context-sensitivity”, *Studies in History and Philosophy of Biological and Biomedical Sciences*, 44(2): 199–207. doi:10.1016/j.shpsc.2013.03.015
 
-[^güttinger-2016]: Güttinger, Stephan, & John Dupré, 2016, “Genomics and Postgenomics”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2016/entries/genomics/](https://plato.stanford.edu/archives/win2016/entries/genomics/)>.
+[^güttinger-2016]: Güttinger, Stephan, & John Dupré, 2016, “Genomics and Postgenomics”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2016/entries/genomics/](../g/genomics.md)>.
 
 [^hartwell-1999]: Hartwell, Leland H., John J. Hopfield, Stanislas Leibler, & Andrew W. Murray, 1999, “From Molecular to Modular Cell Biology”, *Nature*, 402(supp): C47–C52. doi:10.1038/35011540
 
@@ -750,7 +747,7 @@ Lucy Holt, Maria Serban, Sune Holm, William Bechtel, Fridolin Gross, Mikkel W. J
 
 [^o’malley-2019]: O’Malley, Maureen A., Michelle M. Leger, Jeremy G. Wideman, and Iñaki Ruiz-Trillo, 2019, “Concepts of the Last Eukaryotic Common Ancestor”, *Nature Ecology & Evolution*, 3(3): 338–344.
 
-[^orzack-2010]: Orzack, Stephen H. & Patrick Forber, 2010, “Adaptationism”, *The Stanford Encyclopedia of Philosophy* (Fall 2010), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/adaptationism/](https://plato.stanford.edu/archives/fall2010/entries/adaptationism/)>
+[^orzack-2010]: Orzack, Stephen H. & Patrick Forber, 2010, “Adaptationism”, *The Stanford Encyclopedia of Philosophy* (Fall 2010), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/adaptationism/](../a/adaptationism.md)>
 
 [^palmer-2013]: Palmer, Adam C. & Roy Kishony, 2013, “Understanding, Predicting and Manipulating the Genotypic Evolution of Antibiotic Resistance”, *Nature Reviews Genetics*, 14(4): 243–248. doi:10.1038/nrg3351
 

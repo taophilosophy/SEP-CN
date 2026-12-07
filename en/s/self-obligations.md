@@ -1,4 +1,5 @@
 # Obligations to Oneself
+
 **First published Tue Jan 25, 2022**
 
 *Muñoz, Daniel*
@@ -173,7 +174,7 @@ Here we will survey some particularly interesting issues that intersect with obl
 
 ### 6.1 Suicide
 
-The topic of suicide – as studied by moral and political philosophers – is complex and multifaceted. (See the entry on suicide.) People have many different things to live for, as well as tribulations to escape from. In dark moments it may well seem reasonable to wish for a release from suffering; other times, the attempt to end one’s own life may strike others – and oneself, if one survives – as rash and tragic. One extreme case would be martyrs, praised for giving their lives to a higher cause. At the other end might be those who, at least on some views, have a very clear duty to stay alive. Even in such cases, however, it may be inapt or counterproductive to castigate someone for actions taken out of distraught desperation, abandoned by their sense of self-worth; to defend a duty of self-care here is not simply to advocate blaming and shaming.
+The topic of suicide – as studied by moral and political philosophers – is complex and multifaceted. (See the entry on [suicide](../s/suicide.md).) People have many different things to live for, as well as tribulations to escape from. In dark moments it may well seem reasonable to wish for a release from suffering; other times, the attempt to end one’s own life may strike others – and oneself, if one survives – as rash and tragic. One extreme case would be martyrs, praised for giving their lives to a higher cause. At the other end might be those who, at least on some views, have a very clear duty to stay alive. Even in such cases, however, it may be inapt or counterproductive to castigate someone for actions taken out of distraught desperation, abandoned by their sense of self-worth; to defend a duty of self-care here is not simply to advocate blaming and shaming.
 
 There are also many people to whom one might owe the duty not to kill oneself, as Kant observes:
 
@@ -201,7 +202,7 @@ Here Schofield’s emphasis is on the individual’s interests and standing, not
 
 ### 6.2 Supererogation
 
-A supererogatory action is a “good deed beyond the call of duty” (see the entry on supererogation). More precisely, it is a permissible action that is better than a permissible alternative. Think of friendly favors, saintly sacrifices, and heroic rescues.
+A supererogatory action is a “good deed beyond the call of duty” (see the entry on [supererogation](../s/supererogation.md)). More precisely, it is a permissible action that is better than a permissible alternative. Think of friendly favors, saintly sacrifices, and heroic rescues.
 
 Nowadays, there is not much work on the link between supererogation and duties to self. The standard view since the late 1970s is that supererogation emerges from a clash between the greater good of others and raw self-interest – where self-interest is seen as a reasonable thing to pursue, but not as a moral obligation to oneself (Archer 2016a; Hurka and Shubert 2012; Parfit 1978; Scheffler 1994; Slote 1984)[^archer-2016a][^hurka-2012][^parfit-1978][^scheffler-1994][^slote-1984].[^note-5]
 
@@ -333,20 +334,16 @@ The deeper reason for wanting to understand self-obligation is to make sense of 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-obligations). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/self-obligations/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=self-obligations&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/self-obligations/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-obligations" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-obligations/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-obligations&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-obligations/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Muñoz, Daniel, and Nathaniel Baron-Schmitt, 2022, “Wronging Oneself,” unpublished manuscript, dated January 23, 2022.
-- Schofield, Paul, 2022, *[Duty to Other, Part I: Second-Personal Reason](https://www.paulschofieldphilosophy.com/uploads/1/3/3/5/133512109/schofield_duty_to_other_part_i_draft.pdf)*, unpublished manuscript, dated January 9, 2022.
+* Muñoz, Daniel, and Nathaniel Baron-Schmitt, 2022, “Wronging Oneself,” unpublished manuscript, dated January 23, 2022.
+* Schofield, Paul, 2022, *[Duty to Other, Part I: Second-Personal Reason](https://www.paulschofieldphilosophy.com/uploads/1/3/3/5/133512109/schofield_duty_to_other_part_i_draft.pdf)*, unpublished manuscript, dated January 9, 2022.
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | Hobbes, Thomas | informed consent | Kant, Immanuel | promises | respect | self-knowledge | suicide | supererogation
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [Hobbes, Thomas](../h/hobbes.md) | [informed consent](../i/informed-consent.md) | [Kant, Immanuel](../k/kant.md) | [promises](../p/promises.md) | [respect](../r/respect.md) | [self-knowledge](../s/self-knowledge.md) | [suicide](../s/suicide.md) | [supererogation](../s/supererogation.md)
 
 ## Notes（原文脚注）
 
@@ -384,7 +381,7 @@ autonomy: in moral and political philosophy | Hobbes, Thomas | informed consent 
 
 [^cholbi-2015]: Cholbi, Michael, 2015. “On Marcus Singer’s ‘On Duties to Oneself’,” *Ethics*, 125(3): 851–53.
 
-[^cholbi-2017]: –––, 2017. “Suicide,” *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/suicide/](https://plato.stanford.edu/archives/fall2017/entries/suicide/)>.
+[^cholbi-2017]: –––, 2017. “Suicide,” *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/suicide/](../s/suicide.md)>.
 
 [^cíbik-2020]: Cíbik, Matej, 2020. “On the Immorality of Tattoos,” *The Journal of Ethics*, 24(2): 193–206.
 
