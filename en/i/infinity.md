@@ -23,8 +23,8 @@ Given the magnitude of our topic, we clearly cannot cover all aspects of it, or 
 In Greek, ‘to apeiron’ means ‘the infinite’: ‘a’ denotes privation and ‘peras’ the notion of ‘limit’ or ‘bound’. Etymologically, the English word ‘infinite’ comes from the Latin word ‘infinitas’: ‘in’ = ‘not’ and ‘finis’ = ‘end’, ‘boundary’, ‘limit’, ‘termination’, or ‘determining factor’. In contemporary English, there is a range of uses of the word ‘infinite’:
 
 1. In a loose or hyperbolic sense, ‘infinite’ means ‘indefinitely or exceedingly great’, ‘exceeding measurement or calculation’, ‘immense’, or ‘vast’.
-2. In a strict but non-mathematical sense that reflects its etymological history, ‘infinite’ means ‘having no limit or end’, ‘boundless’, ‘unlimited’, ‘endless’, ‘immeasurably great in extent (or duration, or some other respect)’. This strict, non-mathematical sense is often applied to God and divine attributes, and to space, time and the universe.
-3. There is also a strict, mathematical sense, according to which ‘infinite’ quantities or magnitudes are those that are measurable but that have no finite measure; and ‘infinite’ lines or surfaces or volumes are measurable lines or surfaces or volumes that have no finite measure.
+1. In a strict but non-mathematical sense that reflects its etymological history, ‘infinite’ means ‘having no limit or end’, ‘boundless’, ‘unlimited’, ‘endless’, ‘immeasurably great in extent (or duration, or some other respect)’. This strict, non-mathematical sense is often applied to God and divine attributes, and to space, time and the universe.
+1. There is also a strict, mathematical sense, according to which ‘infinite’ quantities or magnitudes are those that are measurable but that have no finite measure; and ‘infinite’ lines or surfaces or volumes are measurable lines or surfaces or volumes that have no finite measure.
 
 Related to the distinction between meanings (2) and (3) is a distinction between metaphysical and mathematical meanings of infinity. This has been usefully employed in some of the most encompassing accounts of infinity, such as Moore (1990/2019; for another recent treatment that includes extensive discussion of the history of infinity see Zellini (2005)[^zellini-2005]). Moore sees the metaphysical notion as bound up with the notions of ‘totality’, ‘absoluteness’ and ‘perfection’. While our entry is focused on the strict mathematical sense of ‘infinity’, one cannot cleanly separate the various meanings in the historical development of the subject, especially in the first stages. In addition, treating infinity as a ‘perfection’ in theology from the outset does not mirror the complexity of the historical development; for instance, we find traces in the 13th century of thinkers who attributed finiteness to God or in any case denied God’s infinity even when not explicitly stating the finiteness of God (see Coté 2002, 127–144)[^coté-2002].
 
@@ -73,8 +73,8 @@ For overviews of the history of infinity which include both mathematical and met
 For more on infinity in philosophy of religion, see the following references.
 
 1. on divine infinity: Koetsier and Bergmans (2005), Göcke and Tapp (2018), the papers in the final section of Heller and Woodin (2011)[^woodin-2011], and various entries including [God and other ultimates](../g/god-ultimates.md), [ontological arguments](../o/ontological-arguments.md), [Nicolaus Cusanus](../c/cusanus.md), [Robert Grosseteste](../g/grosseteste.md), [John Duns Scotus](../d/duns-scotus.md), and [Ibn Arabi](../i/ibn-arabi.md);
-2. on infinity in God’s creation, apart from our subsequent discussion of whether space and time are infinite: the entries [cosmology and theology](../c/cosmology-theology.md), [cosmological argument](../c/cosmological-argument.md), [fine-tuning](../f/fine-tuning.md), [infinite regress arguments](../i/infinite-regress.md), [principle of sufficient reason](../s/sufficient-reason.md), and [being and becoming in modern physics](../s/spacetime-bebecome.md); and
-3. on ‘heavenly infinity’, apart from our subsequent discussion of Pascal’s Wager: the entries on [Pascal’s wager](../p/pascal-wager.md), [the meaning of life](../l/life-meaning.md), and [religion and morality](../r/religion-morality.md).
+1. on infinity in God’s creation, apart from our subsequent discussion of whether space and time are infinite: the entries [cosmology and theology](../c/cosmology-theology.md), [cosmological argument](../c/cosmological-argument.md), [fine-tuning](../f/fine-tuning.md), [infinite regress arguments](../i/infinite-regress.md), [principle of sufficient reason](../s/sufficient-reason.md), and [being and becoming in modern physics](../s/spacetime-bebecome.md); and
+1. on ‘heavenly infinity’, apart from our subsequent discussion of Pascal’s Wager: the entries on [Pascal’s wager](../p/pascal-wager.md), [the meaning of life](../l/life-meaning.md), and [religion and morality](../r/religion-morality.md).
 
 It is worth noting that Cantor’s development of set theory was influenced by theological considerations: see, for example, Dauben (1990)[^dauben-1990] and Tapp (2005)[^tapp-2005].
 
@@ -187,8 +187,8 @@ However, the rational numbers still have “gaps”. For instance, if we conside
 The real numbers can be constructed out of the rational numbers by defining each real number to be a *Dedekind cut* of the rationals. A Dedekind cut of the rationals is a pair of sets $L$ and $R$ such that:
 
 1. every rational number belongs to exactly one of $L$ and $R$;
-2. every member of $L$ is less than each member of $R$; and
-3. $L$ has no largest element.
+1. every member of $L$ is less than each member of $R$; and
+1. $L$ has no largest element.
 
 We refer to $L$ as the ‘left set’ of the cut and $R$ as the ‘right set’.
 
@@ -513,8 +513,8 @@ Hilbert’s Hotel has infinitely many rooms, labelled 1, 2, 3, …, each of whic
 Some philosophers have thought that Hilbert’s Hotel supports an argument against the possibility of physically realized infinities:
 
 1. If there could be physically realized infinities, then there could be a hotel with infinitely many rooms.
-2. But if there could be a hotel with infinitely many rooms, then the events described in the preceding paragraph could occur.
-3. But it is absurd to suppose that the events described in the preceding paragraph could occur.
+1. But if there could be a hotel with infinitely many rooms, then the events described in the preceding paragraph could occur.
+1. But it is absurd to suppose that the events described in the preceding paragraph could occur.
 
 So there cannot be physically realized infinities. (See, e.g., Craig (1979)[^craig-1979].)
 
@@ -635,7 +635,7 @@ $$ \text{EU}(A_i) = \sum_j p_j u_{ij} $$
 In standard cases, it is assumed that
 
 1. there are finitely many possible actions,
-2. finitely many states of the world,
+1. finitely many states of the world,
 
 and that
 
@@ -704,34 +704,34 @@ Suppose that a day spent in Heaven has utility 1 and a day spent in Hell has uti
 Here are some candidate principles for the comparison of alternative possible future utility streams:
 
 1. One should prefer the possible future utility stream that has maximal total utility (if there is one).
-2. If more than one possible future utility stream has divergent utility—i.e. is such that there is no finite value to which the total utility of the stream converges as the number of days increases—one should prefer the divergent utility stream whose partial sum is *dominant* (if there is one). This means that on some days, the sum of utility to that day is greater than for any other stream, and on no days, the sum of utility to that day is less than for some other stream.
-3. If more than one possible future utility stream has divergent utility, one should be indifferent between divergent future utility streams that are permutations of one another.
+1. If more than one possible future utility stream has divergent utility—i.e. is such that there is no finite value to which the total utility of the stream converges as the number of days increases—one should prefer the divergent utility stream whose partial sum is *dominant* (if there is one). This means that on some days, the sum of utility to that day is greater than for any other stream, and on no days, the sum of utility to that day is less than for some other stream.
+1. If more than one possible future utility stream has divergent utility, one should be indifferent between divergent future utility streams that are permutations of one another.
 
 Consider the choice between the following two infinite utility streams:
 
 1. An infinite number of days in Heaven.
-2. An infinite number of days in Heaven preceded by a finite number of days in Hell.
+1. An infinite number of days in Heaven preceded by a finite number of days in Hell.
 
 Principle 2 says correctly that we should prefer (a) to (b).
 
 However, consider the choice between the following two options:
 
 1. An infinite number of alternating days, first in Heaven, and then in Hell.
-2. An infinite number of alternating days, first in Hell, and then in Heaven.
+1. An infinite number of alternating days, first in Hell, and then in Heaven.
 
 Principle 2 says, incorrectly presumably, that we should prefer (c) to (d).
 
 Now consider the choice between the following two options:
 
 1. An infinite number of alternating days, first in Heaven, and then in Hell.
-2. An infinite number of alternating days, first one in Heaven and one in Hell, then two in Heaven and one in Hell, then three in Heaven and one in Hell, and so on.
+1. An infinite number of alternating days, first one in Heaven and one in Hell, then two in Heaven and one in Hell, then three in Heaven and one in Hell, and so on.
 
 While Principle 3 says, (perhaps) correctly that we should be indifferent between (c) and (d), it also says, (surely) incorrectly, that we should be indifferent between (e) and (f).
 
 In the face of these difficulties, you might consider weakening the principles:
 
 1. If more than one possible future utility stream has divergent utility, prefer the divergent possible future utility stream that is step-by-step dominant (if there is one).
-2. If more than one possible future utility stream has divergent utility, maintain indifference between divergent possible future utility streams that are finite permutations of one another (i.e. that can be derived from one another by finitely many exchanges at neighbouring steps).
+1. If more than one possible future utility stream has divergent utility, maintain indifference between divergent possible future utility streams that are finite permutations of one another (i.e. that can be derived from one another by finitely many exchanges at neighbouring steps).
 
 But this pair of principles yields no verdict in the case of (e) and (f), and so does not yield a complete set of principles.
 
@@ -765,19 +765,19 @@ Many philosophers have devised paradoxes and even putative ‘antinomies’ that
 In the *Critique of Pure Reason*, A426–A434, B454–B462—Kant gives ‘proofs’ of conflicting theses—‘thesis’ and ‘antithesis’—about the extent of space and time. The ‘thesis’ says that:
 
 1. the world has a beginning in time; and
-2. the world has a finite extension.
+1. the world has a finite extension.
 
 The ‘antithesis’ says:
 
 1. the world has no beginning in time; and
-2. the world has infinite extension.
+1. the world has infinite extension.
 
 To a reasonable approximation, the ‘proofs’ run as follows:
 
 1. If the world has no beginning in time, then, up to any given moment, an eternity has elapsed: there has passed away an infinite series of successive states of things. But the infinity of a series consists in the fact that it can never be completed through successive synthesis. So it is impossible for an infinite series of successive states of things to have passed away: the world has a beginning in time.
-2. Since infinite extension cannot be thought in a single completed act of thought, the world can only be thought to have infinite extension through an act of synthesis in which completion is achieved via the addition of units. But an act of synthesis that achieved completion via the addition of units requires the lapse of an infinite amount of time—and we have already seen, in (a), that this is impossible. Consequently, it cannot be thought that the world has infinite extension. So the world does not have infinite extension.
-3. Something begins to exist only if there is a prior time at which it does not exist. Hence, if the world has a beginning in time, there must be an earlier time at which it does not exist: an empty time. But nothing can come into existence in an empty time, since there is no sufficient reason for the thing to come into existence in one rather than another part of empty time. So the world does not have a beginning in time.
-4. If the world has finite extension, then the world is contained in an unlimited empty space. Consequently, the objects in the world are not only related *in* space but also related *to* space. In particular, the relation of the world to empty space is a relation of the world to no object, i.e. to nothing. But there can be no such relation. So the world has infinite extension.
+1. Since infinite extension cannot be thought in a single completed act of thought, the world can only be thought to have infinite extension through an act of synthesis in which completion is achieved via the addition of units. But an act of synthesis that achieved completion via the addition of units requires the lapse of an infinite amount of time—and we have already seen, in (a), that this is impossible. Consequently, it cannot be thought that the world has infinite extension. So the world does not have infinite extension.
+1. Something begins to exist only if there is a prior time at which it does not exist. Hence, if the world has a beginning in time, there must be an earlier time at which it does not exist: an empty time. But nothing can come into existence in an empty time, since there is no sufficient reason for the thing to come into existence in one rather than another part of empty time. So the world does not have a beginning in time.
+1. If the world has finite extension, then the world is contained in an unlimited empty space. Consequently, the objects in the world are not only related *in* space but also related *to* space. In particular, the relation of the world to empty space is a relation of the world to no object, i.e. to nothing. But there can be no such relation. So the world has infinite extension.
 
 Much in Kant’s discussion of the antinomies of space and time is marred by his conflation of the modern definition of infinity as lack of finitude with the Aristotelian conception of the impossibility of completion. In addition, at A487/B515 we have confirmation that Kant uses “infinite” and “unbounded”, as well as “finite” and “bounded”, synonymously: “For if it [the magnitude of the world in space] is infinite and unbounded, then it is too big for every possible empirical concept. If it is finite and bounded, then you can rightfully ask: What determines this boundary?” It was only with the work of Bernhard Riemann in the nineteenth century that geometrical concepts of space were introduced that allowed the decoupling of unboundedness and infinity (and correspondingly of bounded and finite). See section 8.2.
 
@@ -790,9 +790,9 @@ Here is a Zeno-style argument:
 Suppose for *reductio* that a finite line segment of non-zero length is composed of infinitely many disjoint parts of equal, real-valued length.
 
 1. Either the parts all have zero length or they all have the same non-zero length.
-2. The length of the whole line segment is the sum of the lengths of the parts.
-3. If the parts all have zero length, then the line segment has zero length, contradicting our assumption that it has non-zero length.
-4. If the parts all have non-zero length, then the line segment has infinite length contradicting our assumption that it is finite.
+1. The length of the whole line segment is the sum of the lengths of the parts.
+1. If the parts all have zero length, then the line segment has zero length, contradicting our assumption that it has non-zero length.
+1. If the parts all have non-zero length, then the line segment has infinite length contradicting our assumption that it is finite.
 
 Conclusion 1: A finite line segment cannot be composed of infinitely many disjoint parts of equal real-valued length.
 
@@ -1223,7 +1223,7 @@ We thank especially Christopher Bottomley, Eddy Chen, Nicholas DiBella, Michael 
 
 [^grünbaum-nd]: –––, “Reply to JQ Adams’ ‘Grünbaum’s solution to Zeno’s paradoxes’”, *Philosophia*, 3(1): 51–57.
 
-[^hájek-2003a]: Hájek, A., 2003a, “Waging War on Pascal’s Wager”, *Philosophical Review*, 113: 27–56. Reprinted in The Philosopher’s Annual 2004, ed. Patrick Grim, www.philosophersannual.org.
+[^hájek-2003a]: Hájek, A., 2003a, “Waging War on Pascal’s Wager”, *Philosophical Review*, 113: 27–56. Reprinted in The Philosopher’s Annual 2004, ed. Patrick Grim, <www.philosophersannual.org.>
 
 [^hájek-2003b]: –––, 2003b, “What Conditional Probability Could Not Be”, *Synthese*, 137(3): 273–323.
 
@@ -1361,7 +1361,7 @@ We thank especially Christopher Bottomley, Eddy Chen, Nicholas DiBella, Michael 
 
 [^koyré-1957]: Koyré, A., 1957, *From the Closed World to the Infinite Universe*, Baltimore: The Johns Hopkins University Press.
 
-[^kragh-2014]: Kragh, H., 2014, “The True (?) Story of Hilbert’s Infinite Hotel”, http://arxiv.org/abs/1403.0059.
+[^kragh-2014]: Kragh, H., 2014, “The True (?) Story of Hilbert’s Infinite Hotel”, <http://arxiv.org/abs/1403.0059.>
 
 [^kraitchik-1942]: Kraitchik, M., 1942, “The Saint Petersburg Paradox”, in *Mathematical Recreations*, New York: Norton, 138–9.
 

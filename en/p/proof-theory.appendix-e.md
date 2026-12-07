@@ -13,7 +13,7 @@ Gödel’s Incompleteness Theorems raised the question of whether there is a str
 Theorem E.1 (Gentzen 1938b)
 
 1. The theory of primitive recursive arithmetic, **PRA**, proves that PRWO$(\varepsilon_0)$ implies the consistency of **PA**.
-2. Assuming that **PA** is consistent, **PA** does not prove PRWO$(\varepsilon_0)$.
+1. Assuming that **PA** is consistent, **PA** does not prove PRWO$(\varepsilon_0)$.
 
 This theorem is not explicitly stated in his 1938b but it is an immediate consequence of his consistency proof of **PA**.[^note-57] Goodstein, upon studying Gentzen’s 1936, established a connection between descending sequences of ordinals below $\varepsilon_0$ and certain sequences of natural numbers. He realized that given two ordinals $\alpha,\beta<\varepsilon_0$ one could replace the base *ω* in their complete Cantor normal forms by a sufficiently large number *b* and the resulting natural numbers $\hat\rT^{\omega}_{b}(\alpha)$ and $\hat{\rT}^{\omega}_{b}(\beta)$ would stand in the same ordering as *α* and *β*. This is a consequence of the fact that the criteria for comparing ordinals in Cantor normal form are the same as for natural numbers in complete base *b*-representation. There is a Cantor normal form for positive integers *m* to any base *b* with $b\geq 2$, namely we can express *m* uniquely in the form
 
@@ -54,7 +54,7 @@ Mathematical independence results enjoyed great popularity in the 1970s and 1980
 Definition E.4 A *finite tree* is a finite partially ordered set $\bbB=(B,\leq)$ such that:
 
 1. *B* has a smallest element (called the *root* of $\bbB$);
-2. for each $s\in B$ the set $\{t\in B : t\leq s\}$ is a totally ordered subset of *B*.
+1. for each $s\in B$ the set $\{t\in B : t\leq s\}$ is a totally ordered subset of *B*.
 
 Definition E.5 For finite trees $\bbB_1$ and $\bbB_2$, an *embedding* of $\bbB_1$ into $\bbB_2$ is a one-to-one mapping $f: \bbB_1 \rightarrow \bbB_2$ such that $f(a\land b)=f(a) \land f(b)$ for all $a,b\in \bbB_1$, where $a\land b$ denotes the infimum of *a* and *b*.
 
@@ -71,7 +71,7 @@ A hope in connection with ordinal analyses is that they may lead to discoveries 
 Definition E.8 For $n<\omega$, let $\cB_n$ be the set of all finite trees with labels from *n*, i.e., $(\bbB,\ell)\in {\mathcal B}_n$ if $\bbB$ is a finite tree and $\ell:B\rightarrow\{0,\ldots,n-1\}$. The set $\cB_n$ is quasiordered by putting $(\bbB_1,\ell_1)\leq (\bbB_2,\ell_2)$ if there exists an embedding $f: \bbB_1 \rightarrow \bbB_2$ with the following properties:
 
 1. for each $b\in B_1$ we have $\ell_1(b)=\ell_2(f(b))$;
-2. if *b* is an immediate successor of $a\in\bbB_1$, then for each $c\in \bbB_2$ in the interval $f(a)<c<f(b)$ we have $\ell_2(c)\geq\ell_2(f(b))$.
+1. if *b* is an immediate successor of $a\in\bbB_1$, then for each $c\in \bbB_2$ in the interval $f(a)<c<f(b)$ we have $\ell_2(c)\geq\ell_2(f(b))$.
 
 The condition (ii) above is called a *gap condition*.
 
@@ -98,12 +98,12 @@ As a corollary to the graph minor theorem one obtains positive answers to two fa
 Corollary E.13
 
 1. (Vázsonyi’s conjecture) If all the $G_k$ are trivalent, then there exist $i<j$ so that $G_i$ is embeddable into $G_j$.
-2. (Wagner’s conjecture) For any 2-manifold *M* there are only finitely many graphs which are not embeddable in *M* and are minimal with this property.
+1. (Wagner’s conjecture) For any 2-manifold *M* there are only finitely many graphs which are not embeddable in *M* and are minimal with this property.
 
 Theorem E.14 (Friedman, Robertson, and Seymour 1987)
 
 1. GMT implies EKT within, say, $\RCA_0$.
-2. GMT is not provable in $(\Pi^1_1-\bCA)_0$.
+1. GMT is not provable in $(\Pi^1_1-\bCA)_0$.
 
 A further independence result that ensues from ordinal analysis is due to Buchholz (1987). It concerns an extension of the hydra game of Kirby and Paris. It is shown in that paper that the assertion that Hercules has a winning strategy in this game is not provable in the theory $(\Pi^1_1-\bCA)+\BI$.
 

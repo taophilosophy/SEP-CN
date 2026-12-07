@@ -166,8 +166,8 @@ A public goods game is an *n*-person Prisoners’ Dilemma. The Pareto optimal ou
 In experiments, the Nash-equilibrium strategy is typically played by only some of the players. Others contribute their entire endowment and yet others a sum in between. Total contributions typically lie between 40% and 60% of the social optimum. Other stylised facts include (Ledyard 1995: 13)[^ledyard-1995]:
 
 1. In one-shot trials and in the initial stages of finitely repeated trials, subjects generally provide contributions halfway between the Pareto-efficient level and the free riding level,
-2. Contributions decline with repetition, and
-3. Face to face communication improves the rate of contribution.
+1. Contributions decline with repetition, and
+1. Face to face communication improves the rate of contribution.
 
 The first two points have been described as “overcontribution and decay” (Guala 2005)[^guala-2005]: people tend to contribute more than we would expect from a purely strategic point of view, but these overcontributions decline when the game is played repeatedly (though never to zero). Thus, people free ride less than advocates of government funding of public goods often suggest, but private provision is still at suboptimal levels.
 
@@ -369,7 +369,7 @@ In a similar vein, Angela Kallhoff argues that some (but not all) public goods p
 
 [^roberts-1974]: Roberts, Donald John, 1974, “The Lindahl Solution for Economies with Public Goods”, *Journal of Public Economics*, 3: 23–42. doi:10.1016/0047-2727(74)90021-8
 
-[^rodrik-2017]: Rodrik, Dani, 2017, “Too Late to Compensate Free Trade’s Losers”, *Project Syndicate*, 11 April 2017. https://www.project-syndicate.org/commentary/free-trade-losers-compensation-too-late-by-dani-rodrik-2017–04
+[^rodrik-2017]: Rodrik, Dani, 2017, “Too Late to Compensate Free Trade’s Losers”, *Project Syndicate*, 11 April 2017. <https://www.project-syndicate.org/commentary/free-trade-losers-compensation-too-late-by-dani-rodrik-2017–04>
 
 [^samuelson-1954]: Samuelson, Paul A., 1954, “The Pure Theory of Public Expenditure”, *The Review of Economics and Statistics*, 36(4): 387–389. doi:10.2307/1925895
 

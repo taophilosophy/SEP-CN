@@ -498,7 +498,7 @@ Different components and phases of Feyerabend’s work have influenced very diff
 
 [^links-1984]: –––, *Paul Feyerabend: Stories from Paulino’s Tapes (Private Recordings 1984–1993)*, edited by Grazia Borrini-Feyerabend and Klaus Sander, Köln: Supposé, 2001.
 
-[^links-1993]: –––, [Lieber Himmel—was ist ein Mensch? ](https://www.youtube.com/watch?v=ELEr5LtGWUA&pp=ygVCTGllYmVyIEhpbW1lbCAtIHdhcyBpc3QgZWluIE1lbnNjaD8gSW50ZXJ2aWV3IGJ5IFLDvGRpZ2VyIFNhZnJhbnNr)[Interview by Rüdiger Safranski – Rome 1993 (44min German)](https://youtu.be/ACR457-JSxs).
+[^links-1993]: –––, [Lieber Himmel—was ist ein Mensch?](https://www.youtube.com/watch?v=ELEr5LtGWUA&pp=ygVCTGllYmVyIEhpbW1lbCAtIHdhcyBpc3QgZWluIE1lbnNjaD8gSW50ZXJ2aWV3IGJ5IFLDvGRpZ2VyIFNhZnJhbnNr)[Interview by Rüdiger Safranski – Rome 1993 (44min German)](https://youtu.be/ACR457-JSxs).
 
 [^links-1971]: –––, *Paul Feyerabend: Wissenschaftstheoretische Plaudiereien (Original Audio, 1971–1992)*, edited by Klaus Sander, Köln: Supposé, 2000.
 
@@ -516,7 +516,7 @@ Different components and phases of Feyerabend’s work have influenced very diff
 
 [^links-1966]: –––, A Critique of Nagel and Carnap on Scientific Explanation, Minnesota Center for Philosophy of Science, 28 May 1966 (56min).
 
-[^links-1964]: –––, [Feyerabend at the 1964 European Forum Alpbach. Clip from a documentary film on the EFA ](https://youtu.be/PNyeJn88BqQ)[(2min, German)](https://youtu.be/PNyeJn88BqQ).
+[^links-1964]: –––, [Feyerabend at the 1964 European Forum Alpbach. Clip from a documentary film on the EFA](https://youtu.be/PNyeJn88BqQ)[(2min, German)](https://youtu.be/PNyeJn88BqQ).
 
 [^links-1963]: –––, Eigenart und Wandlungen physikalischer Erkenntnis (Peculiarity and Change in Physical Knowledge), RIAS-Funkuniversität, Berlin, 5 and 29 April 1963 (27min, German), published 1965 by Physikalische Blätter. doi:10.1002/phbl.19650210501
 

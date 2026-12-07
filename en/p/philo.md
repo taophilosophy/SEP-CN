@@ -299,65 +299,65 @@ The author would like to thank Ada Browowski, Pr Phillip Mitsis and Lex Paulson,
 
 [^introduction-nd]: *Introduction générale, De opificio mundi*, R. Arnaldez.
 
-[^legum-nd]: 2. *Legum allegoriae*, C. Mondésert.
+[^legum-nd]: 2\. *Legum allegoriae*, C. Mondésert.
 
-[^de-nd]: 3. *De cherubim*, J. Gorez.
+[^de-nd]: 3\. *De cherubim*, J. Gorez.
 
-[^de-nd-2]: 4. *De sacrificiis Abelis et Caini*, A. Méasson.
+[^de-nd-2]: 4\. *De sacrificiis Abelis et Caini*, A. Méasson.
 
-[^quod-nd]: 5. *Quod deterius potiori insidiari soleat*, I. Feuer.
+[^quod-nd]: 5\. *Quod deterius potiori insidiari soleat*, I. Feuer.
 
-[^de-nd-3]: 6. *De posteritate Caini*, R. Arnaldez.
+[^de-nd-3]: 6\. *De posteritate Caini*, R. Arnaldez.
 
 [^de-nd-4]: 7–8. *De gigantibus. Quod Deus sit immutabilis*, A. Mosès.
 
-[^de-nd-5]: 9. *De agricultura*, J. Pouilloux.
+[^de-nd-5]: 9\. *De agricultura*, J. Pouilloux.
 
-[^de-nd-6]: 10. *De plantatione*, J. Pouilloux.
+[^de-nd-6]: 10\. *De plantatione*, J. Pouilloux.
 
 [^de-nd-7]: 11–12. *De ebrietate. De sobrietate*, J. Gorez.
 
-[^de-nd-8]: 13. *De confusione linguarum*, J.-G. Kahn.
+[^de-nd-8]: 13\. *De confusione linguarum*, J.-G. Kahn.
 
-[^de-nd-9]: 14. *De migratione Abrahami*, J. Cazeaux.
+[^de-nd-9]: 14\. *De migratione Abrahami*, J. Cazeaux.
 
-[^quis-nd]: 15. *Quis rerum divinarum heres sit*, M. Harl.
+[^quis-nd]: 15\. *Quis rerum divinarum heres sit*, M. Harl.
 
-[^de-nd-10]: 16. *De congressu eruditionis gratia*, M. Alexandre.
+[^de-nd-10]: 16\. *De congressu eruditionis gratia*, M. Alexandre.
 
-[^de-nd-11]: 17. *De fuga et inventione*, E. Starobinski-Safran.
+[^de-nd-11]: 17\. *De fuga et inventione*, E. Starobinski-Safran.
 
-[^de-nd-12]: 18. *De mutatione nominum*, R. Arnaldez.
+[^de-nd-12]: 18\. *De mutatione nominum*, R. Arnaldez.
 
-[^de-nd-13]: 19. *De somniis*, P. Savinel.
+[^de-nd-13]: 19\. *De somniis*, P. Savinel.
 
-[^de-nd-14]: 20. *De Abrahamo*, J. Gorez.
+[^de-nd-14]: 20\. *De Abrahamo*, J. Gorez.
 
-[^de-nd-15]: 21. *De Iosepho*, J. Laporte.
+[^de-nd-15]: 21\. *De Iosepho*, J. Laporte.
 
-[^de-nd-16]: 22. *De vita Mosis*, R. Arnaldez, C. Mondésert, J. Pouilloux, P. Savinel.
+[^de-nd-16]: 22\. *De vita Mosis*, R. Arnaldez, C. Mondésert, J. Pouilloux, P. Savinel.
 
-[^de-nd-17]: 23. *De Decalogo*, V. Nikiprowetzky.
+[^de-nd-17]: 23\. *De Decalogo*, V. Nikiprowetzky.
 
-[^de-nd-18]: 24. *De specialibus legibus*, Livres I–II, S. Daniel.
+[^de-nd-18]: 24\. *De specialibus legibus*, Livres I–II, S. Daniel.
 
-[^de-nd-19]: 25. *De specialibus legibus*, Livres III–IV. A. Mosès.
+[^de-nd-19]: 25\. *De specialibus legibus*, Livres III–IV. A. Mosès.
 
-[^de-nd-20]: 26. *De virtutibus*, R. Arnaldez, A.-M. Vérilhac, M.-R. Servel, P. Delobre.
+[^de-nd-20]: 26\. *De virtutibus*, R. Arnaldez, A.-M. Vérilhac, M.-R. Servel, P. Delobre.
 
-[^de-nd-21]: 27. *De praemiis et poenis. De exsecrationibus*, A. Beckaert.
+[^de-nd-21]: 27\. *De praemiis et poenis. De exsecrationibus*, A. Beckaert.
 
-[^quod-nd-2]: 28. *Quod omnis probus liber sit*, M. Petit.
+[^quod-nd-2]: 28\. *Quod omnis probus liber sit*, M. Petit.
 
-[^de-nd-22]: 29. *De vita contemplativa*, F. Daumas et P. Miquel.
+[^de-nd-22]: 29\. *De vita contemplativa*, F. Daumas et P. Miquel.
 
-[^de-nd-23]: 30. *De aeternitate mundi*, R. Arnaldez et J. Pouilloux.
+[^de-nd-23]: 30\. *De aeternitate mundi*, R. Arnaldez et J. Pouilloux.
 
-[^flaccum-nd]: 31. *In Flaccum*, A. Pelletier.
+[^flaccum-nd]: 31\. *In Flaccum*, A. Pelletier.
 
-[^legatio-nd]: 32. *Legatio ad Caium*, A. Pelletier.
+[^legatio-nd]: 32\. *Legatio ad Caium*, A. Pelletier.
 
-[^quaestiones-nd]: 33. *Quaestiones in Genesim et in Exodum. Fragmenta graeca*, F. Petit.
+[^quaestiones-nd]: 33\. *Quaestiones in Genesim et in Exodum. Fragmenta graeca*, F. Petit.
 
 [^quaestiones-nd-2]: 34 A. *Quaestiones in Genesim, I–II (e vers. armen.)*, C. Mercier.
 
@@ -365,9 +365,9 @@ The author would like to thank Ada Browowski, Pr Phillip Mitsis and Lex Paulson,
 
 [^quaestiones-nd-4]: 34 C. *Quaestiones in Exodum, I–II (e vers. armen.)*, A. Terian.
 
-[^de-nd-24]: 35. *De Providentia, I–II*, M. Hadas-Lebel.
+[^de-nd-24]: 35\. *De Providentia, I–II*, M. Hadas-Lebel.
 
-[^alexander-nd]: 36. *Alexander vel De animalibus*.
+[^alexander-nd]: 36\. *Alexander vel De animalibus*.
 
 [^creation-2001]: *On the Creation of the Cosmos According to Moses*, PACS 1, David T. Runia (tr.), Leiden: Brill, 2001.
 

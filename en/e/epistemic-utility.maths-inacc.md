@@ -26,13 +26,15 @@ Then the Expectation Theorem for the Lockean Thesis follows from this lemma:
 
 > **Expectation Lemma for the Lockean Thesis**. Suppose $P$ is a probability function on $\mathcal{F}$, $X$ is a proposition in $\mathcal{X}$, and $0 \lt R, W$. Then:
 >
+>
 > 1. If $P(X) \gt \frac{W}{R+W}$, then $P(X) \times R + P(\neg X) \times (-W) \gt 0$.
-> 2. If $P(X) = \frac{W}{R+W}$, then $P(X) \times R + P(\neg X) \times (-W) = 0$.
+> 1. If $P(X) = \frac{W}{R+W}$, then $P(X) \times R + P(\neg X) \times (-W) = 0$.
 >
 > **Dominance Theorem for Almost Lockean Completeness**. Suppose $\mathbf{B}$ is a belief set and $0 \leq t \leq 1$ is a threshold. Then the following are equivalent:
 >
+>
 > 1. Relative to any Jamesian epistemic utility function with uniform ratio $t$, $\mathbf{B}$ is not strictly dominated;
-> 2. $\mathbf{B}$ satisfies Almost Lockean Completeness with threshold $t$.
+> 1. $\mathbf{B}$ satisfies Almost Lockean Completeness with threshold $t$.
 
 *Proof sketch for the Dominance Theorem for Almost Lockean Completeness*. First, we define a matrix. Suppose $\mathcal{F} = \{X_1, \ldots, X_n\}$ and $\mathcal{W}_\mathcal{F} = \{w_1, \ldots, w_m\}$. Then define the following matrix:
 
@@ -50,7 +52,7 @@ Then, second, we note that:
 And finally we note the following theorem, known as Farkas’ Lemma, which says that the following are equivalent:
 
 1. There is no vector $\mathbf{x}$ such that $\mathbf{x} \geq 0$ and $\mathbf{D}_t \cdot \mathbf{x} \lt 0$.
-2. There is a vector $\mathbf{y}$ such that $\mathbf{y} \geq 0$ and $\mathbf{y} \neq 0$ and $\mathbf{y} \cdot \mathbf{D}_t \geq 0$.
+1. There is a vector $\mathbf{y}$ such that $\mathbf{y} \geq 0$ and $\mathbf{y} \neq 0$ and $\mathbf{y} \cdot \mathbf{D}_t \geq 0$.
 
 QED.
 
@@ -72,8 +74,9 @@ The Dominance Theorem for Probabilism and the Chance Dominance Theorem for the G
 
 > **Dominance Lemma for Convex Hulls**. Suppose $EU$ is continuous and strictly proper. And suppose $\mathcal{X} \subseteq \mathcal{P}$. Then:
 >
+>
 > 1. For every $C$ that is not in in $\mathrm{cl}(\mathcal{X}^+)$, there is $C^*$ in $\mathrm{cl}(\mathcal{X}^+)$ such that, for all $P$ in $\mathcal{X}$, $$ \sum_{w \in \mathcal{W}} P(w)EU(C, w) \lt \sum_{w \in \mathcal{W}} P(w)EU(C^*, w) $$
-> 2. For every $C$ in $\mathrm{cl}(\mathcal{X}^+)$ and any $C^* \neq C$ there is $P$ in $\mathcal{X}$ such that, $$ \sum_{w \in \mathcal{W}} P(w)EU(C^*, w) \lt \sum_{w \in \mathcal{W}} P(w)EU(C, w) $$
+> 1. For every $C$ in $\mathrm{cl}(\mathcal{X}^+)$ and any $C^* \neq C$ there is $P$ in $\mathcal{X}$ such that, $$ \sum_{w \in \mathcal{W}} P(w)EU(C^*, w) \lt \sum_{w \in \mathcal{W}} P(w)EU(C, w) $$
 
 *Proof sketch for the Dominance Theorem for Convex Hulls*. The trick is to use the epistemic utility function to define something like a measure of distance from any probabilistic credence function to any other credence function. Given $EU$ and credence functions $P$, $C$, where $P$ is probabilistic, define $D_{EU}(P, C)$ to be the difference between the expected epistemic utility of $C$ from the point of view of $P$ and the expected epistemic utility of $P$ from the point of view of $P$: that is,
 
@@ -97,16 +100,17 @@ Then:
 ### Conditionalization
 
 1. An *evidential situation* is a function $\mathcal{E}$ that takes a possible world $w$ and returns the proposition $\mathcal{E}(w)$ learned at that possible world in that evidential situation.
-2. An *updating rule* is a function $R$ that takes a possible world $w$ and returns the credence function $R_w$ endorsed by that plan at that world.
-3. An updating rule $R$ is *available* at an evidential situation $\mathcal{E}$ if, whenever $\mathcal{E}(w) = \mathcal{E}(w')$, we have $R_w = R_{w'}$.
-4. An evidential situation is *factive* if, for every world $w$, $\mathcal{E}(w)$ is true at $w$.
-5. An evidential situation is *partitional* if $\{\mathcal{E}(w) : w \in \mathcal{W}\}$ forms a partition.
-6. An updating rule $R$ is a *conditionalizing rule for prior credence function $C$ and evidential situation $\mathcal{E}$* if, for every world $w$, if $C(\mathcal{E}(w)) \lt 0$, then $R_w(-) = C(- \mid \mathcal{E}(w))$.
+1. An *updating rule* is a function $R$ that takes a possible world $w$ and returns the credence function $R_w$ endorsed by that plan at that world.
+1. An updating rule $R$ is *available* at an evidential situation $\mathcal{E}$ if, whenever $\mathcal{E}(w) = \mathcal{E}(w')$, we have $R_w = R_{w'}$.
+1. An evidential situation is *factive* if, for every world $w$, $\mathcal{E}(w)$ is true at $w$.
+1. An evidential situation is *partitional* if $\{\mathcal{E}(w) : w \in \mathcal{W}\}$ forms a partition.
+1. An updating rule $R$ is a *conditionalizing rule for prior credence function $C$ and evidential situation $\mathcal{E}$* if, for every world $w$, if $C(\mathcal{E}(w)) \lt 0$, then $R_w(-) = C(- \mid \mathcal{E}(w))$.
 
 > **Expectation Theorem for Partitional Plan Conditionalization**. Suppose $EU$ is strictly proper, $\mathcal{E}$ is a factive and partitional evidential situation, and $C$ is a probabilistic credence function. Then:
 >
+>
 > 1. For any updating rules $R, R'$, if $R$ and $R'$ are both conditionalizing rules for $C$ and $\mathcal{E}$, $$ \sum_{w \in \mathcal{W}} C(w)EU(R_w, w) = \sum_{w \in \mathcal{W}} C(w)EU({R'}_w, w) $$
-> 2. For any available updating rules $R, R'$, if $R$ is a conditionalizing rule for $C$ and $\mathcal{E}$, but $R'$ is not, then $$ \sum_{w \in \mathcal{W}} C(w)EU(R'_w, w) \lt \sum_{w \in \mathcal{W}} C(w)EU(R'_w, w) $$
+> 1. For any available updating rules $R, R'$, if $R$ is a conditionalizing rule for $C$ and $\mathcal{E}$, but $R'$ is not, then $$ \sum_{w \in \mathcal{W}} C(w)EU(R'_w, w) \lt \sum_{w \in \mathcal{W}} C(w)EU(R'_w, w) $$
 
 *Proof sketch for the Expectation Theorem for Partitional Plan Conditionalization*. We prove (ii). Since $\mathcal{E}$ is partitional, let $\{\mathcal{E}(w) : w \in \mathcal{W}\} = \{E_1, \ldots, E_n\}$, write $R_i$ for the credence function that $R$ recommends at each world at which $E_i$ is true and write $R'_i$ for the credence function that $R'$ recommends at each world at which $E_i$ is true. Then, for each $E_i$ with $C(E_i) \gt 0$, since $EU$ is strictly proper and $R_i$ is a probabilistic credence function,
 
@@ -133,7 +137,7 @@ as required.
 **Dominance Theorem for Partitional Plan Conditionalization**. Suppose $EU$ is additive, continuous, and strictly proper, $\mathcal{E}$ is a factive and partitional evidential situation, $C$ is a probabilistic credence function, and $R$ is an available updating plan in $\mathcal{E}$. Then:
 
 1. If $R$ is not a conditionalizing plan for $C$ and $\mathcal{E}$, there is a credence function $C^*$ and an updating plan $R^*$ that is available in $\mathcal{E}$ such that, for all $w$ in $\mathcal{W}$, $$ EU(C, w) + EU(R_w, w) \lt EU(C^*, w) + EU(R^*_w, w) $$
-2. If $R$ is a conditionalizing plan for $C$ and $\mathcal{E}$, then there is no credence function $C^*$ and updating plan $R^*$ that is available in $\mathcal{E}$ such that, for all $w$ in $\mathcal{W}$, $$ EU(C, w) + EU(R_w, w) \lt EU(C^*, w) + EU(R^*_w, w) $$
+1. If $R$ is a conditionalizing plan for $C$ and $\mathcal{E}$, then there is no credence function $C^*$ and updating plan $R^*$ that is available in $\mathcal{E}$ such that, for all $w$ in $\mathcal{W}$, $$ EU(C, w) + EU(R_w, w) \lt EU(C^*, w) + EU(R^*_w, w) $$
 
 *Proof sketch for the Dominance Theorem for Partitional Plan Conditionalization*. We'll sketch the proof of (i). Suppose $EU(C, w) = \sum_{X \in \mathcal{F}} s(V_w(X), C(X))$. Then we define a measure of distance from one credence function to another as follows:
 

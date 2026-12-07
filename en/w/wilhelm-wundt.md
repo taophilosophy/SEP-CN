@@ -718,11 +718,11 @@ that lets psychology found the historical sciences (*L* III: 227–8).
 
 [^fahrenberg-2012]: Fahrenberg, J., 2012, “Wilhelm Wundts Wissenschaftstheorie: Ein Rekonstruktionsversuch”, *Psychologische Rundschau*, 63(4): 228–38.
 
-[^fahrenberg-2013]: –––, 2013, “Zur Kategorienlehre der Psychologie. Komplementaritätsprinzip. Perspektiven und Perspektiven-Wechsel”, Lengerich: Pabst Science Publishers. http://hdl.handle.net/20.500.11780/689
+[^fahrenberg-2013]: –––, 2013, “Zur Kategorienlehre der Psychologie. Komplementaritätsprinzip. Perspektiven und Perspektiven-Wechsel”, Lengerich: Pabst Science Publishers. <http://hdl.handle.net/20.500.11780/689>
 
 [^fahrenberg-2015a]: –––, 2015a, “Wilhelm Wundts Neuropsychologie”, in Emmans and Laihinen, 2015: 348–74.
 
-[^fahrenberg-2015b]: –––, 2015b, “Theoretische Psychologie—Eine Systematik der Kontroversen”, Lengerich: Pabst Science Publishers. http://hdl.handle.net/20.500.11780/904
+[^fahrenberg-2015b]: –––, 2015b, “Theoretische Psychologie—Eine Systematik der Kontroversen”, Lengerich: Pabst Science Publishers. <http://hdl.handle.net/20.500.11780/904>
 
 [^fahrenberg-2017]: –––, 2017, “The Influence of Gottfried Wilhelm Leibniz on the Psychology, Philosophy, and Ethics of Wilhelm Wundt”, *Philosophie der Psychologie*, 26: 1–53 [[preprint available online](https://psydok.psycharchives.de/jspui/bitstream/20.500.11780/3772/1/The%20influence%20of%20Gottfried%20Wilhelm%20Leibniz%20on%20the%20Psychology%2C%20Philosophy%2C%20and%20Ethics%20of%20Wilhelm%20Wundt.pdf)] (see also Fahrenberg 2017, Other Internet Resources).
 

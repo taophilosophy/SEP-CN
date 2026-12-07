@@ -131,8 +131,8 @@ Even within the “hermeneutic” schools of thought, are a variety of ways of f
 The hermeneutic turn provokes a question concerning how exactly psychotherapy “works.” At its core, psychotherapy aims to produce change – in behavior, beliefs, interpretation of experience, or some other psychological feature. To explain how psychotherapy works, therefore, requires specifying what is to be changed and how the process of psychotherapy produces that change. In offering a response to the question of what psychotherapy is supposed to change, each school of psychotherapy has sought to answer three basic questions (though the hermeneutic approach might reject the framing of these questions):
 
 1. How do various psychological processes normally work?
-2. How do these processes go wrong in ways that produce suffering?, and
-3. How can what has gone wrong be corrected?
+1. How do these processes go wrong in ways that produce suffering?, and
+1. How can what has gone wrong be corrected?
 
 Different schools of thought will answer these questions in different ways, drawing upon competing theories of the emotions, psychological development, behavior change, evolution, and the dynamics of interpersonal relationships (see, e.g., Insel & Young 2001, Nesse 2023; Panksepp 2004; Gottman and Gottman 2017)[^gottman-2017][^insel-2001][^nesse-2023][^panksepp-2004]. Different approaches to psychotherapy affiliated with different models of the mind and mental functioning tend to place greater emphasis on different disciplinary perspectives – ranging from neuroscience (Panksepp & Solms 2012)[^panksepp-2012], to anthropology (Erikson 1963; Horney 1936)[^erikson-1963][^horney-1936], to feminist theory, or sociology (Chodorow 1989)[^chodorow-1989]. (See the entries on [psychoanalytic feminism](../f/feminism-psychoanalysis.md) and [feminist perspectives on the self](../f/feminism-self.md).) How may we understand the connection between the concepts and mechanisms deployed by various psychotherapy approaches and basic science (psychology, neuroscience, cognitive science, and other related fields.)?
 
@@ -229,7 +229,7 @@ As a growing research area, the philosophy of psychotherapy offers new ways to a
 ## Other Internet Resources
 
 * Society of Clinical Psychology, [Psychological Treatments](https://societyofclinicalpsychology.org/resources/psychological-treatments/)
-* Making Therapy Better, Podcast (https://makingtherapybetter.com/what-makes-therapy-work-with-scott-miller-phd/)
+* Making Therapy Better, Podcast (<https://makingtherapybetter.com/what-makes-therapy-work-with-scott-miller-phd/)>
 * International Council for Harmonization of Technical Requirements for Pharmaceuticals for Human Use (ICH), 2016, *Integrated Addendum to ICH E6(R1): Guideline for Good Clinical Practice*, Geneva: ICH. [[ICH 2016 available online](https://database.ich.org/sites/default/files/E6_R2_Addendum.pdf)]
 
 ## Related Entries

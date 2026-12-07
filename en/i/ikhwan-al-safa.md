@@ -317,7 +317,7 @@ De Vaulx d’Arcy also approached the encyclopedia from a radically new perspect
 
 [^baffioni-2019b]: –––, 2019b, “Onto-Cosmology and Hierohistory in the Manuscript Tradition of the *Rasā’il Ikhwān al-Safā’*,” in O. Mir-Kasimov ed., *Intellectual Interactions in the Islamic World: The Ismāʿīli Thread*. London: I.B. Tauris in association with The Institute of Ismaili Studies, pp. 193–218.
 
-[^baffioni-2020a]: –––, 2020a, “Ikhwān al-Safā’, Encyclopedia of”, in H. Lagerlund ed., Encyclopedia of Medieval Philosophy, Dordrecht: Springer, online https://doi.org/10.1007/978-94-024-1665-7_238.
+[^baffioni-2020a]: –––, 2020a, “Ikhwān al-Safā’, Encyclopedia of”, in H. Lagerlund ed., Encyclopedia of Medieval Philosophy, Dordrecht: Springer, online <https://doi.org/10.1007/978-94-024-1665-7_238.>
 
 [^baffioni-2020b]: –––, 2020b, “The ‘Language of God’ in Muslim and Jewish Traditions: A Case Study,” in C. Ferrini ed., *Human Diversity in Context*, Trieste: EUT Edizioni Università di Trieste, pp. 121–142.
 

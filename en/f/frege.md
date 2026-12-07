@@ -122,9 +122,9 @@ and in the modern second-order predicate calculus, we write this as:
 Readers interested in learning more about Frege’s notation can consult Beaney (1997, Appendix 2), Furth (1967)[^furth-1967], Reck & Awodey (2004, 26–34), and Cook (2013)[^cook-2013]. In what follows, however, we shall continue to use the notation of the modern predicate calculus instead of Frege’s notation. In particular, we adopt the following conventions:
 
 1. We shall often use ‘$Fx$’ instead of ‘$F(x)$’ to represent the fact that $x$ falls under the concept $F$; we use ‘$Rxy$’ instead of ‘$R(x,y)$’ to represent the fact that $x$ stands in the relation $R$ to $y$; etc.
-2. Instead of using expressions with placeholders, such as ‘$(\:) = (\:)$’ and ‘$P(\:)$’, to signify functions and concepts, we shall simply use ‘$=$’ and ‘$P$’.
-3. When one replaces one of the complete names in a sentence by a variable, the resulting expression will be called an *open sentence* or an *open formula*. Thus, whereas ‘$3 < 2$’ is a sentence, ‘$3 < x$’ is an open sentence; and whereas ‘$Hj$’ is a formal sentence that might be used to represent ‘John is happy’, the expression ‘$Hx$’ is an open formula which might be rendered ‘$x$ is happy’ in natural language.
-4. Finally, we shall on occasion employ the Greek symbol *φ* as a metavariable ranging over formal sentences, which may or may not be open. Thus, ‘$\phi (a)$’ will be used to indicate any sentence (simple or complex) in which the name ‘$a$’ appears; ‘$\phi(a)$’ is *not* to be understood as Frege-notation for a function *φ* applied to argument $a$. Similarly, ‘$\phi(x)$’ will be used to indicate an open sentence in which the variable $x$ may or may not be free, not a function of $x$.
+1. Instead of using expressions with placeholders, such as ‘$(\:) = (\:)$’ and ‘$P(\:)$’, to signify functions and concepts, we shall simply use ‘$=$’ and ‘$P$’.
+1. When one replaces one of the complete names in a sentence by a variable, the resulting expression will be called an *open sentence* or an *open formula*. Thus, whereas ‘$3 < 2$’ is a sentence, ‘$3 < x$’ is an open sentence; and whereas ‘$Hj$’ is a formal sentence that might be used to represent ‘John is happy’, the expression ‘$Hx$’ is an open formula which might be rendered ‘$x$ is happy’ in natural language.
+1. Finally, we shall on occasion employ the Greek symbol *φ* as a metavariable ranging over formal sentences, which may or may not be open. Thus, ‘$\phi (a)$’ will be used to indicate any sentence (simple or complex) in which the name ‘$a$’ appears; ‘$\phi(a)$’ is *not* to be understood as Frege-notation for a function *φ* applied to argument $a$. Similarly, ‘$\phi(x)$’ will be used to indicate an open sentence in which the variable $x$ may or may not be free, not a function of $x$.
 
 Again, it should be noted that the foregoing has been a simplified presentation of Frege’s logic, for those who are encountering it for the first time. With these basics in hand, see the entry on [Frege’s logic](../f/frege-logic.md) for a more precise presentation.
 
@@ -258,9 +258,10 @@ More generally, if given a series of facts of the form $aRb$, $bRc$, $cRd$, and 
 
 > $x$ *precedes* $y$ iff there is a concept $F$ and an object $z$ such that:
 >
-> - $z$ falls under $F$,
-> - $y$ is the (cardinal) number of the concept $F$, and
-> - $x$ is the (cardinal) number of the concept *object falling under* $F$ *other than* $z$
+>
+> * $z$ falls under $F$,
+> * $y$ is the (cardinal) number of the concept $F$, and
+> * $x$ is the (cardinal) number of the concept *object falling under* $F$ *other than* $z$
 
 If we again use the notation $\#F$ to denote the number of $F$s and the *λ*-notation $[\lambda u \: \phi]$ to name the complex concept *being an object* $u$ *such that* *φ*, Frege’s definition becomes:
 
@@ -295,9 +296,9 @@ Before receiving the famous letter from Bertrand Russell informing him of the in
 However, for the purposes of this introduction to Frege’s work, there are prior questions on which it is more important to focus. Whereas Frege thought that the truths of arithmetic are derivable from analytic truths of logic, Kant thought arithmetic principles are synthetic, in which case they wouldn’t be derivable from analytic truths. Their different conceptions of logic helps to explain why these two philosophers came to such different conclusions. In this section, we therefore turn to the following questions:
 
 1. How did Frege’s conception of logic differ from Kant’s? In particular:
-2. What resources (or laws) did Kant and Frege both consider to be logical?
-3. Did Kant and Frege agree about the content and subject matter of logic?
-4. How did Frege’s conception of logic differ from that of later logicians?
+1. What resources (or laws) did Kant and Frege both consider to be logical?
+1. Did Kant and Frege agree about the content and subject matter of logic?
+1. How did Frege’s conception of logic differ from that of later logicians?
 
 An answer to the first question sets the stage for answering the second.
 

@@ -262,7 +262,7 @@ All the Chinese texts cited can be found in the [*Chinese Text Project*](https:/
 
 ## Other Internet Resources
 
-[ Internet Encyclopedia of Philosophy entry on Gender in Chinese Philosophy.](https://iep.utm.edu/gender-in-chinese-philosophy/)
+[Internet Encyclopedia of Philosophy entry on Gender in Chinese Philosophy.](https://iep.utm.edu/gender-in-chinese-philosophy/)
 
 [Please contact the author with suggestions.]
 
@@ -304,11 +304,11 @@ All the Chinese texts cited can be found in the [*Chinese Text Project*](https:/
 
 [^note-14]: Akin to the Greek concept of *philia*, the term *you* 友 is used to cover a wide range of associations from kinship, civil/political alliance, to erotic attachment in various classics; see for instance, *Shujing*, “*Dagao*”, “*Shaogao*”, “*Mushi*”, “*Kanggao*” and “*Junchen*” chapters; *Shijing*, Song 1 “*Guanju*” and Song 165 “*Famu*”.
 
-[^comprehensive-1949]: [*Baihutong*](https://ctext.org/bai-hu-tong) (白虎通) [The Comprehensive Discussions in the White Tiger Hall], [[ available online ](https://ctext.org/bai-hu-tong)], compiled by Ban Gu (32–92 CE). For a translation see Tjan 1949 [1952]*.*
+[^comprehensive-1949]: [*Baihutong*](https://ctext.org/bai-hu-tong) (白虎通) [The Comprehensive Discussions in the White Tiger Hall], [[available online](https://ctext.org/bai-hu-tong)], compiled by Ban Gu (32–92 CE). For a translation see Tjan 1949 [1952]*.*
 
-[^luxurious-2003]: [*Chunqiu fanlu*](https://ctext.org/chun-qiu-fan-lu) (春秋繁露) (*Luxurious Dews of the Spring and Autumn*), [[ available online](https://ctext.org/chun-qiu-fan-lu)], by Dong Zhongshu (2ⁿᵈ century BCE). For a partial translation see Csikszentmihalyi 2003.
+[^luxurious-2003]: [*Chunqiu fanlu*](https://ctext.org/chun-qiu-fan-lu) (春秋繁露) (*Luxurious Dews of the Spring and Autumn*), [[available online](https://ctext.org/chun-qiu-fan-lu)], by Dong Zhongshu (2ⁿᵈ century BCE). For a partial translation see Csikszentmihalyi 2003.
 
-[^dadai-nd]: *Dadai liji* (大戴禮記) [The Rite by Dai De] [available online: https://ctext.org/da-dai-li-ji], by Dai De (c. 1st century BCE).
+[^dadai-nd]: *Dadai liji* (大戴禮記) [The Rite by Dai De] [available online: <https://ctext.org/da-dai-li-ji]> by Dai De (c. 1st century BCE).
 
 [^laozi-1964]: [*Daodejing*](https://ctext.org/dao-de-jing) (道德經) (*Laozi*) [[available online](https://ctext.org/dao-de-jing)]. For a translation see Lau 1964; also see Hall and Ames 2003.
 
@@ -330,7 +330,7 @@ All the Chinese texts cited can be found in the [*Chinese Text Project*](https:/
 
 [^mengzi-1970]: *Mengzi* (孟子) (*Mencius*) [[available online](https://ctext.org/mengzi)]. For a translation see Lau 1970 [2003].
 
-[^mozi-2010]: *Mozi* (墨子)[The Mozi] [[available online](https://ctext.org/mozi)] by Mozi (4th century BCE). For a translation see Johnston 2010.
+[^mozi-2010]: *Mozi* (墨子)\[The Mozi] [[available online](https://ctext.org/mozi)] by Mozi (4th century BCE). For a translation see Johnston 2010.
 
 [^nüsishu-1624]: *Nüsishu* (女四書) [Four Books for Women] [[available online](https://ctext.org/wiki.pl?if=en&res=363953)], compiled by Wang Xiang (c.1624 CE). For a translation see Pang-White 2018. Includes:
 
@@ -342,7 +342,7 @@ All the Chinese texts cited can be found in the [*Chinese Text Project*](https:/
 
 [^nüfan-nd]: *Nüfan jielu* [Concise Selections of Model Women] by Woman Liu (c.1580 CE).
 
-[^shiji-1961]: *Shiji* (史記) [Records of the Grand Historian] [available online: https://ctext.org/shiji], by Sima Qian (c. 145–86 BCE). For a translation see Watson 1961 [1993].
+[^shiji-1961]: *Shiji* (史記) [Records of the Grand Historian] [available online: <https://ctext.org/shiji]> by Sima Qian (c. 145–86 BCE). For a translation see Watson 1961 [1993].
 
 [^shijing-1876]: *Shijing* (詩經) [Book of Songs] [[available online](https://ctext.org/book-of-poetry)]. For a translation see Legge 1876.
 
@@ -352,13 +352,13 @@ All the Chinese texts cited can be found in the [*Chinese Text Project*](https:/
 
 [^discussing-nd]: [*Shuowen Jiezi*](https://ctext.org/shuo-wen-jie-zi) (說文解字) [Discussing Writings and Explaining Characters] [[available online](https://ctext.org/shuo-wen-jie-zi)], by Xu Shen (c. 58–148 CE, ed.).
 
-[^xiaojing-2008]: *Xiaojing* (孝經) [Book of Filiality] [available online: https://ctext.org/xiao-jing] (4th-3rd century BCE text). For a translation see Ames and Rosemont 2008.
+[^xiaojing-2008]: *Xiaojing* (孝經) [Book of Filiality] [available online: <https://ctext.org/xiao-jing]> (4th-3rd century BCE text). For a translation see Ames and Rosemont 2008.
 
-[^xiaoxue-nd]: *Xiaoxue* (小學)[Elementary Learning] by Zhu Xi (1130–1200 CE).
+[^xiaoxue-nd]: *Xiaoxue* (小學)\[Elementary Learning] by Zhu Xi (1130–1200 CE).
 
-[^xinshu-nd]: *Xinshu (*新書) [New Book] [available online: https://ctext.org/xin-shu], by Jia Yi (2nd century BCE text).
+[^xinshu-nd]: *Xinshu (*新書) [New Book] [available online: <https://ctext.org/xin-shu]> by Jia Yi (2nd century BCE text).
 
-[^xunzi-1999]: [*Xunzi*](https://ctext.org/xunzi) (荀子) (*Xunzi*) [[ available online](https://ctext.org/xunzi)]. For a translation see Knoblock and Zhang 1999.
+[^xunzi-1999]: [*Xunzi*](https://ctext.org/xunzi) (荀子) (*Xunzi*) [[available online](https://ctext.org/xunzi)]. For a translation see Knoblock and Zhang 1999.
 
 [^yijing-1882]: *Yijing* (易經) [Book of Changes] [[available online](https://ctext.org/book-of-changes)]. For a translation see Legge 1882.
 
@@ -404,7 +404,7 @@ All the Chinese texts cited can be found in the [*Chinese Text Project*](https:/
 
 [^csikszentmihalyi-2003]: Csikszentmihalyi, Mark (intro./trans.), 2003, “*Luxuriant Gems of the Spring and Autumn* (*Chunqiu fanlu*), Dong Zhongshu”, in *Images of Women in Chinese Thought and Culture: Writings from the Pre-Qin Period through the Song Dynasty*, Robin R. Wang (ed.), Indianapolis, IN: Hackett, pp. 162–69.
 
-[^csikszentmihalyi-2020]: –––, 2020, “Confucius”, *The Stanford Encyclopedia of Philosophy*, (Summer 2020 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/sum2020/entries/confucius/](../c/confucius.md)>.
+[^csikszentmihalyi-2020]: –––, 2020, “Confucius”, *The Stanford Encyclopedia of Philosophy*, (Summer 2020 Edition), Edward N. Zalta (ed.), URL = [<https://plato.stanford.edu/archives/sum2020/entries/confucius/](../c/confucius.md)>>.
 
 [^dai-2019]: Dai, Yuanfang, 2019, *Transcultural Feminist Philosophy: Rethinking Difference and Solidarity through Chinese–American Encounters*, Lanham, MD: Lexington Books.
 

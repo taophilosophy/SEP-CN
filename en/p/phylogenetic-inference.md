@@ -139,7 +139,7 @@ Section 1 served as an introduction to the history and problem of phylogenetic i
 At its core, phylogenetic inference is about evaluating competing hypotheses. In an important sense, phylogeneticists are faced with what philosophers of science would identify as a problem of [underdetermination of theory by evidence](../s/scientific-underdetermination.md) . Multiple competing phylogenetic trees can explain the same data, though in conflicting ways; it is the phylogeneticists task to identify which of those hypotheses best explains those data. It will be useful to separate the problem into two parts:
 
 1. identifying what the evidence is; and
-2. constructing a phylogeny to explain the evidence we have.
+1. constructing a phylogeny to explain the evidence we have.
 
 In the case of phylogenetic inference, we are in the philosophically interesting and puzzling situation where it seems that these two questions cannot really be separated.
 
@@ -718,7 +718,7 @@ To be clear, the relation between the metaphysics and epistemology is not direct
 
 [^morgan-1998]: Morgan, Gregory J., 1998, “Emile Zuckerkandl, Linus Pauling, and the Molecular Evolutionary Clock, 1959-1965”, *Journal of the History of Biology*, 31(2): 155–178. doi:10.1023/A:1004394418084
 
-[^nakhleh-2013]: Nakhleh, Luay, 2013, “Computational Approaches to Species Phylogeny Inference and Gene Tree Reconciliation”, *Trends in Ecology & Evolution*, 28(12): 719–728. doi:https://doi.org/10.1016/j.tree.2013.09.004
+[^nakhleh-2013]: Nakhleh, Luay, 2013, “Computational Approaches to Species Phylogeny Inference and Gene Tree Reconciliation”, *Trends in Ecology & Evolution*, 28(12): 719–728. doi:<https://doi.org/10.1016/j.tree.2013.09.004>
 
 [^neff-1986]: Neff, Nancy A., 1986, “A Rational Basis for a Priori Character Weighting”, *Systematic Zoology*, 35(1): 110–123. doi:10.1093/sysbio/35.1.110
 
@@ -830,7 +830,7 @@ To be clear, the relation between the metaphysics and epistemology is not direct
 
 [^sterelny-1999]: Sterelny, Kim and Paul Griffiths, 1999, *Sex and Death: An Introduction to Philosophy of Biology*, (Science and Its Conceptual Foundations), Chicago, IL: University of Chicago Press.
 
-[^sterner-2014]: Sterner, Beckett and Scott Lidgard, 2014, “The Normative Structure of Mathematization in Systematic Biology”, *Studies in History and Philosophy of Science Part C: Studies in History and Philosophy of Biological and Biomedical Sciences*, 46: 44–54. doi:http://dx.doi.org/10.1016/j.shpsc.2014.03.001
+[^sterner-2014]: Sterner, Beckett and Scott Lidgard, 2014, “The Normative Structure of Mathematization in Systematic Biology”, *Studies in History and Philosophy of Science Part C: Studies in History and Philosophy of Biological and Biomedical Sciences*, 46: 44–54. doi:<http://dx.doi.org/10.1016/j.shpsc.2014.03.001>
 
 [^sterner-2018]: –––, 2018, “Moving Past the Systematics Wars”, *Journal of the History of Biology*, 51(1): 31–67. doi:10.1007/s10739-017-9471-1
 

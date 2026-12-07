@@ -346,7 +346,7 @@ For us today, this philosophy of change is refreshing and energizing because it 
 
 [^ch’en-1986]: Ch’en, Ch’i-yün, 1986, “Confucian, Legalist, and Taoist Thought in Later Han”, in *The Cambridge History of China*, volume 1, Cambridge: Cambridge University Press, 766–807. doi:10.1017/CHOL9780521243278.017.
 
-[^donkers-2020]: Donkers, Harry, 2020, “The Yi-Jing Cosmic Model: With an Application of an Alternative to Neoliberalism”, *Comparative Philosophy*, 11(2). doi:10.31979/2151-6014(2020).110204 [[ Donkers 2020 available online](https://scholarworks.sjsu.edu/comparativephilosophy/vol11/iss2/4/)]
+[^donkers-2020]: Donkers, Harry, 2020, “The Yi-Jing Cosmic Model: With an Application of an Alternative to Neoliberalism”, *Comparative Philosophy*, 11(2). doi:10.31979/2151-6014(2020).110204 [[Donkers 2020 available online](https://scholarworks.sjsu.edu/comparativephilosophy/vol11/iss2/4/)]
 
 [^field-2008]: Field, Stephen Lee, 2008, *Ancient Chinese Divination*, (Dimensions of Asian Spirituality), Honolulu: University of Hawai’i Press.
 

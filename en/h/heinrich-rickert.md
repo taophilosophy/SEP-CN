@@ -175,13 +175,13 @@ Rickert’s ontology contemplates four “kinds of being (*Seinsarten*) of the w
 
 The main entry above is by Andrea Staiti. For the 2022 update, a [supplement on Rickert’s philosophy of mathematics](heinrich-rickert.math.md) was written by Luca Oliva.
 
-[^heinrich-rickert-1899]: 1899. *Fichtes Atheismusstreit und die Kantische Philosophie*, Berlin: Reuther & Reichard.
+[^heinrich-rickert-1899]: 1899\. *Fichtes Atheismusstreit und die Kantische Philosophie*, Berlin: Reuther & Reichard.
 
-[^heinrich-rickert-1900]: 1900. “Psychophysische Causalität und psychophysischer Parallelismus”, in B. Erdmann/W. Windelband/H. Rickert/L. Busse/R. Falckenberg/H. Vaihinger/A. Riehl/W. Dilthey/E. Zeller/H. Maier (eds.), *Philosophische Abhandlungen* (Festschrift for C. Sigwart), Tübingen: Mohr Siebeck, 61–87.
+[^heinrich-rickert-1900]: 1900\. “Psychophysische Causalität und psychophysischer Parallelismus”, in B. Erdmann/W. Windelband/H. Rickert/L. Busse/R. Falckenberg/H. Vaihinger/A. Riehl/W. Dilthey/E. Zeller/H. Maier (eds.), *Philosophische Abhandlungen* (Festschrift for C. Sigwart), Tübingen: Mohr Siebeck, 61–87.
 
-[^heinrich-rickert-1909]: 1909. “Zwei Wege der Erkenntnistheorie. Transcendentalpsychologie und Transcendentallogik”, *Kant-Studien*, 14: 169–228.
+[^heinrich-rickert-1909]: 1909\. “Zwei Wege der Erkenntnistheorie. Transcendentalpsychologie und Transcendentallogik”, *Kant-Studien*, 14: 169–228.
 
-[^heinrich-rickert-1910]: 1910. “Vom Begriff der Philosophie”, *Logos*, 1: 1–34.
+[^heinrich-rickert-1910]: 1910\. “Vom Begriff der Philosophie”, *Logos*, 1: 1–34.
 
 [^heinrich-rickert-1912a]: 1912a. “Das Eine, die Einheit und die Eins. Bemerkungen zur Logik des Zahlbegriffs”, *Logos*, 2: 26–78.
 
@@ -189,11 +189,11 @@ The main entry above is by Andrea Staiti. For the 2022 update, a [supplement on 
 
 [^heinrich-rickert-1912c]: 1912c. “Urteil und Urteilen”, *Logos*, 3: 230–245.
 
-[^heinrich-rickert-1913]: 1913. “Vom System der Werte”, *Logos*, 4: 295–327.
+[^heinrich-rickert-1913]: 1913\. “Vom System der Werte”, *Logos*, 4: 295–327.
 
-[^heinrich-rickert-1914]: 1914. “Über logische und ethische Geltung”, *Kant-Studien*, 19: 182–221.
+[^heinrich-rickert-1914]: 1914\. “Über logische und ethische Geltung”, *Kant-Studien*, 19: 182–221.
 
-[^heinrich-rickert-1915]: 1915. *Zur Lehre von der Definition*, 2nd edition, Tübingen: Mohr Siebeck.
+[^heinrich-rickert-1915]: 1915\. *Zur Lehre von der Definition*, 2nd edition, Tübingen: Mohr Siebeck.
 
 [^heinrich-rickert-1921a]: 1921a. *Der Gegenstand der Erkenntnis. Eine Einführung in die Transzendentalphilosophie*, 4th and 5th improved editions, Tübingen: Mohr Siebeck
 
@@ -201,7 +201,7 @@ The main entry above is by Andrea Staiti. For the 2022 update, a [supplement on 
 
 [^heinrich-rickert-1921c]: 1921c. “Psychologie der Weltanschauungen und Philosophie der Werte”, *Logos*, 9: 1–42.
 
-[^heinrich-rickert-1922]: 1922. *Die Philosophie des Lebens. Darstellung und Kritik der philosophischen Modeströmungen unserer Zeit*, 2nd edition, Tübingen: Mohr Siebeck.
+[^heinrich-rickert-1922]: 1922\. *Die Philosophie des Lebens. Darstellung und Kritik der philosophischen Modeströmungen unserer Zeit*, 2nd edition, Tübingen: Mohr Siebeck.
 
 [^heinrich-rickert-1923a]: 1923a. “Die Methode der Philosophie und das Unmittelbare”, *Logos*, 12: 235–280.
 
@@ -219,9 +219,9 @@ The main entry above is by Andrea Staiti. For the 2022 update, a [supplement on 
 
 [^heinrich-rickert-1925d]: 1925d. “Vom Anfang der Philosophie”, *Logos*, 14: 121–162.
 
-[^heinrich-rickert-1926]: 1926. *Kulturwissenschaft und Naturwissenschaft*, 6th and 7th expanded editions, Tübingen: Mohr Siebeck.
+[^heinrich-rickert-1926]: 1926\. *Kulturwissenschaft und Naturwissenschaft*, 6th and 7th expanded editions, Tübingen: Mohr Siebeck.
 
-[^heinrich-rickert-1927]: 1927. “Die Erkenntnis der intelligiblen Welt und das Problem der Metaphysik” (Erster Teil), *Logos*, 16: 162–203.
+[^heinrich-rickert-1927]: 1927\. “Die Erkenntnis der intelligiblen Welt und das Problem der Metaphysik” (Erster Teil), *Logos*, 16: 162–203.
 
 [^heinrich-rickert-1929a]: 1929a. *Die Grenzen der naturwissenschaftlichen Begriffsbildung. Eine logische Einleitung in die historischen Wissenschaften*, 6th improved edition. Tübingen: Mohr Siebeck.
 
@@ -229,7 +229,7 @@ The main entry above is by Andrea Staiti. For the 2022 update, a [supplement on 
 
 [^heinrich-rickert-1929c]: 1929c. “Die Erkenntnis der intelligiblen Welt und das Problem der Metaphysik” (Zweiter Teil), *Logos*, 18: 36–82.
 
-[^heinrich-rickert-1930]: 1930. *Die Logik des Prädikats und das Problem der Ontologie*, Heidelberg: Carl Winters.
+[^heinrich-rickert-1930]: 1930\. *Die Logik des Prädikats und das Problem der Ontologie*, Heidelberg: Carl Winters.
 
 [^heinrich-rickert-1931a]: 1931a. “Das ‘Lehrbuch der Geschichte der Philosophie’ von Wilhelm Windelband”, *Die pädagogische Hochschule*, 3: 89–98.
 
@@ -237,9 +237,9 @@ The main entry above is by Andrea Staiti. For the 2022 update, a [supplement on 
 
 [^heinrich-rickert-1931c]: 1931c. “Geschichte und System der Philosophie”, *Archiv für Geschichte der Philosophie*, 40: 7–46 (first part); 403–448 (second part).
 
-[^heinrich-rickert-1932]: 1932. “Thesen zum System der Philosophie”, *Logos*, 21 (1932). 97–102.
+[^heinrich-rickert-1932]: 1932\. “Thesen zum System der Philosophie”, *Logos*, 21 (1932). 97–102.
 
-[^heinrich-rickert-1933]: 1933. “Wissenschaftliche Philosophie und Weltanschauung”, *Logos*, 22: 37–57.
+[^heinrich-rickert-1933]: 1933\. “Wissenschaftliche Philosophie und Weltanschauung”, *Logos*, 22: 37–57.
 
 [^heinrich-rickert-1934a]: 1934a. “Kennen und Erkennen. Kritische Bemerkungen zum theoretischen Intuitionismus”, *Kant-Studien*, 39: 139–155.
 
@@ -247,17 +247,17 @@ The main entry above is by Andrea Staiti. For the 2022 update, a [supplement on 
 
 [^heinrich-rickert-1934c]: 1934c. “Die Heidelberger Tradition und Kants Kritizismus”, in H. Schwarz (ed.), *Deutsche systematische Philosophie nach ihren Gestaltern*, Vol. 2. Berlin: Junker & Dünnhaupt. 237–301.
 
-[^heinrich-rickert-1939]: 1939. *Unmittelbarkeit und Sinndeutung. Aufsätze zur Ausgestaltung des Systems der Philosophie*, edited by A. Faust, Tübingen: Mohr Siebeck.
+[^heinrich-rickert-1939]: 1939\. *Unmittelbarkeit und Sinndeutung. Aufsätze zur Ausgestaltung des Systems der Philosophie*, edited by A. Faust, Tübingen: Mohr Siebeck.
 
-[^heinrich-rickert-1999]: 1999. *Philosophische Aufsätze*, edited by R. A. Bast. Tübingen: Mohr Siebeck.
+[^heinrich-rickert-1999]: 1999\. *Philosophische Aufsätze*, edited by R. A. Bast. Tübingen: Mohr Siebeck.
 
 [^volume-2019]: Volume 1, *Zur Lehre von der Definition. Das Eine, die Einheit und die Eins. Die Logik des Prädikats und das Problem der Ontologie*, 2019.
 
 [^volume-1904]: Volume 2, *Der Gegenstand der Erkenntnis: Historisch-kritische Ausgabe* (The Object of Knowledge: Historical-Critical Edition. Part 1: 2nd Edition (1904). 1st Edition with Editorial Apparatus. Part 2: 6th Edition (1928). 3rd and 4th/5th Edition with Editorial Annotations), 2018.
 
-[^heinrich-rickert-1962]: 1962. *Science and history: A critique of positivist epistemology*, Princeton/Toronto/New York/London: Van Nostrand. Complete translation of Rickert 1926.
+[^heinrich-rickert-1962]: 1962\. *Science and history: A critique of positivist epistemology*, Princeton/Toronto/New York/London: Van Nostrand. Complete translation of Rickert 1926.
 
-[^heinrich-rickert-1986]: 1986. *The Limits of Concept Formation in Natural Science*, Cambridge University Press. Abridged translation of Rickert 1929a.
+[^heinrich-rickert-1986]: 1986\. *The Limits of Concept Formation in Natural Science*, Cambridge University Press. Abridged translation of Rickert 1929a.
 
 [^beiser-2011]: Beiser, Frederick, 2011. *The German Historicist Tradition*, Oxford University Press.
 

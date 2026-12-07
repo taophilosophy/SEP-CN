@@ -72,20 +72,20 @@ Many Christian apologists argue that the doctrine of the Trinity is “biblical�
 The types of arguments employed to show the “full divinity” of Christ and the Holy Spirit work as follows.
 
 1. *S* did action *A*.
-2. For any *x*, if *x* does action *A*, *x* is fully divine.
-3. Therefore, *S* is fully divine.
+1. For any *x*, if *x* does action *A*, *x* is fully divine.
+1. Therefore, *S* is fully divine.
 
 E.g., *A* = non-culpably pronouncing the forgiveness of sins, non-culpably receiving worship, raising the dead, truly saying “Before Abraham was, I am”, creating the cosmos.
 
 1. The Bible applies title or description “*F*” to *S*.
-2. For any *x*, if the Bible applies title “*F*” to *x*, then *x* is fully divine.
-3. Therefore, *S* is fully divine.
+1. For any *x*, if the Bible applies title “*F*” to *x*, then *x* is fully divine.
+1. Therefore, *S* is fully divine.
 
 E.g., *F* = the first and the last, a god, the God, our savior, Lord
 
 1. *S* has quality *Q*.
-2. For any *x*, if *x* has quality *Q*, then *x* is fully divine.
-3. *S* is fully divine.
+1. For any *x*, if *x* has quality *Q*, then *x* is fully divine.
+1. *S* is fully divine.
 
 E.g., *Q* = sinlessness, omniscience, the power to perform miracles, something Christians should be baptized in the name of
 
@@ -96,8 +96,8 @@ Opponents of these arguments typically give biblical counterexamples to the seco
 Another form of argument runs as follows.
 
 1. Passage *E* is a true prophecy predicting that the God of Israel, Yahweh, will do action *A*.
-2. Passage *F* truly asserts that the prophecy in *E* was fulfilled in the life of Jesus Christ.
-3. Therefore, Jesus Christ just is the God of Israel, Yahweh.
+1. Passage *F* truly asserts that the prophecy in *E* was fulfilled in the life of Jesus Christ.
+1. Therefore, Jesus Christ just is the God of Israel, Yahweh.
 
 Opponents reply that this argument is invalid; it is possible for the premises to be true even though the conclusion is false. Even though the prediction “George W. Bush will conquer Iraq” may be said to be fulfilled by the actions of General Smith, it doesn’t follow that Smith and Bush are one and the same. Rather, Smith acted as the agent of Bush. Similarly, Yahweh acts through his servant Jesus. Again, it is a commonplace of biblical scholarship on the New Testament use of Old Testament texts that the New Testament authors believe there to be multiple meanings of prophetic texts, so that a text about someone or something else, even God, can have a fulfillment in Jesus, e.g. Matthew 2:15, Philippians 2:10–11; such uses then are not a way of implying the identity of Jesus with Yahweh. Another disadvantage of this argument is that even if it is sound, the conclusion is undesirable. If Jesus and God are held to be (numerically) identical, and one adds that the Father is “fully divine” in this same sense, i.e. the Father is numerically identical to God, then it logically follows that Jesus just is (is numerically identical to) the Father. (See main entry section 4.1.) Yet according to any trinitarian some things are true of one that are not true of the other. This is why most Trinity theories decline to identify more than one of the three persons with God. On the other hand, some embrace this as a mystery —something which appears to be or really is contradictory but is nonetheless true. (See main entry sections 4.2–3.)
 

@@ -392,7 +392,7 @@ As of the January 2026 update, Daniel Munro has taken over responsibility for up
 
 [^dorsch-2012]: Dorsch, Fabian, 2012, *The Unity of Imagining*, Berlin: De Gruyter.
 
-[^dorsch-2016]: –––, 2016, “Knowledge By Imagination — How Imaginative Experience Can Ground Factual Knowledge”, *Teorema*, 35(3): 87–116. www.jstor.org/stable/44077413
+[^dorsch-2016]: –––, 2016, “Knowledge By Imagination — How Imaginative Experience Can Ground Factual Knowledge”, *Teorema*, 35(3): 87–116. <www.jstor.org/stable/44077413>
 
 [^eaton-2016]: Eaton, A.W., 2016, “Literature and Morality”, in Carroll and Gibson (eds.) 2016: 433–450.
 
@@ -432,7 +432,7 @@ As of the January 2026 update, Daniel Munro has taken over responsibility for up
 
 [^galilei-1687]: Galilei, Galileo, c.1590, *De Motu Antiquiora* (*On Motion*), unpublished manuscript, not published until 1687. Translated as part of *On motion, and On mechanics; comprising De motu*, I.E. Drabkin (trans/ed.), Madison: University of Wisconsin Press, 1960.
 
-[^ganapini-2022]: Ganapini, Marianna B, 2022, “Absurd Stories, Ideologies, and Motivated Cognition”, *Philosophical Topics*, 50(2): 21–40. www.jstor.org/stable/48752498
+[^ganapini-2022]: Ganapini, Marianna B, 2022, “Absurd Stories, Ideologies, and Motivated Cognition”, *Philosophical Topics*, 50(2): 21–40. <www.jstor.org/stable/48752498>
 
 [^gauker-2024]: Gauker, Christopher, 2024, “Imagination Constrained, Imagination Constructed”, *Inquiry*, 67(1): 485–512. doi:10.1080/0020174X.2021.1933748
 
@@ -442,13 +442,13 @@ As of the January 2026 update, Daniel Munro has taken over responsibility for up
 
 [^gaut-2018]: Gaut, Berys and Matthew Kieran (eds.), 2018, *Creativity and Philosophy*, New York: Routledge.
 
-[^gendler-1998]: Gendler, Tamar Szabó, 1998, “Galileo and the Indispensability of Scientific Thought Experiment”, *The British Journal for the Philosophy of Science*, 49: 397–424. www.jstor.org/stable/688082
+[^gendler-1998]: Gendler, Tamar Szabó, 1998, “Galileo and the Indispensability of Scientific Thought Experiment”, *The British Journal for the Philosophy of Science*, 49: 397–424. <www.jstor.org/stable/688082>
 
 [^gendler-2000]: –––, 2000, “The Puzzle of Imaginative Resistance”, *The Journal of Philosophy*, 97(2): 55–81. doi:10.2307/2678446
 
 [^gendler-2003]: –––, 2003, “On the Relation between Pretence and Belief”, in Matthew Kieran and Dominic M. Lopes (eds.), 2003, *Imagination, Philosophy, and the Arts*, New York: Routledge, pp. 124–141.
 
-[^gendler-2004]: –––, 2004, “Thought Experiments Rethought—and Reperceived”, *Philosophy of Science*, 71: 1152–1164. www.jstor.org/stable/10.1086/425239
+[^gendler-2004]: –––, 2004, “Thought Experiments Rethought—and Reperceived”, *Philosophy of Science*, 71: 1152–1164. <www.jstor.org/stable/10.1086/425239>
 
 [^gendler-2007]: –––, 2007, “Self-Deception as Pretense”, *Philosophical Perspectives*, 21(1): 231–258. doi:10.1111/j.1520-8583.2007.00127.x
 
@@ -490,7 +490,7 @@ As of the January 2026 update, Daniel Munro has taken over responsibility for up
 
 [^harris-1993]: Harris, Paul L. and Robert D. Kavanaugh, 1993, “Young Children’s Understanding of Pretense”, *Monographs of the Society for Research in Child Development*, 58(1): serial no. 231. doi:10.2307/1166074
 
-[^hawke-2011]: Hawke, Peter, 2011, “Van Inwagen’s Modal Skepticism”, *Philosophical Studies*, 153(3): 351–364. www.jstor.org/stable/41487638
+[^hawke-2011]: Hawke, Peter, 2011, “Van Inwagen’s Modal Skepticism”, *Philosophical Studies*, 153(3): 351–364. <www.jstor.org/stable/41487638>
 
 [^heal-1986]: Heal, Jane, 1986, “Replication and Functionalism”, in Jeremy Butterfield (ed.), *Language, Mind, and Logic*, Cambridge: Cambridge University Press, pp. 135–150.
 
@@ -578,7 +578,7 @@ As of the January 2026 update, Daniel Munro has taken over responsibility for up
 
 [^kung-2016]: –––, 2016, “Imagination and Modal Knowledge”, in Kind (ed.) 2016a: 437–450.
 
-[^lam-2018]: Lam, Derek, 2018, “Is Imagination Too Liberal for Modal Epistemology?”, *Synthese*, 195(5): 2155–2174. www.jstor.org/stable/48726211
+[^lam-2018]: Lam, Derek, 2018, “Is Imagination Too Liberal for Modal Epistemology?”, *Synthese*, 195(5): 2155–2174. <www.jstor.org/stable/48726211>
 
 [^lam-2021]: –––, 2021, “An Imaginative Person’s Guide to Objective Modality”, in Christopher Badura and Amy Kind (eds.), 2021, *Epistemic Uses of Imagination*, New York: Routledge, pp. 44–62.
 
@@ -622,7 +622,7 @@ As of the January 2026 update, Daniel Munro has taken over responsibility for up
 
 [^levy-2017]: Levy, Neil, 2017, “Religious Beliefs are Factual Beliefs: Content Does Not Correlated with Context Sensitivity”, *Cognition*, 161: 109–116. doi:10.1016/j.cognition.2017.01.012
 
-[^levy-2022]: –––, 2022, “Conspiracy Theories as Serious Play”, *Philosophical Topics*, 50(2): 1–20. www.jstor.org/stable/48752497
+[^levy-2022]: –––, 2022, “Conspiracy Theories as Serious Play”, *Philosophical Topics*, 50(2): 1–20. <www.jstor.org/stable/48752497>
 
 [^levy-2024a]: –––, 2024a, “There is More to Belief Than Van Leeuwen Believes”, *Mind & Language*, 39(4): 584–589. doi:10.1111/mila.12501
 
@@ -682,7 +682,7 @@ As of the January 2026 update, Daniel Munro has taken over responsibility for up
 
 [^murdoch-1970]: Murdoch, Iris, 1970, *The Sovereignty of Good*, London: Routledge & Kegan Paul.
 
-[^murphy-2020]: Murphy, Alice, 2020, “Toward a Pluralist Account of the Imagination in Science”, *Philosophy of Science*, 87(5): 957–967. www.jstor.org/stable/48800966
+[^murphy-2020]: Murphy, Alice, 2020, “Toward a Pluralist Account of the Imagination in Science”, *Philosophy of Science*, 87(5): 957–967. <www.jstor.org/stable/48800966>
 
 [^murphy-2022]: –––, 2022, “Imagination in Science”, *Philosophy Compass*, 17(6): e12836. doi:10.1111/phc3.12836
 

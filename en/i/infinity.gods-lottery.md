@@ -9,10 +9,10 @@
 Storrs McCall and D.M. Armstrong (1989) considered a lottery in which God chooses a number from the set of all positive integers (this is also called *de Finetti’s lottery*). God’s lottery is assumed to be fair in that the chance of any given number being chosen is the same as that of any other number. (To generate interest high stakes were set: the winner would receive eternal salvation.) God offers participants the following five choices:
 
 1. All tickets numbered 1 to 100, or all tickets numbered 101 to 1,000,000.
-2. All even numbered tickets, or all tickets the numbers of which are multiples of three.
-3. Multiples of three or multiples of 47198.
-4. Multiples of 47198 or all numbers less than $10^{1010}$.
-5. Multiples of six or multiples of three.
+1. All even numbered tickets, or all tickets the numbers of which are multiples of three.
+1. Multiples of three or multiples of 47198.
+1. Multiples of 47198 or all numbers less than $10^{1010}$.
+1. Multiples of six or multiples of three.
 
 What attitude should be taken with respect to the previous choices? McCall and Armstrong pointed out a certain tension between our intuitions (about finite and infinite lotteries) and a Cantorian approach to the problem. Rather than rehearsing McCall’s and Armstrong’s entertaining discussion, we will give a more systematic overview of the problem. The problems raised by God’s lottery are very deep and go to the very core of our intuitions about probability and infinity. In order to clarify what the problems are, we have to describe the mathematical situation more carefully. Recent work promises to substantially alter our understanding of them.
 

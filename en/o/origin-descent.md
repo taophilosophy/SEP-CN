@@ -442,9 +442,9 @@ The author wishes to acknowledge the valuable comments on this version of the ar
 
 [^jin-2019b]: –––, 2019b, “Translation and Transmutation: The Origin of Species in China”, *The British Journal for the History of Science*, 52(1): 117–141. doi:10.1017/S0007087418000808.
 
-[^jin-2020]: –––, 2020, “The Evolution of Evolutionism in China, 1870–1930”, *Isis* 111(1): 46–66. doi: https://doi.org/10.1086/708367.
+[^jin-2020]: –––, 2020, “The Evolution of Evolutionism in China, 1870–1930”, *Isis* 111(1): 46–66. doi: <https://doi.org/10.1086/708367.>
 
-[^jin-2022]: –––, 2022, “The Evolution of Social Darwinism in China, 1895–1930”, *Comparative Studies in Society and History* 64(3): 690–721. doi: https://doi.org/10.1017/S0010417522000214.
+[^jin-2022]: –––, 2022, “The Evolution of Social Darwinism in China, 1895–1930”, *Comparative Studies in Society and History* 64(3): 690–721. doi: <https://doi.org/10.1017/S0010417522000214.>
 
 [^johnson-2012]: Johnson, Paul, 2012, *Darwin: Portrait of a Genius*, New York: Viking.
 

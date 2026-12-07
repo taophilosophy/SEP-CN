@@ -249,7 +249,7 @@ The abbreviations and texts cited above are as follows:
 
 [^dadlez-2004]: –––, 2004. “Pleased and Afflicted: Hume on the Paradox of Tragic Pleasure,” *Hume Studies*, 30: 213–36.
 
-[^dadlez-2016]: –––, 2016. “A Humean Approach to the Problem of Disgust and Aesthetic Appreciation,” *Essays in Philosophy*, 17(1): Article 4. http://dx.doi.org/10.7710/1526-0569.1543.
+[^dadlez-2016]: –––, 2016. “A Humean Approach to the Problem of Disgust and Aesthetic Appreciation,” *Essays in Philosophy*, 17(1): Article 4. <http://dx.doi.org/10.7710/1526-0569.1543.>
 
 [^dadlez-2017]: –––, 2017. “Hume, Halos, and Rough Heroes: Moral and Aesthetic Defects in Works of Fiction,” *Philosophy and Literature*, 41: 91–102.
 

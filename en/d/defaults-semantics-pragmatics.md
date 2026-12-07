@@ -41,9 +41,9 @@ Next, some, following Grice, consider such pragmatic contributions to utterance 
 In the above, the differences in using the term ‘default’ consist of the acceptance or rejection of at least the following properties:
 
 1. cancellability (also known as *defeasibility*) of preferred interpretations;
-2. availability of preferred interpretations without making use of conscious inference;
-3. shorter time required for their formation by the speaker and recognition by the addressee, as compared with that required for other potential interpretations;
-4. the availability of preferred interpretations prior to the completion of the processing of the entire proposition (*local, pre-propositional* defaults).
+1. availability of preferred interpretations without making use of conscious inference;
+1. shorter time required for their formation by the speaker and recognition by the addressee, as compared with that required for other potential interpretations;
+1. the availability of preferred interpretations prior to the completion of the processing of the entire proposition (*local, pre-propositional* defaults).
 
 When analysed in standard truth-conditional semantics, defaults can contribute to the truth-conditional content or affect what is implicit – presupposed or implicated (see e.g., Potts 2015)[^potts-2015]. The side on which we find defaults in this distinction is largely dictated by the orientation concerning the semantics/pragmatics boundary, where the choice ranges from traditional semantic minimalism to radical versions of contextualism. I discuss these in more detail in the following sections. But it has to be remembered that defaults are tangential to such concepts as what is said, conversational implicature, conventional implicature, presupposition (or, to use a more general term, projective content, see Tonhauser *et al.* 2013)[^tonhauser-2013]. For example, presuppositions are stronger than defaults: presupposition triggers such as ‘know’, ‘regret’, ‘again’ or ‘manage’ do not give the hearer much option of interpretation, save admitting some form of metalinguistic or quotative reading when these are negated as in (3).
 
@@ -475,7 +475,7 @@ In this context, can we safely assume that the concept of default meaning will s
 
 ## Other Internet Resources
 
-* Jurafsky, D. & J. H. Martin, 2026, *Speech and Language Processing*, 3rd edition draft, Jan 6, 2026 release https://web.stanford.edu/~jurafsky/slp3/ (2nd edition 2009, London: Pearson Education).
+* Jurafsky, D. & J. H. Martin, 2026, *Speech and Language Processing*, 3rd edition draft, Jan 6, 2026 release <https://web.stanford.edu/~jurafsky/slp3/> (2nd edition 2009, London: Pearson Education).
 
 ## Related Entries
 

@@ -26,8 +26,8 @@ Newton devotes the bulk of the Scholium to arguing that the distinction between 
 It is evident from these characterizations that, according to Newton:
 
 1. space is something distinct from body and exists independently of the existence of bodies,
-2. there is a fact of the matter whether a given body moves and what its true quantity of motion is, and
-3. the true motion of a body does not consist of, or cannot be defined in terms of, its motion relative to other bodies.
+1. there is a fact of the matter whether a given body moves and what its true quantity of motion is, and
+1. the true motion of a body does not consist of, or cannot be defined in terms of, its motion relative to other bodies.
 
 The first of these theses was a point of major contention in 17th-century natural philosophy and one assailed by Newton's critics such as Leibniz, Huygens, and Berkeley. The second was *not* in general dispute. Descartes, Leibniz, and Berkeley all believed that, to put it in somewhat scholastic terms, the predicate ‘*x* is in true motion’ is a complete predicate in the sense that it holds or fails to hold for any given body. (Huygens, at least in his post-*Principia* views, constitutes a special case.) Thus, for those who denied the first thesis, it was necessary to secure a definition, or an analysis, of what it means for a body be in true motion (and what determines the quantity of that motion), so as to be as adequate to the facts as Newton's characterization of true motion. The figures mentioned above all deemed that motion relative to other bodies is a *necessary* condition for true motion, although not, by itself, a *sufficient* condition.
 
@@ -403,7 +403,7 @@ For the former, see *De Gravitatione* and the “General Scholium” at the end 
 
 [^sklar-1974]: Sklar, L., 1974, *Space, Time and Space-Time*. Berkeley, CA: University of California Press, 161–193.
 
-[^slowik-2009]: Slowik, Ed, 2009, “Newton's Metaphysics of Space: A `*Tertium Quid*' betwixt Substantivalism and Relationism, or merely A `God of The (Rational Mechanical) Gaps'?” *Perspectives on Science* 17: 429–456.
+[^slowik-2009]: Slowik, Ed, 2009, “Newton's Metaphysics of Space: A \`*Tertium Quid*' betwixt Substantivalism and Relationism, or merely A \`God of The (Rational Mechanical) Gaps'?” *Perspectives on Science* 17: 429–456.
 
 [^stein-1967]: Stein, Howard, 1967, “Newtonian Space-Time,” in Robert Palter (ed.), *The* Annus Mirabilis *of Sir Isaac Newton 1666-1966*. Cambridge, MA: MIT Press, 174–200.
 

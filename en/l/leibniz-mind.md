@@ -143,7 +143,7 @@ In short, and perhaps oversimplifying to a certain extent, we can say that in th
 * [Leibnitiana by Gregory Brown (University of Houston)](http://www.gwleibniz.com/)
 * [Academy Edition Leibniz texts](http://www.leibniz-edition.de/)
 * [G.W. Leibniz: Texts and Translations](http://philosophyfaculty.ucsd.edu/faculty/rutherford/Leibniz/), maintained by Donald Rutherford, University of California, San Diego.
-* [ Garth Kemerling’s Leibniz Page](http://www.philosophypages.com/ph/leib.htm)
+* [Garth Kemerling’s Leibniz Page](http://www.philosophypages.com/ph/leib.htm)
 * [Leibniz Resources](https://www.mv.helsinki.fi/home/mroinila/leibniz1.htm), maintained by Markku Roinila, University of Helsinki.
 * [Leibniz - Online Texts](http://philosophyfaculty.ucsd.edu/faculty/ctolley/texts/leibniz.html), maintained by Clinton Tolley, University of California, San Diego.
 

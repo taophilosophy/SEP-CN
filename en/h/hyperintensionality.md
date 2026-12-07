@@ -539,7 +539,7 @@ Versions of this entry have been presented at the Arché Metaphysics and Logic r
 
 [^berto-2025a]: –––, 2025a, “Saying the Same Thing”, *Erkenntnis*, online first. doi:10.1007/s10670-025-01023-6
 
-[^berto-2025b]: –––, 2025b, “The Ramsey Test for Counterfactuals Is a Consistent Heuristic”, *Ergo,* forthcoming. Online at: https://philpapers.org/rec/BERTRT-10
+[^berto-2025b]: –––, 2025b, “The Ramsey Test for Counterfactuals Is a Consistent Heuristic”, *Ergo,* forthcoming. Online at: <https://philpapers.org/rec/BERTRT-10>
 
 [^berto-2018]: Berto, Francesco, Rohan French, Graham Priest, and Ellie Ripley, 2018, “Williamson on Counterpossibles”, *Journal of Philosophical Logic*, 47(4): 693–713. doi:10.1007/s10992-017-9446-x
 
@@ -949,7 +949,7 @@ Versions of this entry have been presented at the Arché Metaphysics and Logic r
 
 [^silva-2024b]: –––, 2024b, “Question-Relative Knowledge for Minimally Rational Agents”, *Inquiry*, Online First 10 April 2024. doi:10.1080/0020174X.2024.2338794
 
-[^silva-2025]: –––, 2025, “First-Order Aboutness Theory”, *Erkenntnis*, forthcoming: https://philpapers.org/archive/SILFAT-6.pdf
+[^silva-2025]: –––, 2025, “First-Order Aboutness Theory”, *Erkenntnis*, forthcoming: <https://philpapers.org/archive/SILFAT-6.pdf>
 
 [^skipper-2020]: Skipper, Mattias and Jens Christian Bjerring, 2020, “Hyperintensional Semantics: A Fregean Approach”, *Synthese*, 197(8): 3535–3558. doi:10.1007/s11229-018-01900-4
 
@@ -1011,7 +1011,7 @@ Versions of this entry have been presented at the Arché Metaphysics and Logic r
 
 [^vacek-2025]: Vacek, Daniela and Martin Vacek, 2025, “The Hyperintensionality of Art”, *Synthese*, 205(2): 1–16. doi:10.1007/s11229-024-04909-0
 
-[^vacek-2023]: Vacek, Martin, 2023, “Impossible Worlds”, *Internet Encyclopedia of Philosophy,* https://iep.utm.edu/impossible-worlds/.
+[^vacek-2023]: Vacek, Martin, 2023, “Impossible Worlds”, *Internet Encyclopedia of Philosophy,* <https://iep.utm.edu/impossible-worlds/.>
 
 [^vacek-nd]: –––, forthcoming, “Worlds, Possible and Impossible”, in Hilary Nesi and Petar Milin (eds.), *International Encyclopedia of Language and Linguistics*, forthcoming. [[Vacek forthcoming available online](https://philpapers.org/archive/VACWPA.pdf)]
 

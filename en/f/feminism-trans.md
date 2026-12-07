@@ -218,15 +218,15 @@ While early (nontrans) feminist perspectives on trans issues were marked by host
 
 * [“The death of the transgender umbrella”, *The Bilerico Project*](http://www.bilerico.com/2011/06/the_death_of_transgender.php)
 * [Eminism.org](http://eminism.org/)
-* [“Exploring Transgender Law and Politics” ](https://signsjournal.org/exploring-transgender-law-and-politics/)
+* [“Exploring Transgender Law and Politics”](https://signsjournal.org/exploring-transgender-law-and-politics/)
 * [Feminists Fighting Transphobia](http://feministsfightingtransphobia.wordpress.com/)
-* Finlayson, Lorna, Katharine Jenkins, and Rosie Worsdale, 2018, [“‘I’m not transphobic, but …’: A feminist case against the feminist case against trans inclusivity”, Verso Books ](https://www.versobooks.com/blogs/news/4090-i-m-not-transphobic-but-a-feminist-case-against-the-feminist-case-against-trans-inclusivity?srsltid=AfmBOop67Vc5x5hk8lKMZnD61p84DQgkGZmk2sqGfSYQ0eTFRCdAVF_s)
+* Finlayson, Lorna, Katharine Jenkins, and Rosie Worsdale, 2018, [“‘I’m not transphobic, but …’: A feminist case against the feminist case against trans inclusivity”, Verso Books](https://www.versobooks.com/blogs/news/4090-i-m-not-transphobic-but-a-feminist-case-against-the-feminist-case-against-trans-inclusivity?srsltid=AfmBOop67Vc5x5hk8lKMZnD61p84DQgkGZmk2sqGfSYQ0eTFRCdAVF_s)
 * [National Center for Transgender Equality](http://www.nctequality.org/)
 * [“Trans Experience in Philosophy”, *Blog of the APA*](https://blog.apaonline.org/2016/08/11/trans-experience-in-philosophy/)
 * [Trans-Health](http://www.trans-health.com/)
 * [Transgender Law Center](http://www.transgenderlawcenter.org/)
-* [Suggested Rules for Non-Transsexuals Writing about Transsexuals, Transsexuality, Transsexualism, or Trans____](http://sandystone.com/hale.rules.html), by C. Jacob Hale, 1997
-* [“When tables speak: On the existence of trans philosophy”, *Daily Nous* ](http://dailynous.com/2018/05/30/tables-speak-existence-trans-philosophy-gue)
+* [Suggested Rules for Non-Transsexuals Writing about Transsexuals, Transsexuality, Transsexualism, or Trans\_\_\_\_](http://sandystone.com/hale.rules.html), by C. Jacob Hale, 1997
+* [“When tables speak: On the existence of trans philosophy”, *Daily Nous*](http://dailynous.com/2018/05/30/tables-speak-existence-trans-philosophy-gue)
 * [“While Tables Burn: On the (Non) Existence of Trans People and the Failure of Philosophy”, Daily Nous](https://dailynous.com/2025/02/10/while-tables-burn-on-the-non-existence-of-trans-people-and-the-failure-of-philosophy-guest-post/)
 * [“Why we use the asterisk”, *Candiuessell* *Corner*](http://candiussellcorner.blogspot.com/2012/10/why-we-use-asterisk-sevan.html)
 
@@ -340,7 +340,7 @@ While early (nontrans) feminist perspectives on trans issues were marked by host
 
 [^garfinkel-1967]: Garfinkel, Harold, 1967, *Studies in ethnomethodology*, Oxford: Polity Press.
 
-[^gender-2004]: *Gender Recognition Act* 2004, c. 7. https://www.legislation.gov.uk/ukpga/2004/7
+[^gender-2004]: *Gender Recognition Act* 2004, c. 7. <https://www.legislation.gov.uk/ukpga/2004/7>
 
 [^greenson-1964]: Greenson, Ralph R., 1964, “On homosexuality and gender identity”, *International Journal of Psycho-Analysis*, 45: 217.
 

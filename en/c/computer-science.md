@@ -103,11 +103,12 @@ Knuth (1973)[^knuth-1973] recalls and deepens the analyses of Markov (1954)[^mar
 
 > Besides merely being a finite set of rules that gives a sequence of operations for solving a specific type of problem, an algorithm has five important features:
 >
+>
 > 1. *Finiteness.* An algorithm must always terminate after a finite number of steps. […]
-> 2. *Definiteness.* Each step of an algorithm must be precisely defined; the actions to be carried out must be rigorously and unambiguously specified for each case. […]
-> 3. *Input.* An algorithm has zero or more inputs. […]
-> 4. *Output.* An algorithm has zero or more outputs. […]
-> 5. *Effectiveness.* An algorithm is also generally expected to be effective, in the sense that its operations must all be sufficiently basic that they can in principle be done exactly and in a finite length of time by someone using pencil and paper. (Knuth 1973: 4–6)[^knuth-1973] […]
+> 1. *Definiteness.* Each step of an algorithm must be precisely defined; the actions to be carried out must be rigorously and unambiguously specified for each case. […]
+> 1. *Input.* An algorithm has zero or more inputs. […]
+> 1. *Output.* An algorithm has zero or more outputs. […]
+> 1. *Effectiveness.* An algorithm is also generally expected to be effective, in the sense that its operations must all be sufficiently basic that they can in principle be done exactly and in a finite length of time by someone using pencil and paper. (Knuth 1973: 4–6)[^knuth-1973] […]
 
 As in Kleene (1967)[^kleene-1967], finiteness affects both the number of instructions and the number of implemented computational steps. As in Markov’s determinacy, Knuth’s definiteness principle requires that each successive computational step be unambiguously specified. Furthermore, Knuth (1973)[^knuth-1973] more explicitly requires that algorithms have (potentially empty sets of) inputs and outputs. By algorithms with no inputs or outputs Knuth probably refers to algorithms using internally stored data as inputs or algorithms not returning data to an external user (Rapaport 2023, ch. 7)[^rapaport-2023]. As for effectiveness, besides Markov’s tendency “to obtain a certain result”, Knuth requires that the result be obtained in a finite amount of time and that the instructions be atomic, that is, simple enough to be understandable and executable by a human or artificial computer.
 
@@ -118,8 +119,8 @@ Gurevich (2011) maintains, on the one hand, that it is not possible to provide f
 Any sequential algorithm can be simulated by a sequential abstract state machine satisfying three axioms:
 
 1. The *sequential-time* postulate associates to any algorithm *A* a set of states *S(A)*, a set of initial states *I(A)* subset of *S(A)*, and a map from *S(A)* to *S(A)* of one-step transformations of *A*. States are snapshot descriptions of running algorithms. A run of *A* is a (potentially infinite) sequence of states, starting from some initial state, such that there is a one-step transformation from one state to its successor in the sequence. Termination is not presupposed by Gurevich’s definition. One-step transformations need not be atomic, but they may be composed of a bounded set of atomic operations.
-2. According to the *abstract-state postulate*, states in *S(A)* are *first-order structures*, as commonly defined in mathematical logic; in other words, states provide a semantics to first-order statements.
-3. Finally, the *bounded-exploration* postulate states that given two states *X* and *Y* of *A* there is always a set *T* of terms such that, when *X* and *Y* coincide over *T*, the set of updates of *X* corresponds to the set of updates of *Y*. *X* and *Y* coincide over *T* when, for every term *t* in *T*, the evaluation of *t* in *X* is the same as the evaluation of *t* in *Y*. This allows algorithm *A* to explore only those parts of states which are relative to terms in *T*.
+1. According to the *abstract-state postulate*, states in *S(A)* are *first-order structures*, as commonly defined in mathematical logic; in other words, states provide a semantics to first-order statements.
+1. Finally, the *bounded-exploration* postulate states that given two states *X* and *Y* of *A* there is always a set *T* of terms such that, when *X* and *Y* coincide over *T*, the set of updates of *X* corresponds to the set of updates of *Y*. *X* and *Y* coincide over *T* when, for every term *t* in *T*, the evaluation of *t* in *X* is the same as the evaluation of *t* in *Y*. This allows algorithm *A* to explore only those parts of states which are relative to terms in *T*.
 
 Moschovakis (2001)[^moschovakis-2001] objects that the intuitive notion of algorithm is not captured in full by abstract machines. Given a general recursive function *f*: ℕ → ℕ defined on natural numbers, there are usually many different algorithms computing it; “essential, implementation-independent properties” are not captured by abstract machines, but rather by a *system of recursive equations*. Consider the algorithm *mergesort* for sorting lists; there are many different abstract machines for *mergesort*, and the question arises which one is to be chosen as the *mergesort* algorithm. The *mergesort* algorithm is instead the system of recursive equations specifying the involved function, whereas abstract machines for the *mergesort* procedure are *different implementations of the same algorithm*. Two questions are put forward by Moschovakis’ formal analysis: different implementations of the *same* algorithm should be *equivalent* implementations, and yet, an equivalence relation among algorithm implementations is to be formally defined. Furthermore, it remains to be clarified what the intuitive notion of algorithm formalized by systems of recursive equations amounts to.
 
@@ -133,15 +134,16 @@ Rapaport (2012, Appendix) provides an attempt to summarize the three classical d
 
 > An algorithm (for executor E to accomplish goal G) is:
 >
+>
 > 1. a procedure, that is, a finite set (or sequence) of statements (or rules, or instructions), such that each statement is:
-> 2. composed of a finite number of symbols (or marks) from a finite alphabet
-> 3. and unambiguous for E—that is,
-> 4. E knows how to do it
-> 5. E can do it
-> 6. it can be done in a finite amount of time
-> 7. and, after doing it, E knows what to do next—
-> 8. which procedure takes a finite amount of time (that is, it halts),
-> 9. and that ends with G accomplished.
+> 1. composed of a finite number of symbols (or marks) from a finite alphabet
+> 1. and unambiguous for E—that is,
+> 1. E knows how to do it
+> 1. E can do it
+> 1. it can be done in a finite amount of time
+> 1. and, after doing it, E knows what to do next—
+> 1. which procedure takes a finite amount of time (that is, it halts),
+> 1. and that ends with G accomplished.
 
 Rapaport stresses that an algorithm is a procedure, i.e., a finite sequence of statements taking the form of rules or instructions. Finiteness is here expressed by requiring that instructions contain a finite number of symbols from a finite alphabet.
 
@@ -290,17 +292,17 @@ Another objection to the theoretical possibility of mathematical correctness is 
 The problem of correctness eventually reduces to asking what it means for a physical machine to satisfy an abstract requirement. According to the *simple mapping account*, a computational system *S* is a correct implementation of specification *SP* only if:
 
 1. there can be established a morphism from the states ascribed to *S* to the states defined by *SP*, and
-2. for any state transition $s_1 \rightarrow s_2$ in *S* there is a state transition $s'_1 \rightarrow s'_2$ in *SP* between state $s'_1$ mapping to $s_1$ and state $s'_2$ mapping to $s_2$.
+1. for any state transition $s_1 \rightarrow s_2$ in *S* there is a state transition $s'_1 \rightarrow s'_2$ in *SP* between state $s'_1$ mapping to $s_1$ and state $s'_2$ mapping to $s_2$.
 
 The simple mapping account only demands for an extensional agreement between the description of *S* and *SP*. The weakness of this account is that it is quite easy to identify an extensional agreement between any couple of physical system-specification, leaving room for a pancomputationalist perspective (Anderson and Piccinini 2024)[^anderson-2024].
 
 The danger of pancomputationalism has led some authors to attempt an account of correct implementation that somehow restricts the class of possible interpretations. In particular,
 
 1. The *causal account* (D. J. Chalmers 1996; Copeland 1996)[^chalmers-1996][^copeland-1996] suggests that the material conditional (if the system is in the physical state $s_1$ …) is replaced by a counterfactual one.
-2. The *semantic account* argues that a computational system must be associated with a semantic description, specifying what the system is to achieve (Sprevak 2012)[^sprevak-2012]. For example, a physical device could be interpreted as an AND gate or an OR gate but without a definition of the device there is no way of fixing what the artifact is.
-3. The *syntactic account* demands that only physical states that can be defined as syntactic can be mapped onto computational states. What remains to be examined is what defines a syntactic state (see Piccinini 2015 or the entry on [computation in physical systems](../c/computation-physicalsystems.md) for an overview of the *syntactic account*).
-4. The *normative account* (Turner 2012)[^turner-2012] maintains not only that abstract and physical computational processes must be in agreement, but also that the abstract specification has normative force over the system. According to such an account, computations are physical processes whose function is fixed by an abstract specification. This relationship is stronger than both the semantic account, asking for a simple descriptive relationship, and the syntactic account, focusing on a syntactic object and its semantic interpretation.
-5. The *robust* account (Anderson and Piccinini 2024)[^anderson-2024] argues that a system is computational just in case it complies with a robust computational description, namely when the mappings between physical states and computational states are *stable* and *reliable*. Mappings are stable when they are resilient in front of small perturbations of the physical system, and reliable when physical states are mapped to computational states bearing the same computational information.
+1. The *semantic account* argues that a computational system must be associated with a semantic description, specifying what the system is to achieve (Sprevak 2012)[^sprevak-2012]. For example, a physical device could be interpreted as an AND gate or an OR gate but without a definition of the device there is no way of fixing what the artifact is.
+1. The *syntactic account* demands that only physical states that can be defined as syntactic can be mapped onto computational states. What remains to be examined is what defines a syntactic state (see Piccinini 2015 or the entry on [computation in physical systems](../c/computation-physicalsystems.md) for an overview of the *syntactic account*).
+1. The *normative account* (Turner 2012)[^turner-2012] maintains not only that abstract and physical computational processes must be in agreement, but also that the abstract specification has normative force over the system. According to such an account, computations are physical processes whose function is fixed by an abstract specification. This relationship is stronger than both the semantic account, asking for a simple descriptive relationship, and the syntactic account, focusing on a syntactic object and its semantic interpretation.
+1. The *robust* account (Anderson and Piccinini 2024)[^anderson-2024] argues that a system is computational just in case it complies with a robust computational description, namely when the mappings between physical states and computational states are *stable* and *reliable*. Mappings are stable when they are resilient in front of small perturbations of the physical system, and reliable when physical states are mapped to computational states bearing the same computational information.
 
 ### 7.3 Miscomputations
 
@@ -362,7 +364,7 @@ Since Newell and Simon’s Turing award lecture, it has been clear that computer
 
 * ACM (ed.), 2013, [ACM Turing Award Lectures](http://amturing.acm.org/byyear.cfm).
 * [APA Newsletter on Philosophy and Computers](https://cdn.ymaws.com/www.apaonline.org/resource/collection/EADE8D52-8D02-4136-9A2A-729368501E43/v09n1Computers.pdf), 9(1): Fall 2009.
-* Huss, Eric, 1997, [The C Library Reference Guide](http://www.fortran-2000.com/ArnaudRecipes/Cstd/), at Fortran 90+ (www.fortran-2000.com).
+* Huss, Eric, 1997, [The C Library Reference Guide](http://www.fortran-2000.com/ArnaudRecipes/Cstd/), at Fortran 90+ (<www.fortran-2000.com).>
 * Smith, Barry, 2012, [“Logic and Formal Ontology”](http://ontology.buffalo.edu/smith/articles/lfo.pdf). A revised version of the paper which appeared in J. N. Mohanty and W. McKenna (eds), 1989, *Husserl’s Phenomenology: A Textbook*, Lanham: University Press of America.
 * Turner, Ray and Amon Eden, 2011, “The Philosophy of Computer Science”, *Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/computer-science/](../c/computer-science.md)>. [This was the previous entry on the philosophy of computer science in the *Stanford Encyclopedia of Philosophy*—see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computer-science).]
 
@@ -734,7 +736,7 @@ Since Newell and Simon’s Turing award lecture, it has been clear that computer
 
 [^primiero-2020]: –––, 2020, *On the Foundations of Computing*. New York: Oxford University Press.
 
-[^primiero-2019]: Primiero, G., D.F. Solheim & J.M. Spring, 2019 “On Malfunction, Mechanisms and Malware Classification”, *Philos. Technol*. 32: 339–362. https://doi.org/10.1007/s13347-018-0334-2
+[^primiero-2019]: Primiero, G., D.F. Solheim & J.M. Spring, 2019 “On Malfunction, Mechanisms and Malware Classification”, *Philos. Technol*. 32: 339–362. <https://doi.org/10.1007/s13347-018-0334-2>
 
 [^pylyshyn-1984]: Pylyshyn, Z. W., 1984, *Computation and Cognition: Towards a Foundation for Cognitive Science*, Cambridge, MA: MIT Press.
 

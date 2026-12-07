@@ -53,7 +53,7 @@ There are a variety of arguments against enhancement. Most fall into the followi
 Harms: The simplest and most powerful argument against enhancement is the claim that brain interventions carry with them the risk of harm, risks that make the use of these interventions unacceptable. The low bar for acceptable risk is an effect of the context of enhancement: risks deemed reasonable to incur when treating a deficiency or disease with the potential benefit of restoring normal function may be deemed unreasonable when the payoff is simply augmenting performance above a normal baseline. Some suggest that no risk is justified for enhancement purposes. In evaluating the strength of a harm-based argument against enhancement, several points should be considered:
 
 1. What are the actual and potential harms and benefits (medical and social) of a given enhancement (see, e.g., Urban et al. 2014)[^urban-2014]?
-2. Who should make the judgments about appropriate tradeoffs? Different individuals may judge differently at what point the risk/benefit threshold occurs, and their judgments may depend upon the precise natures of the risks and benefits.
+1. Who should make the judgments about appropriate tradeoffs? Different individuals may judge differently at what point the risk/benefit threshold occurs, and their judgments may depend upon the precise natures of the risks and benefits.
 
 Notice, too, the harm argument is toothless against enhancements that don’t pose any risks.
 
@@ -544,7 +544,7 @@ The author would like to acknowledge the research assistance of Yaning Chen for 
 
 [^schermer-2008]: Schermer, Maartje, 2008, “Enhancements, Easy Shortcuts, and the Richness of Human Activities,” *Bioethics*, 22(7): 355–63. doi:10.1111/j.1467-8519.2008.00657.x
 
-[^schweitzer-2011]: Schweitzer, N. J., Michael J. Saks, Emily R. Murphy, Adina L. Roskies, Walter Sinnott-Armstrong, and Lyn M. Gaudet, 2011, “Neuroimages as Evidence in a Mens Rea Defense: No Impact,” *Psychology, Public Policy, and Law*, 17(3): 357–93. doi:http://dx.doi.org/10.1037/a0023581
+[^schweitzer-2011]: Schweitzer, N. J., Michael J. Saks, Emily R. Murphy, Adina L. Roskies, Walter Sinnott-Armstrong, and Lyn M. Gaudet, 2011, “Neuroimages as Evidence in a Mens Rea Defense: No Impact,” *Psychology, Public Policy, and Law*, 17(3): 357–93. doi:<http://dx.doi.org/10.1037/a0023581>
 
 [^schurger-2021]: Schurger, Aaron, Pengbo “Ben” Hu, Joanna Pak, and Adina L. Roskies, 2021, “What Is the Readiness Potential?” *Trends in Cognitive Sciences* 25(7): 558–70. doi:10.1016/j.tics.2021.04.001
 

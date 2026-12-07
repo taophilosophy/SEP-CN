@@ -218,7 +218,7 @@ Moving into the Three Kingdoms and the Wei and Jin periods, we see the rise of B
 
 ### Primary Texts Cited
 
-All citations of Chinese texts follow the Chinese Text Project (CTP) ([https://ctext.org/](https://ctext.org/)) numbering. Note that translations of Chinese material are included in the Works Cited list where available. Translations are cited by name, CTP numbering, translator and year. While the texts here are broken into Pre-Han, Han, and Post-Han categories, for some of these texts dating is difficult and controversial. The categorization here is based on traditionally accepted dating.
+All citations of Chinese texts follow the Chinese Text Project (CTP) ([<https://ctext.org/](https://ctext.org/))> numbering. Note that translations of Chinese material are included in the Works Cited list where available. Translations are cited by name, CTP numbering, translator and year. While the texts here are broken into Pre-Han, Han, and Post-Han categories, for some of these texts dating is difficult and controversial. The categorization here is based on traditionally accepted dating.
 
 #### Pre-Han Texts
 
@@ -248,7 +248,7 @@ All citations of Chinese texts follow the Chinese Text Project (CTP) ([https://c
 
 [^han-dynasty-nd]: [*Xunzi*](https://ctext.org/xunzi).
 
-[^daodejing-nd]: Daodejing (*Laozi*), https://ctext.org/dao-de-jing
+[^daodejing-nd]: Daodejing (*Laozi*), <https://ctext.org/dao-de-jing>
 
 [^lu-nd]: [*Lushi Chunqiu*](https://ctext.org/lv-shi-chun-qiu), commissioned by Lu Buwei.
 
@@ -290,7 +290,7 @@ All citations of Chinese texts follow the Chinese Text Project (CTP) ([https://c
 
 [^lunyu-nd-2]: *Lunyu Jijie* (*Collected Explanations of the* Analects), He Yan (ed.)
 
-[^explanation-nd]: [*Shuowen Jiezi* ](https://ctext.org/shuo-wen-jie-zi)(Explanation of Written Characters), Xu Shen (ed.).
+[^explanation-nd]: [*Shuowen Jiezi*](https://ctext.org/shuo-wen-jie-zi)(Explanation of Written Characters), Xu Shen (ed.).
 
 [^baihutong-nd]: [*Baihutong Delun*](https://ctext.org/bai-hu-tong) (Virtuous Discussions at the White Tiger Hall), compiled by Ban Gu.
 

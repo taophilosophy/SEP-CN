@@ -371,7 +371,7 @@ With respect to the Catholic Church’s position on PAD in Latin America, see th
 
 [^wma-1964]: [DoH 1964–2024], *WMA Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Participants*, World Medical Association, adopted 1964 latest revision 2024. [[Declaration of Helsinki 1964 [2024] available online](https://www.wma.net/policies-post/wma-declaration-of-helsinki/)]
 
-[^declaration-2002]: [DoH 2002] *Declaration of Helsinki: Note of Clarification on Placebo-Controlled Trials*, 2002, Edinburgh: World Medical Association. [[ Declaration of Helsinki 2002 available online](https://www.wma.net/wp-content/uploads/2018/07/DoH-Oct2004.pdf/)]
+[^declaration-2002]: [DoH 2002] *Declaration of Helsinki: Note of Clarification on Placebo-Controlled Trials*, 2002, Edinburgh: World Medical Association. [[Declaration of Helsinki 2002 available online](https://www.wma.net/wp-content/uploads/2018/07/DoH-Oct2004.pdf/)]
 
 [^echemendía-2014]: Echemendía Tocabens, Belkis, 2014, “La regulación ética de las investigaciones biomédicas y los comités de ética de la investigación”, *Revista Cubana de Higiene y Epidemiología*, 52(1): 120–142.
 

@@ -437,7 +437,7 @@ One way to motivate an approach of this kind focuses on the ubiquity of the phen
 
 The defender of the view that expressions have meanings which determine extensions seems forced to say that “line” and “door” are homophonous expressions, like “bank”. But that seems implausible; when one uses the expressions “fishing line” and “line of thought” one seems to be using “line” in recognizably the same sense. (This is a point of contrast with standard examples of homophony, as when one uses “bank” once to refer to a financial institution and then later to refer to the side of a river.) Internalists, by contrast, are not forced into treating these as cases of homophony; they can say that the meaning of “line” is an instruction to fetch one of a family of concepts.
 
-A second style of argument in favor of internalist semantics is based on examples of natural language constructions which seem difficult to handle if the meanings of expressions are contributions to truth conditions. Pietroski (2003)[^pietroski-2003] gives the example of ‘have/has wheels.’ A natural thought is that a sentence ‘__ has/have wheels’ is true iff the relevant object (or objects) has (have) at least one wheel. But that predicts, incorrectly, that ‘Bob’s unicycle has wheels’ is true. The only alternative seems to be to treat sentences of this form as true iff the relevant object (or objects) has (have) at least two wheels. But that predicts, incorrectly, that ‘Unicycles have wheels’ is false.
+A second style of argument in favor of internalist semantics is based on examples of natural language constructions which seem difficult to handle if the meanings of expressions are contributions to truth conditions. Pietroski (2003)[^pietroski-2003] gives the example of ‘have/has wheels.’ A natural thought is that a sentence ‘\_\_ has/have wheels’ is true iff the relevant object (or objects) has (have) at least one wheel. But that predicts, incorrectly, that ‘Bob’s unicycle has wheels’ is true. The only alternative seems to be to treat sentences of this form as true iff the relevant object (or objects) has (have) at least two wheels. But that predicts, incorrectly, that ‘Unicycles have wheels’ is false.
 
 For defenses and developments of internalist approaches to semantics, see McGilvray (1998)[^mcgilvray-1998], Chomsky (2000)[^chomsky-2000], and Pietroski (2003, 2005, 2018)[^pietroski-2003][^pietroski-2005][^pietroski-2018]. For a critical evaluation of the case for internalism, see King (2017)[^king-2017].
 
@@ -766,7 +766,7 @@ It is open to proponents of any of these theories to say that different sorts of
 
 On the other hand, in the case of a logical term like “and”, the acceptance regularity will involve dispositions to accept inferences involving pairs of sentences rather than dispositions to respond to particular sorts of experiences:
 
-> The disposition to accept the two-way argument schema “_p_, _q_ // _p_ and _q_”.
+> The disposition to accept the two-way argument schema “\_p\_, \_q\_ // \_p\_ and \_q\_”.
 
 It is plausible that the flexibility of this sort of “rules of use” approach is one of its strengths.
 

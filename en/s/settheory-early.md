@@ -19,8 +19,8 @@ The first section examines the origins and *emergence* of set theoretic mathemat
 The concept of a set appears deceivingly simple, at least to the trained mathematician, and to such an extent that it becomes difficult to judge and appreciate correctly the contributions of the pioneers. What cost them much effort to produce, and took the mathematical community considerable time to accept, may seem to us rather self-explanatory or even trivial. Three historical misconceptions that are widespread in the literature should be noted at the outset:
 
 1. It is not the case that actual infinity was universally rejected before Cantor.
-2. Set-theoretic views did not arise exclusively from analysis, but emerged also in algebra, number theory, and geometry.
-3. In fact, the rise of set-theoretic mathematics preceded Cantor’s crucial contributions.
+1. Set-theoretic views did not arise exclusively from analysis, but emerged also in algebra, number theory, and geometry.
+1. In fact, the rise of set-theoretic mathematics preceded Cantor’s crucial contributions.
 
 All of these points shall become clear in what follows.
 
@@ -208,7 +208,7 @@ Ever since, “set theory” has generally been identified with the branch of ma
 
 [^dedekind-1882]: Dedekind, R. & Heinrich Weber, 1882, “Theorie der algebraischen Funktionen einer Veränderlichen”, *Journal für reine und angew. Mathematik*, 92: 181–290; reprinted in Dedekind 1930/32 (Volume 1), pp. 238–350; English translation by John Stillwell, *Theory of Algebraic Functions of One Variable*, Providence: American Mathematical Society and London Mathematical Society, 2012.
 
-[^deiser-2020]: Deiser, O., 2020, *Der Briefwechsel zwischen Cantor und Dedekind* (online),[ see the *Anhänge*](https://www.aleph1.info/?call=Puc&permalink=cd1_Anhange)
+[^deiser-2020]: Deiser, O., 2020, *Der Briefwechsel zwischen Cantor und Dedekind* (online),[see the *Anhänge*](https://www.aleph1.info/?call=Puc&permalink=cd1_Anhange)
 
 [^drobisch-1851]: Drobisch, M. W., 1851, *Neue Darstellung der Logik nach ihren einfachsten Verhältnissen. Nebst einem logisch-mathematischen Anhange*, second edition, Leipzig: Voss.
 

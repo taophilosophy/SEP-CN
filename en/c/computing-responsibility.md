@@ -21,8 +21,8 @@ On the other hand, it can be difficult to establish a direct link between the ag
 The increasing pervasiveness of computer technologies poses various challenges to figuring out what moral responsibility entails and how it should be properly ascribed. To explain how computing complicates the ascription of responsibility we have to consider the conditions under which it makes sense to hold someone responsible. Despite the ongoing philosophical debates on the issue, most analysis of moral responsibility share at least the following three conditions (Eshleman 2016; Jonas 1984)[^eshleman-2016][^jonas-1984]:
 
 1. There should be a causal connection between the person and the outcome of actions. A person is usually only held responsible if they had some control over the outcome of events.
-2. The subject has to have knowledge of and be able to consider the possible consequences of her actions. We tend to excuse someone from blame if they could not have known that their actions would lead to a harmful event.
-3. The subject has to be able to freely choose to act in certain way. That is, it does not make sense to hold someone responsible for a harmful event if her actions were completely determined by outside forces.
+1. The subject has to have knowledge of and be able to consider the possible consequences of her actions. We tend to excuse someone from blame if they could not have known that their actions would lead to a harmful event.
+1. The subject has to be able to freely choose to act in certain way. That is, it does not make sense to hold someone responsible for a harmful event if her actions were completely determined by outside forces.
 
 A closer look at these three conditions shows that computing can complicate the applicability of each of these conditions.
 
@@ -166,18 +166,18 @@ Computer technologies have challenged conventional conceptions of moral responsi
 
 * [Ethics and Information Technology](http://www.springer.com/computer/swe/journal/10676): A peer-reviewed journal dedicated to advancing the dialogue between moral philosophy and the field of information and communication technology (ICT).
 * [Science and Engineering Ethics](https://link.springer.com/journal/11948): Science and Engineering Ethics is a multi-disciplinary journal that explores ethical issues of direct concern to scientists and engineers.
-* [Philosophy and Technology: ](https://www.springer.com/journal/13347)A journal that addresses the expanding scope and unprecedented impact of technologies, in order to improve the critical understanding of the conceptual nature and practical consequences, and hence provide the conceptual foundations for their fruitful and sustainable developments.
+* [Philosophy and Technology:](https://www.springer.com/journal/13347)A journal that addresses the expanding scope and unprecedented impact of technologies, in order to improve the critical understanding of the conceptual nature and practical consequences, and hence provide the conceptual foundations for their fruitful and sustainable developments.
 * [Big Data and Society](https://journals.sagepub.com/home/bds): A peer-reviewed scholarly journal that publishes interdisciplinary work principally in the social sciences, humanities and computing and their intersections with the arts and natural sciences about the implications of Big Data for societies.
 
 ### Centers
 
-* [4TU Centre for Ethics and Technology ](http://ethicsandtechnology.eu/).
+* [4TU Centre for Ethics and Technology](http://ethicsandtechnology.eu/).
 * [Computer Professionals for Social Responsibility (CPSR)](http://cpsr.org/)
 
 ### Organizations
 
 * [IACAP: International Association for Computing and Philosophy](http://www.iacap.org/): concerned with computing and philosophy broadly construed, including the use of computers to teach philosophy, the use of computers to model philosophical theory, as well as philosophical concerns raised by computing.
-* [Moral Machine ](http://moralmachine.mit.edu/): A platform for gathering a human perspective on moral decisions made by machine intelligence, such as self-driving cars.
+* [Moral Machine](http://moralmachine.mit.edu/): A platform for gathering a human perspective on moral decisions made by machine intelligence, such as self-driving cars.
 
 ### Blogs
 
@@ -371,13 +371,13 @@ This material is based upon work supported by the National Science Foundation un
 
 [^taddeo-2015]: Taddeo, M. and L. Floridi, 2015. “The Debate on the Moral Responsibilities of Online Service Providers,” *Science and Engineering Ethics*, 22(6): 1575–1603.
 
-[^talbert-2022]: Talbert, Matthew, 2022. “Moral Responsibility,” *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.) URL = < href=“https://plato.stanford.edu/archives/win2016/entries/moral-responsibility/”>https://plato.stanford.edu/archives/win2016/entries/moral-responsibility/>.
+[^talbert-2022]: Talbert, Matthew, 2022. “Moral Responsibility,” *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.) URL = <https://plato.stanford.edu/archives/win2016/entries/moral-responsibility/>.
 
 [^tigard-2021a]: Tigard, D. W., 2021a. “Responsible AI and moral responsibility: a common appreciation,” *AI and Ethics*, 1(2): 113-117.
 
 [^tigard-2021b]: –––, 2021b. “Artificial moral responsibility: How we can and cannot hold machines responsible,” *Cambridge Quarterly of Healthcare Ethics*, 30(3): 435-447.
 
-[^department-2009]: U.S. Department of Defense, 2009. “FY2009–2034 Unmanned Systems Integrated Roadmap,” [available online ](https://www.globalsecurity.org/intell/library/reports/2009/dod-unmanned-systems-roadmap_2009-2034.pdf).
+[^department-2009]: U.S. Department of Defense, 2009. “FY2009–2034 Unmanned Systems Integrated Roadmap,” [available online](https://www.globalsecurity.org/intell/library/reports/2009/dod-unmanned-systems-roadmap_2009-2034.pdf).
 
 [^van-2002]: Van den Hoven, J., 2002. “Wadlopen bij Opkomend Tij: Denken over Ethiek en Informatiemaatschappij,” in J. de Mul (ed.), *Filosofie in Cyberspace*, Kampen: Uitgeverij Klement, pp. 47–65.
 

@@ -160,7 +160,7 @@ Strawson did not seek to make disciples, nor did he write too much by way of def
 
 ## Other Internet Resources
 
-* [P.F. Strawson, Oxford Bibliographies Online reading list ](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0429.xml)
+* [P.F. Strawson, Oxford Bibliographies Online reading list](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0429.xml)
 
 ## Related Entries
 

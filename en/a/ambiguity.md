@@ -144,13 +144,13 @@ Finally, and of much interest to philosophers and logicians, there are scopal am
 
 (7) can express
 
-1. [∀*x*:W*x*][∃*y*:M*y*](*x* squeezed *y*)
+1. [∀*x*:W*x*]\[∃*y*:M*y*](*x* squeezed *y*)
 
 (In regimented English: For every womanᵢ there is at least one man that sheᵢ squeezed.)
 
 Or
 
-1. [∃*y*:M*y*][∀*x*:W*x*](*x* squeezed *y*)
+1. [∃*y*:M*y*]\[∀*x*:W*x*](*x* squeezed *y*)
 
 (In regimented English: There is at least one manᵢ who is such that every womanⱼ squeezed himᵢ.)
 
@@ -180,13 +180,13 @@ If we allow ‘necessarily’ to have ‘bachelors’ etc. within its scope, P2 
 
 There is a great deal of controversy over how scope is to be handled. Orthodoxy suggests movement of quantifiers at LF where quantifier scope is made explicit and unambiguous. May (1985)[^may-1985] is often cited as the canonical source for this – but it is worth noting that in that work May treats some LFs as underdetermining some semantic scopal relations. The situation is less clear with temporal and modal (and other) operators: many semantic theories treat tense and temporal adverbs as quantifiers, while some treat modal expression in this manner. Other treat them as the operators or adverbs they appear to be. One respectable semantic tradition sees (P2) as ambiguous, for example, between:
 
-1. [∀*w*][∀*x*:Bachelor(*w*,*x*)](Unmarried(*x*,*w*))
+1. [∀*w*]\[∀*x*:Bachelor(*w*,*x*)](Unmarried(*x*,*w*))
 
 (In regimented English: Every world is such that every bachelor at that world is unmarried at that world.)
 
 And
 
-1. [∀*x*:Bachelor(*w*,*x*)][∀*w*′](Unmarried (*x*,*w*′))
+1. [∀*x*:Bachelor(*w*,*x*)]\[∀*w*′](Unmarried (*x*,*w*′))
 
 (In regimented English: Every bachelor at a world is such that at every world he is a bachelor.)
 
@@ -213,8 +213,8 @@ Bound and unbound readings of pronouns give rise to similar problems, though whe
 The phenomenon is subject to syntactic constraints. We have a good idea of the conditions under which we can fail to get bound readings, as characterized by binding theory. Thus, we know that binding is impossible in cross-over cases and cases where pronouns are ‘too close’ to their binder ((15) is a case of ‘weak crossover’, (16) is a case of ‘strong crossover’ and (17) is a violation of principle B of binding theory):
 
 1. ?His₁ mother loves John₁.
-2. \*He₁ loves John₁.
-3. \*John₁ loves him₁.
+1. \*He₁ loves John₁.
+1. \*John₁ loves him₁.
 
 However, the impossibility of these readings demonstrates constraints on interpretation. It doesn’t resolve the ambiguity in sentences where violations of binding theory do not occur.
 
@@ -229,7 +229,7 @@ Speech act theory is complicated and it is not easy to offer a neutral account o
 Interestingly, these ambiguities are not always signaled by the content of the sentence. For example the following differ in their potential for use in speech acts though they seem to express similar content:
 
 1. Can you pass the salt?
-2. Are you able to pass the salt?
+1. Are you able to pass the salt?
 
 Some creativity may allow (19) to function as a request but it is very difficult compared to (18). As such, some theorists have been interested in trying to determine whether sentence types constrain the speech act potential of utterances of them (see Murray and Starr (2018) for an overview).
 
@@ -258,9 +258,9 @@ Kent Bach (1982)[^bach-1982] explores the intriguing case of:
 This can mean (at least) one of four distinct things:
 
 1. I love you (just like you love me)
-2. I love you (just like someone else does)
-3. I love you (and I love someone else)
-4. I love you (as well as bearing some other relationship (i.e. admiring) to you)
+1. I love you (just like someone else does)
+1. I love you (and I love someone else)
+1. I love you (as well as bearing some other relationship (i.e. admiring) to you)
 
 If none of these are true, ‘I love you too’ is clearly infelicitous.
 
@@ -279,7 +279,7 @@ The idea here is that there are words like ‘health’ (and, if Aristotle is ri
 Another interesting ambiguity is the collective-distributive ambiguity that occurs in the case of some predicates with certain quantificational or conjunctive antecedents. Consider:
 
 1. The politicians lifted the piano.
-2. Sam and Jess brokered deals.
+1. Sam and Jess brokered deals.
 
 (27) enjoys a collective reading on which the piano lifting is true of the politicians collectively but not true of any particular politician and a similar ambiguity is present in (28). They also have distributive readings involving as many liftings of the piano as there were politicians and at least two different deal brokerings respectively. See section (4.1) for relevant considerations.
 
@@ -320,7 +320,7 @@ The habitual reading (describing how John favored utensil for eating breakfast) 
 The following sentences are obviously related:
 
 1. I broke the vase.
-2. The vase broke.
+1. The vase broke.
 
 ‘Broke’ and other words like it (e.g., ‘boiled’) have double lives as transitive and intransitive verbs. This could encourage one to posit an ambiguity (or a polysemy) since the putative lexical entries are closely related. However, that would be awfully quick: another approach is to take words like ‘broke’ as playing two distinct syntactic roles univocally, where the root ‘broke’ is a monadic predicate of events. Another is to take ‘broke’ to be univocal and allow the object to move into subject position. Whether or not the term is ambiguous lexically depends a great deal on which theory of the inchoative turns out to be right.
 
@@ -345,7 +345,7 @@ Another ambiguity, though perhaps best thought of as polysemy due to the similar
 The possibility of grinding out mass nouns with the universal grinder is limited to predicates that refer to things we can imagine being grindable in their extensions – it’s hard to see how one gets a mass interpretation of ‘melody’ by grinding. The applicability of the universal grinder, moreover, is not linguistically universal in its ability to imbue one and the same noun with a mass interpretation. The count/mass distinction concerns, in part, whether nouns supply a criterion for counting (explaining why count nouns play well with numerical determiners). Thus, continuing our example of ground guitars, notice that (38) doesn’t entail and isn’t entailed by (39):
 
 1. John picked up more guitars than Sarah.
-2. John picked up more guitar than Sarah.
+1. John picked up more guitar than Sarah.
 
 This doesn’t hold for, say ‘footwear’ and ‘shoes’ where owing more shoes entails owning more footwear and vice versa. See Doetjes (2011)[^doetjes-2011] for discussion.
 
@@ -358,7 +358,7 @@ Much recent work has gone into trying to give informative explanations of the od
 A standard Gricean response to this oddity is that (40) is odd because the second sentence fails to be relevant to the first, and thus uncooperative (unless the speaker wants to signal a hidden connection between the tacos and the murder). This seems like a promising start but the injunction to be relevant fails to provide enough theoretical options to explain other transitions between sentences. For example (due to Hobbs 1979)[^hobbs-1979]:
 
 1. Peter picked the lock. He learned how from Jason.
-2. Peter picked the lock and he learned how from Jason.
+1. Peter picked the lock and he learned how from Jason.
 
 An utterance (41) strongly conveys the information that Jason’s teaching Peter is what explains the lock picking. No such inference seems available in (42), in which the learning to lock pick seems (strangely) to temporally follow the lock picking. It’s difficult to see how the period vs. ‘and’ distinction could be responsible for this. Moreover, much empirical work has been done to show that the manner in which we interpret sentences as connected in a discourse effects how we resolve the reference of anaphora. For example (Smyth (1994)[^smyth-1994]):
 
@@ -377,7 +377,7 @@ These tests generally depend on the presence or lack of interpretations and on j
 A standard test for ambiguity is to take two sentences that contain the purportedly ambiguous term and conjoin them by using the term only once in contexts where both meanings are encouraged. For example, ‘light’ is a predicate that can enjoy the same meaning as either ‘not dark’ or ‘not heavy’.
 
 1. The colours are light.
-2. The feathers are light.
+1. The feathers are light.
 
 The following, however, seems to be zeugmatic:
 
@@ -386,9 +386,9 @@ The following, however, seems to be zeugmatic:
 The reduced sentence is zeugmatic for obvious reasons. This is evidence for ambiguity (or polysemy) in ‘light’. On the other hand, ‘exist’, which has been claimed to be ambiguous, seems not to display such zeugmatic effects:
 
 1. Toronto exists.
-2. Numbers exist.
-3. Triadic relations exist.
-4. Toronto and numbers and triadic relations exist.
+1. Numbers exist.
+1. Triadic relations exist.
+1. Toronto and numbers and triadic relations exist.
 
 The test is limited in one way. If a term can be ambiguous but in a way so subtle that competent speakers may miss it, then the zeugma might not be noticeable. Given that these tests try to draw on linguistic judgments to detect ambiguity, it’s not clear how to proceed when there is a case of disagreement over the presence of zeugma.
 
@@ -435,12 +435,12 @@ The purported availability of both readings suggests that sentences with negatio
 Another way to test for ambiguity is to test for lack of contradiction in sentences that look to be contradictory. For example, say someone argued that ‘aunt’ was ambiguous on account of not specifying maternal from paternal aunt. If that was the case, we would expect that we can access the two distinct senses of ‘aunt’ just as we can for ‘bank’. However, compare:
 
 1. That bank isn’t a bank.
-2. \*She is an aunt but she isn’t an aunt.
+1. \*She is an aunt but she isn’t an aunt.
 
 Both sentences are rather awkward but only one is doomed to life as a contradiction. This is good evidence that ‘aunt’ is unspecified with respect to which side of the family she comes from, but not ambiguous. The tests can be used for most of the other types of ambiguity:
 
 1. My superfluous hair remover is not a superfluous hair remover; (I need it!)
-2. The goose is ready to eat but it’s not ready to eat; (we need to cook it first.)
+1. The goose is ready to eat but it’s not ready to eat; (we need to cook it first.)
 
 (It helps to provide a paraphrase afterwards to bring out the distinct senses). The tests can be used to detect lexical, structural and thematic ambiguity.
 
@@ -467,7 +467,7 @@ One may worry about this test, especially with respect to its ability to differe
 Zwicky and Sadock (1975) argue that sometimes the two (or more) putative meanings of a word are related by overlapping except with respect to one or more features. The Random House Dictionary, for example, gives (amongst many others) the following two definitions for ‘dog’:
 
 1. any carnivore of the dog family Canidae, having prominent canine teeth and, in the wild state, a long and slender muzzle, a deep-chested muscular body, a bushy tail, and large, erect ears. Compare canid.
-2. the male of such an animal.
+1. the male of such an animal.
 
 Ignoring for now whether or not dictionaries manage to report analyticities (is having a bushy tail really an analytic necessary condition for being a dog?), it looks like sense (ii) and (iii) differ merely by specification of gender, and so if this makes for ambiguity, it may well be hard to test for. Similarly for verbs that allow a factive and non-factive reading such as ‘report’ where the factive reading entails the non-factive. If I say ‘the police reported that the criminal was apprehended but the police didn’t report that the criminal was apprehended’ there is at least one reading that is anomalous, but largely out of contradiction engendered by entailment rather than univocality: it takes subtle intuitions to train one’s ear to hear ambiguities when the meanings are largely overlapping. As mentioned above, Pietroski and Hornstein (2002) make a similar point regarding syntactic ambiguities. Noting that the two putative readings of ‘every man loves a woman’ are such that the wide scope ‘a woman’ reading entails the narrow, they ask whether or not we should be countenancing a structural ambiguity or chalking up the two ‘readings’ to confusion over the specific and general case. If these sorts of factors can interfere, we will indeed have to apply our tests gingerly.
 
@@ -476,7 +476,7 @@ Ignoring for now whether or not dictionaries manage to report analyticities (is 
 A problem for the conjunction reduction test involves the context-sensitivity of zeugma. As noted by Lewandowska-Tomaszczyk (following Cruse 1986)[^cruse-1986], the following two are different in terms of zeugma:
 
 1. ?Judy’s dissertation is thought provoking and yellowed with age.
-2. Judy’s dissertation is still thought provoking although yellowed with age.
+1. Judy’s dissertation is still thought provoking although yellowed with age.
 
 Similarly, from the literature on generics:
 
@@ -509,7 +509,7 @@ The bottom line is that in clear cases, the tests work great. In controversial c
 Metaphor and non-literal usage can also confound the tests. For example:
 
 1. #We saw Zoe down in the dumps and her therapist did too.
-2. #Life and the 401 are highways.
+1. #Life and the 401 are highways.
 
 The metaphors aren’t very good and (68) and (69) are clearly zeugmatic. Given how many parts of speech can be used metaphorically, slavish obedience to the test would postulate massive and unconstrained ambiguity in natural language. (See Camp 2006)[^camp-2006] The natural answer is to restrict the use of the test to cases in which the words are used literally; but of course the tests are supposed to help us decide when we have literal, semantic difference and when we don’t. To add to the complication, metaphors that are used in similar manners over time tend to become ‘dead’ metaphors – literally ambiguities that took a causal path through metaphor. ‘Deadline’ is a pretty clear case of a metaphor that has died. Since the passing of the non-literal into the standardized literal is not exactly a transition whose time of occurrence is obvious, it will be difficult in some cases to tell what has been lexicalized as a different meaning and what has not (think, again, of ‘deadline’ as a case, which once meant a line the crossing of which would result in your death. Think of that next time you are late with a paper…)
 
@@ -522,8 +522,8 @@ There are a few main philosophical issues involved in ambiguity.
 Many arguments look persuasive but fail on closer inspection on account of structural and/or lexical ambiguity. For example, consider:
 
 1. Babe Ruth owned a bat.
-2. Bats have wings.
-3. Babe Ruth owned something with wings.
+1. Bats have wings.
+1. Babe Ruth owned something with wings.
 
 The argument *looks* valid and the premises seem true, on at least one reading, but the conclusion doesn’t follow.
 
@@ -566,7 +566,7 @@ will think that it’s safe to infer that she bought a fuzzy little pet that hop
 Similar phenomena include dead metaphors and idioms. The former include such items as ‘branch’ which now applies to distinct sections of the government, the latter to phrases ‘kick the bucket.’ (As an aside, I puzzled over several candidates for both and realized it was hard to tell in most cases which were which!) These clearly pass the ambiguity tests above by exhibiting zeugma, i.e.,
 
 1. ?The government and the trees have branches.
-2. ?He kicked the bucket last week and she did too, twice.
+1. ?He kicked the bucket last week and she did too, twice.
 
 It’s controversial whether metaphors ever actually die and whether or not, assuming they do die, they are metaphors. So it is controversial whether or not ‘branch’ is lexically ambiguous. It clearly has two readings but whether or not these are to be reflected as lexical meanings is a difficult and vague matter – not that it clearly matters all that much in most cases.
 
@@ -611,7 +611,7 @@ As noted above, modals seem to come in various flavours (doxastic, metaphysical,
 A really interesting case that may be loosely described as ambiguity at the level of a sentence concerns focal stress and its myriad of interesting effects. Generally focal stress is well known to co-ordinate assertions with questions under discuss and to introduce sets of alternatives into a discourse. In particular, these alternative sets can have truth conditional effects, for example:
 
 1. Putin only *poisons* his opponents.
-2. Putin only poisons *his opponents*
+1. Putin only poisons *his opponents*
 
 (78) is falsified by Putin shooting an opponent, (79) is not. (78) introduces a presupposition that Putin does something to his opponents while (79) introduces a presupposition that Putin poisons someone. The sentence, thought of in terms of orthography, ‘Putin only poisons his opponents’ is thus ambiguous. Assuming that focal stress is syntactically marked, the LF disambiguates. See (Rooth (1993) and Herburger (2000)[^herburger-2000] for semantic theories of focal stress).
 

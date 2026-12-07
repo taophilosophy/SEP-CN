@@ -11,7 +11,7 @@ A *schema* (plural: *schemata*, or *schemas*), also known as a *scheme* (plural:
 A schema is a complex system consisting of
 
 1. a *template-text* or *schema-template*: a syntactic string composed of significant words and/or symbols and also of placeholders (letters, blanks, circled numbers, ellipses, ordinal number expressions like ‘the first’ and ‘the second’, etc.), and
-2. a *side condition* specifying how the placeholders are to be filled to obtain instances, and also, sometimes, how the significant words or symbols are to be understood (Tarski 1933/1983: 155; Church 1956: 172)[^church-1956][^tarski-1933][^tarski-1983]. In particular, the side condition specifies the language, whether natural or formal, to which the instances of the schema are to belong.
+1. a *side condition* specifying how the placeholders are to be filled to obtain instances, and also, sometimes, how the significant words or symbols are to be understood (Tarski 1933/1983: 155; Church 1956: 172)[^church-1956][^tarski-1933][^tarski-1983]. In particular, the side condition specifies the language, whether natural or formal, to which the instances of the schema are to belong.
 
 Among the best-known schemas is Tarski’s schema T, whose template-text is the eight-word two-ellipsis string:
 
@@ -115,7 +115,9 @@ Schemas have also played a prominent role in semantics. Tarski held that an inst
 
 > The general scheme of this kind of sentence can be depicted in the following way:
 >
-> - (2) $x$ is a true sentence if and only if $p$.
+>
+> * (2) $x$ is a true sentence if and only if $p$.
+>
 >
 > In order to obtain concrete definitions we substitute in the place of the symbol ‘$p$’ in this scheme any sentence, and in the place of ‘$x$’ any individual name of this sentence. (Tarski 1933/1983: 155–6)[^tarski-1933][^tarski-1983]
 

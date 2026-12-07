@@ -67,8 +67,8 @@ The official syntax of the *λ*-calculus is quite simple; it is contained in the
 **Definition** For the alphabet of the language of the *λ*-calculus we take the left and right parentheses, left and right square brackets, the symbol ‘*λ*’, and an infinite set of variables. The class of ***\(\lambda\)-terms*** is defined inductively as follows:
 
 1. Every variable is a *λ*-term.
-2. If $M$ and $N$ are *λ*-terms, then so is $(MN)$.
-3. If $M$ is a *λ*-term and $x$ is a variable, then $(\lambda x[M])$ is a *λ*-term.
+1. If $M$ and $N$ are *λ*-terms, then so is $(MN)$.
+1. If $M$ is a *λ*-term and $x$ is a variable, then $(\lambda x[M])$ is a *λ*-term.
 
 By ‘term’ we always mean ‘*λ*-term’. Terms formed according to rule (2) are called ***application terms***. Terms formed according to rule (3) are called ***abstraction terms***.
 
@@ -97,10 +97,10 @@ As is typical in other subjects where the concepts appear, such as first-order l
 **Definition** (substitution) We write ‘$M[x := N]$’ to denote the substitution of $N$ for the free occurrences of $x$ in $M$. A precise definition[^note-2] by recursion on the set of *λ*-terms is as follows: for all terms $A$, $B$, and $M$, and for all variables $x$ and $y$, we define
 
 1. $x[x := M] \equiv M$
-2. $y[x := M] \equiv y$ ($y$ distinct from $x)$
-3. $(AB)[x := M] \equiv A[x := M]B[x := M]$
-4. $(\lambda x[A])[x := M] \equiv \lambda x[A]$
-5. $(\lambda y[A])[x := M] \equiv \lambda y[A[x := M]]$ ($y$ distinct from $x)$
+1. $y[x := M] \equiv y$ ($y$ distinct from $x)$
+1. $(AB)[x := M] \equiv A[x := M]B[x := M]$
+1. $(\lambda x[A])[x := M] \equiv \lambda x[A]$
+1. $(\lambda y[A])[x := M] \equiv \lambda y[A[x := M]]$ ($y$ distinct from $x)$
 
 Clause (1) of the definition simply says that if we are to substitute $M$ for $x$ and we are dealing simply with $x$, then the result is just $M$. Clause (2) says that nothing happens when we are dealing (only) with a variable different from $x$ but we are to substitute something for $x$. Clause (3) tells us that substitution unconditionally distributes over applications. Clauses (4) and (5) concern abstraction terms and parallel clauses (1) and (2) (or rather, clauses (2) and (1), in opposite order): If the bound variable $z$ of the abstraction term $\lambda z[A]$ is identical to the variable $x$ for which we are to do a substitution, then we do not perform any substitution (that is, substitution “stops”). This coheres with the intention that $M[x := N]$ is supposed to denote the substitution of $N$ for the *free* occurrences of $x$ in $M$. If $M$ is an abstraction term $\lambda x[A]$ whose bound variable is $x$, then $x$ does not occurr freely in $M$, so there is nothing to do. This explains clause 4. Clause (5), finally, says that if the bound variable of an abstraction term differs from $x$, then at least $x$ has the “chance ” to occur freely in the abstraction term, and substitution continues into the body of the abstraction term.
 
@@ -169,9 +169,9 @@ Various notions of reduction for *λ*-terms are available, but the principal one
 Here are some examples of *β*-reduction:
 
 1. The variable $x$ does not *β*-reduce to anything. (It does not have the right shape: it is simply a variable, not an application term whose left-hand side is an abstraction term.)
-2. $(\lambda x[x])a \rhd_{\beta ,1} a$.
-3. If $x$ and $y$ are distinct variables, then $(\lambda x[y])a \rhd_{\beta ,1} y$.
-4. The *λ*-term $(\lambda x[(\lambda y[xy])a])b]$ *β*-reduces in one step to two different *λ*-terms: $$ (\lambda x[(\lambda y[xy])a])b \rhd_{\beta ,1} (\lambda y[by])a $$ and $$ (\lambda x[(\lambda y[xy])a])b \rhd_{\beta ,1} (\lambda x[xa])b $$ Moreover, one can check that these two terms *β*-reduce in one step to a common term: $ba$. We thus have:
+1. $(\lambda x[x])a \rhd_{\beta ,1} a$.
+1. If $x$ and $y$ are distinct variables, then $(\lambda x[y])a \rhd_{\beta ,1} y$.
+1. The *λ*-term $(\lambda x[(\lambda y[xy])a])b]$ *β*-reduces in one step to two different *λ*-terms: $$ (\lambda x[(\lambda y[xy])a])b \rhd_{\beta ,1} (\lambda y[by])a $$ and $$ (\lambda x[(\lambda y[xy])a])b \rhd_{\beta ,1} (\lambda x[xa])b $$ Moreover, one can check that these two terms *β*-reduce in one step to a common term: $ba$. We thus have:
 
    <table class="centered"> <tr> <td></td> <td></td> <td>$(\lambda y[by])a$</td> <td></td> <td></td> </tr> <tr> <td></td> <td>$\nearrow$</td> <td></td> <td>$\searrow$</td> <td></td> </tr> <tr> <td>$(\lambda x[(\lambda y[xy])a])b$</td> <td></td> <td></td> <td></td> <td>$ba$</td> </tr> <tr> <td></td> <td>$\searrow$</td> <td></td> <td>$\nearrow$</td> <td></td> </tr> <tr> <td></td> <td></td> <td>$(\lambda x[xa])b$</td> <td></td> <td></td> </tr> </table>
 
@@ -182,13 +182,13 @@ As with any binary relation, one can ask many questions about the relation $\rhd
 More generally, any sequence $s$—finite or infinite—starting with a *λ*-term $A$ is said to be a *β*-reduction sequence commencing with $A$ provided that the adjacent terms $(s_k,s_{k+1})$ of $s$ satisfy the property that $s_k \rhd_{\beta ,1} s_{k+1}$.
 
 1. Continuing with *β*-reduction Example 1, there are no *β*-reduction sequences at all commencing with the variable $x$.
-2. Continuing with *β*-reduction Example 2, the two-term sequence $$ (\lambda x[x])a, a $$ is a *β*-reduction sequence from $(\lambda x[x])a$ to $a$. If $a$ is a variable, then this *β*-reduction sequence cannot be prolonged, and there are no other *β*-reduction sequences commencing with $(\lambda x[x])a$; thus, the set of *β*-reduction sequences commencing with $(\lambda x[x])a$ is finite and contains no infinite sequences.
-3. The combinator $\boldsymbol{\Omega}$ has the curious property that $\Omega \rhd_{\beta ,1} \Omega$. Every term of every *β*-reduction sequence commencing with $\boldsymbol{\Omega}$ (finite or infinite) is equal to $\boldsymbol{\Omega}$.
-4. Consider the term $\mathbf{K}a\boldsymbol{\Omega}$. There are infinitely many reduction sequences commencing with this term:
-5. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
-6. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
-7. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
-8. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \ldots$ If $a$ is a variable, one can see that all finite reduction sequences commencing with $\bK a\boldsymbol{\Omega}$ end at $a$, and there is exactly one infinite reduction sequence.
+1. Continuing with *β*-reduction Example 2, the two-term sequence $$ (\lambda x[x])a, a $$ is a *β*-reduction sequence from $(\lambda x[x])a$ to $a$. If $a$ is a variable, then this *β*-reduction sequence cannot be prolonged, and there are no other *β*-reduction sequences commencing with $(\lambda x[x])a$; thus, the set of *β*-reduction sequences commencing with $(\lambda x[x])a$ is finite and contains no infinite sequences.
+1. The combinator $\boldsymbol{\Omega}$ has the curious property that $\Omega \rhd_{\beta ,1} \Omega$. Every term of every *β*-reduction sequence commencing with $\boldsymbol{\Omega}$ (finite or infinite) is equal to $\boldsymbol{\Omega}$.
+1. Consider the term $\mathbf{K}a\boldsymbol{\Omega}$. There are infinitely many reduction sequences commencing with this term:
+1. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
+1. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
+1. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
+1. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \ldots$ If $a$ is a variable, one can see that all finite reduction sequences commencing with $\bK a\boldsymbol{\Omega}$ end at $a$, and there is exactly one infinite reduction sequence.
 
 **Definition** A ***\(\beta\)-redex*** of a *λ*-term $M$ is (an occurrence of) a subterm of $M$ of the form $(\lambda x[P])Q$. (‘redex’ comes from ‘reducible expression.) A *β*-redex is simply a candidate for an application of *β*-reduction. Doing so, one ***contracts*** the *β*-redex. A term is said to be in ***\(\beta\)-normal form*** if it has no *β*-redexes.
 
@@ -338,7 +338,7 @@ Given these difficulties, the question arises whether it’s possible to give a 
 
 ### 7.1 *λ*-Models
 
-It turns out that there are multiple, essentially equivalent, ways of defining the notion of a model for the *λ*-calculus; see (Barendregt, 1985, chapter 5)[^barendregt-1985] or (Hindley and Seldin, 2008, chapter 15)[^hindley-2008]. In the following, we’ll discuss what we consider the most palatable notion for philosophers familiar with the standard semantics for first-order logic (see, e.g., the entry on [Classical Logic ](../l/logic-classical.md)), the so-called ***syntactical \(\lambda\)-models***. These models first appear in the work of (Hindley and Longo, 1980)[^hindley-1980], (Koymans, 1982)[^koymans-1982], and (Meyer 1982)[^meyer-1982]. They derive their name from the fact that their clauses closely correspond to the syntactic rules of the calculus $\boldsymbol{\lambda}$. This is somewhat unsatisfactory and motivates ‘syntax-free’ definitions (see below). At the same time, the syntactical *λ*-models provide a fairly transparent and accessible route into the world of *λ*-models. In addition, despite their conceptual shortcomings, syntactical models have proven a technically useful tool in the semantical study of the *λ*-calculus.
+It turns out that there are multiple, essentially equivalent, ways of defining the notion of a model for the *λ*-calculus; see (Barendregt, 1985, chapter 5)[^barendregt-1985] or (Hindley and Seldin, 2008, chapter 15)[^hindley-2008]. In the following, we’ll discuss what we consider the most palatable notion for philosophers familiar with the standard semantics for first-order logic (see, e.g., the entry on [Classical Logic](../l/logic-classical.md)), the so-called ***syntactical \(\lambda\)-models***. These models first appear in the work of (Hindley and Longo, 1980)[^hindley-1980], (Koymans, 1982)[^koymans-1982], and (Meyer 1982)[^meyer-1982]. They derive their name from the fact that their clauses closely correspond to the syntactic rules of the calculus $\boldsymbol{\lambda}$. This is somewhat unsatisfactory and motivates ‘syntax-free’ definitions (see below). At the same time, the syntactical *λ*-models provide a fairly transparent and accessible route into the world of *λ*-models. In addition, despite their conceptual shortcomings, syntactical models have proven a technically useful tool in the semantical study of the *λ*-calculus.
 
 In order to avoid the set-theoretic problems mentioned above, most definitions of *λ*-models use so-called ***applicative structures***. The idea is to treat the denotations of *λ*-terms not as set-theoretic functions, but as unanalyzed, first-order ‘function-objects’, instead. Correspondingly, then, we treat function application as an unanalyzed binary operation on these function-objects:
 
@@ -355,10 +355,10 @@ As a useful piece of notation, for *ρ* a valuation in some applicative structur
 **Definition** A *syntactical \(\lambda\)-model* is a triple $\mathfrak{M}=(D,\cdot,\llbracket \ \rrbracket)$, where $(D,\cdot)$ is an applicative structure and $\llbracket \ \rrbracket$ is a function that assigns to every *λ*-term M and valuation *ρ* a denotation $\llbracket M\rrbracket_\rho\in D$ subject to the following constraints:
 
 1. $\llbracket x\rrbracket_\rho=\rho(x)$
-2. $\llbracket MN\rrbracket_\rho=\llbracket M\rrbracket_\rho\cdot \llbracket N\rrbracket_\rho$
-3. $\llbracket \lambda xM\rrbracket_\rho\cdot d=\llbracket M\rrbracket_{\rho[x\mapsto d]}$, for all $d\in D$
-4. $\llbracket \lambda xM\rrbracket_\rho = \llbracket \lambda xN\rrbracket_\rho$, whenever for all $d\in D$, we have $\llbracket M\rrbracket_{\rho[x\mapsto d]}=\llbracket N\rrbracket_{\rho[x\mapsto d]}$
-5. $\llbracket M\rrbracket_\rho=\llbracket M\rrbracket_\sigma$, whenever $\rho(x)=\sigma(x)$ for all $x\in \mathbf{FV}(M)$
+1. $\llbracket MN\rrbracket_\rho=\llbracket M\rrbracket_\rho\cdot \llbracket N\rrbracket_\rho$
+1. $\llbracket \lambda xM\rrbracket_\rho\cdot d=\llbracket M\rrbracket_{\rho[x\mapsto d]}$, for all $d\in D$
+1. $\llbracket \lambda xM\rrbracket_\rho = \llbracket \lambda xN\rrbracket_\rho$, whenever for all $d\in D$, we have $\llbracket M\rrbracket_{\rho[x\mapsto d]}=\llbracket N\rrbracket_{\rho[x\mapsto d]}$
+1. $\llbracket M\rrbracket_\rho=\llbracket M\rrbracket_\sigma$, whenever $\rho(x)=\sigma(x)$ for all $x\in \mathbf{FV}(M)$
 
 Intuitively, in a model $\mathfrak{M}$, $\llbracket M\rrbracket_\rho$ is the function-object denoted by the *λ*-term $M$ under the valuation *ρ*.
 
@@ -448,8 +448,8 @@ There is a passage from *λ*-calculus to combinatory logic via translation. It t
 This translation works inside-out, rather than outside-in. To illustrate:
 
 1. The translation of the term $\lambda y[y]$, a representative of the identity function, is mapped by this translation to the identity combinator $\bI$ (because of Rule 4), as expected.
-2. The *λ*-term $\lambda x[\lambda y[x]]$ that we have been calling ‘$\bK$’is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[x]] &\equiv \lambda x[\bK x] &\langle \text{Rule 1}\rangle \\ &\equiv \bK &\langle \text{Rule 3} \rangle \end{align}$$
-3. The *λ*-term $\lambda x[\lambda y[yx]]$ that switches its two arguments is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[yx]] &\equiv \lambda x[\bC(\lambda y[y])^* x] &\langle\text{Rule 8}\rangle \\ &\equiv \lambda x[\bC\bI x] &\langle\lambda y[y] \equiv \bI,\text{ by Rule 4}\rangle \\ &\equiv \bB\bC\bI)(\lambda x[x])^* &\langle\text{Rule 7}\rangle \\ &\equiv \bB(\bC\bI)\bI &\langle(\lambda x[x])^* \equiv \bI,\text{ by Rule 4}\rangle \end{align}$$ We can confirm that the *λ*-term $\lambda x[\lambda y[yx]]$ and the translated combinatory logic term $\bB(\bC\bI)\bI$ have analogous applicative behavior: for all *λ*-terms $P$ and $Q$ we have $$ (\lambda x[\lambda y[yx]])PQ \rhd (\lambda y[yP]) \rhd QP; $$ likewise, for all combinatory logic terms $P$ and $Q$ we have $$ \bB(\bC\bI)\bI PQ \rhd (\bC\bI)(\bI P)Q \rhd \bI Q(\bI P) \rhd Q(\bI P) \rhd QP $$
+1. The *λ*-term $\lambda x[\lambda y[x]]$ that we have been calling ‘$\bK$’is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[x]] &\equiv \lambda x[\bK x] &\langle \text{Rule 1}\rangle \\ &\equiv \bK &\langle \text{Rule 3} \rangle \end{align}$$
+1. The *λ*-term $\lambda x[\lambda y[yx]]$ that switches its two arguments is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[yx]] &\equiv \lambda x[\bC(\lambda y[y])^* x] &\langle\text{Rule 8}\rangle \\ &\equiv \lambda x[\bC\bI x] &\langle\lambda y[y] \equiv \bI,\text{ by Rule 4}\rangle \\ &\equiv \bB\bC\bI)(\lambda x[x])^* &\langle\text{Rule 7}\rangle \\ &\equiv \bB(\bC\bI)\bI &\langle(\lambda x[x])^* \equiv \bI,\text{ by Rule 4}\rangle \end{align}$$ We can confirm that the *λ*-term $\lambda x[\lambda y[yx]]$ and the translated combinatory logic term $\bB(\bC\bI)\bI$ have analogous applicative behavior: for all *λ*-terms $P$ and $Q$ we have $$ (\lambda x[\lambda y[yx]])PQ \rhd (\lambda y[yP]) \rhd QP; $$ likewise, for all combinatory logic terms $P$ and $Q$ we have $$ \bB(\bC\bI)\bI PQ \rhd (\bC\bI)(\bI P)Q \rhd \bI Q(\bI P) \rhd Q(\bI P) \rhd QP $$
 
 We can give but a glimpse of combinatory logic; for more on the subject, consult the entry on [combinatory logic](../l/logic-combinatory.md). Many of the issues discussed here for *λ*-calculus have analogues in combinatory logic, and vice versa.
 
@@ -530,8 +530,8 @@ One can represent natural numbers in a simple way, as follows:
 **Definition** (ordered tuples, natural numbers) The ordered tuple $\langle a_0,\ldots a_n\rangle$ of *λ*-terms is defined as $\lambda x[x a_0\ldots a_n]$. One then defines the *λ*-term $\ulcorner n\urcorner$ corresponding to the natural number $n$ as: $\ulcorner 0\urcorner = \mathbf{I}$ and, for every $k$, $\ulcorner k + 1\urcorner = \langle \mathbf{F}, \ulcorner k\urcorner\rangle$.
 
 1. The *λ*-term corresponding to the number 1, on this representation, is: $$\begin{align} \ulcorner 1 \urcorner &\equiv \langle\bF,\ulcorner 0\urcorner\rangle \\ &\equiv \langle\bF,\bI\rangle \\ &\equiv \lambda x[x\mathbf{FI}] \end{align}$$
-2. The *λ*-term corresponding to the number 2, on this representation, is: $$\begin{align} \ulcorner 2 \urcorner &\equiv \langle\bF,\ulcorner 1\urcorner\rangle \\ &\equiv \lambda x[x\mathbf{F}\lambda x[x\mathbf{FI}]] \end{align}$$
-3. Similarly, $\ulcorner 3\urcorner$ is $\lambda x[x\mathbf{F}\lambda x[x\mathbf{F}\lambda x[x\mathbf{FI}]]]$.
+1. The *λ*-term corresponding to the number 2, on this representation, is: $$\begin{align} \ulcorner 2 \urcorner &\equiv \langle\bF,\ulcorner 1\urcorner\rangle \\ &\equiv \lambda x[x\mathbf{F}\lambda x[x\mathbf{FI}]] \end{align}$$
+1. Similarly, $\ulcorner 3\urcorner$ is $\lambda x[x\mathbf{F}\lambda x[x\mathbf{F}\lambda x[x\mathbf{FI}]]]$.
 
 Various representations of natural numbers are available; this representation is but one.[^note-6]
 

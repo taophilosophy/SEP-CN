@@ -161,6 +161,20 @@ fn empty_header_count(inner: &str) -> usize {
     empty
 }
 
+/// 首行短于最大列数时，pipe 表会为表头补出空单元格；空表头宽度 0
+/// 无法满足 aligned_delimiter 的“至少一个 dash”约束，同样属特殊表格。
+fn ragged_header(inner: &str) -> bool {
+    let mut widths = Vec::new();
+    for rm in TR_RE.captures_iter(inner) {
+        let Some(row) = rm.get(1) else { continue };
+        widths.push(TD_OPEN_RE.find_iter(row.as_str()).count());
+    }
+    let Some(first) = widths.first() else {
+        return false;
+    };
+    widths.iter().any(|w| *w > *first)
+}
+
 fn special_table_html(inner: &str, slug: Option<&str>) -> Option<String> {
     let low = inner.to_ascii_lowercase();
     let nested = low.matches("<table").count() > 1;
@@ -169,7 +183,8 @@ fn special_table_html(inner: &str, slug: Option<&str>) -> Option<String> {
     let special = low.contains("rowspan=")
         || low.contains("colspan=")
         || nested
-        || empty_header_count(inner) > 0;
+        || empty_header_count(inner) > 0
+        || ragged_header(inner);
     if !special {
         return None;
     }

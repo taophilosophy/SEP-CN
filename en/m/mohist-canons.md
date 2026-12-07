@@ -171,9 +171,9 @@ The notions of “same” or “similar” (*tóng* 同) and “different” (*y
 The *Dialectics* explore aspects of “sameness” (*tóng* 同) and “difference” (*yì* 異) in several places. Fragments collected in the “Greater Selection” indicate that the writers were developing a detailed classification of types of “sameness,” and one canon (A88) appears to explore a contrast between relative and absolute sameness or difference. Textual problems make it impractical to discuss these passages here, but one pair of canons presents a clear, intelligible taxonomy of four types of sameness and difference (A86–87):
 
 1. Sameness in being identical or coextensive, as when two names refer to the same *shí* 實 (object, event, situation). This sort of sameness contrasts with difference in the sense of being two different *shí.*
-2. Sameness in being parts of the same unit (*tǐ* 體), as when things are included within a single whole (*jiān* 兼). This contrasts with difference in the sense of not being connected or attached. The concept of a “whole” here corresponds roughly to a mereological whole or fusion and includes functional wholes, such as the body. It may cover sets as well, although the textual evidence suggests that the Mohists probably assimilated set-member relations to part-whole relations.[^note-15]
-3. Sameness in being together or united, as when things share the same location. This contrasts with difference in the sense of not being in the same place. One suggestion is that this sense of sameness might refer to the relation between the hard and the white features of a hard, white stone (B37), the body and “the knowing” of a living thing (A22), or the length and breadth of an object (B4) (Graham 2003: 335)[^graham-2003]. Different aspects or features of a single thing might be considered “the same” in this sense. Another plausible hypothesis is that this type of sameness refers to things being grouped together on the basis of location or other extrinsic facts about them, such as how they are used. All the items in my desk drawer or all draft animals could be considered “the same” in this sense and thereby take the same general “name” (Fraser forthcoming). Such groupings of things contrast with groupings on the basis of intrinsic similarity, the fourth type of “sameness.”
-4. Sameness in being “of a kind” (*lèi* 類), explained here as “having a respect in which they are the same.” This contrasts with difference in being “not of a kind,” which is “not the same in any respect.” Unlike the first three types of sameness, being “of a kind” entails that things are intrinsically similar (*ruò* 若) in some respect other than that defined by these notions of “sameness.” Being “of a kind” explains why things are referred to by the same “kind name,” or general term for things of that kind. As we saw in the section on language, the names of kinds apply to all the similar things that are members of the kind (A78).
+1. Sameness in being parts of the same unit (*tǐ* 體), as when things are included within a single whole (*jiān* 兼). This contrasts with difference in the sense of not being connected or attached. The concept of a “whole” here corresponds roughly to a mereological whole or fusion and includes functional wholes, such as the body. It may cover sets as well, although the textual evidence suggests that the Mohists probably assimilated set-member relations to part-whole relations.[^note-15]
+1. Sameness in being together or united, as when things share the same location. This contrasts with difference in the sense of not being in the same place. One suggestion is that this sense of sameness might refer to the relation between the hard and the white features of a hard, white stone (B37), the body and “the knowing” of a living thing (A22), or the length and breadth of an object (B4) (Graham 2003: 335)[^graham-2003]. Different aspects or features of a single thing might be considered “the same” in this sense. Another plausible hypothesis is that this type of sameness refers to things being grouped together on the basis of location or other extrinsic facts about them, such as how they are used. All the items in my desk drawer or all draft animals could be considered “the same” in this sense and thereby take the same general “name” (Fraser forthcoming). Such groupings of things contrast with groupings on the basis of intrinsic similarity, the fourth type of “sameness.”
+1. Sameness in being “of a kind” (*lèi* 類), explained here as “having a respect in which they are the same.” This contrasts with difference in being “not of a kind,” which is “not the same in any respect.” Unlike the first three types of sameness, being “of a kind” entails that things are intrinsically similar (*ruò* 若) in some respect other than that defined by these notions of “sameness.” Being “of a kind” explains why things are referred to by the same “kind name,” or general term for things of that kind. As we saw in the section on language, the names of kinds apply to all the similar things that are members of the kind (A78).
 
 This list invites an intriguing observation. The writers take the general notion of “sameness” (*tóng* 同) to express (at least) four different types of relations: identity or coextension; part-whole relations; being constituent features of something or, alternatively, being grouped together on some extrinsic grounds; and sharing some intrinsic similarity and thereby being “of a kind.” These relations correspond roughly to those of identity, part versus whole, constitution, set membership, and kind relations, which in European languages are all typically expressed using the verb *to be*, or the copula. We can say, for example, that Cicero is Tully, in that he is identical with Tully; that Cicero’s finger is Cicero, in that it is part of the whole that is Cicero; that Cicero is his body, in that he is constituted by his body; that Cicero is a magistrate, in that he was a Roman public official; and that Cicero is human, in that he is a member of the kind *human.*
 
@@ -239,10 +239,10 @@ The passage is also significant for what it tells us about the components and st
 
 The text next introduces several further notions, including that of “emulation,” or the use of models to distinguish *shì/fēi*, before explaining four standard rhetorical techniques used in disputation. The four techniques and the text’s explanation of them are as follows:[^note-27]
 
-> - Analogy (*pì* 譬): “Presenting other things and using them to clarify it.”
-> - “Paralleling” (*móu* 侔): “Placing expressions side by side and jointly proceeding.”
-> - “Pulling” (*yuán* 援): “Saying, ‘You are so, how is it that I alone cannot be so?’”
-> - “Pushing” (*tuī* 推): “On the grounds that what they don’t accept is the same as what they do accept, propose it.”
+> * Analogy (*pì* 譬): “Presenting other things and using them to clarify it.”
+> * “Paralleling” (*móu* 侔): “Placing expressions side by side and jointly proceeding.”
+> * “Pulling” (*yuán* 援): “Saying, ‘You are so, how is it that I alone cannot be so?’”
+> * “Pushing” (*tuī* 推): “On the grounds that what they don’t accept is the same as what they do accept, propose it.”
 
 Scholars have debated the relationship between these four techniques, some suggesting that they are a sequence of steps employed in the process of establishing a claim, others that they are inference procedures. It is unlikely they form a fixed sequence of steps, since rhetorically in many cases giving an analogy might make presenting parallel claims unnecessary, or “pulling” (appealing to the opponent’s precedent) alone might be sufficient to establish one’s point. Probably there is no fixed relation between the four, and disputers may apply one or more of them as needed to make their case. Frequently, using just one may be sufficient.
 
@@ -308,15 +308,18 @@ The underlying aim of the second half of the “Lesser Selection” is to clear 
 
 In response, the “Lesser Selection” contends that the critics are mistaken to claim that killing robbers is killing people and caring about robbers is caring about people. In the Mohists’ view, these are in fact cases of the kind “this but not so”: robbers are people, but killing robbers is *not* killing people, and caring about robbers is *not* caring about people. The “Lesser Selection” employs paralleling (*móu* 侔) to give the following explanation of the Mohist stance:
 
-> - Jill’s parents are people; [but] Jill’s serving her parents isn’t serving people [it is not being employed as a servant].
-> - Her brother is a handsome man; [but] caring about her brother isn’t caring about a handsome man [it is not sexual attraction].
-> - Carts are wood; [but] riding carts isn’t riding wood.
-> - Boats are wood; [but] getting in boats isn’t getting in wood.
-> - Robber-people are people; [but] there being many robbers isn’t there being many people; there being no robbers isn’t there being no people.
+> * Jill’s parents are people; [but] Jill’s serving her parents isn’t serving people [it is not being employed as a servant].
+> * Her brother is a handsome man; [but] caring about her brother isn’t caring about a handsome man [it is not sexual attraction].
+> * Carts are wood; [but] riding carts isn’t riding wood.
+> * Boats are wood; [but] getting in boats isn’t getting in wood.
+> * Robber-people are people; [but] there being many robbers isn’t there being many people; there being no robbers isn’t there being no people.
+>
 >
 > How do we clarify it?
 >
-> - Detesting there being many robbers isn’t detesting there being many people; desiring there be no robbers isn’t desiring there be no people.
+>
+> * Detesting there being many robbers isn’t detesting there being many people; desiring there be no robbers isn’t desiring there be no people.
+>
 >
 > All the world accompany each other in together deeming these right (*shì* 是). If it is like this, then although robber-people are people, caring about robbers isn’t caring about people [it is not practicing inclusive care]; not caring about robbers isn’t not caring about people [it is not failing to practice inclusive care]; killing robber-people isn’t killing people.
 >

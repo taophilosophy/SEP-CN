@@ -344,7 +344,7 @@ Let’s conclude by considering some standard objections to anarchism and typica
 
 [^berlin-1969]: Berlin, Isaiah, 1969, “Two Concepts of Liberty” in I. Berlin, *Four Essays on Liberty*, Oxford: Oxford University Press.
 
-[^bertram-2010]: Bertram, Christopher, 2010 [2017], “Jean Jacques Rousseau”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = https://plato.stanford.edu/archives/sum2017/entries/rousseau/
+[^bertram-2010]: Bertram, Christopher, 2010 [2017], “Jean Jacques Rousseau”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <https://plato.stanford.edu/archives/sum2017/entries/rousseau/>
 
 [^bey-1985]: Bey, Hakim, 1985, *The Temporary Autonomous Zone, Ontological Anarchy, Poetic Terrorism*, Anti-Copyright. [[Bey 1985 available online](https://hermetic.com/bey/taz_cont)]
 

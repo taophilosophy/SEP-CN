@@ -85,8 +85,8 @@ Thus, whereas different instances of the same written letter, word or sentence c
 Thus, Goodman’s principal claims are these:
 
 1. Depictions differ from descriptions in belonging to symbol systems that are analog/dense and relatively replete.
-2. Depictions and descriptions are equally “artificial”, “arbitrary”, or “conventional” (1968: 230–231).
-3. Denotation is the core of representation, including depiction.
+1. Depictions and descriptions are equally “artificial”, “arbitrary”, or “conventional” (1968: 230–231).
+1. Denotation is the core of representation, including depiction.
 
 All three claims have been contested.
 
@@ -416,7 +416,7 @@ The commonest argument debunking the idea of a realistic artistic style depends 
 
 [^nanay-2010]: –––, 2010, “Inflected and Uninflected Experience of Pictures”, in Abell & Bantinaki 2010: 181–207. doi:10.1093/acprof: oso/9780199585960.003.0008
 
-[^nanay-2018]: –––, 2018, “Threefoldness”, *Philosophical Studies*, 175: 163–182. doi: https://doi.org/10.1007/s11098-017-0860-2
+[^nanay-2018]: –––, 2018, “Threefoldness”, *Philosophical Studies*, 175: 163–182. doi: <https://doi.org/10.1007/s11098-017-0860-2>
 
 [^neander-1987]: Neander, Karen, 1987, “Pictorial Representation: a Matter of Resemblance”, *British Journal of Aesthetics*, 27(3): 213–226. doi:10.1093/bjaesthetics/27.3.213
 

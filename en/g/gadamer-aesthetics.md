@@ -156,7 +156,7 @@ The tension in Gadamer’s position arises from (1) asserting art’s autonomy a
 
 [Gadamer, Hans-Georg](../g/gadamer.md) | [Heidegger, Martin](../h/heidegger.md) | [hermeneutics](../h/hermeneutics.md) | [phenomenology](../p/phenomenology.md)
 
-[^two-1993]: Two Gadamer bibliographies are worthy of note. Lewis Edwin Hahn’s *The Philosophy of Hans-Georg Gadamer*, Chicago, Open Court, 1993 has a “Selected Gadamer Bibliography” with five sections. The second bibliography is a recently extended edition of Etsuro Makita’s excellent *Gadamer Bibliographie*, Frankfurt, Lang, 1995. See also the bibliography of Gadamer’s Works and Translations on the Hermeneutical Movements blog: https://hermeneuticalmovements.com/gadamer-translations/.
+[^two-1993]: Two Gadamer bibliographies are worthy of note. Lewis Edwin Hahn’s *The Philosophy of Hans-Georg Gadamer*, Chicago, Open Court, 1993 has a “Selected Gadamer Bibliography” with five sections. The second bibliography is a recently extended edition of Etsuro Makita’s excellent *Gadamer Bibliographie*, Frankfurt, Lang, 1995. See also the bibliography of Gadamer’s Works and Translations on the Hermeneutical Movements blog: <https://hermeneuticalmovements.com/gadamer-translations/.>
 
 [^dutt-1993]: Dutt, Carsten (ed.), 1993. *Hermeneutik-Ästhetik-Praktische Philosophie: Hans-Georg Gadamer im Gespräche*, Heidelberg: C. Winer Universitäts Verlag.
 

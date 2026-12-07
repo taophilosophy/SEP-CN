@@ -258,9 +258,11 @@ The U.K. Data Archive (2011 [Other Internet Resources]) provides guidance on con
 
 > When research involves obtaining data from people, researchers are expected to maintain high ethical standards such as those recommended by professional bodies, institutions and funding organisations, both during research and when sharing data. Research data — even sensitive and confidential data — can be shared ethically and legally if researchers pay attention, from the beginning of research, to three important aspects:
 >
-> - when gaining informed consent, include provision for data sharing
-> - where needed, protect people’s identities by anonymising data
-> - consider controlling access to data
+>
+> * when gaining informed consent, include provision for data sharing
+> * where needed, protect people’s identities by anonymising data
+> * consider controlling access to data
+>
 >
 > These measures should be considered jointly. The same measures form part of good research practice and data management, even if data sharing is not envisioned. Data collected from and about people may hold personal, sensitive or confidential information. This does not mean that all data obtained by research with participants are personal or confidential. (p. 23)
 
@@ -347,7 +349,7 @@ Ultimately, Internet research ethics is not a static set of rules but a dynamic,
 * Dittrich, David and Erin Kenneally, 2012, [The Menlo Report: Ethical Principles Guiding Information and Communication Technology Research](https://www.caida.org/publications/papers/2012/menlo_report_actual_formatted/), Homeland Security, United States Government.
 * Hoofnagle, Chris Jay and Jennifer King, 2008, “What Californians Understand About Privacy Online”, Research Report from Samuelson Law Technology & Public Policy Clinic, UC Berkeley Law: Berkeley, CA. doi:10.2139/ssrn.1262130 [[Hoofnagle and King 2008 available online](https://www.law.berkeley.edu/wp-content/uploads/2016/06/Californians.pdf)]
 * Matias, J. Nathan, Susan Benesch, Rebekah Tromble, Alex Abdo, J. Bob Alotta, David Karpf, David Lazer, Nathalie Maréchal, Nabiha Syed, and Ethan Zuckerman, 2022, “Manifesto: The Coalition for Independent Technology Research”, Coalition for Independent Technology Research. [[CITR 2022 available online](https://independenttechresearch.org/manifesto-the-coalition-for-independent-technology-research/)]
-* [NASEM] National Academies of Sciences, Engineering, and Medicine, 2022, “Fostering Responsible Computing Research: Foundations and Practices”. Washington, DC: The National Academies Press. [[https://doi.org/10.17226/26507](https://doi.org/10.17226/26507)]
+* [NASEM] National Academies of Sciences, Engineering, and Medicine, 2022, “Fostering Responsible Computing Research: Foundations and Practices”. Washington, DC: The National Academies Press. [[<https://doi.org/10.17226/26507](https://doi.org/10.17226/26507)]>
 * [NHRPAC] National Human Subjects Protection Advisory Committee, 2002, p “[Recommendations on Public Use Data Files](https://web.archive.org/web/20161221060957/http://archive.hhs.gov/ohrp/nhrpac/documents/dataltr.pdf)”.
 * [NIH] National Institutes of Health, 2010, “[Guide for Identifying and Handling Sensitive Information at the NIH](https://oma.od.nih.gov/DMS/Documents/Privacy/Guide%20for%20Handling%20Sensitive%20Information%20at%20NIH.pdf)”
 * –––, 2021, “Certificates of Confidentiality (CoC)”, National Institutes of Health [[NIH 2021 available online](https://grants.nih.gov/policy/humansubjects/coc.htm)]
@@ -623,7 +625,7 @@ Ultimately, Internet research ethics is not a static set of rules but a dynamic,
 
 [^national-2016]: [NSTC] National Science and Technology Council, 2016, “National Privacy Research Strategy”, Office of the President of the United States, June 2016. [[NSTC 2016 available online](https://www.nitrd.gov/pubs/NationalPrivacyResearchStrategy.pdf)]
 
-[^nuremberg-1947]: Nuremberg Code, 1947 (1996), “The Nuremberg Code”, *BMJ*, 313. doi:https://doi.org/10.1136/bmj.313.7070.1448
+[^nuremberg-1947]: Nuremberg Code, 1947 (1996), “The Nuremberg Code”, *BMJ*, 313. doi:<https://doi.org/10.1136/bmj.313.7070.1448>
 
 [^ohm-2010]: Ohm, Paul, 2010, “Broken Promises of Privacy: Responding to the Surprising Failure of Anonymization”, *UCLA Law Review*, 57: 1701–1777.
 

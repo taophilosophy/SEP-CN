@@ -99,10 +99,10 @@ If we interpret ‘possible’ here as representing metaphysical modality, both 
 So far this entry has talked freely of necessity, possibility, and possible worlds. However, one can use such talk to discuss importantly different modal standards: for example, philosophers talk of *logical necessity*, *conceptual necessity*, *nomic necessity*, *metaphysical necessity*, and *normative necessity.* The aim of this section is to briefly orient readers to each of these notions. To begin, consider some examples:
 
 1. All bachelors are bachelors
-2. All bachelors are unmarried
-3. Nothing can travel faster than light
-4. Atoms of gold contain 79 protons
-5. Pain is bad
+1. All bachelors are unmarried
+1. Nothing can travel faster than light
+1. Atoms of gold contain 79 protons
+1. Pain is bad
 
 On one traditional gloss, a sentence is *logically necessary* if it would remain true given any uniform and grammatically legitimate reinterpretation of the non-logical expressions of that sentence. Sentence (1) is a promising example: the only non-logical word in (1) is ‘bachelor’, and any uniform and grammatically appropriate interpretation of ‘bachelor’ in (1) will result in a true sentence. (For more on logical truths, see the entry on [logical truth](../l/logical-truth.md). Section 1.1 of that entry discusses the alleged modal force of logical truths.)
 
@@ -223,7 +223,7 @@ In his argument for error theory, J. L. Mackie briefly claims that supervenience
 Simon Blackburn developed a more substantial supervenience argument against realism. The details of Blackburn’s various presentations of his argument (1971, 1984, and 1985) are complex and raise difficult interpretive questions; the reconstruction that follows is a rather free interpretation of Blackburn’s (1984, 183–4; for sympathetic discussion, see Mabrito 2005 and Mitchell 2017)[^mabrito-2005][^mitchell-2017]. The argument starts with two claims:
 
 1. It is conceptually necessary that if any two things are naturalistically identical, then they are ethically identical
-2. No specific naturalistic description (of an agent, action, state of affairs, etc.) conceptually entails an ethical description. (For example, act-utilitarianism is not a conceptual truth, neither is Kantianism, etc. Indeed, both act-utilitarianism and Kantianism are conceptually possible.)
+1. No specific naturalistic description (of an agent, action, state of affairs, etc.) conceptually entails an ethical description. (For example, act-utilitarianism is not a conceptual truth, neither is Kantianism, etc. Indeed, both act-utilitarianism and Kantianism are conceptually possible.)
 
 Now consider an act of happiness-maximizing promise-breaking. It follows from (2) that is conceptually possible that the world is base-identical to the actual world, and this act is wrong, but it is also conceptually possible that the world is base-identical to the actual world, and this act is not wrong. But from (1), we can notice that it is *not* conceptually possible that there are two base-identical acts, one of which is wrong and one of which is not.
 
@@ -252,7 +252,7 @@ The argument for reduction from metaphysical supervenience can, however, be pros
 The core idea at stake in debates over reduction is that commitment to the existence of the reduced properties should constitute no ontological commitment “over and above” commitment to the reducing properties. Some philosophers have sought to spell out this idea by appealing to *essence* rather than to identity. Consider an essentialist account of reduction (cf. Rosen 2017b, 163)[^rosen-2017b], on which the *A* properties reduce to the *B*-properties just in case:
 
 1. it is necessary and sufficient for each *A* property to be instantiated that some *B* property is instantiated; and
-2. these modal facts follow from the essences of the *A*-properties.
+1. these modal facts follow from the essences of the *A*-properties.
 
 The idea is that if *what it is to be* each A property entails that the A-properties are uniquely realized by the B-properties, this amounts to a kind of reducibility of the A-properties. Consider an example: one might take oneself to have offered a reduction of the number one, in claiming that: *what it is to be the number one* is just to be the successor of zero. One important contrast with the identity conception is that on the essentialist conception, successful reductions reveal metaphysical structure. Thus, one might say in our example that the number one is ‘built out of’ the number zero and the successor function.
 
@@ -668,7 +668,7 @@ Many thanks to Jamie Dreier, David Plunkett, Bart Streumer, Kelly Trogdon, and J
 
 [^smith-2004]: Smith, Michael, 2004, “Does the Evaluative Supervene on the Natural?” in M. Smith, *Ethics and the A Priori*, Cambridge: Cambridge University Press, pp. 208–233.
 
-[^stamataidis-brehier-2025]: Stamataidis-Brehier, Alexios, 2025, “Neo-Humean Moral Contingentism”, *Acta Analytica*, https://doi.org/10.1007/s12136-025-00665-z.
+[^stamataidis-brehier-2025]: Stamataidis-Brehier, Alexios, 2025, “Neo-Humean Moral Contingentism”, *Acta Analytica*, <https://doi.org/10.1007/s12136-025-00665-z.>
 
 [^stratton-lake-2006]: Stratton-Lake, Phillip and Brad Hooker, 2006, “Scanlon vs. Moore on Goodness”, in Terence Horgan and Mark Timmons (eds.), *Metaethics after Moore*, Oxford: Oxford University Press, pp. 149–68.
 

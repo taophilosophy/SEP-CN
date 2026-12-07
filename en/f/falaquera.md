@@ -132,7 +132,7 @@ Below is a list of editions and translations of Falaquera’s works. References 
 
 [^de-2018]: De Souza, Igor H., 2018, *Rewriting Maimonides: Early Commentaries on the “Guide of the Perplexed”*. Berlin: De Gruyter.
 
-[^di-2019]: Di Donato, Silvia, 2019, “Notes on Shem Tov Ibn Falaquera as a Translator of the *Guide of the Perplexed*.” *Yod: Revue des études hébraïques et juives*, 22: 155–182. Open access: https://journals.openedition.org/yod/3813.
+[^di-2019]: Di Donato, Silvia, 2019, “Notes on Shem Tov Ibn Falaquera as a Translator of the *Guide of the Perplexed*.” *Yod: Revue des études hébraïques et juives*, 22: 155–182. Open access: <https://journals.openedition.org/yod/3813.>
 
 [^elgrably-berzin-2015]: Elgrably-Berzin, Gabriella, 2015, *Avicenna in Medieval Hebrew Translation*, 131–156. Leiden: Brill.
 

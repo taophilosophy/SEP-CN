@@ -193,7 +193,7 @@ Some evidence that Marinella’s methods are not entirely transparent lies in he
 ## Other Internet Resources
 
 * [Querelle.ca](http://querelle.ca/), [Biographical information](http://querelle.ca/lucrezia-marinella/) and [texts](http://querelle.ca/all_texts/) by Marinella.
-* [Lucrezia Marinella Vacca](http://www.litencyc.com/php/speople.php?rec=true&UID=12525), entry in the Literary Encyclopedia, www.litencyc.com.
+* [Lucrezia Marinella Vacca](http://www.litencyc.com/php/speople.php?rec=true&UID=12525), entry in the Literary Encyclopedia, <www.litencyc.com.>
 
 ## Related Entries
 

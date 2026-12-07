@@ -61,8 +61,8 @@ Heidegger also argues for what he calls “the truth-character of being”—tha
 In *Being and Time*, Heidegger discusses primarily three kinds of being:
 
 1. availableness (translated ‘readiness-to-hand’ in MR, and ‘handiness’ in SR);
-2. occurrentness (translated as ‘presence-at-hand’ in MR, and ‘objective presence’ in SR); and
-3. existence, which is the kind of being that characterizes human existence or ‘Dasein’.
+1. occurrentness (translated as ‘presence-at-hand’ in MR, and ‘objective presence’ in SR); and
+1. existence, which is the kind of being that characterizes human existence or ‘Dasein’.
 
 But these three are never offered as an exhaustive list of the kinds of being, and Heidegger suggests that other kinds of being include: life, numbers, and perhaps nature.[^note-7] Arguably, works of art also have a distinct kind of being (see GA29/30: 514; GA5: 5–6).
 
@@ -259,9 +259,9 @@ In addition, human existence is temporally structured in that to understand myse
 In situating his account of human temporality, Heidegger identifies several different types of temporality which stand in a hierarchy of more or less fundamental forms. In order of decreasing fundamentality, these include:
 
 1. Temporality with an upper-case ‘T’ (*Temporalität*)—time as “the condition of the possibility of the understanding of being and of ontology as such”[^note-61] (GA24: 324);
-2. temporality with a lower-case ‘t’ (*Zeitlichkeit*)—Dasein’s temporal structure, in virtue of which we are simultaneously ahead-of-ourselves, already-being-in (a world) and being-amidst (entities encountered in the world) (SZ 327);
-3. “world-time”—“the time within which worldly events and natural processes in the narrower sense fall” (GA21: 248);
-4. “the ordinary understanding of time”—also known as “now-time”, or time understood as a flowing stream of now-moments. (SZ 330–1)
+1. temporality with a lower-case ‘t’ (*Zeitlichkeit*)—Dasein’s temporal structure, in virtue of which we are simultaneously ahead-of-ourselves, already-being-in (a world) and being-amidst (entities encountered in the world) (SZ 327);
+1. “world-time”—“the time within which worldly events and natural processes in the narrower sense fall” (GA21: 248);
+1. “the ordinary understanding of time”—also known as “now-time”, or time understood as a flowing stream of now-moments. (SZ 330–1)
 
 and
 
@@ -851,7 +851,7 @@ All volumes of Heidegger’s collected works or *Gesamtausgabe* (abbreviated *GA
 
 ## Related Entries
 
-[Arendt, Hannah](../a/arendt.md) | [artificial intelligence](../a/artificial-intelligence.md) | [authenticity](../a/authenticity.md) | [death: definition of ](../d/death-definition.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [existence](../e/existence.md) | [existentialism](../e/existentialism.md) | [Gadamer, Hans-Georg](../g/gadamer.md) | [Heidegger, Martin: aesthetics](../h/heidegger-aesthetics.md) | [hermeneutics](../h/hermeneutics.md) | [Husserl, Edmund](../h/husserl.md) | [phenomenology](../p/phenomenology.md) | [time](../t/time.md)
+[Arendt, Hannah](../a/arendt.md) | [artificial intelligence](../a/artificial-intelligence.md) | [authenticity](../a/authenticity.md) | [death: definition of](../d/death-definition.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [existence](../e/existence.md) | [existentialism](../e/existentialism.md) | [Gadamer, Hans-Georg](../g/gadamer.md) | [Heidegger, Martin: aesthetics](../h/heidegger-aesthetics.md) | [hermeneutics](../h/hermeneutics.md) | [Husserl, Edmund](../h/husserl.md) | [phenomenology](../p/phenomenology.md) | [time](../t/time.md)
 
 ## Notes（原文脚注）
 

@@ -292,12 +292,12 @@ In the early days, Latin American analytic philosophers were mostly interested i
 
 ### Works Relevant to this Entry
 
-* Beuchot, Mauricio, n. d., “Adolfo García Díaz”, in *Enciclopedia Electrónica de la Filosofía Mexicana*. Retrieved 5 Mar. 2023, from [https://divcsh.izt.uam.mx/cefilibe/wp-content/uploads/2013/12/Garcia_Diaz_Adolfo.pdf](https://divcsh.izt.uam.mx/cefilibe/wp-content/uploads/2013/12/Garcia_Diaz_Adolfo.pdf)
-* Brito, Adriano Naves, 2008, “Sociedade Brasileira de Filosofia Analítica – SBFA: uma obra em curso”. Retrieved 5 Mar. 2023, from [https://sites.google.com/view/sbfa-sbpha/mais](https://sites.google.com/view/sbfa-sbpha/mais)
-* *Enciclopedia Electrónica de Filosofía Mexicana*, Universidad Autónoma Metropolitana-Iztapalapa, Retrieved 5 Mar. 2023, from [https://divcsh.izt.uam.mx/cefilibe/index.php/eefm/](https://divcsh.izt.uam.mx/cefilibe/index.php/eefm/)
+* Beuchot, Mauricio, n. d., “Adolfo García Díaz”, in *Enciclopedia Electrónica de la Filosofía Mexicana*. Retrieved 5 Mar. 2023, from [<https://divcsh.izt.uam.mx/cefilibe/wp-content/uploads/2013/12/Garcia_Diaz_Adolfo.pdf](https://divcsh.izt.uam.mx/cefilibe/wp-content/uploads/2013/12/Garcia_Diaz_Adolfo.pdf)>
+* Brito, Adriano Naves, 2008, “Sociedade Brasileira de Filosofia Analítica – SBFA: uma obra em curso”. Retrieved 5 Mar. 2023, from [<https://sites.google.com/view/sbfa-sbpha/mais](https://sites.google.com/view/sbfa-sbpha/mais)>
+* *Enciclopedia Electrónica de Filosofía Mexicana*, Universidad Autónoma Metropolitana-Iztapalapa, Retrieved 5 Mar. 2023, from [<https://divcsh.izt.uam.mx/cefilibe/index.php/eefm/](https://divcsh.izt.uam.mx/cefilibe/index.php/eefm/)>
 * Kaplan, David, 1999, *The Meaning of ‘Ouch’ and ‘Oops’: Explorations in the Theory of Meaning as Use*, Ms., Los Angeles: UCLA.
 * Moraes, Carlos Roberto de, 2007, *Uma História da Lógica no Brasil*, PhD thesis, Rio Claro.
-* Sasso, Javier, 1994, “Carta a Mario H. Otero”, July 27th, 1994. Retrieved 6 Mar. 2023, from [http://galileo.fcien.edu.uy/sasso.pdf](http://galileo.fcien.edu.uy/sasso.pdf)
+* Sasso, Javier, 1994, “Carta a Mario H. Otero”, July 27th, 1994. Retrieved 6 Mar. 2023, from [<http://galileo.fcien.edu.uy/sasso.pdf](http://galileo.fcien.edu.uy/sasso.pdf)>
 
 ### Associations for Analytic Philosophy in Latin America
 
@@ -1072,7 +1072,7 @@ A few months before stepping down, the military government had proclaimed a “s
 
 [^margáin-1978]: Margáin, Hugo, 1978, *Racionalidad, lenguaje y filosofía*, Mexico: UNAM.
 
-[^martí-1998]: Martí, Oscar, 1998, “Analytical Philosophy in Latin America”, in *Routledge Encyclopedia of Philosophy,* Taylor and Francis. Retrieved 5 Mar. 2023, from https://www.rep.routledge.com/articles/thematic/analytical-philosophy-in-latin-america/v-1. doi:10.4324/9780415249126-ZA001-1
+[^martí-1998]: Martí, Oscar, 1998, “Analytical Philosophy in Latin America”, in *Routledge Encyclopedia of Philosophy,* Taylor and Francis. Retrieved 5 Mar. 2023, from <https://www.rep.routledge.com/articles/thematic/analytical-philosophy-in-latin-america/v-1.> doi:10.4324/9780415249126-ZA001-1
 
 [^mastroleo-2020]: Mastroleo, Ignacio, et al., 2020, “Allocating Scarce Unproven Interventions during Public Health Emergencies: Insights from the WHO MEURI Framework”, *The American Journal of Bioethics*, 20 (9): 41–44.
 

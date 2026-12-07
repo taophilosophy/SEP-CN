@@ -9,7 +9,7 @@ In our representations of the world, especially in physics, (mathematical) infin
 Straightforward as the task may seem, there are however at least two ways in which the concept of approximation can be understood. Suppose that $T$ is a physical theory that is based on classical geometry. Then an approximation to $T$ can mean two different things:
 
 1. For all concepts in $T$, including the geometrical concepts, a discrete analog is proposed (if such a thing exists), or
-2. An underlying theory $T^\prime$ is formulated using possibly different concepts in such a way that the classical concepts can be derived from $T^\prime$.
+1. An underlying theory $T^\prime$ is formulated using possibly different concepts in such a way that the classical concepts can be derived from $T^\prime$.
 
 In the sections that follow an overview will be presented of (some of) the various attempts that fall under (a) or (b). However, before embarking on this journey, several *caveats* have to be mentioned.
 
@@ -170,7 +170,7 @@ If the parameter $m$ has a small value, then the resulting distance function is 
 If one is looking for a weak point in this approach, then inevitably one must end up with the basic notion of adjacency. What is the reason for defining adjacency in Euclidean terms? For, after all, a condition such as $(i-i')^{2} + (j-j')^{2} \le m^{2}$ looks as Euclidean as can be. A possible way out is suggested in Van Bendegem (1997)[^van-1997]. One of the advantages of a discrete approach—and, as a matter of fact, this seems to hold in general for strict finitist proposals—is that definitions that are classically equivalent turn out to be distinct in a strict finitist framework. Thus, more specifically, a circle can be defined in (at least) two ways:
 
 1. as the set of points $p$ that have a fixed distance to a fixed point,
-2. as the set of points $p$ such that, given a fixed line segment $ab$, the angle formed by $apb$ is a right angle.
+1. as the set of points $p$ such that, given a fixed line segment $ab$, the angle formed by $apb$ is a right angle.
 
 Classically speaking, these two definitions are equivalent. However, they are not in a discrete geometry. If, e.g., the distance function is defined as the lowest number of hodons that connect two given points, then the two definitions are not equivalent. Using definition (a), the circle will have the shape of a square (a well-known fact in so-called taxicab geometry) and thus useless to define adjacency as done above. Definition (b) on the other hand produces a figure that can approximate a Euclidean circle as close as one likes. In that way Forrest’s definition for adjacency is acceptable within a discrete framework, as no reference is made to a Euclidean distance function.
 

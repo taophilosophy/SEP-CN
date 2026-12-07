@@ -402,7 +402,7 @@ Aumann (1976)[^aumann-1976][^aumann-1976-2] originally used his definition of co
 **Proposition 3.1** Let $\Omega$ be a finite set of states of the world. Suppose that
 
 1. Agents $i$ and $j$ have a common prior probability distribution $\mu(\cdot)$ over the events of $\Omega$ such that $\mu(\omega) \gt 0$, for each $\omega \in \Omega$, and
-2. It is common knowledge at *ω* that $i$’s posterior probability of event $E$ is $q_i(E)$ and that $j$’s posterior probability of $E$ is $q_j(E)$.
+1. It is common knowledge at *ω* that $i$’s posterior probability of event $E$ is $q_i(E)$ and that $j$’s posterior probability of $E$ is $q_j(E)$.
 
 Then $q_i(E) = q_j(E)$.
 
@@ -426,11 +426,13 @@ Lewis concludes that a necessary condition for agents to be following a conventi
 
 > A regularity $R$ in the behavior of members of a population $P$ when they are agents in a recurrent situation $S$ is a *convention* if and only if it is true that, and it is common knowledge in $P$ that, in any instance of $S$ among the members of $P$,
 >
+>
 > 1. everyone conforms to $R$;
-> 2. everyone expects everyone else to conform to $R$;
-> 3. everyone has approximately the same preferences regarding all possible combinations of actions;
-> 4. everyone prefers that everyone conform to $R$, on condition that at least all but one conform to R;
-> 5. everyone would prefer that everyone conform to $R'$, on condition that at least all but one conform to $R'$,
+> 1. everyone expects everyone else to conform to $R$;
+> 1. everyone has approximately the same preferences regarding all possible combinations of actions;
+> 1. everyone prefers that everyone conform to $R$, on condition that at least all but one conform to R;
+> 1. everyone would prefer that everyone conform to $R'$, on condition that at least all but one conform to $R'$,
+>
 >
 > where $R'$ is some possible regularity in the behavior of members of $P$ in $S$, such that no one in any instance of $S$ among members of $P$ could conform both to $R'$ and to $R$.
 > (Lewis 1969, p. 76)[^lewis-1969][^lewis-1969-2][^note-22]
@@ -448,8 +450,8 @@ To establish the notation that will be used in the discussion that follows, the 
 **Definition 3.2** A *game* *Γ* is an ordered triple $(N, S, \boldsymbol{u})$ consisting of the following elements:
 
 1. A finite set $N = \{1,2, \ldots ,n\}$, called the *set of agents* or *players.*
-2. For each agent $k \in N$, there is a finite set $S_k = \{s_{k1},s_{k2}, \ldots ,s_{kn_k}\}$, called the *alternative pure strategies* for agent $k$. The Cartesian product $S = S_1 \times \ldots \times S_n$ is called the *pure strategy set* for the game *Γ*.
-3. A map $\boldsymbol{u} : S \rightarrow \Re^n,$ called the *utility* or *payoff function* on the pure strategy set. At each strategy combination $\boldsymbol{s} = (s_{1j_1}, \ldots ,s_{nj_n}) \in S$, agent $k$’s particular payoff or utility is given by the $k$ᵗʰ component of the value of $\boldsymbol{u}$, that is, agent $k$’s utility $u_k$ at $\boldsymbol{s}$ is determined by $$ u_k (\boldsymbol{s}) = I_k (\boldsymbol{u}(s_{1j_1}, \ldots ,s_{nj_n})) $$ where $I_k (\boldsymbol{x})$ projects $\boldsymbol{x} \in \Re^n$ onto its $k$ᵗʰ component.
+1. For each agent $k \in N$, there is a finite set $S_k = \{s_{k1},s_{k2}, \ldots ,s_{kn_k}\}$, called the *alternative pure strategies* for agent $k$. The Cartesian product $S = S_1 \times \ldots \times S_n$ is called the *pure strategy set* for the game *Γ*.
+1. A map $\boldsymbol{u} : S \rightarrow \Re^n,$ called the *utility* or *payoff function* on the pure strategy set. At each strategy combination $\boldsymbol{s} = (s_{1j_1}, \ldots ,s_{nj_n}) \in S$, agent $k$’s particular payoff or utility is given by the $k$ᵗʰ component of the value of $\boldsymbol{u}$, that is, agent $k$’s utility $u_k$ at $\boldsymbol{s}$ is determined by $$ u_k (\boldsymbol{s}) = I_k (\boldsymbol{u}(s_{1j_1}, \ldots ,s_{nj_n})) $$ where $I_k (\boldsymbol{x})$ projects $\boldsymbol{x} \in \Re^n$ onto its $k$ᵗʰ component.
 
 The subscript ‘$-k$’ indicates the result of removing the $k$ᵗʰ component of an $n$-tuple or an $n$-fold Cartesian product. For instance,
 
@@ -532,8 +534,8 @@ Hence, the endogenous correlated equilibrium $\boldsymbol{\mu}^*$ restricts the 
 **Definition 3.6** A system of agents’ beliefs $\boldsymbol{\mu}^*$ is a *Nash equilibrium* if, and only if,
 
 1. condition (3.iii) is satisfied,
-2. For each $k \in N, \mu_k^*$ satisfies probabilistic independence, and
-3. For each $s_{kj} \in s_k$, if $i, l \ne k$ then $\mu_i^*(s_{kj}) = \mu_l^*(s_{kj})$.
+1. For each $k \in N, \mu_k^*$ satisfies probabilistic independence, and
+1. For each $s_{kj} \in s_k$, if $i, l \ne k$ then $\mu_i^*(s_{kj}) = \mu_l^*(s_{kj})$.
 
 In other words, an endogenous correlated equilibrium is a Nash equilibrium-in-beliefs when each agent regards the moves of his opponents as probabilistically independent and the agents’ probabilities are consistent. Note that in the 2-agent case, conditions (b) and (c) of the Definition 3.6 are always satisfied, so for 2-agent games the endogenous correlated equilibrium concept reduces to the Nash equilibrium concept. Conditions (b) and (c) are traditionally assumed in game theory, but Skyrms (1991)[^skyrms-1991] and Vanderschraaf (1995, 2001)[^vanderschraaf-1995][^vanderschraaf-2001] argue that there may be good reasons to relax these assumptions in games with 3 or more agents.
 
@@ -608,16 +610,16 @@ In a game of perfect information, each information set consists of a single node
 **Proposition 3.12** (Bicchieri 1993)[^bicchieri-1993] In an extensive form game of perfect information, the agents follow the backwards induction solution if the following conditions are satisfied for each agent $i$ at each information set $I^{ik}$:
 
 1. $i$ is rational, $i$ knows this and $i$ knows the game, and
-2. At any information set $I^{jk + 1}$ that immediately follows $I^{ik}, i$ knows at $I^{ik}$ what $j$ knows at $I^{jk + 1}$.
+1. At any information set $I^{jk + 1}$ that immediately follows $I^{ik}, i$ knows at $I^{ik}$ what $j$ knows at $I^{jk + 1}$.
 
 [Proof](common-knowledge.proof3-12.md).
 
 Proposition 3.12 says that far less than common knowledge of the game and of rationality suffices for the backwards induction solution to obtain in a game of perfect information. All that is needed is for each agent at each of her information sets to be rational, to know the game and to know what the next agent to move knows! For instance, in the Figure 1.2 game, if $R_1 (R_2)$ stands for “Alan (Fiona) is rational” and $\mathbf{K}_i (\Gamma)$ stands for “$i$ knows the game *Γ*”, then the backwards induction solution is implied by the following:
 
 1. At $I^{24}, R_2$ and $\mathbf{K}_2 (\Gamma)$.
-2. At $I^{13}, R_1, \mathbf{K}_1 (\Gamma), \mathbf{K}_1 (R_2)$, and $\mathbf{K}_1\mathbf{K}_2 (\Gamma)$.
-3. At $I^{22}, \mathbf{K}_2 (R_1), \mathbf{K}_2\mathbf{K}_1 (R_2)$, and $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma)$.
-4. At $I ^{11}, \mathbf{K}_1\mathbf{K}_2 (R_1), \mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (R_2)$, and $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma)$.[^note-31]
+1. At $I^{13}, R_1, \mathbf{K}_1 (\Gamma), \mathbf{K}_1 (R_2)$, and $\mathbf{K}_1\mathbf{K}_2 (\Gamma)$.
+1. At $I^{22}, \mathbf{K}_2 (R_1), \mathbf{K}_2\mathbf{K}_1 (R_2)$, and $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma)$.
+1. At $I ^{11}, \mathbf{K}_1\mathbf{K}_2 (R_1), \mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (R_2)$, and $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma)$.[^note-31]
 
 One might think that a corollary to Proposition 3.11 is that in a game of perfect information, common knowledge of the game and of rationality implies the backwards induction solution. This is the *classical argument* for the backwards induction solution. Many game theorists continue to accept the classical argument, but in recent years, the argument has come under strong challenge, led by the work of Reny (1988, 1992)[^reny-1988][^reny-1992], Binmore (1987)[^binmore-1987] and Bicchieri (1989, 1993)[^bicchieri-1989][^bicchieri-1993]. The basic idea underlying their criticisms of backwards induction can be illustrated with the Figure 1.2 game. According to the classical argument, if Alan and Fiona have common knowledge of rationality and the game, then each will predict that the other will follow her end of the backwards induction solution, to which his end of the backwards induction solution is his unique best response. However, what if Fiona reconsiders what to do if she finds herself at the information set $I^{22}$? If the information set $I^{22}$ is reached, then Alan has of course not followed the backwards induction solution. If we assume that at $I^{22}$, Fiona knows only what is stated in (iii), then she can explain her being at $I^{22}$ as a failure of either $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (R_2)$ or $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma)$ at $I^{11}$. In this case, Fiona’s thinking that either $\neg\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (R_2)$ or $\neg\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2(\Gamma)$ at $I^{11}$ is compatible with what Alan in fact does know at $I^{11}$, so Fiona should not necessarily be surprised to find herself at $I^{22}$, and given that what she knows there is characterized by (iii), following the backwards induction solution is her best strategy. But if rationality and the game are common knowledge, or even if Fiona and Alan both have just have mutual knowledge of the statements characterized by (iii) and (iv), then at $I^{22}$, Fiona knows that $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (R_2)$ or $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma)$ at $I^{11}$. Hence given this much mutual knowledge, Fiona no longer can explain why Alan has deviated from the backwards induction solution, since this deviation contradicts part of what is their mutual knowledge. So if she finds herself at $I^{22}$, Fiona does not necessarily have good reason to think that Alan will follow the backwards induction solution of the subgame beginning at $I^{22}$, and hence she might not have good reason to follow the backwards induction solution, either. Bicchieri (1993)[^bicchieri-1993], who along with Binmore (1987)[^binmore-1987] and Reny (1988, 1992)[^reny-1988][^reny-1992] extends this argument to games of perfect information with arbitrary length, draws a startling conclusion: If agents have strictly too few or *strictly too many* levels of mutual knowledge of rationality and the game relative to the number of potential moves, one cannot predict that they will follow the backwards induction solution. This would undermine the central role backwards induction has played in the analysis of extensive form games. For why should the number of levels of mutual knowledge the agents have depend upon the length of the game?
 
@@ -805,7 +807,7 @@ One can draw several morals from the e-mail game of Example 5.1. Rubinstein (198
 [^note-14]: The *meet* $\mathcal{M}$ of a collection $\mathcal{H}_i, i \in N$ of partitions is the finest common coarsening of the partitions. More specifically, for any $\omega \in \Omega$, if $\mathcal{M}(\omega)$ is the element of $\mathcal{M}$ containing *ω*, then
 
 1. $\mathcal{H}_i (\omega) \subseteq \mathcal{M}(\omega)$ for all $i \in N$, and
-2. For any other $\mathcal{M}'$ satisfying (i), $\mathcal{M}(\omega) \subseteq \mathcal{M}'(\omega)$.
+1. For any other $\mathcal{M}'$ satisfying (i), $\mathcal{M}(\omega) \subseteq \mathcal{M}'(\omega)$.
 
 [^note-15]: $B^c$ denotes the complement of $B$, that is $B^c = \omega - B = \{\omega \in \Omega :\omega \not\in \Omega\}$. $B^c$ can be read “not-$B$”.
 
@@ -833,32 +835,19 @@ Moreover, at $\omega = \omega_1$, Agent 1 knows that $\mathcal{H}_2 (\omega) = \
 
 [^note-23]: To show that the containment can be proper and hence that rationalizability is a nontrivial notion, consider the 2-agent game with payoff structure defined by Figure 3.2a:
 
-| | | Joanna | | |
-| - | - | ------ | - | - |
-| | | $s_1$ | $s_2$ | $s_3$ |
-| Lizzi | $s_1$ | (4,3) | (1,2) | (3,4) |
-| $s_2$ | (1,1) | (0,5) | (1,1) | |
-| $s_3$ | (3,4) | (1,3) | (4,3) | |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="3">Joanna</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th>$s_1$</th> <th>$s_2$</th> <th>$s_3$</th> </tr> </thead> <tbody> <tr> <th rowspan="3">Lizzi</th> <th>$s_1$</th> <td>(4,3)</td> <td>(1,2)</td> <td>(3,4)</td> </tr> <tr> <th>$s_2$</th> <td>(1,1)</td> <td>(0,5)</td> <td>(1,1)</td> </tr> <tr> <th>$s_3$</th> <td>(3,4)</td> <td>(1,3)</td> <td>(4,3)</td> </tr> </tbody> </table>
 
 *Figure 3.2a*
 
 In this game, $s_1$ and $s_3$ strictly dominate $s_2$ for Lizzi, so Lizzi cannot play $s_2$ on pain of violating Bayesian rationality. Joanna knows this, so Joanna knows that the only pure strategy profiles which are possible outcomes of the game will be among the six profiles in which Lizzi does not choose $s_2$. In effect, the $3 \times 3$ game is reduced to the $2 \times 3$ game defined by Figure 3.2b:
 
-| | | Joanna | | |
-| - | - | ------ | - | - |
-| | | $s_1$ | $s_2$ | $s_3$ |
-| Lizzi | $s_1$ | (4,3) | (1,2) | (3,4) |
-| $s_3$ | (3,4) | (1,3) | (4,3) | |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="3">Joanna</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th>$s_1$</th> <th>$s_2$</th> <th>$s_3$</th> </tr> </thead> <tbody> <tr> <th rowspan="2">Lizzi</th> <th>$s_1$</th> <td>(4,3)</td> <td>(1,2)</td> <td>(3,4)</td> </tr> <tr> <th>$s_3$</th> <td>(3,4)</td> <td>(1,3)</td> <td>(4,3)</td> </tr> </tbody> </table>
 
 *Figure 3.2b*
 
 In this reduced game, $s_2$ is strictly dominated for Joanna by $s_1$, and so Joanna will rule out playing $s_2$. Lizzi knows this, and so she rules out strategy combinations in which Joanna plays $s_2$. The rationalizable strategy profiles are the four profiles that remain after deleting all of the strategy combinations in which either Lizzi or Joanna play $s_2$. In effect, common knowledge of Bayesian rationality reduces the $3 \times 3$ game of Figure 3.2a to the $2 \times 2$ game defined by Figure 3.2c:
 
-| | | Joanna | |
-| - | - | ------ | - |
-| | | $s_1$ | $s_3$ |
-| Lizzi | $s_1$ | (4,3) | (3,4) |
-| $s_3$ | (3,4) | (4,3) | |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Joanna</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th>$s_1$</th> <th>$s_3$</th> </tr> </thead> <tbody> <tr> <th rowspan="2">Lizzi</th> <th>$s_1$</th> <td>(4,3)</td> <td>(3,4)</td> </tr> <tr> <th>$s_3$</th> <td>(3,4)</td> <td>(4,3)</td> </tr> </tbody> </table>
 
 *Figure 3.2c*
 
@@ -899,7 +888,7 @@ $$\begin{align} E(u_2 (A_2) \mid \mathcal{H}_2)(\omega_2) &= \quad 4 &\\ &\gt \q
 27\. An outcome $\mathbf{s}_1$ of a game Pareto-dominates an outcome $\mathbf{s}_2$ if, and only if,
 
 1. $E(u_k (\mathbf{s}_1)) \ge E(u_k (\mathbf{s}_2))$ for all $k \in N$.
-2. $\mathbf{s}_1$ strictly dominates $\mathbf{s}_2$ if the inequalities of (i) are all srict.
+1. $\mathbf{s}_1$ strictly dominates $\mathbf{s}_2$ if the inequalities of (i) are all srict.
 
 28\. While both the endogenous and the Aumann correlated equilibrium concepts generalize the Nash equilibrium, neither correlated equilibrium concept contains the other. See Chapter 2 of Vanderschraaf (1995)[^vanderschraaf-1995] for examples which show this.
 

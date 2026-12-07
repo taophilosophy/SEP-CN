@@ -225,9 +225,9 @@ We can view the situation here as a multi-player PD in which each “player” i
 A second one-person interpretation of the PD is suggested in Kavka, 1991. On Kavka’s interpretation, the prisoners are not temporal stages, but rather “subagents” reflecting different desiderata that I might bring to bear on a decision. Let us imagine that I am hungry and considering buying a snack. The options open to me are:
 
 1. Buy a scoop of chocolate gelato.
-2. Buy a scoop of orange sherbet.
-3. Buy a granola bar.
-4. Buy nothing.
+1. Buy a scoop of orange sherbet.
+1. Buy a granola bar.
+1. Buy nothing.
 
 My health-conscious side, “Arnold,” orders these options in the following order: $c$, $b$, $d$, $a$. My taste-conscious side, “Eppie,” ranks them: $a$, $b$, $d$, $c$. Such inner conflict among preferences might often be resolved in ways consistent with standard views about individual choice. My overall preference ordering, for example, might be determined from a weighted average of the utilities that Arnold and Eppie assign to each of the options. It is also possible, Kavka suggests, that my inner conflicts are resolved as if they were a result of strategic interaction among rational subagents. In this case, Arnold and Eppie can each choose either to *insist* on getting their way $(\bI)$ or to *acquiesce* to a compromise $(\bA)$. The interaction between subagents can then be represented by the following payoff matrix, where Arnold plays row and Eppie plays column.
 

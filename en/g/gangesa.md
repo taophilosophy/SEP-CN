@@ -25,20 +25,20 @@ Gaṅgeśa’s central focus is epistemology, not ontology or metaphysics, but h
 The system that Gaṅgeśa takes over is inherited in particular from his “teacher” Udayana. In a dozen treatises, Udayana merges the separate literature and worldview of Vaiśeṣika—its advocates sometimes called “Atomists” —with Nyāya’s. Udayana also added the category of absence to the *Vaiśeṣika-sūtra*’s six, so that there are seven basic types of things possibly referred to in technical works as in everyday life:
 
 1. Substance: four atomic substances, earth, water, fire, and air atoms and their combinations; a “material” substance that is non-atomic, ether, the medium of sound; time; space; mind (*manas*); self (*ātman*)
-2. Quality: properties that dwell in, qualifying substances such as color, weight, shape, and so on along with relational properties such as conjunction
-3. Motion: movements such as going-up which, like qualities, dwell in substances
-4. Universals: recurrent properties, and meta-properties, that qualify qualities, blueness, for example, and motions, going-up-hood as a class characteristic, as well as substances, for example, earthenness and mountainhood
-5. Individualizers: properties inherent in individual atoms and selves (individualizer is not a category discussed by Gaṅgeśa)
-6. Inherence: ontic glue binding qualities, motions, and universals to the things they qualify
-7. Absence: four general types admitting further subdivisions and innumerable instances: prior absence (the pot the potter contemplates before producing it in the clay, with the pot as the “counterpositive,” i.e., what is absent), destruction (for example, of a pot), mutual absence (the distinction of one thing from another: a pot is *not* a cloth), and locatable (called “absolute,” *atyantâbhāva*, as a pot’s not being on the floor, or as my glasses not being on my desk, where the glasses are the “counterpositive” and the desk the locus): ‘$\neg Ha$’ means $H$ is absent at $a$, where “$H$” is the counterpositive to the absence (an absence of *all* pots on a floor would have pothood as the counterpositive)
+1. Quality: properties that dwell in, qualifying substances such as color, weight, shape, and so on along with relational properties such as conjunction
+1. Motion: movements such as going-up which, like qualities, dwell in substances
+1. Universals: recurrent properties, and meta-properties, that qualify qualities, blueness, for example, and motions, going-up-hood as a class characteristic, as well as substances, for example, earthenness and mountainhood
+1. Individualizers: properties inherent in individual atoms and selves (individualizer is not a category discussed by Gaṅgeśa)
+1. Inherence: ontic glue binding qualities, motions, and universals to the things they qualify
+1. Absence: four general types admitting further subdivisions and innumerable instances: prior absence (the pot the potter contemplates before producing it in the clay, with the pot as the “counterpositive,” i.e., what is absent), destruction (for example, of a pot), mutual absence (the distinction of one thing from another: a pot is *not* a cloth), and locatable (called “absolute,” *atyantâbhāva*, as a pot’s not being on the floor, or as my glasses not being on my desk, where the glasses are the “counterpositive” and the desk the locus): ‘$\neg Ha$’ means $H$ is absent at $a$, where “$H$” is the counterpositive to the absence (an absence of *all* pots on a floor would have pothood as the counterpositive)
 
 There are also properties and entities that do not fit very well into the typology. Some philosophers after Gaṅgeśa rework the system, but Gaṅgeśa himself is ontologically conservative, presenting arguments for its expansion in various ways without endorsement.
 
 Gaṅgeśa also inherits a causal schema that is crucial to his theory of knowledge. Perception and the other sources *generate* knowledge instances, in the sense of being the “chief instrumental cause.” To understand this, we have to know that there are most generally three varieties of cause-effect relationship:
 
 1. Inherent, as blue in a lotus, cowhood in cows
-2. Co-inherent, “emergent,” as the color of threads determining the color of cloth
-3. Instrumental, including both agential causes, such as a potter for a pot, and non-agential, such as the stick used to turn the wheel
+1. Co-inherent, “emergent,” as the color of threads determining the color of cloth
+1. Instrumental, including both agential causes, such as a potter for a pot, and non-agential, such as the stick used to turn the wheel
 
 Gaṅgeśa, like other Naiyāyikas, also works with the distinction between the necessary and the sufficient, sufficient causality being a whole bundle of causal conditions, including general ones such as time and space. A source of knowledge is a process of knowledge generation, and each has, like all causal processes, a distinct “trigger.” More accurately, this would be the most evident causal factor from our point of view which is typically the instrumental cause that, when all the other causal conditions necessary for an effect are in place, brings it about. The trigger of perceptual knowledge is said to be connection of a sensory organ with an object to be known. The trigger of knowledge by inference is said to be reflection on a property of an object as pervaded by—invariably associated with—another property, the former called the prover—the pervaded—and the latter the probandum—the pervader. The trigger of testimonial knowledge is said to be the statement of a trustworthy expert as comprehended by the hearer, a trustworthy expert being defined as someone who knows the truth and wants to communicate it faithfully, without lying or deceiving. Causal relations are especially important because knowledge of the occurrence of an effect allows the knower to infer any one or more of its necessary conditions, as perception of smoke rising from a mountain allows one to infer fire. Furthermore, recognizing a particular knowledge source by its trigger is one way to certify a result, an instance of testimonial knowledge for instance.
 
@@ -129,8 +129,8 @@ For example, he characterizes an inferential subject, *pakṣa* (2020: 734):
 A stock example of an inference:
 
 1. $Ha$ (The mountain is smoky.)
-2. $\forall x (Hx \to Sx)$ (Whatever is smoky is fiery.)
-3. $Sa$ (The mountain is fiery.)
+1. $\forall x (Hx \to Sx)$ (Whatever is smoky is fiery.)
+1. $Sa$ (The mountain is fiery.)
 
 Gaṅgeśa devotes several long sections of the chapter to issues surrounding the inductive support that inferential knowledge presumes, a basis for the proper formation of the inference-informing *saṃskāra* or “mental disposition” responsible for a subject’s being able to remember (in a crucial mental event called “reflection,” *parāmarśa*) a *vyāpti* or inclusion of all things $H$ as also things $S$. This is the “example.”
 
@@ -172,7 +172,7 @@ The *upādhi* ($U$) has a negative character, serving, at least in the first pla
 According to a traditional definition which, although refined by Gaṅgeśa, suits most purposes, an *upādhi* is a property $U$ such that
 
 1. $U$ pervades the probandum, the *sādhya*, $S$ (i.e., anything that is an $S$ is a $U$, *sādhya-vyāpaka*): $\forall x (Sx \to Ux)$
-2. $U$ does not pervade the prover, the *sādhana* or *hetu*, $H$ (i.e., there is something that is an $H$ but not a $U$, *sādhana-avyāpaka*): $\exists x(Hx \ \&\ \neg Ux)$
+1. $U$ does not pervade the prover, the *sādhana* or *hetu*, $H$ (i.e., there is something that is an $H$ but not a $U$, *sādhana-avyāpaka*): $\exists x(Hx \ \&\ \neg Ux)$
 
 It follows then that there is “deviation” (the prover is said to “deviate,” being somewhere the probandum is not) and no relation of pervasion.
 
@@ -181,16 +181,16 @@ It follows then that there is “deviation” (the prover is said to “deviate,
 There are lots of other fallacies that Gaṅgeśa discusses. The *Nyāya-sūtra* lists five “pseudo-provers,” *hetv-ābhāsa*, which Gaṅgeśa examines at length:
 
 1. “Deviation,” in three varieties:
-2. the “common,” which is knowledge of a counterexample ($Hb, \neg Sb$)
-3. the “unique,” defined as a putative prover’s not being known to occur in places where the probandum is known to occur or not to occur (for example, the “prover,” being-sound, with respect to an inferential subject, sound, since only sound has the universal being-a-sound which then cannot prove anything)
-4. the “inconclusive,” where the property specifying the inferential subject is universally locatable such that there can be no evidence outside it (nothing is outside it) without begging the question (thus, with a few exceptions, no inference beginning “*Everything* is $F$ (momentary, material, etc.)” is acceptable since nothing could count as evidence if the inferential subject is everything)
-5. the “contradictory,” where $Ha$ proves the absence of a putative probandum, i.e., $\neg Sa$
-6. “counterinference,” which is a putative prover that would establish a conclusion $Sa$ except that its evidence base consisting of correlations, positive and negative, between things $H$ and $S$, is matched by an opponent’s inference to $\neg Sa$ complete with correlations between a counterprover $J$ and $\neg S$ (this fallacy reveals a social dimension to knowledge)
-7. the “unestablished,” which Gaṅgeśa views as three separate fallacies:
-8. a putative prover as unestablished with respect to location or property-bearer, e.g., $Ha$?
-9. its being unestablished with respect to essential nature (e.g., “The lake is fiery *since* it is smokey”)
-10. the unestablished by way of not being pervaded by the probandum (said not to be a separate fallacy but reducing to deviation, the contradictory, or the defeated)
-11. the “defeated,” the “defeated in advance,” as it were, a kind of “patent falsehood.”
+1. the “common,” which is knowledge of a counterexample ($Hb, \neg Sb$)
+1. the “unique,” defined as a putative prover’s not being known to occur in places where the probandum is known to occur or not to occur (for example, the “prover,” being-sound, with respect to an inferential subject, sound, since only sound has the universal being-a-sound which then cannot prove anything)
+1. the “inconclusive,” where the property specifying the inferential subject is universally locatable such that there can be no evidence outside it (nothing is outside it) without begging the question (thus, with a few exceptions, no inference beginning “*Everything* is $F$ (momentary, material, etc.)” is acceptable since nothing could count as evidence if the inferential subject is everything)
+1. the “contradictory,” where $Ha$ proves the absence of a putative probandum, i.e., $\neg Sa$
+1. “counterinference,” which is a putative prover that would establish a conclusion $Sa$ except that its evidence base consisting of correlations, positive and negative, between things $H$ and $S$, is matched by an opponent’s inference to $\neg Sa$ complete with correlations between a counterprover $J$ and $\neg S$ (this fallacy reveals a social dimension to knowledge)
+1. the “unestablished,” which Gaṅgeśa views as three separate fallacies:
+1. a putative prover as unestablished with respect to location or property-bearer, e.g., $Ha$?
+1. its being unestablished with respect to essential nature (e.g., “The lake is fiery *since* it is smokey”)
+1. the unestablished by way of not being pervaded by the probandum (said not to be a separate fallacy but reducing to deviation, the contradictory, or the defeated)
+1. the “defeated,” the “defeated in advance,” as it were, a kind of “patent falsehood.”
 
 These “flaws of the prover,” *hetu-doṣa*, are also called “constant flaws,” *nitya-doṣa*, as opposed to *puruṣa-doṣa*, “flaws of a person,” which are *anitya-doṣa*, “occasional flaws.” Admittedly, Gaṅgeśa contends that sometimes even “failure to grasp a pervasion is (not a logical flaw but) a flaw belonging to a person or subject” (2020: 884). Nevertheless, the five pseudo-provers are separated out from other defeaters called clinchers from the *Nyāya-sūtra* on, because they highlight logical—or in the case of (3) epistemological—rules as opposed to personal failures such as failing to pay attention. The *upādhi* fallacy, too, entails a counterexample and so is a “constant flaw,” although failure to notice one on occasion can be a personal error.
 
@@ -369,17 +369,17 @@ About the principles of transference, he has little to say other than to point t
 
 [^saha-1991]: Ed. S.R. Saha and P.K. Mukhopadhyaya, *The Śabdakhaṇḍa of Gaṅgeśa’s Tattvacintāmaṇi*, Calcutta: Jadavpur University and K.P. Bagchi. 1991. **Translation**. V.P. Bhatta. 2005. 2 vols. Delhi: Eastern Book Linkers. **Translation of sections**: The *vidhi-vāda*: V.N. Jha. 1987. *The Philosophy of Injunctions*. Delhi: Pratibha Prakashan. The *apūrva-vāda*: V.N. Jha, 1986. *The Logic of the Intermediate Causal Link*. Delhi: Sri Satguru Publications. The section on *yoga-rūḍhi*: Subash Chandra Dash. 1992. *Gaṅgeśa on Yogarūḍhi*. Delhi: Sri Satguru Publications. The *ākhyāta-vāda*: Toshihoru Wada, in four installments:
 
-[^gangesa-2007]: 2007. “Gaṅgeśa on the Meaning of Verbal Suffixes 1,” in K. Preisendanz, ed. *Expanding and Merging Horizons: Contributions to South Asian and Cross-Cultural Studies in Commemoration of Wilhelm Halbfass*. Vienna: Austrian Academy of Sciences, pp. 415–29;
+[^gangesa-2007]: 2007\. “Gaṅgeśa on the Meaning of Verbal Suffixes 1,” in K. Preisendanz, ed. *Expanding and Merging Horizons: Contributions to South Asian and Cross-Cultural Studies in Commemoration of Wilhelm Halbfass*. Vienna: Austrian Academy of Sciences, pp. 415–29;
 
-[^gangesa-2012]: 2012. “Gaṅgeśa on the Meaning of Verbal Suffixes 2,” in C. Watanabe, M. Desmarais, and Y. Honda, eds., *Saṃskṛta-Sādhutā: Goodness of Sanskrit: Studies in Honor of Professor Ashok N. Aklujkar*. New Delhi: D. K. Printworld, pp. 528–44;
+[^gangesa-2012]: 2012\. “Gaṅgeśa on the Meaning of Verbal Suffixes 2,” in C. Watanabe, M. Desmarais, and Y. Honda, eds., *Saṃskṛta-Sādhutā: Goodness of Sanskrit: Studies in Honor of Professor Ashok N. Aklujkar*. New Delhi: D. K. Printworld, pp. 528–44;
 
-[^gangesa-2013]: 2013. “Gaṅgeśa on the Meaning of Verbal Suffixes 3,” *Nagoya Studies in Indian Culture and Buddhism: Saṃbhāṣā* 30:1–14;
+[^gangesa-2013]: 2013\. “Gaṅgeśa on the Meaning of Verbal Suffixes 3,” *Nagoya Studies in Indian Culture and Buddhism: Saṃbhāṣā* 30:1–14;
 
-[^gangesa-2014]: 2014. “Gaṅgeśa on the Meaning of Verbal Suffixes,” *Sanskrit Studies* 3: 178–209. The *dhātu-vāda*: Toshihoru Wada, in two installments:
+[^gangesa-2014]: 2014\. “Gaṅgeśa on the Meaning of Verbal Suffixes,” *Sanskrit Studies* 3: 178–209. The *dhātu-vāda*: Toshihoru Wada, in two installments:
 
-[^gaṅgeśa-nd]: 2115. “Gaṅgeśa on the Meaning of Verbal Roots (*dhātu*),” *Indologica Taurinensia* 41–42: 193–218;
+[^gaṅgeśa-nd]: 2115\. “Gaṅgeśa on the Meaning of Verbal Roots (*dhātu*),” *Indologica Taurinensia* 41–42: 193–218;
 
-[^gangesa-2016]: 2016. “Gaṅgeśa on the Meaning of Verbal Roots (*dhātu*),”*Journal of UA Foundation for Indological Studies*, vol. 2: *Festschrift Professor Karl H. Potter*, pp. 35–50.
+[^gangesa-2016]: 2016\. “Gaṅgeśa on the Meaning of Verbal Roots (*dhātu*),”*Journal of UA Foundation for Indological Studies*, vol. 2: *Festschrift Professor Karl H. Potter*, pp. 35–50.
 
 [^dharmakīrti-1993]: Dharmakīrti. *Vāda-nyāya*. Tr. Pradeep P. Gokhale. 1993. *Vādanyāya of Dharmakīrti: The Logic of Debate*. Delhi: Sri Satguru Publications.
 

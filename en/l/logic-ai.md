@@ -29,28 +29,28 @@ In response to the need to design this declarative component, a subfield of AI k
 Typical presentations at the KR and Reasoning conferences deal with the following topics.
 
 1. Topics in logical theory and the theory of computation, including
-2. Nonmonotonic logic
-3. Complexity theory
-4. Studies in application areas, including
-5. Temporal reasoning
-6. Formalisms for reasoning about planning, action and change, and causality
-7. Metareasoning
-8. Reasoning about context
-9. Reasoning about values and desires
-10. Reasoning about the mental states of other agents, and especially about knowledge and belief
-11. Spatial reasoning
-12. Reasoning about vagueness
-13. Argumentation and argumentation theory
-14. Aggregation problems of many kinds, such as the integration of conflicting knowledge sources
-15. Studies in applicable techniques, including
-16. Logic programming
-17. Description logics
-18. Theorem proving
-19. Model construction
-20. Studies of large-scale applications, including
-21. Cognitive robotics
-22. Creating, merging, updating, and correcting knowledge bases
-23. Querying knowledge bases
+1. Nonmonotonic logic
+1. Complexity theory
+1. Studies in application areas, including
+1. Temporal reasoning
+1. Formalisms for reasoning about planning, action and change, and causality
+1. Metareasoning
+1. Reasoning about context
+1. Reasoning about values and desires
+1. Reasoning about the mental states of other agents, and especially about knowledge and belief
+1. Spatial reasoning
+1. Reasoning about vagueness
+1. Argumentation and argumentation theory
+1. Aggregation problems of many kinds, such as the integration of conflicting knowledge sources
+1. Studies in applicable techniques, including
+1. Logic programming
+1. Description logics
+1. Theorem proving
+1. Model construction
+1. Studies of large-scale applications, including
+1. Cognitive robotics
+1. Creating, merging, updating, and correcting knowledge bases
+1. Querying knowledge bases
 
 These topics have little in common with the contents of the *Journal of Symbolic Logic*, the premier journal of record for mathematical logic. But there is substantial overlap with *The Journal of Philosophical Logic*, especially in topics such as tense logic, epistemic logic, logical approaches to practical reasoning, and belief change. Of course, there also are differences; very few *JPL* publications deal with complexity theory or with potential applications to automated reasoning.
 
@@ -61,9 +61,9 @@ Founded in 1936, the *JSL* sought to bring together mathematicians and philosoph
 This situation changed in the 1960s. The 1969 volume of the *JSL* contained 39 articles by mathematicians, and only nine by philosophers. By the early 1970s, many philosophers felt that philosophical papers on logic were unlikely to be accepted by the *JSL*, and that those that were accepted were unlikely to be read by philosophers. At this point, the two groups had diverged markedly. Mathematicians pursued the development of an increasingly technical and complex body of methods and theorems, and many philosophers saw this trend as unilluminating and philosophically irrelevant. These divisions led to the founding of the *Journal of Philosophical Logic* in 1972. The list of sample topics in the first issue included:
 
 1. Contributions to branches of logical theory directly related to philosophical concerns, such as inductive logic, modal logic, deontic logic, quantum logic, tense logic, free logic, logic of questions, logic of commands, logic of preference, logic of conditionals, many-valued logic, relevance logics;
-2. Contributions to philosophical discussions that utilize the machinery of formal logic …;
-3. Discussions of philosophical issues relating to logic and the logical structure of language, …;
-4. Philosophical work relating to the special sciences, ….
+1. Contributions to philosophical discussions that utilize the machinery of formal logic …;
+1. Discussions of philosophical issues relating to logic and the logical structure of language, …;
+1. Philosophical work relating to the special sciences, ….
 
 The common thread here is a desire to apply the methods of mathematical logic to nonmathematical domains. Quantum logic and the logic of induction, for instance, apply logic to physics and empirical science. Other topics in the *JPL* list concern developments in logic that might be helpful in addressing nonscientific reasoning.
 
@@ -98,9 +98,9 @@ Assuming that most readers of this article will be interested in the relation be
 McCarthy’s long-term objective was to formalize *commonsense reasoning*, the prescientific reasoning that engages human thinking about everyday problems. We have mentioned a planning problem: how to get to the airport. Other examples include:
 
 1. *Narrative understanding.* The reasoning involved in reconstructing implicit information from narratives, such as sequencing of eventualities, and inferred causal connections.
-2. *Diagnosis.* For instance, explaining faults in physical devices on the basis of observations.
-3. *Spatial Reasoning.* For instance, reasoning about the parts of rigid bodies and their shapes, and their relation to the shape of the whole.
-4. *Reasoning about the attitudes of other agents.* For instance, making informed guesses about the beliefs and desires of other agents, either from “keyhole observation” or from conversational clues of the sort that could be obtained in a brief, interactive interview.
+1. *Diagnosis.* For instance, explaining faults in physical devices on the basis of observations.
+1. *Spatial Reasoning.* For instance, reasoning about the parts of rigid bodies and their shapes, and their relation to the shape of the whole.
+1. *Reasoning about the attitudes of other agents.* For instance, making informed guesses about the beliefs and desires of other agents, either from “keyhole observation” or from conversational clues of the sort that could be obtained in a brief, interactive interview.
 
 McCarthy’s goal will probably seem outrageous to most philosophers, who are trained to think of common sense as elusive and incoherent. But philosophers invoke common sense in relation to philosophical disputes, where its employment is problematic. McCarthy was thinking of everyday, practical common sense. We couldn’t manage to navigate simple daily tasks if common sense were not reliable in these settings. Formalizing the reasoning that supports these tasks may turn out to be impracticable, but the project itself is neither misguided nor quixotic.
 
@@ -215,7 +215,7 @@ Preference semantics raises an opportunity for formulating and proving represent
 Neither Doyle nor McDermott pursued the modal approach much beyond the initial stages. With a helpful suggestion from Robert Stalnaker (see Stalnaker 1993)[^stalnaker-1993], however, Robert C. Moore produced a modal theory that improves in many ways on the earlier ideas. Moore gives the modal operator of his system an epistemic interpretation, based on the conception of a default rule as one that licenses a conclusion for a reasoning agent unless something that the agent knows blocks the conclusion. In Moore’s *autoepistemic logic*, an extension $E$ of a theory $T$ is a superset of $T$ that is *stable*, i.e., that is deductively closed, and that satisfies the following two rules:
 
 1. If $A\in E$ then $\Box A\in E$.
-2. If $A\not\in E$ then $\neg \Box A\in E$.
+1. If $A\not\in E$ then $\neg \Box A\in E$.
 
 It is also usual to impose a *groundedness* condition on autoepistemic extensions of $T$, ensuring that every member of an extension has some reason tracing back to $T$. Various such conditions have been considered; the simplest one restricts extensions to those satisfying
 
@@ -512,12 +512,12 @@ John McCarthy’s explicit long-term goal—the formalization of commonsense kno
 The first book-length treatment of this topic, Davis 1991, divides the general problem into the following subtopics.
 
 1. Quantities and Measurements
-2. Time
-3. Space
-4. Physics
-5. Minds
-6. Plans and Goals
-7. Society
+1. Time
+1. Space
+1. Physics
+1. Minds
+1. Plans and Goals
+1. Society
 
 The first four of these topics overlaps with qualitative physics. For more information on this related subfield, consult Weld & de Kleer 1990, Davis 2008, and Forbus 2008.
 
@@ -903,7 +903,7 @@ I am grateful to John McCarthy, who read an early draft of this article and prov
 
 [^hintikka-1962]: Hintikka, Jaakko, 1962, *Knowledge and Belief*, Ithaca, New York: Cornell University Press.
 
-[^hitchcock-2022]: Hitchcock, Christopher, 2022, “Causal models”, in *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta (ed.), URL $= \langle$https://plato.stanford.edu/archives/spr2022/entries/causal-models/$\rangle$.
+[^hitchcock-2022]: Hitchcock, Christopher, 2022, “Causal models”, in *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta (ed.), URL $= \langle$<https://plato.stanford.edu/archives/spr2022/entries/causal-models/$\rangle$.>
 
 [^hobbs-2005]: Hobbs, Jerry and Gordon, Andrew, 2005, “Encoding knowledge of commonsense psychology”, *7th International Symposium on Logical Formalizations of Commonsense Reasoning.* May 22–24, 2005, Corfu, Greece.
 
@@ -1013,7 +1013,7 @@ I am grateful to John McCarthy, who read an early draft of this article and prov
 
 [^mccarthy-1993b]: McCarthy, John, 1993b, “Notes on formalizing contexts”, in *Proceedings of the Thirteenth International Joint Conference on Artificial Intelligence*, Ruzena Bajcsy (ed.), San Mateo, California: Morgan Kaufmann, 555–560.
 
-[^mccarthy-1999]: McCarthy, John, 1999, [ “Elaboration tolerance” ](http://www-formal.stanford.edu/jmc/elaboration.html).
+[^mccarthy-1999]: McCarthy, John, 1999, [“Elaboration tolerance”](http://www-formal.stanford.edu/jmc/elaboration.html).
 
 [^mccarthy-1998]: McCarthy, John and Buvac, Saša, 1998, “Formalizing context (expanded notes)”, in *Computing Natural Language*, Atocha Aliseda, Rob van Glabbeek, and Dag Westerståhl (eds.), Stanford, California: CSLI Publications, 13–50.
 
@@ -1087,7 +1087,7 @@ I am grateful to John McCarthy, who read an early draft of this article and prov
 
 [^reiter-2001]: Reiter, Raymond, 2001, *Knowledge in Action: Logical Foundations for Specifying and Implementing Dynamical Systems*, Cambridge, Massachusetts: The MIT Press.
 
-[^rendsvig-2022]: Rendsvig, Rasmus and Symons,John 2022, “Epistemic logic”, in *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward M. Zalta (ed.), URL =[https://plato.stanford.edu/archives/spr2022/entries/logic-epistemic/“](../l/logic-epistemic.md).
+[^rendsvig-2022]: Rendsvig, Rasmus and Symons,John 2022, “Epistemic logic”, in *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward M. Zalta (ed.), URL =[<https://plato.stanford.edu/archives/spr2022/entries/logic-epistemic/“](../l/logic-epistemic.md).>
 
 [^renz-1999]: Renz, Jochen and Nebel, Bernhard, 1999, ”On the complexity of qualitative spatial reasoning: A maximal tractable fragment of the region connection calculus“, *Artificial Intelligence*, 108(1–2): 69–123.
 
@@ -1117,7 +1117,7 @@ I am grateful to John McCarthy, who read an early draft of this article and prov
 
 [^shanahan-2004]: Shanahan, Murray, 2004, ”An attempt to formalise a non-trivial benchmark problem in common sense reasoning“, *Artificial Intelligence*, 153(1–2): 141–165.
 
-[^shanahan-2009]: Shanahan, Murray, 2009, ”The Frame Problem“, *The Stanford Encyclopedia of Philosophy* (Winter 2009 Edition), Edward N. Zalta (ed.), URL $= \langle$[https://plato.stanford.edu/archives/win2009/entries/frame-problem/](../f/frame-problem.md)$\rangle$.
+[^shanahan-2009]: Shanahan, Murray, 2009, ”The Frame Problem“, *The Stanford Encyclopedia of Philosophy* (Winter 2009 Edition), Edward N. Zalta (ed.), URL $= \langle$[<https://plato.stanford.edu/archives/win2009/entries/frame-problem/](../f/frame-problem.md)$\rangle$.>
 
 [^shoham-1988]: Shoham, Yoav, 1988, *Reasoning About Change: Time and Causation From the Standpoint of Artificial Intelligence*, Cambridge, Massachusetts: The MIT Press.
 
@@ -1145,7 +1145,7 @@ I am grateful to John McCarthy, who read an early draft of this article and prov
 
 [^straßer-2014]: Straßer, Christian, 2014, *Adaptive Logic and Defeasible Reasoning: Applications in Argumentation, Normative Reasoning and Default Reasoning*, Berlin: Springer Verlag.
 
-[^straßer-2019]: Straßer, Christian, and Antonelli, G. Aldo, 2019, ”Non-Monotonic Logic“, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL $= \langle$[https://plato.stanford.edu/archives/win2012/entries/logic-nonmonotonic/](../l/logic-nonmonotonic.md)$\rangle$.
+[^straßer-2019]: Straßer, Christian, and Antonelli, G. Aldo, 2019, ”Non-Monotonic Logic“, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL $= \langle$[<https://plato.stanford.edu/archives/win2012/entries/logic-nonmonotonic/](../l/logic-nonmonotonic.md)$\rangle$.>
 
 [^thielscher-1989]: Thielscher, Michael, 1989, ”Ramification and causality“, *Artificial Intelligence*, 89(1–2): 317–364.
 

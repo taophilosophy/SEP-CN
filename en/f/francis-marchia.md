@@ -90,7 +90,7 @@ Given that the few historical surveys that have been done demonstrate that March
 
 The following texts are critical editions, using all known manuscript witnesses. Distinctions 35–48 of book I of the *Sentences* concern the unified themes of divine knowledge, power, and will. Marchia’s *Scriptum* for book I ends prematurely at distinction 40, and distinction 39 on divine ideas is much truncated. Since distinctions 35–40 of the Scriptum have been published (Marchia 1999, 2000, 2001b)[^marchia-1999][^marchia-2000][^marchia-2001b], the following texts from the *Reportatio* for book I, distinctions 39, 42–44, and 45–48, complement the *Scriptum* material on these subjects. Since there are some differences between this text and that in Marchia 2009, the below edition has been retained.
 
-> - Francis of Marchia, [*Reportatio in primum librum Sententiarum*](francis-marchia.primum.md), Distinctio 39, 42–44, 45–48
+> * Francis of Marchia, [*Reportatio in primum librum Sententiarum*](francis-marchia.primum.md), Distinctio 39, 42–44, 45–48
 
 ## References（引用注释）
 

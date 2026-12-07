@@ -21,8 +21,8 @@ The final section of this article is the longest and most extensive. There, cont
 To understand the history of privacy, one must first consider
 
 1. the history of the distinction between the private and the public sphere, in both ancient and modern liberal thought;
-2. conceptualizations of informational privacy; and
-3. the history of a legal right to privacy.
+1. conceptualizations of informational privacy; and
+1. the history of a legal right to privacy.
 
 These notions are all connected. Separating them here is done principally for heuristic reasons.
 
@@ -47,9 +47,9 @@ Warren and Brandeis believed that the privacy principle was already part of comm
 Although the first legal privacy cases after the publication of their paper did not recognize a right to privacy, it wasn’t long before public discourse, as well as both state and federal courts in the US, were endorsing and expanding that right. In an attempt to systematize and more clearly describe and define the new right of privacy being upheld in tort law, William Prosser wrote that what had emerged were four different *interests in privacy*:
 
 1. intrusion into a person’s seclusion or solitude, or into his private affairs;
-2. public disclosure of embarrassing private facts about an individual;
-3. publicity placing one in a false light in the public eye; and
-4. appropriation of one’s likeness for the advantage of another (1960: 389).
+1. public disclosure of embarrassing private facts about an individual;
+1. publicity placing one in a false light in the public eye; and
+1. appropriation of one’s likeness for the advantage of another (1960: 389).
 
 One could say that Prosser’s approach is in fact a legal one, since he is examining the right to privacy in tort law.
 
@@ -201,7 +201,7 @@ This idea of an intrinsic value to privacy has, however, been criticized. An exa
 
 > It is just because this instrumental analysis makes privacy so vulnerable that we feel impelled to assign to privacy some intrinsic significance. But to translate privacy to the level of an intrinsic value might seem more a way of cutting off analysis than of carrying it forward. (1970: 140)
 
-Fried thus claims that even when we say we value something no matter what, we can still ask the question, “why should this be so?” However, the distinction between intrinsic and extrinsic value is generally a widely debated philosophical topic—not only in relation to privacy. One should therefore not expect it to be settled in the domain of the philosophy of privacy (see entry on [intrinsic vs. extrinsic value ](../v/value-intrinsic-extrinsic.md)).
+Fried thus claims that even when we say we value something no matter what, we can still ask the question, “why should this be so?” However, the distinction between intrinsic and extrinsic value is generally a widely debated philosophical topic—not only in relation to privacy. One should therefore not expect it to be settled in the domain of the philosophy of privacy (see entry on [intrinsic vs. extrinsic value](../v/value-intrinsic-extrinsic.md)).
 
 #### 3.3.2 Access Simpliciter
 

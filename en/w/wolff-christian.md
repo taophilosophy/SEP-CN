@@ -192,9 +192,9 @@ Wolff’s distinction between empirical and rational psychology proved to be eno
 
 Turning first to empirical psychology, Wolff’s treatment can be divided into four parts: (1) the initial consideration of the human soul in an attempt to arrive at an initial definition; the consideration of the soul’s (2) cognitive faculty and (3) appetitive faculty; and (4) a consideration of what can be known of the soul’s relation to the body through experience. In the first part, Wolff begins, in Cartesian fashion, by first considering the grounds for our certainty in the existence of the soul (EP: §11–14). Wolff begins by asserting that we are conscious of ourselves and other things, which he takes to be confirmed by our own indubitable experience (for to doubt it would presuppose such consciousness), and inasmuch as anything that is so conscious must exist, a claim Wolff identifies as an identical proposition or axiom (cf. GL: c. 3, §13), it follows that we can be certain that we exist. Wolff conveniently reconstructs this as a syllogism:
 
-> - Whatever being is conscious of its self and of other things outside of it, exists.
-> - We are actually conscious of ourselves and of things outside of us.
-> - Therefore, we exist. (EP: §16)
+> * Whatever being is conscious of its self and of other things outside of it, exists.
+> * We are actually conscious of ourselves and of things outside of us.
+> * Therefore, we exist. (EP: §16)
 
 In addition to assuring ourselves of the indubitability of the knowledge of our own existence (cf. Euler 2003)[^euler-2003], this initial consideration supplies a touchstone for what will count as demonstratively certain, but also provides the elements for a nominal definition of the soul. Thus, the soul is identified just as “that being in us which is conscious of itself and other things outside of it” (EP: §20) which, as an existing thing, can serve as the object of empirical psychology.
 

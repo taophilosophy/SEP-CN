@@ -49,8 +49,8 @@ A list of key reference works, monographs and collections can be found in the
 This entry comprises three sets of documents:
 
 1. The present document
-2. Six supplementary documents
-3. An annotated bibliography on analysis, divided into six documents
+1. Six supplementary documents
+1. An annotated bibliography on analysis, divided into six documents
 
 The present document provides an overview, with introductions to the various conceptions of analysis in the history of philosophy. It also contains links to the supplementary documents, the documents in the bibliography, and other internet resources. The supplementary documents expand on certain topics under each of the six main sections. The annotated bibliography contains a list of key readings on each topic, and is also divided according to the sections of this entry.
 

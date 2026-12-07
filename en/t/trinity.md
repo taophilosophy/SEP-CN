@@ -65,20 +65,20 @@ The simplest sort of one-self theory affirms that God is, because omniscient, om
 If each occurrence of “is” here expresses numerical identity, commonly expressed in modern logical notation as “=” then the chart illustrates these claims:
 
 1. Father = God
-2. Son = God
-3. Spirit = God
-4. Father ≠ Son
-5. Son ≠ Spirit
-6. Spirit ≠ Father
+1. Son = God
+1. Spirit = God
+1. Father ≠ Son
+1. Son ≠ Spirit
+1. Spirit ≠ Father
 
 But the conjunction of these claims, which has been called “popular Latin trinitarianism”, is demonstrably incoherent (Layman 2016, 138–39)[^layman-2016]. Because the numerical identity relation is defined as transitive and symmetrical, 1–3 imply the denials of 4–6. If 1–6 are steps in an argument, that argument can continue thus:
 
 1. God = Son (from 2, by the symmetry of =)
-2. Father = Son (from 1, 7, by the transitivity of =)
-3. God = Spirit (from 3, by the symmetry of =)
-4. Son = Spirit (from 2, 9, by the transitivity of =)
-5. God = Father (from 1, by the symmetry of =)
-6. Spirit = Father (from 3, 11, the transitivity of =)
+1. Father = Son (from 1, 7, by the transitivity of =)
+1. God = Spirit (from 3, by the symmetry of =)
+1. Son = Spirit (from 2, 9, by the transitivity of =)
+1. God = Father (from 1, by the symmetry of =)
+1. Spirit = Father (from 3, 11, the transitivity of =)
 
 This shows that 1–3 imply the denials of 4–6, namely, 8, 10, and 12. Any Trinity doctrine which implies all of 1–6 is incoherent. Less formally: it is self-evident that things which are numerically identical to the same thing must also be numerically identical to one another. Thus, if each Person just is God, that collapses the Persons into numerically one and the same thing. But a trinitarian by definition says that the Persons are numerically distinct from one another.
 
@@ -103,11 +103,11 @@ Leftow argues that his theory isn’t any undesirable form of “modalism” (i.
 Leftow wants to show what is wrong with the following argument (2004, 305–6; cf. 2007, 359):
 
 1. the Father = God
-2. the Son = God
-3. God = God
-4. the Father = the Son (from 1–3)
-5. the Father generates the Son
-6. God generates God (from 1, 2, 5).
+1. the Son = God
+1. God = God
+1. the Father = the Son (from 1–3)
+1. the Father generates the Son
+1. God generates God (from 1, 2, 5).
 
 Creedal orthodoxy requires 1–3 and 5, yet 1–3 imply the unorthodox 4, and 1, 2 and 5 imply the unorthodox (and necessarily false) statement 6. So what to do? Lines 1–4 seem perfectly clear, and the inference from 1–3 to 4 seems valid. So too does the inference from 1, 2, and 5 to 6. Why should 6 be thought impossible? The idea is that whatever its precise meaning, “generation” is some sort of causing or originating, something in principle nothing can do to itself. One would expect Leftow, as a one-self trinitarian, to deny 1 and 2, on the grounds that neither Father nor Son are identical to the one self which is God, but rather, each is a mode of God. But Leftow instead argues that premises 1 and 2 are unclear, and that depending on how they are understood, the argument will either be sound but not heretical, or unsound because it is invalid, 4 not following from 1–3, and 6 not following from 1, 2, and 5.
 
@@ -164,8 +164,8 @@ Relative identity theorists think there is some mistake in this reasoning, so th
 Relative identity theorists are concerned to rebut this sort of argument:
 
 1. The Father is God.
-2. The Son is God.
-3. Therefore, the Father is the Son.
+1. The Son is God.
+1. Therefore, the Father is the Son.
 
 If each occurrence of “is” here is interpreted as identity (“absolute” or non-relative identity), then this argument is indisputably valid. Things identical to the same thing must also be identical to one another. The relative identity trinitarian argues that one should read the “is” in 1 and 2 as meaning “is the same being as” and the “is” in 3 as meaning “is the same divine Person as”. Doing this, one may say that the argument is invalid, having true premises but a false conclusion.
 
@@ -202,14 +202,14 @@ One may also object to either sort of relative identity account being the histor
 Peter van Inwagen (1995, 2003, 2022)[^inwagen-1995][^inwagen-2003][^inwagen-2022] tries to show that there is a set of propositions representing a possibly orthodox interpretation of the “Athanasian” creed (see section 5.3) which is demonstrably self-consistent, refuting claims that the Trinity doctrine is obviously self-contradictory. He formulates a trinitarian doctrine using a concept of relative identity, without employing the concept of absolute identity or presupposing that there is or isn’t such a thing (1995, 241). Specifically, he proves that the following eight claims (understood as involving relative and never absolute identity, the names being read as descriptions) don’t imply a contradiction in his system of relative identity logic.
 
 1. There is (exactly) one God.
-2. There are (exactly) three divine Persons.
-3. There are three divine Persons in one divine Being.
-4. God is the same being as the Father.
-5. God is a person.
-6. God is the same person as the Father.
-7. God is the same person as the Son.
-8. The Son is not the same person as the Father.
-9. God is the same being as the Father. (249, 254)
+1. There are (exactly) three divine Persons.
+1. There are three divine Persons in one divine Being.
+1. God is the same being as the Father.
+1. God is a person.
+1. God is the same person as the Father.
+1. God is the same person as the Son.
+1. The Son is not the same person as the Father.
+1. God is the same being as the Father. (249, 254)
 
 Van Inwagen neither endorses this Trinity theory, nor presumes to pronounce it orthodox, and he admits that it does little to reduce the mysteriousness of the traditional language.
 
@@ -286,8 +286,8 @@ Even though the account has it that these three are different Persons, still, it
 This, Mooney argues, shows why when counting objects, we should count by (absolute) identity, while when counting persons we should count by the relation same-person. In the Trinity, then, we count one thing but three Persons; the Persons are the same thing but different Persons (662). The account also solves his “problem of Triunity” (2018), which is that as normally analyzed, these three statements can’t all be true, and yet arguably a trinitarian is committed to all three of them:
 
 1. God is triune.
-2. The Son is God.
-3. The Son is not triune. (2021, 663)
+1. The Son is God.
+1. The Son is not triune. (2021, 663)
 
 The solution is that even though “strictly speaking, the Son is triune” since the Son just is God and God is triune, the meaning of 3 is that “the Son is not the *same person* as anyone who is triune”, which is both true and consistent with 1 and 2. Mooney adds that the property being triune should not be confused with the property of being the same Person as someone who is triune; only the first, in his view, is an essential divine attribute (663–64).
 
@@ -382,9 +382,9 @@ Constitution is defined here as asymmetric, so none of the Persons also constitu
 Suppose x has F as its primary kind, and y has G as its primary kind. Then x constitutes y at a time t just in case at time t
 
 1. *x* and *y* have all their parts in common,
-2. *x* is in *G*-favorable circumstances
-3. necessarily, if [an object] *x* of primary kind *F* is in *G*-favorable circumstances, [there is] an object [*y*] of primary kind *G* [that] shares all its parts with *x*, and
-4. causal activity is required for there to be such a *G*, the form of activity depending on the natures of *F* and *G* (Hasker 2024, 25; for previous formulations see Hasker 2018a, 16–17, 2013b, 241–43; Howard-Snyder 2015b, 108–9)[^hasker-2013b][^hasker-2018a][^hasker-2024][^howard-snyder-2015b]
+1. *x* is in *G*-favorable circumstances
+1. necessarily, if [an object] *x* of primary kind *F* is in *G*-favorable circumstances, [there is] an object [*y*] of primary kind *G* [that] shares all its parts with *x*, and
+1. causal activity is required for there to be such a *G*, the form of activity depending on the natures of *F* and *G* (Hasker 2024, 25; for previous formulations see Hasker 2018a, 16–17, 2013b, 241–43; Howard-Snyder 2015b, 108–9)[^hasker-2013b][^hasker-2018a][^hasker-2024][^howard-snyder-2015b]
 
 Applying this doctrine of non-material constitution to the Trinity, to say that the divine nature constitutes the Father is to say that the divine nature and the Father have all their parts in common and that the nature is in divine-Person-favorable circumstances. For a thing of the type “divine mind/soul or concrete nature” to be in “divine trinitarian Person”-favorable circumstances means that there is a divine trinitarian Person which has all his parts in common with the first thing, and that it is conceivable that the first thing exists even though there is nothing of the type “divine trinitarian Person” that has all its parts in common with it. Hasker adds that in his view all the entities mentioned here are simple (lacking proper parts), so each will be what metaphysicians call an improper part of one another, satisfying condition i. (This claim is problematic, since as normally definied an “improper part” of x is identical with x; see the [entry on Mereology, section 2.1](../m/mereology.md). But for Hasker, the divine nature and each Person are non-identical.) Hasker also clarifies that the conceptual possibility in condition iv does not imply metaphysical possibility; Hasker denies that this is metaphysically possible: the divine nature exists but no divine Person exists (2018a, 18). He adds that
 
@@ -629,8 +629,9 @@ Logician Jc Beall (2023a)[^beall-2023a] vigorously defends a version of the doct
 Building on his earlier work, this account assumes that “Christ is a contradictory being, one of whom some contradictions are true” (2023a, 4; Beall 2021)[^beall-2021], that theology aims at truth and so is subject to logic (2023a, 5–8), that there is only one god, the triune God (8–11), and that the “Athanasian” creed specifies “the ‘axioms’ (so to speak) of trinitarian reality” (9). That creed, read in a “simple, flat-footed — and charitable” way, requires:
 
 > 1\. “the divine persons are pairwise distinct (i.e., non-identical).”
-> 2. “each divine person is (identical to) God.”
-> 3. “the number of gods is 1 (viz., God).” (10)
+>
+> 1. “each divine person is (identical to) God.”
+> 1. “the number of gods is 1 (viz., God).” (10)
 
 These Persons’ divinity is not of any lesser sort; “*being divine* is no more nor less than *being identical to God*” (12).
 
@@ -663,14 +664,14 @@ Steven Nemes’s “post-catholic doctrine of the Trinity” is despite the name
 While many discussions start with claims that are seen as the heart of the “Athanasian” creed, a recent piece by Justin Mooney (2018, 1)[^mooney-2018] starts with this seemingly inconsistent triad of claims:
 
 1. God is triune.
-2. The Son is not triune.
-3. The Son is God.
+1. The Son is not triune.
+1. The Son is God.
 
 Dale Tuggy (2014, 186)[^tuggy-2014] presents this inconsistent triad.
 
 1. The Christian God is a self.
-2. The Christian God is the Trinity.
-3. The Trinity is not a self.
+1. The Christian God is the Trinity.
+1. The Trinity is not a self.
 
 One-self and four-self trinitarians deny 3, and three-self trinitarians deny 1. But Tuggy argues that for scriptural reasons a Christian should deny 2. (See also section 5.4 and the supplementary document on the history of trinitarian doctrines, section 2.)
 
@@ -679,8 +680,8 @@ Ryan Byerly (2019)[^byerly-2019] explains “the philosophical challenge of the 
 Jedwab and Keller (2019, 173) see the fundamental challenge for the orthodox trinitarian as showing how this seemingly inconsistent triad of claims is, rightly understood, consistent:
 
 1. There is exactly one God.
-2. There are exactly three divine Persons.
-3. Each divine person is God.
+1. There are exactly three divine Persons.
+1. Each divine person is God.
 
 They argue that this must involve paraphrases, clearer formulations of 1–3 which can be seen as possibly all true. They compare how the theories of sections 2.1, 2.3, and 1.5 above must do this, and conclude that it is easier for the first of these to provide paraphrases which plausibly express the same claims as the originals, which is a point in favor of such relative identity theories.
 
@@ -1058,7 +1059,7 @@ Other resources:
 
 [^barnes-1995]: Barnes, M., 1995, “De Régnon Reconsidered”, *Augustinian Studies*, 26(2): 51–79.
 
-[^barth-1956]: Barth, K., 1956, *Church Dogmatics Volume I: The Doctrine of the Word of God (Prolegomena to Church Dogmatics, Being Vol. I, 2)[Second Half-Volume]*, trans. G.T. Thomson, H. Knight, G.W. Bromiley, and T.F. Torrance (eds.), Edinburgh: T. & T. Clark.
+[^barth-1956]: Barth, K., 1956, *Church Dogmatics Volume I: The Doctrine of the Word of God (Prolegomena to Church Dogmatics, Being Vol. I, 2)\[Second Half-Volume]*, trans. G.T. Thomson, H. Knight, G.W. Bromiley, and T.F. Torrance (eds.), Edinburgh: T. & T. Clark.
 
 [^behr-2018]: Behr, J., 2018, “One God Father Almighty”, *Modern Theology*, 34(3): 320–30.
 
@@ -1234,7 +1235,7 @@ Other resources:
 
 [^ferguson-1976]: Ferguson, J. P., 1976, *Dr. Samuel Clarke: An Eighteenth Century Heretic*, Kineton: Roundwood Press.
 
-[^gaston-2007]: Gaston, T., 2007, *Proto-Trinity: The Development of the Doctrine of the Trinity in the First and Second Christian Centuries*, M. Phil Thesis, University of Birmingham, http://etheses.bham.ac.uk/151/.
+[^gaston-2007]: Gaston, T., 2007, *Proto-Trinity: The Development of the Doctrine of the Trinity in the First and Second Christian Centuries*, M. Phil Thesis, University of Birmingham, <http://etheses.bham.ac.uk/151/.>
 
 [^gaston-2023]: –––, 2023, *Dynamic Monarchianism: The Earliest Christology? 2nd ed.*, Nashville: Theophilus Press.
 

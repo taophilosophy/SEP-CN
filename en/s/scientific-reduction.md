@@ -122,7 +122,7 @@ One alleged problem of Nagelian models is that they start from a mistaken backgr
 
 Part of the classical structuralist program consists in the idea that philosophy of science, properly construed, pursues an ideal of rational reconstruction of science (cf. Stegmüller 1979; Balzer 1984: 331)[^balzer-1984][^stegmüller-1979], which is to be understood as a reconstruction of actual scientific developments. Since it is common knowledge that cases of straightforward reductions are rare, if they exist at all, structuralists focused primarily on cases of mere replacement or on similarities between theories, which are cashed out in terms of approximation or (semantic counterparts of) derivation under ideal conditions (Moulines 1984; Scheibe 1999; Stegmüller 1979 & 1986: ch. 4)[^moulines-1984][^scheibe-1999][^stegmüller-1979][^stegmüller-1986].
 
-According to the structuralist picture (Sneed 1971; further developed in: Stegmüller 1979)[^sneed-1971][^stegmüller-1979], to give an account of a theory $T$ is to define the predicate ‘_is a (model of) $T$’ in set-theoretical terms. A theory basically consists of a set $M$, a set of potential models $MP$, a set of potential partial models *MPP* and a set of intended applications $I$, which is supposed to be “open”, or non-extensionally individuated. The relation between the different variants or stages of $I$ is, as Stegmüller suggests, best thought of as being pragmatically fixed (Stegmüller 1979)[^stegmüller-1979]. It is worth noting that structuralists believe their models of reduction to be advantageous *because* they believed their concept of a theory to be more appropriate. The general status of structuralism is an important factor in assessing the problems these models of reduction seem to face.
+According to the structuralist picture (Sneed 1971; further developed in: Stegmüller 1979)[^sneed-1971][^stegmüller-1979], to give an account of a theory $T$ is to define the predicate ‘\_is a (model of) $T$’ in set-theoretical terms. A theory basically consists of a set $M$, a set of potential models $MP$, a set of potential partial models *MPP* and a set of intended applications $I$, which is supposed to be “open”, or non-extensionally individuated. The relation between the different variants or stages of $I$ is, as Stegmüller suggests, best thought of as being pragmatically fixed (Stegmüller 1979)[^stegmüller-1979]. It is worth noting that structuralists believe their models of reduction to be advantageous *because* they believed their concept of a theory to be more appropriate. The general status of structuralism is an important factor in assessing the problems these models of reduction seem to face.
 
 ### 2.5 Problems for structuralist models of reduction
 
@@ -210,7 +210,7 @@ Others have argued that functionalism best suits non-reductive physicalism in th
 
 Thus, differing models of functionalism and functional reduction might be used to either justify or *criticize* various forms of reduction*ism*.
 
-## 4. Definitions of ‘_reduces to_’
+## 4. Definitions of ‘\_reduces to\_’
 
 As discussed above, the term ’reduction’ can be interpreted in many ways. These rival explications can be distinguished (i) with respect to how they conceive of the *relata* of the reduction relation, and (ii) with respect to how they conceive of the *conditions* the relevant relata have to meet in order to instantiate the relation. Often, an epistemic aspect complements these characterizations. This section groups the rival accounts with respect to the objects they offer as candidate relata, and with respect to the links they offer as candidates for the conditions the relata have to meet in order to instantiate the reduction relation. Three remarks are in place:
 
@@ -286,7 +286,7 @@ According to Carnap, scientific unification should be effected by way of a theor
 
 The notion of translation relevant here is not particularly precise; however, as long as the notion of *expressing* the same thing is not fully captured by that of *designating* the same thing, then reference to conceptual aspects of language obviously plays a role for this view on reduction. A particularly strong version, though apparently not Carnap’s, is this (this schematic conditional is restricted to properties signified by predicates, which makes the condition easier to formulate):
 
-> *A Priori Reduction-2*: The property signified by the predicate ‘_$F$’ reduces to the property signified by predicate ‘_$G$’ only if it is conceptually necessary that whatever is $F$ is $G$, and vice versa.
+> *A Priori Reduction-2*: The property signified by the predicate ‘\_$F$’ reduces to the property signified by predicate ‘\_$G$’ only if it is conceptually necessary that whatever is $F$ is $G$, and vice versa.
 
 The demand for conceptually necessary links echoes the position of Smart’s (1959)[^smart-1959] anonymous opponent who claims that if a type $T$ is identical to a type $T^*$, then a corresponding conceptual relation holds between expressions signifying these types. Oppenheim and Putnam (1958) seem to think if this kind of reduction when they describe what they call “epistemological reduction” as reduction “true in virtue of the meanings of the terms involved”. (1958: 3)
 
@@ -312,7 +312,7 @@ This condition is, under a certain interpretation, what underlies Nagelian bridg
 
 *Identity Reduction* is, at the same time, obviously compatible with various sorts of *a-priorism*. Moreover, it has been suggested that it offers a possible way to escape the explanatory gap: If some mental state just is some physical state, then there is nothing to be explained about how “these states” connect; it is a sheer misunderstanding to ask for more than just the identity-statement. Identity claims are basic in the sense that they cannot be successfully explained in the relevant sense (Block & Stalnaker 1999)[^block-1999]. As is well known, it is often hard to decide whether or not we are faced with identity or mere correlation; Wimsatt (1976: 697ff) argues that when we conceive of reduction as a scientific process, we are well advised to interpret apparent correlations as identities.
 
-van Riel (2014)[^riel-2014] has argued that the idea that reduction is relevantly tied to identity generates a puzzle: Intuitively, identity seemingly contradicts the directionality, or what is sometimes called ‘asymmetry’ of reduction. The suggested solution is that ‘_reduces to_’ generates hyper-intensional contexts, and that this is best explained by the idea mentioned above: For $a$ to reduce to $b$, two conditions must be satisfied: (i) $a=b$ and (ii) ‘$a$’ expresses a conceptual content that relevantly differs from the conceptual content expressed by ‘$b$’. Another option would consist in giving this a pragmatist reading as in (Van Gulick 1992, 2010)[^van-1992][^van-2010], or giving up on the idea that identity is required for (property-)reduction.
+van Riel (2014)[^riel-2014] has argued that the idea that reduction is relevantly tied to identity generates a puzzle: Intuitively, identity seemingly contradicts the directionality, or what is sometimes called ‘asymmetry’ of reduction. The suggested solution is that ‘\_reduces to\_’ generates hyper-intensional contexts, and that this is best explained by the idea mentioned above: For $a$ to reduce to $b$, two conditions must be satisfied: (i) $a=b$ and (ii) ‘$a$’ expresses a conceptual content that relevantly differs from the conceptual content expressed by ‘$b$’. Another option would consist in giving this a pragmatist reading as in (Van Gulick 1992, 2010)[^van-1992][^van-2010], or giving up on the idea that identity is required for (property-)reduction.
 
 #### 4.5.2 Alternatives to property-identity
 
@@ -363,7 +363,7 @@ Philosophers do not agree upon the relation between reduction and explanation. S
 For notions of reduction that are connected to explanation, the different options are, apparently, these:
 
 1. The notion of reduction is itself an explanatory *concept*, in the sense that it is a concept which is to be cashed out in terms of explanatory concepts: stating that $a$ reduces to $b$, one *states* that $b$ is explanatorily tied to $a$.
-2. The reduction relation is an explanatory *relation*, despite the fact that the concept is not to be cashed out using explanatory notions: that $a$ reduces to $b$ merely implies that $b$ is explanatorily tied to $a$.
+1. The reduction relation is an explanatory *relation*, despite the fact that the concept is not to be cashed out using explanatory notions: that $a$ reduces to $b$ merely implies that $b$ is explanatorily tied to $a$.
 
 If the concept of reduction is an explanatory concept, then a definition of it is either of the form [*… because …*], or it relevantly involves an analysis of explanatory notions. If it is not, but still is such that the relation is explanatory, then a definition would at least imply the truth of a corresponding explanation.
 
@@ -378,10 +378,10 @@ Recently, explanatory connectives, such as ‘because’ and ‘in virtue of’ 
 Following Schaffer (2009)[^schaffer-2009], one can draw a distinction between two types of metaphysics in terms of their alleged subject matter. *Quinean* metaphysics deals with existence questions. It asks: What exists? What is part of the ontology of a given theory, such as physics? In contrast, *(Neo-)Aristotelian* metaphysics is permissive regarding existence. It is mainly concerned to identify what is fundamental and what depends on the fundamental. In Schaffer’s terms, it is concerned with “what grounds what” (Schaffer 2009)[^schaffer-2009]. Examples of dependence claims the Neo-Aristotelian is concerned with include:
 
 1. The mental depends on the physical.
-2. Mechanisms depend on their constituents and these constituents’ interactions.
-3. The whole depends on its parts.
-4. Sets depend on their elements.
-5. The hole in the Swiss cheese depends on the cheese.
+1. Mechanisms depend on their constituents and these constituents’ interactions.
+1. The whole depends on its parts.
+1. Sets depend on their elements.
+1. The hole in the Swiss cheese depends on the cheese.
 
 Until recently, metaphysics did not provide the means to address these claims properly, says the defender of ground. Consider the claim that the mental *depends* on the physical. Until recently, metaphysicians would have suggested that this claim is to be cashed out in modal or counterfactual terms. The claim could be given an interpretation in terms of supervenience: Any shift in mental properties necessitates a shift at the level of physical properties. Any analysis along these lines will leave the grounding theorist dissatisfied. One reason to be skeptical about an analysis of dependence in terms of supervenience is that supervenience is neither *irreflexive* nor *asymmetric* (unless by way of stipulation). In contrast, the sort of dependence grounding theorists are after when claiming that the mental depends on the physical requires that the physical does not depend on the mental, neither in whole nor in part.
 

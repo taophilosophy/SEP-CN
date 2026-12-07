@@ -356,15 +356,15 @@ The canonical approach to character traits in positive psychology is found in *C
 To develop their classification, they scoured writings from traditions such as Confucianism, Buddhism, ancient Greek philosophy, and medieval Islam. They examined lists of traits from Charlemagne, Benjamin Franklin, the Boy and Girl Scouts, Hallmark greeting cards, and Pokémon characters (2004: 15, 33–52). Naturally they came up with a huge list of traits, and needed some criteria to use to pare them down. Here are the 10 criteria they came up with (2004: 17–27):
 
 1. A strength contributes to various fulfillments that constitute the good life, for oneself and for others.
-2. Each strength is morally valued in its own right, even in the absence of obvious beneficial outcomes.
-3. The display of a strength by one person does not diminish other people in the vicinity.
-4. Being able to phrase the “opposite” of a putative strength in a felicitous way counts against regarding it as a character strength.
-5. It should be traitlike in the sense of having a degree of generality across situations and stability across time.
-6. The strength is distinct from other positive traits in the classification and cannot be decomposed into them.
-7. The character strength is embodied in consensual paragons.
-8. An additional criterion where sensible is the existence of prodigies with respect to the strength.
-9. The existence of people who show—selectively—the total absence of a given strength.
-10. The larger society provides institutions and associated rituals for cultivating strengths and virtues and then for sustaining their practice.
+1. Each strength is morally valued in its own right, even in the absence of obvious beneficial outcomes.
+1. The display of a strength by one person does not diminish other people in the vicinity.
+1. Being able to phrase the “opposite” of a putative strength in a felicitous way counts against regarding it as a character strength.
+1. It should be traitlike in the sense of having a degree of generality across situations and stability across time.
+1. The strength is distinct from other positive traits in the classification and cannot be decomposed into them.
+1. The character strength is embodied in consensual paragons.
+1. An additional criterion where sensible is the existence of prodigies with respect to the strength.
+1. The existence of people who show—selectively—the total absence of a given strength.
+1. The larger society provides institutions and associated rituals for cultivating strengths and virtues and then for sustaining their practice.
 
 Using these criteria, Peterson and Seligman arrived at a classification with 6 “virtues” and 24 “character strengths”, which today goes by the name of the Values in Action or VIA classification. Virtues are defined as “core characteristics valued by moral philosophers and religious thinkers” (2004: 13). Character strengths are:
 
@@ -462,7 +462,7 @@ Work on this entry was supported by a grant from the Templeton Religion Trust. T
 
 [^ashton-2005]: –––, 2005, “Honesty-Humility, the Big Five, and the Five-Factor Model”, *Journal of Personality*, 73(5): 1321–1353. doi:10.1111/j.1467-6494.2005.00351.x
 
-[^ashton-2020]: –––, 2020, “Objections to the HEXACO Model of Personality Structure–And Why Those Objections Fail,” *European Journal of Personality*, https://doi.org/10.1002/per.2242
+[^ashton-2020]: –––, 2020, “Objections to the HEXACO Model of Personality Structure–And Why Those Objections Fail,” *European Journal of Personality*, <https://doi.org/10.1002/per.2242>
 
 [^badhwar-2009]: Badhwar, Neera K., 2009, “The Milgram Experiments, Learned Helplessness, and Character Traits”, *The Journal of Ethics*, 13(2): 257–289. doi:10.1007/s10892-009-9052-4
 

@@ -406,7 +406,7 @@ This procedure is a qualitative version of classic game theory’s Backward Indu
 
 Backward Induction and the resulting $\best$ relation is a prime example for the complex entanglement of preferences, information and action. A key modal axiom governing this relation was identified by van Benthem, van Otterloo, and Roy (2006). $\best^*$ denotes here the transitive closure of the union of all $\best_i$ relations.
 
-$$ (\turn_i\land\langle \best\rangle[ \best^*](\operatorname{end}\rightarrow p))\rightarrow[\move_i]\langle \best^*\rangle(\operatorname{end}\land\langle \preceq_i\rangle p) $$
+$$ (\turn_i\land\langle \best\rangle[\best^*](\operatorname{end}\rightarrow p))\rightarrow[\move_i]\langle \best^*\rangle(\operatorname{end}\land\langle \preceq_i\rangle p) $$
 
 Describing the limit of a dynamic process with a static property, this equivalence exemplifies a family of *characterization theorems* that play a crucial role within the logical analysis of games. Other dynamic perspectives can be analyzed in a similar logical style (Liu 2011)[^liu-2011].
 
@@ -1247,7 +1247,7 @@ All in all, the claim of this entry is a modest one. Logic and games form a natu
 
 [^demey-2017]: Demey, Lorenz, Barteld Kooi, and Joshua Sack, 2017, “Logic and Probability”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/logic-probability/](../l/logic-probability.md)>
 
-[^ditmarsch-2000]: Ditmarsch, Hans P. van, 2000, “Knowledge Games”, Ph.D. thesis, Amsterdam: Institute for Logic, Language and Computation, University of Amsterdam. [ Ditmarsch 2000 available online](http://www.illc.uva.nl/Research/Publications/Dissertations/DS-2000-06.text.pdf)
+[^ditmarsch-2000]: Ditmarsch, Hans P. van, 2000, “Knowledge Games”, Ph.D. thesis, Amsterdam: Institute for Logic, Language and Computation, University of Amsterdam. [Ditmarsch 2000 available online](http://www.illc.uva.nl/Research/Publications/Dissertations/DS-2000-06.text.pdf)
 
 [^ditmarsch-2003]: –––, 2003, “The Russian Cards Problem”, *Studia Logica*, 75(1): 31–62. doi:10.1023/A:1026168632319
 

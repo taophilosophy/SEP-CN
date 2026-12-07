@@ -23,8 +23,8 @@ Any vector space **V** is automatically associated with other vector spaces, suc
 A *Riemannian metric* **g** on the *n*-manifold <**M**,**A**> is a tensor field of rank 2 on **M**. Thus, **g** assigns to each *P* in **M** a bilinear function **g**<sub>*P*</sub> on *T*<sub>*P*</sub>**M**. For any *P* in **M** and any vectors **v**, **w**, in *T*<sub>*P*</sub>**M**, **g**<sub>*P*</sub> must meet these requirements:
 
 1. **g**<sub>*P*</sub>(**v**, **w**) = **g**<sub>*P*</sub>(**w**, **v**)       (symmetry)
-2. **g**<sub>*P*</sub>(**v**, **w**) = 0 for all vectors **w** in *T*<sub>*P*</sub>**M** if and only if **v** is the 0-vector       (non-degeneracy)
-3. **g**<sub>*P*</sub>(**v**, **v**) > 0 unless **v** is the 0-vector       (positive definiteness).
+1. **g**<sub>*P*</sub>(**v**, **w**) = 0 for all vectors **w** in *T*<sub>*P*</sub>**M** if and only if **v** is the 0-vector       (non-degeneracy)
+1. **g**<sub>*P*</sub>(**v**, **v**) > 0 unless **v** is the 0-vector       (positive definiteness).
 
 It is worth noting that the so-called Lorentzian metrics defined by relativity theory on its spacetime models meet requirements (i) and (ii), but not (iii), and are therefore usually said to be *semi-Riemannian* or *pseudo-Riemannian*.
 

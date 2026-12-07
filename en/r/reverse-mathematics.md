@@ -129,16 +129,16 @@ Although many classical mathematical principles such as the intermediate value t
 The *formal system of second-order arithmetic*, or $\sfZ_2$, has as axioms the universal closures of the following formulas of $\calL_2$.
 
 1. $\PA^-$, the axioms for a discrete ordered semi-ring:
-2. $n + 1 \neq 0$
-3. $m + 1 = n + 1 \rightarrow m = n$
-4. $m + 0 = m$
-5. $m + (n + 1) = (m + n) + 1$
-6. $m \times 0 = 0$
-7. $m \times (n + 1) = (m \times n) + m$
-8. $\neg m \lt 0$
-9. $m \lt n + 1 \leftrightarrow (m \lt n \vee m = n)$
-10. Induction axiom: $$\label{eq:ind_axiom} \tag{\(\sfInd\)} (0 \in X \wedge \forall{n}(n \in X \rightarrow n + 1 \in X)) \rightarrow \forall{n}(n \in X)$$
-11. Comprehension scheme: $$\label{eq:full_comp_scheme} \tag{\(\Pi^1_\infty\text{-}\CA\)} \exists{X}\forall{n}(n \in X \leftrightarrow \varphi(n))$$ where $\varphi(n)$ is any $\calL_2$-formula with $X$ not free, but which may have other free set and number variables.
+1. $n + 1 \neq 0$
+1. $m + 1 = n + 1 \rightarrow m = n$
+1. $m + 0 = m$
+1. $m + (n + 1) = (m + n) + 1$
+1. $m \times 0 = 0$
+1. $m \times (n + 1) = (m \times n) + m$
+1. $\neg m \lt 0$
+1. $m \lt n + 1 \leftrightarrow (m \lt n \vee m = n)$
+1. Induction axiom: $$\label{eq:ind_axiom} \tag{\(\sfInd\)} (0 \in X \wedge \forall{n}(n \in X \rightarrow n + 1 \in X)) \rightarrow \forall{n}(n \in X)$$
+1. Comprehension scheme: $$\label{eq:full_comp_scheme} \tag{\(\Pi^1_\infty\text{-}\CA\)} \exists{X}\forall{n}(n \in X \leftrightarrow \varphi(n))$$ where $\varphi(n)$ is any $\calL_2$-formula with $X$ not free, but which may have other free set and number variables.
 
 By applying the comprehension scheme (\\ref{eq:full_comp_scheme}) and the induction axiom (\\ref{eq:ind_axiom}), $\sfZ_2$ can prove the *induction scheme*, which consists of the universal closures of
 
@@ -308,7 +308,7 @@ However, the system $\sfRCA_0$ is not a faithful formalization of any of these c
 
 In some ways, computable analysis as presented in works like Aberth (1980)[^aberth-1980] and Pour-El & Richards (1989) provides a better match with $\sfRCA_0$ than constructive analysis, as Simpson (2010)[^simpson-2010] suggests. This does have a foundational upshot of sorts, since as Beeson (1985)[^beeson-1985] remarks,
 
-> there is a coherent philosophy of mathematics under which recursive mathematics represents the truth about the mathematical universe. If one takes this view, then the subject has a significance beyond the mere production of counterexamples. [… ][T]he world under Church’s thesis is an entertaining place, full of surprises (like any foreign country), but not by any means too chaotic to support life.
+> there is a coherent philosophy of mathematics under which recursive mathematics represents the truth about the mathematical universe. If one takes this view, then the subject has a significance beyond the mere production of counterexamples. [… ]\[T]he world under Church’s thesis is an entertaining place, full of surprises (like any foreign country), but not by any means too chaotic to support life.
 
 Thoroughgoing constructivists do not take the natural numbers to form a completed infinite totality, while in computable analysis the standard machinery of computability theory (which does make this assumption) is taken as fundamental (Pour-El & Richards 1989: VII)[^pour-el-1989]. The use of classical logic in $\sfRCA_0$ is thus unproblematic. Recursive comprehension, its characteristic axiom, seems tailor-made for computable mathematics. It is thus easier to say that provability in $\sfRCA_0$ implies truth in computable analysis, although the restriction on the induction principle does mean that as far as computable mathematics is concerned, $\sfRCA_0$ is a needlessly restricted system. Moreover, recursive counterexamples (§1.3)—and thus reversals to set existence principles asserting the existence of non-computable sets—have a clear interpretation in the context of computable mathematics, namely demonstrating that they are false. $\Pi^1_1$ statements should, however, be excluded from this analysis, since any true $\Pi^1_1$ statement will be true in the *ω*-model $\REC$, and thus computably true, regardless of whether or not it is provable in $\sfRCA_0$. For further discussion of this point, see (Eastaugh 2019: 157, 171–172)[^eastaugh-2019].
 

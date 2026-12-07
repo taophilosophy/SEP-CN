@@ -305,7 +305,7 @@ A variety of QBist and pragmatist views of quantum theory have been proposed sin
 * Fuchs, Christopher A., 2010, “[QBism, the Perimeter of Quantum Bayesianism](https://arXiv.org/abs/1003.5209)”, manuscript at arxiv.org.
 * –––, 2014, “[My Struggles with the Block Universe](https://arxiv.org/abs/1405.2390)”, manuscript at arxiv.org.
 * –––, 2015, “[Nonlocality: A good testbed for QBism](https://www.youtube.com/watch?v=hI0uSmcpg20)” (YouTube, 55:08), *International Workshop: What is Quantum Information?*, Buenos Aires, May 19, 2015.
-* –––, 2018, “[Notwithstanding Bohr, the Reasons for QBism](https://arxiv.org/abs/1705.03483.pdf)”, manuscript at arxiv.org.https://arxiv.org/abs/1705.03483.pdf.
+* –––, 2018, “[Notwithstanding Bohr, the Reasons for QBism](https://arxiv.org/abs/1705.03483.pdf)”, manuscript at arxiv.org.<https://arxiv.org/abs/1705.03483.pdf.>
 * Grassl, Markus, 2021, [Computing Numerical and Exact SIC-POVMs](https://chaos.if.uj.edu.pl/ZOA/files/semianria/chaos/2021_03_29_bis.pdf), unpublished manuscript.
 * Fuchs, Christopher A., & Blake C. Stacey, 2025, “[QBism, Polishing Some Points](https://arxiv.org/abs/2512.14122v1)”, manuscript at arXiv.org.
 * Mermin, N. David, 2016, “[Putting the scientist back into the science](https://phaidra.univie.ac.at/o:360625)” (video, 40:03), Quantum [Un]Speakables II: 50 Years of Bell’s Theorem, June 19, 2014, Austria: Phaidra, Universität Wien.

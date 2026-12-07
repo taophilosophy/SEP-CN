@@ -162,8 +162,9 @@ The other is a requirement that is designed to solve the problem of distal conte
 
 > A sensory-perceptual representation, *R*, in a sensory-perceptual system *S*, has the descriptive content *C is present* and not *Prox-C is present* if:
 >
+>
 > 1. *S* was selected for producing *R*s in response to *C*s and,
-> 2. if *S* was selected for producing *R*s in response to both *C*s and *Prox-C*s, it was selected for producing *R*s in response to *Prox-C*s because this was a means to its producing *R*s in response to *C*s and not *vice-versa* (cf. Neander 2013, 34; 2017, 222)[^neander-2013].
+> 1. if *S* was selected for producing *R*s in response to both *C*s and *Prox-C*s, it was selected for producing *R*s in response to *Prox-C*s because this was a means to its producing *R*s in response to *C*s and not *vice-versa* (cf. Neander 2013, 34; 2017, 222)[^neander-2013].
 
 Note first that clause (1) on its own does not determine suitably distal content because there is a causal chain leading from *C* to *R* and, if the system had been selected for responding to *C*s by producing *R*s, it must also have been selected for responding to the proximal items (the *Prox-C*s) in the causal chain (such as the light reflected from *C*s toward the retina of the eye, in the case of visual perception). There is, however, an asymmetry, to which clause (2) appeals. The system was selected for its disposition to respond to the proximal items because by that means it responded to the more distal items, but the system was not selected for responding to the more distal item because by that means it responded to the more proximal items. This is why *C*, rather than one of the *Prox-C*s, qualifies as the content of *R*.
 
@@ -381,7 +382,7 @@ The authors would like to thank Hannah Altehenger, Marc Artiga, Karl Bergman, Da
 
 [^artiga-2020]: ––– 2020, “Beyond Black Dots and Nutritious Things: A Solution to the Indeterminacy Problem”, *Mind & Language*, DOI: 10.1111/mila.12284
 
-[^artiga-2021]: ––– 2021, “Strong Liberal Representationalism”, *Phenomenology and the Cognitive Sciences*, DOI: https://doi.org/10.1007/s11097-020-09720-z
+[^artiga-2021]: ––– 2021, “Strong Liberal Representationalism”, *Phenomenology and the Cognitive Sciences*, DOI: <https://doi.org/10.1007/s11097-020-09720-z>
 
 [^ayala-1970]: Ayala, F., 1970, “Teleological Explanations in Evolutionary Biology”, *Philosophy of Science*, 37: 1–15.
 
@@ -467,7 +468,7 @@ The authors would like to thank Hannah Altehenger, Marc Artiga, Karl Bergman, Da
 
 [^ganson-2018]: Ganson, T., 2018, “Sensory Malfunctions, Limitations, and Trade-Offs”, *Synthese*, 195: 1705–1713.
 
-[^ganson-2020]: ––– 2020, “A Role for Representations in Inflexible Behavior”, *Biology & Philosophy*, DOI: https://doi.org/10.1007/s10539-020-09756-0
+[^ganson-2020]: ––– 2020, “A Role for Representations in Inflexible Behavior”, *Biology & Philosophy*, DOI: <https://doi.org/10.1007/s10539-020-09756-0>
 
 [^ganson-2021a]: ––– 2021a, “An Alternative to the Causal Theory of Perception”, *Australasian Journal of Philosophy*, 99(4): 683–695.
 
@@ -565,7 +566,7 @@ The authors would like to thank Hannah Altehenger, Marc Artiga, Karl Bergman, Da
 
 [^millikan-2017]: ––– 2017, *Beyond Concepts*, Oxford: Oxford University Press.
 
-[^millikan-2020]: ––– 2020, “Neuroscience and Teleosemantics”, *Synthese*, DOI: https://doi.org/10.1007/s11229-020-02893-9
+[^millikan-2020]: ––– 2020, “Neuroscience and Teleosemantics”, *Synthese*, DOI: <https://doi.org/10.1007/s11229-020-02893-9>
 
 [^nanay-2010]: Nanay, B., 2010, “A Modal Theory of Content,” in *Journal of Philosophy*, 107: 412–431.
 
@@ -615,7 +616,7 @@ The authors would like to thank Hannah Altehenger, Marc Artiga, Karl Bergman, Da
 
 [^pietroski-1992]: Pietroski, P., 1992, “Intentional and Teleological Error”, in *Pacific Philosophical Quarterly*, 73: 267–81.
 
-[^porter-2020]: Porter, B., 2020, “Teleosemantics and Tetrachromacy”, *Biology & Philosophy*, DOI: https://doi.org/10.1007/s10539-019-9732-9
+[^porter-2020]: Porter, B., 2020, “Teleosemantics and Tetrachromacy”, *Biology & Philosophy*, DOI: <https://doi.org/10.1007/s10539-019-9732-9>
 
 [^price-1998]: Price, C., 1998, “Determinate Functions”, in *Noûs*, 32: 54–75.
 

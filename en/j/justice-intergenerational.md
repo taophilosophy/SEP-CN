@@ -688,7 +688,7 @@ Third, it is worth pointing out that there are other reasons for preferring the 
 
 [^partridge-1990]: Partridge, Ernest, 1990, “On the Rights of Future People”, in *Upstream/Downstream. Issues in Environmental Ethics*, Donald Scherer (ed.), Philadelphia: Temple University, 40–66.
 
-[^pirni-2023]: Pirni, Alberto, 2023, “Climate Change and the Motivational Gap", in Pellegrino & Paola 2023: 700-720. https://doi.org/10.1007/978-3-030-16960-2_150-1.
+[^pirni-2023]: Pirni, Alberto, 2023, “Climate Change and the Motivational Gap", in Pellegrino & Paola 2023: 700-720. <https://doi.org/10.1007/978-3-030-16960-2_150-1.>
 
 [^perry-2014]: Perry, Stephen, 2014, “Torts, Rights, and Risk”, in *Philosophical Foundations of the Law of Torts*, John Oberdiek (ed.), Oxford: Oxford University Press, 38–64.
 

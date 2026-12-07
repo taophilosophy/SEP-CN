@@ -63,14 +63,14 @@ Defenders of the cosmological argument from contingency contend that everything 
 As an *a posteriori* argument, the cosmological argument from contingency begins with a fact known by experience, namely, that something contingent, which either could or could not be, exists. We might sketch out a version of the argument as follows.
 
 1. A contingent being (a being such that if it exists, it could have not-existed) exists.
-2. All contingent beings have a fully adequate or complete explanation for their existence.
-3. A contingent being cannot provide an explanation for its own existence.
-4. The fully adequate or complete explanation for the existence of a contingent being must either invoke solely other contingent beings or include a non-contingent (necessary) being.
-5. Contingent beings alone cannot provide the fully adequate or complete explanation for the existence of contingent beings.
-6. Therefore, the fully adequately or complete explanation of the existence of contingent beings must include a non-contingent (necessary) being.
-7. Therefore, a necessary being (a being such that if it exists, it cannot not-exist) exists.
-8. The universe, which is composed only of contingent beings, is contingent.
-9. Therefore, the necessary being is something other than the universe. (For a Thomistic version of this argument, see Siniscalchi 2018: 690–93)[^siniscalchi-2018].
+1. All contingent beings have a fully adequate or complete explanation for their existence.
+1. A contingent being cannot provide an explanation for its own existence.
+1. The fully adequate or complete explanation for the existence of a contingent being must either invoke solely other contingent beings or include a non-contingent (necessary) being.
+1. Contingent beings alone cannot provide the fully adequate or complete explanation for the existence of contingent beings.
+1. Therefore, the fully adequately or complete explanation of the existence of contingent beings must include a non-contingent (necessary) being.
+1. Therefore, a necessary being (a being such that if it exists, it cannot not-exist) exists.
+1. The universe, which is composed only of contingent beings, is contingent.
+1. Therefore, the necessary being is something other than the universe. (For a Thomistic version of this argument, see Siniscalchi 2018: 690–93)[^siniscalchi-2018].
 
 In the argument, steps 1–7 attempt to establish the existence of a necessary (non-contingent) being; steps 8–9 attempt in some way to identify it.
 
@@ -239,10 +239,10 @@ Jerome Gellman argued that the Gale/Pruss conclusion to a being that is not nece
 A second type of cosmological argument, contending for a first or beginning cause of the universe, has a venerable history, especially in the Islamic *mutakalliman* tradition. Although it had numerous defenders through the centuries, it received new life in the recent voluminous writings of William Lane Craig. Craig formulates the *kalām* cosmological argument this way (Craig and Sinclair 2009; Craig and Smith 1993: chap. 1)[^craig-2009][^craig-2009-2][^craig-1993].
 
 1. Everything that begins to exist has a cause of its existence.
-2. The universe began to exist.
-3. Therefore, the universe has a cause of its existence.
-4. No scientific explanation (in terms of physical laws and initial conditions of the universe) can provide a causal account of the origin (very beginning) of the universe, since such are part of the universe.
-5. Therefore, the cause must be personal (explanation is given in terms of a non-natural, personal agent).[^note-2]
+1. The universe began to exist.
+1. Therefore, the universe has a cause of its existence.
+1. No scientific explanation (in terms of physical laws and initial conditions of the universe) can provide a causal account of the origin (very beginning) of the universe, since such are part of the universe.
+1. Therefore, the cause must be personal (explanation is given in terms of a non-natural, personal agent).[^note-2]
 
 The *kalām* argument has been the subject of much recent debate, only some of which can be summarized here. (For greater bibliographic detail, see Craig and Sinclair 2009 and Copan and Craig, eds. 2017 & 2019.)[^copan-2017][^craig-2009][^craig-2009-2]
 
@@ -283,8 +283,8 @@ At the same time, it should be recognized that showing that indeterminacy is a r
 In defense of premise 2, Craig develops both *a priori* and *a posteriori* arguments. His primary *a priori* argument is
 
 1. An actual infinite cannot exist.
-2. A beginningless temporal series of events is an actual infinite.
-3. Therefore, a beginningless temporal series of events cannot exist.
+1. A beginningless temporal series of events is an actual infinite.
+1. Therefore, a beginningless temporal series of events cannot exist.
 
 Since conclusion 8 follows validly, if premises 6 and 7 are true, the argument is sound. In defense of premise 6, he defines an actual infinite as a determinate totality that occurs when a part of a system can be put into a one-to-one correspondence with the entire system (Craig and Sinclair 2009: 104)[^craig-2009][^craig-2009-2]. Craig argues that if actual infinites that neither increase nor decrease in the number of members they contain really were to exist, absurd consequences would result. For example, imagine a library with an actually infinite number of books. Suppose that the library also contains an infinite number of red and an infinite number of black books, so that for every red book there is a black book, and vice versa. It follows that the library contains as many red books as the total books in its collection and as many red books as red and black books combined. However, this is absurd; in reality the subset cannot be equivalent to the entire set. Likewise, in a real library by removing a certain number of books we reduce the overall collection. However, if infinites are actual, a library with an infinite number of books would not be reduced in size at all by removal of any number of books (short of all of them) (Craig and Smith 1993: 11–16)[^craig-1993]. The absurdities resulting from attempting to apply basic arithmetical operations, functional in the real world, to infinites suggest that although actual infinites can have an ideal existence, they cannot really exist.
 
@@ -335,8 +335,8 @@ Cohen (2015: 177)[^cohen-2015] continues Morriston’s argument, insisting that 
 Craig’s second argument addresses the question whether one can achieve an actual infinite by successive addition.
 
 1. The temporal series of events is a collection formed by successive addition.
-2. A collection formed by successive synthesis is not an actual infinite.
-3. Therefore, the temporal series of events cannot be an actual infinite (Craig 1979: 103; Craig and Sinclair 2009, 117)[^craig-1979][^craig-2009][^craig-2009-2].
+1. A collection formed by successive synthesis is not an actual infinite.
+1. Therefore, the temporal series of events cannot be an actual infinite (Craig 1979: 103; Craig and Sinclair 2009, 117)[^craig-1979][^craig-2009][^craig-2009-2].
 
 The collection of historical events is formed by successively adding events, one following another. The events occur over a period of time as the series continues to acquire new members. Even were an actual infinite possible, it could not be realized by successive addition; in adding finite events to the series, no matter how many events are added, even to infinity, the series remains finite and only potentially infinite (Craig and Sinclair 2009: 118)[^craig-2009][^craig-2009-2].
 
@@ -347,11 +347,11 @@ That one cannot arrive at an actual infinite when one starts from now or any giv
 Morriston reframes the successive-addition-from-the-past defense of the *kalām* as follows (renumbered) (2021: 70).
 
 1. If the past had no beginning, then there would have been a beginningless series of discrete past events.
-2. Any such series is formed by successive addition in the sense that, as time passes, fresh events are successively added to those that have already occurred.
-3. A beginningless series would be an actual infinite (since its members could be placed in a one-to-one correspondence with the natural numbers).
-4. But no series formed by successive addition can be actually infinite.
-5. Therefore, a beginningless series is impossible. [From 13, 14, and 15]
-6. Therefore, the past had a beginning. [From 12 and 16]
+1. Any such series is formed by successive addition in the sense that, as time passes, fresh events are successively added to those that have already occurred.
+1. A beginningless series would be an actual infinite (since its members could be placed in a one-to-one correspondence with the natural numbers).
+1. But no series formed by successive addition can be actually infinite.
+1. Therefore, a beginningless series is impossible. [From 13, 14, and 15]
+1. Therefore, the past had a beginning. [From 12 and 16]
 
 As Morrison (2021: 72–73) points out, premise 15 does not trade on whether an actual infinite is possible. Rather, it trades on whether an actually infinite series can be formed by successive addition, which he, contrary to Craig, believes is possible because each future event can be paired with a natural number that either has been or will have been counted. And the series of natural numbers is infinite. But why is 15 true?
 
@@ -560,8 +560,8 @@ Hence, for those already committed to believing in the supernatural, the cosmolo
 * Craig, William Lane, papers and videos on the cosmological argument:
 * [Defense of the *kalām* argument](http://www.reasonablefaith.org/in-defense-of-the-kalam-cosmological-argument).
 * [Reply to Oppy](http://www.reasonablefaith.org/graham-oppy-on-the-kalam-cosmological-argument).
-* [Existence of God: Writings](https://www.reasonablefaith.org/writings/scholarly-writings/the-existence-of-god/). In www.ReasonableFaith.org
-* [Existence of God: Media](https://www.reasonablefaith.org/videos). In www.ReasonableFaith.org
+* [Existence of God: Writings](https://www.reasonablefaith.org/writings/scholarly-writings/the-existence-of-god/). In <www.ReasonableFaith.org>
+* [Existence of God: Media](https://www.reasonablefaith.org/videos). In <www.ReasonableFaith.org>
 * Oppy, Graham, [Cosmology and the Cosmological Argument](http://www.infidels.org/library/modern/graham_oppy/).
 * Rutten, Emanuel, 2012, [*A Critical Assessment of Contemporary Cosmological Arguments: Toward a Renewed Case for Theism*](http://www.gjerutten.nl/TowardsARenewedCaseForTheism_ERutten.pdf), Amsterdam.
 * Smith, Quentin, et al, [Critiques of the cosmological argument](http://www.infidels.org/library/modern/nontheism/atheism/cosmological.html).
@@ -710,7 +710,7 @@ Hence, for those already committed to believing in the supernatural, the cosmolo
 
 [^leftow-2012]: Leftow, Brian, 2012, *God and Necessity*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199263356.001.0001
 
-[^leibniz-1714]: Leibniz, Gottfried, 1714, *The Monadology*, Pittsburgh, PA: University of Pittsburgh Press, 1991. [[ Leibniz 1714 available online](http://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf)]
+[^leibniz-1714]: Leibniz, Gottfried, 1714, *The Monadology*, Pittsburgh, PA: University of Pittsburgh Press, 1991. [[Leibniz 1714 available online](http://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf)]
 
 [^leibniz-1965]: –––, 1965, *On the Ultimate Origination of the Universe*, in *Monadology and Other Philosophical Essays*, Paul Schreker and Anne Schreker, (trans.), Indianapolis: Bobbs-Merrill,
 
@@ -796,7 +796,7 @@ Hence, for those already committed to believing in the supernatural, the cosmolo
 
 [^park-2016]: Park, John J., 2016, “The Kalām Cosmological Argument, the Big Bang, and Atheism”, *Acta Analytica*, 31: 323–335. doi:10.1007/s12136-015-0273-9
 
-[^pearson-2025]: Pearson, Ezzy, Nov. 4, 2025, “We Might Finally Know What Came before the Big Bang”, *BBC Science Focus*, https://www.sciencefocus.com/space/big-bounce-expansion-cosmology. Retrieved Nov. 8, 2025.
+[^pearson-2025]: Pearson, Ezzy, Nov. 4, 2025, “We Might Finally Know What Came before the Big Bang”, *BBC Science Focus*, <https://www.sciencefocus.com/space/big-bounce-expansion-cosmology.> Retrieved Nov. 8, 2025.
 
 [^plantinga-1967]: Plantinga, Alvin, 1967, *God and Other Minds*, Ithaca: Cornell University Press.
 
@@ -846,7 +846,7 @@ Hence, for those already committed to believing in the supernatural, the cosmolo
 
 [^rutten-2012]: Rutten, Gerardus Johannes Emanuel, 2012, *Towards a Renewed Case for Theism: A Critical Assessment of Contemporary Cosmological Arguments*, Amsterdam: Vrije Universiteit. [[Rutten 2012 available online](https://docs.google.com/file/d/0B7SKlRTfkUieTjQtNjNZaWpmMVU/edit)]
 
-[^schmid-2023]: Schmid, Joseph C. and Alex Malpass, 2023, “Branching Actualism and Cosmological Arguments”, *Philosophical Studies*, 180: 1951–73. https://doi.org/10.1007/s11098-023-01958-y
+[^schmid-2023]: Schmid, Joseph C. and Alex Malpass, 2023, “Branching Actualism and Cosmological Arguments”, *Philosophical Studies*, 180: 1951–73. <https://doi.org/10.1007/s11098-023-01958-y>
 
 [^scotus-1964]: Scotus, John Duns, [c. 1300] 1964, *Ordinatio*, in *Philosophical Writings: A Selection*, Allan Wolter (trans.), Indianapolis: Bobbs-Merrill, 1964.
 

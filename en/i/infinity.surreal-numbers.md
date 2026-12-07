@@ -11,13 +11,13 @@ Conway’s construction of surreal numbers (1976) is summarized in the following
 We then make the following definitions:
 
 1. $x \ge y$ iff no $x^R \le y$ and $x \le$ no $y^L$. (Following our convention, the right-hand side says that no element of $x$’s right set is $\le y$, and $x$ is $\le$ no element of $y$’s left set.)
-2. $x \le y \text{ iff } y \ge x$
-3. $x = y \text{ iff } x \ge y \text{ and } y \ge x$
-4. $x \gt y \text{ iff } x \ge y \text{ and not } y \ge x$
-5. $x + y = \{x^L + y, x + y^L|x^R + y, x + y^R\}$
-6. $-x = \{-x^R|-x^L\}$
-7. $xy = \{x^L y + xy^L - x^L y^L, x^R y + xy^R - x^R y^R |$ $x^L y + xy^R - x^L y^R, x^R y + xy^L - x^R y^L\}$
-8. for any non-zero $x$, we can find $$\begin{align} y = \{0, [1 + &(x^R - x)y^L]/x^R, [1 + (x^L - x)y^R]/x^L |\\ &[1 + (x^L -x)y^L]x^L, [1 + (x^R - x)]y^R]/x^R\} \end{align}$$ such that $xy=1$
+1. $x \le y \text{ iff } y \ge x$
+1. $x = y \text{ iff } x \ge y \text{ and } y \ge x$
+1. $x \gt y \text{ iff } x \ge y \text{ and not } y \ge x$
+1. $x + y = \{x^L + y, x + y^L|x^R + y, x + y^R\}$
+1. $-x = \{-x^R|-x^L\}$
+1. $xy = \{x^L y + xy^L - x^L y^L, x^R y + xy^R - x^R y^R |$ $x^L y + xy^R - x^L y^R, x^R y + xy^L - x^R y^L\}$
+1. for any non-zero $x$, we can find $$\begin{align} y = \{0, [1 + &(x^R - x)y^L]/x^R, [1 + (x^L - x)y^R]/x^L |\\ &[1 + (x^L -x)y^L]x^L, [1 + (x^R - x)]y^R]/x^R\} \end{align}$$ such that $xy=1$
 
 We may construct the surreal numbers in successive stages (or on successive “days”, as Conway puts it), and regard them generally as pairs of sets of previously constructed surreal numbers. This is not circular, as at the first stage (“day”) we can help ourselves to a pair of *empty* sets. Taking $L=R=\emptyset$ gives us $\{\emptyset|\emptyset\}$, abbreviated $\{|\}$. We identify this with 0. And away we go:
 

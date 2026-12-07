@@ -172,16 +172,18 @@ In the context of this analysis, we might also say a word about the doctrine of 
 Ibn Gabirol can be seen as offering us a revised version of the Neoplatonic great chain of being, adding an emphasis on Will, matter and form (and, in light of section 5, we might say a number of levels of matters and forms). With other Jewish Neoplatonists (see Isaac Israeli for example), Ibn Gabirol also envisions not one but three World Souls, and a Universal Intellect which he describes in his *Keter Malkhut* [*Kingdom's Crown*] as “the Sphere of Intellect” (in his Hebrew, *galgal ha-sâkhel*), an odd and creative locution which blurs astronomical and metaphysical conceptions: generally the languages of “sphere” and “intellect” do not mix, the former referring to the celestial realm, and the latter referring to something well beyond the celestial realm. To these Neoplatonic layers of Intellect and Souls, and following mostly in the spirit of astronomy of his day (with the exception, that is, of his positing Intellect as a so-called “10ᵗʰ sphere” in contrast to the more accepted Ptolemaic system of 9 spheres; see Tanenbaum 1996 and Loewe 1979)[^loewe-1979][^tanenbaum-1996], Ibn Gabirol also envisions a hierarchy of star fields and planetary orbs, a cosmic picture which he lays out in great detail in his *Keter Malkhut* poem. Moving from God outward, we find the layers as follows:
 
 > (God)
-> 10. “Sphere of Intellect” (*galgal ha-sêkhel*) (cantos 24–25)
-> 9. Encompassing Sphere (canto 23)
-> 8. Zodiac / Fixed Stars (cantos 21–22)
-> 7. Saturn (canto 20)
-> 6. Jupiter (canto 19)
-> 5. Mars (canto 18)
-> 4. Sun (cantos 15–17)
-> 3. Venus (canto 14)
-> 2. Mercury (canto 13)
+>
+> 1. “Sphere of Intellect” (*galgal ha-sêkhel*) (cantos 24–25)
+> 1. Encompassing Sphere (canto 23)
+> 1. Zodiac / Fixed Stars (cantos 21–22)
+> 1. Saturn (canto 20)
+> 1. Jupiter (canto 19)
+> 1. Mars (canto 18)
+> 1. Sun (cantos 15–17)
+> 1. Venus (canto 14)
+> 1. Mercury (canto 13)
 > 1. Moon (cantos 11–12)
+>
 > (Earth)
 
 Above even the “Sphere of Intellect” is the Divine Throne, which we know from the *Fons Vitae* refers to pure universal matter “between” God and Intellect (on matter as Throne, see *Fons Vitae* 5.42, p. 335, lines 23–4; for a great diagram see Loewe 1989, p. 114)[^loewe-1989].
@@ -308,33 +310,33 @@ Aside from Ibn Gabirol's technical prowess as a poet, it is worth noting that Ib
 
 [^for-1958]: For Arabic fragments of *Fons Vitae*, see main bibliography: Pines 1958/77 and Fenton 1976.
 
-[^ibn-gabirol-1892]: 1892. *Avencebrolis (Ibn Gabirol) Fons Vitae, ex Arabico in Latinum Translatus ab Johanne Hispano et Dominico Gundissalino*, edited by Baeumker. Münster. In *Beiträge zur Geschichte der Philosophie des Mittelalters, Texte und Untersuchungen*, edited by Baeumker and Hertling. Münster. Contains the Latin text of the *Fons Vitae* as translated from Arabic in the 12ᵗʰ century by Dominicus Gundissalinus and John of Spain
+[^ibn-gabirol-1892]: 1892\. *Avencebrolis (Ibn Gabirol) Fons Vitae, ex Arabico in Latinum Translatus ab Johanne Hispano et Dominico Gundissalino*, edited by Baeumker. Münster. In *Beiträge zur Geschichte der Philosophie des Mittelalters, Texte und Untersuchungen*, edited by Baeumker and Hertling. Münster. Contains the Latin text of the *Fons Vitae* as translated from Arabic in the 12ᵗʰ century by Dominicus Gundissalinus and John of Spain
 
-[^ibn-gabirol-1950]: 1950. *La source de vie; livre III*, translated with commentary by Fernand Brunner. Paris: Librairie Philosophique J. Vrin. French translation of book three of the *Fons Vitae*, with commentary by Brunner.
+[^ibn-gabirol-1950]: 1950\. *La source de vie; livre III*, translated with commentary by Fernand Brunner. Paris: Librairie Philosophique J. Vrin. French translation of book three of the *Fons Vitae*, with commentary by Brunner.
 
-[^ibn-gabirol-1954]: 1954. *Fountain of Life*, translated by A. B. Jacob. Philadelphia. This is a full English translation of the *Fons* *Vitae*, but its idiosyncratic terminology greatly obscures philosophical points in the text (e.g. matter and form are translated as “material and structure”).
+[^ibn-gabirol-1954]: 1954\. *Fountain of Life*, translated by A. B. Jacob. Philadelphia. This is a full English translation of the *Fons* *Vitae*, but its idiosyncratic terminology greatly obscures philosophical points in the text (e.g. matter and form are translated as “material and structure”).
 
-[^ibn-gabirol-1962]: 1962. *Ozar Ha-Mahshavah shel Ha-Yahadut*, edited by Abraham Sifroni. Israel: Mosad Ha-Rav Kuk. This volume includes a contemporary Hebrew translation by Blovstein of the Latin Baeumker text (see pp. 3–432): *Rabbi Shlomo ben Gabirol, Sefer Meqor Hayyim*, translated [into Hebrew from Latin] by Yaakov Blovstein.
+[^ibn-gabirol-1962]: 1962\. *Ozar Ha-Mahshavah shel Ha-Yahadut*, edited by Abraham Sifroni. Israel: Mosad Ha-Rav Kuk. This volume includes a contemporary Hebrew translation by Blovstein of the Latin Baeumker text (see pp. 3–432): *Rabbi Shlomo ben Gabirol, Sefer Meqor Hayyim*, translated [into Hebrew from Latin] by Yaakov Blovstein.
 
 [^ibn-gabirol-1962-2]: 1962/2008. *The Fountain of Life*, (Book 3), translated by Henry E. Wedeck. New York: Philosophical Library. [Reprinted as *Solomon Ibn Gabirol, The Fountain of Life*. Bibliobazaar, 2008.]
 
 [^ibn-gabirol-1853]: 1853/1955. *Extraits de la source de vie de Salomon Ibn Gebirol*. In Solomon Munk, *Mélanges de Philosophie Juive et Arabe*. Paris: Chez A. Franck, Libraire. (Reprinted Paris, 1955). Contains text of Falaquera's 13ᵗʰ century Hebrew summary of the *Fons Vitae*, as well as Munk's French translation and commentary.
 
-[^ibn-gabirol-1962-3]: 1962. *Ozar Ha-Mahshavah shel Ha-Yahadut*, edited by Abraham Sifroni. Israel: Mosad Ha-Rav Kuk. The volume includes Shem Tov ibn Falaquera's 13th century Hebrew summary translation of the original Arabic text; see pp. 433–532.
+[^ibn-gabirol-1962-3]: 1962\. *Ozar Ha-Mahshavah shel Ha-Yahadut*, edited by Abraham Sifroni. Israel: Mosad Ha-Rav Kuk. The volume includes Shem Tov ibn Falaquera's 13th century Hebrew summary translation of the original Arabic text; see pp. 433–532.
 
-[^ibn-gabirol-2001]: 2001. *Shelomoh ibn Gabirol, Fons Vitae*, by Roberto Gatti. Genova: Il Melangolo. A new edition of Falaquera's 13ᵗʰ century Hebrew summary of the *Fons Vitae* (based on new manuscripts not used by Munk) and Italian translation.
+[^ibn-gabirol-2001]: 2001\. *Shelomoh ibn Gabirol, Fons Vitae*, by Roberto Gatti. Genova: Il Melangolo. A new edition of Falaquera's 13ᵗʰ century Hebrew summary of the *Fons Vitae* (based on new manuscripts not used by Munk) and Italian translation.
 
-[^ibn-gabirol-2008]: 2008. “Solomon Ibn Gabirol and Shem Tov b. Joseph Falaquera, *Excerpts from ‘The Source of Life*’ ”, in *Medieval Jewish Philosophical Writings*, edited by Charles Manekin. Cambridge: Cambridge University Press, pp. 23–87. English translation of selections of Falaquera's Hebrew excerpts by Charles Manekin.
+[^ibn-gabirol-2008]: 2008\. “Solomon Ibn Gabirol and Shem Tov b. Joseph Falaquera, *Excerpts from ‘The Source of Life*’ ”, in *Medieval Jewish Philosophical Writings*, edited by Charles Manekin. Cambridge: Cambridge University Press, pp. 23–87. English translation of selections of Falaquera's Hebrew excerpts by Charles Manekin.
 
-[^mibhar-1601]: 1484. *Mibhar ha-Peninim* (*Choice of Pearls: Maxims, Proverbs, and Moral Reflections*) [microform]. Soncino (Italian books before 1601); roll 352, item 5; Cambridge, Mass., General Microfilm Co.
+[^mibhar-1601]: 1484\. *Mibhar ha-Peninim* (*Choice of Pearls: Maxims, Proverbs, and Moral Reflections*) [microform]. Soncino (Italian books before 1601); roll 352, item 5; Cambridge, Mass., General Microfilm Co.
 
-[^ibn-gabirol-1925]: 1925. *Solomon Ibn Gabirol's Choice of Pearls* (Library of Jewish Classics, Volume IV), translated from the Hebrew with introduction and annotation, A. Cohen (trans.). New York: Bloch Publishing Co., Inc., 1925.
+[^ibn-gabirol-1925]: 1925\. *Solomon Ibn Gabirol's Choice of Pearls* (Library of Jewish Classics, Volume IV), translated from the Hebrew with introduction and annotation, A. Cohen (trans.). New York: Bloch Publishing Co., Inc., 1925.
 
-[^ibn-gabirol-1947]: 1947. *Sefer Mivhar ha-Peninim*. A. Habermann, (ed.), Jerusalem: Sifriyat haPo'alim.
+[^ibn-gabirol-1947]: 1947\. *Sefer Mivhar ha-Peninim*. A. Habermann, (ed.), Jerusalem: Sifriyat haPo'alim.
 
-[^ibn-gabirol-1962-4]: 1962. *Ozar Ha-Mahshavah shel Ha-Yahadut*, edited by Abraham Sifroni. Israel: Mosad Ha-Rav Kuk. Contains contemporary Hebrew translation by Bar-On of the Arabic text; see second half of the volume after p. 549 (i.e. after the Blovstein and the Falaquera Hebrew translations of *Fons Vitae*), pagination starts again from p. 1; see pp. 1–112. Also contains Hebrew translation of Ibn Tibbon; see third section of the volume after the Bar-On translation; pagination starts again from p. 1; see pp. 1–85.
+[^ibn-gabirol-1962-4]: 1962\. *Ozar Ha-Mahshavah shel Ha-Yahadut*, edited by Abraham Sifroni. Israel: Mosad Ha-Rav Kuk. Contains contemporary Hebrew translation by Bar-On of the Arabic text; see second half of the volume after p. 549 (i.e. after the Blovstein and the Falaquera Hebrew translations of *Fons Vitae*), pagination starts again from p. 1; see pp. 1–112. Also contains Hebrew translation of Ibn Tibbon; see third section of the volume after the Bar-On translation; pagination starts again from p. 1; see pp. 1–85.
 
-[^ibn-gabirol-1966]: 1966. *The Improvement of the Moral Qualities*, Columbia University Oriental Studies, Vol. I, Stephen S. Wise (trans.). New York: AMS Press. Arabic text and English translation of Gabirol's *Sefer Tiqun Midot ha-Nefesh*
+[^ibn-gabirol-1966]: 1966\. *The Improvement of the Moral Qualities*, Columbia University Oriental Studies, Vol. I, Stephen S. Wise (trans.). New York: AMS Press. Arabic text and English translation of Gabirol's *Sefer Tiqun Midot ha-Nefesh*
 
 [^note-2001]: (Note: For some editions of Ibn Gabirol's poetry in English translation, see main bibliography: Cole 2001, Gluck 2003, Lewis 1961, Scheindlin 1986 and 1991.)
 
@@ -360,9 +362,9 @@ Aside from Ibn Gabirol's technical prowess as a poet, it is worth noting that Ib
 
 [^proclus-nd-2]: Proclus, *De Philosophia Chaldaica*:
 
-[^ibn-gabirol-1971]: 1971. *De Philosophia Chaldaica*, ed. É. des Places. Paris (Oracles Chaldaïques, text établi et traduit, pp. 202–12)
+[^ibn-gabirol-1971]: 1971\. *De Philosophia Chaldaica*, ed. É. des Places. Paris (Oracles Chaldaïques, text établi et traduit, pp. 202–12)
 
-[^ibn-gabirol-1988]: 1988. *The exhortation to philosophy. Including the Letters of Iamblichus and Proclus' commentary on the Chaldean oracles*. Iamblichus, Johnson, T. M., Neuville, S., & Proclus. [EST: *De philosophia Chaldaica* <engl.>]. Grand Rapids, Mich: Phanes Press.
+[^ibn-gabirol-1988]: 1988\. *The exhortation to philosophy. Including the Letters of Iamblichus and Proclus' commentary on the Chaldean oracles*. Iamblichus, Johnson, T. M., Neuville, S., & Proclus. [EST: *De philosophia Chaldaica* <engl.>]. Grand Rapids, Mich: Phanes Press.
 
 [^simplicius-1882]: Simplicius, 1882. *Simplicii in Aristotelis Physicorum libros quattuor priores commentaria*, edited by Herman Diels. Berlin.
 

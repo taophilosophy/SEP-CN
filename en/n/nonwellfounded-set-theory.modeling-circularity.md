@@ -45,7 +45,7 @@ Now we first of all want to reformulate this in terms of coalgebras. We fix *S* 
 > | ----------- | - | ---------------------------- |
 > | Δ(*f*, *g*) | = | ((id<sub>*S*</sub> × *g*), ((id<sub>*S*</sub> × *f*)) |
 
-In these terms, we can say that a type space is a coalgebra of Δ on *C*. Further, every morphism between type spaces preserves the modal language of probabilistic belief which we discussed in [ our earlier supplement on universal Harsanyi type spaces](nonwellfounded-set-theory.harsanyi-type-spaces.md). In fact, these coalgebra morphisms had been considered in the literature earlier, before the connection to coalgebra was realized. Similarly, the matter of constructing a universal type space had been re-cast into that of constructing a final coalgebra (but not under that exact name) for Δ on *C*.
+In these terms, we can say that a type space is a coalgebra of Δ on *C*. Further, every morphism between type spaces preserves the modal language of probabilistic belief which we discussed in [our earlier supplement on universal Harsanyi type spaces](nonwellfounded-set-theory.harsanyi-type-spaces.md). In fact, these coalgebra morphisms had been considered in the literature earlier, before the connection to coalgebra was realized. Similarly, the matter of constructing a universal type space had been re-cast into that of constructing a final coalgebra (but not under that exact name) for Δ on *C*.
 
 Most efforts to find such a final coalgebra had gone proceeded along a well-worn path of *finality via infinite iteration*. Categorically, this means taking an ωᵒᵖ-limit of the sequence obtained by iterating the functor, beginning with a final object. However, this functor Δ lacks some properties needed to make this construction work. The breakthrough came in Heifetz and Samet (1998). The point is that one can take the idea seriously that final coalgebras are like the records of possible observations of a system. Taking the idea seriously means that in the absence of a known final coalgebra, one may attempt to construct one out of the theories of all points in all coalgebras. The pleasant surprise is that this works. From the point of view of this entry, this suggests that the chart of dualities might be of some help in solving mathematical problems. The construction of Heifetz and Samet (1998) was generalized to the coalgebraic setting in Moss and Viglizzo (2006).
 
@@ -66,8 +66,8 @@ It is the second kind of cia examples which connect our topic to fractal sets. W
 A *metric space* is a pair (*X*, *d*) where *X* is a set, and *d*   :  *X* × *X* → *R* has the following distance-like properties:
 
 1. *d*(*x*, *y*) = 0 iff *x* = *y*.
-2. *d*(*x*, *y*) = *d*(*y*, *x*).
-3. *d*(*x*, *z*) ≤ *d*(*x*, *y*) + *d*(*y*, *z*).
+1. *d*(*x*, *y*) = *d*(*y*, *x*).
+1. *d*(*x*, *z*) ≤ *d*(*x*, *y*) + *d*(*y*, *z*).
 
 A sequence *x*₀, *x*₁, *x*₂, … *converges to* *y* if for every ε > 0 there is some natural number *n* such that for all *m* > *n*, *d*(*x*ₙ, *y*) < ε. A *Cauchy sequence* in *X* is a sequence of points with the property that for every ε > 0 there is some number *N* such that for *m*, *n* > *N*, *d*(*x*<sub>*m*</sub>, *x*<sub>*n*</sub>) < ε. A metric space is *complete* if every Cauchy sequence in it has a limit; this limit is then unique.
 

@@ -259,10 +259,10 @@ Augustine’s view in this debate was codified by the Councils of Carthage (418)
 In what follows, I will follow Jesse Couenhoven, who argues that Augustine’s doctrine of original sin has five parts and distinguishes between them as follows:
 
 1. the primal sin;
-2. the participation of the rest of the human race (except Jesus and, in some traditions, Mary) in that sin because of their solidarity with those who committed the first human sin;
-3. involuntary and inherited common guilt that all humans (again except Jesus and, in some traditions, Mary) are subject to because of that solidarity;
-4. penalty to human nature because of the primal sin; and
-5. the transmission of inherited sin and its penalty. (Couenhoven 2013: 46; for slightly different categorizations, see Blocher 1997 and Crisp 2019: chapter 7)[^blocher-1997][^couenhoven-2013][^crisp-2019]
+1. the participation of the rest of the human race (except Jesus and, in some traditions, Mary) in that sin because of their solidarity with those who committed the first human sin;
+1. involuntary and inherited common guilt that all humans (again except Jesus and, in some traditions, Mary) are subject to because of that solidarity;
+1. penalty to human nature because of the primal sin; and
+1. the transmission of inherited sin and its penalty. (Couenhoven 2013: 46; for slightly different categorizations, see Blocher 1997 and Crisp 2019: chapter 7)[^blocher-1997][^couenhoven-2013][^crisp-2019]
 
 Of these, (1) has already been dealt with above in section 2.1. (2) is a claim about the scope of those who are affected by original sin, and in what follows I will assume the restriction that excludes Jesus and, in Catholicism and parts of the Orthodox tradition, his mother Mary. I address claims (3) and (4) respectively in section 4.3 and section 4.4. Other than noting that there are a range of options regarding how original sin (which is sometimes referred to as hereditary sin, or *erbsünde* in Germanic languages) is transmitted, ranging from Augustine’s view that this transmission occurs via semen as part of sexual intercourse to its occurring through participation in sinful human community (see Couenhoven 2013: chapter 7)[^couenhoven-2013], I will not focus on claim (5) either in what follows.
 
@@ -462,7 +462,7 @@ where that participation is part of our inheritance thorough social solidarity w
 * [Sin](https://www.newadvent.org/cathen/14004b.htm), in the *Catholic Encyclopedia*.
 * [Bibliography on Sin](https://philpapers.org/browse/sin) at philpapers.org.
 * [Bibliography on Evil](https://philpapers.org/browse/evil) at philpapers.org.
-* [Why Talk About Structural Sin?](https://www.thepublicdiscourse.com/2019/01/48918/), at www.thepublicdiscourse.com.
+* [Why Talk About Structural Sin?](https://www.thepublicdiscourse.com/2019/01/48918/), at <www.thepublicdiscourse.com.>
 
 ## Related Entries
 

@@ -23,9 +23,9 @@ To capture the complexity of Diderot’s *philosophie* as philosophy, this artic
 Diderot’s long, varied, and eventful life can be presented in four distinct phases:
 
 1. a period of maturation amidst struggle in the 1730s–40s as the impoverished young Diderot sought to establish himself as a writer in Old Regime Paris through the pursuit of the highly precarious vocation of writing and publishing;
-2. a period of intellectual ascent after 1749 as Diderot used the new financial stability and intellectual notoriety acquired by editing the *Encyclopédie* to build a base for his mature career as an Enlightenment writer, critic, and *philosophe;*;
-3. a period of intellectual celebrity as the new freedom brought about by the completion of the *Encyclopédie* in 1765 allowed Diderot to produce some of his most important, if often unpublished, work;
-4. a twilight period begun in 1773 after his financial burdens were fully eliminated through Empress Catherine the Great of Russia’s lucrative patronage, when Diderot brought to completion the wider philosophical program established earlier, with an additional dimension of political radicalism.
+1. a period of intellectual ascent after 1749 as Diderot used the new financial stability and intellectual notoriety acquired by editing the *Encyclopédie* to build a base for his mature career as an Enlightenment writer, critic, and *philosophe;*;
+1. a period of intellectual celebrity as the new freedom brought about by the completion of the *Encyclopédie* in 1765 allowed Diderot to produce some of his most important, if often unpublished, work;
+1. a twilight period begun in 1773 after his financial burdens were fully eliminated through Empress Catherine the Great of Russia’s lucrative patronage, when Diderot brought to completion the wider philosophical program established earlier, with an additional dimension of political radicalism.
 
 ### 1.1 Years of Formation and Struggle (1713–1749)
 
@@ -531,7 +531,7 @@ The authors wish to thank Daniel Brewer, Andrew Curran, Kate Tunstall, and John 
 
 [^bourdin-1998]: Bourdin, Jean-Claude, 1998, *Diderot. Le matérialisme*, Paris: PUF.
 
-[^bourdin-2003]: –––, 2003, “Du *Rêve de d’Alembert* aux *Éléments de physiologie.* Discours scientifique et discours spéculatif dans *Le Rêve de d’Alembert*”, *Recherches sur Diderot et l’Encyclopédie*, 34: 45–69. doi:https://doi.org/10.4000/rde.153
+[^bourdin-2003]: –––, 2003, “Du *Rêve de d’Alembert* aux *Éléments de physiologie.* Discours scientifique et discours spéculatif dans *Le Rêve de d’Alembert*”, *Recherches sur Diderot et l’Encyclopédie*, 34: 45–69. doi:<https://doi.org/10.4000/rde.153>
 
 [^bourdin-2008]: –––, 2008, “Diderot métaphysicien. Le possible, le nécessaire et l’aléatoire”, *Archives de philosophie*, 71(1): 17–36. doi:10.3917/aphi.711.0013
 
@@ -567,7 +567,7 @@ The authors wish to thank Daniel Brewer, Andrew Curran, Kate Tunstall, and John 
 
 [^giglioni-2022]: Giglioni, Guido, 2022, “The Barnacled Conatus, or The Power of Self-Preservation in England Before and After Spinoza”, in *Spinoza en Angleterre: sciences et réflexions sur les sciences*, Pierre-François Moreau, Andrea Sangiacomo and Luisa Simonutti (eds.), Brepols: Turnhout, 47–62.
 
-[^glauser-1999]: Glauser, Richard, 1999, “Diderot et le problème de Molyneux”, *Les Études Philosophiques*, (3): 383–410. http://www.jstor.org/stable/20849277
+[^glauser-1999]: Glauser, Richard, 1999, “Diderot et le problème de Molyneux”, *Les Études Philosophiques*, (3): 383–410. <http://www.jstor.org/stable/20849277>
 
 [^hobson-2011]: Hobson, Marian, 2011, *Diderot and Rousseau: Networks of Enlightenment*, Kate E.Tunstall and Caroline Warman (ed./trans.), Oxford: Voltaire Foundation.
 
@@ -601,7 +601,7 @@ The authors wish to thank Daniel Brewer, Andrew Curran, Kate Tunstall, and John 
 
 [^moreau-2022]: Moreau, Pierre-François, Andrea Sangiacomo and Luisa Simonutti (eds.), 2022, *Spinoza en Angleterre. Sciences et réflexions sur les sciences*, Turnhout: Brepols
 
-[^nicoglou-2017]: Nicoglou, Antonine and Charles Wolfe (eds.), 2017, *Sketches for a Conceptual History of Epigenesis*, special issue of *History and Philosophy of the Life Sciences* 40. https://link.springer.com/collections/hegdfgdfce
+[^nicoglou-2017]: Nicoglou, Antonine and Charles Wolfe (eds.), 2017, *Sketches for a Conceptual History of Epigenesis*, special issue of *History and Philosophy of the Life Sciences* 40. <https://link.springer.com/collections/hegdfgdfce>
 
 [^pépin-2012]: Pépin, François, 2012, *La Philosophie expérimentale de Diderot et la chimie* (Histoire et philosophie des sciences 4), Paris: Classiques Garnier.
 
@@ -629,7 +629,7 @@ The authors wish to thank Daniel Brewer, Andrew Curran, Kate Tunstall, and John 
 
 [^shank-2008]: Shank, John Bennett, 2008, *The Newton Wars and the Beginning of the French Enlightenment*, Chicago: University of Chicago Press.
 
-[^springborg-2016]: Springborg, Patricia and Falk Wunderlich (eds.), 2016, *Varieties of Early Modern Materialism*, special issue of *British Journal for the History of Philosophy*, 24(5). https://www.tandfonline.com/toc/rbjh20/24/5
+[^springborg-2016]: Springborg, Patricia and Falk Wunderlich (eds.), 2016, *Varieties of Early Modern Materialism*, special issue of *British Journal for the History of Philosophy*, 24(5). <https://www.tandfonline.com/toc/rbjh20/24/5>
 
 [^stalnaker-2010]: Stalnaker, Joanna, 2010, *The Unfinished Enlightenment. Description in the Age of the Encyclopedia*, Ithaca, NY: Cornell University Press.
 

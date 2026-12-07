@@ -187,7 +187,7 @@ Initial work on these entries was supported by a fellowship from Stanford Humani
 
 [^augustine-1973]: Augustine, Selections in *Philosophy in the Middle Ages*, ed. A. Hyman and J. Walsch, Indianapolis, IN: Hackett Publishing Company, 1973. (Selections from Augustine and Aquinas.)
 
-[^augustine-1887]: Augustine, *On the Two Souls, against the Manicheans*, in *Nicene and Post-Nicene Fathers*, Series One, Volume 4, ed. P. Schaff, 1887; reprinted by Peabody, MA: Hendrickson, 1992 (also available at http://www.newadvent.org/fathers/1403.htm, edition copyrighted 2004 by K. Knight). [Cited by chapter and paragraph.]
+[^augustine-1887]: Augustine, *On the Two Souls, against the Manicheans*, in *Nicene and Post-Nicene Fathers*, Series One, Volume 4, ed. P. Schaff, 1887; reprinted by Peabody, MA: Hendrickson, 1992 (also available at <http://www.newadvent.org/fathers/1403.htm> edition copyrighted 2004 by K. Knight). [Cited by chapter and paragraph.]
 
 [^augustine-1982]: Augustine, *De genesi ad litteram* (*The Literal Meaning of Genesis*), 2 vol., tr. J.H. Taylor, New York: Newman, 1982. [Cited by book, chapter and paragraph.]
 
@@ -457,7 +457,7 @@ Initial work on these entries was supported by a fellowship from Stanford Humani
 
 [^kovaleff-2000]: Kovaleff Baker, Nancy, 2000. “History of the Concept of Expression: Before 1800,” in *The New Grove Dictionary of Music and Musicians*, 20 vols., Oxford: Oxford University Press.
 
-[^kraut-2005]: Kraut, R., 2005, “Aristotle’s Ethics”, *The Stanford Encyclopedia of Philosophy* (Summer 2005 Edition), Edward N. Zalta (ed.), <[ https://plato.stanford.edu/archives/sum2005/entries/aristotle-ethics/](../a/aristotle-ethics.md)>.
+[^kraut-2005]: Kraut, R., 2005, “Aristotle’s Ethics”, *The Stanford Encyclopedia of Philosophy* (Summer 2005 Edition), Edward N. Zalta (ed.), <[https://plato.stanford.edu/archives/sum2005/entries/aristotle-ethics/](../a/aristotle-ethics.md)>.
 
 [^kraye-1998]: Kraye, J., 1998, “Conceptions of Moral Philosophy,” in *The Cambridge History of Seventeenth-Century Philosophy*, vol. II, ed. D. Garber and M. Ayers, Cambridge/N.Y.: Cambridge University Press.
 
@@ -501,7 +501,7 @@ Initial work on these entries was supported by a fellowship from Stanford Humani
 
 [^rorty-1986]: –––, 1986, “Cartesian Passions and the Union of Mind and Body,” in *Essays on Descartes’* Meditations, Berkeley: University of California Press.
 
-[^santos-2015]: Santos Castro, J.S., 2015, *The Historical Convergence of Happiness and Virtue: A Reading of Hume’s Theory of Moral Motivation*, Ph.D. Thesis, University of Alberta, [https://doi.org/10.7939/R3DB7W25R.](https://doi.org/10.7939/R3DB7W25R)
+[^santos-2015]: Santos Castro, J.S., 2015, *The Historical Convergence of Happiness and Virtue: A Reading of Hume’s Theory of Moral Motivation*, Ph.D. Thesis, University of Alberta, [<https://doi.org/10.7939/R3DB7W25R.](https://doi.org/10.7939/R3DB7W25R)>
 
 [^sayre-mccord-1994]: Sayre-McCord, G., 1994, “On Why Hume’s ”General Point of View“ Isn’t Ideal–and Shouldn’t Be,” *Social Philosophy and Policy*, 11: 202–228.
 

@@ -61,9 +61,9 @@ As Elizabeth Barnes puts it, “[i]n a nutshell, the problem is this: health is 
 Of the different philosophical accounts of health and disease, Christopher Boorse’s naturalistic Biostatistical Theory (BST) of disease gives the account that is perhaps most tightly linked with the philosophical commitments of biomedicine. Boorse’s revised account of the BST states:
 
 > 1. The *reference class* is a natural class of organisms of uniform functional design; specifically, an age group of a sex of a species.
-> 2. A *normal function* of a part or process within members of the reference class is a statistically typical contribution by it to their individual survival [or] reproduction.
-> 3. *Health* in a member of the reference class is *normal functional ability*: the readiness of each internal part to perform all its normal functions on typical occasions with at least typical efficiency.
-> 4. A *disease* [later, *pathological condition*] is a type of internal state which impairs health, *i.e.*, reduces one or more functional abilities below typical efficiency (Boorse 2014: 684, amending Boorse 1977: 562)[^boorse-2014].
+> 1. A *normal function* of a part or process within members of the reference class is a statistically typical contribution by it to their individual survival [or] reproduction.
+> 1. *Health* in a member of the reference class is *normal functional ability*: the readiness of each internal part to perform all its normal functions on typical occasions with at least typical efficiency.
+> 1. A *disease* [later, *pathological condition*] is a type of internal state which impairs health, *i.e.*, reduces one or more functional abilities below typical efficiency (Boorse 2014: 684, amending Boorse 1977: 562)[^boorse-2014].
 
 The idea is that we can wield insights of biochemistry, pathology, and evolutionary biology to together yield an objective means of ‘reading’ nature to tell us which states are pathological or diseased states, without the interference of messy and culturally rooted/biased evaluations. One line of rebuttal is that there is no principled way of objectively choosing a reference class against which to judge that a given part or process is falling short (my blood sugar levels are objectively too high compared to…what exactly?) (Kingma, 2014)[^kingma-2014]. Even if that problem is resolvable, Krueger argues that an objective set of criteria for defining states as pathological or not would be a very limited accomplishment. Knowing that my blood sugar levels are objectively pathological does not really tell me much about what, if anything I or my physician ought to do about that (Krueger, 2015)[^krueger-2015].
 
@@ -88,7 +88,7 @@ There is a large philosophical literature on evidence-based medicine, with the f
 Biomedicine is in a state of tension, between
 
 1. a history of resolving evidentiary disputes using mechanistic reasoning, consensus, and authority (see, e.g., Solomon [2015] on the roles played by ‘consensus conferences’) vs.
-2. a recent practice of creating predetermined evidentiary ranking/​evaluating procedures designed to minimize the ability of biased or erratic human judgments to unduly influence the resolution of evidentiary disputes.
+1. a recent practice of creating predetermined evidentiary ranking/​evaluating procedures designed to minimize the ability of biased or erratic human judgments to unduly influence the resolution of evidentiary disputes.
 
 Clinical guidelines were once routinely created by what is pejoratively called GOBSAT: Good Old Boys Sat Around A Table (and reached a consensus by talking amongst themselves as leading experts in the subject matter). As Greenhalgh puts it, “it is a major achievement of the EBM movement that almost no guideline these days is produced by GOBSAT!” (Greenhalgh, 2014, p. 7)[^greenhalgh-2014]. It remains a point of philosophical contention just how epistemically different it is to generate clinical practice guidelines using a consensus-based model vs. an evidence-based model, in large part since, no matter what evidence is prioritized, a group of experts will ultimately need to interpret the data and make judgement calls on how to generate practical guidelines based on the compiled evidence (Djulbegovic & Guyatt, 2019)[^djulbegovic-2019]. Though even the meaning of clinical expertise is itself not clearly defined and agreed upon, a matter further complicated by the way that the meaning of expertise is tangled up with views about what roles expertise ought to be playing in clinical practice (Wieten, 2018)[^wieten-2018]. Debates over expertise and the valuing of different forms of evidence are key to the proposed alternative frameworks seeking to reform, replace, or coexist with biomedicine (see Section 5).
 
@@ -417,7 +417,7 @@ We thank Robyn Bluhm and Maya Goldenberg for their comments on the original vers
 
 [^irwin-2007]: Irwin, A., and E. Scali, 2007, “Action on the Social Determinants of Health: A Historical Perspective,” *Global Public Health*, 2(3): 235–256.
 
-[^jasanoff-2021]: Jasanoff, Sheila, Stephen Hilgartner, J. Benjamin Hurlbut, Onur Özgöde, and Margarita Rayzberg, 2021, “Comparative Covid Response: Crisis, Knowledge, Politics (Interim Report),” accessed July 2, 2025, from [ Harvard-Cornell Report 2020.](https://unicamp.br/unicamp/sites/default/files/2021-01/Harvard-Cornell%20Report%202020.pdf)
+[^jasanoff-2021]: Jasanoff, Sheila, Stephen Hilgartner, J. Benjamin Hurlbut, Onur Özgöde, and Margarita Rayzberg, 2021, “Comparative Covid Response: Crisis, Knowledge, Politics (Interim Report),” accessed July 2, 2025, from [Harvard-Cornell Report 2020.](https://unicamp.br/unicamp/sites/default/files/2021-01/Harvard-Cornell%20Report%202020.pdf)
 
 [^kantor-2020]: Kantor, Leslie M., and Laura Lindberg, 2020, “Pleasure and Sex Education: The Need for Broadening Both Content and Measurement,” *American Journal of Public Health*, 110(2): 145–148.
 

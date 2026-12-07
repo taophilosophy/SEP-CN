@@ -348,7 +348,7 @@ According to Rosenstock-Huessy the lesson of history and the accumulated memory 
 
 [^rosenstock-huessy-2012]: 2012, *Die Kopernikanische Wende in der Sprachphilosophie*, Mit Vorwort von Stephen Grätzel, Freiburg: Karl Alber.
 
-[^rosenstock-huessy-2020]: 2020. *The Fruit of Our Lips: The Transformation of the Word of God into the Speech of Mankind*, translated and edited by Raymond Huessy, Eugene, OR: Wipf and Stock.
+[^rosenstock-huessy-2020]: 2020\. *The Fruit of Our Lips: The Transformation of the Word of God into the Speech of Mankind*, translated and edited by Raymond Huessy, Eugene, OR: Wipf and Stock.
 
 [^bade-2015]: Bade, David, 2015. ‘Respondeo etsi mutabor: Eugen Rosenstock-Huessy’s Semiological Zweistromland’, *Culture, Theory and Critique*, 56(1): 87–100.
 

@@ -18,7 +18,7 @@ Socrates is perhaps the paradigmatic example of the wise person in Western cultu
 
 Although the story may initially appear to deliver a clear theory of wisdom, it is actually quite difficult to capture a textually accurate and plausible theory here. How should we understand this form of human excellence that makes Socrates stand out? One interpretation is that Socrates is wise because he, unlike the others, believes he is not wise, whereas the poets, politicians, and craftsmen arrogantly and falsely believe they are wise. A simple way to state this theory is as follows:
 
-> - Socratic Humility Theory (SH): A person is wise to the extent that they believe they are not wise.
+> * Socratic Humility Theory (SH): A person is wise to the extent that they believe they are not wise.
 
 This is a tempting interpretation because Socrates certainly thinks he has shown that the epistemically arrogant poets, politicians, and craftsmen either lack wisdom or have far less of it than they think they have. Moreover, Socrates claims that he is not wise, and yet, if we trust the oracle, Socrates is actually the wisest person. Does this contrast in humility, however, provide a satisfactory account of the virtue of wisdom?
 
@@ -186,7 +186,7 @@ This entry by Shane Ryan and Sharon Ryan includes some short passages from the o
 
 [^annas-2011]: Annas, Julia, 2011, *Intelligent Virtue*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199228782.001.0001
 
-[^ardelt-2003]: Ardelt, Monika, 2003, “Empirical Assessment of a Three-Dimensional Wisdom Scale”, *Research on Aging*, 25(3): 275–324. https://doi.org/10.1177/0164027503025003004
+[^ardelt-2003]: Ardelt, Monika, 2003, “Empirical Assessment of a Three-Dimensional Wisdom Scale”, *Research on Aging*, 25(3): 275–324. <https://doi.org/10.1177/0164027503025003004>
 
 [^ardelt-2004]: –––, 2004, “Wisdom as Expert Knowledge System: A Critical Review of a Contemporary Operationalization of an Ancient Concept”, *Human Development*, 47(5): 257–285. doi:10.1159/000079154
 

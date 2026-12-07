@@ -769,7 +769,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 
 [^haakonssen-2012]: –––, 2012, “Enlightenment and the Ubiquity of Natural Law,” *Time in the Age of Enlightenment*, W. Schmale (ed.), Bochum: Winkler, pp.
 
-[^haakonssen-2010]: –––, 2010, “Natural Law and Personhood: Samuel Pufendorf on Social Explanation,” European University Institute, *Max Weber Program Lecture No. 2010/06*, CADMUS: EUI Research Repository – https://hdl.handle.net/1814/14934.
+[^haakonssen-2010]: –––, 2010, “Natural Law and Personhood: Samuel Pufendorf on Social Explanation,” European University Institute, *Max Weber Program Lecture No. 2010/06*, CADMUS: EUI Research Repository – <https://hdl.handle.net/1814/14934.>
 
 [^haakonssen-2006]: –––, 2006, “German Natural Law,” in *The Cambridge History of Eighteenth-Century Political Thought*, M. Goldie and R. Wokler (eds.), New York: Cambridge University Press, pp. 251–90.
 
@@ -839,7 +839,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 
 [^holland-2024]: Holland, B., 2024, “*De Systematibus Civitatum*. Pufendorf on Confederations and Composite Kingdoms,” in *Pufendorf’s International Political and Legal Thought*, P. Schröder (ed.), Oxford: Oxford University Press, pp. 41–57.
 
-[^holland-2023]: –––, 2023, “Samuel Pufendorf on Multiple Monarchy and Composite Kingdoms,” *History of European Ideas*, 1–15. https://doi.org/10.1080/01916599.2023.2233060
+[^holland-2023]: –––, 2023, “Samuel Pufendorf on Multiple Monarchy and Composite Kingdoms,” *History of European Ideas*, 1–15. <https://doi.org/10.1080/01916599.2023.2233060>
 
 [^holland-2021]: –––, 2021, “Sovereignty Contested: Vattel’s Use of Leibniz, Hobbes, and Pufendorf,” in *Concepts and Contexts of Vattel’s Political and Legal Thought*, P. Schröder (ed.), Cambridge: Cambridge University Press, pp. 45–63.
 
@@ -1069,7 +1069,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 
 [^moore-1983]: –––, and M. Silverthorne, 1983, “Gershom Carmichael and the Natural Jurisprudence Tradition in Eighteenth-Century Scotland,” in *Wealth and Virtue: The Shaping of Political Economy in the Scottish Enlightenment*, I. Hont and M. Ignatieff (eds.), Cambridge: Cambridge University Press, pp. 73–87.
 
-[^moraes-2016]: Moraes, B. B. Q. d., 2016, “Family Law from Pufendorf to the Twenty-first Century: Systems and Microsystems,” *Forum Historia Juris*, at http://www.forhistiur.de/2016-04-moraes/.
+[^moraes-2016]: Moraes, B. B. Q. d., 2016, “Family Law from Pufendorf to the Twenty-first Century: Systems and Microsystems,” *Forum Historia Juris*, at <http://www.forhistiur.de/2016-04-moraes/.>
 
 [^moyn-2012]: Moyn, S., 2012, *The Last Utopia. Human Rights in History*, Cambridge, MA: Harvard University Press.
 
@@ -1333,7 +1333,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 
 [^seelmann-2000]: Seelmann, K., 2000, “Theologische Wurzeln des säkularen Naturrechts. Das Beispiel Salamanca,” in *Die Begründung des Rechts als historisches Problem*, D. Willoweit and E. Müller-Luckner (eds.), München: Oldenbourg, pp. 215–227.
 
-[^seidler-2025]: Seidler, M. J., 2025, “Samuel Pufendorf,” in *Natural Law 1625–1850: Database*, M. M. Jensen (ed.), Erfurt, Gotha, Jena: ThULB. [ [available online]](https://naturallawdatabase.thulb.uni-jena.de).
+[^seidler-2025]: Seidler, M. J., 2025, “Samuel Pufendorf,” in *Natural Law 1625–1850: Database*, M. M. Jensen (ed.), Erfurt, Gotha, Jena: ThULB. [[available online]](https://naturallawdatabase.thulb.uni-jena.de).
 
 [^seidler-2023]: –––, 2023, “Pufendorf’s Composite Method,” in K. Haakonssen and I. Hunter (eds.), pp. 60–89.
 

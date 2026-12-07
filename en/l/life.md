@@ -193,7 +193,7 @@ It is still an open question as to how long the current situation will persist. 
 
 ## Related Entries
 
-[abortion, ethics of](../a/abortion.md) | [death](../d/death.md) | [death: definition of ](../d/death-definition.md) | [definitions](../d/definitions.md) | end of life, aging and | [life: meaning of](../l/life-meaning.md)
+[abortion, ethics of](../a/abortion.md) | [death](../d/death.md) | [death: definition of](../d/death-definition.md) | [definitions](../d/definitions.md) | end of life, aging and | [life: meaning of](../l/life-meaning.md)
 
 [^aparicio-2025]: Aparicio, Alberto, 2025, “Accept No Limits: Biocontainment and the Construction of a Safer Space for Experimentation in Xenobiology as a Legacy of Asilomar,” *BioSocieties*, 20(1): 49–72.
 

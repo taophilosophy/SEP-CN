@@ -75,69 +75,69 @@ For a useful discussion of the history of ontological arguments in the modern pe
 According to a modification of the taxonomy of Oppy 1995, there are six *major* kinds of ontological arguments, viz:
 
 1. Definitional ontological arguments;
-2. Conceptual (or hyperintensional) ontological arguments;
-3. Modal ontological arguments;
-4. Meinongian ontological arguments;
-5. Higher-order ontological arguments; and
-6. ‘Hegelian’ ontological arguments.
+1. Conceptual (or hyperintensional) ontological arguments;
+1. Modal ontological arguments;
+1. Meinongian ontological arguments;
+1. Higher-order ontological arguments; and
+1. ‘Hegelian’ ontological arguments.
 
 Examples of all but the last follow. These are mostly toy examples, but they serve to highlight features of more complex ontological arguments.
 
 First, a (toy) definitional ontological argument:
 
 1. God is a being which has every perfection. (Premise, true by definition.)
-2. Existence is a perfection. (Premise)
-3. Hence God exists. (From i, ii)
+1. Existence is a perfection. (Premise)
+1. Hence God exists. (From i, ii)
 
 Second, a (toy) conceptual ontological argument:
 
 1. I conceive of a being than which no greater can be conceived. (Premise)
-2. If a being than which no greater can be conceived does not exist, then I can conceive of a being greater than a being than which no greater can be conceived—namely, a being than which no greater can be conceived that exists. (Premise)
-3. I cannot conceive of a being greater than a being than which no greater can be conceived. (Premise)
-4. Hence, a being than which no greater can be conceived exists. (From i, ii, and iii)
+1. If a being than which no greater can be conceived does not exist, then I can conceive of a being greater than a being than which no greater can be conceived—namely, a being than which no greater can be conceived that exists. (Premise)
+1. I cannot conceive of a being greater than a being than which no greater can be conceived. (Premise)
+1. Hence, a being than which no greater can be conceived exists. (From i, ii, and iii)
 
 Third, a (toy) modal ontological argument:
 
 1. It is possible that God exists. (Premise)
-2. God is not a contingent being, i.e., either it is not possible that God exists, or it is necessary that God exists. (Premise)
-3. Hence, it is necessary that God exists. (From i and ii)
-4. Hence, God exists. (From iii. See Malcolm 1960, Hartshorne 1965, and Plantinga 1974 for closely related arguments.)[^hartshorne-1965][^malcolm-1960][^plantinga-1974]
+1. God is not a contingent being, i.e., either it is not possible that God exists, or it is necessary that God exists. (Premise)
+1. Hence, it is necessary that God exists. (From i and ii)
+1. Hence, God exists. (From iii. See Malcolm 1960, Hartshorne 1965, and Plantinga 1974 for closely related arguments.)[^hartshorne-1965][^malcolm-1960][^plantinga-1974]
 
 Fourth, a (toy) Meinongian ontological argument:
 
 1. [It is analytic, necessary and *a priori* that] Each instance of the schema “The *F G* is *F*” expresses a truth. (Premise)
-2. Hence the sentence “The existent perfect being is existent” expresses a truth. (From i)
-3. Hence, the existent perfect being is existent. (From ii)
-4. Hence, God is existent, i.e., God exists. (From iii. The last step is justified by the observation that, as a matter of definition, if there is exactly one existent perfect being, then that being is God.)
+1. Hence the sentence “The existent perfect being is existent” expresses a truth. (From i)
+1. Hence, the existent perfect being is existent. (From ii)
+1. Hence, God is existent, i.e., God exists. (From iii. The last step is justified by the observation that, as a matter of definition, if there is exactly one existent perfect being, then that being is God.)
 
 Fifth, a (toy) higher-order ontological argument:
 
 1. A God-property is a property that is possessed by God in all and only those worlds in which God exists. (Definition)
-2. Not all properties are God properties. (Premise)
-3. Any property entailed by a collection of God-properties is itself a God-property. (Premise)
-4. The God-properties include necessary existence, necessary omnipotence, necessary omniscience, and necessary perfect goodness. (Premise)
-5. Hence, there is a necessarily existent, necessarily omnipotent, necessarily omniscient, and necessarily perfectly good being (namely, God). (From i–iv.)
+1. Not all properties are God properties. (Premise)
+1. Any property entailed by a collection of God-properties is itself a God-property. (Premise)
+1. The God-properties include necessary existence, necessary omnipotence, necessary omniscience, and necessary perfect goodness. (Premise)
+1. Hence, there is a necessarily existent, necessarily omnipotent, necessarily omniscient, and necessarily perfectly good being (namely, God). (From i–iv.)
 
 Of course, this taxonomy is not exclusive: an argument can belong to several categories at once. Moreover, an argument can be ambiguous between a range of readings, each of which belongs to different categories. This latter fact may help to explain part of the curious fascination of ontological arguments. Finally, the taxonomy can be further specialised: there are, for example, at least four importantly different kinds of modal ontological arguments which should be distinguished. (See, e.g., Ross 1969 for a rather different kind of modal ontological argument.)[^ross-1969]
 
 Other (in our view *minor*) categories of ontological arguments that might be added to this taxonomy include:
 
 1. mereological (or Spinozistic) ontological arguments and
-2. experiential ontological arguments.
+1. experiential ontological arguments.
 
 The former category might be exemplified in something like the following (toy) argument:
 
 1. I exist.
-2. Therefore something exists.
-3. Whenever a bunch of things exist, their mereological sum also exists.
-4. Therefore the sum of all things exists.
-5. Therefore God—the sum of all things—exists.
+1. Therefore something exists.
+1. Whenever a bunch of things exist, their mereological sum also exists.
+1. Therefore the sum of all things exists.
+1. Therefore God—the sum of all things—exists.
 
 And the latter might be exemplified in the following (toy) argument (and see Rescher 1959)[^rescher-1959]:
 
 1. The word ‘God’ has a meaning that is revealed in religious experience. (Premise)
-2. The word ‘God’ has a meaning only if God exists. (Premise)
-3. Hence, God exists.
+1. The word ‘God’ has a meaning only if God exists. (Premise)
+1. Hence, God exists.
 
 ## 3. Characterisation
 
@@ -184,8 +184,8 @@ For discussion of Plantinga’s argument, see Section 8 below.
 Descartes presents what have come to be called ‘Cartesian ontological arguments’ in various places: *Meditation V*, many of the *Replies* (including the *First* (Caterus), the *Second* (mostly Mersenne), and the *Fifth* (Gassendi)), *Discourse IV*, and *Principles XIV*. Although there is little that is uncontroversial in the discussion of Cartesian ontological arguments, even the most casual reading of the texts reveals that the following argument has some relevance:
 
 1. God has every perfection.
-2. Independent existence is a perfection.
-3. (So) God exists.
+1. Independent existence is a perfection.
+1. (So) God exists.
 
 While it is now quite common to claim that Descartes was not advancing any argument in favour of the existence of God in the texts in question—see, for example, the entry on [Descartes’ ontological argument](../d/descartes-ontological.md)—it is clear that, insofar as there is a valid argument for the existence of God that is properly associated with the Cartesian texts, it is something like the argument just given.
 
@@ -196,30 +196,30 @@ One response to this objection is to reject the claim that it follows from the n
 Another response to this objection is to claim that the first premise really doesn’t do justice to the argument that is properly associated with the Cartesian texts. On this kind of view, the argument is better represented like this:
 
 1. By definition, God has every perfection
-2. Independent existence is a perfection.
-3. (So) God exists.
+1. Independent existence is a perfection.
+1. (So) God exists.
 
 This won’t do. The argument is now clearly invalid. The most that we can conclude, from the premise set is: (By definition) God has independent existence. And it simply does not follow from this that God exists. No informed agnostic or atheist, when presented with an argument that begins with the claim that, by definition, God is the being that has every perfection, will reach any conclusion other than that there is no being that has every perfection (on the grounds that there is no God).
 
 There are other fixes to which one might turn. Perhaps we might follow recent discussion which claims that all that Descartes wants to commit himself to, initially, is that it is obvious to intuition that God has every perfection.
 
 1. Intuitively, God has every perfection.
-2. Independent existence is a perfection.
-3. (So) God exists.
+1. Independent existence is a perfection.
+1. (So) God exists.
 
 On the most natural reading of this argument, it suffers from the same liability as the very first argument that we associated with the Cartesian text: given that we accept that *p* follows from intuitively *p*, it is clear that informed agnostics and atheists reject that claim that intuitively, God has every perfection. And, on what seems a less natural reading of the argument, which takes it to be saying something like the following:
 
 1. It seems intuitive to me (Descartes) that God has every perfection.
-2. Independent existence is a perfection.
-3. (So) God exists.
+1. Independent existence is a perfection.
+1. (So) God exists.
 
 the argument is obviously invalid. Why should informed agnostics or atheists be in the least bit impressed by what seems intuitive to *Descartes* on the question whether God has every perfection?
 
 There is a general lesson that we can extract at this point. If we represent our Cartesian argument in the following way:
 
 1. [Operator] God has every perfection.
-2. Independent existence is a perfection.
-3. (So) God exists.
+1. Independent existence is a perfection.
+1. (So) God exists.
 
 then we can raise the following question: what could possibly go in for *[Operator]* that would both (a) yield a claim that is acceptable to informed agnostics and atheists, and (b) deliver a valid argument? It is tempting to suggest that, at least setting Meinongian considerations to one side, it is obvious that there isn’t anything that can fit this bill.
 
@@ -236,12 +236,12 @@ Here is one translation of the crucial part of *Proslogion II* (due to William M
 There have been many ingenious attempts to find an argument which can be expressed in modern logical formalism, which is logically valid, and which might plausibly be claimed to be *the* argument which is expressed in this passage. As a first effort, we might suppose that the argument might be represented as follows:
 
 1. When the fool hears the words ‘that than which no greater can be conceived’ he understands those words. (Premise)
-2. Whatever is understood exists in the understanding. (Premise)
-3. (So) That than which no greater can be conceived exists in the understanding. (From i, ii)
-4. If that than which no greater can be conceived exists in the understanding, it can be conceived to exist in reality. (Premise)
-5. That than which no greater can be conceived is greater if it exists in reality than if it exists only in the understanding. (Premise)
-6. It is impossible to conceive of something greater than that than which no greater can be conceived. (Premise)
-7. (So) That than which no greater can be conceived exists in reality. (From iii, iv, v, and vi.)
+1. Whatever is understood exists in the understanding. (Premise)
+1. (So) That than which no greater can be conceived exists in the understanding. (From i, ii)
+1. If that than which no greater can be conceived exists in the understanding, it can be conceived to exist in reality. (Premise)
+1. That than which no greater can be conceived is greater if it exists in reality than if it exists only in the understanding. (Premise)
+1. It is impossible to conceive of something greater than that than which no greater can be conceived. (Premise)
+1. (So) That than which no greater can be conceived exists in reality. (From iii, iv, v, and vi.)
 
 The obvious difficulty with this representation is that it is not exactly clear how we are meant to get to (vii) from (iii), (iv), (v), and (vi). We might hope to confront this difficulty by ‘translating’ Anselm’s argument into a different idiom. However, attempts to recast Anselm’s argument in modal terms or Meinongian terms seem not to do justice both to Anselm’s argumentative ambitions and to other sections of the *Proslogion*.
 
@@ -343,9 +343,9 @@ For further discussion of the most influential MOA—Plantinga’s MOA—see (e.
 We begin with a representative Gödelian ontological argument. This argument—like all Gödelian ontological arguments—is couched in terms of the notion of a positive property. The conclusion of the argument is that there is a being whose essential properties are all and only the positive properties. The argument has the following premises:
 
 1. A property $A$ is positive only if its negation $\neg A$ is not positive.
-2. If $A$ is positive and $A$ entails $B$ then $B$ is positive.
-3. Having as essential properties all and only the positive properties is positive.
-4. Necessary existence is positive.
+1. If $A$ is positive and $A$ entails $B$ then $B$ is positive.
+1. Having as essential properties all and only the positive properties is positive.
+1. Necessary existence is positive.
 
 From (i) and (ii), we can infer that any collection of positive properties is possibly jointly instantiated. Given (iii), we can then infer that having as essential properties all and only the positive properties is possibly instantiated. Given (iv), we can then infer that having as essential properties all and only the positive properties is possibly necessarily instantiated. And then, assuming that the modal logic is S5, we infer that there is a necessarily existent being that has all and only the positive properties. (See Pruss 2018a for discussion of ways in which this representative argument can be improved. These improvements have no bearing on the subsequent discussion in this section.)[^pruss-2018a]
 
@@ -364,17 +364,17 @@ A significant part of the recent literature has tried to motivate particular way
 One obvious problem with all of these proposals, in the context of the important point noted above, is that they do not give definitive guidance when it comes to controversial cases in which some hold that a property is necessarily uninstantiated and others do not. Consider necessary omnipotence. If it is impossible for anything to be necessarily omnipotent—and if we are holding onto the assumption that positive properties are non-trivially closed under entailment—then:
 
 1. it is clearly not the case that it is better to be necessarily omnipotent than to be not necessarily omnipotent;
-2. it is clearly not the case that being necessarily omnipotent does not detract from excellence in any way;
-3. it is clearly not the case that not being necessarily omnipotent is negative;
-4. it is clearly not the case that being necessarily omnipotent is entailed by a (possibly trivial) conjunction of simple, absolute properties; and
-5. it is clearly not the case that not being necessarily omnipotent entails being limited.
+1. it is clearly not the case that being necessarily omnipotent does not detract from excellence in any way;
+1. it is clearly not the case that not being necessarily omnipotent is negative;
+1. it is clearly not the case that being necessarily omnipotent is entailed by a (possibly trivial) conjunction of simple, absolute properties; and
+1. it is clearly not the case that not being necessarily omnipotent entails being limited.
 
 While there are other difficulties that confront all of these proposals, there is no need to engage in exploration of those difficulties here.
 
 Perhaps there is one final point worth making. There is nothing that we have said here that suggests that one cannot rationally suppose that
 
 1. the positive properties are non-trivially closed under entailment, and
-2. necessary existence, necessary omnipotence, necessary omniscience and necessary perfect goodness are all positive properties.
+1. necessary existence, necessary omnipotence, necessary omniscience and necessary perfect goodness are all positive properties.
 
 Nor does anything in what we have said suggest that one who rationally supposes these things cannot find the various claims intuitive. What matters here is only that, given the conditions that we have set for determining whether or not arguments are successful, what certain **theists** find intuitive has no bearing on the *success* of Gödel’s ontological argument.
 
@@ -393,8 +393,8 @@ However, they do not give an explicit formulation of the premises and conclusion
 The interpretation of Hegel’s philosophy is, of course, controversial. As noted in Redding (2020)[^redding-2020], we can distinguish between at least:
 
 1. the traditional metaphysical view of Hegel’s philosophy (Taylor 1975; Rosen 1984)[^rosen-1984][^taylor-1975];
-2. the ‘non-metaphysical’ Kantian view of Hegel’s philosophy (Pippin 1989; Pinkard 1994; Brandom 2002; McDowell 2006)[^brandom-2002][^mcdowell-2006][^pippin-1989]; and
-3. the revised metaphysical view of Hegel’s philosophy (Stern 2002; Houlgate 2005; Kreines 2006; Yeomans 2012)[^houlgate-2005][^kreines-2006][^stern-2002][^yeomans-2012].
+1. the ‘non-metaphysical’ Kantian view of Hegel’s philosophy (Pippin 1989; Pinkard 1994; Brandom 2002; McDowell 2006)[^brandom-2002][^mcdowell-2006][^pippin-1989]; and
+1. the revised metaphysical view of Hegel’s philosophy (Stern 2002; Houlgate 2005; Kreines 2006; Yeomans 2012)[^houlgate-2005][^kreines-2006][^stern-2002][^yeomans-2012].
 
 Moreover, the interpretation of Hegel’s writings about religion and God are also controversial: perhaps depending upon which of his writings we emphasise, we may take him to be Christian, pantheist, or atheist.
 
@@ -411,22 +411,22 @@ There is a large literature discussing parodies of ontological arguments, beginn
 Consider our earlier formulation of Anselm’s *Proslogion II* argument:
 
 1. When the fool hears the words ‘that than which no greater can be conceived’ he understands those words. (Premise)
-2. Whatever is understood exists in the understanding. (Premise)
-3. (So) That than which no greater can be conceived exists in the understanding. (From i, ii)
-4. If that than which no greater can be conceived exists in the understanding, it can be conceived to exist in reality. (Premise)
-5. That than which no greater can be conceived is greater if it exists in reality than if it exists only in the understanding. (Premise)
-6. It is impossible to conceive of something greater than that than which no greater can be conceived. (Premise)
-7. (So) That than which no greater can be conceived exists in reality. (From iii, iv, v, and vi.)
+1. Whatever is understood exists in the understanding. (Premise)
+1. (So) That than which no greater can be conceived exists in the understanding. (From i, ii)
+1. If that than which no greater can be conceived exists in the understanding, it can be conceived to exist in reality. (Premise)
+1. That than which no greater can be conceived is greater if it exists in reality than if it exists only in the understanding. (Premise)
+1. It is impossible to conceive of something greater than that than which no greater can be conceived. (Premise)
+1. (So) That than which no greater can be conceived exists in reality. (From iii, iv, v, and vi.)
 
 We can formulate a perfect island parody as follows:
 
 1. When the fool hears the words ‘that island than which no greater island can be conceived’ he understands those words. (Premise)
-2. Whatever is understood exists in the understanding. (Premise)
-3. (So) That island than which no greater island can be conceived exists in the understanding. (From i, ii)
-4. If that island than which no greater island can be conceived exists in the understanding, it can be conceived to exist in reality. (Premise)
-5. That island than which no greater island can be conceived is greater if it exists in reality than if it exists only in the understanding. (Premise)
-6. It is impossible to conceive of some island greater than that island than which no greater island can be conceived. (Premise)
-7. (So) That island than which no greater island can be conceived exists in reality. (From iii, iv, v, and vi.)
+1. Whatever is understood exists in the understanding. (Premise)
+1. (So) That island than which no greater island can be conceived exists in the understanding. (From i, ii)
+1. If that island than which no greater island can be conceived exists in the understanding, it can be conceived to exist in reality. (Premise)
+1. That island than which no greater island can be conceived is greater if it exists in reality than if it exists only in the understanding. (Premise)
+1. It is impossible to conceive of some island greater than that island than which no greater island can be conceived. (Premise)
+1. (So) That island than which no greater island can be conceived exists in reality. (From iii, iv, v, and vi.)
 
 Since the arguments have the same logical form, either they are both valid or they are both invalid. If they are both invalid, then the *Proslogion II* argument fails. If they are both valid, then, if the *Proslogion II* argument is to succeed, there must be a premise pair concerning which atheists and agnostics suppose that the premise in the first argument is true but the premise in the second argument is false. Which premise pair could that be?
 
@@ -461,12 +461,12 @@ Even if the forgoing analyses are correct, it is important to note that no argum
 Many other objections to (some) ontological arguments have been proposed. All of the following have been alleged to be the key to the explanation of the failure of (at least some) ontological arguments:
 
 1. existence is not a predicate (see, e.g., Kant; Smart 1955; Alston 1960)[^alston-1960][^smart-1955];
-2. the concept of god is meaningless/incoherent/inconsistent (see, e.g., Findlay 1948)[^findlay-1948];
-3. ontological arguments are ruled out by “the missing explanation argument” (see Johnston 1992)[^johnston-1992];
-4. ontological arguments all trade on mistaken uses of singular terms (see, e.g., Barnes 1972)[^barnes-1972];
-5. existence is not a perfection (see almost any textbook in philosophy of religion);
-6. ontological arguments presuppose a Meinongian approach to ontology (see, e.g., Dummett 1983 [1993])[^dummett-1983]; and
-7. ontological arguments are question-begging, i.e., presuppose what they set out to prove (see, e.g., Rowe 1989)[^rowe-1989].
+1. the concept of god is meaningless/incoherent/inconsistent (see, e.g., Findlay 1948)[^findlay-1948];
+1. ontological arguments are ruled out by “the missing explanation argument” (see Johnston 1992)[^johnston-1992];
+1. ontological arguments all trade on mistaken uses of singular terms (see, e.g., Barnes 1972)[^barnes-1972];
+1. existence is not a perfection (see almost any textbook in philosophy of religion);
+1. ontological arguments presuppose a Meinongian approach to ontology (see, e.g., Dummett 1983 [1993])[^dummett-1983]; and
+1. ontological arguments are question-begging, i.e., presuppose what they set out to prove (see, e.g., Rowe 1989)[^rowe-1989].
 
 There are many things to say about these objections: the most important point is that almost all of them require far more controversial assumptions than non-theists require in order to be able to reject ontological arguments with good conscience. Trying to support most of these claims merely in order to beat up on ontological arguments is unlikely to be a productive undertaking.
 
@@ -500,7 +500,7 @@ It will be useful to collect together some of the main points that have been mad
 ### Websites
 
 * [Medieval Sourcebook: Philosophers’ Criticisms of Anslem’s Ontological Argument for the Being of God](http://www.fordham.edu/halsall/basis/anselm-critics.html) (Paul Halsall, Fordham University)
-* Dericioglu, Umit (ed.), 1998, “ [ Ontological Argument Revisited by Two Ottoman Muslim Scholars](http://www.wakeup.org/anadolu/08/2/ontological.html)”, *Anadolu*, 8(2).
+* Dericioglu, Umit (ed.), 1998, “ [Ontological Argument Revisited by Two Ottoman Muslim Scholars](http://www.wakeup.org/anadolu/08/2/ontological.html)”, *Anadolu*, 8(2).
 * Himma, Kenneth, “[Anselm: Ontological Argument for God’s Existence](https://iep.utm.edu/anselm-ontological-argument/)”, *Internet Encyclopedia of Philosophy*
 * Lourdes Borges, Marie de, “[Hegel and Kant on the Ontological Argument](https://www.meta-religion.com/Philosophy/Biography/Immanuel_Kant/hegel_and_kant_on_the_ontologica.htm)”, *Meta religion*.
 

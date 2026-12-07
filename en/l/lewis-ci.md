@@ -272,7 +272,7 @@ Respect for the autonomy of others implies respect for their pursuit of their ow
 
 [^lewis-ci-1943]: 1943 [1970]. “The Modes of Meaning”, *Philosophy and Phenomenological Research*, 4, pp. 236–49; reprinted in Lewis 1970, pp. 302–316.
 
-[^lewis-ci-1946]: 1946. *An Analysis of Knowledge and Valuation*, La Salle, Illinois: Open Court. [[Lewis 1946 available online](https://archive.org/details/AnAnalysisOfKnowledgeAndValuationClarenceIrvingLewis)]
+[^lewis-ci-1946]: 1946\. *An Analysis of Knowledge and Valuation*, La Salle, Illinois: Open Court. [[Lewis 1946 available online](https://archive.org/details/AnAnalysisOfKnowledgeAndValuationClarenceIrvingLewis)]
 
 [^lewis-ci-1948a]: 1948a [1970]. “Professor Chisholm and Empiricism”, *The Journal of Philosophy*, 45: 517–24; reprinted in Lewis 1970, pp. 317–23.
 
@@ -294,13 +294,13 @@ Respect for the autonomy of others implies respect for their pursuit of their ow
 
 [^lewis-ci-1956]: 1956 [1969]. “Pragmatism and the Roots of the Moral”, unpublished lecture delivered at Pomona College, reprinted in Lewis 1969, pp, 103–125.
 
-[^lewis-ci-1957]: 1957. *Our Social Inheritance*, Bloomington: Indiana University Press. [Lewis 1957 available online](https://openlibrary.org/books/OL23799168M/Our_social_inheritance).
+[^lewis-ci-1957]: 1957\. *Our Social Inheritance*, Bloomington: Indiana University Press. [Lewis 1957 available online](https://openlibrary.org/books/OL23799168M/Our_social_inheritance).
 
 [^lewis-ci-1959]: 1959 [1969]. “The Foundations of Ethics”, unpublished lecture series delivered at Wesleyan University; reprinted in Lewis 1969, pp. 3–82.
 
-[^lewis-ci-1969]: 1969. *Values and Imperatives: Studies in Ethics*, edited by John Lange, Stanford: Stanford University Press.
+[^lewis-ci-1969]: 1969\. *Values and Imperatives: Studies in Ethics*, edited by John Lange, Stanford: Stanford University Press.
 
-[^lewis-ci-1970]: 1970. *Collected Papers of Clarence Irving Lewis*, edited by John D. Goheen and John L. Mothershead, Jr., Stanford: Stanford University Press. [[Lewis 1970 available online](https://archive.org/details/collectedpapers0000lewi/page/n11/mode/2up)]
+[^lewis-ci-1970]: 1970\. *Collected Papers of Clarence Irving Lewis*, edited by John D. Goheen and John L. Mothershead, Jr., Stanford: Stanford University Press. [[Lewis 1970 available online](https://archive.org/details/collectedpapers0000lewi/page/n11/mode/2up)]
 
 [^lewis-1932]: Lewis, C.I., and Langford, C.H., 1932. *Symbolic Logic*, New York: Century Company; reprinted, New York: Dover Publications, 2ⁿᵈ edition, 1959, with a new Appendix III (“Final Note on System S2”) by Lewis. [[Lewis & Langford 1932 available online](https://archive.org/details/symboliclogic0000lewi_x3c4/page/n5/mode/2up)]
 

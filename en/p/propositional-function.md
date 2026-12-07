@@ -34,7 +34,7 @@ In Charles Peirce’s ‘Logic of Relatives’ (1883), we see a theory that is i
 
 Peirce extends the algebra of terms to deal with particular features of relations. Like other terms, we can have conjunctive, disjunctive, and negative terms. Where $f$ and $g$ are relatives, then $fg$ represents the class of pairs $(I,J)$ such that $I$ bears both $f$ and $g$ to $J$. Similarly, the disjunctive relative, $f{+}g$ is such that it represent $(I,J)$ if $I$ bears either $f$ or $g$ to $J$ and $f'$ – the negation of the term $f$ – represents the class of pairs $(I,J)$ such that $f$ does not hold between them. Peirce also has a composition operator, $;$ , such that $f{;}g$ names $(I,J)$ if there is some entity $K$ such that $f$ names $(I,K)$ and $g$ names $(K,J)$.
 
-In ‘The Critic of Arguments’ (1892), Peirce adopts a notion that is even closer to that of a propositional function. There he develops the concept of the ‘rhema’. He says the rhema is like a relative term, but it is not a term. It contains a copula, that is, when joined to the correct number of arguments it produces an assertion. For example, ‘__ is bought by __ from __ for __’ is a four-place rhema. Applying it to four objects $a, b, c$, and $d$ produces the assertion that $a$ is bought by $b$ from $c$ for $d$ (ibid. 420).
+In ‘The Critic of Arguments’ (1892), Peirce adopts a notion that is even closer to that of a propositional function. There he develops the concept of the ‘rhema’. He says the rhema is like a relative term, but it is not a term. It contains a copula, that is, when joined to the correct number of arguments it produces an assertion. For example, ‘\_\_ is bought by \_\_ from \_\_ for \_\_’ is a four-place rhema. Applying it to four objects $a, b, c$, and $d$ produces the assertion that $a$ is bought by $b$ from $c$ for $d$ (ibid. 420).
 
 One especially interesting point about Peirce’s rhema is that he uses the same chemical analogy as Frege does when they discuss the relation between relations and their arguments. They both compare relations (and properties) to ‘atoms or radicals with unsaturated bonds’. What exactly this analogy says of relations or properties, either in Frege or Peirce is somewhat unclear.
 
@@ -70,13 +70,13 @@ Consider the sentence
 
 This sentence, like all linguistic expressions, has both a sense and a referent. Its sense is an abstract object – a thought. Its referent is its truth value (which as I write this is the True). We will discuss Frege’s analysis of the thought soon, but right now let us look at the referents of the expressions that make up this sentence.
 
-The expression ‘my dog’, according to Frege, is a singular term. It picks out an object (my dog, Zermela). The expression ‘is asleep on the floor’ refers to a *concept*. Concepts are functions of a sort. In this case, the concept is a function from objects to truth values (which are also objects). So, we can treat the above sentence as representing the concept __ *is asleep on the floor* as applying to the object *my dog*.
+The expression ‘my dog’, according to Frege, is a singular term. It picks out an object (my dog, Zermela). The expression ‘is asleep on the floor’ refers to a *concept*. Concepts are functions of a sort. In this case, the concept is a function from objects to truth values (which are also objects). So, we can treat the above sentence as representing the concept \_\_ *is asleep on the floor* as applying to the object *my dog*.
 
 Frege’s concepts are very nearly propositional functions in the modern sense. Frege explicitly recognizes them as functions. A concept, like any other function and like Peirce’s rhema, is *unsaturated*. They are in some sense incomplete. Although Frege never gets beyond the metaphorical in his description of the incompleteness of concepts and other functions, one thing is clear: the distinction between objects and functions is the main division in his metaphysics. There is *something* special about functions that makes them very different from objects and this something is their unsaturatedness.
 
-Let us consider ‘my dog is asleep on the floor’ again. Frege thinks that this sentence can be analyzed in various different ways. Instead of treating it as expressing the application of __ *is asleep on the floor* to *my dog*, we can think of it as expressing the application of the concept
+Let us consider ‘my dog is asleep on the floor’ again. Frege thinks that this sentence can be analyzed in various different ways. Instead of treating it as expressing the application of \_\_ *is asleep on the floor* to *my dog*, we can think of it as expressing the application of the concept
 
-> *my dog is asleep on* __
+> *my dog is asleep on* \_\_
 
 to the object
 
@@ -86,7 +86,7 @@ to the object
 
 With regard to the sense of sentences, they are also the result of applying functions to objects. The sense of ‘my dog’ is an abstract object. The sense of ‘is asleep on the floor’ is a function from individual senses, like that of ‘my dog’, to thoughts (see Frege 1891)[^frege-1891]. The sense of ‘is asleep on the floor’ is a *conceptual sense*. It would seem that the principle of multiple analyses holds as much for senses as it does for referents. Frege, however, sometimes talks as if the senses of the constituent expressions of a sentence are actually contained somehow in the thought. It is difficult to understand how all such senses could be in the thought if there are different ways in which the sentence can be analyzed into constituent expressions.
 
-In addition to concepts and conceptual senses, Frege holds that there are extensions of concepts. Frege calls an extension of a concept a ‘course of values’. A course of values is determined by the value that the concept has for each of its arguments. Thus, the course of values for the concept __ *is a dog* records that its value for the argument Zermela is the True and for Socrates is the False, and so on. If two concepts have the same values for every argument, then their courses of values are the same. Thus, courses of values are extensional.
+In addition to concepts and conceptual senses, Frege holds that there are extensions of concepts. Frege calls an extension of a concept a ‘course of values’. A course of values is determined by the value that the concept has for each of its arguments. Thus, the course of values for the concept \_\_ *is a dog* records that its value for the argument Zermela is the True and for Socrates is the False, and so on. If two concepts have the same values for every argument, then their courses of values are the same. Thus, courses of values are extensional.
 
 Frege’s strict ontological division of entities into functions and objects leads to some rather interesting problems. Take, for example, his infamous claim that the phrase “the concept horse” does not denote a concept. Concepts are all functions, but “the concept horse” is something that can be used as the subject of a sentence, and hence names an object. Nothing for Frege can be both an object and a function. Thus, “the concept horse” must name something else, an object that represents the concept (see Frege (1892)[^frege-1892] and Parsons (1986)[^parsons-1986]). This view makes for a rather complicated theory of reference and a rather complicated understanding of how Frege’s philosophical metalanguage can accurately describe his own ontology.
 
@@ -169,8 +169,8 @@ Russell blocks the contradiction in the *Principles* by the introduction of a th
 We’ll use one basic type, $i$ (the type of individuals) and define the types as follows:
 
 1. $i$ is a type;
-2. if $t_1 ,\ldots ,t_n$ are types, then so is $\langle t_1, \ldots ,t_n\rangle$, where $n \ge 0$.
-3. Nothing else is a type except by repeated applications of (1) and (2).
+1. if $t_1 ,\ldots ,t_n$ are types, then so is $\langle t_1, \ldots ,t_n\rangle$, where $n \ge 0$.
+1. Nothing else is a type except by repeated applications of (1) and (2).
 
 The type $\langle t_1 ,\ldots ,t_n\rangle$ is the type of a relation among entities of types $t_1 ,\ldots ,t_n$. But, for simplicity, we will interpret this as the type of a function that takes these entities to a proposition. (Note that when $n = 0$, then the empty type, $\langle \rangle$, is the type for propositions.) This definition incorporates the idea of a well-founded structure. There are no cycles here. We cannot have a function that takes as an argument a function of the same or higher type. Thus, simple type theory bans the sort of self-application that gives rise to Russell’s paradox.
 
@@ -377,7 +377,7 @@ This brief history of propositional functions shows that they are useful entitie
 [^note-1]: Here is Church’s inductive definition of the ramified hierarchy
 
 1. $i$ is a type;
-2. If $t_1 , \ldots ,t_n$ are types then $\langle t_1 , \ldots ,t_n\rangle /m$ is a type, where $m$ is a natural number greater than or equal to 1.
+1. If $t_1 , \ldots ,t_n$ are types then $\langle t_1 , \ldots ,t_n\rangle /m$ is a type, where $m$ is a natural number greater than or equal to 1.
 
 An expression of type $\langle t_1 , \ldots ,t_n\rangle /m$ is a propositional function that takes arguments of types $t_1 ,\ldots ,t_n$to a proposition of the order $N$, where $N = m +$ the highest order of $t_1 ,\ldots ,t_n$ (the order of $i$ is 0). Since $m$ must be at least 1, the order of proposition that results from applying a propositional function to $p$ must be at least one greater than the order of $p$.
 

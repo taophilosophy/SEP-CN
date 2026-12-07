@@ -93,7 +93,7 @@ The first major attempt among the English to clear up the foundation problems of
 Peacock believed that in order for symbolical algebra to be a useful subject its laws had to be closely related to those of arithmetical algebra. In this connection he introduced his *principle of the permanence of equivalent forms*, a principle connecting results in arithmetical algebra to those in symbolical algebra. This principle has two parts:
 
 1. *General results in arithmetical algebra belong to the laws of symbolical algebra.*
-2. *Whenever an interpretation of a result of symbolical algebra made sense in the setting of arithmetical algebra, the result would give a correct result in arithmetic.*
+1. *Whenever an interpretation of a result of symbolical algebra made sense in the setting of arithmetical algebra, the result would give a correct result in arithmetic.*
 
 A fascinating use of algebra was introduced in 1814 by François-Joseph Servois (1776–1847) when he tackled differential equations by separating the differential operator from the subject, as described in an example given above. This application of algebra captured the interest of Gregory who published a number of papers on the method of the *separation of symbols*, that is, the separation into operators and objects, in the *CMJ*. He also wrote on the foundation of algebra, and it was Gregory’s foundation that Boole embraced almost verbatim prior to writing *LT*. Gregory had abandoned Peacock’s principle of the permanence of equivalent forms in favor of three simple laws, one of which Boole regarded as merely a notation convention. Unfortunately these laws fell far short of what is required to justify even some of the most elementary results in algebra, like those involving subtraction.
 
@@ -203,8 +203,8 @@ The expressions $xy, \ldots, (1 - x)(1 - y)$, were called the *constituents* of 
 Similar results hold for polynomials in any number of variables (*MAL*, pp. 62–64), and there are three important facts about the constituents for a given list of variables:
 
 1. each constituent is idempotent,
-2. the product of two distinct constituents is 0,
-3. the sum of all the constituents is 1.
+1. the product of two distinct constituents is 0,
+1. the sum of all the constituents is 1.
 
 ### 3.6 Equational Expressions of Categorical Propositions
 
@@ -281,7 +281,7 @@ Boole only considered rather simple hypothetical propositions on the grounds the
 Then one has:
 
 1. *Φ* is a tautology iff $\Phi^* = 1$ is valid in Boole’s algebra.
-2. $\Phi_1$, ... , $\Phi_k \therefore \Phi$ is valid in propositional logic iff $\Phi_{1}^* = 1, \ldots , \Phi_{k}^* = 1 \therefore \Phi^* = 1$ is valid in Boole’s algebra.
+1. $\Phi_1$, ... , $\Phi_k \therefore \Phi$ is valid in propositional logic iff $\Phi_{1}^* = 1, \ldots , \Phi_{k}^* = 1 \therefore \Phi^* = 1$ is valid in Boole’s algebra.
 
 This looks quite different from modern propositional logic where one takes a few tautologies, such as $X \rightarrow(Y \rightarrow X)$, as axioms, and inference rules such as modus ponens to form a deductive system.
 
@@ -494,7 +494,7 @@ These examples have been augmented with comments explaining, in each step of a d
 Boole used three methods to analyze arguments in *LT*:
 
 1. The first was the purely ad hoc algebraic manipulations that were used (in conjunction with a weak version of the Elimination Theorem) on the Aristotelian arguments in *MAL*.
-2. Secondly, in section 15 of Chapter II of *LT*, one finds the method that, in this article, is called the Rule of 0 and 1.
+1. Secondly, in section 15 of Chapter II of *LT*, one finds the method that, in this article, is called the Rule of 0 and 1.
 
 The theorems of *LT* combine to yield the master result,
 
@@ -509,8 +509,8 @@ The third method to analyze arguments was the highlight of Boole’s work in log
 The final version (from *LT*) of his General Method for analyzing arguments is, briefly stated, to:
 
 1. express the premise propositions as equations,
-2. apply a prescribed sequence of algebraic processes to the equations, processes which yield desired conclusion equations, and then
-3. interpret the equational conclusions as propositional conclusions, yielding the desired consequences of the original collection of propositions.
+1. apply a prescribed sequence of algebraic processes to the equations, processes which yield desired conclusion equations, and then
+1. interpret the equational conclusions as propositional conclusions, yielding the desired consequences of the original collection of propositions.
 
 With this method Boole had replaced the art of reasoning from premise propositions to conclusion propositions by a routine mechanical algebraic procedure. On p. 240 of *LT* he said that it was always theoretically possible to carry out elimination by piecing together syllogisms, but there was no method (i.e., algorithm) given for doing this.
 
@@ -591,7 +591,7 @@ $$ s(y_1, \ldots, y_k) = 0 $$
 was as follows:
 
 1. form all possible expressions $r(a_1, \ldots, a_j, y_1, \ldots, y_k)$ where $a_1, \ldots, a_j$ are each either 0 or 1, then
-2. multiply all of these expressions together to obtain $s(y_1, \ldots, y_k)$.
+1. multiply all of these expressions together to obtain $s(y_1, \ldots, y_k)$.
 
 For example, eliminating $x_1, x_2$ from
 

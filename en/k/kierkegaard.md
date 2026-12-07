@@ -258,7 +258,7 @@ We have here focused on books: articles are only referenced if referred to in th
 
 [authenticity](../a/authenticity.md) | [emotion: in the Christian tradition](../e/emotion-Christian-tradition.md) | [existentialism](../e/existentialism.md) | [faith](../f/faith.md) | [fideism](../f/fideism.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [hope](../h/hope.md) | [Kant, Immanuel](../k/kant.md) | [love](../l/love.md) | [Luther, Martin: influence on philosophy](../l/luther-influence.md) | [religion: and morality in western philosophy](../r/religion-morality.md) | [Sartre, Jean-Paul](../s/sartre.md)
 
-[^kierkegaard-1997]: [SKS] Kierkegaard, Søren, *Søren Kierkegaard’s Skrifter*, N. J. Cappelørn et al. (eds), Copenhagen: Gad, 1997–2013, 55 volumes. Also available online at: [http://www.sks.dk/](http://www.sks.dk)
+[^kierkegaard-1997]: [SKS] Kierkegaard, Søren, *Søren Kierkegaard’s Skrifter*, N. J. Cappelørn et al. (eds), Copenhagen: Gad, 1997–2013, 55 volumes. Also available online at: [<http://www.sks.dk/](http://www.sks.dk)>
 
 [^book-1997]: [BA] *The Book on Adler*, Howard V. and Edna H. Hong (ed. and trans.) (Kierkegaard’s Writings 24), Princeton, NJ: Princeton University Press, 1997. Published posthumously.
 
@@ -414,7 +414,7 @@ We have here focused on books: articles are only referenced if referred to in th
 
 [^green-1992]: Green, Ronald M., 1992, *Kierkegaard and Kant: The Hidden Debt*, Albany, NY: State University of New York Press.
 
-[^green-1993]: –––, 1993, “Enough is Enough! *Fear and Trembling* is *Not* About Ethics”, *Journal of Religious Ethics*, 21(2): 191–209. doi:https://www.jstor.org/stable/40015166
+[^green-1993]: –––, 1993, “Enough is Enough! *Fear and Trembling* is *Not* About Ethics”, *Journal of Religious Ethics*, 21(2): 191–209. doi:<https://www.jstor.org/stable/40015166>
 
 [^grøn-1993]: Grøn, Arne, 1993 [2008], *Begrebet angst hos Søren Kierkegaard*, (Filosofi), Copenhagen: Gyldendal. Translated as *The Concept of Anxiety in Søren Kierkegaard*, Jeanette B. L. Knox (trans.), Macon, GA: Mercer University Press.
 

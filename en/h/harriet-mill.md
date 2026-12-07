@@ -244,7 +244,7 @@ The author gratefully acknowledge the assistance that I have received from Matth
 
 [^mccabe-2017]: McCabe, H., 2017, “Harriet Taylor Mill,” in C. Macleod and D. E. Miller (eds.), *A Companion to Mill*, Malden, MA: Wiley Blackwell, 112–125.
 
-[^mccabe-2002]: –––, 2002, “Incomparable Friend,”*New Left Review Sidecar,* [ available here](https://newleftreview.org/sidecar/posts/incomparable-friend).
+[^mccabe-2002]: –––, 2002, “Incomparable Friend,”*New Left Review Sidecar,* [available here](https://newleftreview.org/sidecar/posts/incomparable-friend).
 
 [^mineka-1963]: Mineka, F., 1963, “The *Autobiography* and the Lady,” *University of Toronto Quarterly*, 32: 301–6.
 

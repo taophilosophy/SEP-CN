@@ -213,9 +213,9 @@ We say that two similar structures ***A***, ***B*** are Boolean isomorphic, writ
 This result can be strengthened through category-theoretic formulation. For this we require the concept of a(n) (elementary) *topos*. To introduce this concept, we start with the familiary category of **Set** of sets and mappings. **Set** has the following key properties:
 
 1. There is a “terminal” object 1 such that, for any object *X*, there is a unique map *X* → 1 (for 1 we may take any one-element set, in particular, {0}).
-2. Any pair of objects *X*,Y has a Cartesian product *X* × *Y*.
-3. for any pair of objects one can form the “exponential” object *Y*<sup>*X*</sup> of all maps from *X* → *Y*.
-4. There is a “truth-value” object Ω such that for each object *X* there is a natural correspondence between subobjects (subsets) of *X* and maps *X* → Ω. (For Ω we may take the set 2 = {0,1}; maps *X* → Ω are then *characteristic functions* on *X*.)
+1. Any pair of objects *X*,Y has a Cartesian product *X* × *Y*.
+1. for any pair of objects one can form the “exponential” object *Y*<sup>*X*</sup> of all maps from *X* → *Y*.
+1. There is a “truth-value” object Ω such that for each object *X* there is a natural correspondence between subobjects (subsets) of *X* and maps *X* → Ω. (For Ω we may take the set 2 = {0,1}; maps *X* → Ω are then *characteristic functions* on *X*.)
 
 All four of these conditions can be formulated in category-theoretic language — a category satisfying them is called a *topos*. The category **Set** is a topos; so also are (i) the category **Set**<sup>(*B*)</sup> of Boolean-valued sets and mappings in any Boolean extension *V*<sup>(*B*)</sup> of the universe of sets; (ii) the category of sheaves of sets on a topological space; (iii) the category of all diagrams of maps of sets
 
@@ -294,7 +294,7 @@ Let us first introduce the formal notion of *definability* as follows. If **L** 
 Now write *Val*(**L**) for the set of all the *valid* **L**-sentences, i.e., those that hold in every **L**-structure. In order to assign a meaning to the statement “*Val*(**L**) is definable”, we have to specify
 
 1. a structure ***C***(**L**)—the *coding structure* for **L**;
-2. a particular one-one map—the *coding map*—of the set of formulas of **L** into the domain of ***C***(**L**).
+1. a particular one-one map—the *coding map*—of the set of formulas of **L** into the domain of ***C***(**L**).
 
 Then, if we identify *Val*(**L**) with its image in ***C***(**L**) under the coding map, we shall interpret the statement “*Val*(**L**) is definable” as the statement “*Val*(**L**), regarded as a subset of the domain of ***C***(**L**), is definable in ***C***(**L**) by a formula of **L**.”
 
@@ -431,11 +431,11 @@ First, we identify the symbols and formulas of L(ω₁,ω) with their codes in *
 We say that L*<sub>A</sub>* is a *sublanguage* of L(ω₁,ω) if the following conditions are satisfied:
 
 1. L ⊆ L*<sub>A</sub>*
-2. if φ, ψ ∈ L*<sub>A</sub>*, then φ ∧ ψ ∈ L*<sub>A</sub>* and ¬φ ∈ L*<sub>A</sub>*
-3. if φ ∈ L*<sub>A</sub>* and *x* ∈ *A*, then ∃*x*φ ∈ L*<sub>A</sub>*
-4. if φ(*x*) ∈ L*<sub>A</sub>* and *y* ∈ *A*, then φ(*y*) ∈ L*<sub>A</sub>*
-5. if φ ∈ L*<sub>A</sub>*, every subformula of φ is in L*<sub>A</sub>*
-6. if Φ ⊆ L*<sub>A</sub>* and Φ ∈ *A*, then ∧Φ ∈ L*<sub>A</sub>*.
+1. if φ, ψ ∈ L*<sub>A</sub>*, then φ ∧ ψ ∈ L*<sub>A</sub>* and ¬φ ∈ L*<sub>A</sub>*
+1. if φ ∈ L*<sub>A</sub>* and *x* ∈ *A*, then ∃*x*φ ∈ L*<sub>A</sub>*
+1. if φ(*x*) ∈ L*<sub>A</sub>* and *y* ∈ *A*, then φ(*y*) ∈ L*<sub>A</sub>*
+1. if φ ∈ L*<sub>A</sub>*, every subformula of φ is in L*<sub>A</sub>*
+1. if Φ ⊆ L*<sub>A</sub>* and Φ ∈ *A*, then ∧Φ ∈ L*<sub>A</sub>*.
 
 The notion of deduction in L*<sub>A</sub>* is defined in the customary way; if Δ is a set of sentences of L*<sub>A</sub>* and φ ∈ L*<sub>A</sub>*, then a *deduction* of φ from Δ in L*<sub>A</sub>* is a deduction of φ from Δ in L(ω₁, ω) every formula of which is in L*<sub>A</sub>*. We say that φ is *deducible* from Δ in L*<sub>A</sub>* if there is a deduction ***D*** of φ from Δ in L*<sub>A</sub>*; under these conditions we write Δ ⊢*<sub>A</sub>* φ. In general, ***D*** will not be a member of *A*; in order to ensure that such a deduction can be found in *A* it will be necessary to impose further conditions on *A*.
 
@@ -457,10 +457,12 @@ To conclude, we give a simple application of this theorem. Let ***A*** = ⟨*A*,
 >
 > **Proof**. Let ***A*** = ⟨*A*, ∈ ⨡ *A*⟩ be a transitive model of **ZFC** and let L be the first-order language of set theory augmented by a name **a** for each *a* ∈ *A*, and an additional constant **c**. Let Δ be the set of L*<sub>A</sub>*-sentences comprising:
 >
-> - all axioms of **ZFC**;
-> - **c** ≠ **a**, for each *a* ∈ *A*;
-> - ∀*x*(*x* ∈ **a** → ∨<sub>*b*∈*a*</sub> *x* = **b**), for each *a* ∈ *A*;
-> - **a** ∈ **b**, for each *a* ∈ *b* ∈ *A*.
+>
+> * all axioms of **ZFC**;
+> * **c** ≠ **a**, for each *a* ∈ *A*;
+> * ∀*x*(*x* ∈ **a** → ∨<sub>*b*∈*a*</sub> *x* = **b**), for each *a* ∈ *A*;
+> * **a** ∈ **b**, for each *a* ∈ *b* ∈ *A*.
+>
 >
 > It is easily shown that Δ is a subset of *A* which is definable in ***A*** by a formula of the language of set theory. Also, each subset Δ′ ⊆ Δ such that Δ′ ∈ *A* has a model. For the set *C* of all *a* ∈ *A* for which **a** occurs in Δ′ belongs to *A* — since Δ′ does — and so, if we interpret **c** as any member of the (necessarily nonempty) set *A − C*, then ***A*** is a model of Δ′. Accordingly, (5.5) implies that Δ has a model ⟨*B, E*⟩. If we interpret each constant **a** as the element *a* ∈ *A*, then ⟨*B, E*⟩ is a proper end-extension of ***A***. The proof is complete.
 
@@ -471,8 +473,8 @@ The reader will quickly see that the first-order compactness theorem will not yi
 A nonempty transitive set *A* is said to be *admissible* when the following conditions are satisfied:
 
 1. if *a, b* ∈ *A*, then {*a, b*} ∈ *A* and ∪*A* ∈ *A*;
-2. if *a* ∈ *A* and *X* ⊆ *A* is Δ₀ on *A*, then *X* ∩ *a* ∈ *A*;
-3. if *a* ∈ *A*, *X* ⊆ *A* is Δ₀ on *A*, and ∀*x*∈*a*∃*y*(<*x*,*y*> ∈ *X*), then, for some *b* ∈ *A*, ∀*x*∈*a*∃*y*∈*b*(<*x*,*y*> ∈ *X*).
+1. if *a* ∈ *A* and *X* ⊆ *A* is Δ₀ on *A*, then *X* ∩ *a* ∈ *A*;
+1. if *a* ∈ *A*, *X* ⊆ *A* is Δ₀ on *A*, and ∀*x*∈*a*∃*y*(<*x*,*y*> ∈ *X*), then, for some *b* ∈ *A*, ∀*x*∈*a*∃*y*∈*b*(<*x*,*y*> ∈ *X*).
 
 Condition (ii) — the Δ₀-*separation scheme* — is a restricted version of Zermelo's axiom of separation. Condition (iii) — a similarly weakened version of the axiom of replacement — may be called the Δ₀-*replacement scheme*.
 
@@ -516,19 +518,19 @@ For further reading on the subject of infinitary languages, see Aczel [1973], Di
 
 [^note-3]: The *I*-*fold* copower of an object *A* is an object
 
-> ∐_{*I*} *A*
+> ∐<sub>*I*</sub> *A*
 
 together with arrows
 
-> | *A* | →_{σ}*i* | ∐_{*I*}*A* | (*i* ∈ *I*) |
-> | --- | -------- | ---------- | ----------- |
+> | *A* | →<sub>σ</sub>*i* | ∐<sub>*I*</sub>*A* | (*i* ∈ *I*) |
+> | --- | ---------------- | ------------------ | ----------- |
 
-such that, for any arrows ƒ_{*i*} : *A* → *B* (*i* ∈ *I*), there is a unique arrow
+such that, for any arrows ƒ<sub>*i*</sub> : *A* → *B* (*i* ∈ *I*), there is a unique arrow
 
-> | ∐_{*I*}*A* | →_{*h*} | *B* |
-> | ---------- | ------- | --- |
+> | ∐<sub>*I*</sub>*A* | →<sub>*h*</sub> | *B* |
+> | ------------------ | --------------- | --- |
 
-for which ƒ_{*i*} = *h* ○ σ_{*i*} for all *i* ∈ *I*.
+for which ƒ<sub>*i*</sub> = *h* ○ σ<sub>*i*</sub> for all *i* ∈ *I*.
 
 [^note-4]: I.e., such that no contradictions can be derived from Δ using the deductive machinery in ***P***.
 

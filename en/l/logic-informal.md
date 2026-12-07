@@ -249,12 +249,15 @@ Different systems of IL may standardize arguments in different ways. In its simp
 
 > EXAMPLE 6:
 >
-> - The weather report indicates heavy rain this afternoon, so you should take an umbrella to work.
+>
+> * The weather report indicates heavy rain this afternoon, so you should take an umbrella to work.
+>
 >
 > EXAMPLE 6 STANDARDIZED:
 >
-> - *Premise*: The weather report indicates heavy rain this afternoon.
-> - *Conclusion*: You should take an umbrella to work.
+>
+> * *Premise*: The weather report indicates heavy rain this afternoon.
+> * *Conclusion*: You should take an umbrella to work.
 
 In EXAMPLE 6, the word “so” functions as an “inference indicator”. It tells us that the claim that follows is a premise offered in support of the conclusion which precedes it. In other cases, words like “for,” “given that,” “since,” are ways of introducing premises, while words like “so,” “hence,” “thus,” “therefore,” are used to introduce conclusions. Verbal inference indicators are a helpful, but not necessary or sufficient, sign of argument. For indicator words can be used in other ways (“because” may indicate an explanation rather than an argument, a causal connection, emphasis of some sort, a temporal order, etc.), and everyday arguers tend to treat them as unnecessary when a context makes it clear that they are providing reasons for a conclusion.
 
@@ -496,12 +499,14 @@ The most common approach to argument schemes combines a pattern of argument with
 > (Therefore) T is true.
 >
 > *Critical questions*:
+>
 > 1. How credible is A?
-> 2. Is A an authority in domain D?
-> 3. What did A assert that implies T?
-> 4. Is A someone who can be trusted?
-> 5. Is T consistent with what other experts assert?
-> 6. Is A’s assertion of T based on evidence?
+> 1. Is A an authority in domain D?
+> 1. What did A assert that implies T?
+> 1. Is A someone who can be trusted?
+> 1. Is T consistent with what other experts assert?
+> 1. Is A’s assertion of T based on evidence?
+>
 >
 
 Prakken 2010b understands argument schemes as inference rules. On this account, some critical questions ensuring the truth of an argument’s premises, others ensuring that the context of the inference is appropriate. Another approach to schemes builds the answers to critical questions into a ‘full’ definition of the scheme, treating them as required premises in convincing instances of the scheme. Taking this approach, the scheme *Argument from Authority* can be defined as follows.
@@ -520,12 +525,13 @@ When a student essay claims that “we should not stockpile nuclear weapons” b
 The attempt to satisfy the requirements this implies produces a version of the argument which can be summarized as follows.
 
 > EXAMPLE 18 *expanded to satisfy the criteria for a convincing argument from authority*:
+>
 > 1. Einstein (A) is a credible authority on nuclear weapons (D).
-> 2. Einstein (A) asserted that the stockpiling of nuclear weapons would precipitate “destruction even more terrible than the present destruction of life” (X), which implies that we should not stockpile nuclear weapons (T).
-> 3. Einstein (A) can be trusted and questions about stockpiling nuclear weapons (T) are questions about nuclear weapons (D).
-> 4. The claim that we should not stockpile nuclear weapons (T) is consistent with what other experts on nuclear weapons (D) assert.
-> 5. Einstein’s (A’s) assertion that we should not stockpile nuclear weapons (T) is based on evidence.
-> 6. (Therefore) We should not stockpile nuclear weapons (T).
+> 1. Einstein (A) asserted that the stockpiling of nuclear weapons would precipitate “destruction even more terrible than the present destruction of life” (X), which implies that we should not stockpile nuclear weapons (T).
+> 1. Einstein (A) can be trusted and questions about stockpiling nuclear weapons (T) are questions about nuclear weapons (D).
+> 1. The claim that we should not stockpile nuclear weapons (T) is consistent with what other experts on nuclear weapons (D) assert.
+> 1. Einstein’s (A’s) assertion that we should not stockpile nuclear weapons (T) is based on evidence.
+> 1. (Therefore) We should not stockpile nuclear weapons (T).
 
 This analysis shows that EXAMPLE 18 fails to satisfy the conditions for a good instance of argument from authority, for that requires assent to the six claims in our list, and a number of them are problematic. The latter include 4, for other experts on military matters disagree with Einstein. More fundamentally, 1 is questionable and is founded on too loose an account of nuclear weapons as a domain of expertise. Einstein can be said to be a renowned expert on nuclear physics, but this does not make him an expert on *the social and political issues* raised by nuclear weapons.
 
@@ -603,7 +609,7 @@ In this context, it can best be said that informal logic, like applied ethics, h
 * [ARG-tech: Centre for Argument Technology](http://arg.tech/)
 * [*Argument and Computation*](http://www.tandfonline.com/toc/tarc20/current)
 * [Argument Technology Centre](https://arg-tech.org/)
-* [ The listserv ARGTHRY: Argument Theory](http://www.yorku.ca/gilbert/argthry/argthry/listserv.html)
+* [The listserv ARGTHRY: Argument Theory](http://www.yorku.ca/gilbert/argthry/argthry/listserv.html)
 * [*The Arguer’s Lexicon*, A lexicon of the names of informal logicians and other argumentation theorists.](http://web.colby.edu/arguerslexicon/)
 * [*Argumentation et Analyse du Discours*](http://aad.revues.org/)
 * [Argumentation Network of the Americas](https://www.argnet.org/)
@@ -619,7 +625,7 @@ In this context, it can best be said that informal logic, like applied ethics, h
 * [Foundation for Critical Thinking](http://www.criticalthinking.org/)
 * [*Informal Logic*](http://informallogic.ca/index.php/informal_logic)
 * [Ontario Society for the Study of Argumentation (OSSA)](http://scholar.uwindsor.ca/ossaarchive/)
-* [The Periodic Table of Arguments ](http://periodic-table-of-arguments.org)
+* [The Periodic Table of Arguments](http://periodic-table-of-arguments.org)
 * [Silva Rhetoricae: The Forest of Rhetoric](http://rhetoric.byu.edu/)
 * [Studies in Logic, Grammar and Rhetoric](http://content.sciendo.com/view/journals/slgr/slgr-overview.xml?language=en)
 * [Virtues and Arguments: A Bibliography](http://philarchive.org/archive/ABEVAA-2)
@@ -705,7 +711,7 @@ The author would like to acknowledge and thank the members of ARGTHRY, Tony Blai
 
 [^fogelin-1978]: Fogelin, Robert J. 1978. *Understanding Arguments: An Introduction to Informal Logic*, New York: Harcourt, Brace, Jovanovich.
 
-[^michael-2024]: Michael A. Gilbert and Linda Carozza, 2024. “Michael A. Gilbert: Not arguing logically is not illogical: Other ways of communicating arguments”, *Argumentation et Analyse du Discours*, 32: 15 April. DOI: https://doi.org/10.4000/aad.8119
+[^michael-2024]: Michael A. Gilbert and Linda Carozza, 2024. “Michael A. Gilbert: Not arguing logically is not illogical: Other ways of communicating arguments”, *Argumentation et Analyse du Discours*, 32: 15 April. DOI: <https://doi.org/10.4000/aad.8119>
 
 [^michael-2014]: –––, 2014. *Arguing with people*. Peterborough: Broadview Press.
 
@@ -761,7 +767,7 @@ The author would like to acknowledge and thank the members of ARGTHRY, Tony Blai
 
 [^harrison-1969]: Harrison, Frank R. III, 1969. *Deductive Logic and Descriptive Language*, London: Prentice Hall.
 
-[^hitchcock-2021]: Hitchcock, David, 2021. “[*Definition: A Practical Guide to Constructing and Evaluating Definitions of Terms.* ](https://windsor.scholarsportal.info/omp/index.php/wsia/catalog/book/165)” Windsor: Windsor Studies in Argumentation, Volume 11.
+[^hitchcock-2021]: Hitchcock, David, 2021. “[*Definition: A Practical Guide to Constructing and Evaluating Definitions of Terms.*](https://windsor.scholarsportal.info/omp/index.php/wsia/catalog/book/165)” Windsor: Windsor Studies in Argumentation, Volume 11.
 
 [^hitchcock-2007]: –––, 2007. “Informal logic and the concept of argument,” in Dale Jacquette (ed.), *Philosophy of Logic (Volume 5, Handbook of the Philosophy of Science)*, Amsterdam: Elsevier, pp. 101–129.
 
@@ -803,7 +809,7 @@ The author would like to acknowledge and thank the members of ARGTHRY, Tony Blai
 
 [^kišiček-2014]: –––, 2014. “The role of paralinguistic features in the analysis of multimodal argumentation,” in *Proceedings of the 8th international conference on argumentation*, University of Amsterdam: International Society for the Study of Argumentation (ISSA).
 
-[^kjeldsen-2015]: Kjeldsen, Jens, 2015. “[ The Study of Visual and Multimodal Argumentation,](https://link.springer.com/article/10.1007/s10503-015-9348-4/fulltext.html)” *Argumentation*, 29(2): 115–132.
+[^kjeldsen-2015]: Kjeldsen, Jens, 2015. “[The Study of Visual and Multimodal Argumentation,](https://link.springer.com/article/10.1007/s10503-015-9348-4/fulltext.html)” *Argumentation*, 29(2): 115–132.
 
 [^koszowy-2010]: Koszowy, Marcin. 2010. “Pragmatic Logic and the Study of Argumentation,” *Studies in Logic, Grammar and Rhetoric*, 22(35): 29–44.
 

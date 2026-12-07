@@ -9,13 +9,13 @@ Big Data promises to revolutionise the production of knowledge within and beyond
 This entry explores these claims in relation to the use of big data within scientific research, and with an emphasis on the philosophical issues emerging from such use. To this aim, the entry discusses how the emergence of big data—and related technologies, institutions and norms—informs the analysis of the following themes:
 
 1. how statistics, formal and computational models help to extrapolate patterns from data, and with which consequences;
-2. the role of critical scrutiny (human intelligence) in machine learning, and its relation to the intelligibility of research processes;
-3. the nature of data as research components;
-4. the relation between data and evidence, and the role of data as source of empirical insight;
-5. the view of knowledge as theory-centric;
-6. understandings of the relation between prediction and causality;
-7. the separation of fact and value; and
-8. the risks and ethics of data science.
+1. the role of critical scrutiny (human intelligence) in machine learning, and its relation to the intelligibility of research processes;
+1. the nature of data as research components;
+1. the relation between data and evidence, and the role of data as source of empirical insight;
+1. the view of knowledge as theory-centric;
+1. understandings of the relation between prediction and causality;
+1. the separation of fact and value; and
+1. the risks and ethics of data science.
 
 These are areas where attention to research practices revolving around big data can benefit philosophy, and particularly work in the epistemology and methodology of science. This entry doesn’t cover the vast scholarship in the history and social studies of science that has emerged in recent years on this topic, though references to some of that literature can be found when conceptually relevant. Complementing historical and social scientific work in data studies, the philosophical analysis of data practices can also elicit significant challenges to the hype surrounding data science and foster a critical understanding of the role of data-fuelled artificial intelligence in research.
 
@@ -497,7 +497,7 @@ The research underpinning this entry was funded by the European Research Council
 
 [^rheinberger-2011]: Rheinberger, Hans-Jörg, 2011, “Infra-Experimentality: From Traces to Data, from Data to Patterning Facts”, *History of Science*, 49(3): 337–348. doi:10.1177/007327531104900306
 
-[^romeijn-2017]: Romeijn, Jan-Willem, 2017, “Philosophy of Statistics”, in *The Stanford Encyclopedia of Philosophy* (Spring 2017), Edward N. Zalta (ed.), URL: [https://plato.stanford.edu/archives/spr2017/entries/statistics/](../s/statistics.md).
+[^romeijn-2017]: Romeijn, Jan-Willem, 2017, “Philosophy of Statistics”, in *The Stanford Encyclopedia of Philosophy* (Spring 2017), Edward N. Zalta (ed.), URL: [<https://plato.stanford.edu/archives/spr2017/entries/statistics/](../s/statistics.md).>
 
 [^sepkoski-2013]: Sepkoski, David, 2013, “Toward ‘a natural history of data’: Evolving practices and epistemologies of data in paleontology, 1800–2000”, *Journal of the History of Biology*, 46: 401–444.
 
@@ -541,7 +541,7 @@ The research underpinning this entry was funded by the European Research Council
 
 [^winsberg-2010]: Winsberg, Eric, 2010, *Science in the Age of Computer Simulation*, Chicago: University of Chicago Press.
 
-[^woodward-2000]: Woodward, James, 2000, “Data, phenomena and reliability”, *Philosophy of Science*, 67(supplement): Proceedings of the 1998 Biennial Meetings of the Philosophy of Science Association. Part II: Symposia Papers (Sep., 2000), pp. S163–S179. https://www.jstor.org/stable/188666
+[^woodward-2000]: Woodward, James, 2000, “Data, phenomena and reliability”, *Philosophy of Science*, 67(supplement): Proceedings of the 1998 Biennial Meetings of the Philosophy of Science Association. Part II: Symposia Papers (Sep., 2000), pp. S163–S179. <https://www.jstor.org/stable/188666>
 
 [^woodward-2010]: –––, 2010, “Data, Phenomena, Signal, and Noise”, *Philosophy of Science*, 77(5): 792–803. doi:10.1086/656554
 

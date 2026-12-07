@@ -12,7 +12,7 @@ The identification of reasoning with sequences of sentences is a 20th century de
 
 Therefore, we recognize two distinct, albeit related, ways to carry out reasoning with diagrams. One is to adopt diagrams as a reasoning aid and the other is to take diagrams as an independent and systematic language. We believe these two directions of research on diagrams—diagrams as a reasoning tool versus diagrams as a formal system—are not only are complementary to each other but also assist each other and open up a related and new territory of research on representation.
 
-The history of syllogism (or term logic) and its diagrammatic representations illustrates how diagrammatic reasoning and diagrammatic systems are closely related to each other. As is well known, [ the square of opposition ](../s/square.md) is a time-honored diagrammatic representation of the relations among basic categorical statements. The square itself is not part of a formal diagrammatic system, but diagrammatizes logical relations among basic categorical statements. In the 14th century Buridan expressed logical relations among more fine grained categorical propositions with octagons of opposition.(Read) Syllogistic reasoning itself has been explored for several hundred years through systematic diagrammatic representation. In the 18th century Euler started the train with circles to represent terms, a century later Venn expanded the power of expression, and Peirce’s further extension of term logic diagrams follows in the 20th century. Syllogistic reasoning has not been diagrammatized only by Euler’s or Venn’s circles. Lambert’s linear diagrams, Marquand’s square diagrams, and Lewis Carroll’s somewhat different style of square diagrams are well-known examples. (Chapter 2 of Gardner, and Moktefi and Shin)
+The history of syllogism (or term logic) and its diagrammatic representations illustrates how diagrammatic reasoning and diagrammatic systems are closely related to each other. As is well known, [the square of opposition](../s/square.md) is a time-honored diagrammatic representation of the relations among basic categorical statements. The square itself is not part of a formal diagrammatic system, but diagrammatizes logical relations among basic categorical statements. In the 14th century Buridan expressed logical relations among more fine grained categorical propositions with octagons of opposition.(Read) Syllogistic reasoning itself has been explored for several hundred years through systematic diagrammatic representation. In the 18th century Euler started the train with circles to represent terms, a century later Venn expanded the power of expression, and Peirce’s further extension of term logic diagrams follows in the 20th century. Syllogistic reasoning has not been diagrammatized only by Euler’s or Venn’s circles. Lambert’s linear diagrams, Marquand’s square diagrams, and Lewis Carroll’s somewhat different style of square diagrams are well-known examples. (Chapter 2 of Gardner, and Moktefi and Shin)
 
 As various forms of inquiry into syllogisms show, we sometimes utilize diagrams to explore logical reasoning, while sometimes we adopt diagrams as a language to carry out reasoning itself. Acknowledging that these two trends have their own long and extremely rich history, the entry does not aim for a historical investigation but to discuss more recent developments of research on each aspect of diagram use. More specifically, we have the following goals for the entry. The second section takes us to a rather broad topic—various kinds of diagrammatic reasoning practiced in different disciplines. It is challenging to address such a vastly diverse area under one section and we have a plan to add more subsections in the near future. In the third section, we would like to acquaint the reader with the details of some specific diagrammatic systems. The case studies of the section provide us not only with a concrete idea about what it takes for representation to be a system but also with solid material for handling theoretical and general issues involving diagrammatic representation. Stepping out of particular reasoning or specific diagrammatic systems by diagrams, we discuss in the fourth section diagrammatic properties more generally. Being open-ended, the topic invites further fruitful and significant work.
 
@@ -65,7 +65,7 @@ Is our problem-solving discussion limited to human problem solving? Not necessar
 
 Commenting on Barwise and Etchemendy 1991 and Shin 1994, Paolo Mancosu in 2005 articulates a view skeptical of the philosophical value of work that investigates diagrams in relation to issues of proof and justification. Such work, on his view, remains within the confines of a traditional philosophical approach. The capacity of diagrams to further other epistemic goals in mathematics—e.g. discovery, explanation, the genesis of concepts—is where the most fertile philosophical ground lies.
 
-Exploring this philosophical ground is indeed fruitful; for a careful and illuminating discussion that does this, see the entry [ The Epistemology of Visual Thinking in Mathematics](../e/epistemology-visual-thinking.md). Nevertheless, understanding diagrams is not a philosophical dead end. In this section we survey the philosophical work that approaches diagrams in mathematics from this perspective, where what is examined are not individual diagrams in relation to individual mathematical propositions or proofs but rather diagrammatic proof methods in relation to mathematical subjects. The most prominent case of a diagrammatic proof method is that of elementary Euclidean geometry. Though it has received the most attention, recent work has also shed light on the systematic use of diagrams in the contemporary mathematical subjects of knot theory and category theory.
+Exploring this philosophical ground is indeed fruitful; for a careful and illuminating discussion that does this, see the entry [The Epistemology of Visual Thinking in Mathematics](../e/epistemology-visual-thinking.md). Nevertheless, understanding diagrams is not a philosophical dead end. In this section we survey the philosophical work that approaches diagrams in mathematics from this perspective, where what is examined are not individual diagrams in relation to individual mathematical propositions or proofs but rather diagrammatic proof methods in relation to mathematical subjects. The most prominent case of a diagrammatic proof method is that of elementary Euclidean geometry. Though it has received the most attention, recent work has also shed light on the systematic use of diagrams in the contemporary mathematical subjects of knot theory and category theory.
 
 #### 2.2.1 Diagrammatic proof methods: general philosophical issues
 
@@ -275,14 +275,15 @@ Euclid’s proof is:
 
 > ![A triangle ABC with the segment BC extending to point D and a line BF that intersects segment AC](../assets/diagrams/euclid-a.png)
 >
-> - Let ABC be a triangle, and let one side of it BC be produced to D;
-> - I say that the angle ACD is greater than the interior and opposite angle BAC.
-> - Let AC be bisected at E [I, 10], and let BE be joined and produced in a straight line to F;
-> - let EF be made equal to BE [I,3], and let FC be joined.
-> - Then, since AE is equal to EC, and BE equal to EF, the two sides AE, EB are equal to the two sides CE, EF respectively; and the angle AEB is equal to the angle FEC [I, 15].
-> - Therefore the base AB is equal to the base FC, and the triangle ABE is equal to the triangle CFE [I,4];therefore the angle BAE is equal to the angle ECF (which is also the angle ACF);
-> - But the angle ACD is greater than the angle ACF;
-> - Therefore the angle ACD is greater than BAE.
+>
+> * Let ABC be a triangle, and let one side of it BC be produced to D;
+> * I say that the angle ACD is greater than the interior and opposite angle BAC.
+> * Let AC be bisected at E [I, 10], and let BE be joined and produced in a straight line to F;
+> * let EF be made equal to BE [I,3], and let FC be joined.
+> * Then, since AE is equal to EC, and BE equal to EF, the two sides AE, EB are equal to the two sides CE, EF respectively; and the angle AEB is equal to the angle FEC [I, 15].
+> * Therefore the base AB is equal to the base FC, and the triangle ABE is equal to the triangle CFE [I,4];therefore the angle BAE is equal to the angle ECF (which is also the angle ACF);
+> * But the angle ACD is greater than the angle ACF;
+> * Therefore the angle ACD is greater than BAE.
 
 On the usual approach, logical analysis of the proof requires situating it within an axiomatic theory of elementary geometry. Such a theory specifies the subject’s primitive undefined concepts and its fundamental unproven truths. The canonical first order theory fulfilling this foundational role is that presented in Tarski, 1959. Developed by Alfred Tarski in the tradition of David Hilbert’s epochal axiomatization 1899, the theory has two primitives: a three-place relation of betweenness and a four-place relation of segment congruence. To analyze the proof of I,16 with it, the proof’s premises and conclusion are first formulated in terms of betweenness and segment congruence. A derivation of the latter from the former is then constructed. The derivation presents the logic of the reasoning as completely diagram-free. It consists, specifically, of a tree of first order formulas linked to one another other by sound, topic neutral derivation rules.
 
@@ -404,9 +405,10 @@ To understand the ramifications of this, consider the following problem:
 
 > **Example 4**. Using Euler Circles, represent the following premises:
 >
-> - $A \cap B \cap C \ne \varnothing$
-> - $B \cap C \cap D \ne \varnothing$
-> - $C \cap D \cap A \ne \varnothing$
+>
+> * $A \cap B \cap C \ne \varnothing$
+> * $B \cap C \cap D \ne \varnothing$
+> * $C \cap D \cap A \ne \varnothing$
 
 Note that, in terms of set-theory, only trivial consequences follow from these premises. However, an Euler diagram of the premises, such as Figure 8, leads to the incorrect conclusion that $A \cap B \cap C \cap D \ne \varnothing$ (due to the quadruple overlap region in the centre of the diagram):
 
@@ -496,10 +498,10 @@ We began by motivating the philosophical interest of diagrams, by way of their r
 [^note-6]: The part of the derivation involving positional rules starts with the sub-diagram depicting the initial configuration of I,16. There are then five postional rules used to devive the diagram depicting the containment of ACF withing ACD. They are:
 
 1. Input: diagram $D$. Output: sub-diagram of $D$.
-2. Input: diagram $D$ satisfying the conditions of a previously proven construction. Output: diagram resulting from application of construction to $D$.
-3. Input: diagram $D$ of a segment $S$ with a point $X$ on it and point $Y$ on a side of it. Output: diagram resulting from joining $X$ and $Y$ in $D$.
-4. Input: diagram $D$ of a an angle with vertex $X$ and point $Y$ inside of it. Output: diagram resulting from joining $X$ and $Y$ in $D$.
-5. Input: diagram $D$ and diagrams $D_1,\ldots,D_n$ composed of a sub-diagram of $D$ and a point X not in $D.$ Output: diagram $D$ with point X added in the only position in $D$ compatible with $D_1,\ldots,D_n$ (if there is only one position for A in $D$ compatible with $D_1,\ldots,D_n$).
+1. Input: diagram $D$ satisfying the conditions of a previously proven construction. Output: diagram resulting from application of construction to $D$.
+1. Input: diagram $D$ of a segment $S$ with a point $X$ on it and point $Y$ on a side of it. Output: diagram resulting from joining $X$ and $Y$ in $D$.
+1. Input: diagram $D$ of a an angle with vertex $X$ and point $Y$ inside of it. Output: diagram resulting from joining $X$ and $Y$ in $D$.
+1. Input: diagram $D$ and diagrams $D_1,\ldots,D_n$ composed of a sub-diagram of $D$ and a point X not in $D.$ Output: diagram $D$ with point X added in the only position in $D$ compatible with $D_1,\ldots,D_n$ (if there is only one position for A in $D$ compatible with $D_1,\ldots,D_n$).
 
 With (i), (ii) and (v), the sub-diagram with E added to the sub-diagram depicting the initial configuration is derived. Call this sub-diagram $G.$ From $G$ with (i), (ii), (iii) and (v), the sub-diagram $G'$ depicting the segment AC and the point F is derived. From $G$ with (i), (ii), (iii) and (v) again, the sub-diagram $G''$ depicting the segment CD and the point F is derived. (v) is then applied to the sub-diagram depicting the angle ACD, the sub-diagram $G'$ and the sub-diagram $G''$ to derive the sub-diagram $G'''$ depicting the angle ACD and F. Finally, (iv) is applied to $G'''$ to derive the sub-diagram depicting the containment of ACF in ACD.
 

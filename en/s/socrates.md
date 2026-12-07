@@ -75,7 +75,7 @@ Marking the maturity of the literary contextualist tradition in the early twenty
 Beginning in the 1950s, Vlastos (1991, 45–80)[^vlastos-1991] recommended a set of mutually supportive premises that together provide a plausible framework in the analytic tradition for Socratic philosophy as a pursuit distinct from Platonic philosophy.[^note-6] Although the premises have deep roots in early attempts to solve the Socratic problem (see the supplementary document linked above), the beauty of Vlastos’s particular configuration is its fecundity. The first premise marks a break with a tradition of regarding Plato as a dialectician who held his assumptions tentatively and revised them constantly; rather,
 
 1. Plato held philosophical *doctrines*, and
-2. Plato’s doctrines *developed* over the period in which he wrote,
+1. Plato’s doctrines *developed* over the period in which he wrote,
 
 accounting for many of the inconsistencies and contradictions among the dialogues (persistent inconsistencies are addressed with a complex notion of Socratic irony.) In particular, Vlastos tells a story “as hypothesis, not dogma or reported fact” describing the young Plato in vivid terms, writing his early dialogues while convinced of “the substantial truth of Socrates’s teaching and the soundness of its method.” Later, Plato develops into a constructive philosopher in his own right but feels no need to break the bond with his Socrates, his “father image.” (The remainder of Plato’s story is not relevant to Socrates.) Vlastos labels a small group of dialogues ‘transitional’ to mark the period when Plato was beginning to be dissatisfied with Socrates’s views. Vlastos’s third premise is
 
@@ -163,7 +163,7 @@ Conjurings of Socrates appear outside philosophy as both brief but dense referen
 
 ## Other Internet Resources
 
-* [Perseus Digital Library, ](http://www.perseus.tufts.edu/hopper/)Tufts University, has Plato’s works in Greek, in translation, and with notes. It has the works of Aristophanes and Xenophon as well.
+* [Perseus Digital Library,](http://www.perseus.tufts.edu/hopper/)Tufts University, has Plato’s works in Greek, in translation, and with notes. It has the works of Aristophanes and Xenophon as well.
 * “[The Uses and Disadvantages of Socrates](http://www.dur.ac.uk/Classics/histos/1998/rowe.html)”, Christopher Rowe’s 1999 Inaugural Lecture at the University of Durham.
 * [The Internet Encyclopedia of Philosophy](http://www.iep.utm.edu/socrates/#H5) has an article devoted to Socrates.
 

@@ -3,8 +3,10 @@
 This directory holds the English original of every entry in this project, one Markdown file per
 entry, path-for-path parallel to the Chinese translation:
 
-    zh/<letter>/<slug>.md        Chinese translation
-    en/<letter>/<slug>.md        English source text
+```text
+zh/<letter>/<slug>.md        Chinese translation
+en/<letter>/<slug>.md        English source text
+```
 
 Every file is a snapshot of an entry as published by the Stanford Encyclopedia of Philosophy; the
 authoritative version is always the one currently online at <https://plato.stanford.edu/>.

@@ -9,7 +9,7 @@
 **Proposition 3.12** (Bicchieri 1993) In an extensive form game of perfect information, the agents follow the backwards induction solution if the following conditions are satisfied for each agent $i$ at each information set $I^{ik}$:
 
 1. $i$ is rational, $i$ knows this and $i$ knows the game, and
-2. At any information set $I^{jk+1}$ that immediately follows $I^{ik},$ $i$ knows at $I^{ik}$ what $j$ knows at $I^{jk+1}$.
+1. At any information set $I^{jk+1}$ that immediately follows $I^{ik},$ $i$ knows at $I^{ik}$ what $j$ knows at $I^{jk+1}$.
 
 **Proof.** The proof is by induction on $m$, the number of potential moves in the game. If $m = 1$, then at $I^{i1}$, by (a) agent $i$ chooses a strategy which yields $i$ her maximum payoff, and this is the backwards induction solution for a game with one move.
 

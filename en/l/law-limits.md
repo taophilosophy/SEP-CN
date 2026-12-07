@@ -250,7 +250,7 @@ Thus the criticism sometimes levelled at perfectionist accounts of the good life
 Raz’s answer focusses on the coercive *means* at the law’s disposal:
 
 1. There are no principled limits to the pursuit of moral goals by the law or the enhancement of the well-being of individuals on the part of the law.
-2. There are (nevertheless) limits to the *means* that can legitimately be adopted in promoting the well-being of people and in the pursuit of moral ideals (Raz 1986: 420; George 1993: 161–188)[^george-1993][^raz-1986].
+1. There are (nevertheless) limits to the *means* that can legitimately be adopted in promoting the well-being of people and in the pursuit of moral ideals (Raz 1986: 420; George 1993: 161–188)[^george-1993][^raz-1986].
 
 His autonomy principle “permits and even requires governments to create morally valuable opportunities, *and to eliminate repugnant ones*” (Raz 1986: 417)[^raz-1986]. It must, however, respect the harm principle in doing this. It must not use *coercion* to eliminate repugnant, wrongful opportunities if they are not also harmful in the relevant sense. Coercive interference is a special threat to autonomy. It often violates autonomy in two ways:
 
@@ -259,11 +259,11 @@ His autonomy principle “permits and even requires governments to create morall
 Let us consider both points, beginning with the second. In what sense is the use of coercion a “global and indiscriminate invasion of autonomy”? There is no doubt that sometimes it is. “Depriving a person of opportunities or of the ability to use them is”, as Raz says, “a way of causing him harm”. Again “frustrating [a person’s] pursuit of projects and relationships he has set upon” can cause harm (Raz 1986: 413)[^raz-1986]. Raz alludes to the most common context for the invocation of the harm principle, namely the criminal law. Much behaviour that is criminalized is done under the threat of imprisonment and imprisonment can cut off a *very* large range of options; or it can reduce them considerably by various forms of disruption or destruction: of family life, deep personal relations, work opportunities, pursuit of valuable outdoor activities, political participation and so on. Richard Lippke distinguishes between the material and the symbolic dimensions of imprisonment. The symbolic dimensions relate to what message the fact of imprisonment conveys to the public and to the prisoner. The material dimensions break down into
 
 1. restrictions on freedom of movement,
-2. low levels of comfort and amenity
-3. idleness, especially a paucity of opportunities for labour,
-4. relative isolation from family members, friends, and the larger community,
-5. significant diminution of autonomy especially insofar as prisons subject their inhabitants to a degree of bureaucratic control which might be categorised as the “subservience of youth” and
-6. diminishment of privacy (Lippke 2008: 408; cf. Lippke 2007)[^lippke-2007][^lippke-2008].
+1. low levels of comfort and amenity
+1. idleness, especially a paucity of opportunities for labour,
+1. relative isolation from family members, friends, and the larger community,
+1. significant diminution of autonomy especially insofar as prisons subject their inhabitants to a degree of bureaucratic control which might be categorised as the “subservience of youth” and
+1. diminishment of privacy (Lippke 2008: 408; cf. Lippke 2007)[^lippke-2007][^lippke-2008].
 
 Though only one of Lippke’s six material dimensions explicitly mentions autonomy, all have some significant effect on it. Moreover, a similar point applies to the compulsory detention in certain circumstances of mentally disordered persons under the civil law. All of Lippke’s material dimensions can be present there too; and, while the symbolic dimensions of a criminal conviction and punishment are absent, the often-attendant stigma can compromise the autonomy of the detained mentally disordered person in question still further (Stanton-Ife 2012)[^stanton-ife-2012].
 
@@ -357,7 +357,7 @@ This remark could be taken as the essence of legal moralism. The basic core of l
 
 ## Related Entries
 
-[civil disobedience](../c/civil-disobedience.md) | [coercion](../c/coercion.md) | [consequentialism](../c/consequentialism.md) | [constitutionalism](../c/constitutionalism.md) | [criminal law, theories of](../c/criminal-law.md) | [death: definition of ](../d/death-definition.md) | [feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [feminist philosophy, topics: perspectives on autonomy](../f/feminism-autonomy.md) | [homosexuality](../h/homosexuality.md) | [justification, political: public](../j/justification-public.md) | [legal obligation and authority](../l/legal-obligation.md) | [liberalism](../l/liberalism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [Mill, John Stuart](../m/mill.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [nature of law: legal positivism](../l/legal-positivism.md) | [paternalism](../p/paternalism.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [pornography: and censorship](../p/pornography-censorship.md) | [public reason](../p/public-reason.md) | [republicanism](../r/republicanism.md) | [Ross, William David](../w/william-david-ross.md) | [rule of law and procedural fairness](../r/rule-of-law.md) | [torture](../t/torture.md)
+[civil disobedience](../c/civil-disobedience.md) | [coercion](../c/coercion.md) | [consequentialism](../c/consequentialism.md) | [constitutionalism](../c/constitutionalism.md) | [criminal law, theories of](../c/criminal-law.md) | [death: definition of](../d/death-definition.md) | [feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [feminist philosophy, topics: perspectives on autonomy](../f/feminism-autonomy.md) | [homosexuality](../h/homosexuality.md) | [justification, political: public](../j/justification-public.md) | [legal obligation and authority](../l/legal-obligation.md) | [liberalism](../l/liberalism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [Mill, John Stuart](../m/mill.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [nature of law: legal positivism](../l/legal-positivism.md) | [paternalism](../p/paternalism.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [pornography: and censorship](../p/pornography-censorship.md) | [public reason](../p/public-reason.md) | [republicanism](../r/republicanism.md) | [Ross, William David](../w/william-david-ross.md) | [rule of law and procedural fairness](../r/rule-of-law.md) | [torture](../t/torture.md)
 
 ### Acknowledgments
 
@@ -575,7 +575,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^green-2000]: –––, 2000, “Pornographies”, *Journal of Political Philosophy*, 8(1): 27–52. doi:10.1111/1467-9760.00091
 
-[^green-2004]: –––, 2004 [2012], “Legal Obligation and Authority”, in *The Stanford Encyclopedia of Philosophy* (Winter 2012 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/legal-obligation/](../l/legal-obligation.md)
+[^green-2004]: –––, 2004 [2012], “Legal Obligation and Authority”, in *The Stanford Encyclopedia of Philosophy* (Winter 2012 edition), Edward N. Zalta (ed.), URL = <[<https://plato.stanford.edu/archives/win2012/entries/legal-obligation/](../l/legal-obligation.md)>
 
 [^green-2008]: –––, 2008, “On Being Tolerated”, in Kramer et al. 2008: 277–298.
 
@@ -583,7 +583,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^green-2013]: –––, 2013, “The Nature of Limited Government”, in Keown and George 2013: 186–203. doi:10.1093/acprof:oso/9780199675500.003.0013
 
-[^green-2019]: Green, Leslie and Thomas Adams, 2019, “Legal Positivism”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/win2019/entries/legal-positivism/](../l/legal-positivism.md)>.
+[^green-2019]: Green, Leslie and Thomas Adams, 2019, “Legal Positivism”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = [<https://plato.stanford.edu/archives/win2019/entries/legal-positivism/](../l/legal-positivism.md)>>.
 
 [^green-2005]: Green, Leslie and Brian Leiter, 2005, “H.L.A. Hart and *The Concept of Law*”, Letters to the Editor, *Times Literary Supplement*, 11 March 2005, p. 15, issue 5319.
 
@@ -705,7 +705,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^quong-2011]: Quong, Jonathan, 2011, *Liberalism without Perfection*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780199594870.001.0001
 
-[^quong-2018]: –––, 2018, “Public Reason”, in *The Stanford Encyclopedia of Philosophy* (Spring 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/public-reason/](../p/public-reason.md)
+[^quong-2018]: –––, 2018, “Public Reason”, in *The Stanford Encyclopedia of Philosophy* (Spring 2018 edition), Edward N. Zalta (ed.), URL = <[<https://plato.stanford.edu/archives/spr2018/entries/public-reason/](../p/public-reason.md)>
 
 [^rawls-1993]: Rawls, John, 1993, *Political Liberalism*, New York: Columbia.
 

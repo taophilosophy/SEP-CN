@@ -117,12 +117,12 @@ It will be useful to identify the $\boldsymbol{T}$-free fragment of a truth lang
 Other than the truth predicate, we will assume that our language is interpreted classically. More precisely, let a *ground model* for $L$ be a classical model $M = \langle D,I\rangle$ for $L^-$, the $\boldsymbol{T}$-free fragment of $L$, satisfying the following:
 
 1. $D$ is a nonempty domain of discourse;
-2. $I$ is a function assigning
-3. to each name of $L$ a member of $D$;
-4. to each $n$-ary function symbol of $L$ a function from $D^n$ to $D$; and
-5. to each $n$-ary relation symbol, other than $\boldsymbol{T}$, of $L$ a function from $D^n$ to one of the two truth-values in the set $\{\mathbf{t}, \mathbf{f}\}$;[^note-4]
-6. $\textit{Sent}_L$ $\subseteq$ $D$; and
-7. $I$(‘$A$’) $= A$ for every $A \in$ $\textit{Sent}_L$.
+1. $I$ is a function assigning
+1. to each name of $L$ a member of $D$;
+1. to each $n$-ary function symbol of $L$ a function from $D^n$ to $D$; and
+1. to each $n$-ary relation symbol, other than $\boldsymbol{T}$, of $L$ a function from $D^n$ to one of the two truth-values in the set $\{\mathbf{t}, \mathbf{f}\}$;[^note-4]
+1. $\textit{Sent}_L$ $\subseteq$ $D$; and
+1. $I$(‘$A$’) $= A$ for every $A \in$ $\textit{Sent}_L$.
 
 Clauses (1) and (2) simply specify what it is for $M$ to be a classical model of the $\boldsymbol{T}$-free fragment of $L$. Clauses (3) and (4) ensure that $L$, when interpreted, can talk about its own sentences. Given a ground model, we will consider the prospects of providing a satisfying interpretation of $\boldsymbol{T}$. The most obvious desideratum is that the ground model, expanded to include an interpretation of $\boldsymbol{T}$, satisfy Tarski’s T-biconditionals, i.e., the biconditionals of the form
 
@@ -563,10 +563,11 @@ Given a revision rule $\delta_{D,M}$, we can generalize the notion of a *revisio
 
 > **Definition 5.1.**
 >
-> - A sentence $B$ is *valid on the definition* $D$ *in the ground model* $M$ *in the system* $\mathbf{S}^*$ (notation $M \vDash_{*,D} B)$ iff $B$ is stably true relative to each revision sequence for the revision rule $\delta_{D,M}$.
-> - A sentence $B$ is *valid on the definition* $D$ *in the ground model* $M$ *in the system* $\mathbf{S}^{\#}$ (notation $M \vDash_{\#,D} B)$ iff $B$ is *nearly* stably true relative to each revision sequence for the revision rule $\delta_{D,M}$.
-> - A sentence $B$ is *valid on the definition* $D$ *in the system* $\mathbf{S}^*$ (notation $\vDash_{*,D} B)$ iff for all classical ground models $M$, we have $M \vDash_{*,D} B$.
-> - A sentence $B$ is *valid on the definition* $D$ *in the system* $\mathbf{S}^{\#}$ (notation $\vDash_{\#,D} B)$ iff for all classical ground models $M$, we have $M \vDash_{\#,D} B$.
+>
+> * A sentence $B$ is *valid on the definition* $D$ *in the ground model* $M$ *in the system* $\mathbf{S}^*$ (notation $M \vDash_{*,D} B)$ iff $B$ is stably true relative to each revision sequence for the revision rule $\delta_{D,M}$.
+> * A sentence $B$ is *valid on the definition* $D$ *in the ground model* $M$ *in the system* $\mathbf{S}^{\#}$ (notation $M \vDash_{\#,D} B)$ iff $B$ is *nearly* stably true relative to each revision sequence for the revision rule $\delta_{D,M}$.
+> * A sentence $B$ is *valid on the definition* $D$ *in the system* $\mathbf{S}^*$ (notation $\vDash_{*,D} B)$ iff for all classical ground models $M$, we have $M \vDash_{*,D} B$.
+> * A sentence $B$ is *valid on the definition* $D$ *in the system* $\mathbf{S}^{\#}$ (notation $\vDash_{\#,D} B)$ iff for all classical ground models $M$, we have $M \vDash_{\#,D} B$.
 
 One of Gupta and Belnap’s principle open questions is whether there is a complete calculus for these systems: that is, whether, for each definition $D$, either of the following two sets of sentences is recursively axiomatizable: $\{B:\vDash_{*,D} B\}$ and $\{B:\vDash_{\#,D} B\}$. Kremer 1993 proves that the answer is no: he shows that there is a definition $D$ such that each of these sets of sentences is of complexity at least $\Pi^{1}_2$, thereby putting a lower limit on the complexity of $\mathbf{S}^*$ and $\mathbf{S}^{\#}$. (Antonelli 1994a and 2002 shows that this is also an upper limit.)[^antonelli-1994a][^antonelli-2002]
 

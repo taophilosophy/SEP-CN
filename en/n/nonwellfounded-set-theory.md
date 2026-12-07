@@ -133,9 +133,9 @@ We want to move from streams to a more complicated example, infinite trees. Some
 Here is a class of objects which we shall call *trees*:[^note-4]
 
 1. The variables *x* and *y* alone are trees.
-2. If *t* is a tree, then adding a single node labeled • as a new root with *t* as its only subtree gives a tree.
-3. If *s* and *t* are trees, then adding a single node labeled \* as a new root with *s* as the left subtree and *t* as the right subtree again gives a tree.
-4. A tree is that which can be obtained by applying the operations any number of times (including infinite applications).
+1. If *t* is a tree, then adding a single node labeled • as a new root with *t* as its only subtree gives a tree.
+1. If *s* and *t* are trees, then adding a single node labeled \* as a new root with *s* as the left subtree and *t* as the right subtree again gives a tree.
+1. A tree is that which can be obtained by applying the operations any number of times (including infinite applications).
 
 Trees may be specified by *tree systems* (of equations). Here is one such system:
 
@@ -148,9 +148,9 @@ Again, we use the ≈ notation in variables for which we want to solve, and we s
 It will be useful to recast the definition of our trees in terms of pairs and triples:
 
 1. The symbols *x* and *y* alone are trees.
-2. If *t* is a tree, then ⟨•, *t*⟩ is a tree.
-3. If *s* and *t* are trees, then ⟨\*, *s*, *t*⟩ is a tree.
-4. Trees may be “infinitely deep”.
+1. If *t* is a tree, then ⟨•, *t*⟩ is a tree.
+1. If *s* and *t* are trees, then ⟨\*, *s*, *t*⟩ is a tree.
+1. Trees may be “infinitely deep”.
 
 Then our system above is
 
@@ -304,7 +304,7 @@ The set theoretic side of our story is connected to two axioms, the *Foundation 
 
 ### 2.1 Background from set theory
 
-We start with a reminder of a few basic facts of set theory. One can find more in any textbook on the subject, and also the entry on [ set theory](../s/set-theory.md), especially in its supplementary document basic set theory.
+We start with a reminder of a few basic facts of set theory. One can find more in any textbook on the subject, and also the entry on [set theory](../s/set-theory.md), especially in its supplementary document basic set theory.
 
 **Power sets**. For any set *s*, the power set of *s* is the set of subsets of *s*. We write this set as ℘(*s*) or just as ℘*s*.
 
@@ -343,9 +343,9 @@ One can show using the Replacement Axiom that every well-ordered set *W* has a u
 One usually uses Greek letters such as α and β for ordinal numbers, and one also writes α < β if α ∈ β. There are a number of standard facts about ordinal numbers, including the following:
 
 1. If α is an ordinal, so is α ∪ {α}.
-2. The standard modeling of natural numbers renders them as ordinals, and the set ω of natural numbers is also an ordinal.
-3. The collection of ordinal numbers is not a set.
-4. Except for not being a set, the ordinal numbers with < has all the properties of a well-ordered set.
+1. The standard modeling of natural numbers renders them as ordinals, and the set ω of natural numbers is also an ordinal.
+1. The collection of ordinal numbers is not a set.
+1. Except for not being a set, the ordinal numbers with < has all the properties of a well-ordered set.
 
 An ordinal α is a *successor ordinal* if α = β ∪ {β} for some (other) ordinal β. Ordinals which are neither 0 nor successor ordinals are called *limit ordinals*. The smallest limit ordinal is ω; it is *d*(1) for the well-order we saw above, 0 < 2 < 4 < … 1 < 3 < 5 < …
 
@@ -375,10 +375,10 @@ where φ<sub>*C*</sub> is the formula that defines the class *C*. It is importan
 The Foundation Axiom (*FA*) may be stated in different ways. Here are some formulations; their equivalence in the presence of the other axioms is a standard result of elementary set theory.
 
 1. There are no infinite sequences of sets *x*₀  ∋  *x*₁  ∋  *x*₂  ∋  … *x*<sub>*n*</sub>  ∋  *x*<sub>*n+1*</sub>  ∋  … each of whose terms is an element of the previous term.
-2. For every non-empty set *x*, there is some *y* ∈ *x* such that *y*∩*x* =∅.
-3. Let *a* be any set, and let *f* : ℘*a* → *a*. Let *b* be any transitive set. Then there is a unique function *g* : *b* → *a* so that for all *x* ∈ *b*, *g*(*x*) = *f*(*g*[*x*]).
-4. For every set *x*, there is an ordinal number α such that *x* ∈ *V*<sub>α</sub>.
-5. *V* = *WF*.
+1. For every non-empty set *x*, there is some *y* ∈ *x* such that *y*∩*x* =∅.
+1. Let *a* be any set, and let *f* : ℘*a* → *a*. Let *b* be any transitive set. Then there is a unique function *g* : *b* → *a* so that for all *x* ∈ *b*, *g*(*x*) = *f*(*g*[*x*]).
+1. For every set *x*, there is an ordinal number α such that *x* ∈ *V*<sub>α</sub>.
+1. *V* = *WF*.
 
 The first of these is probably the easiest to remember and think about. The second is important because it is the one most easily expressed in first-order logic. The third is a recursion principle; we shall consider a closely related principle in Section 4.4.
 
@@ -393,9 +393,9 @@ This way of describing the iterative picture suggests that the ordinal numbers w
 **An argument**. One is tempted to justify *FA* along the following lines:
 
 1. Russell’s Paradox shows that there is no set of all sets: the class *V* cannot be a member of itself.
-2. The iterative picture shows why *no* set can be a member of itself.
-3. The iterative picture also suggests *FA* in the form that every set belongs to some *V*<sub>α</sub>.
-4. Thus *FA* reflects a picture which avoids Russell’s Paradox, hence it is sensible to accept it.
+1. The iterative picture shows why *no* set can be a member of itself.
+1. The iterative picture also suggests *FA* in the form that every set belongs to some *V*<sub>α</sub>.
+1. Thus *FA* reflects a picture which avoids Russell’s Paradox, hence it is sensible to accept it.
 
 The rejoinder here is that there might be other intuitive pictures or conceptions of sets that also explain, or draw lessons from, the paradoxes. So they would be as sensible as *FA* in this regard.
 
@@ -450,7 +450,7 @@ The topic of *bisimulation* is one of the earliest goals in a treatment of non-w
 Let (*G*,→) be a graph. A relation *R* on *G* is a *bisimulation* if the following holds: whenever *x* *R* *y*,
 
 1. If *x* → *x*′, then there is some *y* → *y*′ such that *x*′ *R* *y*′.
-2. If *y* → *y*′, then there is some *x* → *x*′ such that *x*′ *R* *y*′.
+1. If *y* → *y*′, then there is some *x* → *x*′ such that *x*′ *R* *y*′.
 
 These are sometimes called by the suggestive names *zig* and *zag*.
 
@@ -492,8 +492,9 @@ Up until now, we have said what bisimulation is, but we did not describe its rel
 
 > **Theorem** Assume *AFA*. Let *G* be a graph, let *x* and *y* be nodes of *G*, and let *d* be the decoration of *G*. Then the following are equivalent:
 >
+>
 > 1. *d*(*x*) = *d*(*y*).
-> 2. There is a bisimulation relating *x* and *y*.
+> 1. There is a bisimulation relating *x* and *y*.
 
 We are not going to prove this theorem in full here, but instead here are two hints. To prove that (1) implies (2), check that the *kernel relation of d*,
 
@@ -918,7 +919,7 @@ I would like to thank Edward Zalta and Uri Nodelman for their advice, encouragem
 
 [^note-2]: The main move in the theory of hypersets studied in this entry is to keep the standard modeling of pairs but to change the underlying set theory. Formulating matters this way suggests that it might be possible to keep the Foundation Axiom but alter the treatment of pairs. This point is made by Forster (1994) and Paulson (1999)[^paulson-1999]. We discuss this point further at the end of Section 4.5.
 
-[^note-3]: Incidentally, the most standard definition of the solution *x*^{†} from equation (4) uses a different vocabulary altogether: the *n*ᵗʰ term of the sequence corresponding to *x*^{†} is 0 or 1 depending on whether there are an even or odd number of 1s in the binary representation of *n*+1.
+[^note-3]: Incidentally, the most standard definition of the solution *x*<sup>†</sup> from equation (4) uses a different vocabulary altogether: the *n*ᵗʰ term of the sequence corresponding to *x*<sup>†</sup> is 0 or 1 depending on whether there are an even or odd number of 1s in the binary representation of *n*+1.
 
 [^note-4]: This is really but one species of tree. It would be more proper to use a fuller name for what we are studying, such as “finite or infinite trees whose leaves are labeled with *x* or *y* and whose interior nodes are either unary nodes labeled • or binary nodes labeled with the \* symbol.”
 

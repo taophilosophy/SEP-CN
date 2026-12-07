@@ -9,9 +9,9 @@ Organ transplantation raises difficult ethical questions about people’s claims
 In summary form, the following empirical claims about organ transplantation are widely accepted:
 
 1. Organ transplantation, particularly kidney transplantation, is a successful treatment for organ failure in many cases.
-2. Organ transplantation is cost-effective compared with other treatments for organ failure (Axelrod et al. 2018; Persad 2018 claims that transplantation is not cost-effective compared with life-saving treatments for other conditions besides organ failure)[^axelrod-2018].
-3. Most organ transplantation nowadays is routine, not experimental (Veatch and Ross 2015)[^veatch-2015]. The organs in question are the kidney, liver, heart, lung, pancreas, and intestine. This entry discusses only the “routine” cases, rather than ones which are unusual or experimental, such as transplantation of uteri or faces. Experimental ones raise additional questions, but these are more properly dealt with as part of the entry on [the ethics of clinical research](../c/clinical-research.md). (Bayefsky & Berman 2016; Freeman and Jaoudé 2007; Lotz 2018; O’Donovan, Williams, & S. Wilkinson 2019; Robertson 2016; Sandman 2018; S. Wilkinson & Williams 2015; Williams 2016)[^bayefsky-2016][^freeman-2007][^lotz-2018][^o’donovan-2019][^robertson-2016][^sandman-2018][^williams-2016].
-4. Transplant organs are often scarce. Many people who would benefit from receiving a transplant do not get one. Perhaps transplantation of other people’s organs will be superseded, for instance by growing new organs from stem cells, or making artificial organs, or using modified organs from other animals (xenotransplantation). None of these are yet ready for routine clinical use, although at the time of writing, xenotransplantation looks promising (*Economist* 2025)[^economist-2025].
+1. Organ transplantation is cost-effective compared with other treatments for organ failure (Axelrod et al. 2018; Persad 2018 claims that transplantation is not cost-effective compared with life-saving treatments for other conditions besides organ failure)[^axelrod-2018].
+1. Most organ transplantation nowadays is routine, not experimental (Veatch and Ross 2015)[^veatch-2015]. The organs in question are the kidney, liver, heart, lung, pancreas, and intestine. This entry discusses only the “routine” cases, rather than ones which are unusual or experimental, such as transplantation of uteri or faces. Experimental ones raise additional questions, but these are more properly dealt with as part of the entry on [the ethics of clinical research](../c/clinical-research.md). (Bayefsky & Berman 2016; Freeman and Jaoudé 2007; Lotz 2018; O’Donovan, Williams, & S. Wilkinson 2019; Robertson 2016; Sandman 2018; S. Wilkinson & Williams 2015; Williams 2016)[^bayefsky-2016][^freeman-2007][^lotz-2018][^o’donovan-2019][^robertson-2016][^sandman-2018][^williams-2016].
+1. Transplant organs are often scarce. Many people who would benefit from receiving a transplant do not get one. Perhaps transplantation of other people’s organs will be superseded, for instance by growing new organs from stem cells, or making artificial organs, or using modified organs from other animals (xenotransplantation). None of these are yet ready for routine clinical use, although at the time of writing, xenotransplantation looks promising (*Economist* 2025)[^economist-2025].
 
 Organs are taken from the dead and the living. Each category raises separate problems and we begin with dead organ donors.
 
@@ -28,8 +28,8 @@ This section explains the rules for consent as they operate in practice in most 
 In nearly all countries with a transplantation program, the following is a broadly accurate description of organ retrieval in practice, although different countries, and regions of countries, do differ in nuanced ways, for instance in how the option of donation is presented to families; and the nuances may affect retrieval rates (Wilkinson 2011)[^wilkinson-2011].
 
 1. If the deceased made a refusal known, either formally (e.g., on a register) or informally, organs will not be retrieved.
-2. If the family refuses, organs will not be retrieved.
-3. If the deceased is not known to have refused, suitable organs will be retrieved if the family agrees (some jurisdictions) or does not refuse (other jurisdictions).
+1. If the family refuses, organs will not be retrieved.
+1. If the deceased is not known to have refused, suitable organs will be retrieved if the family agrees (some jurisdictions) or does not refuse (other jurisdictions).
 
 The first point to make from this description is that nearly all countries have, in practice, a “double veto” system. Even if the family wants to donate, the deceased’s objection will veto retrieval. (The U.S. has partial exceptions discussed shortly.) The family’s veto is in many countries, such as the U.S., the U.K., and most nations of continental Europe, a creation of the medical profession (Wilkinson 2011, p.76)[^wilkinson-2011]. Doctors will not take organs from consenting dead people whose families object even though the law permits retrieval. In the words of the UK National Health Service's page on [Understanding Consent for Organ Donation](https://www.organdonation.nhs.uk/about-organ-donation/consent/#:~:text=Your%20family%20will%20always%20be,proceed%20if%20your%20family%20objects), “Your family will always be asked to support your decision before organ donation goes ahead, and clinicians will never proceed if your family object”.
 
@@ -42,10 +42,10 @@ A vital second point is that the consent of the deceased is not required before 
 The persistent scarcity of organs has given rise to several proposals to reform the system for consent. The main ones are:
 
 1. Encourage or mandate clearer choices by the deceased.
-2. End the family’s power of veto.
-3. Change defaults so that organs are taken except when the deceased formally objected.
-4. Conscript organs.
-5. Pay for organs.
+1. End the family’s power of veto.
+1. Change defaults so that organs are taken except when the deceased formally objected.
+1. Conscript organs.
+1. Pay for organs.
 
 (1)–(4) are discussed below; for (5), see the entry on [the sale of human organs](../o/organs-sale.md). Before evaluating the proposals, we describe the claims of the main affected parties. In determining what the rules for retrieval ought to be, three main claims are in play. These are the claims of the deceased, the deceased’s family, and potential recipients of organs. Transplant professionals have claims too, which are probably best thought of as matters of professional conscience, but these are not discussed further here.
 
@@ -188,7 +188,7 @@ This topic is discussed below.
 Two other specific allocation questions are:
 
 1. Should people who have caused themselves to be in need of a transplant by leading a “high risk” life be assigned lower priority on transplant waiting lists?
-2. Should people who are more “socially valuable” be assigned a higher priority?
+1. Should people who are more “socially valuable” be assigned a higher priority?
 
 Some people increase their chances of needing a transplant organ by leading what they know to be unhealthy lifestyles. Many of those who smoke, or drink alcohol excessively, or eat too much know that they are acting unhealthily (whether or not they know the details, such as that smoking increases the risks of heart and lung failure, that drinking increases the risk of liver failure, and that obesity increases the risk of kidney and pancreas failure). It has been suggested that such people forfeit or weaken their claims to medical treatment (Brown 2013; Buyx 2008; Smart 1994; Walker 2010)[^brown-2013][^buyx-2008][^smart-1994][^walker-2010].
 
@@ -203,16 +203,16 @@ The first argument concerns *incentives*. It says that if (for example) we refus
 The argument however is problematic. To continue with alcohol, would organ allocation policy really make much difference to people’s drinking-behavior? Some reasons for thinking not include:
 
 1. The very long-term nature of the calculation that drinkers would be required to make. They would need to gamble on organ allocation policies staying as they are for perhaps many decades and would need to trade off highly speculative longer-term gains (maybe needing and then getting an organ many years down the line) against short-term pleasure and reward (having another drink now).
-2. Serious liver disease ought to be incentive enough. If the prospect of serious organ failure is not acting as an incentive then what are the chances of allocation policy doing so?
-3. Many heavy drinkers are dependent on alcohol and so incentives may not engage them effectively. Similar things might be said about smoking, illegal drug use, and even diet (Walker 2010)[^walker-2010].
+1. Serious liver disease ought to be incentive enough. If the prospect of serious organ failure is not acting as an incentive then what are the chances of allocation policy doing so?
+1. Many heavy drinkers are dependent on alcohol and so incentives may not engage them effectively. Similar things might be said about smoking, illegal drug use, and even diet (Walker 2010)[^walker-2010].
 
 Another challenge for the incentives approach is that if the rationale for deprioritising heavy drinkers, say, is simply incentivisation then there is no reason to restrict these measures to cases of organ failure. Why not instead remove their driving licenses, or their access to non-urgent healthcare, or subject them to punitive rates of tax? Such measures could all be *incentives* to stop drinking and would surely be more effective—not least because their effects would be felt straightaway, rather than many years down the line.
 
 The next argument suggests that heavy drinkers and smokers should be deprioritised on transplant waiting lists as a punishment for wrongdoing. There are several reasons to reject such a position:
 
 1. Unhealthy behavior such as excessive drinking, overeating, and smoking may well not be morally wrong nor merit punishment.
-2. If punishing wrongdoing is the purpose of the allocation exercise then there are probably more deserving candidates for punishment than those who overindulge (*even if* there is something morally wrong with such overindulgence).
-3. Using healthcare resource allocation as a mode of punishment is impracticable and unfair and may have adverse consequences (such as negative effects on public attitudes to organ donation and to doctors). Selecting only certain risky behavior as immoral seems arbitrary. Waiving that problem, how are judgments about causal and moral responsibility to be made in a timely and cost-effective way, and how are doctors going to make them? Punishment should only be meted out by state bodies (i) for prohibited acts (so not, in most countries, drinking, overeating, and smoking) and (ii) following “due process” in a court (Harris 1985)[^harris-1985].
+1. If punishing wrongdoing is the purpose of the allocation exercise then there are probably more deserving candidates for punishment than those who overindulge (*even if* there is something morally wrong with such overindulgence).
+1. Using healthcare resource allocation as a mode of punishment is impracticable and unfair and may have adverse consequences (such as negative effects on public attitudes to organ donation and to doctors). Selecting only certain risky behavior as immoral seems arbitrary. Waiving that problem, how are judgments about causal and moral responsibility to be made in a timely and cost-effective way, and how are doctors going to make them? Punishment should only be meted out by state bodies (i) for prohibited acts (so not, in most countries, drinking, overeating, and smoking) and (ii) following “due process” in a court (Harris 1985)[^harris-1985].
 
 A version of objection (c) applies to an opposite policy proposal: that *higher* priority should be given to patients with *high* social value. This “social value” could either be instrumental (doctors, nurses, parents of young children perhaps) or moral (prioritising the virtuous). The fundamental objection to rewarding social value is that it infringes a principle of equal treatment but, putting that aside, it has the practical and fairness problems of the punishment proposal. How is social value to be determined and then how is it to be applied in a timely and cost-effective manner? And, given the potentially dire consequences of being assigned low social value (which could in practice be a “death sentence”), procedurally it seems reasonable to expect something akin to a court hearing. A version of allocating according to perceived social value (among other criteria) was tried in Seattle in the 1960s in allocating very scarce dialysis (Alexander 1962)[^alexander-1962]. The result seems to have removed any enthusiasm among transplant systems for trying it again.
 
@@ -221,11 +221,11 @@ Perhaps one exception to this is giving higher priority to frontline healthcare 
 The most promising argument in favor of deprioritising those with “unhealthy” lifestyles is the Restoration Argument, which goes as follows (Harris 1985; Smart 1994; S. Wilkinson 1999)[^harris-1985][^smart-1994][^wilkinson-1999].
 
 1. Some people (*risk-takers*) knowingly and voluntarily have unhealthy and/or dangerous lifestyles.
-2. *Risk-takers* are more likely to need transplant organs than the general population (*non-risk-takers*).
-3. Transplant organs are in short supply.
-4. Because of (2) and (3), if we allocate on the basis of clinical need or clinical outcomes alone, *non-risk-takers* will be *harmed* by the *risk-takers*’ lifestyle choices; the *non-risk-takers’* chances of getting a transplant organ will be lower because of the *risk-takers*’ increased demands on the system.
-5. To allow the *non-risk-takers* to be harmed by the *risk-takers* would be unfair. Why should *non-risk-takers* have to pay the price for *risk-takers*’ lifestyle choices?
-6. In order to avoid this unfairness, *risk-takers*’ entitlements should be reduced such that there is no harm to the *non-risk-takers*.
+1. *Risk-takers* are more likely to need transplant organs than the general population (*non-risk-takers*).
+1. Transplant organs are in short supply.
+1. Because of (2) and (3), if we allocate on the basis of clinical need or clinical outcomes alone, *non-risk-takers* will be *harmed* by the *risk-takers*’ lifestyle choices; the *non-risk-takers’* chances of getting a transplant organ will be lower because of the *risk-takers*’ increased demands on the system.
+1. To allow the *non-risk-takers* to be harmed by the *risk-takers* would be unfair. Why should *non-risk-takers* have to pay the price for *risk-takers*’ lifestyle choices?
+1. In order to avoid this unfairness, *risk-takers*’ entitlements should be reduced such that there is no harm to the *non-risk-takers*.
 
 One of the most attractive features of this argument is that it grounds the deprioritisation of those with unhealthy lifestyles not in value judgments about their lifestyles, but rather in a more neutral set of concerns about preventing harm to innocent third parties. Thus this argument could apply regardless of whether the risk-taking behavior in question is virtuous or vicious.
 
@@ -276,7 +276,7 @@ The suspension of normal allocation principles when live donation is involved of
 
 ## Related Entries
 
-[autonomy in moral and political philosophy](../a/autonomy-moral.md) | [beneficence, principle of](../p/principle-beneficence.md) | [coercion](../c/coercion.md) | [death: definition of ](../d/death-definition.md) | [decision-making capacity](../d/decision-capacity.md) | [ethics, biomedical: clinical research](../c/clinical-research.md) | [ethics, biomedical: justice, inequality, and health](../j/justice-inequality-health.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [informed consent](../i/informed-consent.md) | [justice: distributive](../j/justice-distributive.md) | [libertarianism](../l/libertarianism.md) | [mental disorder](../m/mental-disorder.md) | [paternalism](../p/paternalism.md) | [respect](../r/respect.md) | [sale of human organs](../o/organs-sale.md)
+[autonomy in moral and political philosophy](../a/autonomy-moral.md) | [beneficence, principle of](../p/principle-beneficence.md) | [coercion](../c/coercion.md) | [death: definition of](../d/death-definition.md) | [decision-making capacity](../d/decision-capacity.md) | [ethics, biomedical: clinical research](../c/clinical-research.md) | [ethics, biomedical: justice, inequality, and health](../j/justice-inequality-health.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [informed consent](../i/informed-consent.md) | [justice: distributive](../j/justice-distributive.md) | [libertarianism](../l/libertarianism.md) | [mental disorder](../m/mental-disorder.md) | [paternalism](../p/paternalism.md) | [respect](../r/respect.md) | [sale of human organs](../o/organs-sale.md)
 
 ### Acknowledgments
 

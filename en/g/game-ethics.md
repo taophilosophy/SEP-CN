@@ -21,9 +21,9 @@ A third approach to using game theoretic tools to model social interactions expl
 Richard Braithwaite was the first professional philosopher to formally employ game theory in the analysis of a problem of ethics. In his 1954 lecture *Theory of Games as a Tool for the Moral Philosopher* (published 1955), Braithwaite used Nash’s bargaining problem to argue for a particular resolution to the *fair division* problem. He also conjectured that game theory might transform moral philosophy, much as statistics had transformed the social sciences. Although this transformation has not taken place in philosophy in the way that it has for some of the other social sciences, game theory has made significant inroads into moral and political philosophy in the years since Braithwaite’s lecture. David Gauthier’s *Morals by Agreement* (1986) and Ken Binmore’s *Game Theory and the Social Contract* (2 volumes, 1994, 1998) are arguably the first two works to present systematic moral theories built from game-theoretic foundations. Gauthier’s theory is rooted in classical game theory, although he proposes revisions to the orthodox account of Bayesian rationality that classical theory typically assumes. Binmore’s theory, on the other hand, integrates elements of both evolutionary and classical game theory. Other significant uses of game theory in ethics include, but are not limited to:
 
 1. analyses of social conventions as equilibria of games predicated upon common knowledge (Lewis 1969; Vanderschraaf 2019)[^lewis-1969][^vanderschraaf-2019];
-2. analyses of social norms (Ullmann-Margalit 1977; Basu 2000; Bicchieri 2006, 2017; Brennan, Eriksson, Goodin & Southwood 2013)[^basu-2000][^bicchieri-2006][^bicchieri-2017][^brennan-2013][^ullmann-margalit-1977];
-3. explanations of elements of social contracts in terms of evolutionary game theory (Sugden 1986; Skyrms 1996)[^skyrms-1996][^sugden-1986]; and
-4. applications of Nash’s bargaining theory in alternative social contract theories (Gaus 2010; Muldoon 2016; Moehler 2018; Vanderschraaf 2019)[^gaus-2010][^moehler-2018][^muldoon-2016][^vanderschraaf-2019].
+1. analyses of social norms (Ullmann-Margalit 1977; Basu 2000; Bicchieri 2006, 2017; Brennan, Eriksson, Goodin & Southwood 2013)[^basu-2000][^bicchieri-2006][^bicchieri-2017][^brennan-2013][^ullmann-margalit-1977];
+1. explanations of elements of social contracts in terms of evolutionary game theory (Sugden 1986; Skyrms 1996)[^skyrms-1996][^sugden-1986]; and
+1. applications of Nash’s bargaining theory in alternative social contract theories (Gaus 2010; Muldoon 2016; Moehler 2018; Vanderschraaf 2019)[^gaus-2010][^moehler-2018][^muldoon-2016][^vanderschraaf-2019].
 
 Furthermore, although the formal frameworks associated with game theory did not emerge until the mid-twentieth century, it’s now widely recognized that the work of many earlier philosophers are amenable to game theoretic analysis, and that, in many cases, these works clearly anticipated important developments in game theory. For instance, Barry (1965)[^barry-1965], Gauthier (1969)[^gauthier-1969], Hampton (1986)[^hampton-1986], Kavka (1986)[^kavka-1986], and Taylor (1987)[^taylor-1987] provide game-theoretic characterizations of Hobbes’ arguments for the inevitability of war in the State of Nature and for the benefit of establishing a sovereign. Indeed, this branch of Hobbes scholarship continues to develop, as evidenced by recent works by Vanderschraaf (2007 & 2010), Moehler (2009)[^moehler-2009], and Chung (2015)[^chung-2015]. And, while Hobbes’ arguments have attracted the most attention from game-theoretic minded scholars, Grotius (1625)[^grotius-1625], Pufendorf (1673)[^pufendorf-1673], Locke (1689)[^locke-1689], Hume (1740)[^hume-1740], and Rousseau (1755)[^rousseau-1755] also offer what can be interpreted as informal game-theoretic arguments in their discussions of morality, the State of Nature, and the natural law. Of these, Hume’s analysis of convention in the *Treatise* (Hume 1740: 3.2.2–10)[^hume-1740] is particularly noteworthy for its informal account of equilibria and analysis of the role that mutual knowledge plays in allowing agents to arrive at and sustain certain equilibria (Vanderschraaf 1998)[^vanderschraaf-1998]. Moreover, Hume’s discussion of how agents can settle into conventions as the result of gradual trial and error processes, and his suggestion that agents follow some conventions as a result of properties that make certain alternatives conspicuous, anticipates analyses of games based on both inductive learning and focal points (Skyrms 1996; Sugden 1986)[^skyrms-1996][^sugden-1986].
 
@@ -190,14 +190,14 @@ In his own analysis Braithwaite favored the *proportional* solution to the barga
 At the heart of debates utilizing game-theoretic treatments of the social contract is the fact that each of the solution concepts mentioned above, and indeed any solution to the bargaining problem, might satisfy several *but not all* of the intuitively plausible constraints we might want a fair bargaining procedure to realize. For instance, Nash’s solution is the only solution concept that satisfies all four of:
 
 1. *Pareto optimality*,
-2. *symmetry*,
-3. *scale (or utility) invariance*, and
-4. *reapplication stability*.[^note-9]
+1. *symmetry*,
+1. *scale (or utility) invariance*, and
+1. *reapplication stability*.[^note-9]
 
 But it fails to satisfy both:
 
 1. *individual monotonicity*, and
-2. *population monotonicity*.
+1. *population monotonicity*.
 
 In this context, an outcome (or its associated payoff vector) is Pareto optimal if there are no other outcomes that are better for some agents without being worse for others.[^note-10] A solution is symmetric if the payoffs that agents receive from identical shares of a good are equivalent when those agents have equivalent utility functions, nonagreement points, and strategies.[^note-11] It is scale invariant if the solution does not depend on how the payoffs are represented.[^note-12] And it is reapplication stable if the application of a solution concept to a bargaining problem does not generate downstream bargaining problems among subsets of agents over the relative shares of a good they can claim.[^note-13] While a solution is individually monotone if an agent is guaranteed to do at least as well when a bargaining problem is modified by expanding the feasible set to include new outcomes that are all more favorable to the agent. And it is population monotone if, for a given set of claimants, none lose while others gain merely because some members of the set depart and/or new claimants arrive.
 
@@ -361,12 +361,7 @@ for each agent *j* and all $\bu \ne \bu'',$ that is, it selects the point where 
 
 [^note-14]: The 3-Piece Nash Demand Game game is illustrated in Figure N1 below. It is equivalent to the game illustrated in Figure 8 because one obtains that game by applying the transformation $T(u_{ij}) = 3 \cdot u_{ij} - 1$ to each payoff $u_{ij}$ in the 3-piece Nash demand game depicted here.
 
-| | | Agent 2 | | |
-| - | - | ------- | - | - |
-| | | *D* | *M* | *H* |
-| Agent 1 | *D* | $(\frac{1}{3}, \frac{1}{3})$ | $(\frac{1}{3},\frac{1}{2})$ | $(\frac{1}{3}, \frac{1}{3})$ |
-| *M* | $(\frac{1}{2}, \frac{1}{2})$ | $(\frac{1}{2},\frac{1}{2})$ | $({0},{0})$ | |
-| *H* | $(\frac{2}{3}, \frac{1}{3})$ | $({0},{0})$ | $({0},{0})$ | |
+<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="3">Agent 2</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>D</em></th> <th><em>M</em></th> <th><em>H</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">Agent 1</th> <th><em>D</em></th> <td>$(\frac{1}{3}, \frac{1}{3})$</td> <td>$(\frac{1}{3},\frac{1}{2})$</td> <td>$(\frac{1}{3}, \frac{1}{3})$</td> </tr> <tr> <th><em>M</em></th> <td>$(\frac{1}{2}, \frac{1}{2})$</td> <td>$(\frac{1}{2},\frac{1}{2})$</td> <td>$({0},{0})$</td> </tr> <tr> <th><em>H</em></th> <td>$(\frac{2}{3}, \frac{1}{3})$</td> <td>$({0},{0})$</td> <td>$({0},{0})$</td> </tr> </tbody> </table>
 
 *D*= claim none, *M* = claim half, *H* = claim all
 
@@ -387,7 +382,7 @@ where *A* is the payoff function, the *n* pure strategies $s_1,\ldots,s_n$ are r
 If $u(\sigma_1,\sigma_2)$ denotes the expected payoff for an agent who follows a strategy $\sigma_1$ that can be pure or mixed and meets an agent who follows the strategy $\sigma_{2}$, then a strategy $\sigma^{*}$ is *immune* against strategy $\sigma \ne \sigma^{*}$ if:
 
 1. $u(\sigma^{*}, \sigma^{*}) > u(\sigma, \sigma^{*})$ or
-2. $u(\sigma^{*}, \sigma^{*}) =; u(\sigma, \sigma^{*})$ and $u(\sigma^{*}, \sigma) = u(\sigma, \sigma)$
+1. $u(\sigma^{*}, \sigma^{*}) =; u(\sigma, \sigma^{*})$ and $u(\sigma^{*}, \sigma) = u(\sigma, \sigma)$
 
 And $\sigma^{*}$ is *evolutionarily stable* if $\sigma^{*}$ is immune against every strategy $\sigma \ne \sigma^{*}$ .
 
@@ -395,7 +390,7 @@ And $\sigma^{*}$ is *evolutionarily stable* if $\sigma^{*}$ is immune against ev
 
 [^note-20]: Specifically, what we see in the correlated replicator dynamic depicted in Figure 14 is that initial population distributions that consisted of mostly *H*-followers and *D*-followers, and very few *M*-followers, now converge to $\be_2$ as opposed to converging to the polymorphic equilibrium we saw with the original replicator dynamics that lied along the $e_1 - e_2$ edge.
 
-[^note-21]: These figures were created using a simulation created by Frank McCown hosted at: [http://nifty.stanford.edu/2014/mccown-schelling-model-segregation/](http://nifty.stanford.edu/2014/mccown-schelling-model-segregation/) Readers interested in these issues are encouraged to explore the interactive tool available there.
+[^note-21]: These figures were created using a simulation created by Frank McCown hosted at: [<http://nifty.stanford.edu/2014/mccown-schelling-model-segregation/](http://nifty.stanford.edu/2014/mccown-schelling-model-segregation/)> Readers interested in these issues are encouraged to explore the interactive tool available there.
 
 [^alexander-2007]: Alexander, J. McKenzie, 2007, *The Structural Evolution of Morality*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511550997
 

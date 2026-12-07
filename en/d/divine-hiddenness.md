@@ -305,7 +305,7 @@ Thanks to Hud Hudson, J.L. Schellenberg, Edward Wierenga, and Edward Zalta for t
 
 [^dilley-1977]: Dilley, F., 1977, “Fool-Proof Proofs of God?”, *International Journal for Philosophy of Religion*, 8: 18–35.
 
-[^dougherty-2014]: Dougherty, T., 2014, “Skeptical Theism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), E.N. Zalta (ed.) URL=https://plato.stanford.edu/archives/spr2014/entries/skeptical-theism/
+[^dougherty-2014]: Dougherty, T., 2014, “Skeptical Theism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), E.N. Zalta (ed.) URL=<https://plato.stanford.edu/archives/spr2014/entries/skeptical-theism/>
 
 [^dougherty-2014-2]: Dougherty, T. and J. McBrayer, 2014, *Skeptical Theism: New Essays*, New York: Oxford University Press.
 

@@ -179,7 +179,7 @@ Catherine Lu (2023) offers yet another interesting proposal. She rejects the und
 
 [^anderson-2015]: –––, 2015, “Moral Bias and Corrective Practices: A Pragmatist Perspective,” *Proceedings and Addresses of the American Philosophical Association*, 89: 21–47.
 
-[^anderson-2014]: –––, 2014, “The Lindsey Lecture Social Movements, Experiments in Living, and Moral Progress: Case Studies from Britain’s Abolition of Slavery,” https://kuscholarworks.ku.edu/handle/1808/14787
+[^anderson-2014]: –––, 2014, “The Lindsey Lecture Social Movements, Experiments in Living, and Moral Progress: Case Studies from Britain’s Abolition of Slavery,” <https://kuscholarworks.ku.edu/handle/1808/14787>
 
 [^appiah-2010]: Appiah, A., 2010, *The Honor Code: How Moral Revolutions Happen*, first edition, New York: W.W. Norton.
 

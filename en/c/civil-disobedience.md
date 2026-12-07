@@ -226,7 +226,7 @@ We thank Adrian Blau, Adam Cureton, Alan Hamlin, Jonathan Quong, Ben Saunders, H
 
 [civil rights](../c/civil-rights.md) | [legal obligation and authority](../l/legal-obligation.md) | legal philosophy | [punishment, legal](../l/legal-punishment.md) | [Socrates](../s/socrates.md) | [terrorism](../t/terrorism.md) | [Thoreau, Henry David](../t/thoreau.md)
 
-[^acled-2020]: ACLED, 2020, “Demonstrations & Political Violence in America: New Data for Summer 2020,” https://acleddata.com/2020/09/03/demonstrations-political-violence-in-america-new-data-for-summer-2020/
+[^acled-2020]: ACLED, 2020, “Demonstrations & Political Violence in America: New Data for Summer 2020,” <https://acleddata.com/2020/09/03/demonstrations-political-violence-in-america-new-data-for-summer-2020/>
 
 [^aitchison-2018a]: Aitchison, Guy, 2018a, “Domination and Disobedience: Protest, Coercion, and the Limits of an Appeal to Justice,” *Perspectives on Politics*, 16 (3): 666–679.
 
@@ -328,7 +328,7 @@ We thank Adrian Blau, Adam Cureton, Alan Hamlin, Jonathan Quong, Ben Saunders, H
 
 [^gandhi-1973]: Gandhi, Mohandas, 1973, *Selected Writings of Mahatma Ghandi*, R. Duncan (ed.), Glasgow: Fontana/Collins.
 
-[^gandhi-1999]: –––, 1999, *The Collected Works of Mahatma Ghandi*, Publications division Ministry of information and broadcasting Government of India. 98 vols.http://www.gandhiserve.org/e/cwmg/cwmg.htm
+[^gandhi-1999]: –––, 1999, *The Collected Works of Mahatma Ghandi*, Publications division Ministry of information and broadcasting Government of India. 98 vols.<http://www.gandhiserve.org/e/cwmg/cwmg.htm>
 
 [^goodin-1987]: Goodin, Robert E., 1987, “Civil Disobedience and Nuclear Protest,” *Political Studies*, 35 (3): 461–466.
 
@@ -406,7 +406,7 @@ We thank Adrian Blau, Adam Cureton, Alan Hamlin, Jonathan Quong, Ben Saunders, H
 
 [^raz-1979]: Raz, Joseph, 1979. *The Authority of Law: Essays on Law and Morality*, Oxford: Clarendon Press.
 
-[^regan-2004]: Regan, Tom, 2004, “The Case Against Vandalism and Violence,” *Satya*, April: http://www.satyamag.com/apr04/regan.html.
+[^regan-2004]: Regan, Tom, 2004, “The Case Against Vandalism and Violence,” *Satya*, April: <http://www.satyamag.com/apr04/regan.html.>
 
 [^russell-1998]: Russell, Bertrand, 1998. *Autobiography*, London: Routledge.
 

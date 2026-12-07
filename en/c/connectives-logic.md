@@ -628,7 +628,7 @@ The use of the $\or$-notation in the three cases above should not be taken to su
 
 [^note-58]: This perspective has been urged by many theorists with otherwise differing inclinations, including Michael Dummett, Dana Scott, and Roman Suszko. When dealing with a two-element matrix exactly one of which is designated, as in Rautenberg’s maximality result in Section 2, the distinction between $h$ and $v_h$ collapses.
 
-[^aloni-2016]: Aloni, Maria, 2016, “Disjunction”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL $= \lt$[ https://plato.stanford.edu/archives/win2016/entries/disjunction/](../d/disjunction.md)$\gt$.
+[^aloni-2016]: Aloni, Maria, 2016, “Disjunction”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL $= \lt$[<https://plato.stanford.edu/archives/win2016/entries/disjunction/](../d/disjunction.md)$\gt$.>
 
 [^avron-1988]: Avron, Arnon, 1988, “The Semantics and Proof Theory of Linear Logic”, *Theoretical Computer Science*, 57: 161–187.
 
@@ -672,7 +672,7 @@ The use of the $\or$-notation in the three cases above should not be taken to su
 
 [^cook-2005]: Cook, R.T., 2005, “What’s Wrong with Tonk?”, *Journal of Philosophical Logic*, 34: 217–226.
 
-[^cross-2018]: Cross, C., and F. Roelofsen, 2018, “Questions”, *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/questions/](../q/questions.md)$\gt$.
+[^cross-2018]: Cross, C., and F. Roelofsen, 2018, “Questions”, *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[<https://plato.stanford.edu/archives/spr2018/entries/questions/](../q/questions.md)$\gt$.>
 
 [^dalla-2004]: Dalla Chiara, Maria Luisa, R. Giuntini, and R. Greechie, 2004, *Reasoning in Quantum Theory: Sharp and Unsharp Quantum Logics*, Dordrecht: Kluwer.
 
@@ -742,7 +742,7 @@ The use of the $\or$-notation in the three cases above should not be taken to su
 
 [^hodes-2004]: Hodes, Harold, 2004, “On the Sense and Reference of a Logical Constant”, *Philosophical Quarterly*, 54: 134–165.
 
-[^horn-2022]: Horn, Laurence R., and Heinrich Wansing, 2022, “Negation”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL $= \lt$https://plato.stanford.edu/archives/win2022/entries/negation/$\gt$.
+[^horn-2022]: Horn, Laurence R., and Heinrich Wansing, 2022, “Negation”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL $= \lt$<https://plato.stanford.edu/archives/win2022/entries/negation/$\gt$.>
 
 [^hjortland-2012]: Hjortland, Ole, 2012, “Harmony and the Context of Deducibility”, in *Insolubles and Consequences: Essays in Honour of Stephen Read*, Dutilh Novaes, C., and O. T. Hjorltand (eds.), London: College Publications, pp. 105–117.
 
@@ -796,11 +796,11 @@ The use of the $\or$-notation in the three cases above should not be taken to su
 
 [^jan-1953]: Łukasiewicz, Jan, 1953, “A System of Modal Logic”, *Journal of Computing Systems*, 1: 111–149. Reprinted in *Jan Łukasiewicz: Selected Works*, L. Borkowski (ed.), Amsterdam: North-Holland, 1970.
 
-[^macfarlane-2015]: MacFarlane, John, 2015, “Logical Constants”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/sum2015/entries/logical-constants/](../l/logical-constants.md)$\gt$.
+[^macfarlane-2015]: MacFarlane, John, 2015, “Logical Constants”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL $= \lt$[<https://plato.stanford.edu/archives/sum2015/entries/logical-constants/](../l/logical-constants.md)$\gt$.>
 
 [^makinson-2014]: Makinson, David, 2014, “Intelim Rules for Classical Connectives”, in *David Makinson on Classical Methods for Non-Classical Problems*, S. O. Hansson (ed.), Dordrecht: Springer, pp. 359–385.
 
-[^mcnamara-2019]: McNamara, Paul, 2019, “Deontic Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL $= \lt$[ https://plato.stanford.edu/archives/sum2019/entries/logic-deontic/](../l/logic-deontic.md)$\gt$.
+[^mcnamara-2019]: McNamara, Paul, 2019, “Deontic Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL $= \lt$[<https://plato.stanford.edu/archives/sum2019/entries/logic-deontic/](../l/logic-deontic.md)$\gt$.>
 
 [^meyer-1974]: Meyer, Robert K., 1974, “Entailment is not Strict Implication”, *Australasian Journal of Philosophy*, 52: 211–231.
 
@@ -876,7 +876,7 @@ The use of the $\or$-notation in the three cases above should not be taken to su
 
 [^schroeder-heister-1984]: Schroeder-Heister, Peter, 1984, “Popper’s Theory of Deductive Inference and the Concept of a Logical Constant”, *History and Philosophy of Logic*, 5: 79–110.
 
-[^schroeder-heister-2014]: –––, 2014, “Proof-Theoretic Semantics ”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/sum2014/entries/proof-theoretic-semantics/](../p/proof-theoretic-semantics.md)$\gt$.
+[^schroeder-heister-2014]: –––, 2014, “Proof-Theoretic Semantics ”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL $= \lt$[<https://plato.stanford.edu/archives/sum2014/entries/proof-theoretic-semantics/](../p/proof-theoretic-semantics.md)$\gt$.>
 
 [^schroeder-heister-2015]: –––, 2015, “Harmony in Proof-Theoretic Semantics: A Reductive Analysis”, in Wansing (2015), pp. 329–358.
 

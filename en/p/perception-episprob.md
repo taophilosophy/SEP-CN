@@ -19,9 +19,9 @@ All this suggests a “veil of perception” between us and external objects: we
 But if our only access to the external world is mediated by potentially misleading perceptual appearances, we ought to have some assurance that the appearances we are relying on are *not* of the misleading variety. And here is where all the trouble arises, for it seems that there is no way we could have any evidence for the reliability of perception (i.e., perceptual appearances) without relying on other perceptions. We have empirical reason, for example, to think that science is not yet capable of stimulating brains in a very precise way, but appealing to this to rebut the possibility of brain-in-a-vat scenarios seems blatantly question begging. At the heart of the problem of the external world is a skeptical argument referred to here as “PEW,” one possible reconstruction of which follows. The premises are named, as we will want to discuss them individually.
 
 1. Nothing is ever directly present to the mind in perception except perceptual appearances. (**Indirectness Principle**) Thus:
-2. Without a good reason for thinking perceptual appearances are veridical, we are not justified in our perceptual beliefs. (**Metaevidential Principle**)
-3. We have no good reason for thinking perceptual appearances are veridical. (**No-Good-Reason Claim**)
-4. Therefore, we are not justified in our perceptual beliefs.
+1. Without a good reason for thinking perceptual appearances are veridical, we are not justified in our perceptual beliefs. (**Metaevidential Principle**)
+1. We have no good reason for thinking perceptual appearances are veridical. (**No-Good-Reason Claim**)
+1. Therefore, we are not justified in our perceptual beliefs.
 
 A few comments on the logic of the argument are in order. (2) and (3) make up the meat of the argument; together they entail (4). This means that (1), which is motivated by the skeptical scenarios mentioned above and the associated veil of perception view, would be unnecessary for deriving the skeptical conclusion, as are those skeptical scenarios, were it not for the fact that (1) is commonly taken to render perception *inferential* in such a way as to lend support to (2). If (1) is true, then, plausibly, (2) is: if our access is mediated by potentially nonveridical appearances, then we should only trust the appearances we have reason to think veridical. And no other reason to endorse (2) is immediately apparent (although an additional motivation for (2) will be discussed below, in section 3.1.1). (1) is therefore an important component of the traditional problem. The plausibility of (3) derives from the idea that our only means of verifying the veridicality of appearances would itself depend on perception, in the question-begging manner sketched above.
 
@@ -120,9 +120,9 @@ On further reflection, however, it is clear that the metaphysical account will b
 Consider again PEW:
 
 1. Nothing is ever directly present to the mind in perception except perceptual appearances. (**Indirectness Principle**) Thus:
-2. Without a good reason for thinking perceptual appearances are veridical, we are not justified in our perceptual beliefs. (**Metaevidential Principle**)
-3. We have no good reason for thinking perceptual appearances are veridical. (**No-Good-Reason Claim**)
-4. Therefore, we are not justified in our perceptual beliefs.
+1. Without a good reason for thinking perceptual appearances are veridical, we are not justified in our perceptual beliefs. (**Metaevidential Principle**)
+1. We have no good reason for thinking perceptual appearances are veridical. (**No-Good-Reason Claim**)
+1. Therefore, we are not justified in our perceptual beliefs.
 
 Most metaphysical solutions attack the Indirectness Principle as a way of undercutting the Metaevidential Principle. But they only attack metaphysical readings of the Indirectness Principle, and while the various metaphysical theories of perception from sections 2.2 and 2.3 may have certain intuitive affinities with the Metaevidential Principle or its denial, it follows from Hume’s “no *ought* from *is*” dictum that none of them immediately implies either premise (2) or its negation. Epistemological directness does straightforwardly entail the rejection of (2), but epistemological directness is compatible with *any* of the metaphysical theories of perception glossed above and is entailed by none of them. At best, a metaphysical theory of perception will block one avenue of intuitive support for (2), but it will not imply that (2) is false.
 
@@ -246,9 +246,9 @@ Perhaps the most important problem for internalist, evidentialist views concerns
 This argument--Sellars’s original argument--is aimed at a kind of classical foundationalism, but a modified version has more general ambitions. Sellars himself (1956) thought that there are two elements to perception: a bare sensation, which is an inner event with qualitative character but no representational content; and a perceptual belief (or belief-like state, in cases where the agent does not accept appearances at face value; see Reid 1764, 1785 for a similar view)[^reid-1764][^reid-1785]. Recent formulations of the Sellarsian dilemma have focused on this mismatch in content between experience and perceptual belief, and have modified the argument to include an attack on modest foundationalism. There are several variants of the argument; what follows is an amalgamated version.
 
 1. Let us say that a state is “cognitive” just in case it has conceptual and propositional content, and assertive force; it is “noncognitive” otherwise.[^note-3]
-2. If an experience is noncognitive, then it cannot justify a perceptual belief.
-3. If an experience is cognitive, then it cannot justify any beliefs unless it is itself justified.
-4. Therefore, in neither case can an experience confer justification without being itself justified.
+1. If an experience is noncognitive, then it cannot justify a perceptual belief.
+1. If an experience is cognitive, then it cannot justify any beliefs unless it is itself justified.
+1. Therefore, in neither case can an experience confer justification without being itself justified.
 
 In defense of (2), experiences have frequently been construed as lacking representational contents altogether (Sellars 1956, Martin 2002, Brewer 2011)[^brewer-2011][^martin-2002][^sellars-1956], or as having nonconceptual contents (Heck 2000, Peacocke 2001)[^heck-2000][^peacocke-2001].[^note-4] An influential argument (e.g., McDowell 1994, Brewer 1999)[^brewer-1999][^mcdowell-1994] holds that without conceptual content, an experience would have to stand outside the “logical space of reasons” and thus cannot justify a belief. This line is perhaps most plausible if the relevant mode of justification is assumed to be a specifically *evidential* one (see section 3.1.1 above). To serve as evidence, the experience would need to stand in logical or probabilistic relations to beliefs, and without (conceptual) contents, it is unclear how it could stand in evidential relations to beliefs, or which beliefs it would serve as evidence for (McDowell 1994)[^mcdowell-1994]. A common response is that as long as experiences have contents of any sort, they can have truth conditions and thus stand in entailment and probabilistic relations to beliefs (Heck 2000, Byrne 2005)[^byrne-2005][^heck-2000]. One way to follow through on the original argument for (2) is to emphasize the kind of content necessary for evidence appreciable as such by the perceiver. If experiences are nonconceptual, then it seems that I could have a nonconceptual experience of a cat without being in any position to appreciate the fact that the experience is *of a cat*. In such a case, I could fail to have any justification for believing that there is cat in front of me. So nonconceptual experiences cannot, by themselves, justify perceptual beliefs (Lyons 2016)[^lyons-2016]. Such an argument requires the controversial assumption that an agent must “appreciate” *e*’s evidential significance vis-à-vis *h*, in order for *e* to supply that agent with evidence for *h*. Some (e.g., Alston 1988)[^alston-1988] have explicitly rejected this assumption, although some forms of access internalism require it.
 
@@ -600,7 +600,7 @@ Thanks to Bill Fish and Susanna Siegel for comments on earlier drafts, and to Jo
 
 [^sosa-2021]: –––, 2021, *Epistemic Explanations*, Oxford: Oxford University Press.
 
-[^teng-nd]: Teng, Lu, “Is Phenomenal Force Sufficient for Immediate Perceptual Justification?”, *Synthese*, 195, 637–56. https://doi.org/10.1007/s11229-016-1233-7
+[^teng-nd]: Teng, Lu, “Is Phenomenal Force Sufficient for Immediate Perceptual Justification?”, *Synthese*, 195, 637–56. <https://doi.org/10.1007/s11229-016-1233-7>
 
 [^tucker-2010]: Tucker, Chris, 2010, “Why Open-Minded People Should Endorse Dogmatism”, *Philosophical Perspectives*, 24(1): 529–545. doi:10.1111/j.1520-8583.2010.00202.x
 

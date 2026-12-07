@@ -23,8 +23,8 @@ $$ \Prov(\ulcorner \Prov(\ulcorner B\urcorner ) \rightarrow B\urcorner ) \righta
 In the same paper, Löb formulated three conditions on the provability predicate of Peano Arithmetic, that form a useful modification of the complicated conditions that Hilbert and Bernays introduced in 1939 for their proof of Gödel’s second incompleteness theorem. In the following, derivability of $A$ from Peano Arithmetic is denoted by $\PA \vdash A$:
 
 1. If $\PA \vdash A$, then $\PA \vdash \Prov(\ulcorner A \urcorner )$;
-2. $\PA \vdash \Prov(\ulcorner A\rightarrow B\urcorner) \rightarrow ( \Prov(\ulcorner A \urcorner ) \rightarrow \Prov(\ulcorner B \urcorner ));$
-3. $\PA \vdash \Prov(\ulcorner A \urcorner ) \rightarrow \Prov(\ulcorner \Prov(\ulcorner A \urcorner ) \urcorner ).$
+1. $\PA \vdash \Prov(\ulcorner A\rightarrow B\urcorner) \rightarrow ( \Prov(\ulcorner A \urcorner ) \rightarrow \Prov(\ulcorner B \urcorner ));$
+1. $\PA \vdash \Prov(\ulcorner A \urcorner ) \rightarrow \Prov(\ulcorner \Prov(\ulcorner A \urcorner ) \urcorner ).$
 
 These Löb conditions, as they are called nowadays, seem to cry out for a modal logical investigation, where the modality $\Box$ stands for provability in PA. Ironically, the first time that the formalized version of Löb’s theorem was stated as the modal principle
 
@@ -56,7 +56,7 @@ As to the *proof theory* of provability logic, Valentini (1983)[^valentini-1983]
 
 For recent proof-theoretic investigations of provability logic based on different cut-free sequent calculi see (Negri 2005, 2014; Poggiolesi 2009)[^negri-2005][^negri-2014][^poggiolesi-2009]. Negri presents two equivalent labelled sequent calculi for GL and a syntactic proof of cut elimination. Even if a full subformula property does not hold for these calculi because of the labelling, the usual consequences of the subformula property can be established: The labelled formalism allows a direct completeness proof, which can be used to establish decidability as well as the finite model property, which means that any formula that is not provable has a *finite* counter-model.
 
-An intriguing new proof-theoretical development is Shamkanov’s expansion of sequent-style proof systems by allowing *circular proofs* (Shamkanov 2014)[^shamkanov-2014]. Consider a sequent system for K4, the modal system resulting from GL by replacing the axiom GL by the weaker axiom $\Box A \rightarrow \Box\Box A$ (axiom 4). However, suppose that open hypotheses are allowed, provided that the same sequent occurs strictly below that hypothesis in the proof tree. Formulated more technically, one can find a circular derivation from an ordinary derivation tree by linking each of its non-axiomatic leaves with an identical interior node. Shamkanov (2014)[^shamkanov-2014] proved that the resulting system is consistent and that moreover, in general, each sequent has a GL-derivation if and only if it has a circular K4-derivation. Circular proofs also provide a method to show proof-theoretically that Lyndon’s interpolation theorem holds for GL (Shamkanov 2011)[^shamkanov-2011]. Standard interpolation for GL had already been proved before by different methods (Boolos 1979; Smoryński 1978; Rautenberg 1983)[^boolos-1979][^rautenberg-1983][^smoryński-1978] and so had uniform interpolation (Shavrukov 1993b, Bílková 2016, Férée et al. [Other Internet Resources])[^bílková-2016][^shavrukov-1993b]. (For more information about Lyndon’s interpolation theorem for first-order logic, see also the entry [first-order model theory ](../m/modeltheory-fo.md)).
+An intriguing new proof-theoretical development is Shamkanov’s expansion of sequent-style proof systems by allowing *circular proofs* (Shamkanov 2014)[^shamkanov-2014]. Consider a sequent system for K4, the modal system resulting from GL by replacing the axiom GL by the weaker axiom $\Box A \rightarrow \Box\Box A$ (axiom 4). However, suppose that open hypotheses are allowed, provided that the same sequent occurs strictly below that hypothesis in the proof tree. Formulated more technically, one can find a circular derivation from an ordinary derivation tree by linking each of its non-axiomatic leaves with an identical interior node. Shamkanov (2014)[^shamkanov-2014] proved that the resulting system is consistent and that moreover, in general, each sequent has a GL-derivation if and only if it has a circular K4-derivation. Circular proofs also provide a method to show proof-theoretically that Lyndon’s interpolation theorem holds for GL (Shamkanov 2011)[^shamkanov-2011]. Standard interpolation for GL had already been proved before by different methods (Boolos 1979; Smoryński 1978; Rautenberg 1983)[^boolos-1979][^rautenberg-1983][^smoryński-1978] and so had uniform interpolation (Shavrukov 1993b, Bílková 2016, Férée et al. [Other Internet Resources])[^bílková-2016][^shavrukov-1993b]. (For more information about Lyndon’s interpolation theorem for first-order logic, see also the entry [first-order model theory](../m/modeltheory-fo.md)).
 
 ### 2.2 The fixed point theorem
 
@@ -229,7 +229,7 @@ is restricted to $\Delta_0$-formulas $A$.
 As De Jongh and others (1991) pointed out, arithmetical completeness certainly holds for theories $T$ that satisfy the following two conditions:
 
 1. $T$ proves induction for $\Delta_0$-formulas, and $T$ proves EXP, the formula expressing that for all $x$, its power $2^x$ exists. In more standard notation: $T$ extends $I \Delta_0$+EXP;
-2. $T$ does not prove any false sentences of the form $\exists x\, A(x)$, with $A(x)$ a $\Delta_0$-formula.
+1. $T$ does not prove any false sentences of the form $\exists x\, A(x)$, with $A(x)$ a $\Delta_0$-formula.
 
 For such theories, arithmetical soundness and completeness of GL hold, provided that $\Box$ translates to $\Prov_T$, a natural provability predicate with respect to a sufficiently simple axiomatization of $T$. Thus for modal sentences $A$:
 
@@ -402,14 +402,14 @@ This 2024 version of the article on provability logic is dedicated to the memory
 [^note-1]: Below we will present a more detailed proof sketch of GL $\vdash \Box\Diamond A \rightarrow \Box B$, a simple but surprising theorem that was suggested to us by Nils Kurbis. Let us first gather some ingredients. Note that in the modal logic K, so certainly in GL, we have that for each formula $ C $, the two formulas $ C \rightarrow \bot$ and $\neg C$ are logically equivalent and may be replaced by each other. The same holds for the two formulas $\Diamond C$ and $\neg\Box\neg C$. Moreover, by the Generalization Rule, the Distribution Axiom, and the Modus Ponens rule, we have the following derived rule for all formulas $C, D$: If GL $\vdash C \rightarrow D$, then GL $\vdash \Box C \rightarrow \Box D$. Here follows the promised proof sketch.
 
 1. GL $\vdash \bot \rightarrow \neg A$ (tautology of propositional logic)
-2. GL $\vdash \Box \bot \rightarrow \Box\neg A$ (from line 1 by the derived rule above)
-3. GL $\vdash \bot \rightarrow B$ (tautology of propositional logic)
-4. GL $\vdash \Box\bot \rightarrow \Box B$ (from line 3 by the derived rule above)
-5. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box\bot $ (axiom GL)
-6. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box B $ (from lines 4, 5 by hypothetical syllogism)
-7. GL $\vdash \Diamond A \rightarrow (\Box \bot \rightarrow \bot) $ (from line 2 by contraposition and the above-mentioned equivalences)
-8. GL $\vdash \Box\Diamond A \rightarrow \Box(\Box \bot \rightarrow \bot) $ (from line 7 by the derived rule above)
-9. GL $\vdash \Box\Diamond A \rightarrow \Box B $ (from lines 6, 8 by hypothetical syllogism).
+1. GL $\vdash \Box \bot \rightarrow \Box\neg A$ (from line 1 by the derived rule above)
+1. GL $\vdash \bot \rightarrow B$ (tautology of propositional logic)
+1. GL $\vdash \Box\bot \rightarrow \Box B$ (from line 3 by the derived rule above)
+1. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box\bot $ (axiom GL)
+1. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box B $ (from lines 4, 5 by hypothetical syllogism)
+1. GL $\vdash \Diamond A \rightarrow (\Box \bot \rightarrow \bot) $ (from line 2 by contraposition and the above-mentioned equivalences)
+1. GL $\vdash \Box\Diamond A \rightarrow \Box(\Box \bot \rightarrow \bot) $ (from line 7 by the derived rule above)
+1. GL $\vdash \Box\Diamond A \rightarrow \Box B $ (from lines 6, 8 by hypothetical syllogism).
 
 Note that semantically, it is easy to see that the formula $\Box\Diamond A \rightarrow \Box B $ is valid on transitive, conversely well-founded frames (see Section 3). After all, each formula of the form $\Box\Diamond A$ can only hold in the end-points of transitive, conversely well-founded frames; and in all the end-points of such frames, we also have $\Box\bot$, and therefore $\Box B$ for every formula $B$.
 

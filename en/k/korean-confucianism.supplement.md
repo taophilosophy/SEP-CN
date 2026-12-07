@@ -72,6 +72,7 @@
 * Ch’oe Che-u (1824–1864) (Su-un)
 
 *
+
 * \*\*\* Non-Korean
 * Five Classics
 * *Yijing* (易經) [Classic of Changes] [[*Changes* available online](https://ctext.org/book-of-changes)]

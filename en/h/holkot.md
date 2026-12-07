@@ -170,7 +170,7 @@ By the time of Holcot, the analysis of future contingency in terms of a possible
 
 ## Other Internet Resources
 
-* [*Mediaevalia: Studies in Medieval and Reformation Thought* ](https://slotemaker.wordpress.com/), contains a complete list of Robert Holcot’s works (and a catalog of editions, incunabula, and manuscripts), maintained by John Slotemaker.
+* [*Mediaevalia: Studies in Medieval and Reformation Thought*](https://slotemaker.wordpress.com/), contains a complete list of Robert Holcot’s works (and a catalog of editions, incunabula, and manuscripts), maintained by John Slotemaker.
 
 ## Related Entries
 

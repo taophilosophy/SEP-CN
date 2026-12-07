@@ -10,13 +10,13 @@ Socialism is a rich tradition of political thought and practice, the history of 
 
 Socialism is best defined in contrast with capitalism, as socialism has arisen both as a critical challenge to capitalism, and as a proposal for overcoming and replacing it. In the classical, Marxist definition (G.A. Cohen 2000a: ch. 3; Fraser 2014: 57–9)[^cohen-2000a][^fraser-2014], capitalism involves certain *relations of production*. These comprise certain forms of control over the *productive forces*—the *labor power* that workers deploy in production and the *means of production* such as natural resources, tools, and spaces they employ to yield goods and services—and certain social patterns of economic interaction that typically correlate with that control. Capitalism displays the following constitutive features:
 
-> - (i) The bulk of the means of production is *privately owned and controlled*.
-> - (ii) People legally own their labor power. (Here capitalism differs from slavery and feudalism, under which systems some individuals are entitled to control, whether completely or partially, the labor power of others).
-> - (iii) *Markets* are the main mechanism allocating inputs and outputs of production and determining how societies’ productive surplus is used, including whether and how it is consumed or invested.
+> * (i) The bulk of the means of production is *privately owned and controlled*.
+> * (ii) People legally own their labor power. (Here capitalism differs from slavery and feudalism, under which systems some individuals are entitled to control, whether completely or partially, the labor power of others).
+> * (iii) *Markets* are the main mechanism allocating inputs and outputs of production and determining how societies’ productive surplus is used, including whether and how it is consumed or invested.
 
 An additional feature that is typically present wherever (i)–(iii) hold, is that:
 
-> - (iv) There is a *class division* between capitalists and workers, involving specific relations (e.g., whether of bargaining, conflict, or subordination) between those classes, and shaping the labor market, the firm, and the broader political process.
+> * (iv) There is a *class division* between capitalists and workers, involving specific relations (e.g., whether of bargaining, conflict, or subordination) between those classes, and shaping the labor market, the firm, and the broader political process.
 
 The existence of wage labor is often seen by socialists as a necessary condition for a society to be counted as capitalist (Schweickart 2002 [2011: 23])[^schweickart-2002]. Typically, workers (unlike capitalists) must sell their labor power to make a living. They sell it to capitalists, who (unlike the workers) control the means of production. Capitalists typically subordinate workers in the production process, as capitalists have asymmetric decision-making power over what gets produced and how it gets produced. Capitalists also own the output of production and sell it in the market, and they control the predominant bulk of the flow of investment within the economy. The relation between capitalists and workers can involve cooperation, but also relations of conflict (e.g., regarding wages and working conditions). This more-or-less antagonistic power relationship between capitalists and workers plays out in a number of areas, within production itself, and in the broader political process, as in both the economic and political domains decisions are made about who does what, and who gets what.
 
@@ -24,11 +24,11 @@ There are possible economic systems that would present exceptions, in which (iv)
 
 Another feature that is also typically seen as arising where (i)–(iii) hold is this:
 
-> - (v) Production is primarily oriented to *capital accumulation* (i.e., economic production is primarily oriented to profit rather than to the satisfaction of human needs). (G.A. Cohen 2000a; Roemer 2017)[^cohen-2000a][^roemer-2017].
+> * (v) Production is primarily oriented to *capital accumulation* (i.e., economic production is primarily oriented to profit rather than to the satisfaction of human needs). (G.A. Cohen 2000a; Roemer 2017)[^cohen-2000a][^roemer-2017].
 
 In contrast to capitalism, socialism can be defined as a type of society in which, at a minimum, (i) is turned into (i\*):
 
-> - (i\*) The bulk of the means of production is under social, democratic control.
+> * (i\*) The bulk of the means of production is under social, democratic control.
 
 Changes with regard to features (ii), (iii), and (v) are hotly debated amongst socialists. Regarding (ii), socialists retain the view that workers should control their labor power, but many do not affirm the kind of absolute, libertarian property rights in labor power that would, e.g., prevent taxation or other forms of mandatory contribution to cater for the basic needs of others (G.A. Cohen 1995)[^cohen-1995][^cohen-1995-2]. Regarding (iii), there is a recent burgeoning literature on “market socialism”, which we discuss below, where proposals are advanced to create an economy that is socialist but nevertheless features extensive markets. Finally, regarding (v), although most socialists agree that, due to competitive pressures, capitalists are bound to seek profit maximization, some puzzle over whether when they do this, it is “greed and fear” and not the generation of resources to make others besides themselves better-off that is the dominant, more basic drive and hence the degree to which profit-maximization should be seen as a normatively troubling phenomenon. (See Steiner 2014, in contrast with G.A. Cohen 2009, discussing the case of capitalists amassing capital to give it away through charity.)[^cohen-2009][^steiner-2014] Furthermore, some socialists argue that the search for profits in a market socialist economy is not inherently suspicious (Schweickart 2002 [2011])[^schweickart-2002]. Most socialists, however, tend to find the profit motive problematic.
 
@@ -38,9 +38,9 @@ An important point about this definition of socialism is that socialism is not e
 
 When characterizing socialist views, it is useful to distinguish between three dimensions of a conception of a social justice (Gilabert 2017a; Gilabert 2023a: ch. 4)[^gilabert-2017a][^gilabert-2023a]. We identify these three dimensions as:
 
-> - (DI) the core ideals and principles animating that conception of justice;
-> - (DII) the social institutions and practices implementing the ideals specified at DI;
-> - (DIII) the processes of transformation leading agents and their society from where they are currently, to the social outcome specified in DII.
+> * (DI) the core ideals and principles animating that conception of justice;
+> * (DII) the social institutions and practices implementing the ideals specified at DI;
+> * (DIII) the processes of transformation leading agents and their society from where they are currently, to the social outcome specified in DII.
 
 The characterization of capitalism and socialism in the previous section focuses on the social institutions and practices constituting each form of society (i.e., on DII). We step back from this institutional dimension in section 3, below, to consider the central normative commitments of socialism (DI) and to survey their deployment in the socialist critique of capitalism. We then, in section 4, engage in a more detailed discussion of accounts of the institutional shape of socialism (DII), exploring the various proposed implementations of socialist ideals and principles outlined under DI. We turn to accounts of the transition to socialism (DIII) in section 5.
 
@@ -617,7 +617,7 @@ For helpful discussion, comments and suggestions we thank the Editors and two re
 
 [^sangiovanni-2023]: Sangiovanni, Andrea, 2023, Solidarity: Nature, Grounds, and Value, Manchester: Manchester University Press.
 
-[^sangiovanni-2023-2]: Sangiovanni, Andrea and Juri Viehoff, 2023, “Solidarity in Social and Political Philosophy”, The Stanford Encyclopedia of Philosophy (Summer 2023 Edition), Edward N. Zalta (ed.), URL = https://plato.stanford.edu/archives/fall2018/entries/solidarity/
+[^sangiovanni-2023-2]: Sangiovanni, Andrea and Juri Viehoff, 2023, “Solidarity in Social and Political Philosophy”, The Stanford Encyclopedia of Philosophy (Summer 2023 Edition), Edward N. Zalta (ed.), URL = <https://plato.stanford.edu/archives/fall2018/entries/solidarity/>
 
 [^sangiovanni-2024]: ––– (eds.), 2024, The Virtue of Solidarity, Oxford: Oxford University Press.
 

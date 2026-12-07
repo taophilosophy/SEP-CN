@@ -97,11 +97,11 @@ The arguments of *Ilāhiyyāt* I, 6–7—which are in part both reminiscent of 
 In sum, the analysis of the thinkability of existence demonstrates that:
 
 1. existence and necessity are related or even coincident: every existent is necessary, either *per se* or *per aliud*;
-2. by virtue of this correlation existents are divided into two general categories: those that, considered in themselves require no (causal) connection with anything other than themselves, and those that, as they do need a (causal) link with something other, are not (in themselves) necessary;
-3. independence and dependence on some other correspond respectively to the necessity and non-necessity of “being” or the existent;
-4. everything that is not necessary in itself and is not made necessary by something other, is possible as regards both existence and non-existence: as such, without a necessitating cause it does not exist; the possible is thus exactly what must establish a causal relation as regards its own existence, which ultimately leads us back to a necessary and absolute cause;
-5. the ontological field of what is in itself necessary can comprehend only one being, simple and absolutely one and unique: the intellect can conceive of only one being whose existence is unrelated to a cause, while it conceives of things as multiple only by virtue of a relation or a connection to a cause;[^note-9]
-6. the relationship between two things always implies a causal relation (of two separate things, either one is the cause of the other, or both are caused by a third entity), which clearly shows the need of a vertical causality (from a superior to an inferior level of being).
+1. by virtue of this correlation existents are divided into two general categories: those that, considered in themselves require no (causal) connection with anything other than themselves, and those that, as they do need a (causal) link with something other, are not (in themselves) necessary;
+1. independence and dependence on some other correspond respectively to the necessity and non-necessity of “being” or the existent;
+1. everything that is not necessary in itself and is not made necessary by something other, is possible as regards both existence and non-existence: as such, without a necessitating cause it does not exist; the possible is thus exactly what must establish a causal relation as regards its own existence, which ultimately leads us back to a necessary and absolute cause;
+1. the ontological field of what is in itself necessary can comprehend only one being, simple and absolutely one and unique: the intellect can conceive of only one being whose existence is unrelated to a cause, while it conceives of things as multiple only by virtue of a relation or a connection to a cause;[^note-9]
+1. the relationship between two things always implies a causal relation (of two separate things, either one is the cause of the other, or both are caused by a third entity), which clearly shows the need of a vertical causality (from a superior to an inferior level of being).
 
 This general law governs Avicenna’s emanative theory: it is always a third and superior cause that accounts for two apparently correlated existing elements (*Ilāhiyyāt*, I, 7, 39, 16–42).
 
@@ -144,8 +144,8 @@ Avicenna explains the creation of the world with an idea he adopted from Arabic 
 Indeed the intrinsic duality of the first caused intelligence exhibits both the structure of the universe (*Ilāhiyyāt*, I, 7, 47, 18–19) and, at the same time, the reason the universe unfolds: if the First Principle’s thought can only be simple and auto-reflective, that of the first caused intelligence is already a complex thought. This first caused intelligence has not only two possible objects of thought (its Principle and itself); it also has a thought of itself, which is in turn complex: it reflects the duality of its own being, in which essence and existence (and therefore possibility and necessity) are to be distinguished. Hence the first caused intelligence thinks of the First Principle and then proceeds in its auto-intellection according to a descent which, as in a mirror, reflects (thus showing it in reverse), the ontological order of causality: the intelligence thinks first of all of its existence or actualization (its necessity *per aliud*) and then recognizes its potential foundation (its essence as possible). The effect of this articulation is consequently triple (“from every intelligence three things follow”: *Ilāhiyyāt*, IX, 4, 406 11–15):
 
 1. from the act by which the first caused intelligence thinks of the First Principle and aims at it, a further intelligence originates; from the act by which it thinks of itself and aims at itself, two entities originate:
-2. a soul, which is an intelligence bound to a body and which is, in some texts, equated to the practical intellect (*Ilāhiyyāt*, IX, 2, 387, 4–7); and
-3. the celestial body to which this intelligence is bound.
+1. a soul, which is an intelligence bound to a body and which is, in some texts, equated to the practical intellect (*Ilāhiyyāt*, IX, 2, 387, 4–7); and
+1. the celestial body to which this intelligence is bound.
 
 Clearly, the consequence of the immediacy of the divine act is the necessity of the series: only one caused element can derive directly from the absolutely unique Principle. Multiplicity is produced by mediation and the product of divine causality is divided between what is created directly (and is necessarily one) and what is created by way of mediation. With his emanative doctrine, Avicenna thus maintains the idea of the absolute causation of being and simultaneously establishes two distinct kinds of effects: those that correspond to the intermediate (*mutawassiṭ*), which is caused without mediation, and those that are like the last caused thing (*maʿlūl*), which is caused by virtue of the intermediate and is only an effect. In Avicenna’s emanative scheme, the first effects correspond to the celestial entities (and, strictly speaking, only to the first one, which is caused or “instaured” or absolutely created*: al-mubdaʿ al-awwal*); the following ones are, roughly speaking, all the effects (and, strictly speaking, the sublunary effects).
 
@@ -277,7 +277,7 @@ Menn (2013: 144–147)[^menn-2013] highlights the points that Avicenna and Arist
 
 [^mabdaʾ-1984]: *K. al-Mabdaʾ wa al-Maʿād*, A. Nūrānī, Muʾassasa Matalʿat Daneshga Mc Gīl, Tehran 1342h/1984.
 
-[^livre-2002]: *Livre de la Genèse et du Retour*, Traduction française intégrale par Y. Michot, Oxford 2002. http://www.muslimphilosophy.com/sina/works/AN195.pdf.
+[^livre-2002]: *Livre de la Genèse et du Retour*, Traduction française intégrale par Y. Michot, Oxford 2002. <http://www.muslimphilosophy.com/sina/works/AN195.pdf.>
 
 [^le-1955]: [*Science*] *Le livre de Science: I (Logique, Métaphysique), II (Science naturelle, Mathématiques)*, trad. par M. Achena et H. Massé, Paris: Les Belles Lettres, 1955–1958 [2. éd. revue et corrigée 1986].
 

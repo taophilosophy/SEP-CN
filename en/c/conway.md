@@ -96,7 +96,7 @@ As a female philosopher of the seventeenth century, Anne Conway is unusual by vi
 
 [^boyle-2006]: Boyle, Deborah, 2006, “Spontaneous and Sexual Generation in Conway’s *Principles*”, in *The Problem of Animal Generation in Early Modern Philosophy*, Justin E. H. Smith (ed.), Cambridge: Cambridge University Press, 175–193. doi:10.1017/CBO9780511498572.009
 
-[^branscum-2023]: Branscum, Olivia, 2023, “Vitalism and Panpsychism in the Philosophy of Anne Conway,” *British Journal for the History of Philosophy*, 32(5): 1030–1051.https://doi.org/10.1080/09608788.2023.2276719
+[^branscum-2023]: Branscum, Olivia, 2023, “Vitalism and Panpsychism in the Philosophy of Anne Conway,” *British Journal for the History of Philosophy*, 32(5): 1030–1051.<https://doi.org/10.1080/09608788.2023.2276719>
 
 [^broad-2003]: Broad, Jacqueline, 2003, *Women Philosophers of the Seventeenth Century*, Cambridge: Cambridge University Press.
 
@@ -158,11 +158,11 @@ As a female philosopher of the seventeenth century, Anne Conway is unusual by vi
 
 [^pugliese-2019]: Pugliese, Nastassja, 2019, “Monism and Individuation in Anne Conway as a Critique of Spinoza”, *British Journal for the History of Philosophy*, 27(4): 771–785. doi:10.1080/09608788.2018.1563764
 
-[^reid-2020]: Reid, Jasper, 2020, “Anne Conway and her Circle on Monads”, *Journal of the History of Philosophy*, 58(4): 679–704. DOI: https://doi.org/10.1353/hph.2020.0072
+[^reid-2020]: Reid, Jasper, 2020, “Anne Conway and her Circle on Monads”, *Journal of the History of Philosophy*, 58(4): 679–704. DOI: <https://doi.org/10.1353/hph.2020.0072>
 
 [^rodríguez-2024]: Rodríguez, Teresa, 2024, “Historiographical Models for the Study of Anne Conway’s Principia”, *Journal of the History of Women Philosophers and Scientists*, 3(1): 74–99.
 
-[^sample-2023]: Sample, H. (2023), “Anne Conway on Divine and Creaturely freedom”, *British Journal for the History of Philosophy*, 31(6): 1151–1167. https://doi.org/10.1080/09608788.2023.2180480
+[^sample-2023]: Sample, H. (2023), “Anne Conway on Divine and Creaturely freedom”, *British Journal for the History of Philosophy*, 31(6): 1151–1167. <https://doi.org/10.1080/09608788.2023.2180480>
 
 [^thomas-2017]: Thomas, Emily, 2017, “Time, Space, and Process in Anne Conway”, *British Journal for the History of Philosophy*, 25(5): 990–1010. doi:10.1080/09608788.2017.1302408
 

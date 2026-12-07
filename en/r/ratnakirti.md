@@ -168,7 +168,7 @@ It does not seem that Ratnakīrti resolves these contradictions explicitly. Yet 
 
 > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
 
-Note: A systematic overview of research literature on Ratnakīrti’s works can be found on “EAST—Epistemology and Argumentation in South Asia and Tibet” (https://east.ikga.oeaw.ac.at/data/32/).
+Note: A systematic overview of research literature on Ratnakīrti’s works can be found on “EAST—Epistemology and Argumentation in South Asia and Tibet” (<https://east.ikga.oeaw.ac.at/data/32/).>
 
 ### Abbreviations
 

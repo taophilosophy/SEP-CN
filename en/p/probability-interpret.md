@@ -29,8 +29,8 @@ However we think of it, the project of finding such interpretations is an import
 Probability theory was a relative latecomer in intellectual history. To be sure, proto-probabilistic ideas concerning evidence and inference date back to antiquity (see Franklin 2001)[^franklin-2001]. However, probability’s mathematical treatment had to wait until the Fermat-Pascal correspondence, and their analysis of games of chance in 17ᵗʰ century France. Its axiomatization had to wait still longer, in Kolmogorov’s classic *Foundations of the Theory of Probability* (1933). Roughly, probabilities lie between 0 and 1 inclusive, and they are additive. More formally, let $\Omega$ be a non-empty set (‘the universal set’). A *field* (or *algebra*) on $\Omega$ is a set $\mathbf{F}$ of subsets of $\Omega$ that has $\Omega$ as a member, and that is closed under complementation (with respect to $\Omega)$ and union. Let $P$ be a function from $\mathbf{F}$ to the real numbers obeying:
 
 1. (Non-negativity) $P(A) \ge 0$, for all $A \in \mathbf{F}$.
-2. (Normalization) $P(\Omega) = 1$.
-3. (Finite additivity) $P(A \cup B) = P(A) + P(B)$ for all $A, B \in \mathbf{F}$ such that $A \cap B = \varnothing$.
+1. (Normalization) $P(\Omega) = 1$.
+1. (Finite additivity) $P(A \cup B) = P(A) + P(B)$ for all $A, B \in \mathbf{F}$ such that $A \cap B = \varnothing$.
 
 Call $P$ a *probability function*, and $(\Omega , \mathbf{F}, P)$ a *probability space*. This is Kolmogorov’s “elementary theory of probability”.
 
@@ -45,8 +45,8 @@ and so on.
 We could instead attach probabilities to members of a collection $\mathbf{S}$ of *sentences* of a formal language, closed under (countable) truth-functional combinations, with the following counterpart axiomatization:
 
 1. $P(A) \ge 0$ for all $A \in \mathbf{S}$.
-2. If $T$ is a logical truth (in classical logic), then $P(T) = 1$.
-3. $P(A \vee B) = P(A) + P(B)$ for all $A \in \mathbf{S}$ and $B \in \mathbf{S}$ such that $A$ and $B$ are logically incompatible.
+1. If $T$ is a logical truth (in classical logic), then $P(T) = 1$.
+1. $P(A \vee B) = P(A) + P(B)$ for all $A \in \mathbf{S}$ and $B \in \mathbf{S}$ such that $A$ and $B$ are logically incompatible.
 
 The bearers of probabilities are sometimes also called “events”, “outcomes”, or “propositions”, but the underlying formalism remains the same. More attention has been given to interpreting ‘$P$’ than to interpreting its bearers; we will be concerned with the former.
 
@@ -99,8 +99,8 @@ Perhaps there are further *metaphysical* desiderata that we might impose on the 
 Broadly speaking, there are arguably three main concepts of probability:
 
 1. An epistemological concept, which is meant to measure objective evidential support relations. For example, “in light of the relevant seismological and geological data, California will *probably* experience a major earthquake this decade”.
-2. The concept of an agent’s degree of confidence, a graded belief. For example, “I am not sure that it will rain in Canberra this week, but it *probably* will.”
-3. A physical concept that applies to various systems in the world, independently of what anyone thinks. For example, “a particular radium atom will *probably* decay within 10,000 years”.
+1. The concept of an agent’s degree of confidence, a graded belief. For example, “I am not sure that it will rain in Canberra this week, but it *probably* will.”
+1. A physical concept that applies to various systems in the world, independently of what anyone thinks. For example, “a particular radium atom will *probably* decay within 10,000 years”.
 
 Some philosophers will insist that not all of these concepts are intelligible; some will insist that one of them is basic, and that the others are reducible to it. Moreover, the boundaries between these concepts are somewhat permeable. After all, ‘degree of confidence’ is itself an epistemological concept, and as we will see, it is thought to be rationally constrained both by evidential support relations and by attitudes to physical probabilities in the world. And there are intramural disputes within the camps supporting each of these concepts, as we will also see. Be that as it may, it will be useful to keep these concepts in mind. Sections 3.1 and 3.2 discuss analyses of concept (1), *classical* and *logical/evidential* probability; 3.3 discusses analyses of concept (2), *subjective* probability; 3.4, 3.5, and 3.6 discuss three analyses of concept (3), *frequentist*, *propensity*, and *best-system* interpretations.
 
@@ -291,7 +291,7 @@ The betting analysis makes subjective probabilities ascertainable to the extent 
 But do they function as a *good* guide? Here it is useful to distinguish different versions of subjectivism. *Orthodox Bayesians* in the style of de Finetti recognize no rational constraints on subjective probabilities beyond:
 
 1. conformity to the probability calculus, and
-2. a rule for updating probabilities in the face of new evidence, known as *conditioning* or *conditionalizing*. An agent with probability function $P_1$, who becomes certain of a piece of evidence $E$ (and nothing stronger), should shift to a new probability function $P_2$ related to $P_1$ by:
+1. a rule for updating probabilities in the face of new evidence, known as *conditioning* or *conditionalizing*. An agent with probability function $P_1$, who becomes certain of a piece of evidence $E$ (and nothing stronger), should shift to a new probability function $P_2$ related to $P_1$ by:
 
 $$\tag{Conditioning} P_2(X) = P_1(X \mid E),\text{ provided }P_1(E) \gt 0. $$
 
@@ -479,7 +479,7 @@ Especially since Joyce (1998)[^joyce-1998], *accuracy* arguments for various Bay
 
 Yet for some problems, Bayesian modelling seems not to be sufficiently nuanced. A recently flourishing area has concerned modelling an agent’s *self-locating* credences, concerning who she is, or what time it is. The contents of such credences are usually taken to be richer than just propositions (thought of as sets of possible worlds); rather, they are finer-grained propositions (sets of centered worlds — see Lewis 1979)[^lewis-1979]. This in turn has ramifications for updating rules, in particular calling conditionalization into question—see Meacham (2008)[^meacham-2008]. The so-called Sleeping Beauty problem (Elga 2000)[^elga-2000] has generated much discussion in this regard. See Titelbaum (2012) for a comprehensive study and approach to such problems, Titelbaum (2016)[^titelbaum-2016], and the entry on self-locating beliefs for a survey of the literature. These continue to be fertile areas of research.
 
-On the other hand, there is another sense in which Bayesian modelling has been regarded as *too* nuanced. It seems to be psychologically unrealistic to portray *humans* (rather than ideally rational agents) as having degrees of belief that are infinitely precise real numbers. Thus, there have been various attempts to ‘humanize’ Bayesianism, and this line of research is gaining momentum. For example, there has been a flourishing study of imprecise probability and imprecise decision theory, in which credences need not be precise numbers—for example, they could be sets of numbers, or intervals. See http://www.sipta.org/ for up-to-date research in this area. This resonates with recent work on whether imprecise probabilities are rationally required—Hájek and Smithson (2012) and Isaacs, Hájek, and Hawthorne (2022) on the pro side, Schoenfield (2017) on the con side. The debate continues.
+On the other hand, there is another sense in which Bayesian modelling has been regarded as *too* nuanced. It seems to be psychologically unrealistic to portray *humans* (rather than ideally rational agents) as having degrees of belief that are infinitely precise real numbers. Thus, there have been various attempts to ‘humanize’ Bayesianism, and this line of research is gaining momentum. For example, there has been a flourishing study of imprecise probability and imprecise decision theory, in which credences need not be precise numbers—for example, they could be sets of numbers, or intervals. See <http://www.sipta.org/> for up-to-date research in this area. This resonates with recent work on whether imprecise probabilities are rationally required—Hájek and Smithson (2012) and Isaacs, Hájek, and Hawthorne (2022) on the pro side, Schoenfield (2017) on the con side. The debate continues.
 
 Nor is it plausible that humans obey all the theorems of the probability calculus—we are incoherent in all sorts of ways. The last couple of decades have also seen research on degrees of incoherence—measuring the extent of departures from obedience to the probability calculus—including Zynda (1996)[^zynda-1996], Schervish, Seidenfeld and Kadane (2003), De Bona and Staffel (2017, 2018), and Staffel (2019)[^staffel-2019]. Lin (2013)[^lin-2013] sees traditional epistemology’s notion of *belief* as appropriate for humans who fall short of the Bayesian ideal, but who nevertheless may obey various doxastic norms that can be given Bayesian endorsement. He models everyday practical reasoning, with qualitative beliefs and desires, providing a qualitative decision theory and representation theorem. Easwaran (2016)[^easwaran-2016] takes humans to genuinely have all-or-nothing beliefs, but offers an *instrumentalist* justification for representing those beliefs with probabilities.
 

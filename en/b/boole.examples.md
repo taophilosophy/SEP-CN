@@ -65,11 +65,7 @@ The ad hoc justification is: just substitute $x = 1$ into the first equation.
 
 Using the General Method of *LT* from Section 6.2 one has:
 
-| $x(1-y) + (1-x) = 0$ | Reduction to a Single Equation | |
-| -------------------- | ------------------------------ | - |
-| $1-xy = 0$ | Simplify (ordinary algebra) | |
-| $1(1-y) = 0$ | Eliminate $x$ | |
-| $y = 1$ | Simplify (ordinary algebra) | |
+<table> <tbody> <tr> <td>$x(1-y) + (1-x) = 0$</td> <td>Reduction to a Single Equation</td> </tr> <tr> <td>$1-xy = 0$</td> <td>Simplify (ordinary algebra)</td> </tr> <tr> <td>$1(1-y) = 0$</td> <td>Eliminate $x$</td> </tr> <tr> <td>$y = 1$</td> <td>Simplify (ordinary algebra)</td> <td></td> </tr> </tbody> </table>
 
 **Example 4.** Another hypothetical syllogism (the non–exclusive disjunctive syllogism):
 

@@ -369,7 +369,7 @@ Related to this is the question of the difference, if any, between thought exper
 
 [^fisch-2017]: Fisch, Menachem, 2017, *Creatively Undecided: Toward a History and Philosophy of Scientific Agency*, Chicago: Chicago University Press.
 
-[^fisch-2019]: –––, 2019, “Gulliver and the Rabbis: Counterfactual Truth in Science and the Talmud”, *Religions: An Open Access Journal of Theology*, https://doi.org/10.3390/rel10030228.
+[^fisch-2019]: –––, 2019, “Gulliver and the Rabbis: Counterfactual Truth in Science and the Talmud”, *Religions: An Open Access Journal of Theology*, <https://doi.org/10.3390/rel10030228.>
 
 [^focquaert-2003]: Focquaert, Farah, 2003, “Personal Identity and its Boundaries: Philosophical Thought Experiments”, *Philosophica*, 72: 131–152.
 

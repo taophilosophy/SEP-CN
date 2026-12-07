@@ -207,7 +207,7 @@ In order to present some central logics of conditionals based on the possible-wo
 * Axioms
 
   | LT | (Logical Truth) $A>\top$ |
-  | --- | --- |
+  | -- | ------------------------ |
   | ID | (Identity) $A>A$ |
   | AND | (And) $((A>B)\wedge (A>C))\supset(A>(B\wedge C))$ |
   | OR | (Or) $((A>C)\wedge (B>C))\supset((A\vee B)>C)$ |
@@ -976,7 +976,7 @@ We dedicate our work to the memory of Horacio Arló-Costa. We are grateful to Vi
 
 [^lycan-2001]: Lycan, William G., 2001, *Real Conditionals*, Oxford: Clarendon Press.
 
-[^maccoll-1908]: MacColl, Hugh, 1908, “`If’and `Imply’”, *Mind*, 17(67): 453–455. doi:10.1093/mind/XVII.3.453
+[^maccoll-1908]: MacColl, Hugh, 1908, “\`If’and \`Imply’”, *Mind*, 17(67): 453–455. doi:10.1093/mind/XVII.3.453
 
 [^mackie-1962]: Mackie, John Leslie, 1962, “Counterfactuals and Causal Laws”, in *Analytical Philosophy*, R. J. Butler (ed.), Oxford: Blackwell, 66–80.
 

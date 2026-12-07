@@ -59,8 +59,8 @@ The answer seems to be that, normally, a live object has a distinctive sort of c
 Let us describe, in a bit more detail, what the molecules that compose living objects can do:
 
 1. Working together, these molecules can engage in activities that are integrated in conformity with (under the control of) the information that some of them carry (information that is comparable to blueprints and instructions), much as soldiers that make up an army can engage in activities that are integrated in conformity with battle plans and instructions issued by the commanding officers that are among them.
-2. Deploying these activities, the molecules can self-modify, in the sense that they can bond new (perhaps recently ingested) molecules to themselves, or prune (and excrete) some away, combining themselves in various ways (e.g., constructing cells), thereby giving way to a slightly different assembly of molecules at a later time, and fueling their activities by drawing upon external energy sources or stored reserves.
-3. The molecules can also pass along their ability to self-modify, enabling the molecules to which they give way to continue these activities, thus allowing the object they compose to sustain a given form (or forms) over time (say that of a dog) despite the fact that what composes that object at one time differs from what composes it at another time.
+1. Deploying these activities, the molecules can self-modify, in the sense that they can bond new (perhaps recently ingested) molecules to themselves, or prune (and excrete) some away, combining themselves in various ways (e.g., constructing cells), thereby giving way to a slightly different assembly of molecules at a later time, and fueling their activities by drawing upon external energy sources or stored reserves.
+1. The molecules can also pass along their ability to self-modify, enabling the molecules to which they give way to continue these activities, thus allowing the object they compose to sustain a given form (or forms) over time (say that of a dog) despite the fact that what composes that object at one time differs from what composes it at another time.
 
 The view on offer—we might call it the *compositional account* of life—is that an object is composed of things that are capable of the activities just described if and only if it is alive.
 
@@ -426,7 +426,7 @@ However, the core idea of adapting our desires is useful, if not taken to an ext
 
 ## Related Entries
 
-[death: definition of ](../d/death-definition.md) | [Epicurus](../e/epicurus.md) | [euthanasia: voluntary](../e/euthanasia-voluntary.md) | [identity](../i/identity.md) | [life](../l/life.md) | [personal identity](../i/identity-personal.md) | [suicide](../s/suicide.md) | [well-being](../w/well-being.md)
+[death: definition of](../d/death-definition.md) | [Epicurus](../e/epicurus.md) | [euthanasia: voluntary](../e/euthanasia-voluntary.md) | [identity](../i/identity.md) | [life](../l/life.md) | [personal identity](../i/identity-personal.md) | [suicide](../s/suicide.md) | [well-being](../w/well-being.md)
 
 [^aguilaniu-2003]: Aguilaniu, H., L. Gustafsson, M. Rigoulet, and T. Nyström, 2003. “Asymmetric Inheritance of Oxidatively Damaged Proteins During Cytokinesis,” *Science*, 299: 1751–1753.
 

@@ -30,9 +30,10 @@ But if the world is a world of things, what are they in general? What things, in
 
 > (*Thinghood*) *x* is a *thing* or *object* if and only if:
 >
+>
 > 1. *x* falls under some *F*, and *F* is singular. [Furthermore, the plural “the *F*s” is well-formed and does not refer to kinds (e.g., in ‘the wines of France’).]
-> 2. *x* can be unqualifiedly counted as *one*. [i.e., *x* can take ‘one’ as an unqualified numerical determiner, without recourse to measurement, ‘packaging’, or partitive phrases (e.g., ‘one dog’, versus ‘one gallon of water’ or ‘one water molecule’).] (See Laycock 2006, chapter 2)
-> 3. *x* is concrete (i.e., *x* is not a universal, property, relation, or abstract entity).
+> 1. *x* can be unqualifiedly counted as *one*. [i.e., *x* can take ‘one’ as an unqualified numerical determiner, without recourse to measurement, ‘packaging’, or partitive phrases (e.g., ‘one dog’, versus ‘one gallon of water’ or ‘one water molecule’).] (See Laycock 2006, chapter 2)
+> 1. *x* is concrete (i.e., *x* is not a universal, property, relation, or abstract entity).
 
 And now, using the notion of Thinghood, a minimalist Thing Theory can be captured as follows:
 
@@ -53,10 +54,10 @@ Stuff Ontologists can either (i) eliminate things, (ii) accept that there are th
 These debates are motivated by not just the linguistic data covered below, but by conflicting intuitions about the relation between objects and their constituting matter. (See the entry on [material constitution](../m/material-constitution.md) for more details.) Many make a strong case for an ontological distinction between stuff (or matter) and things. Here are some typical reasons given to believe in the distinction:
 
 1. Some stuff often has a different history than an object which it constitutes. Invariably, the water that makes up a snowball pre-dates the snowball.
-2. The persistence of an object (e.g., a desk) is sensitive to the contiguity of its parts. Some stuff (e.g., the wood), however, can survive many instances of spatial scatter.
-3. Stuffs are cumulative, objects are not (Burge 1977, p. 104)[^burge-1977]. For instance, any two portions of water, considered together, make up a portion of water that contains the first two portions as parts. But objects are not like this, e.g., two cars or cats do not make up a car or cat.
-4. Stuffs are dissective, objects are not (Burge 1977, p. 106)[^burge-1977] Divide up a (macroscopic) portion of water in half and you will be left with water. Divide a flower in half, and you won’t be left with flowers.[^note-6]
-5. Extended simple objects with no parts are possible. While there are no objects or things making up such objects, there is nevertheless stuff composing it. The parts do not pre-date the division of an extended simple, whereas the stuff does (Markosian 1998a; Scala 2002)[^markosian-1998a][^scala-2002].
+1. The persistence of an object (e.g., a desk) is sensitive to the contiguity of its parts. Some stuff (e.g., the wood), however, can survive many instances of spatial scatter.
+1. Stuffs are cumulative, objects are not (Burge 1977, p. 104)[^burge-1977]. For instance, any two portions of water, considered together, make up a portion of water that contains the first two portions as parts. But objects are not like this, e.g., two cars or cats do not make up a car or cat.
+1. Stuffs are dissective, objects are not (Burge 1977, p. 106)[^burge-1977] Divide up a (macroscopic) portion of water in half and you will be left with water. Divide a flower in half, and you won’t be left with flowers.[^note-6]
+1. Extended simple objects with no parts are possible. While there are no objects or things making up such objects, there is nevertheless stuff composing it. The parts do not pre-date the division of an extended simple, whereas the stuff does (Markosian 1998a; Scala 2002)[^markosian-1998a][^scala-2002].
 
 But, if stuff and things are distinct, they must be intimately related. It is tempting to philosophers to try to reduce or eliminate one of the categories and hold that only one category is *fundamental* (or ‘ontologically basic,’ i.e., it must be mentioned in any true, comprehensive, and non-redundant description of the world).
 
@@ -93,10 +94,10 @@ Both count and mass nouns admit the definite article. There are sentence forms w
 For our purposes, it is useful to lay down a limited taxonomy of mass nouns, not based on their linguistic, logical, or semantic features, but based upon *prima facie* salient metaphysical criteria.[^note-9] Compare the following lists:
 
 1. *Concrete Quasi-Mass Nouns*: furniture, silverware, china, trash, clothes
-2. *Concrete Mass Nouns*: water, iron, lead, porridge, flesh
-3. *Abstract Mass Nouns*: information, data, wisdom
-4. *Psychological Mass Nouns*: pain, admiration
-5. *Quantitative Mass Nouns*: speed, weight, work, mass
+1. *Concrete Mass Nouns*: water, iron, lead, porridge, flesh
+1. *Abstract Mass Nouns*: information, data, wisdom
+1. *Psychological Mass Nouns*: pain, admiration
+1. *Quantitative Mass Nouns*: speed, weight, work, mass
 
 (a) are definitely mass by the grammatical criteria discussed above, and they refer to concrete entities. But, it is hard to see what import they would have for supporting a metaphysics of stuff.[^note-10] These words are devices for speaking about distinct, discrete objects in a collective manner. In certain contexts, we seek to draw attention to a bunch of distinct individuals, not as such, but, for pragmatic reasons, as an undifferentiated mass or plurality of a certain kind.
 
@@ -154,8 +155,8 @@ If there is some matter and some distinct matter, then there is a sum of all of 
 There are several ways to argue for this. Here’s one:
 
 1. For any two masses of stuff *K*, they compose a further mass of *K*. (*Summativity*)
-2. Matter is the most general material stuff kind. (*Generality*)
-3. So, any two or more masses of matter whatsoever compose a mass of matter. (cf. Zimmerman 1995, section 5, Tanksley 2010)[^tanksley-2010][^zimmerman-1995]
+1. Matter is the most general material stuff kind. (*Generality*)
+1. So, any two or more masses of matter whatsoever compose a mass of matter. (cf. Zimmerman 1995, section 5, Tanksley 2010)[^tanksley-2010][^zimmerman-1995]
 
 *Summativity* is a plausible principle. We believe that we refer when we say things like ‘the water in your bottle’. Now, if you keep half of the water in your bottle, and pour half in Larry’s empty bottle, and Larry drives off with his bottle, does the water still exist? Supposing that none of the water is destroyed, the answer seems to be clearly ‘yes’.[^note-16]
 
@@ -221,7 +222,7 @@ Perhaps the set theorist can instead maintain that masses are sets, but deny tha
 
 But, when we try to unpack exactly in which sense the set of gold atoms is non-abstract, we can see that it is hard to distinguish the masses-as-sets view from the plurals approach which we will examine below. The non-abstract set theorist will hold that a set of gold atoms can in fact have physical properties, in virtue of the properties of its members. So, a non-abstract set theorist would first paraphrase “the gold weighs ten ounces” into “that set of gold atoms weighs ten ounces.” But, in order to explain how a set weighs ten ounces, they would have to again paraphrase and analyze the latter as something like “the set’s *members* collectively weigh ten ounces.” But if the set theorist has to paraphrase their paraphrase, then there is considerable pressure for the set theorist to instead switch over to the stuff-as-plurals view (section 2.3) and just talk directly about the members. If we are just talking about the members, or the gold atoms, and we can say what we want about many things without talking about the set of those many things, then why complicate matters by introducing sets?
 
-There are some problems for the set-theoretic paraphrase. Suppose one truly says “the melted sugar here is the same sugar that was in the packet.” If ‘sugar’ in this context referred to the various lumps and grains of sugar in a packet, then, if there are no more lumps or grains after the melting, then the set-equality, and hence the identity-claim, comes out false. As Pelletier points out, when we identify some stuff, there are many different individuating standards available (e.g., ‘packets of ___’, ‘bottles of ___’, ‘granules of ___’), and different divisions will yield different sets (1974, p. 94). This ends up either under-determining which identities hold, or, absurdly, entailing that some stuff is distinct from itself.
+There are some problems for the set-theoretic paraphrase. Suppose one truly says “the melted sugar here is the same sugar that was in the packet.” If ‘sugar’ in this context referred to the various lumps and grains of sugar in a packet, then, if there are no more lumps or grains after the melting, then the set-equality, and hence the identity-claim, comes out false. As Pelletier points out, when we identify some stuff, there are many different individuating standards available (e.g., ‘packets of \_\_\_’, ‘bottles of \_\_\_’, ‘granules of \_\_\_’), and different divisions will yield different sets (1974, p. 94). This ends up either under-determining which identities hold, or, absurdly, entailing that some stuff is distinct from itself.
 
 In addition, set theorists usually formulate their theory in terms assuming atomism, yet it seems possible that there is gunky non-atomic stuff (Zimmerman 1995, §9, 1996b; Sider 1993)[^sider-1993][^zimmerman-1995][^zimmerman-1996b]. If there are, or could be, stuffs like this, then standard set-theoretic treatments will not work, since such theories require all sets to be well-founded. Another problem is that for some stuffs it is (or seems to be) indeterminate what, if anything, will count as a smallest unit of it—e.g., minestrone soup or beer. So, the set theorist has a problem with non-atomic or fuzzy atomless stuffs (see 1.4 for terminology). In what immediately follows, we will only discuss the issue of non-atomicity.
 
@@ -430,8 +431,8 @@ While it hasn’t been definitively demonstrated that the mass/count distinction
 If the following summary propositions are all true:
 
 1. It is arbitrary whether a term we decide to use is mass or count (e.g. *leaves* vs. *foliage*),
-2. Every supposed mass noun can be used in a count sense, and every supposed count noun can be used in a mass sense,
-3. The mass/count distinction is not universal (or at least not obviously so),
+1. Every supposed mass noun can be used in a count sense, and every supposed count noun can be used in a mass sense,
+1. The mass/count distinction is not universal (or at least not obviously so),
 
 then this calls into question the licitness of metaphysicians’ heavy reliance on the distinction in furthering their descriptive and prescriptive projects. This does not mean that these metaphysical views are not worth arguing for, or entertaining, but that the particular ways they have been argued for could reasonably be doubted by one we could call a ‘Mass/Count Skeptic.’ A Mass/Count Skeptic is one who thinks that the mass/count distinction is a red herring with regards to laying out either a descriptive or prescriptive metaphysics, since the undeterdetermination of (metaphysical) theory by (linguistic) data in this matter is acute. This does not mean that one should not engage in metaphysical arguments about stuff vs things, but perhaps the mass/count distinction is not as firm a foundation as many have thought. After demonstrating some of the preceding kinds of considerations, Pelletier says
 

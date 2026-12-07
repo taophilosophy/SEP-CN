@@ -143,9 +143,9 @@ Our focus here will be on a different sort of argument. Here is a speech the bas
 One might attempt to regiment these remarks, somewhat artificially, to take the form of an argument, which we will dub the *Metaphysics 101* argument:
 
 > 1. With respect to any belief, there is *what is believed* and *the believing of it*, and these are distinct.
-> 2. What is believed is something that may be rejected, denied, disbelieved, etc. by multiple subjects, and is something that may be true or false.
-> 3. There are beliefs.
-> 4. So, there are propositions (i.e, sharable objects of the attitudes and bearers of truth-values).
+> 1. What is believed is something that may be rejected, denied, disbelieved, etc. by multiple subjects, and is something that may be true or false.
+> 1. There are beliefs.
+> 1. So, there are propositions (i.e, sharable objects of the attitudes and bearers of truth-values).
 
 Further tinkering might improve the argument in certain ways. Our concern, however, is whether the argument goes seriously awry.
 
@@ -602,7 +602,7 @@ Others, however, are much stingier, e.g., ‘find’, ‘gather’, ‘bet’, �
 
 [^note-11]: The notion of free generation should be familiar to students of logic. The set of well-formed formulas of propositional logic are freely generated from the set of atoms (i.e., atomic sentences) by the basic logic operations. What this means, more carefully, is that, (i), the set of wffs is generated from the atomics by these operations (i.e., the set of wffs is the smallest set which contains all of the sets of wffs which contain the atoms and are closed on the operations), (ii), each of the operations is one-to-one on the set, and (iii), their ranges are pairwise disjoint on the set.
 
-[^note-12]: Terence Parsons (1993, 453–7)[^parsons-1993] warns about drawing inferences about facts from considerations about the context ‘__ is a fact’. That context is not a factive context, because it is not the case that it, as well as its internal negation, presuppose the truth of the corresponding sentence. “That p is not a fact” differs in this way from the factive “That p is not surprising.” Facts are designated by that-clauses in factive contexts, but not by that-clauses in the context ‘__ is a fact.’
+[^note-12]: Terence Parsons (1993, 453–7)[^parsons-1993] warns about drawing inferences about facts from considerations about the context ‘\_\_ is a fact’. That context is not a factive context, because it is not the case that it, as well as its internal negation, presuppose the truth of the corresponding sentence. “That p is not a fact” differs in this way from the factive “That p is not surprising.” Facts are designated by that-clauses in factive contexts, but not by that-clauses in the context ‘\_\_ is a fact.’
 
 [^note-13]: Some expressivists (Horwich 1993, Stoljar 1993, have argued that, even if the commitment to moral propositions is shallow, it can help them address the well-known embedding problem. See [moral cognitivism vs non-cognitivism](../m/moral-cognitivism.md) for more discussion.
 

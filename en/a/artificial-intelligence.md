@@ -173,8 +173,8 @@ The formalisms and techniques of logic-based AI have reached a level of impressi
 We now turn to three further topics of importance in AI. They are:
 
 1. The overarching scheme of logicist AI, in the context of the attempt to build intelligent artificial agents.
-2. Common Logic and the intensifying quest for interoperability.
-3. A technique that can be called **encoding down**, which can allow machines to reason efficiently over knowledge that, were it not encoded down, would, when reasoned over, lead to paralyzing inefficiency.
+1. Common Logic and the intensifying quest for interoperability.
+1. A technique that can be called **encoding down**, which can allow machines to reason efficiently over knowledge that, were it not encoded down, would, when reasoned over, lead to paralyzing inefficiency.
 
 This trio is covered in order, beginning with the first.
 
@@ -267,10 +267,10 @@ AI has also witnessed an explosion in its usage in various artifacts and applica
 A huge part of AI’s growth in applications has been made possible through invention of new algorithms in the subfield of **machine learning**. Machine learning is concerned with building systems that improve their performance on a task when given examples of ideal performance on the task, or improve their performance with repeated experience on the task. Algorithms from machine learning have been used in speech recognition systems, spam filters, online fraud-detection systems, product-recommendation systems, etc. The current state-of-the-art in machine learning can be divided into three areas (Murphy 2013, Alpaydin 2014)[^alpaydin-2014]:
 
 1. **Supervised Learning**: A form of learning in which a computer tries to learn a function $\ff$ given examples, the training data $T$, of its values at various points in its domain $$ T=\left\{\left\langle x_1, \ff(x_1)\right\rangle,\left\langle x_2, \ff(x_2)\right\rangle, \ldots, \left\langle x_n, \ff(x_n)\right\rangle\right\}. $$ A sample task would be trying to label images of faces with a person’s name. The supervision in supervised learning comes in the form of the value of the function $\ff(x)$ at various points $x$ in some part of the domain of the function. This is usually given in the form of a fixed set of input and output pairs for the function. Let $\hh$ be the “learned function.” The goal of supervised learning is have ${\hh}$ match as closely as possible the true function ${\ff}$ over the same domain. The **error** is usually defined in terms of an error function, for instance, $error = \sum_{x\in T} \delta(\ff(x) - \hh(x))$, over the training data $T$. Other forms of supervision and goals for learning are possible. For example, in **active learning** the learning algorithm can request the value of the function for arbitrary inputs. Supervised learning dominates the field of machine learning and has been used in almost all practical applications mentioned just above.
-2. **Unsupervised Learning**: Here the machine tries to find useful knowledge or information when given some raw data $\left\{ x_1,x_2, \ldots, x_n \right\}$. There is no function associated with the input that has to be learned. The idea is that the machine helps uncover interesting patterns or information that could be hidden in the data. One use of unsupervised learning is **data mining**, where large volumes of data are searched for interesting information. *PageRank*, one of the earliest algorithms used by the Google search engine, can be considered to be an unsupervised learning system that ranks pages without any human supervision (Chapter 14.10, Hastie et al. 2009)[^hastie-2009].
-3. **Reinforcement Learning**: Here a machine is set loose in an environment where it constantly acts and perceives (similar to the Russell/Hutter view above) and only *occasionally* receives feedback on its behavior in the form of rewards or punishments. The machine has to learn to behave rationally from this feedback. One use of reinforcement learning has been in building agents to play computer games. The objective here is to build agents that map sensory data from the game at every time instant to an action that would help win in the game or maximize a human player’s enjoyment of the game. In most games, we know how well we are playing only at the end of the game or only at infrequent intervals throughout the game (e.g., a chess game that we feel we are winning could quickly turn against us at the end). In supervised learning, the training data has ideal input-output pairs. This form of learning is not suitable for building agents that have to operate across a length of time and are judged not on one action but a series of actions and their effects on the environment. The field of Reinforcement Learning tries to tackle this problem through a variety of methods. Though a bit dated, Sutton and Barto (1998) provide a comprehensive introduction to the field.
+1. **Unsupervised Learning**: Here the machine tries to find useful knowledge or information when given some raw data $\left\{ x_1,x_2, \ldots, x_n \right\}$. There is no function associated with the input that has to be learned. The idea is that the machine helps uncover interesting patterns or information that could be hidden in the data. One use of unsupervised learning is **data mining**, where large volumes of data are searched for interesting information. *PageRank*, one of the earliest algorithms used by the Google search engine, can be considered to be an unsupervised learning system that ranks pages without any human supervision (Chapter 14.10, Hastie et al. 2009)[^hastie-2009].
+1. **Reinforcement Learning**: Here a machine is set loose in an environment where it constantly acts and perceives (similar to the Russell/Hutter view above) and only *occasionally* receives feedback on its behavior in the form of rewards or punishments. The machine has to learn to behave rationally from this feedback. One use of reinforcement learning has been in building agents to play computer games. The objective here is to build agents that map sensory data from the game at every time instant to an action that would help win in the game or maximize a human player’s enjoyment of the game. In most games, we know how well we are playing only at the end of the game or only at infrequent intervals throughout the game (e.g., a chess game that we feel we are winning could quickly turn against us at the end). In supervised learning, the training data has ideal input-output pairs. This form of learning is not suitable for building agents that have to operate across a length of time and are judged not on one action but a series of actions and their effects on the environment. The field of Reinforcement Learning tries to tackle this problem through a variety of methods. Though a bit dated, Sutton and Barto (1998) provide a comprehensive introduction to the field.
 
-In addition to being used in domains that are traditionally the ken of AI, machine-learning algorithms have also been used in all stages of the scientific process. For example, machine-learning techniques are now routinely applied to analyze large volumes of data generated from particle accelerators. CERN, for instance, generates a petabyte ($10^{15}$ bytes) per second, and statistical algorithms that have their origins in AI are used to filter and analyze this data. Particle accelerators are used in fundamental experimental research in physics to probe the structure of our physical universe. They work by colliding larger particles together to create much finer particles. Not all such events are fruitful. Machine-learning methods have been used to select events which are then analyzed further (Whiteson & Whiteson 2009 and Baldi et al. 2014)[^baldi-2014][^whiteson-2009]. More recently, researchers at CERN launched a machine learning [ competition](http://home.web.cern.ch/about/updates/2014/05/higgs-boson-machine-learning-challenge) to aid in the analysis of the Higgs Boson. The goal of this challenge was to develop algorithms that separate meaningful events from background noise given data from the Large Hadron Collider, a particle accelerator at CERN.
+In addition to being used in domains that are traditionally the ken of AI, machine-learning algorithms have also been used in all stages of the scientific process. For example, machine-learning techniques are now routinely applied to analyze large volumes of data generated from particle accelerators. CERN, for instance, generates a petabyte ($10^{15}$ bytes) per second, and statistical algorithms that have their origins in AI are used to filter and analyze this data. Particle accelerators are used in fundamental experimental research in physics to probe the structure of our physical universe. They work by colliding larger particles together to create much finer particles. Not all such events are fruitful. Machine-learning methods have been used to select events which are then analyzed further (Whiteson & Whiteson 2009 and Baldi et al. 2014)[^baldi-2014][^whiteson-2009]. More recently, researchers at CERN launched a machine learning [competition](http://home.web.cern.ch/about/updates/2014/05/higgs-boson-machine-learning-challenge) to aid in the analysis of the Higgs Boson. The goal of this challenge was to develop algorithms that separate meaningful events from background noise given data from the Large Hadron Collider, a particle accelerator at CERN.
 
 In the past few decades, there has been an explosion in data that does not have any explicit semantics attached to it. This data is generated by both humans and machines. Most of this data is not easily machine-processable; for example, images, text, video (as opposed to carefully curated data in a knowledge- or data-base). This has given rise to a huge industry that applies AI techniques to get usable information from such enormous data. This field of applying techniques derived from AI to large volumes of data goes by names such as “data mining,” “big data,” “analytics,” etc. This field is too vast to even moderately cover in the present article, but we note that there is no full agreement on what constitutes such a “big-data” problem. One definition, from Madden (2012), is that big data differs from traditional machine-processable data in that it is too big (for most of the existing state-of-the-art hardware), too quick (generated at a fast rate, e.g. online email transactions), or too hard. It is in the too-hard part that AI techniques work quite well. While this universe is quite varied, we use the Watson’s system later in this article as an AI-relevant exemplar. As we will see later, while most of this new explosion is powered by learning, it isn’t entirely limited to just learning. This bloom in learning algorithms has been supported by both a resurgence in neurocomputational techniques and probabilistic techniques.
 
@@ -321,8 +321,8 @@ says that if the murder weapon belongs to Barolo, and no other information is av
 Andrei Kolmogorov showed how to construct probability theory from three axioms that make use of the machinery now introduced, viz.,
 
 1. All probabilities fall between $0$ and $1.$ I.e., $\forall p. 0 \leq P(p) \leq 1$.
-2. Valid (in the traditional logicist sense) propositions have a probability of $1$; unsatisfiable (in the traditional logicist sense) propositions have a probability of $0$.
-3. $P(p\lor q) = P(p) +P(q) - P(p\land q)$
+1. Valid (in the traditional logicist sense) propositions have a probability of $1$; unsatisfiable (in the traditional logicist sense) propositions have a probability of $0$.
+1. $P(p\lor q) = P(p) +P(q) - P(p\land q)$
 
 These axioms are clearly at bottom logicist. The remainder of probability theory can be erected from this foundation (conditional probabilities are easily defined in terms of prior probabilities). We can thus say that logic is in some fundamental sense still being used to characterize the set of beliefs that a rational agent can have. But where does probabilistic *inference* enter the picture on this account, since traditional deduction is not used for inference in probability theory?
 
@@ -356,7 +356,7 @@ Some other ventures in AI, despite significant success, have been only chugging 
 
 Other related areas, such as (natural) language translation, still have a long way to go, but are good enough to let us use them under restricted conditions. The jury is out on tasks such as machine translation, which seems to require both statistical methods (Lopez 2008)[^lopez-2008] *and* symbolic methods (España-Bonet 2011)[^españa-bonet-2011]. Both methods now have comparable but limited success in the wild. A deployed translation system at Ford that was initially developed for translating manufacturing process instructions from English to other languages initially started out as rule-based system with Ford and domain-specific vocabulary and language. This system then evolved to incorporate statistical techniques along with rule-based techniques as it gained new uses beyond translating manuals, for example, lay users within Ford translating their own documents (Rychtyckyj and Plesco 2012)[^rychtyckyj-2012].
 
-AI’s great achievements mentioned above so far have all been in limited, narrow domains. This lack of any success in the unrestricted general case has caused a small set of researchers to break away into what is now called [ artificial general intelligence](https://sites.google.com/site/narswang/home/agi-introduction) (Goertzel and Pennachin 2007)[^goertzel-2007]. The stated goals of this movement include shifting the focus again to building artifacts that are generally intelligent and not just capable in one narrow domain.
+AI’s great achievements mentioned above so far have all been in limited, narrow domains. This lack of any success in the unrestricted general case has caused a small set of researchers to break away into what is now called [artificial general intelligence](https://sites.google.com/site/narswang/home/agi-introduction) (Goertzel and Pennachin 2007)[^goertzel-2007]. The stated goals of this movement include shifting the focus again to building artifacts that are generally intelligent and not just capable in one narrow domain.
 
 ## 6. Moral AI
 
@@ -435,7 +435,7 @@ Where does CRA stand today? As we’ve already indicated, the argument would sti
 To wrap up discussion of CRA, we make two quick points, to wit:
 
 1. Despite the confidence of the likes of Pollock about the eventual irrelevance of CRA in the face of the eventual human-level prowess of OSCAR (and, by extension, any number of other still-improving AI systems), the brute fact is that deeply semantic natural-language processing (NLP) is rarely even pursued these days, so proponents of CRA are certainly not the ones feeling some discomfort in light of the current state of AI. In short, Searle would rightly point to any of the success stories of AI, including the Watson system we have discussed, and still proclaim that understanding is nowhere to be found – and he would be well within his philosophical rights in saying this.
-2. It would appear that the CRA is bubbling back to a level of engagement not seen for a number of years, in light of the empirical fact that certain thinkers are now issuing explicit warnings to the effect that future conscious, malevolent machines may well wish to do in our species. In reply, Searle (2014)[^searle-2014] points out that since CRA is sound, there can’t be conscious machines; and if there can’t be conscious machines, there can’t be malevolent machines that wish anything. We return to this at the end of our entry; the chief point here is that CRA continues to be quite relevant, and indeed we suspect that Searle’s basis for have-no-fear will be taken up energetically by not only philosophers, but AI experts, futurists, lawyers, and policy-makers.
+1. It would appear that the CRA is bubbling back to a level of engagement not seen for a number of years, in light of the empirical fact that certain thinkers are now issuing explicit warnings to the effect that future conscious, malevolent machines may well wish to do in our species. In reply, Searle (2014)[^searle-2014] points out that since CRA is sound, there can’t be conscious machines; and if there can’t be conscious machines, there can’t be malevolent machines that wish anything. We return to this at the end of our entry; the chief point here is that CRA continues to be quite relevant, and indeed we suspect that Searle’s basis for have-no-fear will be taken up energetically by not only philosophers, but AI experts, futurists, lawyers, and policy-makers.
 
 Readers may wonder if there are philosophical debates that AI researchers engage in, in the course of working in their field (as opposed to when they might attend a philosophy conference). Surely, AI researchers have philosophical discussions amongst themselves, right?
 
@@ -531,22 +531,22 @@ This is a question not just for scientists and engineers; it is also a question 
 * [Cognitive Science Society](http://www.cognitivesciencesociety.org/)
 * [International Joint Conference on Artificial Intelligence](http://ijcai.org/)
 * [Artificial General Intelligence (AGI) Conference](http://www.agi-conference.org/)
-* [ An introduction and a collection of resources on Artificial General Intelligence](https://sites.google.com/site/narswang/home/agi-introduction)
-* [ AGI 2010 Workshop Call for a Serious Computational Science of Intelligence ](http://agi-conf.org/2010/workshops/#SCSI)
+* [An introduction and a collection of resources on Artificial General Intelligence](https://sites.google.com/site/narswang/home/agi-introduction)
+* [AGI 2010 Workshop Call for a Serious Computational Science of Intelligence](http://agi-conf.org/2010/workshops/#SCSI)
 
 ### Cited Resources
 
-* Baydin A.G., Pearlmutter, B. A., Radul, A. A. & Siskind J. M., 2015, “Automatic Differentiation in Machine Learning: A Survey,” arXiv:1502.05767 [cs.SC]. URL: [http://arxiv.org/abs/1502.05767](http://arxiv.org/abs/1502.05767)
-* Benenson, 2016, “[Classification Datasets Results,](http://rodrigob.github.io/are_we_there_yet/build/classification_datasets_results.html)” URL = [ http://rodrigob.github.io/are_we_there_yet/build/classification_datasets_results.html ](http://rodrigob.github.io/are_we_there_yet/build/classification_datasets_results.html) (Last accessed in July 2018).
-* LeCun, Y., Cortes, C. and Burges, C. J.C, 2017, “THE MNIST DATABASE of handwritten digits,” URL = [http://yann.lecun.com/exdb/mnist/](http://yann.lecun.com/exdb/mnist/) (Last accessed in July 2018).
+* Baydin A.G., Pearlmutter, B. A., Radul, A. A. & Siskind J. M., 2015, “Automatic Differentiation in Machine Learning: A Survey,” arXiv:1502.05767 [cs.SC]. URL: [<http://arxiv.org/abs/1502.05767](http://arxiv.org/abs/1502.05767)>
+* Benenson, 2016, “[Classification Datasets Results,](http://rodrigob.github.io/are_we_there_yet/build/classification_datasets_results.html)” URL = [<http://rodrigob.github.io/are_we_there_yet/build/classification_datasets_results.html](http://rodrigob.github.io/are_we_there_yet/build/classification_datasets_results.html)> (Last accessed in July 2018).
+* LeCun, Y., Cortes, C. and Burges, C. J.C, 2017, “THE MNIST DATABASE of handwritten digits,” URL = [<http://yann.lecun.com/exdb/mnist/](http://yann.lecun.com/exdb/mnist/)> (Last accessed in July 2018).
 * Levesque, J. H., 2013, “[On Our Best Behaviour](http://www.cs.toronto.edu/%7Ehector/Papers/ijcai-13-paper.pdf),” *Speech for the IJCAI 2013 Award for Research Excellence*, Beijing.
 
 ### Online Courses on AI
 
 1. [Artificial Intelligence: Principles and Techniques](http://web.stanford.edu/class/cs221/) (Stanford University)
-2. [Artifical Intelligence](https://www.udacity.com/course/intro-to-artificial-intelligence--cs271) (online course from Udacity).
-3. [Artificial Intelligence](https://www.edx.org/course/artificial-intelligence-ai) (Columbia University).
-4. [Artificial Intelligence](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/) MIT (Fall 2010).
+1. [Artifical Intelligence](https://www.udacity.com/course/intro-to-artificial-intelligence--cs271) (online course from Udacity).
+1. [Artificial Intelligence](https://www.edx.org/course/artificial-intelligence-ai) (Columbia University).
+1. [Artificial Intelligence](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/) MIT (Fall 2010).
 
 ## Related Entries
 
@@ -633,14 +633,14 @@ Though there is no need to get carried away in trying to quantify the explosion 
 The explosion of AI content can also be seen topically. C&M cover nine highest-level topics, each in some way tied firmly to FOL implemented in (a dialect of) the programming language Lisp, and each (with the exception of Deduction, whose additional space testifies further to the centrality of FOL) covered in one chapter:
 
 1. FOL for Internal Representation
-2. Vision
-3. Language Parsing
-4. Language Understanding
-5. Search Techniques
-6. Deduction (two chapters)
-7. Abduction and Expert Systems
-8. Planning
-9. Learning
+1. Vision
+1. Language Parsing
+1. Language Understanding
+1. Search Techniques
+1. Deduction (two chapters)
+1. Abduction and Expert Systems
+1. Planning
+1. Learning
 
 In *AIMA* the expansion is obvious. For example, Search is given three full chapters, and Learning is given four chapters. *AIMA* also includes coverage of topics not present in C&M’s book; one example is robotics, which is given its own chapter in *AIMA*. In the second and third editions, as mentioned, there are two new chapters: one on constraint satisfaction that constitutes a lead-in to logic, and one on uncertain temporal reasoning that covers hidden Markov models, Kalman filters, and dynamic Bayesian networks. A lot of other additional material appears in new sections introduced into chapters seen in the first edition. For example, the second edition includes coverage of propositional logic as a *bona fide* framework for building significant intelligent agents. In the first edition, such logic is introduced mainly to facilitate the reader’s understanding of full FOL.
 
@@ -700,7 +700,7 @@ it’s supposed to follow that
 
 [^note-a1]: A1. The study of this process goes by various names such as *computational learning theory*, *language learning* or *formal models of science* (Osherson et al. 1986)[^osherson-1986]. One crucial component missing in such models is **justification**. Scientists are much more than hypothesis generating machines. Each hypothesis needs to have some justification or argument that builds upon accepted knowledge or experimental evidence and proceeds via correct rules of inference. This requires a much more expressive formalism than agents divining the contents of a black box computer, some ingredients of such a formalism are discussed in our (Bringsjord et al. 2010).
 
-[^note-a2]: A2. Though there has been some work in what the authors of this entry term as a *[Serious Computational Science of Intelligence](http://kryten.mm.rpi.edu/WORKSHOPS/AGI10/SB_NSG_AGI10wshop.pdf)*, very few approaches fall under this umbrella. The [ Universal Artificial Intelligence](http://hutter1.net/ai/uaibook.htm) (UAI) model from Hutter (2005)[^hutter-2005], of which AIXI is a part, comes closest. See [the workshop paper](http://kryten.mm.rpi.edu/WORKSHOPS/AGI10/SB_NSG_AGI10wshop.pdf) for a scorecard of different related formalisms.
+[^note-a2]: A2. Though there has been some work in what the authors of this entry term as a *[Serious Computational Science of Intelligence](http://kryten.mm.rpi.edu/WORKSHOPS/AGI10/SB_NSG_AGI10wshop.pdf)*, very few approaches fall under this umbrella. The [Universal Artificial Intelligence](http://hutter1.net/ai/uaibook.htm) (UAI) model from Hutter (2005)[^hutter-2005], of which AIXI is a part, comes closest. See [the workshop paper](http://kryten.mm.rpi.edu/WORKSHOPS/AGI10/SB_NSG_AGI10wshop.pdf) for a scorecard of different related formalisms.
 
 [^note-b1]: B1. For readers familiar with Excel, an Excel and Apple Numbers file for computing the graph can be downloaded from [GitHub](https://github.com/naveensundarg/SEP.AI.BayesNetExample). Also see the [Google Docs sheet](https://goo.gl/cSh4lm).
 
@@ -1020,7 +1020,7 @@ it’s supposed to follow that
 
 [^penrose-1994]: Penrose, R., 1994, *Shadows of the Mind*, Oxford, UK: Oxford University Press.
 
-[^penrose-1996]: Penrose, R., 1996, “Beyond the Doubting of a Shadow: A Reply to Commentaries on *Shadows of the Mind*,” *Psyche*, 2.3. This paper is available [ online.](http://www.calculemus.org/MathUniversalis/NS/10/01penrose.html)
+[^penrose-1996]: Penrose, R., 1996, “Beyond the Doubting of a Shadow: A Reply to Commentaries on *Shadows of the Mind*,” *Psyche*, 2.3. This paper is available [online.](http://www.calculemus.org/MathUniversalis/NS/10/01penrose.html)
 
 [^pereira-2016]: Pereira, L., & Saptawijaya A., 2016, *Programming Machine Ethics*, Berlin, Germany: Springer
 
@@ -1080,7 +1080,7 @@ it’s supposed to follow that
 
 [^schank-1972]: Schank, R., 1972, “Conceptual Dependency: A Theory of Natural Language Understanding,” *Cognitive Psychology*, 3.4: 532–631.
 
-[^schaul-2010]: Schaul, T. & Schmidhüber, J., 2010, “Metalearning,” *Scholarpedia* 5(6): 4650. URL: [http://www.scholarpedia.org/article/Metalearning](http://www.scholarpedia.org/article/Metalearning)
+[^schaul-2010]: Schaul, T. & Schmidhüber, J., 2010, “Metalearning,” *Scholarpedia* 5(6): 4650. URL: [<http://www.scholarpedia.org/article/Metalearning](http://www.scholarpedia.org/article/Metalearning)>
 
 [^schmidhüber-2009]: Schmidhüber, J., 2009, “Ultimate Cognition à la Gödel,” *Cognitive Computation* 1.2: 177–193.
 

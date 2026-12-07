@@ -526,7 +526,7 @@ Thanks to Alfred Mele and Randolph Clarke for very helpful comments on an earlie
 
 [^velleman-1992]: Velleman, D., 1992, “What Happens When Someone Acts?”, *Mind*, 101(403): 461–481.
 
-[^vitz-2019]: Vitz, R., 2019, “Doxastic Voluntarism”, *The Internet Encyclopedia of Philosophy*, ISSN 2161-0002, https://www.iep.utm.edu/, retrieved on 14 October 2019.
+[^vitz-2019]: Vitz, R., 2019, “Doxastic Voluntarism”, *The Internet Encyclopedia of Philosophy*, ISSN 2161-0002, <https://www.iep.utm.edu/> retrieved on 14 October 2019.
 
 [^waller-2012]: Waller, R.R., 2012, “Beyond Button Presses”, *The Monist*, 95(3): 441–462.
 

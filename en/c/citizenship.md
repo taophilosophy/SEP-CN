@@ -248,7 +248,7 @@ In the end, our dismissal of the *encyclopédiste*’s interest in distinguishin
 
 ## Other Internet Resources
 
-* https://globalcit.eu/
+* <https://globalcit.eu/>
 
 ## Related Entries
 

@@ -145,8 +145,8 @@ What happens to an individual mind when its present body dies? The individual mi
 ## Other Internet Resources
 
 * McRobert, Jennifer, 2002 [2014], “[Mary Shepherd and the Causal Relation](https://philpapers.org/archive/MCRMSA.pdf)”, manuscript on historical background of Shepherd’s work, at philpapers.org
-* –––, 2002, “ [ Mary Shepherd and the University](https://philpapers.org/rec/MCRMSA-2)”
-* –––, 1999, “ [ Mary Shepherd’s Refutation of Idealism](https://philpapers.org/archive/MCRMSR-2.pdf)’
+* –––, 2002, “ [Mary Shepherd and the University](https://philpapers.org/rec/MCRMSA-2)”
+* –––, 1999, “ [Mary Shepherd’s Refutation of Idealism](https://philpapers.org/archive/MCRMSR-2.pdf)’
 * Shepherd (1777–1847), [Project Vox](https://projectvox.org/shepherd-1777-1847/).
 
 ## Related Entries
@@ -231,7 +231,7 @@ The author thanks Jennifer McRobert for sharing some of her research on Shepherd
 
 [^mcrobert-2000]: McRobert, Jennifer, 2000, “Introduction”, in PWMS, v. 1: v–xxvi.
 
-[^ott-2011]: Ott, Walter (2011), “Review” of Keith Allen and Tom Stoneham (eds.), *Causation and Modern Philosophy*, *Notre Dame Philosophical Reviews*, https://ndpc.nd.edu/review/causation-and-modern philosophy .
+[^ott-2011]: Ott, Walter (2011), “Review” of Keith Allen and Tom Stoneham (eds.), *Causation and Modern Philosophy*, *Notre Dame Philosophical Reviews*, <https://ndpc.nd.edu/review/causation-and-modern> philosophy .
 
 [^paoletti-2011]: Paoletti, Christina, 2011, “Restoring Necessary Connections: Lady Mary Shepherd on Hume and the Early Nineteenth-Century Debate on Causality”, *I Castelli di Yale*, 11: 47–59.
 

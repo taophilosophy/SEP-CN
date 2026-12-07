@@ -551,7 +551,7 @@ The author thanks Kent Bach, David Clemenson, David Copp, Mark Decker, Jamie Dre
 
 [^lenman-2003a]: Lenman, J., 2003a, “Disciplined Syntacticism and Moral Expressivism,” *Philosophy and Phenomenological Research*, 66: 32–57.
 
-[^lenman-2003b]: –––, 2003b, “Noncognitivism and Wishfulness,” *Ethical Theory and Moral Practice*, http://www.brown.edu/Departments/Philosophy/bears/.
+[^lenman-2003b]: –––, 2003b, “Noncognitivism and Wishfulness,” *Ethical Theory and Moral Practice*, <http://www.brown.edu/Departments/Philosophy/bears/.>
 
 [^lenman-2003c]: –––, 2003c, “Non-Cognitivism and the Dimensions of Evaluative Judgement,”, *Brown Electronic Article Review Service*, 6: 265–274.
 

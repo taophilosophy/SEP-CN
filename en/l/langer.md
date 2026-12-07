@@ -247,7 +247,7 @@ Works by Susanne K. Langer.
 ## Other Internet Resources
 
 * [Susanne K. Langer Circle](https://langercircle.sites.uu.nl/), Descartes Centre for the History and Philosophy of the Sciences and the Humanities Utrecht University. A large collection of on-line resources, including Langer’s MA and PhD theses, some archival material, bibliographies of secondary literature, and other resources, including records of the activities of the Circle.
-* [ Susanne K. Langer Papers](https://langer.hum.uu.nl/landing), 1895–1985 (MS Am 3110). Houghton Library, Harvard University. (under construction)
+* [Susanne K. Langer Papers](https://langer.hum.uu.nl/landing), 1895–1985 (MS Am 3110). Houghton Library, Harvard University. (under construction)
 
 ## Related Entries
 

@@ -238,7 +238,7 @@ The notion of self-consciousness has been the subject of a rich and complex anal
 
 [^gallagher-2005]: –––, 2005. *How the Body Shapes the Mind*, Oxford: Oxford University Press.
 
-[^gallagher-2017a]: –––, 2017a. “Self-defense: Deflecting deflationary and eliminativist critiques of the sense of ownership,” *Frontiers in Human Neuroscience*, 8: 1612. https://doi.org/10.3389/fpsyg.2017.01612
+[^gallagher-2017a]: –––, 2017a. “Self-defense: Deflecting deflationary and eliminativist critiques of the sense of ownership,” *Frontiers in Human Neuroscience*, 8: 1612. <https://doi.org/10.3389/fpsyg.2017.01612>
 
 [^gallagher-2017b]: –––, 2017b. *Enactivist Interventions: Rethinking the Mind*, Oxford: Oxford University Press.
 

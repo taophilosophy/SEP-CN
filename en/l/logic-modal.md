@@ -437,7 +437,7 @@ A final complication in the semantics for quantified modal logic is worth mentio
 ## Other Internet Resources
 
 * [Advances in Modal Logic](http://www.aiml.net/)
-* [List of Resources from Wikipedia ](http://en.wikipedia.org/wiki/Modal_logic#References)
+* [List of Resources from Wikipedia](http://en.wikipedia.org/wiki/Modal_logic#References)
 * [Modal Logic Handbook by Blackburn, Bentham, and Wolter](http://www.csc.liv.ac.uk/~frank/MLHandbook//)
 * [John McCarthy’s Modal Logic Page](http://www-formal.stanford.edu/jmc/mcchay69/node22.html)
 

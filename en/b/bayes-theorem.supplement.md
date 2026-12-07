@@ -136,8 +136,8 @@ The probability difference measure has *H* garnering a (slightly) greater increm
 **Sketch of Proof**: If *H* and *H*\* both entail *E*, then
 
 1. **P**<sub>*H*</sub>(*E*) = **P**<sub>*H*\*</sub>(*E*) = 1
-2. **P**<sub>~*H*</sub>(~*E*) = **P**(~*E*)**/P**(~ *H*)
-3. **P**<sub>~*H*\*</sub>(~*E*) = **P**(~*E*)**/P**(~ *H*\*)
+1. **P**<sub>~*H*</sub>(~*E*) = **P**(~*E*)**/P**(~ *H*)
+1. **P**<sub>~*H*\*</sub>(~*E*) = **P**(~*E*)**/P**(~ *H*\*)
 
 (a) entails that ***LR***(*H*, *H*\*; *E*) = 1. (b) and (c) entail that ***LR***(~*H*, ~*H*\*; ~*E*) >1 if and only if **P**(~*H*\*)**/P**(~ *H*) >1, which will always be so when **P**(*H*) >**P**(*H*\*).
 

@@ -166,11 +166,11 @@ See Andrews et al. 1996, for a discussion of how this theorem, which is called T
 #### 1.3.1 Rules of Inference
 
 1. *Alphabetic Change of Bound Variables* $(\alpha$-*conversion*). To replace any well-formed part $\lambda \bx_{\beta}\bA_{\alpha}$ of a wff by $\lambda \by_{\beta} \textsf{Sub}(\by_{\beta},\bx_{\beta},\bA_{\alpha})$, provided that $\by_{\beta}$ does not occur in $\bA_{\alpha}$ and $\bx_{\beta}$ is not bound in $\bA_{\alpha}$.
-2. β-*contraction*. To replace any well-formed part $[\lambda \bx_{\alpha}\bB_{\beta}] \bA_{\alpha}$ of a wff by $\textsf{Sub}(\bA_{\alpha},\bx_{\alpha},\bB_{\beta})$, provided that the bound variables of $\bB_{\beta}$ are distinct both from $\bx_{\alpha}$ and from the free variables of $\bA_{\alpha}$.
-3. β-*expansion*. To infer $\bC$ from $\bD$ if $\bD$ can be inferred from $\bC$ by a single application of β-contraction.
-4. *Substitution*. From $\bF_{({o}\alpha)}\bx_{\alpha}$, to infer $\bF_{({o}\alpha)}\bA_{\alpha}$, provided that $\bx_{\alpha}$ is not a free variable of $\bF_{({o}\alpha)}$.
-5. *Modus Ponens*. From $[\bA_{{o}} \supset \bB_{{o}}]$ and $\bA_{{o}}$, to infer $\bB_{{o}}$.
-6. *Generalization*. From $\bF_{({o}\alpha)}\bx_{\alpha}$ to infer $\Pi_{{o}({o}\alpha)}\bF_{({o}\alpha)}$, provided that $\bx_{\alpha}$ is not a free variable of $\bF_{({o}\alpha)}$.
+1. β-*contraction*. To replace any well-formed part $[\lambda \bx_{\alpha}\bB_{\beta}] \bA_{\alpha}$ of a wff by $\textsf{Sub}(\bA_{\alpha},\bx_{\alpha},\bB_{\beta})$, provided that the bound variables of $\bB_{\beta}$ are distinct both from $\bx_{\alpha}$ and from the free variables of $\bA_{\alpha}$.
+1. β-*expansion*. To infer $\bC$ from $\bD$ if $\bD$ can be inferred from $\bC$ by a single application of β-contraction.
+1. *Substitution*. From $\bF_{({o}\alpha)}\bx_{\alpha}$, to infer $\bF_{({o}\alpha)}\bA_{\alpha}$, provided that $\bx_{\alpha}$ is not a free variable of $\bF_{({o}\alpha)}$.
+1. *Modus Ponens*. From $[\bA_{{o}} \supset \bB_{{o}}]$ and $\bA_{{o}}$, to infer $\bB_{{o}}$.
+1. *Generalization*. From $\bF_{({o}\alpha)}\bx_{\alpha}$ to infer $\Pi_{{o}({o}\alpha)}\bF_{({o}\alpha)}$, provided that $\bx_{\alpha}$ is not a free variable of $\bF_{({o}\alpha)}$.
 
 #### 1.3.2 Elementary Type Theory
 
@@ -414,7 +414,7 @@ The challenges in higher-order unification are outlined very briefly. More detai
 Higher-order unification differs from first-order unification (Baader & Snyder 2001)[^baader-2001] in a number of important respects. In particular:
 
 1. Even when a unifier for a pair of wffs exists, there may be no most general unifier (Gould 1966)[^gould-1966].
-2. Higher-order unification is undecidable (Huet 1973b)[^huet-1973b], even in the “second-order” case (Goldfarb 1981)[^goldfarb-1981].
+1. Higher-order unification is undecidable (Huet 1973b)[^huet-1973b], even in the “second-order” case (Goldfarb 1981)[^goldfarb-1981].
 
 However, an algorithm has been devised (Huet 1975, Jensen & Pietrzykowski 1976)[^huet-1975][^jensen-1976], called *pre-unification*, which will find a unifier for a set of pairs of wffs if one exists. The pre-unifiers computed by Huet’s procedure are substitutions that can reduce the original unification problem to one involving only so called *flex-flex* unification pairs. Flex-flex pairs have variable head symbols in both terms to be unified and they are known to always have a solution. The concrete computation of these solutions can thus be postponed or omitted. Pre-unification is utilized in all the resolution based theorem provers mentioned in Section 4.
 
@@ -431,12 +431,12 @@ The Unifying Principle was extended to elementary type theory (the system $\cT$ 
 **Definition.** A property *Γ* of finite sets of wffs$_{{o}}$ is an *abstract consistency property* iff for all finite sets $\cS$ of wffs$_{{o}}$, the following properties hold (for all wffs **A, B**):
 
 1. If $\Gamma(\cS)$, then there is no atom $\bA$ such that $\bA \in \cS$ and $[\nsim \bA] \in \cS$.
-2. If $\Gamma(\cS \cup \{\bA\})$, then $\Gamma(\cS \cup {\downarrow} \bA\})$.
-3. If $\Gamma(\cS \cup \{\nsim \nsim \bA\})$, then $\Gamma(\cS \cup \{\bA\})$.
-4. If $\Gamma(\cS \cup \{\bA \lor \bB\})$, then $\Gamma(\cS \cup \{\bA\})$ or $\Gamma(\cS \cup \{\bB\})$.
-5. If $\Gamma(\cS \cup \{\nsim[\bA \lor \bB]\})$, then $\Gamma(\cS \cup \{\nsim \bA,\nsim \bB\})$.
-6. If $\Gamma(\cS \cup \{\Pi_{{o}({o}\alpha)}\bA_{{o}\alpha}\})$, then $\Gamma(\cS \cup \{\Pi_{{o}({o}\alpha)}\bA_{{o}\alpha}, \bA_{{o}\alpha}\bB_{\alpha}\})$ for each wff $\bB_{\alpha}$.
-7. If $\Gamma(\cS \cup \{\nsim \Pi_{{o}({o}\alpha)}\bA_{{o}\alpha}\})$, then $\Gamma(\cS \cup \{\nsim \bA_{{o}\alpha}\bc_{\alpha}\})$, for any variable or parameter $\bc_{\alpha}$ which does not occur free in $\bA_{{o}\alpha}$ or any wff in $\cS$.
+1. If $\Gamma(\cS \cup \{\bA\})$, then $\Gamma(\cS \cup {\downarrow} \bA\})$.
+1. If $\Gamma(\cS \cup \{\nsim \nsim \bA\})$, then $\Gamma(\cS \cup \{\bA\})$.
+1. If $\Gamma(\cS \cup \{\bA \lor \bB\})$, then $\Gamma(\cS \cup \{\bA\})$ or $\Gamma(\cS \cup \{\bB\})$.
+1. If $\Gamma(\cS \cup \{\nsim[\bA \lor \bB]\})$, then $\Gamma(\cS \cup \{\nsim \bA,\nsim \bB\})$.
+1. If $\Gamma(\cS \cup \{\Pi_{{o}({o}\alpha)}\bA_{{o}\alpha}\})$, then $\Gamma(\cS \cup \{\Pi_{{o}({o}\alpha)}\bA_{{o}\alpha}, \bA_{{o}\alpha}\bB_{\alpha}\})$ for each wff $\bB_{\alpha}$.
+1. If $\Gamma(\cS \cup \{\nsim \Pi_{{o}({o}\alpha)}\bA_{{o}\alpha}\})$, then $\Gamma(\cS \cup \{\nsim \bA_{{o}\alpha}\bc_{\alpha}\})$, for any variable or parameter $\bc_{\alpha}$ which does not occur free in $\bA_{{o}\alpha}$ or any wff in $\cS$.
 
 Note that *consistency* is an abstract consistency property.
 
@@ -761,7 +761,7 @@ Portions of this material are adapted from Andrews 2002 and Andrews 2001, with p
 
 [^czajka-2018]: Czajka, Łukasz and Cezary Kaliszyk, 2018, “Hammer for Coq: Automation for Dependent Type Theory”, *Journal of Automated Reasoning*, 61(1–4): 423–453. doi:10.1007/s10817-018-9458-4
 
-[^díaz-2023]: Díaz, Javier, 2023, “Metatheory of Q0”, *Archive of Formal Proofs*. https://www.isa-afp.org/entries/Q0_Metatheory.html
+[^díaz-2023]: Díaz, Javier, 2023, “Metatheory of Q0”, *Archive of Formal Proofs*. <https://www.isa-afp.org/entries/Q0_Metatheory.html>
 
 [^dowek-2001]: Dowek, Gilles, 2001, “Higher-Order Unification and Matching”, in Robinson and Voronkov 2001, Volume 2, Chapter 16, Amsterdam: Elsevier Science, pp. 1009–1062. doi:10.1016/B978-044450813-3/50018-7
 
@@ -869,7 +869,7 @@ Portions of this material are adapted from Andrews 2002 and Andrews 2001, with p
 
 [^russell-1908]: –––, 1908, “Mathematical Logic as Based on the Theory of Types”, *American Journal of Mathematics*, 30(3): 222–262. Reprinted in van Heijenoort 1967: 150–182. doi:10.2307/2369948
 
-[^schlichtkrull-2023]: Schlichtkrull, Anders, 2023, “Soundness of the Q0 proof system for higher-order logic”, *Archive of Formal Proofs.* https://www.isa-afp.org/entries/Q0_Soundness.html
+[^schlichtkrull-2023]: Schlichtkrull, Anders, 2023, “Soundness of the Q0 proof system for higher-order logic”, *Archive of Formal Proofs.* <https://www.isa-afp.org/entries/Q0_Soundness.html>
 
 [^schlichtkrull-2020]: Schlichtkrull, Anders, Jasmin Blanchette, Dmitriy Traytel, and Uwe Waldmann, 2020, “Formalizing Bachmair and Ganzinger's Ordered Resolution Prover.” Journal of Automated Reasoning, 64(7): 1169-1195. doi:10.1007/s10817-020-09561-0
 

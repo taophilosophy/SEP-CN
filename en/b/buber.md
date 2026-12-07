@@ -185,7 +185,7 @@ Zachary Braiterman is credited as a coauthor on this entry for his work with Mic
 
 [^hadad-2026]: Hadad, Yemima, Cohen-Skalli, Cedric, and Pinkas, Ronen, 2026, *Women Write Buber*, Leiden: Brill.
 
-[^habermas-2015]: Habermas, Jürgen, 2015, “ A Philosophy of Dialogue” in Paul Mendes-Flohr (ed.), *Dialogue as a Trans-disciplinary Concept*, 7–20, [online at http://www.jstor.org/stable/j.ctvbj7kb3.4, accessed 1 Jan. 2026].
+[^habermas-2015]: Habermas, Jürgen, 2015, “ A Philosophy of Dialogue” in Paul Mendes-Flohr (ed.), *Dialogue as a Trans-disciplinary Concept*, 7–20, [online at <http://www.jstor.org/stable/j.ctvbj7kb3.4> accessed 1 Jan. 2026].
 
 [^jamal-2025]: Jamal, Amal, 2025, “The Ethical View of the Palestinian Other” in Mendes-Flohr, *Companion*, 323–334.
 
@@ -195,7 +195,7 @@ Zachary Braiterman is credited as a coauthor on this entry for his work with Mic
 
 [^landshut-1929]: Landshut, Siegfried, 1929, *Kritik der Soziologie. Freiheit und Gleichheit als Ursprungsproblem der Soziologie*, Munich and Leipzig: Duncker & Humblot.
 
-[^lappin-1997]: Lappin, Eleonore, 1997, “The Position of Martin Buber’s Monthly Der Jude Within the Zionist Movement” in *Proceedings of the World Congress of Jewish Studies* 1997/12, 33–44 (online at http://www.jstor.org/stable/23535805, accessed 1 Jan. 2026].
+[^lappin-1997]: Lappin, Eleonore, 1997, “The Position of Martin Buber’s Monthly Der Jude Within the Zionist Movement” in *Proceedings of the World Congress of Jewish Studies* 1997/12, 33–44 (online at <http://www.jstor.org/stable/23535805> accessed 1 Jan. 2026].
 
 [^levy-2019]: Levy, Amit, Pollock, Benjamin, Weidner, Daniel, Wiese Christian (ed.), 2019, “Die Kreatur – Lesarten einer Zeitschrift” in *Naharaim* vol. 13/1–2.
 

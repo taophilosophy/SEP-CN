@@ -9,10 +9,10 @@ This much is agreed: “*x* makes it true that *p*” is a construction that sig
 We can distinguish between the following questions that different approaches to truthmakers have been framed to answer:
 
 1. What is it to be a truthmaker?
-2. Which range, or ranges, of truths are eligible to be made true (if any are)?
-3. What kinds of entities are truthmakers?
-4. What is the motivation for adopting a theory of truthmakers?
-5. What are truthbearers?
+1. Which range, or ranges, of truths are eligible to be made true (if any are)?
+1. What kinds of entities are truthmakers?
+1. What is the motivation for adopting a theory of truthmakers?
+1. What are truthbearers?
 
 These questions cannot be addressed in isolation from one another. Our thinking about what it is to be a truthmaker will have knock-on effects for how we answer the second and third questions. Our beliefs about which truths have truthmakers will likely shape our answer to the first and third. And the question of what our motivations are for positing truthmakers in the first place will no doubt exert a controlling influence upon our responses to the other questions.
 
@@ -676,7 +676,7 @@ This entry was originally based upon a course on truth makers that Macbride gave
 
 [^russell-1919]: –––, 1919, “On Propositions: What They Are, and How They Mean” *Proceedings of the Aristotelian Society* (Supplementary Volume), 2: 1–43.
 
-[^saenz-2018]: Saenz, N.B., 2018, “An account of truthmaking,” *Synthese*, https://doi.org/10.1007/s11229-018-1894-5
+[^saenz-2018]: Saenz, N.B., 2018, “An account of truthmaking,” *Synthese*, <https://doi.org/10.1007/s11229-018-1894-5>
 
 [^sainsbury-1995]: Sainsbury, R. M., 1995, *Paradoxes*, (2nd edition). Cambridge: Cambridge University Press.
 

@@ -287,21 +287,21 @@ Like the Bayes-Laplace argument, the solution relies heavily on the idea that st
 The proportional, or statistical syllogism, is the following:
 
 1. Of all the things that are *M*, $m/n$ are *P*.
-2. *a* is an *M*
+1. *a* is an *M*
 
 Therefore, *a* is *P*, with probability $m/n$.
 
 For example, if 90% of rabbits in a population are white and we observe a rabbit *a*, then the proportional syllogism says that we infer that *a* is white with a probability of 90%. Williams argues that the proportional syllogism is a non-deductive logical syllogism, which effectively interpolates between the syllogism for entailment
 
 1. All *M*s are *P*
-2. *a* is an *M*
+1. *a* is an *M*
 
 Therefore, *a* is *P*.
 
 And the syllogism for contradiction
 
 1. No *M* is *P*
-2. *a* is *M*
+1. *a* is *M*
 
 Therefore, *a* is not *P*.
 
@@ -310,7 +310,7 @@ This syllogism can be combined with an observation about the behavior of increas
 We can then apply the proportional syllogism to samples from a population, to get the following argument:
 
 1. Most samples match their population
-2. *S* is a sample.
+1. *S* is a sample.
 
 Therefore, *S* matches its population, with high probability.
 
@@ -722,7 +722,7 @@ Particular thanks are due to Don Garrett and Tom Sterkenburg for helpful feedbac
 
 [^sterkenburg-2020]: –––, 2020, “The meta-inductive justification of induction”, *Episteme*, 17: 519–541.
 
-[^sterkenburg-nd]: –––, forthcoming, “Explaining the success of induction”, *British Journal for the Philosophy of Science*, https://doi.org/10.1086/717068.
+[^sterkenburg-nd]: –––, forthcoming, “Explaining the success of induction”, *British Journal for the Philosophy of Science*, <https://doi.org/10.1086/717068.>
 
 [^sterkenburg-2021]: Sterkenburg, Tom and Peter Grünwald, 2021, “The no-free-lunch theorems of supervised learning”, *Synthese*, 199: 9979–10015.
 

@@ -21,8 +21,9 @@ The key term in these explanations is *satguru*, which, in the broader context o
 
 > *gurmat(i)*:
 >
-> - *satguru dī nassīhat* - the counsel/instruction of the *satguru*
-> - *gurmat(i) mn nijh-ghar vasiā -* the teaching through which mind/self comes to reside in its ground-state (true home) (Nabha 1981: 418)[^nabha-1981]
+>
+> * *satguru dī nassīhat* - the counsel/instruction of the *satguru*
+> * *gurmat(i) mn nijh-ghar vasiā -* the teaching through which mind/self comes to reside in its ground-state (true home) (Nabha 1981: 418)[^nabha-1981]
 
 Elsewhere, Kahn Singh Nabha traces the etymology of the two terms comprising *gurmat*, namely *gur(u)* and *mat(i)* (Nabha 1981: see p. 945 and p. 415)[^nabha-1981].[^note-2] The centrality of mind/self/individuation to the nature of *gurmat* is underscored in one of Nanak’s own compositions, the *Siddh Gōst(i)* (or “Dialogue With the Siddhas”), where he emphatically points to the source of his authority. In this dialogue, Nanak is being questioned by the Siddhas, the great spiritual adepts of the time. At one point in the conversation, the Siddhas pointedly ask Nanak about the source of his authority to teach: “Tell us, Nanak, who is your Guru, of whom are you the disciple?”. To which Nanak provides an equally pointed reply: “*Śabad* is Guru, that consciousness attuned to it is the disciple” (Siddh Gōst(i): SGGS. pp 938-46).
 
@@ -225,25 +226,28 @@ The main body of the SGGS (pp. 14–1353) is a vast collection of around 6000 hy
 
 > **mat(i)**
 >
-> - *āhamkār* = forms of individuation (‘I-making)
-> - *antahkaran* = faculty for processing raw sensuous data of perception by interiorizing it
-> - *mat(i)* has four essential faculties – *mn*, *buddhī*, *chit* and *āhamkār* – but is identifiable with the fourth part *āhamkār*
-> - *mn*: faculty for concept creation (*sankālap*) and making determinate choices (*vikālap*)
-> - *buddhī*: faculty of reflection or thinking
-> - *chit*: faculty of memory (synthesizing of past/present/future)
-> - *āhamkār*: individuation of the type where the self learns to distinguish between itself and other things or entities
-> - *mati* is identifiable with the fourth faculty (*āhamkār*) insofar as *āhamkār* involves the process of synthesizing the other three into a single faculty of individuation or self-making
+>
+> * *āhamkār* = forms of individuation (‘I-making)
+> * *antahkaran* = faculty for processing raw sensuous data of perception by interiorizing it
+> * *mat(i)* has four essential faculties – *mn*, *buddhī*, *chit* and *āhamkār* – but is identifiable with the fourth part *āhamkār*
+> * *mn*: faculty for concept creation (*sankālap*) and making determinate choices (*vikālap*)
+> * *buddhī*: faculty of reflection or thinking
+> * *chit*: faculty of memory (synthesizing of past/present/future)
+> * *āhamkār*: individuation of the type where the self learns to distinguish between itself and other things or entities
+> * *mati* is identifiable with the fourth faculty (*āhamkār*) insofar as *āhamkār* involves the process of synthesizing the other three into a single faculty of individuation or self-making
+>
 >
 > **gur(u)**
 >
-> - **t**he principle that is causative of effort/elevation/self-death
-> - from the root *gṛh* to swallow or take in
-> - hence one who ingests a learner/devotee’s state of unenlightenment/ darkness, thereby enabling the devotee to directly realize the essential wisdom
-> - a spiritual preceptor with gravitas capable of divulging instruction
-> - preceptor of *mat(i)* capable of reaching the deepest part of the learner’s mind (thought/desires/speech formation)
-> - divine instructor of the gods (Bṛhaspatī/Devgurū)
-> - *antahkaran* or *mn*
-> - the kind of individuation proper to a Guru
+>
+> * **t**he principle that is causative of effort/elevation/self-death
+> * from the root *gṛh* to swallow or take in
+> * hence one who ingests a learner/devotee’s state of unenlightenment/ darkness, thereby enabling the devotee to directly realize the essential wisdom
+> * a spiritual preceptor with gravitas capable of divulging instruction
+> * preceptor of *mat(i)* capable of reaching the deepest part of the learner’s mind (thought/desires/speech formation)
+> * divine instructor of the gods (Bṛhaspatī/Devgurū)
+> * *antahkaran* or *mn*
+> * the kind of individuation proper to a Guru
 
 [^note-3]: My use of the term ‘anti-doctrinal doctrine’ serves to complicate the facile rendering of the category of *gurmat* both as ‘doctrine’ and as equivalent to ‘Sikh philosophy’. Two points need to be noted here. First, neither *gurmat* nor ‘Sikh philosophy’ are reducible to doctrine as such, particularly if doctrine is conceived either in the theological or secular humanist sense. As argued in sections 2 and 3, the underpinning logic of *gurmat* is dynamic with a proclivity for adapting to different milieus rather than being a static once-and-for-all worldview. This dynamic and adaptive tendency of *gurmat* stems from the fact that it nature is *siddhant(ic)* which, in the Sikh context, refers to a logic, teaching or way of life that simultaneously encompasses the ability to experiment with practical techniques according to different milieus, and a conceptuality that combines different forms of reasoning with intuition . Thus, while it may be the case that at certain periods in certain periods and historical contexts *gurmat* gives the impression of ‘orthodoxy’, or ‘doctrine’ (see section-2 below), because the underpinning logic of *gurmat* is geared towards creative individuation deriving from the vibrational-rhythmic ontology of *śabad*/*nām* which in turn enables Sikh thinkers and practitioners to synthesize new and productive connections within changing contexts. From this perspective, and as outlined in section-3, the modern category ‘Sikh philosophy’ cannot be reduced to doctrine or to ideology because its core impulse derives from the vibrational ontology of *śabad* and *nām* rather than a static worldview.
 

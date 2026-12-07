@@ -21,11 +21,11 @@ In the last century, Aristotle’s reputation as a logician has undergone two re
 The ancient commentators grouped together several of Aristotle’s treatises under the title *Organon* (“Instrument”) and regarded them as comprising his logical works:
 
 1. *Categories*
-2. *On Interpretation*
-3. *Prior Analytics*
-4. *Posterior Analytics*
-5. *Topics*
-6. *On Sophistical Refutations*
+1. *On Interpretation*
+1. *Prior Analytics*
+1. *Posterior Analytics*
+1. *Topics*
+1. *On Sophistical Refutations*
 
 In fact, the title *Organon* reflects a much later controversy about whether logic is a part of philosophy (as the Stoics maintained) or merely a tool used by philosophy (as the later Peripatetics thought); calling the logical works “The Instrument” is a way of taking sides on this point. Aristotle himself never uses this term, nor does he give much indication that these particular treatises form some kind of group, though there are frequent cross-references between the *Topics* and the *Analytics*. On the other hand, Aristotle treats the *Prior* and *Posterior Analytics* as one work, and *On Sophistical Refutations* is a final section, or an appendix, to the *Topics*). To these works should be added the *Rhetoric*, which explicitly declares its reliance on the *Topics*.
 
@@ -48,8 +48,8 @@ Deductions are one of two species of argument recognized by Aristotle. The other
 Despite its wide generality, Aristotle’s definition of deduction is not a precise match for a modern definition of validity. Some of the differences may have important consequences:
 
 1. Aristotle explicitly says that what results of necessity must be different from what is supposed. This would rule out arguments in which the conclusion is identical to one of the premises. Modern notions of validity regard such arguments as valid, though trivially so.
-2. The plural “certain things having been supposed” was taken by some ancient commentators to rule out by definition arguments with only one premise, and Aristotle himself says in some places that nothing new follows from just one premise.
-3. The force of the qualification “because of their being so” has sometimes been seen as ruling out arguments in which the conclusion is not ‘relevant’ to the premises, e.g., arguments in which the premises are inconsistent, arguments with conclusions that would follow from any premises whatsoever, or arguments with superfluous premises.
+1. The plural “certain things having been supposed” was taken by some ancient commentators to rule out by definition arguments with only one premise, and Aristotle himself says in some places that nothing new follows from just one premise.
+1. The force of the qualification “because of their being so” has sometimes been seen as ruling out arguments in which the conclusion is not ‘relevant’ to the premises, e.g., arguments in which the premises are inconsistent, arguments with conclusions that would follow from any premises whatsoever, or arguments with superfluous premises.
 
 Of these three possible restrictions, the most interesting would be the third. This could be (and has been) interpreted as committing Aristotle to something like a [relevance logic](../l/logic-relevance.md). In fact, there are passages that appear to confirm this. However, this is too complex a matter to discuss here.
 
@@ -180,10 +180,10 @@ Table of the Deductions in the Figures
 Having established which deductions in the figures are possible, Aristotle draws a number of metatheoretical conclusions, including:
 
 1. No deduction has two negative premises
-2. No deduction has two particular premises
-3. A deduction with an affirmative conclusion must have two affirmative premises
-4. A deduction with a negative conclusion must have one negative premise.
-5. A deduction with a universal conclusion must have two universal premises
+1. No deduction has two particular premises
+1. A deduction with an affirmative conclusion must have two affirmative premises
+1. A deduction with a negative conclusion must have one negative premise.
+1. A deduction with a universal conclusion must have two universal premises
 
 He also proves the following metatheorem:
 
@@ -264,7 +264,7 @@ We have scientific knowledge, according to Aristotle, when we know:
 This implies two strong conditions on what can be the object of scientific knowledge:
 
 1. Only what is necessarily the case can be known scientifically
-2. Scientific knowledge is knowledge of causes
+1. Scientific knowledge is knowledge of causes
 
 He then proceeds to consider what science so defined will consist in, beginning with the observation that at any rate one form of science consists in the possession of a **demonstration** (*apodeixis*), which he defines as a “scientific deduction”:
 
@@ -273,11 +273,11 @@ He then proceeds to consider what science so defined will consist in, beginning 
 The remainder of *Posterior Analytics* I is largely concerned with two tasks: spelling out the nature of demonstration and demonstrative science and answering an important challenge to its very possibility. Aristotle first tells us that a demonstration is a deduction in which the premises are:
 
 1. true
-2. **primary** (*prota*)
-3. **immediate** (*amesa*, “without a middle”)
-4. **better known** or **more familiar** (*gnôrimôtera*) than the conclusion
-5. **prior** to the conclusion
-6. **causes** (*aitia*) of the conclusion
+1. **primary** (*prota*)
+1. **immediate** (*amesa*, “without a middle”)
+1. **better known** or **more familiar** (*gnôrimôtera*) than the conclusion
+1. **prior** to the conclusion
+1. **causes** (*aitia*) of the conclusion
 
 The interpretation of all these conditions except the first has been the subject of much controversy. Aristotle clearly thinks that science is knowledge of causes and that in a demonstration, knowledge of the premises is what brings about knowledge of the conclusion. The fourth condition shows that the knower of a demonstration must be in some better epistemic condition towards them, and so modern interpreters often suppose that Aristotle has defined a kind of epistemic justification here. However, as noted above, Aristotle is defining a special variety of knowledge. Comparisons with discussions of justification in modern epistemology may therefore be misleading.
 
@@ -288,16 +288,16 @@ The same can be said of the terms “primary”, “immediate” and “better k
 In *Posterior Analytics* I.2, Aristotle considers two challenges to the possibility of science. One party (dubbed the “agnostics” by Jonathan Barnes) began with the following two premises:
 
 1. Whatever is scientifically known must be demonstrated.
-2. The premises of a demonstration must be scientifically known.
+1. The premises of a demonstration must be scientifically known.
 
 They then argued that demonstration is impossible with the following dilemma:
 
 1. If the premises of a demonstration are scientifically known, then they must be demonstrated.
-2. The premises from which each premise are demonstrated must be scientifically known.
-3. Either this process continues forever, creating an infinite regress of premises, or it comes to a stop at some point.
-4. If it continues forever, then there are no first premises from which the subsequent ones are demonstrated, and so nothing is demonstrated.
-5. On the other hand, if it comes to a stop at some point, then the premises at which it comes to a stop are undemonstrated and therefore not scientifically known; consequently, neither are any of the others deduced from them.
-6. Therefore, nothing can be demonstrated.
+1. The premises from which each premise are demonstrated must be scientifically known.
+1. Either this process continues forever, creating an infinite regress of premises, or it comes to a stop at some point.
+1. If it continues forever, then there are no first premises from which the subsequent ones are demonstrated, and so nothing is demonstrated.
+1. On the other hand, if it comes to a stop at some point, then the premises at which it comes to a stop are undemonstrated and therefore not scientifically known; consequently, neither are any of the others deduced from them.
+1. Therefore, nothing can be demonstrated.
 
 A second group accepted the agnostics’ view that scientific knowledge comes only from demonstration but rejected their conclusion by rejecting the dilemma. Instead, they maintained:
 
@@ -407,8 +407,8 @@ However, Aristotle is strongly critical of the Platonic view of Division as a me
 Closely related to this is the discussion, in *Posterior Analytics* II.3–10, of the question whether there can be both definition and demonstration of the same thing (that is, whether the same result can be established either by definition or by demonstration). Since the definitions Aristotle is interested in are statements of essences, knowing a definition is knowing, of some existing thing, what it is. Consequently, Aristotle’s question amounts to a question whether defining and demonstrating can be alternative ways of acquiring the same knowledge. His reply is complex:
 
 1. Not everything demonstrable can be known by finding definitions, since all definitions are universal and affirmative whereas some demonstrable propositions are negative.
-2. If a thing is demonstrable, then to know it just is to possess its demonstration; therefore, it cannot be known just by definition.
-3. Nevertheless, some definitions can be understood as demonstrations differently arranged.
+1. If a thing is demonstrable, then to know it just is to possess its demonstration; therefore, it cannot be known just by definition.
+1. Nevertheless, some definitions can be understood as demonstrations differently arranged.
 
 As an example of case 3, Aristotle considers the definition “Thunder is the extinction of fire in the clouds”. He sees this as a compressed and rearranged form of this demonstration:
 
@@ -441,12 +441,12 @@ Given the above picture of dialectical argument, the dialectical art will consis
 The method presented in the *Topics* for classifying arguments relies on the presence in the conclusion of certain “common” terms (*koina*) — common in the sense that they are not peculiar to any subject matter but may play a role in arguments about anything whatever. We find enumerations of arguments involving these terms in a similar order several times. Typically, they include:
 
 1. Opposites (*antikeimena*, *antitheseis*)
-2. Contraries (*enantia*)
-3. Contradictories (*apophaseis*)
-4. Possession and Privation (*hexis kai sterêsis*)
-5. Relatives (*pros ti*)
-6. Cases (*ptôseis*)
-7. “More and Less and Likewise”
+1. Contraries (*enantia*)
+1. Contradictories (*apophaseis*)
+1. Possession and Privation (*hexis kai sterêsis*)
+1. Relatives (*pros ti*)
+1. Cases (*ptôseis*)
+1. “More and Less and Likewise”
 
 The four types of **opposites** are the best represented. Each designates a type of term pair, i.e., a way two terms can be opposed to one another. **Contraries** are polar opposites or opposed extremes such as hot and cold, dry and wet, good and bad. A pair of **contradictories** consists of a term and its negation: good, not good. A **possession** (or condition) and **privation** are illustrated by sight and blindness. **Relatives** are relative terms in the modern sense: a pair consists of a term and its correlative, e.g. large and small, parent and child.
 
@@ -497,7 +497,7 @@ The *Rhetoric* does fit this general description: Aristotle includes both discus
 Demonstrations and dialectical arguments are both forms of valid argument, for Aristotle. However, he also studies what he calls **contentious** (*eristikos*) or **sophistical** arguments: these he defines as arguments which only apparently establish their conclusions. In fact, Aristotle defines these as apparent (but not genuine) *dialectical* *sullogismoi*. They may have this appearance in either of two ways:
 
 1. Arguments in which the conclusion only appears to follow of necessity from the premises (apparent, but not genuine, *sullogismoi*).
-2. Genuine *sullogismois* the premises of which are merely apparently, but not genuinely, acceptable.
+1. Genuine *sullogismois* the premises of which are merely apparently, but not genuinely, acceptable.
 
 Arguments of the first type in modern terms, appear to be valid but are really invalid. Arguments of the second type are at first more perplexing: given that acceptability is a matter of what people believe, it might seem that whatever appears to be *endoxos* must actually be *endoxos*. However, Aristotle probably has in mind arguments with premises that may at first glance *seem* to be acceptable but which, upon a moment’s reflection, we immediately realize we do not actually accept. Consider this example from Aristotle’s time:
 
@@ -534,7 +534,7 @@ A **contradiction** (*antiphasis*) is a pair of propositions one of which assert
 A different exception arises for more complex reasons. Consider these two propositions:
 
 1. There will be a sea-battle tomorrow
-2. There will not be a sea-battle tomorrow
+1. There will not be a sea-battle tomorrow
 
 It seems that exactly one of these must be true and the other false. But if (1) is *now* true, then there *must* be a sea-battle tomorrow, and there *cannot* fail to be a sea-battle tomorrow. The result, according to this puzzle, is that nothing is possible except what actually happens: there are no unactualized possibilities.
 
@@ -615,7 +615,7 @@ Historically, at least, it is likely that Aristotle is responding to an argument
 
 ### Acknowledgments
 
-I am indebted to Alan Code, Marc Cohen, and Theodor Ebert for helpful criticisms of earlier versions of this article. I thank Franz Fritsche, Nikolai Biryukov, Ralph E. Kenyon, Johann Dirry, Ben Greenberg, Hasan Masoud, Marc Michael Hämmerling, James Whitely, and edward@logicmuseum.com for calling my attention to errors.
+I am indebted to Alan Code, Marc Cohen, and Theodor Ebert for helpful criticisms of earlier versions of this article. I thank Franz Fritsche, Nikolai Biryukov, Ralph E. Kenyon, Johann Dirry, Ben Greenberg, Hasan Masoud, Marc Michael Hämmerling, James Whitely, and <edward@logicmuseum.com> for calling my attention to errors.
 
 [^ackrill-1961]: Ackrill, J. L., 1961. *Aristotle’s Categories and De Interpretatione* (Clarendon Aristotle Series),Oxford: Clarendon Press.
 

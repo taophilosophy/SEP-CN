@@ -30,11 +30,14 @@ Design arguments are routinely classed as *analogical* arguments—various paral
 
 > *Schema 1*:
 >
+>
 > 1. Entity *e* within nature (or the cosmos, or nature itself) is *like* specified human artifact *a* (e.g., a machine) in relevant respects *R*.
-> 2. *a* has *R* precisely *because* it is a product of deliberate design by intelligent human agency.
-> 3. *Like* effects typically have *like* causes (or *like* explanations, *like* existence requirements, etc.)
+> 1. *a* has *R* precisely *because* it is a product of deliberate design by intelligent human agency.
+> 1. *Like* effects typically have *like* causes (or *like* explanations, *like* existence requirements, etc.)
+>
 >
 > Therefore
+>
 >
 > 1. It is (highly) probable that *e* has *R* precisely because it too is a product of deliberate design by intelligent, relevantly human-*like* agency.
 
@@ -66,10 +69,13 @@ That allows specification of a second design inference pattern:
 
 > *Schema 2*:
 >
+>
 > 1. Some things in nature (or nature itself, the cosmos) are design-like (exhibit a cognition-resonating, intention-shaped character *R*)
-> 2. Design-like properties (*R*) are not producible by (unguided) natural means—i.e., any phenomenon exhibiting such *R*s must be a product of intentional design.
+> 1. Design-like properties (*R*) are not producible by (unguided) natural means—i.e., any phenomenon exhibiting such *R*s must be a product of intentional design.
+>
 >
 > Therefore
+>
 >
 > 1. Some things in nature (or nature itself, the cosmos) are products of intentional design, which in turn requires agency of some type.
 
@@ -137,11 +143,14 @@ A general schema deployed in the current case would give us the following:
 
 > *Schema 3*:
 >
+>
 > 1. Some things in nature (or nature itself, the cosmos) exhibit exquisite complexity, delicate adjustment of means to ends (and other relevant *R* characteristics).
-> 2. The hypothesis that those characteristics are products of deliberate, intentional design (Design Hypothesis) would adequately explain them.
-> 3. In fact, the hypothesis that those characteristics are products of deliberate, intentional design (Design Hypothesis) is the best available overall explanation of them.
+> 1. The hypothesis that those characteristics are products of deliberate, intentional design (Design Hypothesis) would adequately explain them.
+> 1. In fact, the hypothesis that those characteristics are products of deliberate, intentional design (Design Hypothesis) is the best available overall explanation of them.
+>
 >
 > Therefore (probably)
+>
 >
 > 1. Some things in nature (or nature itself, the cosmos) are products of deliberate, intentional design (i.e., the Design Hypothesis is likely true).
 
@@ -155,12 +164,15 @@ One key underlying structure in this context is typically traced to Peirce’s n
 
 > *Schema 3:*
 >
-> - The surprising fact, *C*, is observed.
-> - But if *A* were true, *C* would be a matter of course.
+>
+> * The surprising fact, *C*, is observed.
+> * But if *A* were true, *C* would be a matter of course.
+>
 >
 > Hence,
 >
-> - There is reason to suspect that *A* is true.
+>
+> * There is reason to suspect that *A* is true.
 
 The measure of *C* being a ‘matter of course’ given *A* is frequently described as the degree to which *C* could be expected were *A* true. This intuition is sometimes—though explicitly not by Peirce himself—formalized in terms of likelihood, defined as follows:
 
@@ -192,9 +204,9 @@ Of course, relevant premises being false merely undercuts the relevant schemas i
 That an alleged explanatory factor α is provisionally explained away requires that there be an alternative explanation Σ meeting these conditions:
 
 1. Σ is explanatorily adequate to the relevant phenomenon (structure, property, entity, event)
-2. Σ can be rationally supported in terms of available (or likely) evidence
-3. Σ is relevantly superior to the original in terms either of adequacy or support
-4. Σ requires no essential reference to α
+1. Σ can be rationally supported in terms of available (or likely) evidence
+1. Σ is relevantly superior to the original in terms either of adequacy or support
+1. Σ requires no essential reference to α
 
 However, (a) – (d) are incomplete in a way directly relevant to the present discussion. Here is a very simple case. Suppose that an elderly uncle dies in suspicious circumstances, and a number of the relatives believe that the correct explanation is the direct agency of a niece who is primary heir, via deliberately and directly administering poison. However, forensic investigation establishes that the cause of death was a mix-up among medications the uncle was taking—an unfortunate confusion. The suspicious relatives, however, without missing an explanatory beat shift the niece’s agency back one level, proposing that the mix-up itself was orchestrated by the niece—switching contents of prescription bottles, no doubt. And that might very well turn out to be the truth.
 
@@ -269,7 +281,7 @@ The focus must now become whether or not the laws and conditions required for th
 Intuitively, if the laws of physics were different, the evolution of life would not have taken the same path. If gravity were stronger, for example, then flying insects and giraffes would most likely not exist. Contemporary physics provides significantly more drama to the story. Even an extraordinarily small change in one of many key parameters in the laws of physics would have made life impossible anywhere in the universe. Consider two examples:
 
 1. The expansion rate of the universe is represented by the cosmological constant Λ. If Λ were slighter greater, there would be no energy sources, such as stars. If it were slightly less, the Big Bang would have quickly led to a Big Crunch in which the universe collapsed back onto itself. For life to be possible, Λ cannot vary more than one part in 10⁵³ (Collins 2003)[^collins-2003]
-2. Life depends on, among other things, a balance of carbon and oxygen in the universe. If the strong nuclear force were different by 0.4%, there would not be enough of one or the other for life to exist (Oberhummer, Csótó, and Schlattl 2000)[^oberhummer-2000]. Varying this constant either way “would destroy almost all carbon or almost all oxygen in every star” (Barrow 2002, 155)[^barrow-2002].
+1. Life depends on, among other things, a balance of carbon and oxygen in the universe. If the strong nuclear force were different by 0.4%, there would not be enough of one or the other for life to exist (Oberhummer, Csótó, and Schlattl 2000)[^oberhummer-2000]. Varying this constant either way “would destroy almost all carbon or almost all oxygen in every star” (Barrow 2002, 155)[^barrow-2002].
 
 Many examples of fine-tuning have to do with star formation. Stars are important since life requires a variety of elements: oxygen, carbon, hydrogen, nitrogen, calcium, and phosphorus. Stars contain the only known mechanism for producing large quantities of these elements and are therefore necessary for life. Lee Smolin estimates that when all of the fine-tuning examples are considered, the chance of stars existing in the universe is 1 in 10²²⁹. “In my opinion, a probability this tiny is not something we can let go unexplained. Luck will certainly not do here; we need some rational explanation of how something this unlikely turned out to be the case” (Smolin 1999, 45)[^smolin-1999]. Smolin is not merely claiming that all improbable events require an explanation, but some improbable events are special. (In poker, every set of five cards dealt to the dealer has the same probability, assuming that the cards are shuffled sufficiently. If the dealer is dealt a pair on three successive hands, no special explanation is required. If the dealer is dealt a royal flush on three successive hands, an explanation would rightly be demanded, and the improbability of this case isn’t even close to the magnitude of the improbability that Smolin mentioned.) Physicists who have written on fine-tuning agree with Smolin that it cries out for an explanation. (What physicists in general think is, of course, harder to determine.) One explanation is that the universe appears to be fine-tuned for the existence of life because it literally has been constructed for life by an intelligent agent.
 

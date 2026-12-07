@@ -15,8 +15,8 @@ This section provides an overview of the key ideas and concepts that are used th
 A *game* refers to an interactive situation involving a group of “self-interested” players, or agents. The defining feature of a game is that the players are engaged in an “interdependent decision problem” where the outcome of the game depends on all of the player’s choices (Schelling 1960)[^schelling-1960]. The mathematical description of a game includes at least the following components:
 
 1. the *players*: in this entry, we only consider games with finitely many players and use $N $ to denote the set of players in a game;
-2. for each player $i\in N$, a finite set of *feasible* options (typically called *actions* or *strategies*); and
-3. for each player $i\in N$, a *utility function* that represents $i$’s preference over the possible outcomes of the game. A standard assumption in game theory is that the outcomes of a game are the sequences of actions, one for each player. A sequence of actions is called a **strategy profile**. Identifying the outcomes of a game with strategy profiles reflects the key idea that the outcome of a game depends on the choices of *all players*.
+1. for each player $i\in N$, a finite set of *feasible* options (typically called *actions* or *strategies*); and
+1. for each player $i\in N$, a *utility function* that represents $i$’s preference over the possible outcomes of the game. A standard assumption in game theory is that the outcomes of a game are the sequences of actions, one for each player. A sequence of actions is called a **strategy profile**. Identifying the outcomes of a game with strategy profiles reflects the key idea that the outcome of a game depends on the choices of *all players*.
 
 Different mathematical representations of a game describe other features of the interactive situation, such as the order in which the players move.
 
@@ -77,7 +77,7 @@ In this entry, we focus on the *ex interim* stage of decision making. This is in
 A natural question to ask about *any* mathematical model of a game situation is *how does the analysis change if the players are uncertain about some parameters of the model?* This motivated Harsanyi’s seminal 1967–68 paper that introduced a model of beliefs for players with incomplete information about some aspect of a game. Building on these ideas, there is an extensive literature that studies *Bayesian games*, that is, games in which the players are uncertain about some aspect of the game. Consult Leyton-Brown & Shoham (2008: ch. 7) for a concise summary and pointers to the relevant literature. We discuss Harsanyi’s approach to modeling higher-order beliefs in Section 2.2. Following Brandenburger 2010 (Sections 4 and 5), we note two crucial differences between the study of Bayesian games and epistemic game theory.
 
 1. In a Bayesian game, the only source of uncertainty for a player is the payoffs of the game, what the other players believe are the correct payoffs, what other players believe that the other players believe about the payoffs, and so on. The underlying idea is that the players’ (higher-order) beliefs about the payoffs in a game completely determine the (higher-order) beliefs about the other aspects of the game. In particular, if a player comes to *know* the payoffs of the other players, then that player is certain (and correct) about the possible (rational) choices of the other players.[^note-2] As discussed in Section 1.2, in epistemic game theory, the models of beliefs focus on other sources of uncertainty for the players, such as strategic uncertainty.
-2. In a Bayesian game, it is assumed that all players choose optimally given their information. That is, all players choose a strategy that maximizes their expected utility given their beliefs about the game, beliefs about what other players believe about the game, and so on. This means, in particular, that players do not entertain the possibility that their opponents may choose “irrationally”. In contrast, epistemic game theory models allow for the possibility that players may believe that the other players choose irrationally.
+1. In a Bayesian game, it is assumed that all players choose optimally given their information. That is, all players choose a strategy that maximizes their expected utility given their beliefs about the game, beliefs about what other players believe about the game, and so on. This means, in particular, that players do not entertain the possibility that their opponents may choose “irrationally”. In contrast, epistemic game theory models allow for the possibility that players may believe that the other players choose irrationally.
 
 Note that these assumptions are not inherent in the formalism that Harsanyi used to represent the players’ beliefs in a game of incomplete information. Rather, they are conventions followed by Harsanyi and subsequent researchers studying Bayesian games.
 
@@ -187,8 +187,8 @@ It is standard to use the following diagrammatic representation of an epistemic 
 Notice that the following events are true at all states:
 
 1. $-K_b(U) = W$: at each state, “*b* does not know that *a* chose action $u$”.
-2. $K_b(K_a(U)\cup K_a(-U)) = W$: at each state, “*b* knows that *a* knows whether she has chosen action $u$”.
-3. $K_a(-K_b(U))=W$: at each state, “*a* knows that *b* does not know that she has chosen action $u$”.
+1. $K_b(K_a(U)\cup K_a(-U)) = W$: at each state, “*b* knows that *a* knows whether she has chosen action $u$”.
+1. $K_a(-K_b(U))=W$: at each state, “*a* knows that *b* does not know that she has chosen action $u$”.
 
 In particular, these events are true at state $w_1$ where *a* has chosen $u$ (i.e., $w_1\in U$). The first event makes sense given the assumptions about the available information at the *ex interim* stage: each player knows their own choice but, in general, not the other players’ choices. The second event is a natural assumption about *b*’s information about *a*’s choice in the game: *b* has the information that *a* has, in fact, settled on *some* choice. But what reason does *a* have to conclude that *b* does not know she has chosen $u$ (the third event)? This is a substantive assumption about what *a* knows about what *b* expects her to do. Indeed, in certain contexts, *a* may have very good reasons to think it is possible that *b* actually *knows* that she chose $u$. There is an *ex interim* epistemic model where this event ($-K_a(-K_b(U))$) is true at $w_1$, but this requires adding an additional element to $W$:
 
@@ -205,7 +205,7 @@ There are different ways to extend an epistemic model of a game with the players
 An **epistemic-plausibility model** of a game $G = \langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$ is a tuple $\langle W, (\Pi_i)_{i\in N }, (\succeq_i)_{i\in N },\sigma\rangle$ where $W$ is a nonempty finite set of states, $\langle W, (\Pi_i)_{i\in N },\sigma\rangle$ is an epistemic model of $G$ and for each $i\in N $, $\succeq_i$ is a reflexive and transitive relation on $W$ satisfying the following properties[^note-9], for all $w,v\in W$,
 
 1. (plausibility implies possibility) if $v\succeq_i w$ then $v\in \Pi_i(w)$, and
-2. (locally-connected) if $v\in \Pi_i(w)$ then either $w\succeq_i v$ or $v\succeq_i w$.
+1. (locally-connected) if $v\in \Pi_i(w)$ then either $w\succeq_i v$ or $v\succeq_i w$.
 
 The plausibility ordering not only describes the players’ beliefs, but also how the players’ revise their beliefs in the presence of new information (see Section 4.3 of Baltag & Renne 2016 for a discussion)[^baltag-2016]. Different types of belief operators can be defined using the plausibility ordering. We first need some notation. First, for an event $E\subseteq W$, let
 
@@ -231,7 +231,7 @@ $$ \langle W,(\Pi_i)_{i\in N },(P_i)_{i\in N },\sigma\rangle $$
 where $W$ is a nonempty finite set of states, $\langle W,(\Pi_i)_{i\in N },\sigma\rangle$ is an epistemic model for $G$ and for each $i\in N$, $P_i:W\rightarrow \Delta(W)$ assigns a probability measure[^note-10] to each element of $W$ satisfying the following two assumptions:
 
 1. For all $v\in W$, if $P_i(w)(v)>0$ then $P_i(w)=P_i(v)$; and
-2. For all $v\not\in\Pi_i(w)$, $P_i(w)(v)=0$.
+1. For all $v\not\in\Pi_i(w)$, $P_i(w)(v)=0$.
 
 To simplify notation, for each $i\in N$ and $w\in W$, write $p_i^w$ for $P_i(w)$.
 
@@ -337,9 +337,9 @@ where $X_{i}^{k-1}$ is the domain of $-i$’s $(k-1)$-order beliefs (e.g., $S_a$
 It is important to keep in mind the following points regarding the players hierarchies of beliefs:
 
 1. In the previous section when defining an epistemic-probability model, we did not define a *σ*-algebra or mention any other mathematical assumption needed to formally define probability measures. This is because we have restricted attention to finite games and epistemic-probability models with a finite set of states. However, even if $X$ is finite, the set $\Delta(X)$ of probability measures over $X$ is infinite (indeed, it is uncountable). Thus, some care is needed to formally define *k*th-order beliefs for $k\geq 2$. Consult Billingsley (1999)[^billingsley-1999] for the mathematical details.
-2. A hierarchy of beliefs does not represent uncertainty about the players’ own choices or beliefs. Note that $p_i^2\in \Delta(S_{-i}\times \Delta(S_i))$ and so $p_i^2$ does assign probability to elements of $\Delta(S_i)$. However, the elements of $\Delta(S_i)$ are interpreted as beliefs of player $-i$ rather than a mixed strategy for player $i$ or beliefs of player $i$ about her own strategy (cf. Section 3.3.2). The standard assumption in epistemic game theory is that the players are certain of their own strategy and are fully introspective in the sense that they are certain of their own beliefs.
-3. There are two ways to define a player’s *k*th-order belief given a hierarchy of belief. For example, consider $p_i^2\in \Delta(S_{-i}\times \Delta(S_i))$. This probability measure generates a probability over $S_{-i}$ by taking the *marginal* with respect to $S_{-i}$ (i.e., by finding the expectation of each element of $S_{-i}$ with respect to $\Delta(S_{-i})$), denoted $\textrm{marg}_{S_{-i}} p_i^2$ (i.e., $\textrm{marg}_{S_{-i}} p_i^2\in \Delta(S_{-i})$). A natural assumption is to require that $\textrm{marg}_{S_{-i}} p_i^2$ and $p_i^1$ are the same probability measure. More generally, say that a hierarchy of belief $(p_i^1, p_i^2, \ldots)$ is **coherent** when for all $k\geq 2$, $\textrm{marg}_{X^{k-1}_{-i}}p_i^k = p_i^{k-1}$.
-4. Given the previous comment, one may wonder why $p_i^2$ is defined to be a probability over the $S_{-i}\times \Delta(S_i)$ rather than using the simpler definition $p_i^2\in \Delta(\Delta(S_i))$. The main observation is that in order to assess the probability that $i$ assigns to player $-i$ being rational, we need $i$’s probability that $-i$ will choose a strategy *when* $-i$ has such-and-such belief. It is not enough to represent $i$’s belief about what $-i$ is going to do (an element of $\Delta(S_{-i})$) and separately what $i$ believes that $-i$ believes that $i$ is going to do (an element of $\Delta(\Delta(S_i))$). A belief about rationality involves beliefs about the correct matching of choices with beliefs.
+1. A hierarchy of beliefs does not represent uncertainty about the players’ own choices or beliefs. Note that $p_i^2\in \Delta(S_{-i}\times \Delta(S_i))$ and so $p_i^2$ does assign probability to elements of $\Delta(S_i)$. However, the elements of $\Delta(S_i)$ are interpreted as beliefs of player $-i$ rather than a mixed strategy for player $i$ or beliefs of player $i$ about her own strategy (cf. Section 3.3.2). The standard assumption in epistemic game theory is that the players are certain of their own strategy and are fully introspective in the sense that they are certain of their own beliefs.
+1. There are two ways to define a player’s *k*th-order belief given a hierarchy of belief. For example, consider $p_i^2\in \Delta(S_{-i}\times \Delta(S_i))$. This probability measure generates a probability over $S_{-i}$ by taking the *marginal* with respect to $S_{-i}$ (i.e., by finding the expectation of each element of $S_{-i}$ with respect to $\Delta(S_{-i})$), denoted $\textrm{marg}_{S_{-i}} p_i^2$ (i.e., $\textrm{marg}_{S_{-i}} p_i^2\in \Delta(S_{-i})$). A natural assumption is to require that $\textrm{marg}_{S_{-i}} p_i^2$ and $p_i^1$ are the same probability measure. More generally, say that a hierarchy of belief $(p_i^1, p_i^2, \ldots)$ is **coherent** when for all $k\geq 2$, $\textrm{marg}_{X^{k-1}_{-i}}p_i^k = p_i^{k-1}$.
+1. Given the previous comment, one may wonder why $p_i^2$ is defined to be a probability over the $S_{-i}\times \Delta(S_i)$ rather than using the simpler definition $p_i^2\in \Delta(\Delta(S_i))$. The main observation is that in order to assess the probability that $i$ assigns to player $-i$ being rational, we need $i$’s probability that $-i$ will choose a strategy *when* $-i$ has such-and-such belief. It is not enough to represent $i$’s belief about what $-i$ is going to do (an element of $\Delta(S_{-i})$) and separately what $i$ believes that $-i$ believes that $i$ is going to do (an element of $\Delta(\Delta(S_i))$). A belief about rationality involves beliefs about the correct matching of choices with beliefs.
 
 Rather than using a set of hierarchies of beliefs as a model of a game, much of the epistemic game theory literature uses a model, called a type space, introduced by Harsanyi in his seminal paper (1967–68) to represent the players’ hierarchies of beliefs (consult Brandenburger & Dekel 1993; Mertens & Zamir 1985; and Perea & Kets 2016, for an extended discussion about representing hierarchies of beliefs in Harsanyi’s model)[^brandenburger-1993][^mertens-1985][^perea-2016].
 
@@ -379,8 +379,8 @@ A convenient way to represent these functions is as follows:
 where for each $i\in \{a, b\}$ and for each $t\in T_i$, a 1 in the $(t',s)$ entry of the above matrices means that $(t',s)\in\lambda_i(t)$. Before giving the formal definition of beliefs in a qualitative type space, we make the following observations about the above type structure:
 
 1. Both of Ann’s types believes that Bob will choose $l$: In both matrices, $\lambda_a(t_1)$ and $\lambda_a(t_2)$, the only places where a 1 appears is under the $l$ column.
-2. The type $t_2$ believes that Bob believes that she will choose $d$:The only row assigned a 1 by the type $t_2$ is $t'_2$, and the only column assigned a 1 by $t'_2$ is $d$.
-3. Both of Bob’s types believe that Ann believes that he will choose $l$. The only row assigned a 1 by $t'_1$ is $t_1$ and the only row assigned a 1 by $t'_2$ is $t_2$, and, as noted in item 1, both of Ann’s types believe that Bob will choose $l$.
+1. The type $t_2$ believes that Bob believes that she will choose $d$:The only row assigned a 1 by the type $t_2$ is $t'_2$, and the only column assigned a 1 by $t'_2$ is $d$.
+1. Both of Bob’s types believe that Ann believes that he will choose $l$. The only row assigned a 1 by $t'_1$ is $t_1$ and the only row assigned a 1 by $t'_2$ is $t_2$, and, as noted in item 1, both of Ann’s types believe that Bob will choose $l$.
 
 These informal observations can be made more precise using the following notions: Fix a qualitative type space $\langle (T_i)_{i\in N}, (\lambda_i)_{i\in N}, S\rangle$ for a game $G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$.
 
@@ -391,8 +391,8 @@ These informal observations can be made more precise using the following notions
 In the example above, an event for Ann is a subset of $T_b\times S_b$ and an event for Bob is a subset of $T_a\times S_a$. Then, we have the following formal versions of the above informal observations about the qualitative type space in Figure 8.
 
 1. Let $L=\{(t'_1, l), (t'_2, l)\}$ be the event that Bob chooses strategy $l$. Then, since $$\lambda_a(t_1) = \{(t'_1, l), (t'_2, l)\} \subseteq L$$ and $$\lambda_a(t_2) = \{(t'_2, l)\}\subseteq L,$$ we have that $$B_a(L)=\{(t_1, u), (t_1, d), (t_2, u), (t_2,d)\}$$
-2. Let $D=\{(t_1, d), (t_2, d)\}$ be the event that Ann chooses strategy $d$. Then $$B_b(D)=\{(t'_2, l), (t'_2, r)\}.$$ Since $$\lambda_a(t_1)=\{(t'_1, l), (t'_2, l)\}\not\subseteq B_b(D)$$ and $$\lambda_a(t_2)=\{(t'_2, l)\}\subseteq B_b(D),$$ we have that $$B_a(B_b(D)) = \{(t_2,u), (t_2, d)\}.$$
-3. Recall that $L=\{(t'_1, l), (t'_2, l)\}$ and $$B_a(L) = \{(t_1, u), (t_1, d), (t_2, u), (t_2,d)\}.$$ Then, it is straightforward to check that $$B_b(B_a(L)) = \{(t'_1, l), (t'_2, r), (t'_2, l), (t'_2, r)\}$$
+1. Let $D=\{(t_1, d), (t_2, d)\}$ be the event that Ann chooses strategy $d$. Then $$B_b(D)=\{(t'_2, l), (t'_2, r)\}.$$ Since $$\lambda_a(t_1)=\{(t'_1, l), (t'_2, l)\}\not\subseteq B_b(D)$$ and $$\lambda_a(t_2)=\{(t'_2, l)\}\subseteq B_b(D),$$ we have that $$B_a(B_b(D)) = \{(t_2,u), (t_2, d)\}.$$
+1. Recall that $L=\{(t'_1, l), (t'_2, l)\}$ and $$B_a(L) = \{(t_1, u), (t_1, d), (t_2, u), (t_2,d)\}.$$ Then, it is straightforward to check that $$B_b(B_a(L)) = \{(t'_1, l), (t'_2, r), (t'_2, l), (t'_2, r)\}$$
 
 Note that the event $B_a(L)$ is an event for Bob and the event $B_b(D)$ is an event for Ann.
 
@@ -721,7 +721,7 @@ while $\EU(y,p)=2$. However, there is no probability measure $p\in \Delta(S_a\ti
 There are two cases:
 
 1. Suppose that $1-\alpha \leq \alpha$. Then, $$\begin{align*} \EU(y, p) & = 2\alpha \beta + 2(1-\alpha)(1-\beta) \\ &\leq 2\alpha \beta + 2\alpha(1-\beta) \\ & =2\alpha \\ & < 3\alpha \\ & = \EU(x,p).\\ \end{align*}$$ Hence, $y$ is not a best response since $\EU(x,p) > \EU(y, p)$.
-2. Suppose that $\alpha < 1-\alpha$. Then, $$\begin{align*} \EU(y, p) & = 2\alpha \beta + 2(1-\alpha)(1-\beta)\\ &<2(1-\alpha) \beta + 2(1-\alpha)(1-\beta) \\ & =2(1-\alpha) \\ & < 3(1-\alpha) \\ & = \EU(z,p). \\ \end{align*}$$ Hence, $y$ is not a best response since $\EU(z,p) > \EU(y,p)$.
+1. Suppose that $\alpha < 1-\alpha$. Then, $$\begin{align*} \EU(y, p) & = 2\alpha \beta + 2(1-\alpha)(1-\beta)\\ &<2(1-\alpha) \beta + 2(1-\alpha)(1-\beta) \\ & =2(1-\alpha) \\ & < 3(1-\alpha) \\ & = \EU(z,p). \\ \end{align*}$$ Hence, $y$ is not a best response since $\EU(z,p) > \EU(y,p)$.
 
 In either case, $y$ is not a best response to $p$. Thus, although $y$ is strictly dominated for Charles, there is no probability over the choices of Ann and Bob such that Ann and Bob’s choices are independent and $y$ is a best response to that probability.
 
@@ -820,9 +820,9 @@ Arguments against the sufficiency of common knowledge of rationality for the sub
 Arguments from the first group have been pioneered by Bicchieri (1988b)[^bicchieri-1988b], Basu (1990)[^basu-1990], and Reny (1988, 1993)[^reny-1988][^reny-1993]. They are best illustrated by an example. Consider the centipede game in Figure 17. We start by arguing that if
 
 1. both players are rational,
-2. *b* knows that *a* is rational,
-3. *a* knows that *b* is rational, and
-4. *a* knows that *b* knows that she is rational, then the players will play their component of the subgame perfect equilibrium.
+1. *b* knows that *a* is rational,
+1. *a* knows that *b* is rational, and
+1. *a* knows that *b* knows that she is rational, then the players will play their component of the subgame perfect equilibrium.
 
 In particular, *a* will choose $O_1$ at her first decision node ($v_1$). No matter what she believes or knows, if *a* is rational then *a* would never play $I_3$ at her final decision node ($v_3$). Since *b* knows that *a* is rational and her only rational choice at $v_3$ is $I_3$, *b* knows that *a* will choose $I_3$ at $v_3$. Thus, if he is rational, then he will play $O_2$ at his decision node ($v_2$). Therefore, by assumptions (iii) and (iv), *a* knows that *b* will choose his only rational choice $O_2$ at $v_2$, and so, since *a* is rational, *a* will choose $O_1$ at her first decision node ($v_1$).
 
@@ -851,8 +851,8 @@ The idea that players might change their mind upon observing deviations from the
 Suppose that $G=\langle N, T, \Act, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information and $\cM = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$. A selection function for $\cM$ is a function $f:W\times V\rightarrow W$, where $V$ is the set of decision nodes in $T$, mapping pairs $(w, v)$ consisting of a state $w \in W$ and a node $v$ from $T$ to a state $f(w, v)\in W$. Intuitively, $f(w,v)=w'$ means that if the players would reach state $v$ by the strategy profile $\sigma(w)$ (we say **$v$ is reached in the state $w$**), then the players would change their knowledge from what is described at state $w$ to what is described at $w'$. Of course not every such selection function captures rational belief revision policies. Stalnaker (1996)[^stalnaker-1996] imposes the following three postulates for the selection function $f$, inspired by classical belief revision theory (Alchourrón, Gärdenfors, & Makinson 1985)[^alchourrón-1985].
 
 1. (*success*): The node $v$ is reached in $f(w,v)$.
-2. (*centering*): If $v$ is reachable in $w$ then $f(w,v) = w$.
-3. (*minimality*): $\sigma(f(w,v)) = \sigma(w)$ for the sub-tree starting at $v$.
+1. (*centering*): If $v$ is reachable in $w$ then $f(w,v) = w$.
+1. (*minimality*): $\sigma(f(w,v)) = \sigma(w)$ for the sub-tree starting at $v$.
 
 The key idea is to adapt the definition of substantive rationality (Definition 3.10) to take into account the possibility that players may change what they know about the other players in response to observed choices.
 
@@ -941,8 +941,8 @@ The *epistemic* interpretation of mixed strategies has emerged, in part, as a re
 The epistemic interpretation of mixed strategy equilibrium, as presented in (Aumann & Brandenburger 1995)[^aumann-1995][^aumann-1995-2], consists of three claims:
 
 1. The players do not randomize;
-2. The probabilities in a mixed strategy for a player represent uncertainty about what that player will do;
-3. The probabilities in the mixed strategy for player $i$ are the subjective credences of the other players about what player $i$ will do.
+1. The probabilities in a mixed strategy for a player represent uncertainty about what that player will do;
+1. The probabilities in the mixed strategy for player $i$ are the subjective credences of the other players about what player $i$ will do.
 
 Given this, a mixed strategy Nash equilibrium is interpreted as a set of commonly known expectations with the property that all players play best response to those expectations.
 
@@ -959,9 +959,9 @@ We first need some notation. Suppose that $G=\langle N, (S_i)_{i\in N}, (u_i)_{i
 **Theorem 3.13** Let $G$ be a game in strategic form and $w$ be a state in a model for $G$ (either an epistemic-probability model or a type space). Suppose that
 
 1. there is a common prior (i.e., a single probability measure) on the set of states in the game model that assumes that the choices of all the players are independent,
-2. all players are rational at $w$,
-3. all players assign probability 1 to the other players being rational at $w$, and
-4. the players’ conjectures at $w$ about the other players are common knowledge (i.e., the event that each player $i$’s conjecture is $\phi_{w,i}$ is common knowledge),
+1. all players are rational at $w$,
+1. all players assign probability 1 to the other players being rational at $w$, and
+1. the players’ conjectures at $w$ about the other players are common knowledge (i.e., the event that each player $i$’s conjecture is $\phi_{w,i}$ is common knowledge),
 
 Then, for all players $j$, each player’s induced conjecture about $j$ are the same (i.e., for all players $i$, $j$, and $k$, if $k\neq i$ and $k\neq j$, then $p_{w,i}^j=p_{w,k}^j$). Furthermore, the conjectures about each player induced by the other players’ conjecture at $w$ form a mixed strategy Nash equilibrium.
 
@@ -980,7 +980,7 @@ $$G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$$
 is a game in strategic form and $X\subseteq S_{-i}$. Let $m, m'\in \Delta(S_i)$ be two mixed strategies for player $i$. The strategy $m$ **weakly dominates $m'$ with respect to $X$** provided
 
 1. for all $s_{-i}\in X$, $U_i(m,s_{-i}) \geq U_i(m',s_{-i})$, and
-2. there is some $s_{-i}\in X$ such that $U_i(m,s_{-i}) > U_i(m',s_{-i})$.
+1. there is some $s_{-i}\in X$ such that $U_i(m,s_{-i}) > U_i(m',s_{-i})$.
 
 We say $m$ is **weakly dominated** provided there is some $m'\in \Delta(S_i)$ that weakly dominates $m$.
 
@@ -1503,7 +1503,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^rosenthal-1981]: Rosenthal, R.W., 1981, “Games of perfect information, predatory pricing and the chain-store paradox”, *Journal of Economic theory*, 25(1), pp.92–100.
 
-[^ross-1997]: Ross, Don, 1997 [2024], “Game Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2024 edition), Edward N. Zalta (ed.), URL = <[ https://plato.stanford.edu/archives/win2024/entries/game-theory/ ](../g/game-theory.md)>.
+[^ross-1997]: Ross, Don, 1997 [2024], “Game Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2024 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2024/entries/game-theory/](../g/game-theory.md)>.
 
 [^roy-2013]: Roy, Olivier and Eric Pacuit, 2013, “Substantive Assumptions in Interaction: A Logical Perspective”, *Synthese*, 190(5): 891–908. doi:10.1007/s11229-012-0191-y
 

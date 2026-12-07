@@ -485,7 +485,7 @@ The work constituting Africana philosophy, on the African continent and througho
 
 [^peek-1991]: Peek, Phillip M. (ed.), 1991, *African Divination Systems: Ways of Knowing*, Bloomington & Indianapolis: Indiana University Press.
 
-[^senghor-1975]: Senghor, L. S., 1975, “What is Negritude?”, in *Readings in African Political Thought*, Gideon-Cyrus Makau Mutiso and S. W. Rohio (eds.), London: Heinemann, 83–84 (ch. 12). English translation of Senghor, L. S. (1967), Qu’est-ce que la négritude? *Études françaises*, 3(1), 3–20. https://doi.org/10.7202/036251ar.
+[^senghor-1975]: Senghor, L. S., 1975, “What is Negritude?”, in *Readings in African Political Thought*, Gideon-Cyrus Makau Mutiso and S. W. Rohio (eds.), London: Heinemann, 83–84 (ch. 12). English translation of Senghor, L. S. (1967), Qu’est-ce que la négritude? *Études françaises*, 3(1), 3–20. <https://doi.org/10.7202/036251ar.>
 
 [^serequeberhan-1991]: Serequeberhan, Tsenay (ed.), 1991, *African Philosophy: The Essential Readings* (Paragon Issues in Philosophy), New York, NY: Paragon House.
 

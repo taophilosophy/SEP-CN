@@ -310,7 +310,7 @@ Finally, there is a central, substantive point of agreement between Kuhn and Fey
 
 [^oberheim-2016]: –––, 2016, “Rediscovering Einstein’s legacy. How Einstein anticipates Kuhn and Feyerabend on the nature of science”, *Studies in the History and Philosophy of Science*, 57: 17–26.
 
-[^oberheim-2024]: –––, 2024, “The Limited Validity of Falsificationism. Feyerabend’s theoretical pluralism and its relation to Popper, Wittgenstein, and Bohm”, *Philosophical Aspects of Origin* https://fag.ifil.uz.zgora.pl/index.php/fag
+[^oberheim-2024]: –––, 2024, “The Limited Validity of Falsificationism. Feyerabend’s theoretical pluralism and its relation to Popper, Wittgenstein, and Bohm”, *Philosophical Aspects of Origin* <https://fag.ifil.uz.zgora.pl/index.php/fag>
 
 [^oberheim-1997]: Oberheim, E. and Hoyningen-Huene, P., 1997, “Incommensurability, Realism and Meta-Incommensurability”, *Theoria*, 12: 447–465.
 

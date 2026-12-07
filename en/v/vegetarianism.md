@@ -458,7 +458,7 @@ Relatedly, some plants, fruit, and nuts might be wrongfully produced. Some tomat
 * Kaplan, David, [Philosophy of Food Project](http://www.food.unt.edu/), University of North Texas
 * Mood, A. and P. Brooke, 2010, “[Estimating the Number of Fish Caught in Global Fishing Each Year](http://fishcount.org.uk/published/std/fishcountstudy.pdf)”, at fishcount.org.uk.
 * –––, 2012, “[Estimating the Number of Farmed Fish Killed in Global Aquaculture Each Year](http://fishcount.org.uk/published/std/fishcountstudy2.pdf)”, at fishcount.org.uk.
-* Ritchie, H., P. Rosado, and M. Roser, 2023, “[Animal Welfare](https://ourworldindata.org/animal-welfare)”, at https://ourworldindata.org.
+* Ritchie, H., P. Rosado, and M. Roser, 2023, “[Animal Welfare](https://ourworldindata.org/animal-welfare)”, at <https://ourworldindata.org.>
 
 ## Related Entries
 

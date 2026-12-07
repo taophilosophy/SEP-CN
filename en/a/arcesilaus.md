@@ -19,8 +19,8 @@ Like Socrates, his philosophical model, and Carneades, who carried forward his s
 The central question presented by the inconsistent evidence for Arcesilaus’ skepticism is how to reconcile his Socratic method with the ‘doctrines’ he is reported to have accepted:
 
 1. that nothing can be known (*inapprehensibility*, or ‘*akatalêpsia*’ in Greek);
-2. that one should suspend assent universally and so form no beliefs (*universal suspension of assent*, or ‘*epochê peri pantôn*’); and
-3. that one who universally suspends assent still has a ‘practical criterion’ of action.
+1. that one should suspend assent universally and so form no beliefs (*universal suspension of assent*, or ‘*epochê peri pantôn*’); and
+1. that one who universally suspends assent still has a ‘practical criterion’ of action.
 
 Our sources agree that Arcesilaus’ dialectical method constituted the core of his philosophical activity (see e.g., Diogenes Laertius 4.28). This method presents two basic difficulties for any attempt to reconcile it with these doctrines.
 
@@ -59,18 +59,18 @@ The focus of Arcesilaus’ attack on Zeno’s theory was its centerpiece, the th
 The argument is standardly summarized as follows:
 
 1. Some impressions are true (a Stoic view).
-2. False impressions are non-cognitive (Zeno’s condition [a]).
-3. If the content of a true impression is potentially indistinguishable or indiscernible from that of a false impression, it is non-cognitive (Zeno’s condition [c]).
-4. The content of all true impressions is potentially indistinguishable or indiscernible from that of false impressions (Arcesilaus’ counterexamples).
-5. So, there are no cognitive impressions. (See *Academica* 2.40 & 2.83.)
+1. False impressions are non-cognitive (Zeno’s condition [a]).
+1. If the content of a true impression is potentially indistinguishable or indiscernible from that of a false impression, it is non-cognitive (Zeno’s condition [c]).
+1. The content of all true impressions is potentially indistinguishable or indiscernible from that of false impressions (Arcesilaus’ counterexamples).
+1. So, there are no cognitive impressions. (See *Academica* 2.40 & 2.83.)
 
 And, since for Zeno knowledge itself depends on assent to cognitive impressions, this argument leads to the further conclusion that nothing can be known (*inapprehensibility*).
 
 Arcesilaus followed up this argument against the cognitive impression with a briefer argument against Zeno’s ideal of wisdom:
 
 1. there are no cognitive impressions (as Arcesilaus has argued), &
-2. it is irrational to hold ‘opinions’, i.e., to assent to non-cognitive impressions (as the Stoics held); therefore,
-3. it is irrational to assent to any impressions at all. (See [*M*], 7.155–7 & *Academica* 2.66–7.)
+1. it is irrational to hold ‘opinions’, i.e., to assent to non-cognitive impressions (as the Stoics held); therefore,
+1. it is irrational to assent to any impressions at all. (See [*M*], 7.155–7 & *Academica* 2.66–7.)
 
 That is, Arcesilaus pointed out to the Stoics that if his argument [1]–[5] against the cognitive impression is successful, they are also committed to the conclusion that it is irrational to assent to anything (*universal suspension*).
 
@@ -95,10 +95,10 @@ This interpretation takes Sextus to imply that Arcesilaus’ commitment to a des
 1. There are no cognitive impressions, as Arcesilaus has argued.
 
 1. The wise person does not hold ‘opinions’, i.e., assent to non-cognitive impressions, as the Stoics held.
-2. Therefore, the wise person does not assent to anything.
-3. If one does not to assent to anything, one withholds assent (‘*asugkatathetein*’) about everything.
-4. To withhold assent is to suspend judgment (‘*epechein*’).
-5. Therefore, the wise person suspends judgment about everything.
+1. Therefore, the wise person does not assent to anything.
+1. If one does not to assent to anything, one withholds assent (‘*asugkatathetein*’) about everything.
+1. To withhold assent is to suspend judgment (‘*epechein*’).
+1. Therefore, the wise person suspends judgment about everything.
 
 That Arcesilaus used premise [11] to move from withholding assent to the suspension of judgment (‘*epochê*’) indicates, on this account, a commitment to *epochê* that is independent of Stoic notions like assent and the irrationality of holding opinions, because it is reached only through the equipollence of arguments.
 
@@ -145,10 +145,10 @@ There are two problems facing this interpretation of ‘the reasonable’. The f
 The second problem is that even if the context does not explicitly demand that Arcesilaus’ practical criterion was a dialectical ploy, the argument Arcesilaus used to support it makes the most sense if it is construed dialectically. The argument he gives is something like this (Sextus [*M*], 7.158):
 
 1. a good life depends on practical wisdom;
-2. practical wisdom consists in a disposition causing right or successful actions;
-3. right or successful actions are those that have a reasonable defense (or justification);
-4. the wise person will be guided by what is reasonable;
-5. hence, the wise person will go right or be successful.
+1. practical wisdom consists in a disposition causing right or successful actions;
+1. right or successful actions are those that have a reasonable defense (or justification);
+1. the wise person will be guided by what is reasonable;
+1. hence, the wise person will go right or be successful.
 
 Two difficulties face this non-dialectical reading. One is that there is no other evidence that Arcesilaus was committed to premises [13] through [16], and they are also ones that Arcesilaus may have argued against, since it is reported that he argued not just against the Stoic theory but against all ethical views (Philodemus *Index Academicorum* 18.40–19.9, Diogenes Laertius 7.171, Numenius fr. 25.154–61, cf. fr. 25.41–5).
 

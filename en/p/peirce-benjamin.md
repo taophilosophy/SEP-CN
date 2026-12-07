@@ -67,19 +67,19 @@ This list includes some valuable items not cited in the text.
 
 [^peirce-nd]: Peirce Manuscripts: Houghton Library, Harvard University.
 
-[^peirce-benjamin-1855]: 1855. *Physical and celestial mathematics*, Boston: Little, Brown.
+[^peirce-benjamin-1855]: 1855\. *Physical and celestial mathematics*, Boston: Little, Brown.
 
-[^peirce-benjamin-1861]: 1861. *An elementary treatise on plane and spherical trigonometry, with their applications to navigation, surveying, heights, and distances, and spherical astronomy, and particularly adapted to explaining the construction of Bowditch's navigator, and the nautical almanac*, rev. ed., Boston: J. Munroe.
+[^peirce-benjamin-1861]: 1861\. *An elementary treatise on plane and spherical trigonometry, with their applications to navigation, surveying, heights, and distances, and spherical astronomy, and particularly adapted to explaining the construction of Bowditch's navigator, and the nautical almanac*, rev. ed., Boston: J. Munroe.
 
-[^peirce-benjamin-1870]: 1870. *Linear associative algebra*, Washington (lithograph).
+[^peirce-benjamin-1870]: 1870\. *Linear associative algebra*, Washington (lithograph).
 
-[^peirce-benjamin-1880]: 1880. ‘The impossible in mathematics’, in Mrs. J. T. Sargent (ed.), *Sketches and reminiscences of the Radical Club of Chestnut St. Boston*, Boston : James R. Osgood, 376–379.
+[^peirce-benjamin-1880]: 1880\. ‘The impossible in mathematics’, in Mrs. J. T. Sargent (ed.), *Sketches and reminiscences of the Radical Club of Chestnut St. Boston*, Boston : James R. Osgood, 376–379.
 
 [^peirce-benjamin-1881a]: 1881a. ‘Linear associative algebra’, *Amer. j. math.*, 4, 97–215. Also (C.S. Peirce, ed.)in book form, New York, 1882. [Printed version of Peirce 1870.]
 
 [^peirce-benjamin-1881b]: 1881b. *Ideality in the physical sciences*, (J. M. Peirce, ed.), Boston: Little, Brown.
 
-[^peirce-benjamin-1980]: 1980. *Benjamin Peirce: “Father of Pure Mathematics” in America*, (I. Bernard Cohen, ed.), New York: Arno Press. [Photoreprints, including that of (Peirce 1881a).]
+[^peirce-benjamin-1980]: 1980\. *Benjamin Peirce: “Father of Pure Mathematics” in America*, (I. Bernard Cohen, ed.), New York: Arno Press. [Photoreprints, including that of (Peirce 1881a).]
 
 [^archibald-1925]: Archibald, R.C. 1925. [ed.], ‘Benjamin Peirce’, *American mathematical monthly*, 32: 1–30; repr. Oberlin, Ohio.: Mathematical Association of America.
 

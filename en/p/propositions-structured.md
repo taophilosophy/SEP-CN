@@ -82,7 +82,9 @@ Of course, even if descriptions are not directly referential, some are rigid des
 
 > If I may wax metaphysical in order to fix an image, let us think of the vehicles of evaluation—the what-is-said in a given context—as propositions. Don’t think of propositions as sets of possible worlds, but rather as structured entities looking something like the sentences which express them. For each occurrence of a singular term in a sentence there will be a corresponding constituent in the proposition expressed. The constituent of the proposition determines, for each circumstance of evaluation, the object relevant to evaluating the proposition in that circumstance. In general the constituent of the proposition will be some sort of complex, constructed from various attributes by logical composition. But in the case of a singular term which is directly referential, the constituent of the proposition is just the object itself. Thus it is that it does not just turn out that the constituent determines the same object in every circumstance, the constituent (corresponding to a rigid designator) just is the object. There is no determining to do at all. On this picture—and this is really a picture and not a theory—the definite description
 >
-> - (1) The *n*[(snow is slight & *n*²=9) ∨ (~snow is slight & 2²=*n*+1)]
+>
+> * (1) The *n*[(snow is slight & *n*²=9) ∨ (~snow is slight & 2²=*n*+1)]
+>
 >
 > would yield a constituent which is complex although it would determine the same object in all circumstances. Thus, (1), though a rigid designator, is not directly referential from this (metaphysical) point of view. (Kaplan [1977] p. 494–495)
 
@@ -170,7 +172,7 @@ Call the syntactic relation between ‘Dara’ and ‘swims’ here R. King some
 
 Returning to the main theme, we are trying to say what relation holds together Dara and the property of swimming in the proposition that Dara swims on King’s view. King claims that we ought to be sure that we pick a relation such that there are good independent grounds for thinking that Dara and the property really do stand in that relation, so that the proposition in question exists. Given that ‘Dara’ has Dara as its semantic value and that ‘swims’ has the property of swimming as its semantic value, then in virtue of the existence of the English sentence ‘Dara swims’, here is a two-place relation that Dara and the property of swimming stand in:
 
-**(Relation)** *there is a language L, a context c and lexical items a and b of L such that a and b occur at the left and right terminal nodes (respectively) of the sentential relation R that in L encodes ascription and ___ is the semantic value of a in c and ___ is the semantic value of b in c.*
+**(Relation)** *there is a language L, a context c and lexical items a and b of L such that a and b occur at the left and right terminal nodes (respectively) of the sentential relation R that in L encodes ascription and \_\_\_ is the semantic value of a in c and \_\_\_ is the semantic value of b in c.*
 
 Following King, let’s call an object possessing a property, or *n* objects standing in an *n*-place relation, or an object standing in a relation to a property, or *n* properties standing in an *n*-place relation and so on a fact. Then since Dara stands in the above relation to the property of swimming, the following is a fact:
 
@@ -316,11 +318,11 @@ The holes here are where the two arguments of the relation go. Here is a diagram
 
 ![a rectangle labeled 'R' where the left hole is labeled 'a' and the right 'b'](../assets/propositions-structured/image002.jpg)
 
-Here the diagram represents the individuals *a* and *b* occupying the two argument places in *R*, yielding the proposition that *a* bears *R* to *b*. Importantly, on Bacon’s view there are multiple ways of building a proposition. In the case of the above proposition, we can build it by first plugging *a* into the left hole, yielding the property that *a* bears *R* to ___, which is represented by the following diagram:[^note-38]
+Here the diagram represents the individuals *a* and *b* occupying the two argument places in *R*, yielding the proposition that *a* bears *R* to *b*. Importantly, on Bacon’s view there are multiple ways of building a proposition. In the case of the above proposition, we can build it by first plugging *a* into the left hole, yielding the property that *a* bears *R* to \_\_\_, which is represented by the following diagram:[^note-38]
 
 ![a rectangle labeled 'R' where the left hole is labeled 'a' and the right is empty](../assets/propositions-structured/image003.jpg)
 
-We then plug the right hole in *R* with the individual *b*, yielding the proposition that *a* bears *R* to *b*. Or we could instead build the proposition by first plugging *b* into the right hole of *R* yielding the property ___ bears *R* to *b*:
+We then plug the right hole in *R* with the individual *b*, yielding the proposition that *a* bears *R* to *b*. Or we could instead build the proposition by first plugging *b* into the right hole of *R* yielding the property \_\_\_ bears *R* to *b*:
 
 ![a rectangle labeled 'R' where the left hole is empty and the right is labeled 'b'](../assets/propositions-structured/image004.jpg)
 
@@ -458,11 +460,11 @@ Thanks go to Mark Brown for spotting a use/mention error in Section 2 and for id
 
 [^note-31]: The present discussion suggests that ‘that’ for Cresswell has only two meanings: on one, it combines with a sentence to form a name of an intension/set of worlds. On the other, it combines with a sentence to form the name of the “maximally fine grained entity” that can be named by a ‘that’ clause containing the sentence. But in fact, (given sentences of sufficient complexity), there are “intermediate” meanings of ‘that’ that combine with the sentence in question to form names of entities whose grain is “between” intension/sets of worlds and the “maximally fine grained entity”. This is why it was emphasized above that ‘that’ is highly ambiguous on Cresswell’s view. Again, since our concern here is with more fine grained entities, we ignore this complication and focus on the maximally fine grained entity that can be named by a ‘that’ clause containing a sentence on Cresswell’s view.
 
-[^note-32]: One can easily use this function to define the intension *f* of ‘runs’ (function from worlds to extensions) as follows: *f* is the function from worlds to sets of individuals such that *o* is in *f*(*w*) iff *w* is in *I*_{*r*}(*o*), where *I*_{*r*} is Cresswell’s “intension” (function from individuals to sets of worlds) for ‘runs’.
+[^note-32]: One can easily use this function to define the intension *f* of ‘runs’ (function from worlds to extensions) as follows: *f* is the function from worlds to sets of individuals such that *o* is in *f*(*w*) iff *w* is in *I*<sub>*r*</sub>(*o*), where *I*<sub>*r*</sub> is Cresswell’s “intension” (function from individuals to sets of worlds) for ‘runs’.
 
 [^note-33]: It would seem that Cresswell needs to say this. For recall that sentences don’t express fine grained entities in isolation; it is only when combined with ‘that’ (on certain of its meanings) that a fine grained entity is associated with a sentence-plus-‘that’. So it appears that the sentence in isolation (without ‘that’ appended) cannot be true or false in virtue of its association with a fine grained that is in the first instance true of false. For in isolation it is not so associated!
 
-[^note-34]: The use of variables in expressions like ‘*Rxy*’ here is perhaps unfortunate. The reader is reminded that *R* is a relation (not a predicate). Variables are put in to indicate the “argument places” in the relation. Perhaps underlining (___) and other notation to the same effect (#####) would be better. The reader is urged to mentally substitute such things for variables that indicate argument places in relations.
+[^note-34]: The use of variables in expressions like ‘*Rxy*’ here is perhaps unfortunate. The reader is reminded that *R* is a relation (not a predicate). Variables are put in to indicate the “argument places” in the relation. Perhaps underlining (\_\_\_) and other notation to the same effect (#####) would be better. The reader is urged to mentally substitute such things for variables that indicate argument places in relations.
 
 [^note-35]: For details about the rest of the functions mentioned, consult Zalta [1988], (especially pages 46–51; 58–61, and the Appendix containing his formal intensional logic).
 

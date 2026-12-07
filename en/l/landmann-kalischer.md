@@ -340,7 +340,7 @@ Landmann-Kalischer concludes with a resounding rejection of the view that beauty
 
 [^reicher-2009]: Reicher, Maria E., 2009, “Value Facts and Value Experiences in Early Phenomenology”, in *Values and Ontology: Problems and Perspectives* (Phenomenology & Mind 13), Beatrice Centi and Wolfgang Huemer (eds), Frankfurt: Ontos, 105–136. doi:10.1515/9783110325522.105
 
-[^reicher-2016]: –––, 2016, “Ästhetische Werte als dispositionale Eigenschaften. 1905–2014”, *Deutsches Jahrbuch Philosophie*, 8: 961–974. doi:https://doi.org/10.5840/djp2016872
+[^reicher-2016]: –––, 2016, “Ästhetische Werte als dispositionale Eigenschaften. 1905–2014”, *Deutsches Jahrbuch Philosophie*, 8: 961–974. doi:<https://doi.org/10.5840/djp2016872>
 
 [^reicher-marek-2017]: Reicher-Marek, Maria E., 2017, “Dispositionalist Accounts of Aesthetic Properties in Austro-German Aesthetics”, *Paradigmi*, 3: 71–86. doi:10.3280/PARA2017-003006
 

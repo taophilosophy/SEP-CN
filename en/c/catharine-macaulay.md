@@ -240,7 +240,7 @@ Catharine Macaulay was a significant contributor to eighteenth century debates o
 
 * [The *New* Historia compilation on Catharine Macaulay Graham](https://thenewhistoria.org/schema/catharine-macaulay-graham/)
 * [Wikipedia entry on Catharine Macaulay](https://en.wikipedia.org/w/index.php?title=Catharine_Macaulay&oldid=1217158322)
-* [Digital Encyclopedia of George Washington entry on Catharine Sawbridge Macaulay Graham ](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/catharine-sawbridge-macaulay-graham-1731-1791/)
+* [Digital Encyclopedia of George Washington entry on Catharine Sawbridge Macaulay Graham](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/catharine-sawbridge-macaulay-graham-1731-1791/)
 * [Portraits of Catharine Macaulay in the National Portrait Gallery](https://www.npg.org.uk/collections/search/person/mp02856/catharine-macaulay-nee-sawbridge)
 
 ## Related Entries

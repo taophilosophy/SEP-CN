@@ -413,7 +413,7 @@ Harman and Street have advanced explanatory challenges to moral properties that 
 
 [^detlefsen-1988]: Detlefsen, M., 1988, “Fregean Hierarchies and Mathematical Explanation”, *International Studies in the Philosophy of Science*, 3: 97–116.
 
-[^detlefsen-2011]: Detlefsen, M., and Arana, A., 2011, “Purity of Methods”, *Philosophers’ Imprint*, 11(2): 1–20, published online: [http://hdl.handle.net/2027/spo.3521354.0011.002](http://hdl.handle.net/2027/spo.3521354.0011.002)
+[^detlefsen-2011]: Detlefsen, M., and Arana, A., 2011, “Purity of Methods”, *Philosophers’ Imprint*, 11(2): 1–20, published online: [<http://hdl.handle.net/2027/spo.3521354.0011.002](http://hdl.handle.net/2027/spo.3521354.0011.002)>
 
 [^dorato-2017]: Dorato, M., 2017, “Dynamical versus Structural Explanations in Scientific Revolutions”, *Synthese*, 194(7): 2307–2327.
 
@@ -577,7 +577,7 @@ Harman and Street have advanced explanatory challenges to moral properties that 
 
 [^mancosu-2008]: –––, 2008, “Mathematical Explanation: Why it Matters”, in P. Mancosu (ed.), *The Philosophy of Mathematical Practice*, Oxford University Press, pp. 134–150.
 
-[^mancosu-2021]: –––, 2021, “Mathematical Style”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), https://plato.stanford.edu/archives/win2021/entries/mathematical-style/.
+[^mancosu-2021]: –––, 2021, “Mathematical Style”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), <https://plato.stanford.edu/archives/win2021/entries/mathematical-style/.>
 
 [^mancosu-2023]: Mancosu, P. and Mugnai, M. 2023, *Syllogistic Logic and Mathematical Proof*, Oxford University Press.
 

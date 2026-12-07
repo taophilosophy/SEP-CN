@@ -512,7 +512,7 @@ I want to thank Arianna Betti, Will Bynoe, Chris Hughes, Fabrice Correia, Keith 
 
 [^bigelow-1988]: Bigelow, John, 1988, “Real Possibilities”, *Philosophical Studies*, 53: 37–64.
 
-[^brentano-nd]: Brentano, Franz, 1870ff, *Logik* (EL 80), online: https://gams.uni-graz.at/archive/objects/o:bag.el.80-html-norm/methods/sdef:HTML/get
+[^brentano-nd]: Brentano, Franz, 1870ff, *Logik* (EL 80), online: <https://gams.uni-graz.at/archive/objects/o:bag.el.80-html-norm/methods/sdef:HTML/get>
 
 [^bynoe-2011]: Bynoe, William, 2011, “Against the Compositional View of Facts”, *Australasian Journal of Philosophy*, 89(1): 91–100. doi:10.1080/00048400903521025
 

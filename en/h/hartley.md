@@ -182,11 +182,11 @@ We noted in the discussion of action in section 4 that, in Hartley’s theory, c
 Hartley’s model of psychological development is based on seven classes of “pleasures and pains”—the only subject treated twice in the *Observations,* in part 1, chapter 4 and part 2, chapter 3 (“The Rule of Life”). Sensation is the first of these. Hitting one’s thumb with a hammer is painful. However, even at this base level experiences of pleasure and pain derive a coloring from their “associated circumstances”—who you are with, and why and where, and memories of times before, and the meaning you give to the activity. It is worth a sore thumb for the sake of being on a team building a house for Habitat for Humanity. Thus extending beyond Sensation are six classes of “intellectual pleasures and pains,” Imagination, Ambition, Self-interest, Sympathy, Theopathy, and the Moral Sense. We should think of these as a person’s orientations toward the world and especially other people, and also as traits of character—otherwise called dispositions, habits, *hexeis.*
 
 1. Imagination, where pleasure and displeasure derive from perceptions of, representations of, and interactions with ‘objects’ of all kinds.
-2. Ambition, where pleasure or pain derive from one’s desire for recognition and awareness of being an object of others’ attention and assessment.
-3. Self-interest, in three forms, with “gross” managing the demands of Imagination and Ambition, “refined” linked to Sympathy, and “rational” to Theopathy. It represents the potential pivot from egoism to altruism.
-4. Sympathy (inclusive of today’s “empathy”), where pleasure and pain derive from concern for the wellbeing of others.
-5. Theopathy (apparently Hartley’s invention), which consists of feelings deriving from the person’s ideas of ‘God’ or ‘the gods’, including one’s sense of being an object of God’s attention, care or indifference, approval or disapproval.
-6. The Moral Sense, the “monitor” of Sympathy and Theopathy, and a person’s conscience and capacity for moral judgment.
+1. Ambition, where pleasure or pain derive from one’s desire for recognition and awareness of being an object of others’ attention and assessment.
+1. Self-interest, in three forms, with “gross” managing the demands of Imagination and Ambition, “refined” linked to Sympathy, and “rational” to Theopathy. It represents the potential pivot from egoism to altruism.
+1. Sympathy (inclusive of today’s “empathy”), where pleasure and pain derive from concern for the wellbeing of others.
+1. Theopathy (apparently Hartley’s invention), which consists of feelings deriving from the person’s ideas of ‘God’ or ‘the gods’, including one’s sense of being an object of God’s attention, care or indifference, approval or disapproval.
+1. The Moral Sense, the “monitor” of Sympathy and Theopathy, and a person’s conscience and capacity for moral judgment.
 
 The six classes are capacious and expansive. For Imagination, picture a young child fascinated with the life in ponds and rockpools; then, as a student in school or university, awed by the vastness of life and dedicated to its study; then, as a biologist, absorbed in a career of research and writing. For Ambition, picture the child’s pleasure at receiving praise and encouragement for being able to name the rockpool’s forms of life; the student’s anxiety at taking a test, pleasure at doing well, and distress at not doing well enough; the biologist’s desire for recognition and the signs thereof.
 
@@ -230,29 +230,29 @@ In the end, Hartley is profoundly optimistic about the ultimate future of human 
 
 [^listed-1791]: Listed are the two most commonly available editions of the *Observations on Man*, both of which have been reprinted in paperback and are available online. Because the text of all editions is the same, citations are to volume and proposition, rather than to page. Users of the one-volume 1791 edition should note that the propositions are numbered consecutively throughout. The 1749 edition has 99 propositions in volume 1; proposition 1 in volume 2 of that edition is proposition 100 in the 1791 edition. Readers referring to the 1775 abridgment should note that the propositions included in that volume are numbered consecutively in that volume, and hence do not correspond to the other editions.
 
-[^hartley-1749]: 1749. *Observations on Man, his Frame, his Duty, and his Expectations*, 2 vols., Bath and London: Samuel Richardson.
+[^hartley-1749]: 1749\. *Observations on Man, his Frame, his Duty, and his Expectations*, 2 vols., Bath and London: Samuel Richardson.
 
-[^hartley-1791]: 1791. *Observations on Man, his Frame, his Duty, and his Expectations* (with notes and additions to the second part), translated from the German of Herman Andrew Pistorius, 2d ed., London: J. Johnson.
+[^hartley-1791]: 1791\. *Observations on Man, his Frame, his Duty, and his Expectations* (with notes and additions to the second part), translated from the German of Herman Andrew Pistorius, 2d ed., London: J. Johnson.
 
-[^hartley-1733]: 1733. *Some Reasons why the Practice of Inoculation ought to be Introduced into the Town of Bury at Present*, Bury St. Edmunds. (Uses a statistical argument to advocate variola inoculation for smallpox.)
+[^hartley-1733]: 1733\. *Some Reasons why the Practice of Inoculation ought to be Introduced into the Town of Bury at Present*, Bury St. Edmunds. (Uses a statistical argument to advocate variola inoculation for smallpox.)
 
-[^hartley-1735]: 1735. *Observations on the Progress to Happiness* (a ‘first draft’ of material incorporated into the *Observations on Man*), manuscript, private possession.
+[^hartley-1735]: 1735\. *Observations on the Progress to Happiness* (a ‘first draft’ of material incorporated into the *Observations on Man*), manuscript, private possession.
 
-[^hartley-1738]: 1738. *Ten Cases of Persons who have taken Mrs. Stephens’s Medicines for the Stone. With an Abstract of Some of the Experiments, Tending to Illustrate these Cases*, London: S. Harding. (Contains Hartley*’*s account of his excruciating course of treatment, from July through November 1737.)
+[^hartley-1738]: 1738\. *Ten Cases of Persons who have taken Mrs. Stephens’s Medicines for the Stone. With an Abstract of Some of the Experiments, Tending to Illustrate these Cases*, London: S. Harding. (Contains Hartley*’*s account of his excruciating course of treatment, from July through November 1737.)
 
-[^hartley-1741]: 1741. *De Lithontriptico a Joanna Stephens nuper invento dissertatio epistolaris*, Basel: J. Christ; Leiden: J. et H. Verbeek.
+[^hartley-1741]: 1741\. *De Lithontriptico a Joanna Stephens nuper invento dissertatio epistolaris*, Basel: J. Christ; Leiden: J. et H. Verbeek.
 
-[^hartley-1746]: 1746. *De Lithontriptico a Joanna Stephens nuper invento dissertatio epistolaris. Cui Adjicitur methodus exhibendi Lithontripticum sub formâ commodiore. Accedunt etiam Conjecturae quaedam de Sensu, Motu, & Idearum Generatione*, 2d. ed., Bath: J. Leake and G. Frederick, and London: C. Hitch and S. Austen. (The *Conjecturae* is a Latin preview of the main themes in the *Observations*.)
+[^hartley-1746]: 1746\. *De Lithontriptico a Joanna Stephens nuper invento dissertatio epistolaris. Cui Adjicitur methodus exhibendi Lithontripticum sub formâ commodiore. Accedunt etiam Conjecturae quaedam de Sensu, Motu, & Idearum Generatione*, 2d. ed., Bath: J. Leake and G. Frederick, and London: C. Hitch and S. Austen. (The *Conjecturae* is a Latin preview of the main themes in the *Observations*.)
 
-[^hartley-1772]: 1772. *Betrachtungen über den Menschen, seine Natur, seine Pflichten, seine Erwartungen.* Partial translation by Hermann Andreas Pistorius. Rostok and Leipzig: Koppe.
+[^hartley-1772]: 1772\. *Betrachtungen über den Menschen, seine Natur, seine Pflichten, seine Erwartungen.* Partial translation by Hermann Andreas Pistorius. Rostok and Leipzig: Koppe.
 
-[^hartley-1775]: 1775. *Hartley’s Theory of the Human Mind, on the Principle of the Association of Ideas; with Essays relating to the Subject of it*, London: J. Johnson. (An abridgement of the *Observations*, by Joseph Priestley.)
+[^hartley-1775]: 1775\. *Hartley’s Theory of the Human Mind, on the Principle of the Association of Ideas; with Essays relating to the Subject of it*, London: J. Johnson. (An abridgement of the *Observations*, by Joseph Priestley.)
 
-[^hartley-1802]: 1802. *De l’homme: De ses facultés physiques et intellectuelles de ses devoirs et de ses espérances*, trans. with notes by Roch-Ambroise Sicard, Membre de l’Institut national, et Directeur de l’institutîon des Sourds-Muets, Paris: Ducaroy and Déterville.
+[^hartley-1802]: 1802\. *De l’homme: De ses facultés physiques et intellectuelles de ses devoirs et de ses espérances*, trans. with notes by Roch-Ambroise Sicard, Membre de l’Institut national, et Directeur de l’institutîon des Sourds-Muets, Paris: Ducaroy and Déterville.
 
-[^hartley-1833]: 1833. Richardson, Samuel, anon, and David Hartley, *The Doctrine of Eternal Hell Torments Overthrown: In Three Parts.* Reprints of three texts: Part 1, Richardson’s *A Discourse of the Torments of Hell* (1660); Part 2, “An Article from the Harlean Miscellany on Universalism”; Part 3, “Dr Hartley’s Defence of Universalism” (reprint of two chapters from the *Observations*). Boston: Published at the Trumpet Office, 1833.
+[^hartley-1833]: 1833\. Richardson, Samuel, anon, and David Hartley, *The Doctrine of Eternal Hell Torments Overthrown: In Three Parts.* Reprints of three texts: Part 1, Richardson’s *A Discourse of the Torments of Hell* (1660); Part 2, “An Article from the Harlean Miscellany on Universalism”; Part 3, “Dr Hartley’s Defence of Universalism” (reprint of two chapters from the *Observations*). Boston: Published at the Trumpet Office, 1833.
 
-[^hartley-1959]: 1959. *Various Conjectures on the Perception, Motion, and Generation of Ideas*, a translation of *Conjecturae quaedam de Sensu, Motu, & Idearum Generatione*, translated by Robert E. A. Palmer, with Introduction and Notes by Martin Kallich, Augustan Reprint Society publication 77–78, Los Angeles: Williams Andrews Clark Memorial Library, University of California.
+[^hartley-1959]: 1959\. *Various Conjectures on the Perception, Motion, and Generation of Ideas*, a translation of *Conjecturae quaedam de Sensu, Motu, & Idearum Generatione*, translated by Robert E. A. Palmer, with Introduction and Notes by Martin Kallich, Augustan Reprint Society publication 77–78, Los Angeles: Williams Andrews Clark Memorial Library, University of California.
 
 [^berkeley-1709]: Berkeley, George. [1709] 1948. *Essay towards a New Theory of Vision*, edited by A. A. Luce, *Works*, Vol. 1, London: Thomas Nelson & Sons.
 

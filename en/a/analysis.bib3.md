@@ -37,7 +37,7 @@ This section of the bibliography corresponds to Section 3 of the main entry, and
 
 * Adamson, Peter and Jonardon Ganeri, 2020, *Classical Indian Philosophy*, Oxford: Oxford University Press
 * Coward, Harold G. and K. Kunjunni Raja, (eds.), 1990, *The Philosophy of the Grammarians*, Encyclopedia of Indian Philosophies, Vol. 5, Princeton: Princeton University Press
-* Dasti, Matthew R., ‘*Nyāya*’, in *Internet Encyclopedia of Philosophy*: https://iep.utm.edu/nyaya/
+* Dasti, Matthew R., ‘*Nyāya*’, in *Internet Encyclopedia of Philosophy*: <https://iep.utm.edu/nyaya/>
 * Deshpande, Madhav, 2022, ‘Language and Testimony in Classical Indian Philosophy’, in *Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <https://plato.stanford.edu/archives/fall2022/entries/language-india/>.
 * Edelglass, William and Jay L. Garfield, (eds.), 2009, *Buddhist Philosophy: Essential Readings*, Oxford: Oxford University Press
 * Ganeri, Jonardon, 1999, ‘Dharmakīrti’s Semantics for the Quantifier *Only*’, in Shoryu Katsura, (ed.), *Dharmakīrti’s Thought and Its Impact on Indian and Tibetan Philosophy*, Vienna: Verlag der Österreichischen Akademie der Wissenschaft, 101–16
@@ -96,7 +96,7 @@ This section of the bibliography corresponds to Section 3 of the main entry, and
 * Mou, Bo, (ed.), 2009, *History of Chinese Philosophy*, London: Routledge, Parts III and IV
 * Perkins, Franklin, 2016, ‘Metaphysics and Methodology in a Cross-Cultural Context’, in Tan 2016, 183–98
 * Priest, Graham, 2018, *The Fifth Corner of Four*, Oxford: Oxford University Press [ch. 8 on the golden lion]
-* Rothschild, Norman Harry, ‘Fazang (Fa-tsang 643–712 C.E.)’, *Internet Encyclopedia of Philosophy*, https://iep.utm.edu/fazang/
+* Rothschild, Norman Harry, ‘Fazang (Fa-tsang 643–712 C.E.)’, *Internet Encyclopedia of Philosophy*, <https://iep.utm.edu/fazang/>
 * Tan, Sor-hoon, (ed.), 2016, *The Bloomsbury Research Handbook of Chinese Philosophy Methodologies*, London: Bloomsbury [includes Perkins 2016]
 * Thompson, Kirill, 2021, ‘Zhu Xi’, *Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <https://plato.stanford.edu/archives/sum2021/entries/zhu-xi/>.
 * Tiwald, Justin, 2020, ‘Song-Ming Confucianism’, *Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <https://plato.stanford.edu/archives/sum2020/entries/song-ming-confucianism/>.

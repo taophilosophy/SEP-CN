@@ -27,8 +27,8 @@ Different scholars have different views about the precise scope and extent of th
 One noteworthy policy proposal comes from Erin and Harris (1994; 2003) who suggest that a market in human organs should have the following features:
 
 1. It is limited to a particular geopolitical area, such as a state or the European Union, with only citizens or residents of that area being allowed to sell or to receive organs.
-2. There is a central public body responsible for making (and funding) all purchases and for allocating organs fairly in accordance with clinical criteria. Direct sales are banned.
-3. Prices are set at a reasonably generous level to attract people voluntarily into the market.
+1. There is a central public body responsible for making (and funding) all purchases and for allocating organs fairly in accordance with clinical criteria. Direct sales are banned.
+1. Prices are set at a reasonably generous level to attract people voluntarily into the market.
 
 Features (1) and (2) combined are supposed to rule out exploitative organ trafficking from poorer countries, while the ban on direct sales and allocation by a central agency ensure that the organs go not to those most able to pay, but to those in most need. In common with many other defenders of organ sale, Erin and Harris also propose building in practical protections for donors and recipients (e.g., adequate medical care and thorough health checkups before donation takes place).
 
@@ -93,8 +93,8 @@ It might be argued that what is wrong with organ sale is not danger *per se* but
 A very different style of argument against organ sale appeals to the supposed value of altruism. These arguments arise in a number of different forms, but most of them have the following underlying structure:
 
 1. Altruism is a good thing, either intrinsically, or because of its positive effects (or both).
-2. Permitting and/or practicing organ sale would lessen the amount of altruism in the world.
-3. So we ought not to permit and/or practice organ sale.
+1. Permitting and/or practicing organ sale would lessen the amount of altruism in the world.
+1. So we ought not to permit and/or practice organ sale.
 
 The focus here is on altruism. However, it is worth noting that somewhat similar arguments are made utilizing the concept of solidarity instead. (See the entries on [the common good](../c/common-good.md); [collective responsibility](../c/collective-responsibility.md); [the donation and sale of human eggs and sperm](../g/gametes-donation-sale.md). And Prainsack & Buyx 2017.)
 
@@ -109,8 +109,8 @@ That said, two reservations about the claim that altruism is a good thing should
 Indeed, there seem to be several ways in which an altruistic act might be wrong. For example:
 
 1. The altruist is culpably mistaken about what is really in the interests of the person they are trying to help and ends up harming rather than helping.
-2. The altruist benefits the person they are trying to help, but the intervention is wrongfully paternalistic.
-3. The altruist benefits the person they are trying to help, but in so doing wrongfully harms innocent third parties.
+1. The altruist benefits the person they are trying to help, but the intervention is wrongfully paternalistic.
+1. The altruist benefits the person they are trying to help, but in so doing wrongfully harms innocent third parties.
 
 It is not hard to come up with examples in which *A* loves *B* so much that *A* is prepared to do bad things to a third party, *C*, in order to benefit *B*. Such cases range from minor wrongdoing to serious evil. So, as McLachlan (1998)[^mclachlan-1998] points out, while many acts of altruism are paradigm cases of virtue, others are ‘extremely wicked’.
 
@@ -149,8 +149,8 @@ This may be one area then where the differences between different possible organ
 Monetary incentives, it is sometimes argued, make valid consent difficult, impossible, or problematic (Radcliffe Richards 2010, 2012)[^radcliffe-2012]. Some of the main arguments offered for this view are that –
 
 1. Financial incentives encourage people to do things that they would not otherwise do.
-2. Financial incentives encourage people to do things that are likely to be harmful to them and which go against their ‘better judgement’.
-3. Financial incentives can make people’s actions, consents, and decisions less autonomous or less voluntary (Wilkinson 2005)[^wilkinson-2005].
+1. Financial incentives encourage people to do things that are likely to be harmful to them and which go against their ‘better judgement’.
+1. Financial incentives can make people’s actions, consents, and decisions less autonomous or less voluntary (Wilkinson 2005)[^wilkinson-2005].
 
 (a) will not work. For the fact that payments encourage people to do things that they otherwise would not does not, in and of itself, invalidate consent. If it did, consent problems would be endemic and occur every time someone was encouraged by payment to go to work for wages or to surrender property for a price. So although some people would only provide organs because of the money, this fact alone would not invalidate consent.
 
@@ -279,7 +279,7 @@ It should finally be noted however that there is conceptual space for a very dif
 
 ## Related Entries
 
-[collective responsibility](../c/collective-responsibility.md) | [the common good](../c/common-good.md) | [the donation and sale of human eggs and sperm](../g/gametes-donation-sale.md) | [beneficence, principle of](../p/principle-beneficence.md) | [coercion](../c/coercion.md) | [death: definition of ](../d/death-definition.md) | [decision-making capacity](../d/decision-capacity.md) | [donation of human organs](../o/organ-donation.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [exploitation](../e/exploitation.md) | [feminist philosophy, topics: perspectives on sex markets](../f/feminist-sex-markets.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [libertarianism](../l/libertarianism.md) | [paternalism](../p/paternalism.md) | [property and ownership](../p/property.md) | [respect](../r/respect.md)
+[collective responsibility](../c/collective-responsibility.md) | [the common good](../c/common-good.md) | [the donation and sale of human eggs and sperm](../g/gametes-donation-sale.md) | [beneficence, principle of](../p/principle-beneficence.md) | [coercion](../c/coercion.md) | [death: definition of](../d/death-definition.md) | [decision-making capacity](../d/decision-capacity.md) | [donation of human organs](../o/organ-donation.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [exploitation](../e/exploitation.md) | [feminist philosophy, topics: perspectives on sex markets](../f/feminist-sex-markets.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [libertarianism](../l/libertarianism.md) | [paternalism](../p/paternalism.md) | [property and ownership](../p/property.md) | [respect](../r/respect.md)
 
 ### Acknowledgments
 

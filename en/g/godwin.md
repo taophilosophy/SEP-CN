@@ -131,7 +131,7 @@ A complete bibliography of Godwin’s work published in his lifetime is given in
 ## Other Internet Resources
 
 * The interactive Digital edition of Godwin’s Diary is currently undergoing reconstruction. A temporary version of the site has been hosted at the [University of Warwick](https://godwindiary-test.warwick.ac.uk). Work on the Diary will be conducted over the summer of 2025. For the MS Diary see [Abinger Papers](https://digital.bodleian.ox.ac.uk/collections/abinger/).
-* Pforzheimer Library, New York. Contains the manuscript of Fleetwood and miscellaneous correspondence and material relating to St Leon. [Pforzheimer collection catalogue ](http://archives.nypl.org/search/results?utf8=%E2%9C%93&q;=Godwin)is now on-line.
+* Pforzheimer Library, New York. Contains the manuscript of Fleetwood and miscellaneous correspondence and material relating to St Leon. [Pforzheimer collection catalogue](http://archives.nypl.org/search/results?utf8=%E2%9C%93&q;=Godwin)is now on-line.
 * Somerset Record Office, Somerset, UK. Contains correspondence and papers relating to Mary Jane Vial (Latter Mrs Clairmont, Godwin’s second wife. See the transcription at [available online](https://sites.google.com/site/maryjanesdaughter/the-dodson-and-pulman-papers).
 * Anarchist Archives [Godwin Home Page](http://dwardmac.pitzer.edu/anarchist_archives/godwin/Godwinarchive.html)
 * Portraits of Godwin at the [National Portrait Gallery](http://www.npg.org.uk/live/search/person.asp?search=ss&sText=godwin&LinkID=mp01808) (London).

@@ -29,7 +29,7 @@ This section of the bibliography corresponds to Section 5 of the main entry, and
 * Bambach, Charles R., 1995, *Heidegger, Dilthey, and the Crisis of Historicism*, Cornell University Press [ch. 1: scientism and historicism {§5.5}; ch. 2: Windelband {§5.4}; ch. 3: Rickert {§5.4}; ch. 4: Dilthey {§5.4}; ch. 5: Heidegger {§5.8}]
 * Beaney, Michael, (ed.), 2007a, *The Analytic Turn: Analysis in Early Analytic Philosophy and Phenomenology*, London: Routledge [includes Beaney 2007b {§5.8, §6.1}, Reck 2007 {§6.2}, Levine 2007 {§6.2, §6.3}, Griffin 2007 {§6.3}, Hylton 2007 {§6.3}, Linsky 2007 {§6.3}, Hacker 2007 {§6.5}, Hanna 2007 {§4.5, §6.5}, Phillips 2007 {§6.5}, Baldwin 2007 {§6.7}, Beaney 2007c {§5.8, §6.1}, Lapointe 2007 {§5.3}, Moran 2007 {§5.8}, Haaparanta 2007 {§5.8}, Thomasson 2007 {§5.8}] {§1.2, §6.1}
 * ––– (ed.), 2013, *The Oxford Handbook of the History of Analytic Philosophy*, Oxford: Oxford University Press
-* ––– 2023, ‘Open-mindedness and Ajar-mindedness in History of Philosophy’, *Metaphilosophy* 54.2–3: 208–22, [https://doi.org/10.1111/meta.12614](https://doi.org/10.1111/meta.12614)
+* ––– 2023, ‘Open-mindedness and Ajar-mindedness in History of Philosophy’, *Metaphilosophy* 54.2–3: 208–22, [<https://doi.org/10.1111/meta.12614](https://doi.org/10.1111/meta.12614)>
 * Bergson, Henri, 1903, *Introduction to Metaphysics*, tr. T.E. Hulme, 1912, with an introd. by T. A. Goudge, Indianapolis: Hackett, 1999; also tr. in Bergson 1946, 159–200 {Quotations}
 * ––– 1946, *The Creative Mind*, tr. M. L. Andison, New York: Citadel Press, 1992
 * Craig, Edward, 1987, *The Mind of God and the Works of Man*, Oxford: Oxford University Press
@@ -172,7 +172,7 @@ This section of the bibliography corresponds to Section 5 of the main entry, and
 
 * Allard, James W., 2014, ‘Early Nineteenth-Century Logic’, in Mander 2014, 25–43
 * Bain, Alexander, 1870, *Logic*, 2 vols., London: Longmans, Green, Reader, & Dyer
-* ____, 1882, *John Stuart Mill: A Criticism with Personal Recollections*, London: Longmans, Green, & Co.
+* \_\_\_\_, 1882, *John Stuart Mill: A Criticism with Personal Recollections*, London: Longmans, Green, & Co.
 * Basile, Pierfrancesco, 2014, ‘Bradley’s Metaphysics’, in Mander 2014, 189–208
 * Beaney, Michael, 2001,‘Collingwood’s Critique of Analytic Philosophy’, *Collingwood and British Idealism Studies* 8: 99–122
 * ––– 2005, ‘Collingwood’s Conception of Presuppositional Analysis’, *Collingwood and British Idealism Studies* 11.2: 41–114
@@ -195,7 +195,7 @@ This section of the bibliography corresponds to Section 5 of the main entry, and
 * Collingwood, R.G., 1933, *An Essay on Philosophical Method*, Oxford: Oxford University Press; rev. ed. 2005, ed. James Connelly and Giuseppina D’Oro [§3: Socratic method and Meno’s paradox {Quotation}] {§1.2}
 * ––– 1940, *An Essay on Metaphysics*, Oxford: Oxford University Press; rev. ed. 1998, ed. Rex Martin [21–4, 39–47, 84, 219: analysis and presuppositions {Quotations}]
 * Connelly, James and D’Oro, Giuseppina, 2005, ‘Editor’s Introduction’ to Collingwood 1933, rev. edn.
-* Ducasse, Curt J., 1941, *Philosophy as a Science*, Oskar Piest [ch. 3: Collingwood] {§1.2} [http://www.ditext.com/ducasse/duc-cont.html](http://www.ditext.com/ducasse/duc-cont.html)
+* Ducasse, Curt J., 1941, *Philosophy as a Science*, Oskar Piest [ch. 3: Collingwood] {§1.2} [<http://www.ditext.com/ducasse/duc-cont.html](http://www.ditext.com/ducasse/duc-cont.html)>
 * Dwyer, Philip, 1996, ‘Bradley, Russell and Analysis’, in J. Bradley 1996, 331–47 [Russell’s concept of analysis as decomposition taken from Bradley]
 * Ferreira, Phillip, 2014, ‘Idealist Logic’, in Mander 2014, 111–32
 * Godden, David, 2014, ‘Mill’s *System of Logic*’, in Mander 2014, 44–70
@@ -238,8 +238,8 @@ This section of the bibliography corresponds to Section 5 of the main entry, and
 * Misak, Cheryl, 2004, *The Cambridge Companion to Peirce*, Cambridge: Cambridge University Press [includes Dipert 2004, Levi 2004, Short 2004, Wiggins 2004]
 * ––– (ed.), 2008, *The Oxford Handbook of American Philosophy*, Oxford: Oxford University Press
 * Pechlivanidis, Christos A. 2017, ‘What Is Behind the Logic of Scientific Discovery? Aristotle and Charles S. Peirce on Imagination’, in Hull and Atkins 2017, 132–46
-* Peirce, Charles Sanders, 1877, ‘The Fixation of Belief’, *Popular Science Monthly* 12 (Nov. 1877): 1–15; repr. in Peirce *EP*, 1, 109–23 [https://cspeirce.omeka.net/items/show/2](https://cspeirce.omeka.net/items/show/2)
-* ––– 1878, ‘How to Make Our Ideas Clear’, *Popular Science Monthly* 12 (Jan. 1878): 286–302; repr. in Peirce *EP*, 1, 124–41 [https://cspeirce.omeka.net/items/show/3](https://cspeirce.omeka.net/items/show/3)
+* Peirce, Charles Sanders, 1877, ‘The Fixation of Belief’, *Popular Science Monthly* 12 (Nov. 1877): 1–15; repr. in Peirce *EP*, 1, 109–23 [<https://cspeirce.omeka.net/items/show/2](https://cspeirce.omeka.net/items/show/2)>
+* ––– 1878, ‘How to Make Our Ideas Clear’, *Popular Science Monthly* 12 (Jan. 1878): 286–302; repr. in Peirce *EP*, 1, 124–41 [<https://cspeirce.omeka.net/items/show/3](https://cspeirce.omeka.net/items/show/3)>
 * ––– *NEM*, *The New Elements of Mathematics*, ed. Carolyn Eisele, The Hague: Mouton, 1976, 4 vols. in 5 books [IV, 1–50: theoremic/corollarial distinction]
 * ––– *EP*, *The Essential Peirce: Selected Philosophical Writings*, 2 vols., ed. Nathan Houser and Christian Kloesel, Bloomington: Indiana University Press, Vol. 1 1992, Vol. 2 1998
 * Putnam, Ruth Anna, 1997, *The Cambridge Companion to William James*, Cambridge: Cambridge University Press
@@ -325,8 +325,8 @@ This section of the bibliography corresponds to Section 5 of the main entry, and
 ### 5.10 Chinese Philosophy
 
 * Beaney, Michael, 2019, ‘Developments and Debates in the Historiography of Philosophy’, in Kelly Becker and Iain Thomson, eds., *The Cambridge History of Philosophy, 1945–2015*, Cambridge: Cambridge University Press, 725–58 [753–7: Chinese philosophy]
-* ––– 2021, ‘Swimming Happily in Chinese Logic’, *Proceedings of the Aristotelian Society*, 121.3: 355–79, [https://doi.org/10.1093/arisoc/aoab010](https://doi.org/10.1093/arisoc/aoab010)
-* ––– 2023, ‘Open-mindedness and Ajar-mindedness in History of Philosophy’, *Metaphilosophy* 54.2–3: 208–22, [https://doi.org/10.1111/meta.12614](https://doi.org/10.1111/meta.12614)
+* ––– 2021, ‘Swimming Happily in Chinese Logic’, *Proceedings of the Aristotelian Society*, 121.3: 355–79, [<https://doi.org/10.1093/arisoc/aoab010](https://doi.org/10.1093/arisoc/aoab010)>
+* ––– 2023, ‘Open-mindedness and Ajar-mindedness in History of Philosophy’, *Metaphilosophy* 54.2–3: 208–22, [<https://doi.org/10.1111/meta.12614](https://doi.org/10.1111/meta.12614)>
 * Beaney, Michael and Xiaolan Liang, 2023, ‘Logic, ‘logic’, ‘*luójí*’, and 邏輯: Zhang Shizhao and the translation of ‘logic’ into Chinese’, *Journal of Chinese Philosophy* 50: 298–312
 * Bruya, Brian, (ed.), 2015, *The Philosophical Challenge from China*, Cambridge, MA: MIT Press [contains Hetherington and Lai 2015]
 * Chan, Wing-tsit, (ed.), 1987, *A Sourcebook in Chinese Philosophy*, Princeton: Princeton University Press

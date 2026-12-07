@@ -14,8 +14,8 @@ use std::sync::LazyLock;
 pub mod citations;
 pub mod inline;
 pub mod list;
-pub mod notes;
 pub mod normalize;
+pub mod notes;
 pub mod patches;
 pub mod pycompat;
 pub mod render;
@@ -622,7 +622,15 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
                     .with_errors(vec![crate::Diagnostic::error("E_ENTRY", err)]);
             }
         };
+        if normalize_md {
+            table::set_special_tables_html(true);
+            inline::set_supsub_html(true);
+        }
         note_defs = notes::convert_notes(&notes_html, slug);
+        if normalize_md {
+            table::set_special_tables_html(false);
+            inline::set_supsub_html(false);
+        }
         if !note_defs.is_empty() {
             md.push_str("\n\n## Notes（原文脚注）\n\n");
             md.push_str(&note_defs.join("\n\n"));
@@ -750,7 +758,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
     missing_links.extend(missing_entry_links(&md, root));
     missing_links.sort();
     missing_links.dedup();
-    let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x16', '\x17', '\x18', '\x1b']
+    let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x16', '\x17', '\x18', '\x19', '\x1b']
         .into_iter()
         .filter(|c| md.contains(*c))
         .collect();
@@ -851,25 +859,22 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
 
 /// 全库转换：单进程串行，保证 baseline/entries.json 单写者；
 /// 默认 dry-run，`write=true` 才写 en/ 与 baseline。
-pub fn convert_all(
-    root: &std::path::Path,
-    write: bool,
-    normalize: bool,
-    from: Option<&str>,
-) -> crate::Envelope {
+pub fn convert_all(root: &std::path::Path, write: bool, normalize: bool, from: Option<&str>) -> crate::Envelope {
     let path = root.join("baseline").join("entries.json");
     let text = match std::fs::read_to_string(&path) {
         Ok(t) => t,
         Err(err) => {
-            return crate::Envelope::new("convert.all", crate::EXIT_INPUT_MISSING)
-                .with_errors(vec![crate::Diagnostic::error("E_ALL", format!("读 {} 失败: {err}", path.display()))]);
+            return crate::Envelope::new("convert.all", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                crate::Diagnostic::error("E_ALL", format!("读 {} 失败: {err}", path.display())),
+            ]);
         }
     };
     let base: Value = match serde_json::from_str(&text) {
         Ok(v) => v,
         Err(err) => {
-            return crate::Envelope::new("convert.all", crate::EXIT_DATA_ERROR)
-                .with_errors(vec![crate::Diagnostic::error("E_ALL", format!("解析 baseline 失败: {err}"))]);
+            return crate::Envelope::new("convert.all", crate::EXIT_DATA_ERROR).with_errors(vec![
+                crate::Diagnostic::error("E_ALL", format!("解析 baseline 失败: {err}")),
+            ]);
         }
     };
     let slugs: Vec<String> = base
@@ -914,7 +919,11 @@ pub fn convert_all(
             eprintln!("convert.all {}/{} ok={} failed={}", done, total, ok, failed.len());
         }
     }
-    let code = if failed.is_empty() { crate::EXIT_OK } else { crate::EXIT_VIOLATION };
+    let code = if failed.is_empty() {
+        crate::EXIT_OK
+    } else {
+        crate::EXIT_VIOLATION
+    };
     crate::Envelope::new("convert.all", code).with_data(json!({
         "total": total,
         "start": start,

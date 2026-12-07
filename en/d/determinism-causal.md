@@ -119,7 +119,7 @@ The usual idealizing assumptions are made: no friction, perfectly elastic collis
 In the example of the billiard table, we know that we are starting out with a Newtonian deterministic system—that is how the idealized example is defined. But chaotic dynamical systems come in a great variety of types: discrete and continuous, 2-dimensional, 3-dimensional and higher, particle-based and fluid-flow-based, and so on. Mathematically, we may suppose all of these systems share SDIC. But generally they will also display properties such as unpredictability, non-computability, Kolmogorov-random behavior, and so on—at least when looked at in the right way, or at the right level of detail. This leads to the following epistemic difficulty: if, in nature, we find a type of system that displays some or all of these latter properties, how can we decide which of the following two hypotheses is true?
 
 1. The system is governed by genuinely stochastic, indeterministic laws (or by no laws at all), i.e., its apparent randomness is in fact *real* randomness.
-2. The system is governed by underlying deterministic laws, but is chaotic.
+1. The system is governed by underlying deterministic laws, but is chaotic.
 
 In other words, once one appreciates the varieties of chaotic dynamical systems that exist, *mathematically* speaking, it starts to look difficult—maybe impossible—for us to ever decide whether apparently random behavior in nature arises from genuine stochasticity, or rather from deterministic chaos. Patrick Suppes (1993, 1996)[^suppes-1993][^suppes-1996] argues, on the basis of theorems proven by Ornstein (1974 and later) that “There are processes which can equally well be analyzed as deterministic systems of classical mechanics or as indeterministic semi-Markov processes, no matter how many observations are made.” And he concludes that “Deterministic metaphysicians can comfortably hold to their view knowing they cannot be empirically refuted, but so can indeterministic ones as well.” (Suppes 1993, p. 254)[^suppes-1993] For more recent works exploring the extent to which deterministic and indeterministic model systems may be regarded as empirically indistinguishable, see Werndl (2016)[^werndl-2016] and references therein.
 
@@ -383,7 +383,7 @@ The author would like to acknowledge the invaluable help of John Norton in the p
 
 [^wallace-2020]: Wallace, D., 2020, “Lessons from Realistic Physics for the Metaphysics of Quantum Theory,” *Synthese*, 197: 4303–4318.
 
-[^werndl-2016]: Werndl, C., 2016, *The Oxford Handbook of Philosophy of Science*, Oxford: Oxford University Press. Online at www.oxfordhandbooks.com, December 2015.
+[^werndl-2016]: Werndl, C., 2016, *The Oxford Handbook of Philosophy of Science*, Oxford: Oxford University Press. Online at <www.oxfordhandbooks.com> December 2015.
 
 [^winnie-1997]: Winnie, J. A., 1997, “Deterministic Chaos and the Nature of Chance,” in *The Cosmos of Science—Essays of Exploration*, J. Earman and J. Norton (eds.), Pittsburgh: University of Pittsburgh Press, pp. 299–324.
 

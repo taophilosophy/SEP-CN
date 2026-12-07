@@ -4,7 +4,7 @@
 
 *Braüner, Torben*
 
-Hybrid logics are logics that result by adding further expressive power to ordinary modal logic. The most basic hybrid logic is obtained by adding so-called nominals which are propositional symbols of a new sort, each being true at exactly one possible world. The history of hybrid logic goes back to [ Arthur N. Prior](../p/prior.md)’s work in the 1960s.
+Hybrid logics are logics that result by adding further expressive power to ordinary modal logic. The most basic hybrid logic is obtained by adding so-called nominals which are propositional symbols of a new sort, each being true at exactly one possible world. The history of hybrid logic goes back to [Arthur N. Prior](../p/prior.md)’s work in the 1960s.
 
 ## 1. Motivations for hybrid logic
 

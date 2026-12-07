@@ -181,7 +181,7 @@ The phylogenetic diversity measure illustrates how the pattern—process framewo
 *Figure.* A general biodiversity model linking relationships among objects to measures of biodiversity based on the indirect counting-up of units. In each case, relationships among the three objects represented by solid dots provides information about their representation, as a set, of underlying units. The ovals highlight the idea that their degree of similarity within the pattern indicates degree of shared units.
 
 1. for phylogenetic diversity, the objects are species, the units are evolutionary features and the phylogenetic/feature diversity of the 3 (solid dots) species is indicated by the summed lengths of the blue branches on the phylogenetic tree. Note that this set of 3 species has greater phylogenetic diversity / feature diversity than the set of two hollow-dot species (red branches). [An extended description of figure (a) is in the supplement.]
-2. another kind of pattern for species-as-objects is a Euclidean space representing key environmental gradients. The inferred biodiversity may be functional trait diversity. [An extended description of figure (b) is in the supplement.]
+1. another kind of pattern for species-as-objects is a Euclidean space representing key environmental gradients. The inferred biodiversity may be functional trait diversity. [An extended description of figure (b) is in the supplement.]
 
 Sarkar’s (2014: 3)[^sarkar-2014] consideration of “units” other than species appears compatible with the general pattern–process framework. However, Sarkar’s proposal differs in integrating other additional calculations into the quantification of biodiversity. For example, Sarkar proposed that biodiversity must include a number of aspects beyond richness. At the species-level, Sarkar (2014: 3)[^sarkar-2014] argued that a measure of biodiversity should reflect complementarity, rarity, endemism and also “equitability” (reflecting relative abundances). Another aspect to be included was “disparity” reflecting taxonomic distance between species. Sarkar’s consideration of a taxonomic measure of difference between species as part of “biodiversity” echoes the popular objects and differences strategy.
 
@@ -468,8 +468,8 @@ A survey of the different perspectives about biodiversity’s definition and its
 There has been little cross-fertilisation among the three framings (variationist, conservation biology, and socio-ecological). The challenge ahead is to reconcile some strikingly different perspectives:
 
 1. “biodiversity” as biological (variation), and the benefit of variety as having normative importance,
-2. what is conserved as having normative importance, and the meaning of “biodiversity” obliged to capture all that,
-3. “biodiversity” as purely biological, and so needing a re-casting to gain normative status.
+1. what is conserved as having normative importance, and the meaning of “biodiversity” obliged to capture all that,
+1. “biodiversity” as purely biological, and so needing a re-casting to gain normative status.
 
 Challenges along the way will relate to the need to clarify distinctions between “biodiversity” as a property of a set, and “biodiversity” as a reference to that collection of units, where values of “biodiversity” then might refer to values of individual units or elements. For example, Pascual (2019: 129)[^pascual-2019] used “nature” and “biodiversity” interchangeably, and this seems to have reflected a core interest in society’s values for “aspects” of biodiversity (not variety itself):
 
@@ -682,7 +682,7 @@ Mace et al. (2018: 3) later go on to include abundance, in interpreting the goal
 
 [^mcshane-2017]: McShane, Katie, 2017, “Is Biodiversity Intrinsically Valuable? (And What Might that Mean?)”, in Garson, Plutynski, and Sarkar 2017: 410–443.
 
-[^millennium-2005]: Millennium Ecosystem Assessment, 2005, *Ecosystems and Human Well-Being: Biodiversity Synthesis*, Washington, DC: World Resources Institute. Ecosystem Assessment, 2005. [[ (PDF)](https://www.millenniumassessment.org/documents/document.354.aspx.pdf)]
+[^millennium-2005]: Millennium Ecosystem Assessment, 2005, *Ecosystems and Human Well-Being: Biodiversity Synthesis*, Washington, DC: World Resources Institute. Ecosystem Assessment, 2005. [[(PDF)](https://www.millenniumassessment.org/documents/document.354.aspx.pdf)]
 
 [^meinard-2019]: Meinard, Yves, Sylvain Coq, and Bernhard Schmid, 2019, “The Vagueness of ‘Biodiversity’ and Its Implications in Conservation Practice”, in Casetta, da Silva, and Vecchi 2019: 353–374. doi:10.1007/978-3-030-10991-2_17
 

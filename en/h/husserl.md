@@ -475,7 +475,7 @@ References to the Husserliana, the text critical edition of Husserl’s work, ar
 
 [^husserl-1939]: 1939 [1973], *Erfahrung Und Urteil: Untersuchungen Zur Genealogie Der Logik*, Ludwig Landgrebe (ed.), Prague: Academia verlagsbuchhandlung. Translated as *Experience and Judgment: Investigations in a Genealogy of Logic* (Northwestern University Studies in Phenomenology & Existential Philosophy), James S. Churchill and Karl Ameriks (trans), Evanston, IL: Northwestern University Press, 1973.
 
-[^husserl-1981]: 1981. *Shorter Works*, P. McCormick and F. A. Elliston (eds.), Notre Dame, Ind.: University of Notre Dame Press.
+[^husserl-1981]: 1981\. *Shorter Works*, P. McCormick and F. A. Elliston (eds.), Notre Dame, Ind.: University of Notre Dame Press.
 
 [^husserl-1994]: 1994, *Briefwechsel I–X* (Husserliana Dokumente, Bd. 3), Elisabeth Schuhmann and Karl Schuhmann (eds), Dordrecht: Kluwer Academic.
 
@@ -635,7 +635,7 @@ References to the Husserliana, the text critical edition of Husserl’s work, ar
 
 [^tugendhat-1970]: Tugendhat, Ernst, 1970, *Der Wahrheitsbegriff bei Husserl und Heidegger*, Berlin: de Gruyter.
 
-[^willard-2011]: Willard, D. 2011. “Realism sustained? Interpreting Husserl’s progression into idealism”, paper presented at the Early Phenomenology Conference held at Franciscan University of Steubenville, April 29–30, 2011. [http://www.dwillard.org/articles/artview.asp?artID=151](http://www.dwillard.org/articles/artview.asp?artID=151)
+[^willard-2011]: Willard, D. 2011. “Realism sustained? Interpreting Husserl’s progression into idealism”, paper presented at the Early Phenomenology Conference held at Franciscan University of Steubenville, April 29–30, 2011. [<http://www.dwillard.org/articles/artview.asp?artID=151](http://www.dwillard.org/articles/artview.asp?artID=151)>
 
 [^wiltsche-2012]: Wiltsche, Harald A., 2012, “What Is Wrong with Husserl’s Scientific Anti-Realism?”, *Inquiry*, 55(2): 105–130. doi:10.1080/0020174X.2012.661572
 

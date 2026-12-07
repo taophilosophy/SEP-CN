@@ -217,7 +217,7 @@ Starting in the 1930s, with the work of James Brown Scott and others, the School
 
 ### Primary Sources
 
-A large number of texts by authors of the School of Salamanca can be found in digital version on the homepage of the “School of Salamanca” project of the *Akademie der Wissenschaften und der Literatur* at Mainz https://www.salamanca.school/en/works.html
+A large number of texts by authors of the School of Salamanca can be found in digital version on the homepage of the “School of Salamanca” project of the *Akademie der Wissenschaften und der Literatur* at Mainz <https://www.salamanca.school/en/works.html>
 
 ### Secondary Literature
 
@@ -228,7 +228,7 @@ A large number of texts by authors of the School of Salamanca can be found in di
 ## Other Internet Resources
 
 * [*The School of Salamanca: A Digital Collection of Sources and a Dictionary of Its Juridical-Political Language*](https://www.salamanca.school/en/works.html)
-* Kaufmann, Matthias and Simmermacher Danaë, “Luís de Molina, De Iustitita et Iure (1593–1609)”, *Conimbricenses.org Encyclopedia*, Mário Santiago de Carvalho, Simone Guidi (eds.), doi:10.5281/zenodo.7098207, URL = [http://www.conimbricenses.org/encyclopedia/luis-de-molina-de-iustitia-et-iure/](http://www.conimbricenses.org/encyclopedia/luis-de-molina-de-iustitia-et-iure/), latest revision: 28 September 2022.
+* Kaufmann, Matthias and Simmermacher Danaë, “Luís de Molina, De Iustitita et Iure (1593–1609)”, *Conimbricenses.org Encyclopedia*, Mário Santiago de Carvalho, Simone Guidi (eds.), doi:10.5281/zenodo.7098207, URL = [<http://www.conimbricenses.org/encyclopedia/luis-de-molina-de-iustitia-et-iure/](http://www.conimbricenses.org/encyclopedia/luis-de-molina-de-iustitia-et-iure/)> latest revision: 28 September 2022.
 
 ## Related Entries
 

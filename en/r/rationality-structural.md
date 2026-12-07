@@ -19,8 +19,8 @@ The term ‘structural (ir)rationality’ is relatively recent; to the best of o
 Darwall’s 1983 book *Impartial Reason* is particularly instructive to focus on. The first half of the book is devoted to arguing against what Darwall calls the “DBR thesis”, on which an agent’s normative reasons are all dependent on her desires or ends – a thesis that was highly popular at the time. One line of support for the DBR thesis to which Darwall responds can be reconstructed roughly as follows:
 
 1. It’s irrational not to intend to take the believed means to one’s ends.
-2. Therefore, not intending to take the believed means to one’s ends involves a failure to respond to one’s reasons.
-3. Therefore, one’s reasons are strongly dependent on one’s ends.
+1. Therefore, not intending to take the believed means to one’s ends involves a failure to respond to one’s reasons.
+1. Therefore, one’s reasons are strongly dependent on one’s ends.
 
 This line of argument, if successful, generates strongly subjectivist (and anti-moralist) results about reasons. For example, to adapt Darwall’s memorable example, suppose Jo intends to kill Jay in the most violent way possible, and believes that the most violent way to kill Jay is with a cleaver. But suppose Jo does not intend to kill Jay with a cleaver. Jo is, then, practically irrational. According to the line of thought above, the way to explain this is by holding that Jo’s intention to kill Jay in the most violent way possible – perhaps together with her belief that the most violent way to kill Jay is with a cleaver – gives her a strong *reason* to (intend to) kill Jay with a cleaver. Generalizing, the result is that Jo can give herself strong reasons to perform highly immoral (or, indeed, imprudent) acts merely by adopting ends to which those acts are (believed) necessary means.
 
@@ -366,7 +366,7 @@ We gratefully acknowledge funding by the Deutsche Forschungsgemeinschaft (Centre
 
 [^dancy-2000]: –––, 2000, *Practical Reality*, Oxford: Oxford University Press.
 
-[^daoust-2022]: Daoust, MK, 2022, “Imperfection, Accuracy, and Structural Rationality”. *Erkenntnis.*, https://doi.org/10.1007/s10670-022-00571-5
+[^daoust-2022]: Daoust, MK, 2022, “Imperfection, Accuracy, and Structural Rationality”. *Erkenntnis.*, <https://doi.org/10.1007/s10670-022-00571-5>
 
 [^darwall-1983]: Darwall, Stephen, 1983, *Impartial Reason*, Ithaca, NY: Cornell University Press.
 
@@ -442,7 +442,7 @@ We gratefully acknowledge funding by the Deutsche Forschungsgemeinschaft (Centre
 
 [^kiesewetter-2020]: –––, 2020, “Rationality as Reasons-Responsiveness”, *Australasian Philosophical Review*, 4(4): 332–42.
 
-[^kiesewetter-2023]: –––, 2023, Review of *Fitting Things Together: Coherence and the Demands of Structural Rationality*, *Mind*. https://doi.org/10.1093/mind/fzad016
+[^kiesewetter-2023]: –––, 2023, Review of *Fitting Things Together: Coherence and the Demands of Structural Rationality*, *Mind*. <https://doi.org/10.1093/mind/fzad016>
 
 [^kiesewetter-2021]: Kiesewetter, Benjamin, and Jan Gertken, 2021, “How Do Reasons Transmit to Non-Necessary Means?”, *Australasian Journal of Philosophy*, 99(2): 271–85.
 

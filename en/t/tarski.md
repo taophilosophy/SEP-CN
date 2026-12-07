@@ -35,8 +35,8 @@ Languages, both object languages and metalanguages, are in the monograph not jus
 Tarski doesn’t give a general formulation of his method. Such a general formulation would not be too illuminating. Instead he helpfully chooses to illustrate his method as it would work for a few languages. The most basic example he uses, to which about half of his monograph is devoted, is what he calls “the language of the calculus of classes” (LCC). Here is a quick description in more current notation (Tarski uses Łukasiewicz’s Polish notation):
 
 1. primitive signs of LCC: ∀, ∨, ¬, (, ), I (a binary predicate), *x*, <sub><sub>′</sub></sub> (a subindex accent to generate variables by suffixing to “*x*”; let’s use the notation *x*<sub>*n*</sub> for the *x* followed by *n* accents).
-2. grammar of LCC: Atomic formulae are of the form I*x*<sub>*k*</sub>*x*<sub>*l*</sub>. Complex formulae are obtained by negation, disjunction and universal quantification.
-3. interpretation of LCC: The range of the variables is the class of all subclasses of individuals (of the universe). I stands for the relation of inclusion among these subclasses. The other signs mean what you would expect.
+1. grammar of LCC: Atomic formulae are of the form I*x*<sub>*k*</sub>*x*<sub>*l*</sub>. Complex formulae are obtained by negation, disjunction and universal quantification.
+1. interpretation of LCC: The range of the variables is the class of all subclasses of individuals (of the universe). I stands for the relation of inclusion among these subclasses. The other signs mean what you would expect.
 
 Besides all this, Tarski gives a deductive system for LCC, as required of every language.
 
@@ -45,7 +45,7 @@ Tarski’s most basic idea about how to construct a truth predicate, a predicate
 **Convention T.** A formally correct definition of the symbol “Tr”, formulated in the metalanguage, will be called an *adequate definition of truth* if the deductive system of the metatheory proves the following:
 
 1. all sentences which are obtained from the expression “Tr(*x*) if and only if *p*” by substituting for the symbol “*x*” a structural-descriptive name of any sentence of the language in question and for the symbol “*p*” the expression which forms the translation of this sentence into the metalanguage;
-2. the sentence “for any *x*, if Tr(*x*) then *x* is a sentence of LCC” (cf. Tarski 1983b, pp. 187–8)[^tarski-1983b].
+1. the sentence “for any *x*, if Tr(*x*) then *x* is a sentence of LCC” (cf. Tarski 1983b, pp. 187–8)[^tarski-1983b].
 
 That a definition is “formally correct” means, roughly, that it will be constructed out of non-suspicious vocabulary following non-controversial rules for defining new expressions. But why should one think that a predicate verifying convention **T** should be, besides, coextensional with the intuitive predicate of truth for LCC? The reason can be given by an intuitive argument relating both predicates, such as the following (cf. Tarski 1944, pp. 353–4)[^tarski-1944]:
 
@@ -56,18 +56,18 @@ That a definition is “formally correct” means, roughly, that it will be cons
 Tarski defines truth in terms of the notion of the satisfaction of a formula of LCC by an infinite sequence of assignments (of appropriate objects: subclasses of the universe of individuals in the case of LCC). He gives first a recursive definition and immediately indicates how to transform it into a normal or explicit definition. The recursive definition is this: an infinite sequence of classes *f* satisfies formula *F* if and only if *f* and *F* are such that
 
 1. there are natural numbers *k* and *l* such that *F* = I*x*<sub>*k*</sub>*x*<sub>*l*</sub> and *f*(*k*)⊆*f*(*l*); or
-2. there is a formula *G* such that *F*=¬*G* and *f* does not satisfy *G*; or
-3. there are formulae *G* and *H* such that *F*=(*G*∨*H*) and *f* satisfies *G* or *f* satisfies *H*; or finally,
-4. there is a natural number *k* and a formula *G* such that *F*=∀*x*<sub>*k*</sub>*G* and every infinite sequence of subclasses that differs from *f* at most in the *k*th place satisfies *G* (cf. Tarski 1983b, p. 193)[^tarski-1983b].
+1. there is a formula *G* such that *F*=¬*G* and *f* does not satisfy *G*; or
+1. there are formulae *G* and *H* such that *F*=(*G*∨*H*) and *f* satisfies *G* or *f* satisfies *H*; or finally,
+1. there is a natural number *k* and a formula *G* such that *F*=∀*x*<sub>*k*</sub>*G* and every infinite sequence of subclasses that differs from *f* at most in the *k*th place satisfies *G* (cf. Tarski 1983b, p. 193)[^tarski-1983b].
 
 The normal definition is this:
 
 An infinite sequence of subclasses *f* satisfies a formula *F* if and only if *f* and *F* stand in every relation *R* among sequences and formulae such that, for any *g* and *G*, *g* and *G* stand in *R* if and only if *g* is an infinite sequence of subclasses, *F* is a formula and either
 
 1. there are natural numbers *k* and *l* such that *G* = I*x*<sub>*k*</sub>*x*<sub>*l*</sub> and *g*(*k*)⊆*g*(*l*); or
-2. there is a formula *H* such that *G* is ¬*H* and *g* and *H* don’t stand in *R*; or
-3. there are formulae *H* and *I* such that *G* is (*H*∨*I*) and *g* and *H* stand in *R* or *g* and *I* stand in *R*; or
-4. there is a natural number *k* and a formula *H* such that *G* is ∀*x*<sub>*k*</sub>*H* and, for every infinite sequence of subclasses *h* that differs from *g* at most in the *k*th place, *h* and *H* stand in *R* (cf. Tarski 1983b, p. 193, n. 1)[^tarski-1983b].
+1. there is a formula *H* such that *G* is ¬*H* and *g* and *H* don’t stand in *R*; or
+1. there are formulae *H* and *I* such that *G* is (*H*∨*I*) and *g* and *H* stand in *R* or *g* and *I* stand in *R*; or
+1. there is a natural number *k* and a formula *H* such that *G* is ∀*x*<sub>*k*</sub>*H* and, for every infinite sequence of subclasses *h* that differs from *g* at most in the *k*th place, *h* and *H* stand in *R* (cf. Tarski 1983b, p. 193, n. 1)[^tarski-1983b].
 
 Tarski then defines the truth predicate as follows:
 
@@ -98,8 +98,8 @@ LCC has the property of being what Tarski calls a “language of finite order”
 But there are also languages of infinite order. In these the order of the available variables is not bounded above. Tarski gives an example, which he calls “the language of the general theory of classes” (LGTC). Here again is a quick description in more current notation:
 
 1. primitive signs of LGTC: ∀, ∨, ¬, (, ), X, <sub><sub>′</sub></sub>, ′ (The last two are a subindex accent and a superindex accent to generate variables by suffixing to “*X*”; let’s use the notation *X*<sub>*n*</sub><sup>*m*</sup> for the *X* followed by *n* subindex accents and *m* superindex accents. The superindex must be positive.)
-2. grammar of LGTC: Atomic formulae are of the form *X*<sub>*n*</sub><sup>*m*+1</sup>*X*<sub>*p*</sub><sup>*m*</sup>. Complex formulae are obtained by negation, disjunction and universal quantification with respect to the variables of all orders.
-3. interpretation of LGTC: A variable of the form *X*<sub>*n*</sub>¹ takes as values individuals, a variable of the form *X*<sub>*n*</sub>² takes as values classes of individuals, a variable of the form *X*<sub>*n*</sub>³ takes as values classes of classes of individuals, etc. *X*<sub>*n*</sub><sup>*m*+1</sup>*X*<sub>*p*</sub><sup>*m*</sup> “means” that the object assigned to *X*<sub>*n*</sub><sup>*m*+1</sup> “contains” the object assigned to *X*<sub>*p*</sub><sup>*m*</sup>. The other signs mean what you would expect.
+1. grammar of LGTC: Atomic formulae are of the form *X*<sub>*n*</sub><sup>*m*+1</sup>*X*<sub>*p*</sub><sup>*m*</sup>. Complex formulae are obtained by negation, disjunction and universal quantification with respect to the variables of all orders.
+1. interpretation of LGTC: A variable of the form *X*<sub>*n*</sub>¹ takes as values individuals, a variable of the form *X*<sub>*n*</sub>² takes as values classes of individuals, a variable of the form *X*<sub>*n*</sub>³ takes as values classes of classes of individuals, etc. *X*<sub>*n*</sub><sup>*m*+1</sup>*X*<sub>*p*</sub><sup>*m*</sup> “means” that the object assigned to *X*<sub>*n*</sub><sup>*m*+1</sup> “contains” the object assigned to *X*<sub>*p*</sub><sup>*m*</sup>. The other signs mean what you would expect.
 
 Besides all this, Tarski gives a deductive system for LGTC, as required of every language. Suffice it to say that it is a version of a typical simple theory of finite types, with axioms and rules for the connectives and quantifiers, axioms of comprehension and extensionality for all orders, and an axiom of infinity. Tarski observes that LGTC suffices, with the help of some tricks, to develop all the mathematics that can be developed in the simple theory of finite types, even though it has formally fewer types of variables.
 
@@ -154,8 +154,8 @@ Tarski considers the possibility of adding an ω-rule to the accepted rules of i
 The best way of appreciating the nature of Tarski’s theory of logical consequence and how it constitutes an application of the methods of Tarskian semantics is to see how it applies to a particular formal language of a simple structure, of a kind that Tarski seems to have primarily in mind in his paper of 1936. We will choose a simple language of this kind for a fragment of elementary arithmetic. This language, LAr, can be given this quick description:
 
 1. primitive signs of LAr: ∀, →, ¬, (, ), x, <sub><sub>′</sub></sub> (a subindex accent to generate variables by suffixing to “*x*”; let’s use again the notation *x*<sub>*n*</sub> for the *x* followed by *n* accents), 0 (an individual constant), N (a monadic predicate), M (a dyadic predicate).
-2. grammar of LAr: Atomic formulae are of the forms N*t*₁ and M*t*₁*t*₂, where *t*₁ and *t*₂ are either variables or the constant 0. Complex formulae are obtained by negation, conditionalization and universal quantification relativized to “N”.
-3. interpretation of LAr: The range of the variables is the set of all natural numbers. N stands for the set of natural numbers and M for the relation of being less than among natural numbers. The other signs mean what you would expect.
+1. grammar of LAr: Atomic formulae are of the forms N*t*₁ and M*t*₁*t*₂, where *t*₁ and *t*₂ are either variables or the constant 0. Complex formulae are obtained by negation, conditionalization and universal quantification relativized to “N”.
+1. interpretation of LAr: The range of the variables is the set of all natural numbers. N stands for the set of natural numbers and M for the relation of being less than among natural numbers. The other signs mean what you would expect.
 
 In the 1936 paper Tarski seems to be thinking paradigmatically of languages in which (as in LAr) there is a predicate (“N” in the case of LAr) that applies exactly to the individuals in the domain of the intended interpretation of the language. He says elsewhere that the variables of such a language range exclusively over the individuals of that set (cf. Tarski 1937, p. 84)[^tarski-1937]. (This is not to say that Tarski adopts these conventions with all the languages he considers. For example, he does not adopt them with languages which, like LGTC, are used to talk about arbitrary individuals, as opposed to specific sets of them).[^note-2]
 
@@ -184,9 +184,9 @@ Tarski introduces the notion of a *sentential function*. A sentential function *
 The concept of satisfaction of a sentential function by an interpretation can be defined using the Tarskian method for defining satisfaction. Say that *an interpretation <A, a, R> of LAr satisfies the formula function X with respect to a sequence f* (that assigns values from *A* to the original variables of LAr) if and only if:
 
 1. (i) *X* is *Px*<sub>*n*</sub> (for some *n*); or *X* is *Py*; or (ii) *X* is *Yx*<sub>*n*</sub>*x*<sub>*m*</sub> (for some *m* and *n*) and <*f*(*x*<sub>*n*</sub>),*f*(*x*<sub>*m*</sub>)>∈*R*; or *X* is *Yyx*<sub>*n*</sub> (for some *n*) and <*a*,*f*(*x*<sub>*n*</sub>)>∈*R*; or *X* is *Yx*<sub>*n*</sub>*y* (for some *n*) and <*f*(*x*<sub>*n*</sub>),*a*>∈*R*; or *X* is *Yyy* and <*a*,*a*>∈*R*; or
-2. there is a formula function *Y* such that *X* is ¬*Y* and <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f*; or
-3. there are formula functions *Y* and *Z* such that *X* is (*Y*→*Z*) and either <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f* or <*A*, *a*, *R*> satisfies *Z* with respect to sequence *f*; or, finally,
-4. there is a formula function *Z* and a number *n* such that *X* is ∀*x*<sub>*n*</sub>(*Px*<sub>*n*</sub>→*Z*) and every sequence *g* that assigns values from *A* to the (original) variables of LAr and that differs from *f* at most in what it assigns to *x*<sub>*n*</sub> is such that <*A*, *a*, *R*> satisfies *Z* with respect to *g*.[^note-3]
+1. there is a formula function *Y* such that *X* is ¬*Y* and <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f*; or
+1. there are formula functions *Y* and *Z* such that *X* is (*Y*→*Z*) and either <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f* or <*A*, *a*, *R*> satisfies *Z* with respect to sequence *f*; or, finally,
+1. there is a formula function *Z* and a number *n* such that *X* is ∀*x*<sub>*n*</sub>(*Px*<sub>*n*</sub>→*Z*) and every sequence *g* that assigns values from *A* to the (original) variables of LAr and that differs from *f* at most in what it assigns to *x*<sub>*n*</sub> is such that <*A*, *a*, *R*> satisfies *Z* with respect to *g*.[^note-3]
 
 This is a recursive definition, entirely parallel to the definition of satisfaction of formulae by sequences in the definition of satisfaction for LCC in Tarski’s monograph on truth, that we saw in section 1 above. In the same way that that definition, the one just given can be turned into an explicit one by the same method.
 
@@ -237,7 +237,7 @@ In 1966 Tarski does not propose a definition of the concept of logical constant.
 Tarski and Givant introduce informally the concept of a derivative universe of a given basic universe *U*. A derivative universe *Ũ* of a given basic universe *U* is what we have been calling the class of all objects of a certain type, generated from that basic universe *U*. Thus, the class of *n*-ary relations of elements of *U* (for any given *n*), the class of *n*-ary relations among relations of elements of *U*, etc., are derivative universes of *U*. After introducing in the same way as above the concepts of a permutation of the universe and of invariance of a member of a derivative universe under every permutation of the basic universe, Tarski and Givant give the following definitions:
 
 1. Given a basic universe *U*, a member *M* of any derivative universe *Ũ* is said to be logical, or a logical object, if it is invariant under every permutation *P* of *U*. (Strictly speaking, since an object *M* can be a member of many derivative universes, we should use in (i) the phrase “is said to be logical, or a logical object, as a member of *Ũ*”.)
-2. A symbol *S* of [a language in the class considered by Tarski and Givant] is said to be logical, or a logical constant, if, for every given realization **U** of this [language] with the universe *U*, *S* denotes a logical object in some derivative universe *Ũ* (Tarski and Givant 1987, p. 57)[^tarski-1987][^tarski-1987-2].
+1. A symbol *S* of [a language in the class considered by Tarski and Givant] is said to be logical, or a logical constant, if, for every given realization **U** of this [language] with the universe *U*, *S* denotes a logical object in some derivative universe *Ũ* (Tarski and Givant 1987, p. 57)[^tarski-1987][^tarski-1987-2].
 
 (i) and the parenthetical comment that comes after it embody fairly accurately the basic idea behind the (relativized) definition of a logical notion offered in Tarski (1986a)[^tarski-1986a], and (ii) offers the (absolute) definition of the concept of logical constant. There is no apparent obstacle to applying (ii) to wider classes of languages than the class considered for special purposes of their investigation by Tarski and Givant. It seems safe to assume that the definition can be applied to a large class of languages in the classical hierarchy of quantificational languages. Tarski and Givant themselves say that the usual logical constants of languages not in the class considered by them, like the symbols for the truth-functional connectives and quantifiers, “can also be subsumed under logical constants in the sense of (ii)” (Tarski and Givant 1987, p. 57)[^tarski-1987][^tarski-1987-2], presumably through some artifice in the style of the one discussed above. (As we will soon see, at the very least Tarski clearly would want his definition to be applicable to some languages whose set of sentences is that of some formulations of the simple theory of types.)
 
@@ -301,10 +301,10 @@ I thank Paolo Mancosu and Richard Zach for helpful comments on an earlier versio
 
 [^note-3]: A very similar definition can be given for languages like LAr\* (see the preceding footnote): *an interpretation <A, a, R> of LAr\* satisfies the formula function X with respect to a sequence f* (that assigns arbitrary values from the set of individuals of an underlying type theory to the original variables of LAr\*) if and only if:
 
-1. (i) *X* is *Px*ₙ (for some *n*) and *f*(*x*_{*n*})∈*A*; or *X* is *Py* and *a*∈*A*; or (ii) *X* is *Yx*_{*n*}*x*_{*m*} (for some *m* and *n*) and <*f*(*x*_{*n*}),*f*(*x*_{*m*})>∈*R*; or *X* is *Yyx*_{*n*} (for some *n*) and <*a*,*f*(*x*_{*n*})>∈*R*; or *X* is *Yx*_{*n*}*y* (for some *n*) and <*f*(*x*_{*n*}),*a*>∈*R*; or *X* is *Yyy* and <*a*,*a*>∈*R*; or
-2. there is a formula function *Y* such that *X* is ¬*Y* and <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f*; or
-3. there are formula functions *Y* and *Z* such that *X* is (*Y*→*Z*) and either <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f* or <*A*, *a*, *R*> satisfies *Z* with respect to sequence *f*; or, finally,
-4. there is a formula function *Z* and a number *n* such that *X* is ∀*x*_{*n*}*Z* and every sequence *g* that assigns arbitrary values to the (original) variables of LAr and that differs from *f* at most in what it assigns to *x*_{*n*} is such that <*A*, *a*, *R*> satisfies *Z* with respect to *g*.
+1. (i) *X* is *Px*ₙ (for some *n*) and *f*(*x*<sub>*n*</sub>)∈*A*; or *X* is *Py* and *a*∈*A*; or (ii) *X* is *Yx*<sub>*n*</sub>*x*<sub>*m*</sub> (for some *m* and *n*) and <*f*(*x*<sub>*n*</sub>),*f*(*x*<sub>*m*</sub>)>∈*R*; or *X* is *Yyx*<sub>*n*</sub> (for some *n*) and <*a*,*f*(*x*<sub>*n*</sub>)>∈*R*; or *X* is *Yx*<sub>*n*</sub>*y* (for some *n*) and <*f*(*x*<sub>*n*</sub>),*a*>∈*R*; or *X* is *Yyy* and <*a*,*a*>∈*R*; or
+1. there is a formula function *Y* such that *X* is ¬*Y* and <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f*; or
+1. there are formula functions *Y* and *Z* such that *X* is (*Y*→*Z*) and either <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f* or <*A*, *a*, *R*> satisfies *Z* with respect to sequence *f*; or, finally,
+1. there is a formula function *Z* and a number *n* such that *X* is ∀*x*<sub>*n*</sub>*Z* and every sequence *g* that assigns arbitrary values to the (original) variables of LAr and that differs from *f* at most in what it assigns to *x*<sub>*n*</sub> is such that <*A*, *a*, *R*> satisfies *Z* with respect to *g*.
 
 [^tarski-1931]: Tarski, A., 1931. “Sur les ensembles définissables de nombres réels. I.”, *Fundamenta Mathematicae*, 17: 210–239.
 

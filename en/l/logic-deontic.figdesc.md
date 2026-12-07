@@ -26,11 +26,11 @@ A square with the four corners labeled in clockwise order as Obligatory, Impermi
 A hexagon with the corners labeled clockwise as
 
 1. $\OB p$
-2. $\IM p$
-3. $\NO p$
-4. $\OM p$
-5. $\PE p$
-6. $\OP p$
+1. $\IM p$
+1. $\NO p$
+1. $\OM p$
+1. $\PE p$
+1. $\OP p$
 
 Using the same legend as figure 2, the following lines connect each corner to all the others
 
@@ -59,9 +59,9 @@ Using the same legend as figure 2, the following lines connect each corner to al
 A square with the four corners labeled in clockwise order as
 
 1. All $x:p$
-2. No $x:p$
-3. Some $x:p$
-4. Some $x: \neg p$
+1. No $x:p$
+1. Some $x:p$
+1. Some $x: \neg p$
 
 Assuming the legend from figure 2 Implication lines connect corner 1 to corner 4 and corner 2 to corner 3. A Contraries line connects corners 1 and 2. A Subcontraries line connects corners 3 and 4. Contradictories lines connect corners 1 and 3 and also corners 2 and 4.
 
@@ -70,8 +70,8 @@ Assuming the legend from figure 2 Implication lines connect corner 1 to corner 4
 Three boxes containg respectively the phrases:
 
 1. All $x:p$
-2. Some $x: p$ & Some $x: \neg p$
-3. No $x: p$
+1. Some $x: p$ & Some $x: \neg p$
+1. No $x: p$
 
 The first and second are braced as “Some $x: p$”. The second and third are braced as “Some $x: \neg p$”.
 
@@ -80,11 +80,11 @@ The first and second are braced as “Some $x: p$”. The second and third are b
 A diagram of six boxes in a row. All boxes have a blue dot at the bottom and $A^i$ below.
 
 1. first box is labeled “$\OB p$:” and contains “All $p$”
-2. second box is labeled “$\PE p$:” and contains “Some $p$”
-3. third box is labeled “$\IM p$:” and contains “No $p$”
-4. fourth box is labeled “$\OM p$:” and contains “Some $\neg p$”
-5. fifth box is labeled “$\OP p$:” and contains “Some $p$ and Some $\neg p$”
-6. sixth box is labeled “$\NO p$:” and contains “All $p$ or No $p$”
+1. second box is labeled “$\PE p$:” and contains “Some $p$”
+1. third box is labeled “$\IM p$:” and contains “No $p$”
+1. fourth box is labeled “$\OM p$:” and contains “Some $\neg p$”
+1. fifth box is labeled “$\OP p$:” and contains “Some $p$ and Some $\neg p$”
+1. sixth box is labeled “$\NO p$:” and contains “All $p$ or No $p$”
 
 ### Figure 10 description
 
@@ -95,7 +95,7 @@ A vertical bar with three vertical dots below it. The top of the bar is labelled
 A diagram of two boxes in a row. All boxes have $R^i$ below.
 
 1. The first box has “NEC$p$;” above and “All $p$” inside.
-2. The second box has “POS$p$;” above and “Some $p$” inside.
+1. The second box has “POS$p$;” above and “Some $p$” inside.
 
 ### Figure 12 description
 
@@ -110,11 +110,11 @@ Two overlapping blue boxes. In the intersection of the two boxes is a blue dot. 
 Six pairs of two overlapping blue boxes. Below each pair is “$R^i$”. Each pair also has a blue dot in the intersection of the two boxes.
 
 1. first pair is labelled “$\OB p:$ DEM” and has the blue dot labelled “All $p$”.
-2. second pair is labelled “$\PE p:$ DEM” and has the blue dot labelled “Some $p$”.
-3. third pair is labelled “$\IM p:$ DEM” and has the blue dot labelled “No $p$”.
-4. fourth pair is labelled “$\OM p:$ DEM” and has the blue dot labelled “Some $\neg p$”.
-5. fifth pair is labelled “$\OP p:$ DEM” and has the blue dot labelled “Some $p$ and Some $\neg p$”.
-6. sixth pair is labelled “$\NO p:$ DEM” and has the blue dot labelled “All $p$ or No $p$”.
+1. second pair is labelled “$\PE p:$ DEM” and has the blue dot labelled “Some $p$”.
+1. third pair is labelled “$\IM p:$ DEM” and has the blue dot labelled “No $p$”.
+1. fourth pair is labelled “$\OM p:$ DEM” and has the blue dot labelled “Some $\neg p$”.
+1. fifth pair is labelled “$\OP p:$ DEM” and has the blue dot labelled “Some $p$ and Some $\neg p$”.
+1. sixth pair is labelled “$\NO p:$ DEM” and has the blue dot labelled “All $p$ or No $p$”.
 
 ## Long descriptions for some figures in the [supplement to Deontic Logic](logic-deontic.supplement.md)
 
@@ -123,8 +123,8 @@ Six pairs of two overlapping blue boxes. Below each pair is “$R^i$”. Each pa
 A graph of three dots: $i, j, k$.
 
 1. first dot is labelled $i$. There is the comment “So $\neg\OB(\OB p \rightarrow p)$”.
-2. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\OB p$ and $\neg(\OB p \rightarrow p)$”.
-3. third dot is labelled $k$ and has $p$ above it. There is no comment.
+1. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\OB p$ and $\neg(\OB p \rightarrow p)$”.
+1. third dot is labelled $k$ and has $p$ above it. There is no comment.
 
 An arrow points from dot $i$ to dot $j$ and another from dot $j$ to dot $k$. An arrow also points from dot $k$ back to itself.
 
@@ -133,8 +133,8 @@ An arrow points from dot $i$ to dot $j$ and another from dot $j$ to dot $k$. An 
 A graph of four dots: $i, j, k, l$. Similar to figure D.1.
 
 1. first dot is labelled $i$. There is the comment “So $\OB \OB p \rightarrow \OB p$ and $\neg\OB(\OB p \rightarrow p)$”.
-2. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\neg(\OB p \rightarrow p)$”.
-3. third dot is labelled $k$ and has $p$ above it. There is no comment.
-4. fourth dot is labelled $l$.
+1. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\neg(\OB p \rightarrow p)$”.
+1. third dot is labelled $k$ and has $p$ above it. There is no comment.
+1. fourth dot is labelled $l$.
 
 An arrow points from dot $i$ to dot $j$ and another from dot $j$ to dot $k$. An arrow also points from dot $k$ back to itself. In addition an arrow points from dot $i$ to dot $l$ and another from dot $l$ to dot $j$.

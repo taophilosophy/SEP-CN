@@ -284,7 +284,7 @@ Editions of the Original Text and Translations of *The Kuzari* from Arabic to En
 
 [^alfonso-2008]: Alfonso, Esperanza, 2008, *Islamic Culture through Jewish Eyes: Al-Andalus from the Tenth to the Twelfth Century*, New York: Routledge.
 
-[^amesbury-2022]: Amesbury, Richard, “Fideism”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = https://plato.stanford.edu/archives/sum2022/entries/fideism/.
+[^amesbury-2022]: Amesbury, Richard, “Fideism”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <https://plato.stanford.edu/archives/sum2022/entries/fideism/.>
 
 [^arieli-1988]: Arieli, Nahum, 1988, “Divine Light and Natural Light” (in Hebrew), *Jerusalem Studies in Jewish Thought*, 7: 103–126.
 
@@ -366,7 +366,7 @@ Editions of the Original Text and Translations of *The Kuzari* from Arabic to En
 
 [^silman-1995]: Silman, Yochanan, 1995, *Philosopher and Prophet: Judah Halevi, the Kuzari, and the Evolution of his Thought*, L. J. Schramm (tr.), Albany: State University of New York Press.
 
-[^vogt-2022]: Vogt, Katja, “Ancient Skepticism”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = https://plato.stanford.edu/archives/win2022/entries/skepticism-ancient/.
+[^vogt-2022]: Vogt, Katja, “Ancient Skepticism”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <https://plato.stanford.edu/archives/win2022/entries/skepticism-ancient/.>
 
 [^wasserstein-2007]: Wasserstein, David J., 2007, “The Khazars and the World of Islam,” in P. B. Golden, H. Ben-Shammai and A. Rona-Tas (eds.), *The World of the Khazars*: *New Perspectives*, Leiden and Boston: Brill, pp. 373–386.
 

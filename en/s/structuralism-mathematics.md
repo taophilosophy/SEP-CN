@@ -495,7 +495,7 @@ Research by Georg Schiemer on this project received funding from the European Re
 
 [^schiemer-2019]: Schiemer, Georg, and Wigglesworth, John, 2019: “The Structuralist Thesis Reconsidered”, *British Journal for the Philosophy of Science*, 70(4): 1201–1226, doi:10.1093/bjps/axy004
 
-[^schiemer-2023]: –––, 2023, “Structuralism and Informal Provability”, *Synthese*, 202:55, https://doi.org/10.1007/s11229-023-0427-4
+[^schiemer-2023]: –––, 2023, “Structuralism and Informal Provability”, *Synthese*, 202:55, <https://doi.org/10.1007/s11229-023-0427-4>
 
 [^shapiro-1983]: Shapiro, Stewart, 1983, “Mathematics and Reality”, *Philosophy of Science*, 50(4): 523–548. doi:10.1086/289138
 

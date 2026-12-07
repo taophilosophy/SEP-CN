@@ -305,7 +305,7 @@ However, critics contend that advocates of liberal eugenics assume that there ar
 
 [^desautels-1999]: DesAutels, Peggy, Margaret Battin and Larry May, 1999, *Praying for a Cure: When Medical and Religious Practices Conflict*, Lanham, MD: Rowman & Littlefield.
 
-[^dietz-2022]: Dietz, Elizabeth and Joel Michael Reynolds, 2022, “Reforming Informed Consent: On Disability and Genetic Counseling,” in *The Oxford Handbook of Genetic Counseling*, Michael Deem, Robin Grubs, and Emily Farrow, (eds), New York: Oxford University Press, Forthcoming, available at SSRN: https://ssrn.com/abstract=3819367.
+[^dietz-2022]: Dietz, Elizabeth and Joel Michael Reynolds, 2022, “Reforming Informed Consent: On Disability and Genetic Counseling,” in *The Oxford Handbook of Genetic Counseling*, Michael Deem, Robin Grubs, and Emily Farrow, (eds), New York: Oxford University Press, Forthcoming, available at SSRN: <https://ssrn.com/abstract=3819367.>
 
 [^dresser-1996]: Dresser, Rebecca, 1996, “Long Term Contraceptives in the Criminal Justice System”, in *Coerced Contraception? Moral and Policy Challenges of Long Acting Birth Control*, Ellen H. Moskowitz and Bruce Jennings (eds), Washington DC: Georgetown University Press.
 

@@ -135,7 +135,7 @@ These two notions of necessity, they argue, help explain some of Saul Kripke’s
 Davies and Humberstone also suggest that the 2D modal operator ‘Actually’ might help analyze certain referring expressions in natural language. In particular, they focus on Evans’ (1982) notion of a ‘descriptive name’ (a name whose reference is fixed by a description) and on natural kind terms. Suppose the following definitions capture the semantic rules governing the relevant expressions in natural language:
 
 1. Julius $=_{df}$ the actual inventor of the zip.
-2. Water $=_{df}$ the actual chemical kind to which that liquid belongs which falls from clouds, flows in rivers, is drinkable, colorless, odorless, etc.
+1. Water $=_{df}$ the actual chemical kind to which that liquid belongs which falls from clouds, flows in rivers, is drinkable, colorless, odorless, etc.
 
 If such analyses are correct, then the semantics for ‘actually’ will allow us to explain why ‘Julius invented the zip’ is contingent and apriori and ‘water = H₂O’ is necessary aposteriori.[^note-8] [See the entries on [names](../n/names.md) and [descriptions](../d/descriptions.md). For a survey of other philosophical applications of the 2D framework in modal logic see (Humberstone 2004)[^humberstone-2004].]
 
@@ -150,7 +150,7 @@ In the previous sections, we considered applications of the 2D framework that se
 According to the philosophical tradition, to know the meaning of a subsentential expression like ‘bachelor’ is to implicitly grasp a criterion that determines exactly which individuals count as bachelors in any possible situation. (Accounts of meaning broadly along these lines were advanced by Plato, Descartes, Locke, Hume, Frege, Russell, Carnap, and many others.) On the traditional account, speakers’ implicit grasp of a criterion plays two key theoretical roles:
 
 1. Semantic competence: Two speakers (or one speaker on two occasions) share the same meaning just in case they associate the very same criterion with their expressions.
-2. Reference determination: The criterion a speaker currently associates with an expression determines which things fall into its extension in every possible situation.
+1. Reference determination: The criterion a speaker currently associates with an expression determines which things fall into its extension in every possible situation.
 
 The first claim requires that speakers who share the same meaning must share a criterion for identifying the reference; while the second requires that this criterion be veridical. If this traditional account of meaning is correct, then one can make one’s own meanings explicit by engaging in *apriori conceptual analysis*. Such conceptual analysis allows you to determine what exactly it takes to count as a bachelor in any possible world; and it allows you to specify what exactly someone must be prepared to accept in order to genuinely agree or disagree about bachelors.
 
@@ -245,7 +245,7 @@ Chalmers has developed an influential anti-physicalist argument along these line
 Any interpretation of the 2D framework must answer the following two questions:
 
 1. What is the nature of the worlds to be considered as actual?
-2. What is the principle for determining an expression’s extension relative to worlds considered as actual?
+1. What is the principle for determining an expression’s extension relative to worlds considered as actual?
 
 But the rationalist project imposes specific constraints on how these questions are answered. To vindicate the “golden triangle”, the rationalist must identify a way of mapping an individual speaker’s understanding of particular expressions onto possible worlds that affords apriori access to the entire space of possibility. This is not a trivial requirement: standard ways of interpreting the 2D framework cannot vindicate the rationalist project. However Chalmers has developed a distinctive “epistemic” interpretation of the 2D framework that he believes can establish the relevant constitutive links between meaning, apriority and possibility (2004, 2006a).
 
@@ -276,8 +276,8 @@ Unlike the contextualist approach, therefore, the epistemic assignment principle
 There is further work to do in spelling out Chalmers’ E2D framework in such a way as to vindicate his rationalist project. One way to think about the rationalist project is as a combination of the following theses:
 
 1. Semantic foundationalism holds that there is a canonical level of description that affords transparent epistemic access to an objective space of apriori possibilities – i.e. ways the world might be for all that can be known independently of all experience.
-2. Meaning rationalism holds that implicit conceptual competence puts one in a position to conclusively know the applicability conditions of one’s words relative to every such scenario considered as actual.
-3. Modal rationalism holds that the space of apriori epistemic possibility is a failsafe guide to the space of metaphysical possibility: there are no modal illusions when scenarios or worlds are described in canonical terms
+1. Meaning rationalism holds that implicit conceptual competence puts one in a position to conclusively know the applicability conditions of one’s words relative to every such scenario considered as actual.
+1. Modal rationalism holds that the space of apriori epistemic possibility is a failsafe guide to the space of metaphysical possibility: there are no modal illusions when scenarios or worlds are described in canonical terms
 
 Together, 1 and 2 constitute a sort of semantic reductionism: the meaning of any ordinary language expression is reduced to the meanings of the base vocabulary via the epistemic exercise of considering scenarios as actual and worlds as counterfactual. And 3 ensures that this epistemic exercise is an accurate guide to metaphysical possibility. Chalmers’ Core Thesis is meant to capture this tight relationship between grasp of meaning, apriori reflection, and metaphysical possibility.
 
@@ -518,7 +518,7 @@ Many thanks to David Chalmers, Lloyd Humberstone, Frank Jackson, Robert Stalnake
 
 [^byrne-1999]: Byrne, A., 1999, “Cosmic Hermeneutics”, *Philosophical Perspectives*, 13: 347–384.
 
-[^byrne-2001]: –––, 2001, “Chalmers on Epistemic Content”, *SOFIA conference on Metaphysics of Mind*: URL $= \lt$http://web.mit.edu/abyrne/www/Epistemic.pdf$\gt$.
+[^byrne-2001]: –––, 2001, “Chalmers on Epistemic Content”, *SOFIA conference on Metaphysics of Mind*: URL $= \lt$<http://web.mit.edu/abyrne/www/Epistemic.pdf$\gt$.>
 
 [^byrne-2006]: Byrne, A. and J. Pryor, 2006, “Bad Intensions”, in *Two-Dimensional Semantics: Foundations and Applications*, M. Garcia-Carpintero and J. Macia (eds.), Oxford: Oxford University Press, pp. 38–54.
 
@@ -772,7 +772,7 @@ Many thanks to David Chalmers, Lloyd Humberstone, Frank Jackson, Robert Stalnake
 
 [^soames-2005]: Soames, S., 2005, *Reference and Description: The Case against Two-Dimensionalism*, Princeton: Princeton University Press.
 
-[^soames-2006a]: –––, 2006a, “Reply to Critics of *Reference and Description*”, *Central Division Meetings of the American Philosophical Association*: URL $= \lt$http://www-rcf.usc.edu/${\sim}$soames/replies/Rep_Chicago.pdf$\gt$.
+[^soames-2006a]: –––, 2006a, “Reply to Critics of *Reference and Description*”, *Central Division Meetings of the American Philosophical Association*: URL $= \lt$<http://www-rcf.usc.edu/${\sim}$soames/replies/Rep_Chicago.pdf$\gt$.>
 
 [^soames-2006b]: –––, 2006b, “Understanding Assertion”, in *Content and Modality: Themes from the Philosophy of Robert Stalnaker*, J. Thomson and A. Byrne (eds.), Oxford: Clarendon Press, pp. 222–250.
 

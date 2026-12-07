@@ -6,7 +6,7 @@ Curriculum Vitae -- Roberto Torretti
 
 ## Roberto Torretti Curriculum Vitæ
 
-*Postal Address*: Luis Matte Larrain 657, Santiago, CHILE 7600187 *Phone*: (569) 72706212 *Birthdate*: February 15, 1930 *Electronic Mail*: roberto.torretti@gmail.com
+*Postal Address*: Luis Matte Larrain 657, Santiago, CHILE 7600187 *Phone*: (569) 72706212 *Birthdate*: February 15, 1930 *Electronic Mail*: <roberto.torretti@gmail.com>
 
 ### Education
 
@@ -57,10 +57,10 @@ Philosophy of mathematics, especially 19th century geometry
 * *Philosophy of Geometry from Riemann to Poincaré.* Dordrecht: D. Reidel Publishing Co., 1978. xiii + 458 pp. Corrected reprint. Dordrecht: D. Reidel Publishing Co., 1984. xiii+458 pp.
 * *Relativity and Geometry.* Oxford: Pergamon Press, 1983. xi + 395 pp. Corrected reprint. New York: Dover, 1996. xiv + 395 pp.
 * *Creative Understanding: Philosophical Reflections on Physics.* Chicago: The University of Chicago Press, 1990. xvi + 369 pp.
-* (With Carla Cordua) *Variedad en la Razón: Ensayos sobre Kant.* Rio Piedras: Editorial de la Universidad de Puerto Rico, 1992. x + 248 pp. Available in searchable PDF format at http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-).
-* *La geometría del universo y otros ensayos de filosofía natural.* Mérida: Consejo de Publicaciones de la Universidad de los Andes, 1994. x + 296 pp. Available in searchable PDF format at http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-).
+* (With Carla Cordua) *Variedad en la Razón: Ensayos sobre Kant.* Rio Piedras: Editorial de la Universidad de Puerto Rico, 1992. x + 248 pp. Available in searchable PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-).>
+* *La geometría del universo y otros ensayos de filosofía natural.* Mérida: Consejo de Publicaciones de la Universidad de los Andes, 1994. x + 296 pp. Available in searchable PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-).>
 * *Sophocles' Philoctetes.* Text and Commentary. Bryn Mawr, PA: Thomas Library, Bryn Mawr College, 1997. 94 pp. (Bryn Mawr Greek Commentaries).
-* *El Paraíso de Cantor: La tradición conjuntista en la filosofía matemática.* Santiago de Chile: Editorial Universitaria, 1998. xiv + 589 pp. Available in searchable PDF format at http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)
+* *El Paraíso de Cantor: La tradición conjuntista en la filosofía matemática.* Santiago de Chile: Editorial Universitaria, 1998. xiv + 589 pp. Available in searchable PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)>
 * *The Philosophy of Physics.* New York: Cambridge University Press, 1999. xv + 512 pp.
 * (With Jesús Mosterín) *Diccionario de lógica y filosofía de la ciencia.* Madrid: Alianza Editorial, 2002. 670 pp. Second revised edition, 2010. 692 pp.
 * *Relatividad y espaciotiempo.* Santiago de Chile: RIL editores, 2003. 276 pp.
@@ -148,17 +148,17 @@ Philosophy of mathematics, especially 19th century geometry
 * "El »observador« en la fisica del siglo XX". In: Francisco José Ramos, ed., *Hacer: Pensar. Colección de escritos filosóficos*, Rio Piedras: Editorial de la Universidad de Puerto Rico, 1994, pp. 581-610.
 * "Einstein's luckiest thought". In: Jarrett Leplin, ed. *The Creation of Ideas in Physics.* Dordrecht: Kluwer, 1995, pp. 89-96.
 * "Realismo cientifico y ciencia real". *Theoria*, XI.26: 29-43 (1996).
-* "Las analogías de la experiencia de Kant y la filosofía de la física". *Anales de la Universidad de Chile*, Sexta Serie, 4: 77-96 (1996). Available in PDF format at http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)
-* "Ruptura y continuidad en la historia de la física". *Revista de Filosofía* (Chile), 49/50: 29-44 (1997). Available in PDF format at http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-).
+* "Las analogías de la experiencia de Kant y la filosofía de la física". *Anales de la Universidad de Chile*, Sexta Serie, 4: 77-96 (1996). Available in PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)>
+* "Ruptura y continuidad en la historia de la física". *Revista de Filosofía* (Chile), 49/50: 29-44 (1997). Available in PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-).>
 * "From Physics to Metaphysics". *Studies in the History and Philosophy of Modern Physics.* 28: 291-298 (1997).
 * "On Relativity, Time-Reckoning, and the Topology of Time Series", in Jeremy Butterfield, ed., *The Arguments of Time.* Oxford: Published for the British Academy by Oxford University Press, 1999. Pp. 66-82.
 * "Spacetime Models for the World". *Studies in the History and Philosophy of Modern Physics*, 31: 171-186 (2000).
 * "Gravity as Spacetime Curvature". *Physics in Perspective*, 2: 118-134 (2000).
 * "»Scientific Realism« and Scientific Practice". In: Evandro Agazzi and Massimo Pauri, eds., *The Reality of the Unobservable: Observability, Unobservability and their Impact on the Issue of Scientific Realism*, Dordrecht: Kluwer, 2000. Pp. 113-122.
-* "El concepto de probabilidad". *Diálogos*, 81: 407-447 (2003). Available in PDF format at http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)
+* "El concepto de probabilidad". *Diálogos*, 81: 407-447 (2003). Available in PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)>
 * "Intuición pura". In César Ojeda & Alejandro Ramírez, eds., *El sentimiento de lo humano en la ciencia, la filosofía y las artes: Homenaje al Profesor Félix Schwartzmann Turkenich*. Santiago: Editorial Universitaria, 2004. Pp. 111–134.
 * "Conocimiento discursivo". In *Doctor honoris causa Roberto Torretti*, Barcelona: Universitat Autònoma de Barcelona, 2005. Pp. 13–27. Reprinted in *Revista UDP*, Nº 2: 67-72 (2005).
-* "Can science advance effectively through philosophical criticism and reflection?", http://philsci-archive.pitt.edu/archive/00002875/ (2006).
+* "Can science advance effectively through philosophical criticism and reflection?", <http://philsci-archive.pitt.edu/archive/00002875/> (2006).
 * "Causalidad, intervención y determinismo". *Diálogos*, 87: 217–222 (2006).
 * "The problem of time's arrow historico-critically reexamined". *Studies in the History and Philosophy of Modern Physics*, 38: 732–756 (2007).
 * "‘Rod contraction’ and ‘clock retardation’: Two harmless misnomers?". In: Fabio Minazzi, ed., *Filosofia, scienza e bioetica nel dibattito contemporaneo: Studi internazionali in onore di Evandro Agazzi*, Roma: Istituto Poligrafico e Zecca dello Stato, 2007. Pp. 1029-1039.

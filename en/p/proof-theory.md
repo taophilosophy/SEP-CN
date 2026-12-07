@@ -83,7 +83,7 @@ Now we are considering the syntactic translation *τ* from the common language o
 Theorem 1.2
 
 1. **PA** proves the equivalence of *A* and $\tau(A)$ for any formula *A*.
-2. If **PA** proves *A*, then **HA** proves $\tau(A)$.
+1. If **PA** proves *A*, then **HA** proves $\tau(A)$.
 
 For atomic sentences like $1\ne 1$ the translation *τ* is clearly the identity, and the provability of $1\ne 1$ in **PA** would imply its provability in **HA**. Thus, **PA** is consistent relative to **HA**. This result is technically of great interest and had a profound effect on the perspective concerning the relationship between finitism and intuitionism: finitist and intuitionist mathematics were considered as co-extensional; this theorem showed that intuitionist mathematics is actually stronger than finitist mathematics. Thus, if the intuitionist standpoint is taken to guarantee the soundness of **HA**, then it guarantees the consistency of **PA**. The corresponding connection between classical and intuitionist logic had been established already by Kolmogorov (1925)[^kolmogorov-1925] who not only formalized intuitionist logic but also observed the translatability of classical into intuitionist logic. His work, though, seems not to have been noticed at the time or even in 1932, when Gentzen and Gödel established their result for classical and intuitionist arithmetic.
 
@@ -221,7 +221,7 @@ $$\forall x,y\in A\,[{x\prec y}\lor {x=y}\lor {y\prec x}])$$
 
 is a *well-ordering* if every non-empty subset *X* of *A* contains a $\prec$-least element, i.e.,
 
-$$(\exists u\in X)(\forall y\in X)[{u\prec y}\lor {u=y}].$$
+$$(\exists u\in X)(\forall y\in X)\[{u\prec y}\lor {u=y}].$$
 
 The elements of a well-ordering $(A,\prec)$ can be divided into three types. Since *A* is non-empty there is a least element with respect to $\prec$ which is customarily denoted by 0 or $0_A$. Then there are elements $a\in A$ such that there exists $b\prec a$ but there is no *c* between *b* and *a*. These are the successor elements of *A*, with *a* being the successor of *b*. An element $c\in A$ such that $0\prec c$ and for all $b\prec c$ there exists $d\in A$ with $b\prec d\prec c$ is said to be a limit element of *A*.
 
@@ -252,8 +252,8 @@ $$ \bbA = \langle A,g_1,\ldots,g_n,\prec\rangle $$
 is a *computable* (or *recursive*) *representation* of $\frakA$ if the following conditions hold:
 
 1. $A\subseteq\bbN$ and *A* is a computable set.
-2. $\prec$ is a computable total ordering on *A* and the functions $g_i$ are computable.
-3. $\frakA \cong\bbA$, i.e., the two structures are isomorphic.
+1. $\prec$ is a computable total ordering on *A* and the functions $g_i$ are computable.
+1. $\frakA \cong\bbA$, i.e., the two structures are isomorphic.
 
 Theorem 3.3 (Cantor 1897)[^cantor-1897] For every ordinal $\beta>0$ there exist unique ordinals $\beta_0\geq\beta_1\geq\dots\geq\beta_n$ such that
 
@@ -380,11 +380,11 @@ In section 3.2 we described Gentzen’s considerations; in section 4.2 we discus
 A particularly appealing idea is to pursue Hilbert’s program relative to a constructive point of view and determine which parts of classical mathematics are demonstrably consistent relative to that standpoint (see Rathjen 2009 for pursuing this with regard to Martin-Löf type theory)[^rathjen-2009]. As one would suspect, there are differing “schools” of constructivism and different layers of constructivism. Several frameworks for developing mathematics from such a point of view have been proposed. Some we will refer to in this article (arguably the most important) are:
 
 1. Arithmetical Predicativism.
-2. Theories of higher type functionals.
-3. Takeuti’s “Hilbert-Gentzen finitist standpoint”.
-4. Feferman’s explicit mathematics.
-5. Martin-Löf’s intuitionistic type theory.
-6. Constructive set theory (Myhill, Friedman, Beeson, Aczel).
+1. Theories of higher type functionals.
+1. Takeuti’s “Hilbert-Gentzen finitist standpoint”.
+1. Feferman’s explicit mathematics.
+1. Martin-Löf’s intuitionistic type theory.
+1. Constructive set theory (Myhill, Friedman, Beeson, Aczel).
 
 At this point we will just give a very rough description of these foundational views. A few more details, especially about their scope on a standard scale of theories and proof-theoretic ordinals, will be provided at the very end of section 5.3.
 
@@ -417,11 +417,11 @@ Among the proposals for extending finitist methods put forward in his 1938 lectu
 Definition 4.1 ${T}$ has a many-sorted language in that each terms is assigned a type. Type (symbols) are generated from 0 by the rule: If *σ* and *τ* are types then so is $\sigma\to\tau$. Intuitively the ground type 0 is the type of natural numbers. If *σ* and *τ* are types that are already understood then $\sigma\to\tau$ is a type whose objects are considered to be functions from objects of type *σ* to objects of type *τ*. In addition to variables $x^{\tau},y^{\tau},z^{\tau},\ldots$ for each type *τ*, the language of ${T}$ has special constants 0, $\rsuc$, $\rK_{\sigma,\tau}$, $\rS_{\rho,\sigma,\tau}$, and $\rR_{\sigma}$ for all types $\rho,\sigma,\tau$. The meaning of these constants is explained by their defining equations. $\rK_{\sigma,\tau}$ and $\rS_{\rho,\sigma,\tau}$ are familiar from combinatory logic which was introduced by Schönfinkel in 1924 and became more widely known through Curry’s work (1930). 0 plays the role of the first natural number while $\rsuc$ embodies the successor function on objects of type 0. The constants $\rR_{\sigma}$, called *recursors*, provide the main vehicle for defining functionals by recursion on $\bbN$. Term formation starts with constants and variables, and if *s* and *t* are terms of type $\sigma\to\tau$ and *σ*, respectively, then $s(t)$ is a term of type *τ*. To increase readability we shall write $t(r,s)$ instead of $(t(r))(s)$ and $t(r,s,q)$ instead of $(t(r,s))(q)$ etc. Also $\rsuc(t)$ will be shortened to $t'$. The defining axioms for the constants are the following:[^note-17]
 
 1. $\neg t'=0$
-2. $t'=r'\to t=r$
-3. $\rK_{\sigma,\tau}(s,t)=s$
-4. ${\rS}_{\rho,\sigma,\tau}(r,s,t)= (r(t))(s(t))$
-5. $\rR_{\sigma}(f,g,0) = f$
-6. $\rR_{\sigma}(f,g,n')= g(n,\rR_{\sigma}(f,g,n)).$
+1. $t'=r'\to t=r$
+1. $\rK_{\sigma,\tau}(s,t)=s$
+1. ${\rS}_{\rho,\sigma,\tau}(r,s,t)= (r(t))(s(t))$
+1. $\rR_{\sigma}(f,g,0) = f$
+1. $\rR_{\sigma}(f,g,n')= g(n,\rR_{\sigma}(f,g,n)).$
 
 The axioms of ${T}$ consist of the above defining axioms, equality axioms and axioms for propositional logic. Inference rules are modus ponens and the induction rule
 
@@ -530,9 +530,9 @@ Kleene uses ${\rsuc}(a)\coloneqq 2^a$ as notations for successor ordinals and an
 The class ${\cO}$ of ordinal notations, the partial ordering relation $\relLTcO$ between such notations, and the ordinal ${\mid}{a}{\mid}$ denoted by $a\in {\cO}$ are defined simultaneously as follows:
 
 1. $0\in{\cO}$, and ${\mid}{0}{\mid} =0$.
-2. If $a\in{\cO}$ then ${\rsuc}(a)\in{\cO}$, $a \relLTcO {\rsuc}(a)$ and ${\lvert {\rsuc}(a)\rvert}={\lvert a\rvert}+1$.
-3. If *e* is an index of a total recursive function and ${\{e\}(n)} \relLTcO{\{e\}(n+1)}$ holds for all $n\in{\bbN}$, then ${\rlim}(e)\in{\cO}$, and ${\lvert {\rlim}(e)\rvert}=\sup\{{\lvert {\{e\}(n)}\rvert}\mid n\in{\bbN}\}$.
-4. If $a \relLTcO b$ and $b \relLTcO c$ then $a \relLTcO c$.
+1. If $a\in{\cO}$ then ${\rsuc}(a)\in{\cO}$, $a \relLTcO {\rsuc}(a)$ and ${\lvert {\rsuc}(a)\rvert}={\lvert a\rvert}+1$.
+1. If *e* is an index of a total recursive function and ${\{e\}(n)} \relLTcO{\{e\}(n+1)}$ holds for all $n\in{\bbN}$, then ${\rlim}(e)\in{\cO}$, and ${\lvert {\rlim}(e)\rvert}=\sup\{{\lvert {\{e\}(n)}\rvert}\mid n\in{\bbN}\}$.
+1. If $a \relLTcO b$ and $b \relLTcO c$ then $a \relLTcO c$.
 
 The first ordinal *τ* such that there is no recursive well-ordering of order type *τ* is usually denoted by $\omega^{CK}$ in honor of Church and Kleene. It can be shown for the above definition of ${\cO}$ that the recursive ordinals are exactly those that have a notation in ${\cO}$.
 
@@ -614,9 +614,9 @@ It entails of course the special case that $\bRA^* \stile{\alpha}{\omega^\nu} \G
 Theorem 5.9
 
 1. $\lvert (\Pi^1_0{\Hy}\bCA)_0\rvert =\varepsilon_0$.
-2. $\lvert (\Pi^1_0{\Hy}\bCA)\rvert = \varphi_2(0)=\varepsilon_{\varepsilon_0}$.
-3. $\lvert (\Delta^1_1{\Hy}\bCR)\rvert = {\varphi}_{\omega}(0)$.
-4. $\lvert (\Delta^1_1{\Hy}\bCA)\rvert = \lvert (\Sigma^1_1{\Hy}\bAC)\rvert = {\varphi}_{\varepsilon_0}(0)$.
+1. $\lvert (\Pi^1_0{\Hy}\bCA)\rvert = \varphi_2(0)=\varepsilon_{\varepsilon_0}$.
+1. $\lvert (\Delta^1_1{\Hy}\bCR)\rvert = {\varphi}_{\omega}(0)$.
+1. $\lvert (\Delta^1_1{\Hy}\bCA)\rvert = \lvert (\Sigma^1_1{\Hy}\bAC)\rvert = {\varphi}_{\varepsilon_0}(0)$.
 
 For the definitions of the theories in this theorem, see end of section 5.1. To obtain the results about theories in (iii) and (iv) it is somewhat easier to first reduce them to systems of the form $(\Pi^0_1{\Hy}\bCA)_{<\rho}$ as the latter have a straightforward interpretation in ${{\bRA}}^*$. Reductions of $(\Delta^1_1{\Hy}\bCR)$ to $(\Pi^0_1{\Hy}\bCA)_{<\omega^{\omega}}$ and of $(\Sigma^1_1{\Hy}\bAC)$ to $(\Pi^0_1{\Hy}\bCA)_{<\varepsilon_0}$ are due to Feferman (1964)[^feferman-1964] and Friedman (1970)[^friedman-1970], respectively.[^note-25]
 
@@ -633,8 +633,8 @@ The proof-theoretic strength of $\RCA_0$ is weaker than that of **PA** while $\A
 Theorem 5.10
 
 1. $\lvert \RCA_0\rvert =\lvert \WKL_0\rvert =\omega^{\omega}$.
-2. $\lvert \ACA_0\rvert =\varepsilon_0$.
-3. $\lvert \ATR_0\rvert =\Gamma_0$.
+1. $\lvert \ACA_0\rvert =\varepsilon_0$.
+1. $\lvert \ATR_0\rvert =\Gamma_0$.
 
 $\lvert (\bPi^1_1\Hy\bCA)_0\rvert$, however, eludes expression in the ordinal representations introduced so far. This will require the much stronger representation to be introduced in Definition 5.11.
 
@@ -723,10 +723,10 @@ Theorem 5.12 played an important role in determining the exact strength of some 
 Theorem 5.13
 
 1. $\lvert (\Pi^1_1{\Hy}\bCA)_0\rvert = \lvert \bID_{<\omega}\rvert =\psi_{\sOmega_1}(\Omega_{\omega})$
-2. $\lvert (\Pi^1_1{\Hy}\bCA)\rvert =\psi_{\sOmega_1}(\Omega_{\omega}\cdot\varepsilon_0)$
-3. $\lvert (\Pi^1_1{\Hy}\bCA)+{{\BI}}\rvert =\lvert \bID_{\omega}\rvert =\psi_{\sOmega_1}(\varepsilon_{\sOmega_{\omega}+1})$
-4. $\lvert (\Delta^1_2{\Hy}\bCR)\rvert = \psi_{\sOmega_1}(\Omega_{\omega^{\omega}})$
-5. $\lvert (\Delta^1_2{\Hy}\bCA)\rvert = \psi_{\sOmega_1}(\Omega_{\varepsilon_0})$
+1. $\lvert (\Pi^1_1{\Hy}\bCA)\rvert =\psi_{\sOmega_1}(\Omega_{\omega}\cdot\varepsilon_0)$
+1. $\lvert (\Pi^1_1{\Hy}\bCA)+{{\BI}}\rvert =\lvert \bID_{\omega}\rvert =\psi_{\sOmega_1}(\varepsilon_{\sOmega_{\omega}+1})$
+1. $\lvert (\Delta^1_2{\Hy}\bCR)\rvert = \psi_{\sOmega_1}(\Omega_{\omega^{\omega}})$
+1. $\lvert (\Delta^1_2{\Hy}\bCA)\rvert = \psi_{\sOmega_1}(\Omega_{\varepsilon_0})$
 
 The next challenge after $(\Delta^1_2{\Hy}\bCA)$ was posed by the theory $(\Delta^1_2{\Hy}\bCA)+{{\BI}}$. Its treatment not only required a considerably stronger ordinal representation system but also coincided with a shift away from $\cL_2$ theories and theories of iterated inductive definitions to a direct proof-theoretic treatment of set theories. Pioneering work on the proof theory of set theories is mainly due to Jäger (1980, 1982)[^jäger-1980][^jäger-1982][^jäger-1982-2]. The analysis of $(\Delta^1_2{\Hy}\bCA)+{{\BI}}$ in Jäger & Pohlers 1982 provides a particularly nice application of this new approach which has been called *admissible proof theory*, owing to its concern with theories extending Kripke-Platek set theory by axioms asserting the existence of admissible sets (for some details see Appendix D.1).
 
@@ -866,7 +866,7 @@ He added that this remark contains his “main argument against the claims of Hi
 
 [^note-33]: Proof-theoretic studies play an important role in areas such as temporal and modal logics with applications to software verification. Linear logic and the other substructural logics are being used successfully in linguistics. Here the computational aspects of the logics are important, and the development of proof systems for such logics aims to find systems that are both expressive and efficient. Our list of “Related Entries” below points the interested reader to information concerning these logics and their applications.
 
-[^note-34]: The best-known systems are Coq, Isabel, HOL, and the more recent theorem prover Lean. Sieg has developed with collaborators and students the system AProS; see www.phil.cmu.edu/projects/apros.
+[^note-34]: The best-known systems are Coq, Isabel, HOL, and the more recent theorem prover Lean. Sieg has developed with collaborators and students the system AProS; see <www.phil.cmu.edu/projects/apros.>
 
 ### Notes to Appendix A
 
@@ -956,7 +956,7 @@ If we try to achieve such a reduction to logic, Hilbert says at the very end of 
 
 [^avigad-2007]: Avigad, Jeremy and Richard Zach, 2007, “The Epsilon Calculus”, *Stanford Encyclopedia of Philosophy* (Fall 2007), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2007/entries/epsilon-calculus/](../e/epsilon-calculus.md)>
 
-[^awodey-2012]: Awodey, Steve, 2012, “Homotopy Type Theory and Univalent Foundations”, Slides from a talk at Carnegie Mellon, March 2012. [[ Awodey 2012 available online](https://www.andrew.cmu.edu/user/awodey/hott/CMUslides.pdf)]
+[^awodey-2012]: Awodey, Steve, 2012, “Homotopy Type Theory and Univalent Foundations”, Slides from a talk at Carnegie Mellon, March 2012. [[Awodey 2012 available online](https://www.andrew.cmu.edu/user/awodey/hott/CMUslides.pdf)]
 
 [^bachmann-1950]: Bachmann, Heinz, 1950, “Die Normalfunktionen und das Problem der ausgezeichneten Folgen von Ordinalzahlen”, *Vierteljahrsschrift der Naturforschenden Gesellschaft Zürich*, 95(2): 115–147. [[Bachmann 1950 available online](http://www.ngzh.ch/archiv/1950_95/95_2/95_14.pdf)]
 

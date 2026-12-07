@@ -80,7 +80,7 @@ After the condemnation, Italos disappeared from the public sphere. Yet his legac
 
 ## Related Entries
 
-[Plato ](../p/plato.md) | [Ammonius](../a/ammonius.md) | [Aristotle](../a/aristotle.md) | [Byzantine Philosophy](../b/byzantine-philosophy.md) | [Neoplatonism](../n/neoplatonism.md) | [Origen](../o/origen.md) | [Petrizi, Joane](../j/joane-petrizi.md) | [Philoponus](../p/philoponus.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plotinus](../p/plotinus.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [universals: the medieval problem of](../u/universals-medieval.md)
+[Plato](../p/plato.md) | [Ammonius](../a/ammonius.md) | [Aristotle](../a/aristotle.md) | [Byzantine Philosophy](../b/byzantine-philosophy.md) | [Neoplatonism](../n/neoplatonism.md) | [Origen](../o/origen.md) | [Petrizi, Joane](../j/joane-petrizi.md) | [Philoponus](../p/philoponus.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plotinus](../p/plotinus.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 ### Acknowledgments
 

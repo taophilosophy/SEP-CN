@@ -172,7 +172,7 @@ Paine was vehemently attacked in his own lifetime—if the scurrilous biography 
 
 [^aldridge-1984]: –––, 1984, *Thomas Paine’s American Ideology*, Cranbury, NJ: Associated University Presses.
 
-[^anderson-2016]: Anderson, E., 2016, ‘Common Property: How Social Insurance Became Confused with Socialism’, *Boston Review*, July 25. [ [Anderson 2016 available online]](https://www.bostonreview.net/articles/elizabeth-anderson-social-insurance-thomas-paine-friedrich-hayek/)
+[^anderson-2016]: Anderson, E., 2016, ‘Common Property: How Social Insurance Became Confused with Socialism’, *Boston Review*, July 25. [[Anderson 2016 available online]](https://www.bostonreview.net/articles/elizabeth-anderson-social-insurance-thomas-paine-friedrich-hayek/)
 
 [^armytage-1951]: Armytage, W. H. G., 1951, ‘Thomas Paine and the Walkers: An early episode in Anglo-American cooperation’, *Pennsylvania History*, 18: 16–30
 

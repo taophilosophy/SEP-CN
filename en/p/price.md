@@ -167,7 +167,7 @@ Many under the influence of Sellars might object to Price’s notion of the give
 Price’s (1969: 50–71) later developments of knowledge-by-acquaintance take it to be knowledge of items, say a place, a person, or something abstract like a poem, which we ascribe in the form “*S* knows *X*” (1969: 47–63). Such knowledge requires two things (1969: 55):
 
 1. the subject has encountered the item *X* (“first-handedness”), and
-2. the subject has familiarised themselves through their encounters with *X* (familiarity).
+1. the subject has familiarised themselves through their encounters with *X* (familiarity).
 
 Price then argues that we are not acquainted with sense-data or experiences (1969: 57–60), because, being so fleeting, subjects cannot familiarise themselves with them (1969: 58f). Whether this undermines the support for Price’s being a target of Sellars’ (1956 [1997]) criticism is debatable. What are basic and given (though after 1960 he no longer uses these words) are ordinary persisting objects and their properties, known through acquaintance, that is, in a first-hand, familiarised way. (In 1932: 63, however, he follows other sense-data theorists in rejecting this: “I am not acquainted with an actual instance of tableness”, thus not with actual tables; see also 1927: 110). This acquaintance is more fundamental than knowledge from sense-data and grounds knowledge-by-description, on pain of the latter “not deserv[ing] the name of knowledge, not even of reasonable belief … [and] hav[ing] no relation to reality” (1969: 68; Price [1936: *passim*] similarly attacks the coherence theory of truth; for discussion: Kneale 1996: vi; Robinson 1972: *passim* criticises Price’s notion of corrigibility)[^kneale-1996][^robinson-1972].
 
@@ -475,8 +475,8 @@ Price was clearly a major figure during his life-time. Although his influence se
 
 ## Other Internet Resources
 
-* [Price’s main books are available to borrow online via the Internet Archive ](https://archive.org/search?query=Henry+Habberley+Price)
-* [PhilPapers lists Price’s works ](https://philpapers.org/s/h.%20h.%20price)
+* [Price’s main books are available to borrow online via the Internet Archive](https://archive.org/search?query=Henry+Habberley+Price)
+* [PhilPapers lists Price’s works](https://philpapers.org/s/h.%20h.%20price)
 * [PhilPapers list of 20th Century Philosophers](https://philpapers.org/browse/20th-century-philosophy)
 
 ## Related Entries

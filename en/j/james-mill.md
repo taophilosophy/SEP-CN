@@ -193,7 +193,7 @@ Although right in one respect, Barry’s and Ryan’s reassessments are rather w
 ## Other Internet Resources
 
 * [Works of James Mill](http://oll.libertyfund.org/people/james-mill), available at Online Library of Liberty (oll.libertyfund.org).
-* [James Mill’s ](https://arts.st-andrews.ac.uk/intellectualhistory/exhibits/show/mill-cpb/intro)*[Commonplace Books](https://arts.st-andrews.ac.uk/intellectualhistory/exhibits/show/mill-cpb/intro)*, available at Intellectual History Archive of the University of St. Andrews
+* [James Mill’s](https://arts.st-andrews.ac.uk/intellectualhistory/exhibits/show/mill-cpb/intro)*[Commonplace Books](https://arts.st-andrews.ac.uk/intellectualhistory/exhibits/show/mill-cpb/intro)*, available at Intellectual History Archive of the University of St. Andrews
 * [Elements of Political Economy](http://socserv2.mcmaster.ca/%7Eecon/ugcm/3ll3/milljames/elements.html), 3rd edition, 1844.
 
 ## Related Entries

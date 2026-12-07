@@ -45,20 +45,20 @@ In the remainder of this section, we first spell out a few folk-logical features
 
 Alethic modal logic is the logic of necessary truth and related notions. Consider six basic alethic modal notions, expressed as sentential operators—constructions that, when applied to a sentence, yield a sentence (as does “it is not the case that”):
 
-> - it is necessary (necessarily true) that
-> - it is possible that
-> - it is impossible that
-> - it is non-necessary that
-> - it is contingent that
-> - it is non-contingent that[^note-7]
+> * it is necessary (necessarily true) that
+> * it is possible that
+> * it is impossible that
+> * it is non-necessary that
+> * it is contingent that
+> * it is non-contingent that[^note-7]
 
 Although all of the above operators are generally deemed definable in terms of any one of the first four, the necessity operator, usually symbolized as a box, $\Box$, is typically taken as primitive and the rest defined accordingly. Where “$\neg$”, “&” , and “$\vee$” denote classical negation, conjunction, and disjunction, the definitions are as follows:
 
-> - It is possible that $p$ $(\Diamond p)$ $ \eqdf \neg \Box \neg p$
-> - It is impossible that $p$ $ \eqdf \Box \neg p$
-> - It is non-necessary that $p$ $ \eqdf \neg \Box p$
-> - It is contingent that $p$ $ \eqdf \neg \Box p \amp \neg \Box \neg p$
-> - It is non-contingent that $p$ $ \eqdf \Box p \vee \Box \neg p$
+> * It is possible that $p$ $(\Diamond p)$ $ \eqdf \neg \Box \neg p$
+> * It is impossible that $p$ $ \eqdf \Box \neg p$
+> * It is non-necessary that $p$ $ \eqdf \neg \Box p$
+> * It is contingent that $p$ $ \eqdf \neg \Box p \amp \neg \Box \neg p$
+> * It is non-contingent that $p$ $ \eqdf \Box p \vee \Box \neg p$
 
 It was also routinely assumed that the following threefold partition of propositions holds:
 
@@ -88,12 +88,12 @@ We now turn to some of the analogies involved in what is a corresponding bit of 
 
 Expressed as sentential operators, the six normative statuses of what we will call “the Traditional Scheme” are:
 
-> - it is obligatory that $(\OB)$
-> - it is permissible that $(\PE)$
-> - it is impermissible that $(\IM)$
-> - it is omissible that $(\OM)$
-> - it is optional that $(\OP)$
-> - it is non-optional that $(\NO)$.[^note-10]
+> * it is obligatory that $(\OB)$
+> * it is permissible that $(\PE)$
+> * it is impermissible that $(\IM)$
+> * it is omissible that $(\OM)$
+> * it is optional that $(\OP)$
+> * it is non-optional that $(\NO)$.[^note-10]
 
 The first three are the most often cited, the fourth is often not labeled, and the fifth has regularly been mislabeled as “it is a matter of *indifference* that”, and so likewise for the sixth. Typically, one of the first two is taken as primitive, and the others defined in terms of it, but any of the first four can play the same defining role. The most prevalent approach is to take $\OB$ as primitive, and define the rest as follows:[^note-11]
 
@@ -117,8 +117,8 @@ Furthermore, as indicated earlier, an analog to the modal square, “The Deontic
 
 Given these analogies, it is unsurprising that our primitive operator, read here as “it is obligatory that”, is often referred to as “deontic *necessity*”. However, there are also obvious disanalogies with alethic necessity. Before, we cited two principles for alethic necessity whose deontic analogs are clearly false:
 
-> - If $\OB p$ then $p$ (if it is obligatory that $p$, then $p$ is true).
-> - If $p$, then $\PE p$ (if $p$ is true, then it is permissible).
+> * If $\OB p$ then $p$ (if it is obligatory that $p$, then $p$ is true).
+> * If $p$, then $\PE p$ (if $p$ is true, then it is permissible).
 
 Obligations can be violated, and impermissible things do happen.[^note-15] However, as researchers turned to generalizations of alethic modal logic, they began to consider wider classes of modal logics, including ones where the necessity operator was *not* truth-implicating. This too encouraged seeing deontic logic as falling within modal logic so-generalized. In fact, recognizing possibilities like this helped to fuel the generalizations of what began with a focus on alethic modal logic to *normal modal logics* (Lemmon & Scott 1977)[^lemmon-1977].
 
@@ -747,7 +747,7 @@ Let us note that a long-ignored and challenging further puzzle for conflicting o
 An altogether different approach towards conflicting obligations consists in distinguishing between *prima facie* (or *pro tanto*) obligations, and all-things considered (*pro toto*) obligations, and insisting that SDL and its siblings are logics of the latter notion. This distinction has been famous at least since (Ross 1939)[^ross-1939]. It can be illustrated by *Plato’s Dilemma* (Lemmon 1962a)[^lemmon-1962a]:[^note-94]
 
 1. I’m obligated to meet you now for a light lunch meeting at the restaurant.
-2. I’m obligated to rush my choking child to the hospital.
+1. I’m obligated to rush my choking child to the hospital.
 
 Here we seem to have an indirect non-explicit conflict of obligations, if we assume that satisfying both obligations is practically impossible. Yet, unlike in our prior example, where the two promises might naturally have been on a par, we would all agree that the obligation to help my child *overrides* my obligation to meet you for lunch. In other words, the first obligation is *defeated* by the second obligation, which *takes precedence*. Ordinarily, we would also assume that no other obligation overrides my obligation to rush my child to the hospital, so that this obligation is an *all things considered non-overridden obligation*, but not so for the obligation to meet you for lunch. Furthermore, we are also prone to say that the situation is one where the general obligation we have to keep our appointments (or to keep our promises, still more generally) has an *exception*—the circumstances are extenuating.
 

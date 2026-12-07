@@ -77,8 +77,8 @@ What is critical thinking? There are many definitions. Ennis (2016)[^ennis-2016]
 Bailin et al. (1999b) claim that, if one considers what sorts of thinking an educator would take not to be critical thinking and what sorts to be critical thinking, one can conclude that educators typically understand critical thinking to have at least three features.
 
 1. It is done for the purpose of making up one’s mind about what to believe or do.
-2. The person engaging in the thinking is trying to fulfill standards of adequacy and accuracy appropriate to the thinking.
-3. The thinking fulfills the relevant standards to some threshold level.
+1. The person engaging in the thinking is trying to fulfill standards of adequacy and accuracy appropriate to the thinking.
+1. The thinking fulfills the relevant standards to some threshold level.
 
 One could sum up the core concept that involves these three features by saying that critical thinking is careful goal-directed thinking. This core concept seems to apply to all the examples of critical thinking described in the previous section. As for the non-examples, their exclusion depends on construing careful thinking as excluding jumping immediately to conclusions, suspending judgment no matter how strong the evidence, reasoning from an unquestioned ideological or religious perspective, and routinely using an algorithm to answer a question.
 
@@ -97,10 +97,10 @@ Dewey thought that education for reflective thinking would be of value to both t
 Despite the diversity of our 11 examples, one can recognize a common pattern. Dewey analyzed it as consisting of five phases:
 
 1. *suggestions*, in which the mind leaps forward to a possible solution;
-2. an intellectualization of the difficulty or perplexity into a *problem* to be solved, a question for which the answer must be sought;
-3. the use of one suggestion after another as a leading idea, or *hypothesis*, to initiate and guide observation and other operations in collection of factual material;
-4. the mental elaboration of the idea or supposition as an idea or supposition (*reasoning*, in the sense on which reasoning is a part, not the whole, of inference); and
-5. testing the hypothesis by overt or imaginative action. (Dewey 1933: 106–107; italics in original)[^dewey-1933]
+1. an intellectualization of the difficulty or perplexity into a *problem* to be solved, a question for which the answer must be sought;
+1. the use of one suggestion after another as a leading idea, or *hypothesis*, to initiate and guide observation and other operations in collection of factual material;
+1. the mental elaboration of the idea or supposition as an idea or supposition (*reasoning*, in the sense on which reasoning is a part, not the whole, of inference); and
+1. testing the hypothesis by overt or imaginative action. (Dewey 1933: 106–107; italics in original)[^dewey-1933]
 
 The process of reflective thinking consisting of these phases would be preceded by a perplexed, troubled or confused situation and followed by a cleared-up, unified, resolved situation (Dewey 1933: 106)[^dewey-1933]. The term ‘phases’ replaced the term ‘steps’ (Dewey 1910: 72)[^dewey-1910], thus removing the earlier suggestion of an invariant sequence. Variants of the above analysis appeared in (Dewey 1916: 177)[^dewey-1916] and (Dewey 1938: 101–119)[^dewey-1938].
 
@@ -320,7 +320,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^bailin-1999b]: –––, 1999b, “Conceptualizing Critical Thinking”, *Journal of Curriculum Studies*, 31(3): 285–302. doi:10.1080/002202799183133
 
-[^blair-2021]: Blair, J. Anthony, 2021, *Studies in Critical Thinking*, Windsor, ON: Windsor Studies in Argumentation, 2nd edition. [Available online at https://windsor.scholarsportal.info/omp/index.php/wsia/catalog/book/106]
+[^blair-2021]: Blair, J. Anthony, 2021, *Studies in Critical Thinking*, Windsor, ON: Windsor Studies in Argumentation, 2nd edition. [Available online at <https://windsor.scholarsportal.info/omp/index.php/wsia/catalog/book/106]>
 
 [^berman-2001]: Berman, Alan M., Seth J. Schwartz, William M. Kurtines, and Steven L. Berman, 2001, “The Process of Exploration in Identity Formation: The Role of Style and Competence”, *Journal of Adolescence*, 24(4): 513–528. doi:10.1006/jado.2001.0386
 
@@ -342,7 +342,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^commission-1943]: Commission on the Relation of School and College of the Progressive Education Association, 1943, *Thirty Schools Tell Their Story*, Volume V of *Adventure in American Education*, New York and London: Harper & Brothers.
 
-[^council-2017]: Council for Aid to Education, 2017, *CLA+ Student Guide*. Available at [http://cae.org/images/uploads/pdf/CLA_Student_Guide_Institution.pdf](https://web.archive.org/web/20150918194036/http://cae.org/images/uploads/pdf/CLA_Student_Guide_Institution.pdf); last accessed 2022 07 16.
+[^council-2017]: Council for Aid to Education, 2017, *CLA+ Student Guide*. Available at [<http://cae.org/images/uploads/pdf/CLA_Student_Guide_Institution.pdf](https://web.archive.org/web/20150918194036/http://cae.org/images/uploads/pdf/CLA_Student_Guide_Institution.pdf)> last accessed 2022 07 16.
 
 [^dalgleish-2017]: Dalgleish, Adam, Patrick Girard, and Maree Davies, 2017, “Critical Thinking, Bias and Feminist Philosophy: Building a Better Framework through Collaboration”, *Informal Logic*, 37(4): 351–369. [[Dalgleish et al. available online](https://ojs.uwindsor.ca/index.php/informal_logic/article/view/4794/4282)]
 
@@ -356,9 +356,9 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^dewey-1938]: –––, 1938, *Logic: The Theory of Inquiry*, New York: Henry Holt and Company.
 
-[^dominguez-2018a]: Dominguez, Caroline (coord.), 2018a, *A European Collection of the Critical Thinking Skills and Dispositions Needed in Different Professional Fields for the 21st Century*, Vila Real, Portugal: UTAD. Available at [http://bit.ly/CRITHINKEDUO1](http://bit.ly/CRITHINKEDUO1); last accessed 2022 07 16.
+[^dominguez-2018a]: Dominguez, Caroline (coord.), 2018a, *A European Collection of the Critical Thinking Skills and Dispositions Needed in Different Professional Fields for the 21st Century*, Vila Real, Portugal: UTAD. Available at [<http://bit.ly/CRITHINKEDUO1](http://bit.ly/CRITHINKEDUO1)> last accessed 2022 07 16.
 
-[^dominguez-2018b]: ––– (coord.), 2018b, *A European Review on Critical Thinking Educational Practices in Higher Education Institutions*, Vila Real: UTAD. Available at [http://bit.ly/CRITHINKEDUO2](http://bit.ly/CRITHINKEDUO2); last accessed 2022 07 16.
+[^dominguez-2018b]: ––– (coord.), 2018b, *A European Review on Critical Thinking Educational Practices in Higher Education Institutions*, Vila Real: UTAD. Available at [<http://bit.ly/CRITHINKEDUO2](http://bit.ly/CRITHINKEDUO2)> last accessed 2022 07 16.
 
 [^dominguez-2018c]: ––– (coord.), 2018c, *The CRITHINKEDU European Course on Critical Thinking Education for University Teachers: From Conception to Delivery*, Vila Real: UTAD. Available at http:/bit.ly/CRITHINKEDU03; last accessed 2022 07 16.
 
@@ -388,7 +388,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^ennis-2013]: –––, 2013, “Critical Thinking across the Curriculum: The Wisdom CTAC Program”, *Inquiry: Critical Thinking across the Disciplines*, 28(2): 25–45. doi:10.5840/inquiryct20132828
 
-[^ennis-2016]: –––, 2016, “Definition: A Three-Dimensional Analysis with Bearing on Key Concepts”, in Patrick Bondy and Laura Benacquista (eds.), *Argumentation, Objectivity, and Bias: Proceedings of the 11th International Conference of the Ontario Society for the Study of Argumentation (OSSA), 18–21 May 2016*, Windsor, ON: OSSA, pp. 1–19. Available at [http://scholar.uwindsor.ca/ossaarchive/OSSA11/papersandcommentaries/105](http://scholar.uwindsor.ca/ossaarchive/OSSA11/papersandcommentaries/105); last accessed 2022 07 16.
+[^ennis-2016]: –––, 2016, “Definition: A Three-Dimensional Analysis with Bearing on Key Concepts”, in Patrick Bondy and Laura Benacquista (eds.), *Argumentation, Objectivity, and Bias: Proceedings of the 11th International Conference of the Ontario Society for the Study of Argumentation (OSSA), 18–21 May 2016*, Windsor, ON: OSSA, pp. 1–19. Available at [<http://scholar.uwindsor.ca/ossaarchive/OSSA11/papersandcommentaries/105](http://scholar.uwindsor.ca/ossaarchive/OSSA11/papersandcommentaries/105)> last accessed 2022 07 16.
 
 [^ennis-2018]: –––, 2018, “Critical Thinking Across the Curriculum: A Vision”, *Topoi*, 37(1): 165–184. doi:10.1007/s11245-016-9401-4
 
@@ -428,7 +428,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^halpern-1998]: Halpern, Diane F., 1998, “Teaching Critical Thinking for Transfer Across Domains: Disposition, Skills, Structure Training, and Metacognitive Monitoring”, *American Psychologist*, 53(4): 449–455. doi:10.1037/0003-066X.53.4.449
 
-[^halpern-2016]: –––, 2016, *Manual: Halpern Critical Thinking Assessment*, Mödling, Austria: Schuhfried. Available at https://pdfcoffee.com/hcta-test-manual-pdf-free.html; last accessed 2022 07 16.
+[^halpern-2016]: –––, 2016, *Manual: Halpern Critical Thinking Assessment*, Mödling, Austria: Schuhfried. Available at <https://pdfcoffee.com/hcta-test-manual-pdf-free.html> last accessed 2022 07 16.
 
 [^hamby-2014]: Hamby, Benjamin, 2014, *The Virtues of Critical Thinkers*, Doctoral dissertation, Philosophy, McMaster University. [[Hamby 2014 available online](http://hdl.handle.net/11375/15847)]
 
@@ -502,9 +502,9 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^norris-1990b]: –––, 1990b, *Test on Appraising Observations: Manual*, St. John’s, NL: Institute for Educational Research and Development, Memorial University of Newfoundland, 2nd edition.
 
-[^ocr-2011]: OCR [Oxford, Cambridge and RSA Examinations], 2011, *AS/A Level GCE: Critical Thinking – H052, H452*, Cambridge: OCR. Past papers available at https://pastpapers.co/ocr/?dir=A-Level/Critical-Thinking-H052-H452; last accessed 2022 07 16.
+[^ocr-2011]: OCR [Oxford, Cambridge and RSA Examinations], 2011, *AS/A Level GCE: Critical Thinking – H052, H452*, Cambridge: OCR. Past papers available at <https://pastpapers.co/ocr/?dir=A-Level/Critical-Thinking-H052-H452> last accessed 2022 07 16.
 
-[^ontario-2013]: Ontario Ministry of Education, 2013, *The Ontario Curriculum Grades 9 to 12: Social Sciences and Humanities*. Available at [http://www.edu.gov.on.ca/eng/curriculum/secondary/ssciences9to122013.pdf](https://www.edu.gov.on.ca/eng/curriculum/secondary/ssciences9to122013.pdf); last accessed 2022 07 16.
+[^ontario-2013]: Ontario Ministry of Education, 2013, *The Ontario Curriculum Grades 9 to 12: Social Sciences and Humanities*. Available at [<http://www.edu.gov.on.ca/eng/curriculum/secondary/ssciences9to122013.pdf](https://www.edu.gov.on.ca/eng/curriculum/secondary/ssciences9to122013.pdf)> last accessed 2022 07 16.
 
 [^passmore-1980]: Passmore, John Arthur, 1980, *The Philosophy of Teaching*, London: Duckworth.
 
@@ -528,7 +528,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^possin-2014]: –––, 2014, “Critique of the Watson-Glaser Critical Thinking Appraisal Test: The More You Know, the Lower Your Score”, *Informal Logic*, 34(4): 393–416. [[Possin 2014 available online](https://ojs.uwindsor.ca/index.php/informal_logic/article/view/4141/3341)]
 
-[^possin-2020]: –––, 2020, “CAT Scan: A Critical Review of the Critical-Thinking Assessment Test”, *Informal Logic*, 40 (3): 489–508. [Available online at https://informallogic.ca/index.php/informal_logic/article/view/6243]
+[^possin-2020]: –––, 2020, “CAT Scan: A Critical Review of the Critical-Thinking Assessment Test”, *Informal Logic*, 40 (3): 489–508. [Available online at <https://informallogic.ca/index.php/informal_logic/article/view/6243]>
 
 [^rawls-1971]: Rawls, John, 1971, *A Theory of Justice*, Cambridge, MA: Harvard University Press.
 
@@ -538,7 +538,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^scheffler-1960]: Scheffler, Israel, 1960, *The Language of Education*, Springfield, IL: Charles C. Thomas.
 
-[^scriven-1987]: Scriven, Michael, and Richard W. Paul, 1987, *Defining Critical Thinking*, Draft statement written for the National Council for Excellence in Critical Thinking Instruction. Available at [http://www.criticalthinking.org/pages/defining-critical-thinking/766](http://www.criticalthinking.org/pages/defining-critical-thinking/766); last accessed 2022 07 16.
+[^scriven-1987]: Scriven, Michael, and Richard W. Paul, 1987, *Defining Critical Thinking*, Draft statement written for the National Council for Excellence in Critical Thinking Instruction. Available at [<http://www.criticalthinking.org/pages/defining-critical-thinking/766](http://www.criticalthinking.org/pages/defining-critical-thinking/766)> last accessed 2022 07 16.
 
 [^sheffield-2018]: Sheffield, Clarence Burton Jr., 2018, “Promoting Critical Thinking in Higher Education: My Experiences as the Inaugural Eugene H. Fram Chair in Applied Critical Thinking at Rochester Institute of Technology”, *Topoi*, 37(1): 155–163. doi:10.1007/s11245-016-9392-1
 
@@ -552,7 +552,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^simpson-1966]: Simpson, Elizabeth, 1966–67, “The Classification of Educational Objectives: Psychomotor Domain”, *Illinois Teacher of Home Economics*, 10(4): 110–144, ERIC document ED0103613. [[Simpson 1966–67 available online](https://eric.ed.gov/?id=ED010368)]
 
-[^skolverket-2018]: Skolverket, 2018, *Curriculum for the Compulsory School, Preschool Class and School-age Educare*, Stockholm: Skolverket, revised 2018. Available at https://www.skolverket.se/download/18.31c292d516e7445866a218f/1576654682907/pdf3984.pdf; last accessed 2022 07 15.
+[^skolverket-2018]: Skolverket, 2018, *Curriculum for the Compulsory School, Preschool Class and School-age Educare*, Stockholm: Skolverket, revised 2018. Available at <https://www.skolverket.se/download/18.31c292d516e7445866a218f/1576654682907/pdf3984.pdf> last accessed 2022 07 15.
 
 [^smith-1953]: Smith, B. Othanel, 1953, “The Improvement of Critical Thinking”, *Progressive Education*, 30(5): 129–134.
 
@@ -594,6 +594,6 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^weinstein-2013]: –––, 2013, *Logic, Truth and Inquiry*, London: College Publications.
 
-[^willingham-2019]: Willingham, Daniel T., 2019, “How to Teach Critical Thinking”, *Education: Future Frontiers*, 1: 1–17. [Available online at https://prod65.education.nsw.gov.au/content/dam/main-education/teaching-and-learning/education-for-a-changing-world/media/documents/How-to-teach-critical-thinking-Willingham.pdf.]
+[^willingham-2019]: Willingham, Daniel T., 2019, “How to Teach Critical Thinking”, *Education: Future Frontiers*, 1: 1–17. [Available online at <https://prod65.education.nsw.gov.au/content/dam/main-education/teaching-and-learning/education-for-a-changing-world/media/documents/How-to-teach-critical-thinking-Willingham.pdf.]>
 
 [^zagzebski-1996]: Zagzebski, Linda Trinkaus, 1996, *Virtues of the Mind: An Inquiry into the Nature of Virtue and the Ethical Foundations of Knowledge*, Cambridge: Cambridge University Press. doi:10.1017/CBO9781139174763

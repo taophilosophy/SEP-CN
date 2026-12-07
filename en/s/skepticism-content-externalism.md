@@ -160,14 +160,18 @@ In non-skeptical contexts the standard solution to this problem is roughly to sa
 
 > Suppose that in the actual world $w_1$, at a given time $t$,
 >
-> - speaker $A$ uses a sentence $S$ to express content $p$, on the basis of $A$’s sensory evidence $E,$
-> - the negation of $S$ is true in $w_1$, and
-> - speaker A lacks sufficient evidence to judge responsibly that the negation of $S$ is true in $w_1$.
+>
+> * speaker $A$ uses a sentence $S$ to express content $p$, on the basis of $A$’s sensory evidence $E,$
+> * the negation of $S$ is true in $w_1$, and
+> * speaker A lacks sufficient evidence to judge responsibly that the negation of $S$ is true in $w_1$.
+>
 >
 > Then it is “epistemically possible<sub>K</sub>” that $p$ for speaker $A$ with sensory evidence $E$ at time $t$ if and only if there exists a counterfactual possible world $w_2$ in which
 >
+>
 > 1. There exists an epistemic counterpart $A^*$ of $A$ whose sensory evidence $E$ and linguistic behavior up to and including time $t$ are the same as $A$’s,
-> 2. $A^*$’s utterances of sentence $S$ express a true content $q$.
+> 1. $A^*$’s utterances of sentence $S$ express a true content $q$.
+>
 >
 > (The subscript “K” in “epistemically possible<sub>K</sub>” refers to Kripke, who first sketched this analysis in Kripke 1980 [103–104]. For applications of the same sort of analysis, see Block & Stalnaker 1999: 6–7; Putnam 1990: 62; and Yablo 2008: 185–188.)[^block-1999][^kripke-1980][^putnam-1990][^yablo-2008]
 
@@ -366,14 +370,14 @@ Standard reconstructions of Putnam’s BIV argument nevertheless take for grante
 Brueckner’s reconstruction begins by stipulating that “brain\*” refers to “the computer program feature that causes experiences in the BIV that are qualitatively indistinguishable from normal experiences that represent brains,” and “vat\*” refers to “the computer program feature that causes experiences in the BIV that are qualitatively indistinguishable from normal experiences that represent vats” (Brueckner 2011: 503)[^brueckner-2011]. These stipulated interpretations of the BIV’s terms “brain” and “vat” imply that a BIV is not a brain\* in a vat\* (Brueckner 2011: 503)[^brueckner-2011]. The reconstructed argument runs as follows:
 
 1. Either I am a BIV (speaking vat-English) or I am a non-BIV (speaking English).
-2. If I am a BIV (speaking vat-English), then my utterances of “I am a BIV” are true iff I am a brain\* in a vat\*.
-3. If I am a BIV (speaking vat-English), then I am not a brain\* in a vat\*.
-4. If I am a BIV (speaking vat-English), then my utterances of “I am a BIV” are not true. [b,c]
-5. If I am a non-BIV (speaking English), then my utterances of “I am a BIV” are true iff I am a BIV.
-6. If I am a non-BIV (speaking English), then my utterances of “I am a BIV” are not true. [e]
-7. My utterances of “I am a BIV” are not true.
-8. My utterances of “I am a BIV” are not true iff my utterances of “I am not a BIV” are true.
-9. My utterances of “I am not a BIV” are true. [g, h] (Brueckner 2011: 503–504, with “false” replaced by “not true”)[^brueckner-2011]
+1. If I am a BIV (speaking vat-English), then my utterances of “I am a BIV” are true iff I am a brain\* in a vat\*.
+1. If I am a BIV (speaking vat-English), then I am not a brain\* in a vat\*.
+1. If I am a BIV (speaking vat-English), then my utterances of “I am a BIV” are not true. [b,c]
+1. If I am a non-BIV (speaking English), then my utterances of “I am a BIV” are true iff I am a BIV.
+1. If I am a non-BIV (speaking English), then my utterances of “I am a BIV” are not true. [e]
+1. My utterances of “I am a BIV” are not true.
+1. My utterances of “I am a BIV” are not true iff my utterances of “I am not a BIV” are true.
+1. My utterances of “I am not a BIV” are true. [g, h] (Brueckner 2011: 503–504, with “false” replaced by “not true”)[^brueckner-2011]
 
 Brueckner notes that if I am agnostic about whether I am a BIV, then this argument does not establish that I am not a BIV. To get to the conclusion that I am not a BIV from (i) I need the following premise:
 
@@ -385,7 +389,7 @@ This is an instance of the following schema for specifying the conditions under 
 
 **(T)**
 
-My utterances of “_____” are true iff _____.
+My utterances of “\_\_\_\_\_” are true iff \_\_\_\_\_.
 
 Instances of (T), such as (t), employ what is called disquotation: they explain the conditions under which a quoted sentence is true by dropping the quotes and directly using the sentence. Instances of (T) are unproblematic in most ordinary, non-skeptical contexts.
 
@@ -393,7 +397,7 @@ If I don’t know whether or not I am a BIV, however, it appears that I do not k
 
 **(Sat)**
 
-My word “___” refers to (is satisfied by) *x* if and only if *x* is a ____.
+My word “\_\_\_” refers to (is satisfied by) *x* if and only if *x* is a \_\_\_\_.
 
 such as
 

@@ -62,7 +62,7 @@ Indeed, Carnap (1939)[^carnap-1939] had explained that the process of constructi
 
 Moreover, in *Fundamentals of Concept Formation in Empirical Science* (1952), Hempel had endorsed *explication* as a method of definition analogous to theory construction by taking words and phrases that are somewhat vague and ambiguous and subjecting them to a process of clarification and disambiguation. Adequate explications are required to satisfy criteria of syntactical determinacy, semantic relevance, and pragmatic benefit (by clarifying and illuminating the meaning of those words and phrases in specific contexts). The word “probability” is vague and ambiguous, for example, but various contexts of its usage can be distinguished and theories of evidential support, relative frequency, and causal propensity can be advanced. Hempel, following Carnap (1950)[^carnap-1950], had accordingly advanced a methodology that dealt with the paradox of analysis before “Two Dogmas”.
 
-About the same time, however, Hempel found reasons of his own for doubting that the analytic/synthetic distinction was tenable, which surfaced in his study of dispositional predicates, such as “malleable”, “soluble” and “magnetic”. They designate, not directly observable properties, but (in the case of “magnetic”) tendencies on the part of some kinds of things to display specific reactions (such as attracting small iron objects) under suitable conditions (such as the presence of small iron objects in the vicinity). It is very tempting to define them using the *material conditional*, “___ $\supset \ldots$” by definitions like,
+About the same time, however, Hempel found reasons of his own for doubting that the analytic/synthetic distinction was tenable, which surfaced in his study of dispositional predicates, such as “malleable”, “soluble” and “magnetic”. They designate, not directly observable properties, but (in the case of “magnetic”) tendencies on the part of some kinds of things to display specific reactions (such as attracting small iron objects) under suitable conditions (such as the presence of small iron objects in the vicinity). It is very tempting to define them using the *material conditional*, “\_\_\_ $\supset \ldots$” by definitions like,
 
 **(D1)**
 
@@ -72,11 +72,11 @@ which could then be formalized by means of the horseshoe and suitable abbreviati
 
 $$\tag{D2} Mxt =_{\df} Sxt \supset Txt* $$
 
-where “$t^*$” is equal to or later than “$t$” and reflects that effects brought about by causes entail changes across time. Since the material “if ___ then …” is equivalent to “either not-___ or …”, however, the meaning of (D2) turns out to be logically equivalent to,
+where “$t^*$” is equal to or later than “$t$” and reflects that effects brought about by causes entail changes across time. Since the material “if \_\_\_ then …” is equivalent to “either not-\_\_\_ or …”, however, the meaning of (D2) turns out to be logically equivalent to,
 
 $$\tag{D3} Mxt =_{\df} \neg Sxt \vee Txt* $$
 
-which means that anything not subject to the test, such as a brown cow, is magnetic. Hempel acknowledged that the use of the *subjunctive conditional*, say, “___ $\rightarrow \ldots$”, formalizing *what would be the case … if something ___ were the case*, in this case,
+which means that anything not subject to the test, such as a brown cow, is magnetic. Hempel acknowledged that the use of the *subjunctive conditional*, say, “\_\_\_ $\rightarrow \ldots$”, formalizing *what would be the case … if something \_\_\_ were the case*, in this case,
 
 $$\tag{D4} Mxt =_{\df} Sxt \rightarrow Txt* $$
 
@@ -86,7 +86,7 @@ He therefore adopted a method from Carnap to overcome this difficulty, where, in
 
 $$\tag{D5} Sxt \supset (Mxt \equiv Txt*)$$
 
-where a biconditional, “___ $\equiv \ldots$”, is true when “___” and “…” have the same truth value and otherwise is false. This solved one problem by abandoning the goal of defining the predicate for a partial specification of meaning. But it created another, insofar as, if there should be more than one test/response for a property—such as that, “if $x$ moves through a closed wire loop at $t$, then $x$ is magnetic at $t$ if and only if an electric current flows in the loop at $t^*$”—in conjunction they jointly imply that any object $x$ that is near small iron objects and moves through a closed wire loop will generate a current in the loop if and only if it attracts those iron objects. But this no longer has the character of even a partial definition but instead that of an empirical law. The prospect that analytic sentences might have synthetic consequences was not a welcome result (Hempel 1952).
+where a biconditional, “\_\_\_ $\equiv \ldots$”, is true when “\_\_\_” and “…” have the same truth value and otherwise is false. This solved one problem by abandoning the goal of defining the predicate for a partial specification of meaning. But it created another, insofar as, if there should be more than one test/response for a property—such as that, “if $x$ moves through a closed wire loop at $t$, then $x$ is magnetic at $t$ if and only if an electric current flows in the loop at $t^*$”—in conjunction they jointly imply that any object $x$ that is near small iron objects and moves through a closed wire loop will generate a current in the loop if and only if it attracts those iron objects. But this no longer has the character of even a partial definition but instead that of an empirical law. The prospect that analytic sentences might have synthetic consequences was not a welcome result (Hempel 1952).
 
 #### 2.1.3 Intensional Methodology
 

@@ -22,47 +22,47 @@ Though his work has not survived intact, Empedocles enjoyed a dynamic afterlife 
 
 *On Nature* is based on the claim that everything is composed of four roots; these are moved by two opposing forces, Love and Strife.
 
-> - Hear first of all the four roots of all things:
-> - Zeus the gleaming, Hera who gives life, Aidoneus,
-> - And Nêstis, who moistens with her tears the mortal fountain. (B6 = D 57)
+> * Hear first of all the four roots of all things:
+> * Zeus the gleaming, Hera who gives life, Aidoneus,
+> * And Nêstis, who moistens with her tears the mortal fountain. (B6 = D 57)
 
 Since the roots are identified by the names of deities—and not by the traditional names for the elements fire, earth, air, and water—there are rival interpretations of which deity is to be identified with which root (Picot 2022)[^picot-2022]. Nevertheless, there is general agreement that the passage refers to fire, earth, air (= aither, the upper, atmospheric air, rather than the air that we breathe here on earth) and water (cf. B 109 = D 207). Aristotle credits Empedocles with being the first to distinguish clearly these four elements (*Metaphysics*. 985a31–3). However, the fact that the roots have divinities’ names indicates that each has an active nature and is not just inert matter (Rowett 2016)[^rowett-2016]. These roots and forces are eternal and equally balanced, although the influence of Love and of Strife waxes and wanes (B 6 and B 17.14–20 = D 57 and D 73.245–51).
 
 In fragment 17 of Diels-Kranz, apparently speaking of the physical world as a whole, Empedocles states his fundamental thesis about the relation of roots and forces:
 
-> - Twofold is what I shall say: for at one time they [i.e., the elements] grew to be only one
-> - Out of many, at another time again they separate to be many out of one.
-> - And double is the birth of mortal things, double their death.
-> - For the one [i.e., birth] is both born and destroyed by the coming together of all things,
-> - While the other inversely, when they are separated, is nourished and flies apart (?).
-> - And these [scil. the elements] incessantly exchange their places continually,
-> - Sometimes by Love all coming together into one,
-> - Sometimes again each one carried off by the hatred of Strife.
-> - <Thus insofar as they have learned to grow as one out of many,>
-> - And inversely, the one separating again, they end up being many,
-> - To that extent they become, and they do not have a steadfast lifetime;
-> - But insofar as they incessantly exchange their places continually,
-> - To that extent they always are, immobile in a circle. (B 17.1–13 = D 73)
+> * Twofold is what I shall say: for at one time they [i.e., the elements] grew to be only one
+> * Out of many, at another time again they separate to be many out of one.
+> * And double is the birth of mortal things, double their death.
+> * For the one [i.e., birth] is both born and destroyed by the coming together of all things,
+> * While the other inversely, when they are separated, is nourished and flies apart (?).
+> * And these [scil. the elements] incessantly exchange their places continually,
+> * Sometimes by Love all coming together into one,
+> * Sometimes again each one carried off by the hatred of Strife.
+> * <Thus insofar as they have learned to grow as one out of many,>
+> * And inversely, the one separating again, they end up being many,
+> * To that extent they become, and they do not have a steadfast lifetime;
+> * But insofar as they incessantly exchange their places continually,
+> * To that extent they always are, immobile in a circle. (B 17.1–13 = D 73)
 
 Immediately one is struck by the comprehensive symmetry of this scheme. It seems to address coming-to-be and passing-away, birth and death, and it does so with an elegant balance. The four roots come together and blend, under the agency of Love, and they are driven apart by Strife. At the same time, elements have an active drive toward homogenization on the principal of affinity (Primavesi 2016)[^primavesi-2016]. While this passage describes periods when one of the forces is dominant, it also describes a cycle. One force does not finally triumph over the other; rather, their periods of dominance succeed one another in continual alternation.
 
 Empedocles argues that these roots and forces do not pass away nor is anything added to them. They are the permanent constituents of the cyclic drama just described:
 
-> - For these are all equal and identical in age,
-> - But each one presides over a different honor, each one has its own character,
-> - And by turns they dominate while the time revolves.
-> - And besides these, nothing at all is added nor is lacking;
-> - For if they perished entirely, they would no longer be.
-> - And this whole here, what could increase it, and coming from where?
-> - And how could it be completely destroyed, since nothing is empty of these?
-> - But these are themselves, but running the ones through the others
-> - They become now this, now that, and each time are continually similar. (B 17.27–35 = D 73.258–266)
+> * For these are all equal and identical in age,
+> * But each one presides over a different honor, each one has its own character,
+> * And by turns they dominate while the time revolves.
+> * And besides these, nothing at all is added nor is lacking;
+> * For if they perished entirely, they would no longer be.
+> * And this whole here, what could increase it, and coming from where?
+> * And how could it be completely destroyed, since nothing is empty of these?
+> * But these are themselves, but running the ones through the others
+> * They become now this, now that, and each time are continually similar. (B 17.27–35 = D 73.258–266)
 
 We find similar terminology in Parmenides’ poem when he argues that the All is one and that it does not come to be:
 
-> - And was not, nor will it be at some time, since it is now, together, whole
-> - One, continuous. For what birth could you seek for it?
-> - How, from what could it have grown? (DK 28 B 8.5–7 = D 8.10–12).
+> * And was not, nor will it be at some time, since it is now, together, whole
+> * One, continuous. For what birth could you seek for it?
+> * How, from what could it have grown? (DK 28 B 8.5–7 = D 8.10–12).
 
 Of course, a notorious consequence of Parmenides’ argument is the impossibility of plurality and of the world of change that we experience. By contrast, Empedocles argues for a plurality of permanent entities, i.e., the roots and forces. By incorporating plurality into his account, he can explain the changing world of our experience as the combination and disaggregation of the enduring roots under the influence of the enduring forces.
 
@@ -76,10 +76,10 @@ Empedocles posits a stage in which Love is totally dominant and all things are u
 
 Empedocles also describes a time when Strife has separated the roots. This separation is total and is the opposite pole from the Sphere, which is a total mixture under the influence of Love.
 
-> - When Strife has reached the deepest depth
-> - Of the vortex, and Love has come to be in the center of the whirl,
-> - Under her dominion all these [i.e., the elements] come together to be only one,
-> - Each one coming from a different place, not brusquely, but willingly (B 35.20–23 = D 75.3–6)
+> * When Strife has reached the deepest depth
+> * Of the vortex, and Love has come to be in the center of the whirl,
+> * Under her dominion all these [i.e., the elements] come together to be only one,
+> * Each one coming from a different place, not brusquely, but willingly (B 35.20–23 = D 75.3–6)
 
 First of all, this somewhat mysterious description suggests that the means by which Strife separates the roots from the beginning is a vortex. Heavier elements like earth settle in the middle and lighter ones like fire are pushed to the periphery. This reference to the vortex also implies that dominance by Strife is characterized by the whirling motion of the cosmos as we know it. In addition, this fragment suggests the end of the rule of Strife and the beginning of the rule of Love, as this principle begins to insinuate itself into the elements. The latter part of this passage describes the unifying effect of Love.
 
@@ -93,51 +93,51 @@ The discovery and publication of twelfth-century Byzantine scholia on Aristotle�
 
 So far we have concentrated primarily on the coming to be of the cosmos. However, the interplay of forces and the combination of roots also explains the coming to be and destruction of living things:
 
-> - But when a divinity was mixed more with a [scil. different] divinity,
-> - These [scil. the divine elements] would come together, according to how each one happened to be
-> - And many other things came to be born besides these, continuously. (B 59 = D 149)
+> * But when a divinity was mixed more with a [scil. different] divinity,
+> * These [scil. the divine elements] would come together, according to how each one happened to be
+> * And many other things came to be born besides these, continuously. (B 59 = D 149)
 
 Empedocles uses a striking image to illustrate how roots are mixed to produce animals:
 
-> - As when painters color many-hued sacrificial offerings,
-> - Both men, by reason of their skill, very expert in their art,
-> - They grasp many-colored pigments in their hands,
-> - Then, having mixed them in harmony, the ones more, the others less,
-> - Out of these they compose forms similar to all things,
-> - Creating trees, men, and women,
-> - Wild beasts and birds, water-nourished fish,
-> - And long-lived gods, the greatest in honors:
-> - In this way may your mind not succumb to the error that it is from elsewhere [scil. than from the four elementary roots]
-> - That comes the source of all the innumerable mortal things whose existence is evident,
-> - But know this exactly, once you have heard the word of a god. (B 23 = D 60)
+> * As when painters color many-hued sacrificial offerings,
+> * Both men, by reason of their skill, very expert in their art,
+> * They grasp many-colored pigments in their hands,
+> * Then, having mixed them in harmony, the ones more, the others less,
+> * Out of these they compose forms similar to all things,
+> * Creating trees, men, and women,
+> * Wild beasts and birds, water-nourished fish,
+> * And long-lived gods, the greatest in honors:
+> * In this way may your mind not succumb to the error that it is from elsewhere [scil. than from the four elementary roots]
+> * That comes the source of all the innumerable mortal things whose existence is evident,
+> * But know this exactly, once you have heard the word of a god. (B 23 = D 60)
 
 Although this analogy seems to describe the way Love combines different roots, as we shall see Empedocles associated zoogony with the influence of both forces. We can distinguish two sets of fragments that tell of the way that living beings come to be. The first set tells about fantastic events and creatures; the second about natural-sounding events and creatures.
 
 Let us start with the fantastic. Empedocles says that there was a time when separate limbs wandered around on their own:
 
-> - From it [scil. the earth] blossomed many faces without necks,
-> - Naked arms wandered about, bereft of shoulders,
-> - And eyes roamed about alone, deprived of brows. (B 57 = D 157).
+> * From it [scil. the earth] blossomed many faces without necks,
+> * Naked arms wandered about, bereft of shoulders,
+> * And eyes roamed about alone, deprived of brows. (B 57 = D 157).
 
 The wandering and straying suggest aimless and disorderly movements (and so, some influence of Strife). Then, however, these separate limbs combined in random ways to make fantastic creatures:
 
-> - Many grew double of face and double of chest,
-> - Races of man-prowed cattle, while others sprang up inversely,
-> - Creatures of cattle-headed men, mixed here from men,
-> - There creatures of women fitted with shadowy genitals. (B 61 = D 156)
+> * Many grew double of face and double of chest,
+> * Races of man-prowed cattle, while others sprang up inversely,
+> * Creatures of cattle-headed men, mixed here from men,
+> * There creatures of women fitted with shadowy genitals. (B 61 = D 156)
 
 In these fragments there is a change from separateness to combination and cooperation (Sedley 2016)[^sedley-2016]. Combination and cooperation are, of course, the work of Love. Whether this phase also produced non-fantastic creatures, e.g., ox-headed oxen, is not clear. Aristotle seemed to think it did, because he says some of these combinations were fitted to survive (*Physics*. II 8, 198b29).
 
 In the second set of fragments we find an explanation of the way that present day creatures come to be.
 
-> - Come then: how fire, separating off, drew upward the nocturnal saplings
-> - Of much-weeping men and women—
-> - Hear this. For my tale is not aimless nor ignorant.
-> - First, complete [or: rough] outlines sprang up from the earth
-> - Possessing a share of both, of water as of heat.
-> - These fire sent upward, wishing to reach what was similar to it;
-> - As yet they displayed neither the lovely framework of limbs
-> - Nor the voice and the organ that is native to men. (B 62 = D 157)
+> * Come then: how fire, separating off, drew upward the nocturnal saplings
+> * Of much-weeping men and women—
+> * Hear this. For my tale is not aimless nor ignorant.
+> * First, complete [or: rough] outlines sprang up from the earth
+> * Possessing a share of both, of water as of heat.
+> * These fire sent upward, wishing to reach what was similar to it;
+> * As yet they displayed neither the lovely framework of limbs
+> * Nor the voice and the organ that is native to men. (B 62 = D 157)
 
 This phase produces the earliest human forms, which are autochthonous, and they have yet to show entirely human features. Ultimately, from these there developed men and women as we know them today (B 63–65 = D 164, 162, 171, 172). At this point, sexual reproduction becomes the focus of Empedocles’ account. Still, this first phase begins with separation of elements, as the first lines of the fragment show, and so it involves some influence of Strife.
 
@@ -155,9 +155,9 @@ These fragments seem related to ancient medicine, with its theory of the proper 
 
 It is not clear that Empedocles makes a distinction between perception and cognition. Certainly the tradition in antiquity, exemplified by Aristotle, attributes to him only an account of perception, which is based on the following:
 
-> - For it is by earth that we see earth, by water water,
-> - By aether divine aether, and by fire destructive fire,
-> - And fondness by fondness, and strife by baleful strife. (B 109 = D 207)
+> * For it is by earth that we see earth, by water water,
+> * By aether divine aether, and by fire destructive fire,
+> * And fondness by fondness, and strife by baleful strife. (B 109 = D 207)
 
 If we take “see” (*opôpamen*) to mean sense perception, then this characterization suggests that such perception is by the likeness of external elements to internal elements. Then, since roots and principles in the perceiver are related to the roots and principles in the perceived object, the passage suggests that elements in one correspond to elements in the other. This passage, of course, does not make clear how this correspondence results in the perception of color and shape. Still, Empedocles is able to explain, by way of “effluences” how the elements in the perceived object affect the elements in the perceiver. Everything gives off effluences (B 89 = D 208). These are tiny particles that flow out from objects continually. One can then grasp one half of the correspondence; effluences from the perceived object flow to the perceiver, in particular to the perceptual organ. Then, effluences of fire would make contact with the fire in the eye. On this basis, since fire, e.g., is white, one can construct an account of the way that fire, and the other roots, are responsible for color perception. However, these sorts of explanation do not encompass the perception of Love and Strife, which seems to depend on deduction (B 17.21 = D 73.252).
 
@@ -165,39 +165,39 @@ In view of such difficulties, some have argued that B 109 (= D 207) implies a mo
 
 Whether B 109 is about sense perception or not, in another passage (B 84 = D 215) Empedocles focuses on the senses when he talks about the way the eye functions (trans. Rashed 2007)[^rashed-2007]:
 
-> - Just as when someone, before taking to the road, constructs a lamp for himself,
-> - A flame of gleaming fire in a stormy night,
-> - Fitting, as protection against all winds, lantern casings
-> - That scatter the breath of the buffeting winds,
-> - While the light, finer as it is, leaping through to the outside,
-> - Shines on the threshold with its unimpaired beams,
-> - Thus, after Aphrodite had fitted the ogygian fire enclosed in membranes with pegs of love,
-> - She poured round-eyed Korê in filmy veils
-> - These kept off the depth of water flowing round about them,
-> - But allowed the fire to pass through to the outside, in that it is finer, where they had been bored through with marvellous funnels.
+> * Just as when someone, before taking to the road, constructs a lamp for himself,
+> * A flame of gleaming fire in a stormy night,
+> * Fitting, as protection against all winds, lantern casings
+> * That scatter the breath of the buffeting winds,
+> * While the light, finer as it is, leaping through to the outside,
+> * Shines on the threshold with its unimpaired beams,
+> * Thus, after Aphrodite had fitted the ogygian fire enclosed in membranes with pegs of love,
+> * She poured round-eyed Korê in filmy veils
+> * These kept off the depth of water flowing round about them,
+> * But allowed the fire to pass through to the outside, in that it is finer, where they had been bored through with marvellous funnels.
 
 In the lantern, the flame is shielded by a linen screen, but the light still goes through the linen. So the eye has a membrane through which the flame within the eye goes out. This account of the eye refers to another important Empedoclean idea: the surface of the eye has passages through which the effluent fire goes out. Still, effluences go in the other direction, as well, from the objects. This possibility suggests another important Empedoclean idea. In a well-known passage of Plato’s *Meno* where Socrates is supposed to be giving Empedocles’ theory of perception, effluences come from the object of perception to the organ of perception. In this account there is also a way to distinguish the different kinds of perception. Different sized effluences from the object fit similarly shaped openings or pores in the different organs. Then colors are effluences from objects fitted to the pores of the eye (A 92 = D 209). So, perception of color is based on a correspondence between the shape of the pores in the eye and the shape of the particles that flow from the perceived object.
 
 Empedocles’ portrayal of the functions of the mind also seems based on the philosophy of affinity. Its materialist basis is clear from Empedocles’ contention that the blood around the heart is uniquely suited to cognition:
 
-> - Nourished in the seas of back-springing blood,
-> - Where above all is located what humans call thought:
-> - For the blood around the heart is for humans their thought. (B 105 = D 240).
+> * Nourished in the seas of back-springing blood,
+> * Where above all is located what humans call thought:
+> * For the blood around the heart is for humans their thought. (B 105 = D 240).
 
 As in Parmenides’ account of thought as a “mixture of much-wandering limbs” (B 16 = D 51), so too in Empedocles thinking appears to result from the blended ratio (Palmer 2019)[^palmer-2019]—in this case, of the mixture of earth, water, air, and fire (A 86 = D 237). It has been suggested that the roughly even distribution of the four elements in blood is what makes it so suited to cognition (Long 1966)[^long-1966]. Though both cognition and sense perception operate on the basis of affinity, their relationship to one another is less clear. According to the traditional interpretation, cognition does not seem to rely upon the senses. Nor is there a single “command center” in the blood around the heart, where effluences from the sensory organs are relayed to. Instead, cognition operates as a sense in its own right. This materialist account of cognition has lately been called into question (Curd 2016)[^curd-2016]. As Empedocles is committed to the idea that all things have a share of thought (B 110 = D 257), then this must include things that have no blood. For humans, pericardial blood might then serve as a command center for sensory data, for evaluation and judgment.
 
 However we interpret the process of cognition, it is clear that thought has the potential to dramatically alter an individual’s constitution:
 
-> - For if, leaning upon your firm organs of thought (*prapides*),
-> - With pure efforts you gaze upon them benevolently,
-> - They [i.e., the elements] will all be present to you throughout your lifetime
-> - And many other good things will come to you from them. For these things themselves
-> - Are what makes each thing grow in one’s character, according to each person’s nature.
-> - But if you covet different things, such as those that among men are
-> - Countless miseries that blunt their thoughts,
-> - Certainly they will abandon you quickly, as the time revolves,
-> - In their desire to rejoin the race that is theirs.
-> - For know that all things feel (*phronesis*) and have their share of thought (*noema*). (B 110 = D 257)
+> * For if, leaning upon your firm organs of thought (*prapides*),
+> * With pure efforts you gaze upon them benevolently,
+> * They [i.e., the elements] will all be present to you throughout your lifetime
+> * And many other good things will come to you from them. For these things themselves
+> * Are what makes each thing grow in one’s character, according to each person’s nature.
+> * But if you covet different things, such as those that among men are
+> * Countless miseries that blunt their thoughts,
+> * Certainly they will abandon you quickly, as the time revolves,
+> * In their desire to rejoin the race that is theirs.
+> * For know that all things feel (*phronesis*) and have their share of thought (*noema*). (B 110 = D 257)
 
 Acceptance of Empedocles’ philosophical program is envisioned as being dependent upon his physicalist doctrine of the mixture of elements. Its adoption by the addressee relies on a constitution that is receptive to truth. Still, one remains capable of growing in wisdom (Sassi 2016)[^sassi-2016]. Alternatively, the disciple will increasingly become cognitively corrupted, “blunted”. The philosopher Theophrastus reports that Empedocles attributed individual temperaments to the more or less favorable mixture of the elements within blood, which was responsible for intelligent, slothful, and impetuous individuals (B 86 = D 237).
 
@@ -209,18 +209,18 @@ The title of Empedocles’ hexameter poem, *Purifications*, is not likely to be 
 
 Apart from the relatively rare explicit citations from the *Purifications*, scholars have been hard pressed to identify what fragments come from this work as opposed to *On Nature*, and in general adhere to “ritual” themes as the deciding factor. Additionally, the internal audience appears to be not a single individual as Pausanias, but the people of Acragas in general, and so second-person plural addresses are often taken as evidence for the *Purifications*. Diogenes Laertius, however, offers a secure reference to the incipit of the work, in a fragment in which Empedocles notoriously declares his divinity and his powers of prophecy and healing to his fellow citizens.
 
-> - Friends, you who dwell in the great city beside the yellow Acragas
-> - On the lofty citadel and who care for good deeds,
-> - Respectful harbors for strangers, inexperienced in wickedness,
-> - I greet you! I, who for you am an immortal god, no longer mortal,
-> - I go among you, honored, as I am seen,
-> - Crowned with ribbons and with blooming garlands.
-> - Whenever I arrive with these in the flourishing cities,
-> - I am venerated by men and by women; they follow me,
-> - Thousands of them, asking where is the road to benefit:
-> - Some of them desire prophecies, others ask to hear,
-> - For illnesses of all kinds, a healing utterance,
-> - Pierced for a long time by terrible <pains>. (B 112 = D 4)
+> * Friends, you who dwell in the great city beside the yellow Acragas
+> * On the lofty citadel and who care for good deeds,
+> * Respectful harbors for strangers, inexperienced in wickedness,
+> * I greet you! I, who for you am an immortal god, no longer mortal,
+> * I go among you, honored, as I am seen,
+> * Crowned with ribbons and with blooming garlands.
+> * Whenever I arrive with these in the flourishing cities,
+> * I am venerated by men and by women; they follow me,
+> * Thousands of them, asking where is the road to benefit:
+> * Some of them desire prophecies, others ask to hear,
+> * For illnesses of all kinds, a healing utterance,
+> * Pierced for a long time by terrible <pains>. (B 112 = D 4)
 
 This audacious beginning is intended to shock and awe, although Empedocles’ subsequent redefinition of the gods and his distance from them somewhat tempers this initial impression (Trépanier 2004)[^trépanier-2004]. In what follows the fragments of the *Purifications* disclose an ancient decree and an “oracle of Necessity” of transmigration for fallen daemons, “spirits”, as punishment for their alliance with Strife through bloodshed and perjury (B 115 = D 10 and 11). After becoming polluted, the daemon is successively rejected by the elements and banished from the divine for 30,000 seasons. Startlingly, Empedocles reveals that he too is a participant in this cosmic migration. Incarnation has the potential to expiate the crime of the daemon, and by moving through a series of lives as plants, animals, and finally, humans, he returns to the banquets of the gods. But in order to achieve this enlightened state, the daemon must adhere to a rigid ethical program, refusing meat, beans, and the bay leaf, and heterosexual sex as well. These injunctions constitute a thoroughgoing indictment of traditional Greek religion.
 
@@ -230,51 +230,51 @@ Transmigration is governed by the four roots under the influence of Love and Str
 
 Transmigration is central to the philosophical program of the *Purifications*. The doctrine already had adherents in the followers of Orphism and among the Pythagoreans, and Empedocles no doubt drew upon this prominent south Italian and Sicilian tradition in advocating for his own cycle of incarnations (Kingsley 1995, Palmer 2019)[^kingsley-1995][^palmer-2019]. One part of the cycle begins under the total domination of Love through the Sphere, with Strife exiled from the four roots. After these have become blended, Strife “leaps” into action, becoming the motivator of the pollution by those gods who perjure a sacred decree governed by Necessity. This triggers a chain reaction of banishment and wandering for the newly fallen daemons in a fragment traditionally taken as part of the *Purifications* (O’Brien 2001)[^o’brien-2001]:
 
-> - There is an oracle of Necessity, an ancient decree of the gods,
-> - Eternal, sealed by broad oaths:
-> - Whenever by crimes some one [scil. of them] pollutes his limbs, by murder
-> - <…> whoever commits a fault by perjuring himself on oath,
-> - The divinities (*daimones*) who have received as lot a long life,
-> - Must wander thrice ten thousand seasons far from the blessed ones,
-> - Growing during this time in the different forms of mortal beings,
-> - Exchanging the painful paths of life.
-> - For the force of the aether chases them toward the sea,
-> - The sea spits them out toward earth’s surface, the earth toward the rays
-> - Of the bright sun, and he [i.e., the sun] hurls them into the eddies of the aether.
-> - Each one receives them from another, but all hate them.
-> - Of them, I too am now one, an exile from the divine and a wanderer,
-> - I who relied on insane Strife. (B 115 = D 10)
+> * There is an oracle of Necessity, an ancient decree of the gods,
+> * Eternal, sealed by broad oaths:
+> * Whenever by crimes some one [scil. of them] pollutes his limbs, by murder
+> * <…> whoever commits a fault by perjuring himself on oath,
+> * The divinities (*daimones*) who have received as lot a long life,
+> * Must wander thrice ten thousand seasons far from the blessed ones,
+> * Growing during this time in the different forms of mortal beings,
+> * Exchanging the painful paths of life.
+> * For the force of the aether chases them toward the sea,
+> * The sea spits them out toward earth’s surface, the earth toward the rays
+> * Of the bright sun, and he [i.e., the sun] hurls them into the eddies of the aether.
+> * Each one receives them from another, but all hate them.
+> * Of them, I too am now one, an exile from the divine and a wanderer,
+> * I who relied on insane Strife. (B 115 = D 10)
 
 The daemon’s fate reworks a passage from Hesiod’s *Theogony* (775–806) that recounts the prerogatives of the goddess Styx, who, after strife and quarrels have emerged, punishes the gods’ perjury with an exile of nine years (Santamaría 2022)[^santamaría-2022]. Yet, as in *On Nature*, the four roots are crucial – air, water, earth, and fire play a key role in the cycle of incarnation, successively expelling the daemon from their spheres of influence. Details on the beginning of the cycle remain frustratingly unclear. At what stage in the rising influence of Strife the gods pollute themselves is ambiguous, as are the precise conditions under which the gods become daemons. As in epic and tragedy, there may be “dual motivation”: Strife provokes transmigration, but the daemon remains accountable for its crimes.
 
 Punishment arises through exile from the gods and a long wandering; the daemon is hated by all and reliant on Strife. Neither Zeus nor Hades will receive it (B 142 = D 12). The fate of mortals in general is grim:
 
-> - Alas! Wretched race of mortals, miserable race!
-> - From such kinds of strife and from such groans you are born! (B 124 = D 17)
+> * Alas! Wretched race of mortals, miserable race!
+> * From such kinds of strife and from such groans you are born! (B 124 = D 17)
 
 The *persona loquens* laments, “I wept and wailed when I saw an unaccustomed place” (B118 = D 14), and finds himself, “Far from what honor and from what abundance of bliss”… (B 119 = D 15). Transmigration as part of the ritual of purification mandates partaking in a world of suffering in which all life is fated to be born, become corrupt, and die. This reasserts the doctrine in *On Nature* that all things are mortal except for the four roots and Love and Strife, which combine and break down matter. Empedocles narrates his own dissolutions and recombination,
 
-> - For as for me, once I was already both a youth and a girl
-> - a bush and a bird, and a sea-leaping, voyaging fish. (B 117 = D 13)
+> * For as for me, once I was already both a youth and a girl
+> * a bush and a bird, and a sea-leaping, voyaging fish. (B 117 = D 13)
 
 The wandering of the daemon forms a “ladder” of transmigration, in a cycle ascending from animal to plant to human. This hierarchy of incarnation is further subdivided, with laurel at the highest plant rung; lions at the highest animal one; and seers, poets, doctors, and leaders of men for humans (B 127, 146 = D 36, 39). Theoretically, the cycle applies to all living creatures. This consideration necessitates the injunction against bloodshed and meat-eating:
 
-> - Will you not desist from evil-sounding murder? Do you not see
-> - That you are devouring each other in the carelessness of your mind? (B 136 = D 28)
+> * Will you not desist from evil-sounding murder? Do you not see
+> * That you are devouring each other in the carelessness of your mind? (B 136 = D 28)
 
 Humans unaware of the cycle of transmigration commit murder by eating flesh. The verb in Greek for “devouring” (δάπτοντες) is used of wild animals, highlighting the dehumanizing effect of being carnivorous. The legal language of the gods’ oath returns in the human sphere, where all humans are bound by the injunction against killing (B 135 = D 27a). The hexameter verse form is used to spectacular effect in Empedocles’ equation of ritual animal sacrifice to human sacrifice familiar from Agamemnon’s slaughter of Iphigenia:
 
-> - The father, lifting up his own son who has changed shape,
-> - Cuts his throat, with a prayer—fool that he is! The others are at a loss
-> - While they sacrifice the suppliant; but he [scil. the father], deaf to the shouts,
-> - Has cut the throat and prepared an evil meal in his house.
-> - In the same way, a son seizes his father and children their mother,
-> - And ripping out their life they devour the flesh of their dear ones. (B 137 = D 29)
+> * The father, lifting up his own son who has changed shape,
+> * Cuts his throat, with a prayer—fool that he is! The others are at a loss
+> * While they sacrifice the suppliant; but he [scil. the father], deaf to the shouts,
+> * Has cut the throat and prepared an evil meal in his house.
+> * In the same way, a son seizes his father and children their mother,
+> * And ripping out their life they devour the flesh of their dear ones. (B 137 = D 29)
 
 The gnomic wisdom that “not to be born is best” is modified by Empedocles in light of his prior transgressions:
 
-> - Alas, that the pitiless day did not destroy me earlier,
-> - Before I contrived terrible deeds about feeding with my claws! (D 76.5–6)
+> * Alas, that the pitiless day did not destroy me earlier,
+> * Before I contrived terrible deeds about feeding with my claws! (D 76.5–6)
 
 This fragment, although traditionally attributed to the *Purifications*, we now know is from *On Nature*, again pointing to the fundamental unity of what have been perceived as physical and ritual doctrines. Vegetarianism becomes an antidote to the cannibalism inherent in meat-eating, and the extant fragments show similar injunctions against bay leaves (B 140 = D 32) and beans (B 141 = D 31).
 
@@ -288,9 +288,9 @@ Daemons constitute a sub-category of gods “who have received as lot a long lif
 
 Daemons occupy transient forms, incarnating into plant life, animals, and humans. Empedocles relates that they wander in these for thirty thousand seasons. Their exile on earth is well-expressed by Empedocles in his affirmation that while the daemon transmigrates, it neither reaches the abode of Zeus nor the palace of Hades (B 142 = D 12). It is a period of suffering and loss, underscoring the importance of the escape that is the daemon’s return to godhood. Incarnation appears to form a “ladder”. The highest order of plants is the laurel, and of animals, the lion. Empedocles states of humans:
 
-> - At the end they become seers, hymn singers, doctors,
-> - And leaders for humans on the earth,
-> - And then they blossom up as gods, the greatest in honors. (B 146 = D 39)
+> * At the end they become seers, hymn singers, doctors,
+> * And leaders for humans on the earth,
+> * And then they blossom up as gods, the greatest in honors. (B 146 = D 39)
 
 Since antiquity, these figures have been interpreted as ethically ideal types, as closely allied with Love. If this is correct, then the daemons have become purified of Strife at this end point in the cycle. Empedocles’ identification of himself as one ‘trusting in mad Strife’ (B 115 = D 10) may, however, indicate the continuing influence of Strife (Tor 2022)[^tor-2022], even at the end of the ladder. An alternative suggestion is that an alliance with Love and purification is unnecessary and that “time served” is sufficient to graduate a daemon to godhood (Picot-Berg 2015)[^picot-2015].
 

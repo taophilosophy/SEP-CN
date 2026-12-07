@@ -140,7 +140,7 @@ Already in his own lifetime, the *Lectura on the Sentences* was quoted by every 
 
 [Chatton, Walter](../w/walter-chatton.md) | [Crathorn, William](../c/crathorn.md) | [Gregory of Rimini](../g/gregory-rimini.md) | [Henry of Ghent](../h/henry-ghent.md) | [Holkot \[Holcot\], Robert](../h/holkot.md) | [Kilvington, Richard](../k/kilvington.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Wodeham, Adam de](../w/wodeham.md) | [Wyclif, John](../w/wyclif.md)
 
-[^fitzralph-2024]: R. FitzRalph, *Lectura in Sententias* (selected questions), https://scta.lombardpress.org/text?resourceid=http://scta.info/resource/fitzralphcommentary, accessed March 18, 2024.
+[^fitzralph-2024]: R. FitzRalph, *Lectura in Sententias* (selected questions), <https://scta.lombardpress.org/text?resourceid=http://scta.info/resource/fitzralphcommentary> accessed March 18, 2024.
 
 [^fitzralph-2023a]: –––, *Quaestiones ordinariae*, ed. Schabel (2023a).
 

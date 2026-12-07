@@ -12,12 +12,12 @@ The diagram has two halves. The first half is labeled “Acquisition Mechanism�
 
 Execution Mechanism consists of a large box containing the text:
 
-> - norm data base
-> - $r_1$ …
-> - $r_2$ …
-> - $r_3$ …
-> - …&
-> - $r_n$ and a dotted line
-> - Rule-related reasoning capacity
+> * norm data base
+> * $r_1$ …
+> * $r_2$ …
+> * $r_3$ …
+> * …&
+> * $r_n$ and a dotted line
+> * Rule-related reasoning capacity
 
 Two small boxes are adjacent to this large box. One near the start has the text “compliance motivation” and the other, near the end, has the text “punitive motivation”.

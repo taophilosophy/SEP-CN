@@ -6,7 +6,7 @@
 
 ## Judaic and Islamic Objections
 
-With rare exceptions atheists and naturalists don’t bother to criticize trinitarian doctrines, beyond the passing joke or dismissal, rightly seeing issues about monotheism generally, and about the teachings and status of Jesus Christ as more fundamental. Serious critics of trinitarian doctrines are nearly always fellow Abrahamic monotheists. Objections by Christians are discussed in the supplementary document on the history of trinitarian doctrines section 2.2 and the supplementary document on [ unitarianism](trinity.unitarianism.md); here we survey Islamic and Judaic objections.
+With rare exceptions atheists and naturalists don’t bother to criticize trinitarian doctrines, beyond the passing joke or dismissal, rightly seeing issues about monotheism generally, and about the teachings and status of Jesus Christ as more fundamental. Serious critics of trinitarian doctrines are nearly always fellow Abrahamic monotheists. Objections by Christians are discussed in the supplementary document on the history of trinitarian doctrines section 2.2 and the supplementary document on [unitarianism](trinity.unitarianism.md); here we survey Islamic and Judaic objections.
 
 * 1\. Recent Scriptural and Theological Objections
 * 2\. Medieval Metaphysical and Theological Objections

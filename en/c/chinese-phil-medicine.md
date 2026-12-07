@@ -189,7 +189,7 @@ In conclusion, this brief account addresses important issues in the connections 
 ## Other Internet Resources
 
 * [Daoism and Daoist Studies](http://www.daoiststudies.org/), James Miller, Duke University.
-* [ Golden Elixirs](http://www.goldenelixir.com/)(Chinese alchemy), Fabrizio Predagio, University of Erlangen-Nuremberg.
+* [Golden Elixirs](http://www.goldenelixir.com/)(Chinese alchemy), Fabrizio Predagio, University of Erlangen-Nuremberg.
 * [Guides to Research: Chinese Science and Medicine](http://ccat.sas.upenn.edu/~nsivin/refe.html), Nathan Sivin, History and Sociology of Science, University of Pennsylvania.
 * [Needham Research Institute](http://www.nri.org.uk/), a centre for the study of the history of East Asian science, technology and medicine.
 

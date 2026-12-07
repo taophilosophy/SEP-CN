@@ -174,7 +174,7 @@ On the second approach, we can take sentences like (4) and (7) to express generi
 
 **(9)**
 
-Gen *x* [ is a ‘color’-token (*x*)][is spelled with a ‘c’(*x*)]
+Gen *x* [ is a ‘color’-token (*x*)]\[is spelled with a ‘c’(*x*)]
 
 It is hard to evaluate whether (9) is truth-conditionally equivalent to (4) without a worked-out semantics for ‘Gen’, which is a controversial topic (to put it mildly).[^note-17] But even if (9) does in fact match (4) truth-conditionally, there’s independent reason to think that not all apparent reference to types can be paraphrased in such terms. Consider the following:
 

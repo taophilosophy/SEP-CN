@@ -51,17 +51,17 @@ Everything we said for the first player goes through for the second, mutatis mut
 The basic modal language for a type space over *S* would have the following sentences:
 
 1. Each measurable subset *A* of *S* is taken as an atomic sentence.
-2. If φ is a sentence and *p* ∈ [0,1], then both *B*¹<sub>*p*</sub> φ and *B*²<sub>*p*</sub> φ are sentences.
-3. If φ and ψ are sentences, then so is φ ∧ ψ.
+1. If φ is a sentence and *p* ∈ [0,1], then both *B*¹<sub>*p*</sub> φ and *B*²<sub>*p*</sub> φ are sentences.
+1. If φ and ψ are sentences, then so is φ ∧ ψ.
 
 We read *B*ⁱ<sub>*p*</sub> φ as saying that player *i* believes the probability of φ to be at least *p*.
 
 We define a semantics for this language, interpreting each sentence φ by subset [φ] ⊆ *S* × *M* × *N* as follows:
 
 1. [*A*] = *A* × *M* × *N*.
-2. [*B*¹<sub>*p*</sub> φ] = {(*s*, *m*, *n*): (σ(*m*)<sup>\*</sup><sub>*m*</sub>([φ]) ≥ p}
-3. [*B*²<sub>*p*</sub> φ] = {(*s*, *m*, *n*): (τ(*n*)<sup>\*</sup><sub>*n*</sub>([φ]) ≥ *p*}
-4. [φ ∧ ψ] = [φ] ∩ [ψ].
+1. [*B*¹<sub>*p*</sub> φ] = {(*s*, *m*, *n*): (σ(*m*)<sup>\*</sup><sub>*m*</sub>([φ]) ≥ p}
+1. [*B*²<sub>*p*</sub> φ] = {(*s*, *m*, *n*): (τ(*n*)<sup>\*</sup><sub>*n*</sub>([φ]) ≥ *p*}
+1. [φ ∧ ψ] = [φ] ∩ [ψ].
 
 One may also add negation or implication to the language, with the semantics from classical logic. A good first exercise would then be to show that
 

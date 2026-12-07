@@ -41,9 +41,9 @@ On these views, culture-driven selective pressures further remodeled human socia
 The theoretical toolkit common in the cognitive and behavioral sciences affords theorists several dimensions along which they can stake out and explore more specific views about human normative psychology. The following list of such dimensions is not exhaustive, but it gives a sense of some of the most significant ones. The psychological mechanisms posited by different accounts of normative cognition can differ with respect to
 
 1. Whether and to what extent they are fast, automatic, intuitive, non-conscious, or otherwise fit the description of “type 1” cognition, or are slow, controlled, effortful, conscious, or otherwise fit the description of “type 2” cognition
-2. Whether and to what extent they use proprietary mental representations to store information about norms, and if so the format and content of those mental representations
-3. Whether and to what extent they are the product of innate, domain-specific adaptations or of domain general processes
-4. Whether and to what extent the motivation associated with the mechanisms is intrinsic or instrumental
+1. Whether and to what extent they use proprietary mental representations to store information about norms, and if so the format and content of those mental representations
+1. Whether and to what extent they are the product of innate, domain-specific adaptations or of domain general processes
+1. Whether and to what extent the motivation associated with the mechanisms is intrinsic or instrumental
 
 The first dimension concerns a distinction between *type 1* and *type 2* cognitive processes made by dual processing and dual systems theories (see Frankish 2010 for a review, Cushman, Young, & Greene 2010)[^cushman-2010][^frankish-2010]. Type 1 processes are typically characterized as “fast and frugal,” intuitive, heuristic processes which deliver “rough-and-ready” responses (Gigerenzer et al. 2000)[^gigerenzer-2000]. These processes are automatic, unconscious, and prone to error, but they make up in speed and resource-efficiency what they lack in precision. Type 2 processes, by contrast, are typically characterized as slower, rule-based, analytical processes which require more concentration and cognitive effort, take place consciously, and deliver more precise responses. The mechanisms of normative cognition appear to cross-cut this distinction. There is considerable evidence that normative cognitive operates in an intuitive and implicit manner, shaping our social motivations and thinking in ways that we hardly notice (Reber & Norenzayan, 2018; Bear et al. 2020; Kalkstein et al. 2022)[^bear-2020]. However, we also clearly have the capacity to explicitly represent, reason about, teach, and question the norms around us (Kelly, 2022; Heyes, 2024)[^heyes-2024][^kelly-2022]. Thus, one important challenge for theories of normative cognition is to explain how implicit, Type 1 and explicit, Type 2 processes each contribute to normative behavior.
 
@@ -68,15 +68,15 @@ Other accounts construe normative motivation as *intrinsic* (Kelly & Davis 2018;
 An early and influential account of norm psychology given by Sripada and Stich (2007) illustrates how these kinds of theoretical pieces might be put together. The preliminary model posits two innate mechanisms, a *norm acquisition mechanism* and a *norm execution mechanism.* The functions or tasks of the norm acquisition mechanism are
 
 1. to *identify behavioral cues* indicating the existence of a norm
-2. to *infer the content* of that norm, and finally
-3. to *pass information* about that content on to a norm execution mechanism
+1. to *infer the content* of that norm, and finally
+1. to *pass information* about that content on to a norm execution mechanism
 
 The tasks of the norm execution mechanism, on the other hand, are
 
 1. to *encode* and *store* those norms passed along to it by the acquisition system in a *norm database*, which may have some proprietary processes for reasoning about the contents represented therein
-2. to *detect* cues in the immediate environment that indicate if any of those norms apply to the situation, and if so to whom
-3. to generate motivation to *comply* with those norms that apply to oneself,
-4. to generate motivation to *punish* those who violate norms that apply to them
+1. to *detect* cues in the immediate environment that indicate if any of those norms apply to the situation, and if so to whom
+1. to generate motivation to *comply* with those norms that apply to oneself,
+1. to generate motivation to *punish* those who violate norms that apply to them
 
 Sripada and Stich provide an initial pictorial representation:
 
@@ -87,8 +87,8 @@ Sripada and Stich provide an initial pictorial representation:
 The acquisition and execution mechanisms themselves are posited as innate, but are highly sensitive to the local social setting in which an individual develops. On this account, this bifurcation into innate psychological architecture, on the one hand, and socially learned normative content, on the other, helps to explain why the presence of norms is culturally universal, whereas the behaviors, roles, and social arrangements governed by those norms exhibit variation. In addition, the model depicts the operation of many components of the norm system as “automatic and involuntary” (Sripada & Stich 2007: 290)[^sripada-2007], but takes no stand on particular processes or more granular characteristics associated with dual processing. Finally, the model is designed to accommodate evidence suggesting that when a norm is acquired and represented in the database it thereby gains a distinctive kind of motivational profile. Specifically, this profile construes normative motivation as
 
 1. intrinsically as opposed to instrumentally motivating
-2. both self- and other-oriented
-3. potentially powerful
+1. both self- and other-oriented
+1. potentially powerful
 
 On this account, normative motivation has the third property in the sense that in some cases it is capable of overpowering even fairly compelling motivations that pull in conflicting directions; extreme examples include suicide bombers overriding their instincts for self-preservation, or other fanatics who expend significant resources to enforce their favored norms on others. The self- and other-directedness of normative motivation captures the idea that the norm system produces motivation to keep one’s own behavior in compliance with a norm as well as motivation to enforce it by punishing others who violate it.
 

@@ -39,11 +39,11 @@ And assume further that in performing an action Φ, one employs one’s knowledg
 With these premises the regress goes as follows. Suppose that one performs an action Φ:
 
 1. By AP, one employs one’s knowledge-how to Φ.
-2. By SI, one employs the knowledge that *p*, for some *p*.
-3. So, by CP, one contemplates *p*.
-4. But contemplating *p* is an action.
-5. So by AP, if one contemplates *p,* one employs one’s knowledge-how to contemplate *p*.
-6. By CP, one ought to contemplate another proposition *q*, for some *q*.
+1. By SI, one employs the knowledge that *p*, for some *p*.
+1. So, by CP, one contemplates *p*.
+1. But contemplating *p* is an action.
+1. So by AP, if one contemplates *p,* one employs one’s knowledge-how to contemplate *p*.
+1. By CP, one ought to contemplate another proposition *q*, for some *q*.
 
 And so on.
 
@@ -62,11 +62,11 @@ However, CP is not needed in order to trigger a regress. Perhaps the argument ca
 The regress is triggered as before. Suppose one Φs:
 
 1. By AP, one employs one’s knowledge-how to Φ.
-2. By SI, that amounts to employing one’s knowledge that *p*, for some *p*.
-3. By EP, one needs to employ one’s knowledge-how to employ one’s knowledge that *p*.
-4. But employing one’s knowledge-how is an action.
-5. By AP, one employs one’s knowledge-how about employing our knowledge-how to employ one’s knowledge that *p*.
-6. By SI, that amounts to employing one’s knowledge of *q*, for some *q*.
+1. By SI, that amounts to employing one’s knowledge that *p*, for some *p*.
+1. By EP, one needs to employ one’s knowledge-how to employ one’s knowledge that *p*.
+1. But employing one’s knowledge-how is an action.
+1. By AP, one employs one’s knowledge-how about employing our knowledge-how to employ one’s knowledge that *p*.
+1. By SI, that amounts to employing one’s knowledge of *q*, for some *q*.
 
 and so on.
 
@@ -281,12 +281,12 @@ Stanley replies that knowledge-wh *in general* seems to be Gettierable and that 
 Some object that while knowledge-that can be defeated by misleading evidence, not so knowledge-how (see Carter & Navarro 2017 for this line of argument and Pavese 2021 for a reply)[^carter-2017][^pavese-2021][^pavese-2021-2]. Finally, some object that knowledge-how cannot be knowledge-that because the latter is acquirable by testimony and the former is not. While the following argument (A–C) is valid, the following (i–iii) is not (Poston 2016)[^poston-2016]:
 
 1. Mark knows that Turin is in Northern Italy.
-2. Mark tells that to John, who believes him.
-3. John comes to know that Turin is in Northern Italy.
+1. Mark tells that to John, who believes him.
+1. John comes to know that Turin is in Northern Italy.
 
 1. Mark knows how John could swim.
-2. Mark tells John.
-3. John comes to know how to swim.
+1. Mark tells John.
+1. John comes to know how to swim.
 
 Following Stanley’s (2011b: 126)[^stanley-2011b] modal restriction proposal (cf. section 3), Cath (2017, 2019)[^cath-2017][^cath-2019] responds that depending on how the context for the modal is restricted, (i) could mean *either* that Mark knows how John could swim *given his current physical state or* how John could swim *after training*. If only the latter, that is not the sort of proposition that John needs to know in order for (iii) to be true: for that, John ought to know that that is how he could swim under his current physical state. (Though see section 2 for qualms about this intellectualist strategy.) Another avenue for reply to the challenge from testimony may be to insist that not every propositional knowledge is transferable through testimony. A comparison: visual knowledge that Mark murdered Tina differs in content and mode of presentation from the knowledge that of the murder obtained by being told by his prosecutor. The former observational knowledge is not transferable through mere testimony but (exactly because of that!) it is more helpful for the purpose of convicting Mark than second-hand knowledge. That does not mean that observational knowledge is not propositional. Like in the case of perceptual knowledge, the proposition that one knows by knowing how to do something involves distinct modes of presentation of ways of doing things (section 2, section 3). We should not expect propositions under this mode of presentation to be transferable through testimony. (For a response to Poston 2016, see also Peet 2019)[^peet-2019][^poston-2016].
 

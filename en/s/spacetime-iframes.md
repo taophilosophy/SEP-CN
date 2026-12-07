@@ -378,6 +378,6 @@ I am deeply grateful to Sona Ghosh for her invaluable assistance with philosophi
 
 [^torretti-1983]: Torretti, R., 1983, *Relativity and Geometry*, Oxford: Pergamon Press.
 
-[^weatherall-2018]: Weatherall, J., 2018, “A Brief Comment on Maxwell(/Newton)[-Huygens] Spacetime.” *Studies in History and Philosophy of Modern Physics*, 63: 34–38.
+[^weatherall-2018]: Weatherall, J., 2018, “A Brief Comment on Maxwell(/Newton)\[-Huygens] Spacetime.” *Studies in History and Philosophy of Modern Physics*, 63: 34–38.
 
 [^will-2018]: Will, C.M., 2018, *Theory and Experiment in Gravitational Physics*, revised edition, Cambridge: Cambridge University Press.

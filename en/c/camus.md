@@ -228,7 +228,7 @@ Reference marks are given for cited English translations.
 
 [^note-4]: Another contemporary approach, focusing on Camus’s stress on authenticity in the use of violence, may be found in Neiman 2017.
 
-[^note-5]: The 2021 translation by Laura Marris says: “But still, I must tell you: there is no heroism in any of this. It’s about honesty. That idea might seem laughable, but the only way to fight the plague is with honesty.” (***P** *2021, 175). Stuart Gilbert’s 1948 translation of “honnêteté” as “decency” has been retained above.
+[^note-5]: The 2021 translation by Laura Marris says: “But still, I must tell you: there is no heroism in any of this. It’s about honesty. That idea might seem laughable, but the only way to fight the plague is with honesty.” (***P*** 2021, 175). Stuart Gilbert’s 1948 translation of “honnêteté” as “decency” has been retained above.
 
 [^théâtre-1962]: *Théâtre, Récits, Nouvelles*, R. Quilliot (ed.), Paris: Gallimard, 1962.
 

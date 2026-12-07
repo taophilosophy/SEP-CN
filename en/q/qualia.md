@@ -227,7 +227,7 @@ What about actual machines? One extreme view is that some Large Language Models 
 ## Other Internet Resources
 
 * [Bibliography on Qualia](http://philpapers.org/browse/qualia/), curated by Andrew Bailey (University of Guelph), at PhilPapers.org.
-* Keeling, G., Street, W., Stachaczyk, M., Zakharova, D., Comsa, I., Sakovych, A., Logothetis, I., Zhang, Z., Agüera y Arcas, B., and Birch, J., 2024, “Can LLMs Make Trade-offs Involving Stipulated Pain and Pleasure States?” URL https://arxiv.org/abs/2411.02432.
+* Keeling, G., Street, W., Stachaczyk, M., Zakharova, D., Comsa, I., Sakovych, A., Logothetis, I., Zhang, Z., Agüera y Arcas, B., and Birch, J., 2024, “Can LLMs Make Trade-offs Involving Stipulated Pain and Pleasure States?” URL <https://arxiv.org/abs/2411.02432.>
 
 ## Related Entries
 

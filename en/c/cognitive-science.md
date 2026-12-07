@@ -48,13 +48,16 @@ Here is a schematic summary of current theories about the nature of the represen
 
 > *Explanation target:*
 >
-> - Why do people make the inferences they do?
+>
+> * Why do people make the inferences they do?
+>
 >
 > *Explanatory pattern:*
 >
-> - People have mental representations similar to sentences in predicate logic.
-> - People have deductive and inductive procedures that operate on those sentences.
-> - The deductive and inductive procedures, applied to the sentences, produce the inferences.
+>
+> * People have mental representations similar to sentences in predicate logic.
+> * People have deductive and inductive procedures that operate on those sentences.
+> * The deductive and inductive procedures, applied to the sentences, produce the inferences.
 
 It is not certain, however, that logic provides the core ideas about representation and computation needed for cognitive science, since more efficient and psychologically natural methods of computation may be needed to explain human thinking. (See the entry on [logic and artificial intelligence](../l/logic-ai.md).)
 
@@ -64,13 +67,16 @@ Much of human knowledge is naturally described in terms of rules of the form IF 
 
 > *Explanation target:*
 >
-> - Why do people have a particular kind of intelligent behavior?
+>
+> * Why do people have a particular kind of intelligent behavior?
+>
 >
 > *Explanatory pattern:*
 >
-> - People have mental rules.
-> - People have procedures for using these rules to search a space of possible solutions, and procedures for generating new rules.
-> - Procedures for using and forming rules produce the behavior.
+>
+> * People have mental rules.
+> * People have procedures for using these rules to search a space of possible solutions, and procedures for generating new rules.
+> * Procedures for using and forming rules produce the behavior.
 
 Computational models based on rules have provided detailed simulations of a wide range of psychological experiments, from cryptarithmetic problem solving to skill acquisition to language use. Rule-based systems have also been of practical importance in suggesting how to improve learning and how to develop intelligent machine systems.
 
@@ -80,14 +86,17 @@ Concepts, which partly correspond to the words in spoken and written language, a
 
 > *Explanatory target:*
 >
-> - Why do people have a particular kind of intelligent behavior?
+>
+> * Why do people have a particular kind of intelligent behavior?
+>
 >
 > *Explanation pattern:*
 >
-> - People have a set of concepts, organized via kind and part hierarchies and other associations.
-> - People have a set of procedures for concept application, including spreading activation, matching, and inheritance.
-> - The procedures applied to the concepts produce the behavior.
-> - Concepts can be translated into rules, but they bundle information differently than sets of rules, making possible different computational procedures.
+>
+> * People have a set of concepts, organized via kind and part hierarchies and other associations.
+> * People have a set of procedures for concept application, including spreading activation, matching, and inheritance.
+> * The procedures applied to the concepts produce the behavior.
+> * Concepts can be translated into rules, but they bundle information differently than sets of rules, making possible different computational procedures.
 
 (See the entry on [concepts](../c/concepts.md).)
 
@@ -97,13 +106,16 @@ Analogies play an important role in human thinking, in areas as diverse as probl
 
 > *Explanation target:*
 >
-> - Why do people have a particular kind of intelligent behavior?
+>
+> * Why do people have a particular kind of intelligent behavior?
+>
 >
 > *Explanatory pattern:*
 >
-> - People have verbal and visual representations of situations that can be used as cases or analogs.
-> - People have processes of retrieval, mapping, and adaptation that operate on those analogs.
-> - The analogical processes, applied to the representations of analogs, produce the behavior.
+>
+> * People have verbal and visual representations of situations that can be used as cases or analogs.
+> * People have processes of retrieval, mapping, and adaptation that operate on those analogs.
+> * The analogical processes, applied to the representations of analogs, produce the behavior.
 
 The constraints of similarity, structure, and purpose overcome the difficult problem of how previous experiences can be found and used to help with new problems. Not all thinking is analogical, and using inappropriate analogies can hinder thinking, but analogies can be effective in applications such as education and design.
 
@@ -113,13 +125,16 @@ Visual and other kinds of images play an important role in human thinking. Picto
 
 > *Explanation target:*
 >
-> - Why do people have a particular kind of intelligent behavior?
+>
+> * Why do people have a particular kind of intelligent behavior?
+>
 >
 > *Explanatory pattern:*
 >
-> - People have visual images of situations.
-> - People have processes such as scanning and rotation that operate on those images.
-> - The processes for constructing and manipulating images produce the intelligent behavior.
+>
+> * People have visual images of situations.
+> * People have processes such as scanning and rotation that operate on those images.
+> * The processes for constructing and manipulating images produce the intelligent behavior.
 
 Imagery can aid learning, and some metaphorical aspects of language may have their roots in imagery. Psychological experiments suggest that visual procedures such as scanning and rotating employ imagery, and neurophysiological results confirm a close physical link between reasoning with mental imagery and perception. Imagery is not just visual, but can also operate with other sensory experiences such as hearing, touch, smell, taste, pain, balance, nausea, fullness, and emotion.
 
@@ -129,13 +144,16 @@ Connectionist networks consisting of simple nodes and links are very useful for 
 
 > *Explanation target:*
 >
-> - Why do people have a particular kind of intelligent behavior?
+>
+> * Why do people have a particular kind of intelligent behavior?
+>
 >
 > *Explanatory pattern:*
 >
-> - People have representations that involve simple processing units linked to each other by excitatory and inhibitory connections.
-> - People have processes that spread activation between the units via their connections, as well as processes for modifying the connections.
-> - Applying spreading activation and learning to the units produces the behavior.
+>
+> * People have representations that involve simple processing units linked to each other by excitatory and inhibitory connections.
+> * People have processes that spread activation between the units via their connections, as well as processes for modifying the connections.
+> * Applying spreading activation and learning to the units produces the behavior.
 
 Simulations of various psychological experiments have shown the psychological relevance of the connectionist models, which are, however, only very rough approximations to actual neural networks. (For more information, see the entry on [connectionism](../c/connectionism.md).)
 
@@ -145,13 +163,16 @@ Theoretical neuroscience is the attempt to develop mathematical and computationa
 
 > *Explanation target:*
 >
-> - How does the brain carry out functions such as cognitive tasks?
+>
+> * How does the brain carry out functions such as cognitive tasks?
+>
 >
 > *Explanatory pattern:*
 >
-> - The brain has neurons organized by synaptic connections into populations and brain areas.
-> - The neural populations have spiking patterns that are transformed via sensory inputs and the spiking patterns of other neural populations.
-> - Interactions of neural populations carry out functions including cognitive tasks.
+>
+> * The brain has neurons organized by synaptic connections into populations and brain areas.
+> * The neural populations have spiking patterns that are transformed via sensory inputs and the spiking patterns of other neural populations.
+> * Interactions of neural populations carry out functions including cognitive tasks.
 
 From the perspective of theoretical neuroscience, mental representations are patterns of neural activity, and inference is transformation of such patterns. (See the entries on [neuroscience](../n/neuroscience.md) and the [neuroscience of consciousness](../c/consciousness-neuroscience.md).)
 
@@ -161,13 +182,16 @@ Bayesian models are prominent in cognitive science, with applications to such ps
 
 > *Explanation target:*
 >
-> - How does the mind carry out functions such as inference?
+>
+> * How does the mind carry out functions such as inference?
+>
 >
 > *Explanatory pattern:*
 >
-> - The mind has representations for statistical correlations and conditional probabilities.
-> - The mind has the capacity for probabilistic computations such as applications of Bayes’ theorem.
-> - Applying probabilistic computations to statistical representations accomplishes mental tasks such as inference.
+>
+> * The mind has representations for statistical correlations and conditional probabilities.
+> * The mind has the capacity for probabilistic computations such as applications of Bayes’ theorem.
+> * Applying probabilistic computations to statistical representations accomplishes mental tasks such as inference.
 
 Although Bayesian methods have had impressive applications to a wide range of phenomena, their psychological plausibility is debatable because of assumptions about optimality and computations based on probability theory.
 
@@ -177,13 +201,16 @@ Artificial intelligence has been a central part of cognitive since the 1950s, an
 
 > *Explanation target:*
 >
-> - How does the brain carry out functions such as cognitive tasks?
+>
+> * How does the brain carry out functions such as cognitive tasks?
+>
 >
 > *Explanatory pattern:*
 >
-> - The brain has large numbers of neurons organized into 6–20 layers.
-> - The brain has powerful mechanisms for learning from examples and for learning actions that are reinforced by their successes.
-> - Applying learning mechanisms to layered neural networks makes them capable of human and sometimes even super-human performance.
+>
+> * The brain has large numbers of neurons organized into 6–20 layers.
+> * The brain has powerful mechanisms for learning from examples and for learning actions that are reinforced by their successes.
+> * Applying learning mechanisms to layered neural networks makes them capable of human and sometimes even super-human performance.
 
 Although deep learning has produced dramatic improvements in some AI systems, it is not clear how it can be applied to aspects of human thought that include causal reasoning, imagery, emotion, and analogy. For further discussion, see Section 11 (on deep learning) of the entry on connectionism.
 
@@ -195,13 +222,16 @@ The explanatory schema for active inference is:
 
 > *Explanation target:*
 >
-> - How does the brain function to support perception and action?
+>
+> * How does the brain function to support perception and action?
+>
 >
 > *Explanatory pattern:*
 >
-> - The brain is a prediction engine that uses probabilistic models to anticipate perceptions and the results of actions.
-> - To reduce prediction error, the brain uses Bayesian updating to change its models and uses actions to change its environment, e.g. by moving.
-> - Effective inference, perception, and action result from these reductions in prediction errors.
+>
+> * The brain is a prediction engine that uses probabilistic models to anticipate perceptions and the results of actions.
+> * To reduce prediction error, the brain uses Bayesian updating to change its models and uses actions to change its environment, e.g. by moving.
+> * Effective inference, perception, and action result from these reductions in prediction errors.
 
 Active inference is open to numerous challenges. Is brain functioning really Bayesian updating rather than connectionist constraint satisfaction or deep reinforcement learning? Can predictive processing subsume other brain functions that include pattern recognition, explanation, emotional evaluation, memory, and communication? Does active inference explain high-level cognitive operations such as causal reasoning, language, and creativity?
 
@@ -238,13 +268,13 @@ Additional philosophical problems arise from examining the presuppositions of cu
 The claim that human minds work by representation and computation is an empirical conjecture and might be wrong. Although the [computational-representational](../c/computational-mind.md) approach to cognitive science has been successful in explaining many aspects of human problem solving, learning, and language use, some philosophical critics have claimed that this approach is fundamentally mistaken. Critics of cognitive science have offered such challenges as:
 
 1. The [emotion](../e/emotion.md) challenge: Cognitive science neglects the important role of emotions in human thinking.
-2. The [consciousness](../c/consciousness-representational.md) challenge: Cognitive science ignores the importance of consciousness in human thinking.
-3. The world challenge: Cognitive science disregards the significant role of physical environments in human thinking, which is embedded in and extended into the world.
-4. The body challenge: Cognitive science neglects the contribution of [embodiment](../e/embodied-cognition.md) to human thought and action.
-5. The dynamical systems challenge: The mind is a dynamical system, not a computational system.
-6. The social challenge: Human thought is inherently social in ways that cognitive science ignores.
-7. The mathematics challenge: Mathematical results show that human thinking cannot be computational in the standard sense, so the brain must operate differently, perhaps as a quantum computer.
-8. The interdisciplinarity challenge: Cognitive science has failed to go beyond multidisciplinary interactions by developing a core theory that unifies work in its many disciplines.
+1. The [consciousness](../c/consciousness-representational.md) challenge: Cognitive science ignores the importance of consciousness in human thinking.
+1. The world challenge: Cognitive science disregards the significant role of physical environments in human thinking, which is embedded in and extended into the world.
+1. The body challenge: Cognitive science neglects the contribution of [embodiment](../e/embodied-cognition.md) to human thought and action.
+1. The dynamical systems challenge: The mind is a dynamical system, not a computational system.
+1. The social challenge: Human thought is inherently social in ways that cognitive science ignores.
+1. The mathematics challenge: Mathematical results show that human thinking cannot be computational in the standard sense, so the brain must operate differently, perhaps as a quantum computer.
+1. The interdisciplinarity challenge: Cognitive science has failed to go beyond multidisciplinary interactions by developing a core theory that unifies work in its many disciplines.
 
 The first five challenges are increasingly addressed by advances that explain emotions, consciousness, action, and embodiment in terms of neural mechanisms. The social challenge is being met by the development of computational models of interacting agents. The mathematics challenge is based on misunderstanding of [Gödel’s theorem](../g/goedel-incompleteness.md) and on exaggeration of the relevance of quantum theory to neural processes. Response to the interdisciplinary challenge must recognize that cognitive science still has many contending theoretical approaches, without the unification that theories of evolution and genetics provide for biology. Nevertheless, interactions among psychology, neuroscience, linguistics, philosophy, anthropology, and computer modeling have contributed to theoretical and empirical progress concerning many aspects of cognition. For example, [computational philosophy](../c/computational-philosophy.md) uses programmed models to address questions in epistemology, ethics, and other areas of philosophy.
 

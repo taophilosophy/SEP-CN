@@ -172,6 +172,7 @@ Many feminist metaphysicians, especially in the ecofeminist tradition, have also
 
 > In the ecofeminist perspective, western thought has been characterised by a set of interrelated and mutually reinforcing dualisms that involve key concepts for understanding the social structure. Some of these can be set out as follows (the list is by no means complete).
 >
+>
 > | Sphere of | Sphere of |
 > | --------- | --------- |
 > | mentality (intellect, mind, rationality, spirit) | physicality (body, nature, matter) |
@@ -182,6 +183,7 @@ Many feminist metaphysicians, especially in the ecofeminist tradition, have also
 > | public | private |
 > | transcendence | immanence |
 > | reason | emotion |
+>
 >
 > (Plumwood 1986, 131)[^plumwood-1986].
 
@@ -215,8 +217,8 @@ Whether or not Schaffer and other mainstream metametaphysicians can successfully
 
 ## Other Internet Resources
 
-* Anonymous, 2023, “Recent Work on Opposites” in *Superphilosophical Essays*, pp.5–7. [ [Available Online]](https://drive.google.com/file/d/1u2hWuUGRqoXeR5Xis1lfVi6kBjxcUy1T/view)
-* Bright, Liam and Novick, Rose, 2018, “Zhengming”, *sootyempiric.blogspot.com* 13/1/2018 accessed 31/07/2018. [ [Available Online]](http://sootyempiric.blogspot.com/2018/01/zhengming.html)
+* Anonymous, 2023, “Recent Work on Opposites” in *Superphilosophical Essays*, pp.5–7. [[Available Online]](https://drive.google.com/file/d/1u2hWuUGRqoXeR5Xis1lfVi6kBjxcUy1T/view)
+* Bright, Liam and Novick, Rose, 2018, “Zhengming”, *sootyempiric.blogspot.com* 13/1/2018 accessed 31/07/2018. [[Available Online]](http://sootyempiric.blogspot.com/2018/01/zhengming.html)
 
 ## Related Entries
 
@@ -268,7 +270,7 @@ Thanks to Elizabeth Hackett, Ann Garry, Heidi Grasswick, and the members of the 
 
 [^note-19]: Notably, some analytic feminists have resisted this broadly anti-individualist methodological trend. See e.g., Saul’s (2024)[^saul-2024] remarks on Louise Anthony (2022).
 
-[^note-20]: Haslanger has characterised this view as follows: Social/Political Race (SPR): A group G is racialized relative to context C iff_{df} members of G are (all and only) those,
+[^note-20]: Haslanger has characterised this view as follows: Social/Political Race (SPR): A group G is racialized relative to context C iff<sub>df</sub> members of G are (all and only) those,
 
 > (i) who are observed or imagined to have certain bodily features presumed in C to be evidence of ancestral links to a certain geographical region
 > (or regions)—call this “color”;
@@ -307,7 +309,7 @@ The debate in the metaphysics of race is a deep and interesting one. See Glasgow
 
 [^appiah-1996]: Appiah, Kwame Anthony, 1996, “Race, Culture, Identity: Misunderstood Connections”, in K. A. Appiah and A. Gutmann (eds.), *Color Conscious: The Political Morality of Race*, Princeton: Princeton University Press, pp. 30–105.
 
-[^arruza-2016]: Arruza, Cinzia, 2016, “Functionalist, Determinist, Reductionist: Social Reproduction Feminism and its Critics”, *Science & Society*, 80(1): 9–30. http://www.jstor.org/stable/24585288
+[^arruza-2016]: Arruza, Cinzia, 2016, “Functionalist, Determinist, Reductionist: Social Reproduction Feminism and its Critics”, *Science & Society*, 80(1): 9–30. <http://www.jstor.org/stable/24585288>
 
 [^àsta-2011]: Àsta 2011, “The Metaphysics of Sex and Gender”, in *Feminist Metaphysics*, C. Witt (ed.), Dordrecht: Springer, pp. 47–65.
 
@@ -383,7 +385,7 @@ The debate in the metaphysics of race is a deep and interesting one. See Glasgow
 
 [^cuboniks-2010]: –––, 2010. “Close Encounters of Three Kinds: On Teaching Dominance Feminism and Intersectionality”, *Tulsa Law Review*, 46(1): 151–90.
 
-[^cull-2020]: Cull, Matthew J., 2020, *Engineering Genders: Pluralism, Trans Identities, and Feminist Philosophy* University of Sheffield (PhD Thesis). https://etheses.whiterose.ac.uk/27561/
+[^cull-2020]: Cull, Matthew J., 2020, *Engineering Genders: Pluralism, Trans Identities, and Feminist Philosophy* University of Sheffield (PhD Thesis). <https://etheses.whiterose.ac.uk/27561/>
 
 [^cull-2021]: –––, 2021, “Engineering is not a Luxury: Black Feminists and Logical Positivists on Conceptual Engineering”, *Inquiry* 64(1–2): 227–248. doi:10.1080/0020174X.2021.1883476
 

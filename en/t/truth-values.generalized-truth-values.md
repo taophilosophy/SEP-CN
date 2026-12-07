@@ -22,7 +22,7 @@ These values give rise to an algebraic structure with *three* distinct partial o
 
 This set of values can serve as a natural semantic foundation for the logic of a simple computer network. Indeed, one can observe that Belnap’s “computerized” interpretation works perfectly well only if we deal with *one* (isolated) computer receiving information from *classical sources*, i.e., these sources operate exclusively with the classical truth values. As soon as a computer $C$ is connected to other computers, there is no reason to assume that these computers cannot pass higher-level information concerning a given proposition to $C$. If several computers form a computer network, Belnap’s ideas that motivated $\mathbf{B}_4$ can be generalized. Consider, for example, four computers: $C_1, C_2, C_3$, and $C_4$ connected to another computer $C_1 '$, a server, to which they are supposed to supply information (Figure 5).
 
-![[a diagram with a central square labeled (C'_1). Four other squares with arrows pointing to the first are labeled, clockwise, (C_1), (C_2), (C_3), and (C_4). To the upper right is another square with a dashed line border labeled (C''_1) a dashed arrow points from the first square to this square. Three more dashed arrows also point to this square. ]](../assets/truth-values/Figure5.png)
+![[a diagram with a central square labeled (C'\_1). Four other squares with arrows pointing to the first are labeled, clockwise, (C_1), (C_2), (C_3), and (C_4). To the upper right is another square with a dashed line border labeled (C''\_1) a dashed arrow points from the first square to this square. Three more dashed arrows also point to this square. ]](../assets/truth-values/Figure5.png)
 
 *Figure 5:* A computer network
 

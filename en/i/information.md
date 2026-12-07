@@ -112,9 +112,9 @@ The history of the concept of information in modern philosophy is complicated. P
 At the end of the Middle Ages society and science are changing fundamentally (Hazard 1935; Ong 1958; Dijksterhuis 1986)[^dijksterhuis-1986][^hazard-1935][^ong-1958]. In a long complex process the Aristotelian methodology of the four causes was transformed to serve the needs of experimental science:
 
 1. The Material Cause developed in to the modern notion of matter.
-2. The Formal Cause was reinterpreted as geometric form in space.
-3. The Efficient Cause was redefined as direct mechanical interaction between material bodies.
-4. The Final Cause was dismissed as unscientific. Because of this, Newton’s contemporaries had difficulty with the concept of the force of gravity in his theory. Gravity as action at a distance seemed to be a reintroduction of final causes.
+1. The Formal Cause was reinterpreted as geometric form in space.
+1. The Efficient Cause was redefined as direct mechanical interaction between material bodies.
+1. The Final Cause was dismissed as unscientific. Because of this, Newton’s contemporaries had difficulty with the concept of the force of gravity in his theory. Gravity as action at a distance seemed to be a reintroduction of final causes.
 
 In this changing context the analogy of the wax-impression is reinterpreted. A proto-version of the modern concept of information as the structure of a set or sequence of simple ideas is developed by the empiricists, but since the technical meaning of the term “information” is lost, this theory of knowledge is never identified as a new “theory of information”.
 
@@ -388,13 +388,13 @@ Sequences of symbols code more information than multisets and multisets are more
 **Definition:** Suppose *m*, *n*, *o*, *p*, … are symbols and $\oplus$ is a *tensor* or *concatentation* operator. We define the class of sequences:
 
 1. Any symbol is a sequence
-2. If *α* and *β* are sequences then $(\alpha \oplus\beta)$is a sequence
+1. If *α* and *β* are sequences then $(\alpha \oplus\beta)$is a sequence
 
 For sequences we define the following basic properties on the level of symbol concatenation:
 
 1. **Contraction:** $$(m\ \oplus m) = m.$$ Contraction destroys information about *frequency* in the sequence. Physical interpretation: two occurrences of the same symbol can collapse to one occurrence when they are concatenated.
-2. **Commutativity:** $$(m\ \oplus n) = (n\ \oplus\ m)$$ Commutativity destroys information about *order* in the sequence. Physical interpretation: symbols may swap places when they are concatenated.
-3. **Associativity:** $$ (p\oplus (q \oplus r)) = ((p \oplus q)\oplus r)\ $$ Associativity destroys information about *nesting* in the sequence. Physical interpretation: symbols may be regrouped when they are concatenated.
+1. **Commutativity:** $$(m\ \oplus n) = (n\ \oplus\ m)$$ Commutativity destroys information about *order* in the sequence. Physical interpretation: symbols may swap places when they are concatenated.
+1. **Associativity:** $$ (p\oplus (q \oplus r)) = ((p \oplus q)\oplus r)\ $$ Associativity destroys information about *nesting* in the sequence. Physical interpretation: symbols may be regrouped when they are concatenated.
 
 *Observation*: Systems of sequences with contraction, commutativity and associativity behave like sets. Consider the equation:
 
@@ -465,10 +465,10 @@ Any set of, say four, objects then becomes a representation of the number 4 and 
 We can reconstruct large parts of the mathematical universe by selecting appropriate mathematical example objects to populate it, beginning with the assumption that there is a single unique empty set $\emptyset$ which represents the number 0. This gives us the existence of a set with only one member $\{\varnothing\}$ to represent the number 1 and repeating this construction, $\{\varnothing,\{\varnothing\}\}$ for 2, the whole set of natural numbers $\mathbb{N}$ emerges. Elementary arithmetic then is defined on the basis of Peano’s axioms:
 
 1. Zero is a number.
-2. If *a* is a number, the successor of *a* is a number.
-3. Zero is not the successor of a number.
-4. Two numbers of which the successors are equal are themselves equal.
-5. (induction axiom.) If a set *S* of numbers contains zero and also the successor of every number in *S*, then every number is in *S*.
+1. If *a* is a number, the successor of *a* is a number.
+1. Zero is not the successor of a number.
+1. Two numbers of which the successors are equal are themselves equal.
+1. (induction axiom.) If a set *S* of numbers contains zero and also the successor of every number in *S*, then every number is in *S*.
 
 The fragment of the mathematical universe that emerges is relatively uncontroversial and both Platonists and constructivists might agree on its basic merits. On the basis of Peano’s axioms we can define more complex functions like addition and multiplication which are closed on $\mathbb{N}$ and the inverse functions, subtraction and division, which are not closed and lead to the set of whole numbers $\mathbb{Z}$ and the rational numbers $\mathbb{Q}$.
 
@@ -553,8 +553,8 @@ The formal properties of the concept of probability are specified by the Kolmogo
 Let $P(E)$ be the probability *P* that some event *E* occurs. Let $(\Omega, F,P)$, with $P(\Omega)=1$, be a *probability space*, with sample space $\Omega$, *event space* F and *probability measure* P.
 
 1. The probability of an event is a *non-negative real number*
-2. There is a *unit of measure*. The probability that one of the events in the event space will occur is 1: $P(\Omega= 1)$
-3. Probability is *additive over sets of independent*: $$P \left(\bigcup^{\infty}_{i=1} E_i \right) = \sum^{\infty}_{i=1} P(E_i)$$
+1. There is a *unit of measure*. The probability that one of the events in the event space will occur is 1: $P(\Omega= 1)$
+1. Probability is *additive over sets of independent*: $$P \left(\bigcup^{\infty}_{i=1} E_i \right) = \sum^{\infty}_{i=1} P(E_i)$$
 
 One of the consequences is *monotonicity*: if $A \subseteq B$ implies $P(A) \leq P(B)$. Note that this is the same notion of additivity as defined for the concept of information. At subatomic level the Kolmogorov Axiom of additivity loses its validity in favor of a more subtle notion (see section 5.3).
 
@@ -808,7 +808,7 @@ Standard computing on a macroscopic scale can be defined as *local, sequential, 
 The operation of *multiplication* with the associated *logarithmic* function characterizes our intuitions about additivity of the concept of information exactly. It leads to a natural bijection between the set of natural numbers $\mathbb{N}$ and the set of multisets of numbers (i.e., sets of prime factors). The notion of a multiset is associated with the properties of *commutativity* and *associativity*. This program can be extended to other classes of numbers when we study division algebras in higher dimensions. The following table gives an overview of some relevant number classes together with the *properties of the operation of multiplication* for these classes:
 
 | **Number Class** | **Symbol** | **Dimen­sions** | **Coun­table** | **Linear** | **Commu­tative** | **Associ­ative** |
-| ---------------- | ---------- | --------------- | -------------- | ---------- | ---------------- | ---------------- |
+| ---------------- | ---------- | -------------- | ------------- | ---------- | --------------- | --------------- |
 | Natural numbers | $\mathbb{N}$ | 1 | Yes | Yes | Yes | Yes |
 | Integers | $\mathbb{Z}$ | 1 | Yes | Yes | Yes | Yes |
 | Rational numbers | $\mathbb{Q}$ | 1 | Yes | Yes | Yes | Yes |
@@ -834,8 +834,8 @@ In this context multiplication ceases to be a purely extensive operation:
 More complicated numbers systems with generalizations of this type of multiplication in 4 and 8 dimensions can be defined. Kervaire (1958)[^kervaire-1958] and Bott & Milnor (1958) independently proved that the only four division algebras built on the reals are $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ and $\mathbb{O}$, so the table gives a comprehensive view of all possible algebra’s that define a notion of extensiveness. For each of the number classes in the table a separate theory of information measurement, based on the properties of multiplication, can be developed. For the countable classes $\mathbb{N}$, $\mathbb{Z}$ and $\mathbb{Q}$ these theories ware equivalent to the standard concept of information implied by the notion of Turing equivalence. Up to the real numbers these theories satisfy our intuitive notions of extensiveness of information. For complex numbers the notion of *information efficiency* of multiplication is destroyed. The quaternions lack the property of *commutativity* and the octonions that of *associativity*. These models are not just abstract constructions since the algebras play an important role in our descriptions of nature:
 
 1. Complex numbers are used to specify the mathematical models of quantum physics (Nielsen & Chuang 2000)[^nielsen-2000].
-2. Quaternions do the same for Einstein’s special theory of relativity (De Leo 1996).
-3. Some physicists believe octonions form a theoretical basis for a unified theory of strong and electromagnetic forces (e.g., Furey 2015)[^furey-2015].
+1. Quaternions do the same for Einstein’s special theory of relativity (De Leo 1996).
+1. Some physicists believe octonions form a theoretical basis for a unified theory of strong and electromagnetic forces (e.g., Furey 2015)[^furey-2015].
 
 We briefly discuss the application of vector spaces in quantum physics. Classical information is measured in bits. Implementation of bits in nature involves macroscopic physical systems with at least two different stable states and a low energy reversible transition process (i.e., switches, relays, transistors). The most fundamental way to store information in nature on an atomic level involves qubits. The qubit is described by a state vector in a two-level quantum-mechanical system, which is formally equivalent to a two-dimensional vector space over the complex numbers (Von Neumann 1932; Nielsen & Chuang 2000)[^nielsen-2000][^von-1932]. Quantum algorithms have, in some cases, a fundamentally lower complexity (e.g., Shor’s algorithm for factorization of integers (Shor 1997)[^shor-1997]).
 
@@ -860,8 +860,8 @@ In this way the values can be interpreted as probabilities: $|\alpha|^2$ is the 
 Under this mathematical model our intuitions about computing as local, sequential, manipulation of discrete objects according to deterministic rules evolve in to a much richer paradigm:
 
 1. **Infinite information** The introduction of *real numbers* facilitates the manipulation of objects of infinite descriptive complexity, although there is currently no indication that this expressivity is actually necessary in quantum physics.
-2. **Non-classical probability** *Complex numbers* facilitate a richer notion of extensiveness in which probabilities cease to be classical. The third axiom of Kolmogorov loses its validity in favor of probabilities that enhance or suppress each other, consequently extensiveness of information is lost.
-3. **Superposition and Entanglement** The representation of qubits in terms of complex high dimensional vector spaces implies that qubits cease to be isolated discrete objects. Quantum bits can be in superposition, a situation in which they are in two discrete states at the same time. Quantum bits fluctuate and consequently they *generate* information. Moreover quantum states of qubits can be correlated even when the information bearers are separated by a long distance in space. This phenomenon, known as *entanglement* destroys the property of *locality* of classical computing (see the entry on [quantum entanglement and information](../q/qt-entangle.md)).
+1. **Non-classical probability** *Complex numbers* facilitate a richer notion of extensiveness in which probabilities cease to be classical. The third axiom of Kolmogorov loses its validity in favor of probabilities that enhance or suppress each other, consequently extensiveness of information is lost.
+1. **Superposition and Entanglement** The representation of qubits in terms of complex high dimensional vector spaces implies that qubits cease to be isolated discrete objects. Quantum bits can be in superposition, a situation in which they are in two discrete states at the same time. Quantum bits fluctuate and consequently they *generate* information. Moreover quantum states of qubits can be correlated even when the information bearers are separated by a long distance in space. This phenomenon, known as *entanglement* destroys the property of *locality* of classical computing (see the entry on [quantum entanglement and information](../q/qt-entangle.md)).
 
 From this analysis it is clear that the description of our universe at very small (and very large) scales involves mathematical models that are alien to our experience of reality in everyday life. The properties that allow us to understand the world (the existence of stable, discrete objects that preserve their identity in space and time) seem to be *emergent* aspects of a much more complex reality that is incomprehensible to us outside its mathematical formulation. Yet, at a macroscopic level, the universe facilitates elementary processes, like counting, measuring lengths, and the manipulation of symbols, that allow us to develop a consistent hierarchy of mathematical models some of which seems to describe the deeper underlying structure of reality.
 
@@ -872,8 +872,8 @@ In a sense the same mathematical properties that drove the development of elemen
 Some of the fundamental issues in philosophy of Information are closely related to existing philosophical problems, others seem to be new. In this paragraph we discuss a number of observations that may determine the future research agenda. Some relevant questions are:
 
 1. Are there uniquely identifying descriptions that do not contain all information about the object they refer to?
-2. Does computation create new information?
-3. Is there a difference between construction and systematic search?
+1. Does computation create new information?
+1. Is there a difference between construction and systematic search?
 
 Since Frege most mathematicians seem to believe that the answer to the first question is positive (Frege 1879, 1892)[^frege-1879][^frege-1892]. The descriptions “The morning star” and “The evening star” are associated with *procedures* to identify the planet Venus, but they do not give access to all information about the object itself. If this were so the discovery that the evening star is in fact also the morning star would be uninformative. If we want to maintain this position we get into conflict, because in terms of information theory the answer to the second question is negative (see section 5.1.7). Yet this observation is highly counter intuitive, because it implies that we never can construct new information on the basis of deterministic computation, which leads to the third question. These issues cluster around one of the fundamental open problems of Philosophy of Information:
 
@@ -908,8 +908,8 @@ i.e., if the king of France does not exist it cannot be true that I am looking f
 In the context of mathematics and information theory the corresponding concept is that of names, constructive predicates and ad-hoc predicates of numbers. For any number there will be in principle an infinite number of true statements about that number. Since elementary arithmetic is incomplete there will be statements about numbers that are true but unprovable. In the limit a vanishing fragment of numbers will have true predicates that actually compress their description. Consider the following statements:
 
 1. The symbol “8” is the name for the number eight.
-2. The number *x* is the 1000th Fibonacci number.
-3. The number *x* is the first number that violates the Goldbach conjecture.
+1. The number *x* is the 1000th Fibonacci number.
+1. The number *x* is the first number that violates the Goldbach conjecture.
 
 The first statement simply specifies a name for a number. The second statement gives a partial description that is constructive, information compressing and unique. The 1000th Fibonacci number has 209 digits, so the description “the 1000th Fibonacci number” is much more efficient than the actual name of the number. Moreover, we have an algorithm to construct the number. This might not be that case for the description in the third statement. We do not know whether the first number that violates the Goldbach conjecture exists, but if it does, the description might well be *ad hoc* and thus gives us no clue to construct the number. This rise to the conjecture that there are *data compressing effective ad hoc descriptions*:
 
@@ -968,10 +968,10 @@ In fact, if $\textrm{P}=\textrm{NP}$ then every object that has a description th
 In current scientific methodology the sequential aspects of the scientific process are formalized in terms of the empirical cycle, which according to de Groot (1969) has the following stages:
 
 1. Observation: The observation of a phenomenon and inquiry concerning its causes.
-2. Induction: The formulation of hypotheses—generalized explanations for the phenomenon.
-3. Deduction: The formulation of experiments that will test the hypotheses (i.e., confirm them if true, refute them if false).
-4. Testing: The procedures by which the hypotheses are tested and data are collected.
-5. Evaluation: The interpretation of the data and the formulation of a theory—an abductive argument that presents the results of the experiment as the most reasonable explanation for the phenomenon.
+1. Induction: The formulation of hypotheses—generalized explanations for the phenomenon.
+1. Deduction: The formulation of experiments that will test the hypotheses (i.e., confirm them if true, refute them if false).
+1. Testing: The procedures by which the hypotheses are tested and data are collected.
+1. Evaluation: The interpretation of the data and the formulation of a theory—an abductive argument that presents the results of the experiment as the most reasonable explanation for the phenomenon.
 
 In the context of information theory the set of observations will be a data set and we can construct models by observing regularities in this data set. Science aims at the construction of true models of our reality. It is in this sense a semantical venture. In the 21-st century the process of theory formation and testing will for the largest part be done automatically by computers working on large databases with observations. Turing award winner Jim Grey framed the emerging discipline of e-science as the fourth data-driven paradigm of science. The others are empirical, theoretical and computational. As such the process of automatic theory construction on the basis of data is part of the methodology of science and consequently of philosophy of information (Adriaans & Zantinge 1996; Bell, Hey, & Szalay 2009; Hey, Tansley, and Tolle 2009)[^adriaans-1996][^bell-2009][^hey-2009]. Many well-known learning algorithms, like decision tree induction, support vector machines, normalized information distance and neural networks, use entropy based information measures to extract meaningful and useful models out of large data bases. The very name of the discipline Knowledge Discovery in Databases (KDD) is witness to the ambition of the Big Data research program. We quote:
 
@@ -1435,7 +1435,7 @@ The notion of information has become central in both our society and in the scie
 
 [^mugur-schächter-2003]: Mugur-Schächter, Mioara, 2003, “Quantum Mechanics Versus a Method of Relativized Conceptualization”, in *Quantum Mechanics, Mathematics, Cognition and Action*, Mioara Mugur-Schächter and Alwyn van der Merwe (eds.), Dordrecht: Springer Netherlands, 109–307. doi:10.1007/0-306-48144-8_7
 
-[^napier-1614]: Napier, John, 1614, *Mirifici Logarithmorum Canonis Descriptio* (*The Description of the Wonderful Canon of Logarithms*), Edinburgh: Andre Hart. Translated and annotated by Ian Bruce, www.17centurymaths.com. [[Napier 1614 [Bruce translation] available online](http://www.17centurymaths.com/contents/napiercontents.html)].
+[^napier-1614]: Napier, John, 1614, *Mirifici Logarithmorum Canonis Descriptio* (*The Description of the Wonderful Canon of Logarithms*), Edinburgh: Andre Hart. Translated and annotated by Ian Bruce, <www.17centurymaths.com.> [[Napier 1614 [Bruce translation] available online](http://www.17centurymaths.com/contents/napiercontents.html)].
 
 [^nielsen-2000]: Nielsen, Michael A. and Isaac L. Chuang, 2000, *Quantum Computation and Quantum Information*, Cambridge: Cambridge University Press.
 

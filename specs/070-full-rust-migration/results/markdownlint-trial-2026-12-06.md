@@ -59,3 +59,33 @@
 - 原始副本：`<TEMP>/md-purity-audit/trials/`
 - 转换器：`sep convert entry <slug> --normalize --json --root .`（默认 dry-run；`--write` 才写盘）
 - lint 命令：`markdownlint-cli2 --config .markdownlint-cli2.jsonc --no-globs <输出.md>`
+
+## 6 全量落地与清零（2026-12-08）
+
+全量 `en/` 2,421 件按 `--normalize --write` 重转后，`.markdownlint-cli2.jsonc` 严格规则面（MD049/MD060 等全开，仅保留裁定关闭项）结果：
+
+| 轮次 | 结果 |
+| ---- | ---- |
+| 首轮 | 1,408 issues／320 files（MD004 587、MD029 222、MD034 196、MD039 170、MD049 122、MD060 63 等） |
+| 二轮（列表／链接标签／裸 URL 归一后） | 2,175 issues／295 files（归一器 `](url)` 多留 `]` 回归，已定位修复） |
+| 三轮（回归修复、下划线／表格／脚注归一） | 120 issues／48 files |
+| 四轮 | 38 issues／4 files |
+| 五轮 | **0 issues／0 files（2,421 件）** |
+
+本轮新增归一能力（`sep-core/src/yuanwen/normalize.rs`）：
+
+1. 链接目标暂存只取 `(url)`、保留前导 `]`；HTML 标签／属性内 URL 与自动链接不再被裸 URL 规则二次包裹。
+2. 行内代码、数学段、HTML 标签、链接目标保护后，按 CommonMark 定界符规则转义字面 `_`（`_p_`、`_{E}`、`( _ )`），词内 `foo_bar` 不转义。
+3. 未知引用式／反向链接记法（`[a][b]`、`(文字)[标签]`）只转义未定义的第二个 `[`；脚注序列 `[^a][^b]`、内联链接、已定义引用不动。
+4. 脚注定义首行数字序号（`[^note-65]: 65. …`、`[^de-nd-23]: 30. …`）在下一行不是列表项时转义句点；真正脚注内列表下沉为四空格缩进块并补空行。
+5. 特殊表格：首行短于最大列数的 ragged 表也归入 HTML 分支（空表头无法满足 `aligned_delimiter`）。
+6. 带缩进的 pipe 表参与对齐；`display_width` 对软连字符、组合符、零宽字符计 0，与 `string-width` 一致。
+7. 上游反引号当引号（`` `If’and `Imply’ ``）转义为字面；嵌套强调尾空格移到定界符外；`www.`／邮箱补自动链接，非邮箱 `@` 转义；畸形 `< href=“URL”>URL>` 还原为 `<URL>`。
+
+保真与门禁：
+
+- `sep check fidelity --gate`：checked 2,420，issues 0。
+- `sep check fidelity --deep`：deep_checked 2,420，硬门通过；647 条审计档（363 公式不对称＋37 文字流软信号，均标注“判据不适用/软信号”）。
+- `python tools/check_all.py`：27 项全绿。
+- `cargo test --locked`：456＋集成测试全绿；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 绿；`cargo deny check` 绿（`serde_json` 升至 1.0.157 消除 RUSTSEC 通告）。
+- 顺手收口 073 尾巴：`link_citations` 先暂存引用组内的行内链接，避免链接目标的 `(` 破坏括号分组；`feminist-science` reassemble parity 转绿。

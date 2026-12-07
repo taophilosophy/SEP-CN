@@ -37,8 +37,8 @@ Formal methods by themselves do not solve philosophical issues, as the following
 Here are reasons the participants could have given to explain each mentioned division as being fair:
 
 1. Ram: “If the traveller hadn’t arrived, we would have shared the chapatis equally. So it is only *fair* if we now share the eight coins equally as well.”
-2. Shyam: “If the traveller hadn’t arrived, you would have bought one chapati from me at the going rate for chapatis. Now that the traveller was so generous, the going rate suddenly went up to one gold coin for a chapati. So your chapatis turned out to be worth three gold coins and mine five gold coins.”
-3. Maulvi: “The traveller has eaten one third of eight chapatis. Ram had only three chapatis to start with, and therefore he has eaten $1/3$ chapati from Ram and $7/3$ chapatis from Shyam. So it is only fair if Ram gets one coin and Shyam gets seven.”
+1. Shyam: “If the traveller hadn’t arrived, you would have bought one chapati from me at the going rate for chapatis. Now that the traveller was so generous, the going rate suddenly went up to one gold coin for a chapati. So your chapatis turned out to be worth three gold coins and mine five gold coins.”
+1. Maulvi: “The traveller has eaten one third of eight chapatis. Ram had only three chapatis to start with, and therefore he has eaten $1/3$ chapati from Ram and $7/3$ chapatis from Shyam. So it is only fair if Ram gets one coin and Shyam gets seven.”
 
 A moral of this could be that there is no obviously correct notion of fairness, in this case, and in many cases. Formal analysis always starts from an intuition and can help to turn that intuition into a more precise definition. Then one can check if a given procedure fits the definition; however, if it fits, that does not show that the definition is right.
 
@@ -225,7 +225,7 @@ In conclusion, the formal perspective on social procedures and intelligent inter
 
 * [Games, Action and Social Software: ESSLLI 2009 Course by Jan van Eijck and Rineke Verbrugge](https://rinekeverbrugge.nl/teaching/)
 * [Logics of Rational Agency: NASSLLI 2010 course by Eric Pacuit](http://ai.stanford.edu/~epacuit/lograt/nasslli2010.html)
-* [ A Discrete and Bounded Envy-Free Cake Cutting Protocol: Presentation by Haris Aziz and Simon Mackenzie](https://www.youtube.com/watch?v=jGiAckY00ik)
+* [A Discrete and Bounded Envy-Free Cake Cutting Protocol: Presentation by Haris Aziz and Simon Mackenzie](https://www.youtube.com/watch?v=jGiAckY00ik)
 * [Preprint of the full version of the article on Fair Cake-Cutting in Practice by Kyropoulou et al., 2019; revised 2022](https://arxiv.org/abs/1810.08243)
 * [Interactive demo of the Gale-Shapley algorithm for stable matching](http://mathsite.math.berkeley.edu/smp/smp.html)
 * [Video of the token ring protocol](https://www.youtube.com/watch?v=rMWH21f7b2Q)

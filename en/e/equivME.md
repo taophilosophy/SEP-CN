@@ -138,13 +138,16 @@ The reasoning in these types of derivations can be displayed schematically like 
 
 > For a particular idealized physical interaction, if:
 >
-> - certain conservation principles are true, such as the principle of conservation of energy and the principle of conservation of momentum,
-> - the two principles at the core of special relativity are true, i.e., the principle of relativity and the light principle, and
-> - a body, treated as an un-analyzed whole, absorbs or emits an amount of energy $E_o$ as measured in its rest frame,
+>
+> * certain conservation principles are true, such as the principle of conservation of energy and the principle of conservation of momentum,
+> * the two principles at the core of special relativity are true, i.e., the principle of relativity and the light principle, and
+> * a body, treated as an un-analyzed whole, absorbs or emits an amount of energy $E_o$ as measured in its rest frame,
+>
 >
 > then:
 >
-> - its mass increases or decreases by an amount $E_o /c^2$.
+>
+> * its mass increases or decreases by an amount $E_o /c^2$.
 
 Even at this general level, one can see the limitations of these approaches. For example, since the analysis is based on a particular physical interaction $\boldsymbol{I}$, one cannot immediately conclude that a body’s mass will change according to Einstein’s equation in a different type of physical interaction ***I’***, for instance one in which electromagnetism plays no role.
 
@@ -215,8 +218,8 @@ Using *these* notational conventions, the iconic equation $E = mc^2$ is the equa
 There are three main philosophical questions concerning the interpretation of $E_o = mc^2$ that have occupied philosophers and physicists:
 
 1. Are mass and energy the *same* property of physical systems and is that what is meant by asserting that they are “equivalent”?
-2. Is mass “converted” into energy in some physical interactions, and if so, what is the relevant sense of “conversion”?
-3. Does $E_o = mc^2$ have any ontological consequences, and if so, what are they?
+1. Is mass “converted” into energy in some physical interactions, and if so, what is the relevant sense of “conversion”?
+1. Does $E_o = mc^2$ have any ontological consequences, and if so, what are they?
 
 Interpretations of mass-energy equivalence can be organized according to how they answer questions (1) and (2) above (Flores 2005)[^flores-2005]. As we will see (in Section 2.5), interpretations that answer question (3) affirmatively assume that the answer to question (1) is yes.
 

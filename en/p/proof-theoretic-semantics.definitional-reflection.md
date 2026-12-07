@@ -34,7 +34,7 @@ $$ \mathbb{D}_R \left\{ R \Leftarrow (R \Rightarrow \bot) \right. $$
 
 Then we can derive absurdity, if the following structural principles are at our disposal: (i) initial sequents of the form $A \vdash A$, (ii) the contraction of identical formulas in the antecedent and (iii) the cut rule.
 
-![derivation of _|_](../assets/proof-theoretic-semantics/fig2.7.png)
+![derivation of \_|\_](../assets/proof-theoretic-semantics/fig2.7.png)
 
 There are various strategies to deal with this phenomenon, depending on which structural principle one wants to tackle.
 

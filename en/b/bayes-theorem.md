@@ -292,6 +292,8 @@ On the reasonable assumption that **Q** is defined on the same set of propositio
 > | | If *H* and *H*\* both entail *E* when **P**(*H*) > **P**(*H*\*), then ***LR***(*H*, *H*\*; *E*) = 1 and ***LR***(~*H*, ~*H*\*; ~*E*) > 1. |
 > | | Proof Sketch |
 >
+>
+>
 > | **(3.6)** | **Lemma** |
 > | --------- | --------- |
 > | | Simple conditioning on *E* is the only rule for revising subjective probabilities that yields a posterior with the following properties for *any* prior such that **P**(*E*) > 0: **Q**(*E*) = 1. *Ordinal Similarity*. If *H* and *H*\* both entail *E*, then **P**(*H*) ≥ **P**(*H*\*) if and only if **Q**(*H*) ≥ **Q**(*H*\*). |
@@ -340,16 +342,16 @@ While much more can be said about simple conditioning, Jeffrey conditioning and 
 
 ## Notes（原文脚注）
 
-[^note-1]: Though one can view conditional probabilities as basic, and even make sense of them when the conditioning event has probability zero, we stick to the standard definition here. Whenever **P***_{E}* appears it is assumed that *E*'s probabilty is positive. For discussion of generalized conditional probabilities and useful references see (Renyi, 1955)[^renyi-1955], (Harper, 1976)[^harper-1976], (Sphon, 1986)[^sphon-1986], (Hammond, 1994)[^hammond-1994], (McGee, 1994)[^mcgee-1994] and (Joyce 1999, 201-213)[^joyce-1999].
+[^note-1]: Though one can view conditional probabilities as basic, and even make sense of them when the conditioning event has probability zero, we stick to the standard definition here. Whenever **P***<sub>E</sub>* appears it is assumed that *E*'s probabilty is positive. For discussion of generalized conditional probabilities and useful references see (Renyi, 1955)[^renyi-1955], (Harper, 1976)[^harper-1976], (Sphon, 1986)[^sphon-1986], (Hammond, 1994)[^hammond-1994], (McGee, 1994)[^mcgee-1994] and (Joyce 1999, 201-213)[^joyce-1999].
 
-[^note-2]: **P***_{E}* must be a real-valued function, bounded between zero and one, that satisfies:
+[^note-2]: **P***<sub>E</sub>* must be a real-valued function, bounded between zero and one, that satisfies:
 
-* *Normalization*. **P***_{E}*(***T***) = 1 where ***T*** is any logical truth.
-* *Countable Additivity*. **P***_{E}*(*X*) = Σ_{*i*} **P***_{E}*(*X*_{*i*}) when {*X*₁, *X*₂, *X*₃,…} is any set of pairwise incompatible propositions whose disjunction is *X*.
+* *Normalization*. **P***<sub>E</sub>*(***T***) = 1 where ***T*** is any logical truth.
+* *Countable Additivity*. **P***<sub>E</sub>*(*X*) = Σ<sub>*i*</sub> **P***<sub>E</sub>*(*X*<sub>*i*</sub>) when {*X*₁, *X*₂, *X*₃,…} is any set of pairwise incompatible propositions whose disjunction is *X*.
 
-[^note-3]: More generally, if {*E*₁, *E*₂, *E*₃,…} is a countable *partition* of evidence propositions, mixing entails that **P**(*H*) = Σᵢ**P**(*E*_{*i*}) **P**_{*E*}*i*(*H*). One can think of the *E*_{*i*} as a set of mutually exclusive and collectively exhaustive results for some experiment. Mixing then says that *H*'s unconditional probability is the *expectation* of it probability conditional on the results of the experiment.
+[^note-3]: More generally, if {*E*₁, *E*₂, *E*₃,…} is a countable *partition* of evidence propositions, mixing entails that **P**(*H*) = Σᵢ**P**(*E*<sub>*i*</sub>) **P**<sub>*E*</sub>*i*(*H*). One can think of the *E*<sub>*i*</sub> as a set of mutually exclusive and collectively exhaustive results for some experiment. Mixing then says that *H*'s unconditional probability is the *expectation* of it probability conditional on the results of the experiment.
 
-[^note-4]: If *H*₁, *H*₂, *H*₃,…, *Hₙ* is a partition for which each of the inverse probabilities **P***_{H}*i(*E*) is known, then one can express the direct probability as **P***_{E}*(*H_{i}*) = **P**(*H_{i}*)**P** *_{H}*i(*E*)**/**[Σ_{*j*} **P**(*Hⱼ*)**P***_{H}j*( *E*)].
+[^note-4]: If *H*₁, *H*₂, *H*₃,…, *Hₙ* is a partition for which each of the inverse probabilities **P***<sub>H</sub>*i(*E*) is known, then one can express the direct probability as **P***<sub>E</sub>*(*H<sub>i</sub>*) = **P**(*H<sub>i</sub>*)**P** *<sub>H</sub>*i(*E*)**/**[Σ<sub>*j*</sub> **P**(*Hⱼ*)**P***<sub>H</sub>j*( *E*)].
 
 [^note-5]: For an excellent general discussion of subjectivism see the entry [interpretations of probability](../p/probability-interpret.md) in this *Encyclopedia*.
 
@@ -363,19 +365,19 @@ While much more can be said about simple conditioning, Jeffrey conditioning and 
 
 [^note-10]: On a pure subjectivist conception, a person's total evidence for a hypothesis derives from her own "subjective" views about the intrinsic plausibilities of propositions and from information she acquires via learning. The person begins with a subjective probability **P**₀ that encapsulates her "prior" judgments about the plausibilities of propositions (or, more accurately, her initial epistemic prejudices). She subsequently revises these probabilities in light of experience, thereby incorporating new information into her doxastic system. Her subjective probabilities at any time are thus the result of augmenting her "prior" opinions about the intuitive plausibilities of propositions with information acquired via learning. While some subjecivists speak as if each person starts her epistemic life with a kind of "ur-prior" that captures the state of her opinions before any empirical information comes it, such talk is misleading. Talk of "prior" and "posterior" probabilities only makes sense relative to a specific prospective sequence of learning experiences. The "prior" is nothing more than the probability function that reflects the person's beliefs, however arrived at, before learning commences. As Elliot Sober puts it, "the prior probability is properly so called, not because it is *a priori* (it is not), but because it is in place prior to taking the new evidence into account." (Sober 2002, 24)[^sober-2002]. Some probabilists, less inclined to subjective approaches, adopt less permissive conceptions of evidence. See, for example, (Williamson 2000, 184-208)[^williamson-2000] and (Maher 1996)[^maher-1996].
 
-[^note-11]: For a thorough survey of the literature in this area, with penetrating commentary, see Fitelson 2001, chapters 1 and 2, a link to which can be found in the Other Internet Resources section of this entry. Other functions have been proposed as measures of evidential support as well, among them **P**(*H* & *E*) − **P**(*H*)**P**(*E*) see (Carnap 1962, 360)[^carnap-1962], **P**_{*H*}(*E*) − **P**_{~*H*}(*E*) see (Nozick 1981, 252)[^nozick-1981], and **P**_{*H*}(*E*) − **P**(*E*) see (Halina 1988), and **P**_{*E*}(*H*) − **P**_{~*E*}(*H*) see (Joyce 1999)[^joyce-1999] and (Christensen 1999)[^christensen-1999]. As Fitelson shows, none of these measures satisfies the second clause of (2.1), which means than none captures the notion of *incremental* evidnece we are after.
+[^note-11]: For a thorough survey of the literature in this area, with penetrating commentary, see Fitelson 2001, chapters 1 and 2, a link to which can be found in the Other Internet Resources section of this entry. Other functions have been proposed as measures of evidential support as well, among them **P**(*H* & *E*) − **P**(*H*)**P**(*E*) see (Carnap 1962, 360)[^carnap-1962], **P**<sub>*H*</sub>(*E*) − **P**<sub>~*H*</sub>(*E*) see (Nozick 1981, 252)[^nozick-1981], and **P**<sub>*H*</sub>(*E*) − **P**(*E*) see (Halina 1988), and **P**<sub>*E*</sub>(*H*) − **P**<sub>~*E*</sub>(*H*) see (Joyce 1999)[^joyce-1999] and (Christensen 1999)[^christensen-1999]. As Fitelson shows, none of these measures satisfies the second clause of (2.1), which means than none captures the notion of *incremental* evidnece we are after.
 
-[^note-12]: While the term "effective evidence" is not standard, the idea that the disparity between **P**_{*E*}(*H*) and **P**_{~*E*}(*H*) captures an important evidential relationship is defended in (Joyce 1999, 203-213)[^joyce-1999] and (Christensen 1999)[^christensen-1999]. Both authors argue that this measure helps Bayesians circumvent the so-called "old evidence" problem described in (Glymour 1980)[^glymour-1980].
+[^note-12]: While the term "effective evidence" is not standard, the idea that the disparity between **P**<sub>*E*</sub>(*H*) and **P**<sub>~*E*</sub>(*H*) captures an important evidential relationship is defended in (Joyce 1999, 203-213)[^joyce-1999] and (Christensen 1999)[^christensen-1999]. Both authors argue that this measure helps Bayesians circumvent the so-called "old evidence" problem described in (Glymour 1980)[^glymour-1980].
 
 [^note-13]: An alternative would be to take the *logarithm* of each measure. Logarithmic scales are quite different from additive scales, however, since they express quantities in terms of multiples of a common base rather than distances from a common zero. Thus, on a logarithmic scale equal distances represent equal *ratios* of increases in evidence, not equal *increments* of evidence. To compare apples and apples, we must express the multiplicative measures on an additive scale (or the additive ones on a multiplicative scale).
 
 [^note-14]: Consider, for example, two probabilities, **P** and **Q**, related by the following transformation:
 
-> **Q**(*X*) = *h***P**_{*H*}(*X*) + [**P**(*E*) − *h***P**_{*H*}(*E*)]**P**_{ ~*H* & *E*}(*X*) + [**P**(~*E*) − *h***P**_{*H*}(~*E*)]**P**_{ ~*H* & ~*E*}(*X*)
+> **Q**(*X*) = *h***P**<sub>*H*</sub>(*X*) + [**P**(*E*) − *h***P**<sub>*H*</sub>(*E*)]**P**<sub> ~*H* & *E*</sub>(*X*) + [**P**(~*E*) − *h***P**<sub>*H*</sub>(~*E*)]**P**<sub> ~*H* & ~*E*</sub>(*X*)
 
 where 1**/*PR***(*H*, *E*) > **Q**(*H*) = *h* > 0. The reader may verify that the **Q** and **P** probability ratios are the same, but that the **Q**-probability difference is **Q**(*H*)**/P**(*H*) times the **P**-probability difference. Similarly, if **P** and **Q** are related by
 
-> **Q**(*X*) = *h***P**_{*H*}(*X*) + (1 − *h*)**P**_{~*H*}(*X*)
+> **Q**(*X*) = *h***P**<sub>*H*</sub>(*X*) + (1 − *h*)**P**<sub>~*H*</sub>(*X*)
 
 where 1 > *h* > 0, then the **P** and **Q** likelihood ratios are the same even though their odds differences are a factor of [**Q**(*H*)**/Q**(~ *H*)]**/**[**P**(*H*)**/** **P**(~*H*)] apart.
 

@@ -179,7 +179,7 @@ This section of the bibliography corresponds to Section 4 of the main entry, and
 * –––, *ENS*, ‘Explanation of the New System’, 1695–6, in *PW*, 125–32
 * –––, *NE*, *New Essays on Human Understanding*, 1703–5, first publ. 1765, tr. and ed. P. Remnant and J. Bennett, Cambridge: Cambridge University Press, 1981 [Notes, pp. xxiv–xxv: ‘Analysis’]
 * –––, *PNG*, ‘Principles of Nature and of Grace’, 1714, in *PW*, 195–204; *PE*, 206–13
-* –––, *M*, ‘Monadology’, in *PW*, *PE*; also tr. Robert Latta, rev. Donald Rutherford, at http://philosophy2.ucsd.edu/~rutherford/Leibniz/monad.htm {Quotation}
+* –––, *M*, ‘Monadology’, in *PW*, *PE*; also tr. Robert Latta, rev. Donald Rutherford, at <http://philosophy2.ucsd.edu/~rutherford/Leibniz/monad.htm> {Quotation}
 * –––, *LP*, *Logical Papers*, tr. and ed. G.H.R. Parkinson, Oxford: Oxford University Press, 1966
 * –––, *LAC*, *The Leibniz-Arnauld Correspondence*, ed. and tr. H.T. Mason, Manchester: Manchester University Press, 1967
 * –––, *PW*, *Philosophical Writings*, ed. and tr. Mary Morris and G.H.R. Parkinson, London: J.M. Dent and Sons Ltd, 1973
@@ -272,7 +272,7 @@ This section of the bibliography corresponds to Section 4 of the main entry, and
 * Posy, Carl J., (ed.), 1992, *Kant’s Philosophy of Mathematics*, Dordrecht: Kluwer [includes Brittan 1992, Friedman 1985, Hintikka 1967, 1984, Kitcher 1975, Parsons 1969, Young 1984]
 * Priest, Graham, 2002, *Beyond the Limits of Thought*, Oxford: Oxford University Press [ch. 6: Kant’s antinomies] {§5.8, §6.5}
 * Proust, Joelle, 1986, *Questions de forme*, Paris: Fayard, tr. as *Questions of Form: Logic and the Analytic Proposition from Kant to Carnap* by A.A. Brenner, Minneapolis: University of Minnesota Press, 1989 [I: Kant] {§1.2}
-* Raysmith, Thomas, ‘Kant's Original Space and Time as Mere Grounds for Possibilities’, *Kantian Review* 27.1: 23–42, [https://doi.org/10.1017/S1369415421000182](https://doi.org/10.1017/S1369415421000182)
+* Raysmith, Thomas, ‘Kant's Original Space and Time as Mere Grounds for Possibilities’, *Kantian Review* 27.1: 23–42, [<https://doi.org/10.1017/S1369415421000182](https://doi.org/10.1017/S1369415421000182)>
 * Shabel, Lisa, 1998, ‘Kant on the “Symbolic Construction” of Mathematical Concepts’, *Studies in History and Philosophy of Science* 29: 589–621
 * –––, 2003, *Mathematics in Kant’s Critical Philosophy*, New York: Routledge
 * Walker, Ralph C.S., (ed.), 1982, *Kant on Pure Reason*, Oxford: Oxford University Press [includes Parsons 1969]
@@ -291,7 +291,7 @@ This section of the bibliography corresponds to Section 4 of the main entry, and
 * Cardona, George, 1975, ‘Paraphrase and Sentence Analysis: Some Indian Views’, *Journal of Indian Philosophy*, 3: 259–81
 * Carpenter, Amber and Jonardon Ganeri, 2010, ‘Can You Seek the Answer to This Question? Meno in India’, *Australasian Journal of Philosophy*, 88.4: 571–94
 * Coward, Harold G. and K. Kunjunni Raja, (eds.), 1990, *The Philosophy of the Grammarians*, Encyclopedia of Indian Philosophies, Vol. 5, Princeton: Princeton University Press
-* Dasti, Matthew R., ‘*Nyāya*’, in *Internet Encyclopedia of Philosophy*: https://iep.utm.edu/nyaya/
+* Dasti, Matthew R., ‘*Nyāya*’, in *Internet Encyclopedia of Philosophy*: <https://iep.utm.edu/nyaya/>
 * Deshpande, Madhav, 2022, ‘Language and Testimony in Classical Indian Philosophy’, in *Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <https://plato.stanford.edu/archives/fall2022/entries/language-india/>.
 * Ganeri, Jonardon, (ed.), 2001a, *Indian Logic: A Reader*, London: Routledge
 * ––– 2001b, *Philosophy in Classical India: The Proper Work of Reason*, London: Routledge

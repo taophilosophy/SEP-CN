@@ -376,7 +376,7 @@ This section of the bibliography corresponds to Section 2 of the main entry, and
 * Cardona, George, 1970, ‘Some Principles of Pāṇini’s Grammar’, *Journal of Indian Philosophy* 1.1: 40–74
 * ––– 1974, ‘Pāṇini’s *Kārakas*: Agency, Animation and Identity’, *Journal of Indian Philosophy* 2.3: 231–306
 * Coward, Harold G. and K. Kunjunni Raja, (eds.), 1990, *The Philosophy of the Grammarians*, Encyclopedia of Indian Philosophies, Vol. 5, Princeton: Princeton University Press
-* Dasti, Matthew R., ‘*Nyāya*’, in *Internet Encyclopedia of Philosophy*: https://iep.utm.edu/nyaya/
+* Dasti, Matthew R., ‘*Nyāya*’, in *Internet Encyclopedia of Philosophy*: <https://iep.utm.edu/nyaya/>
 * Deshpande, Madhav, 2022, ‘Language and Testimony in Classical Indian Philosophy’, in *Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <https://plato.stanford.edu/archives/fall2022/entries/language-india/>.
 * Edelglass, William and Jay L. Garfield, (eds.), 2009, *Buddhist Philosophy: Essential Readings*, Oxford: Oxford University Press
 * Ganeri, Jonardon, (ed.), 2001a, *Indian Logic: A Reader*, London: Routledge

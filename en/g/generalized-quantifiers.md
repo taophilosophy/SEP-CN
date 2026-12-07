@@ -397,7 +397,7 @@ That is, nothing happens when the universe is extended, or shrunk, as long as th
 **Fact 6**
 
 1. For any quantifier *Q*, $Q{^{\text{rel}}}$ satisfies Ext.
-2. A type ${\langle}1,1{\rangle}$ quantifier is Conserv and Ext if and only if it is the relativization of a type ${\langle}1{\rangle}$ quantifier.[^note-23]
+1. A type ${\langle}1,1{\rangle}$ quantifier is Conserv and Ext if and only if it is the relativization of a type ${\langle}1{\rangle}$ quantifier.[^note-23]
 
 Again, all determiner denotations appear to satisfy Ext. At first sight, nothing in principle would seem to prevent a language from containing a determiner, say evso, which meant *every* on universes with less than 10 elements and *some* on larger universes. But not only is there in fact no such determiner in any language—there couldn’t be, if the noun argument of a determiner is to restrict the domain of quantification to the denotation of that noun.
 
@@ -469,7 +469,7 @@ All beach goers except a few enthusiastic swimmers were fully clothed.
 
 More male than female students smoke.
 
-The expressions John’s, some student’s, no _ except Mary, all _ except a few enthusiastic swimmers, more male than female are quite naturally seen as determiners: when combined with nouns they form phrases that behave like ordinary NPs. Also, the type ${\langle}1,1{\rangle}$ quantifiers they signify are Conserv and Ext. For example, the sentences in the following pair are trivially equivalent:
+The expressions John’s, some student’s, no \_ except Mary, all \_ except a few enthusiastic swimmers, more male than female are quite naturally seen as determiners: when combined with nouns they form phrases that behave like ordinary NPs. Also, the type ${\langle}1,1{\rangle}$ quantifiers they signify are Conserv and Ext. For example, the sentences in the following pair are trivially equivalent:
 
 **(34)**
 
@@ -493,7 +493,7 @@ $$\mathbf{P}_M(a,R,A,B) \iff \emp\neq A \cap R_a \subseteq B$$
 
 We could say that this is a generalized quantifier of type ${\langle}0,2,1,1{\rangle}$, letting 0 stand for individuals. $\mathbf{P}$ is Isom (extending definition \\eqref{ex-isom} in the obvious way to quantifiers of this type), and John’s results by freezing the first two arguments to suitable values.
 
-Similar constructions work for other cases of quantifier expressions in natural languages that denote non-Isom quantifiers. For example, the determiner no _ except Mary denotes (given that Mary refers to *m*)
+Similar constructions work for other cases of quantifier expressions in natural languages that denote non-Isom quantifiers. For example, the determiner no \_ except Mary denotes (given that Mary refers to *m*)
 
 $$(\texttt{no }\_\texttt{ except Mary})_M(A,B) \iff A\cap B = \{m\}$$
 
@@ -577,7 +577,7 @@ Most boys in your class and most girls in my class have all dated each other.
 
 **(41)**
 
-!['most x A(x)' and 'most y B(y)' each with lines to 'R(x,y)' ](../assets/generalized-quantifiers/ex41.svg)
+!['most x A(x)' and 'most y B(y)' each with lines to 'R(x,y)'](../assets/generalized-quantifiers/ex41.svg)
 
 where the intended reading is that there is a subset *X* of *A* containing most of the elements of *A*, and a similarly large subset *Y* of *B*, such that each pair $(a,b)$ where $a \in X$ and $b \in Y$ belongs to the relation *R*. More generally, we have a polyadic quantifier of type ${\langle}1,1,2{\rangle}$ defined for any $Q_1,Q_2$ of type ${\langle}1,1{\rangle}$ by
 
@@ -731,7 +731,7 @@ so $Q' = Q{^{\text{rel}}}$.
 
 [^note-24]: But there again it is often natural to consider the Ext quantifier $W{^{\text{rel}}}$, where $W{^{\text{rel}}}_M(A,R)$ says that *R* is a well-ordering of *A*.
 
-[^note-25]: Indeed, the intersective quantifiers mentioned so far have the stronger property of being *cardinal*; i.e., only the cardinality of $A\cap B$ matters. An example of an intersective but non-cardinal quantifier is *no _ except Mary*, defined in the next section.
+[^note-25]: Indeed, the intersective quantifiers mentioned so far have the stronger property of being *cardinal*; i.e., only the cardinality of $A\cap B$ matters. An example of an intersective but non-cardinal quantifier is *no \_ except Mary*, defined in the next section.
 
 [^note-26]: See Keenan and Westerståhl (2011: sect. 19.2) for discussion.
 

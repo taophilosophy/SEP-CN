@@ -127,7 +127,7 @@ Finally, as with every question concerning matters of possibility and necessity,
 * [Project on the Annotated Bibliography of Contemporary Research on Tense, Aspect, Aktionsart, and Related Areas](https://dokumen.tips/documents/a-bibliography-of-tense-verbal-aspect-aktionsart.html), by Robert I. Binnick.
 * [Events](https://iep.utm.edu/events/), by Susan Schneider, *The Internet Encyclopedia of Philosophy*.
 * [The Philosophy of Events](https://www.oxfordbibliographies.com/display/document/obo-9780195396577/obo-9780195396577-0335.xml), by Dana Goswick and Paul R. Daniels, *Oxford Bibliographies Online*.
-* [ Browse papers on events](https://philpapers.org/browse/events/), at *PhilPapers.org*.
+* [Browse papers on events](https://philpapers.org/browse/events/), at *PhilPapers.org*.
 
 ## Related Entries
 

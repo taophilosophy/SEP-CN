@@ -81,7 +81,7 @@ $$ \neg, \amp, \vee, \rightarrow, \forall, \exists, (, ) $$
 We give a recursive definition of a *formula* of $\LKe$:
 
 1. All atomic formulas of $\LKe$ are formulas of $\LKe$.
-2. If *θ* is a formula of $\LKe$, then so is $\neg \theta$.
+1. If *θ* is a formula of $\LKe$, then so is $\neg \theta$.
 
 A formula corresponding to $\neg \theta$ thus says that it is not the case that *θ*. The symbol “$\neg$” is called “negation”, and is a unary connective.
 
@@ -230,15 +230,15 @@ The name DNE stands for “double-negation elimination”. There is some controv
 To illustrate the parts of the deductive system $D$ presented thus far, we show that $\vdash(A \vee \neg A)$:
 
 1. $\{\neg(A \vee \neg A), A\}\vdash \neg(A \vee \neg A)$, by (As)
-2. $\{\neg(A \vee \neg A), A\}\vdash A$, by (As).
-3. $\{\neg(A \vee \neg A), A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (ii).
-4. $\{\neg(A \vee \neg A)\}\vdash \neg A$, by $(\neg$I), from (i) and (iii).
-5. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg(A \vee \neg A)$, by (As)
-6. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg A$, by (As)
-7. $\{\neg(A \vee \neg A), \neg A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (vi).
-8. $\{\neg(A \vee \neg A)\}\vdash \neg \neg A$, by $(\neg$I), from (v) and (vii).
-9. $\vdash \neg \neg(A \vee \neg A)$, by $(\neg$I), from (iv) and (viii).
-10. $\vdash(A \vee \neg A)$, by (DNE), from (ix).
+1. $\{\neg(A \vee \neg A), A\}\vdash A$, by (As).
+1. $\{\neg(A \vee \neg A), A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (ii).
+1. $\{\neg(A \vee \neg A)\}\vdash \neg A$, by $(\neg$I), from (i) and (iii).
+1. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg(A \vee \neg A)$, by (As)
+1. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg A$, by (As)
+1. $\{\neg(A \vee \neg A), \neg A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (vi).
+1. $\{\neg(A \vee \neg A)\}\vdash \neg \neg A$, by $(\neg$I), from (v) and (vii).
+1. $\vdash \neg \neg(A \vee \neg A)$, by $(\neg$I), from (iv) and (viii).
+1. $\vdash(A \vee \neg A)$, by (DNE), from (ix).
 
 The principle $(\theta \vee \neg \theta)$ is sometimes called the *law of excluded middle*. It is not valid in intuitionistic logic.
 
@@ -564,7 +564,7 @@ And Wang [1974, 154]:
 
 > When we are interested in set theory or classical analysis, the Löwenheim-Skolem theorem is usually taken as a sort of defect... of the first-order logic... [W]hat is established [by these theorems] is not that first-order logic is the only possible logic but rather that it is the only possible logic when we in a sense deny reality to the concept of [the] uncountable...
 
-Other criticisms of classical, first-order logic have also been lodged. There are issues with its ability to deal with certain paradoxes (see, for example, the entry on [Russel’s paradox ](../r/russell-paradox.md)), its apparent overgeneration of beliefs (see the entry on ([the normative status of logic](../l/logic-normative.md)), and some argue that it has some arguments that do not match with the way we normally think we think (see for example, the entry on [relevance logic](../l/logic-relevance.md)).
+Other criticisms of classical, first-order logic have also been lodged. There are issues with its ability to deal with certain paradoxes (see, for example, the entry on [Russel’s paradox](../r/russell-paradox.md)), its apparent overgeneration of beliefs (see the entry on ([the normative status of logic](../l/logic-normative.md)), and some argue that it has some arguments that do not match with the way we normally think we think (see for example, the entry on [relevance logic](../l/logic-relevance.md)).
 
 There are two main options available to those who are critical of classical, first-order logic, as the One True Logic. One is to propose some other logic as the One True Logic. Priest [2006a] describes the methodology one might use to settle in the One True Logic.
 

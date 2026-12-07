@@ -99,8 +99,8 @@ One argument, elaborated prominently by Norwood R. Hanson, is that the act of di
 In this view, discovery is primarily a process of explaining anomalies or surprising, astonishing phenomena. The scientists’ reasoning proceeds abductively from an anomaly to an explanatory hypothesis in light of which the phenomena would no longer be surprising or anomalous. The outcome of this reasoning process is not one single specific hypothesis but the delineation of a type of hypotheses that is worthy of further attention (Hanson 1965: 64)[^hanson-1965]. According to Hanson, the abductive argument has the following schematic form (Hanson 1960: 104)[^hanson-1960]:
 
 1. Some surprising, astonishing phenomena *p*₁, *p*₂, *p*₃ … are encountered.
-2. But *p*₁, *p*₂, *p*₃ … would not be surprising were an hypothesis of *H*’s type to obtain. They would follow as a matter of course from something like *H* and would be explained by it.
-3. Therefore there is good reason for elaborating an hypothesis of type H—for proposing it as a possible hypothesis from whose assumption *p*₁, *p*₂, *p*₃ … might be explained.
+1. But *p*₁, *p*₂, *p*₃ … would not be surprising were an hypothesis of *H*’s type to obtain. They would follow as a matter of course from something like *H* and would be explained by it.
+1. Therefore there is good reason for elaborating an hypothesis of type H—for proposing it as a possible hypothesis from whose assumption *p*₁, *p*₂, *p*₃ … might be explained.
 
 Drawing on the historical record, Hanson argues that several important discoveries were made relying on abductive reasoning, such as Kepler’s discovery of the elliptic orbit of Mars (Hanson 1958)[^hanson-1958]. It is now widely agreed, however, that Hanson’s reconstruction of the episode is not a historically adequate account of Kepler’s discovery (Lugg 1985)[^lugg-1985]. More importantly, while there is general agreement that abductive inferences are frequent in both everyday and scientific reasoning, these inferences are no longer considered as *logical* inferences. Even if one accepts Hanson’s schematic representation of the process of identifying plausible hypotheses, this process is a “logical” process only in the widest sense whereby the term “logical” is understood as synonymous with “rational”. Notably, some philosophers have even questioned the rationality of abductive inferences (Koehler 1991; Brem and Rips 2000)[^brem-2000][^koehler-1991].
 
@@ -252,13 +252,13 @@ This essay has illustrated that philosophy of discovery has come full circle. Ph
 
 [^bird-2014]: Bird, A., 2014, “When is There a Group that Knows? Distributed Cognition, Scientific Knowledge, and the Social Epistemic Subject”, in J. Lackey (ed.), *Essays in Collective Epistemology*, Oxford: Oxford University Press, 42–63.
 
-[^blackburn-2014]: Blackburn, S., 2014, “Creativity and Not-So-Dumb Luck”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn. https://doi.org/10.1093/acprof:oso/9780199836963.003.0008.
+[^blackburn-2014]: Blackburn, S., 2014, “Creativity and Not-So-Dumb Luck”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn. <https://doi.org/10.1093/acprof:oso/9780199836963.003.0008.>
 
 [^blackwell-1969]: Blackwell, R.J., 1969, *Discovery in the Physical Sciences*, Notre Dame: University of Notre Dame Press.
 
 [^boden-2004]: Boden, M.A., 2004, *The Creative Mind: Myths and Mechanisms*, London: Routledge.
 
-[^boden-2014]: –––, 2014, “Creativity and Artificial Intelligence: A Contradiction in Terms?”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays* (New York: Oxford Academic online edn., [https://doi.org/10.1093/acprof:oso/9780199836963.003.0012](https://doi.org/10.1093/acprof:oso/9780199836963.003.0012).
+[^boden-2014]: –––, 2014, “Creativity and Artificial Intelligence: A Contradiction in Terms?”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays* (New York: Oxford Academic online edn., [<https://doi.org/10.1093/acprof:oso/9780199836963.003.0012](https://doi.org/10.1093/acprof:oso/9780199836963.003.0012).>
 
 [^brannigan-1981]: Brannigan, A., 1981, *The Social Basis of Scientific Discoveries*, Cambridge: Cambridge University Press.
 
@@ -410,7 +410,7 @@ This essay has illustrated that philosophy of discovery has come full circle. Ph
 
 [^pasquale-2016]: Pasquale, J.-F. de and Poirier, P., 2016, “Convolution and Modal Representations in Thagard and Stewart’s Neural Theory of Creativity: A Critical Analysis ”, *Synthese*, 193: 1535–1560
 
-[^paul-2014a]: Paul, E. S. and Kaufman, S. B. (eds.), 2014a, *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn., https://doi.org/10.1093/acprof:oso/9780199836963.001.0001.
+[^paul-2014a]: Paul, E. S. and Kaufman, S. B. (eds.), 2014a, *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn., <https://doi.org/10.1093/acprof:oso/9780199836963.001.0001.>
 
 [^paul-2014b]: –––, 2014b, “Introducing: The Philosophy of Creativity”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays*, New York: Oxford Academic. doi:10.1093/acprof:oso/9780199836963.003.0001
 
@@ -448,7 +448,7 @@ This essay has illustrated that philosophy of discovery has come full circle. Ph
 
 [^smith-2002]: Smith, G.E., 2002, “The Methodology of the *Principia*”, in G.E. Smith and I.B. Cohen (eds), *The Cambridge Companion to Newton*, Cambridge: Cambridge University Press, 138–73.
 
-[^simonton-nd]: Simonton, D. K., “Hierarchies of Creative Domains: Disciplinary Constraints on Blind Variation and Selective Retention”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn. https://doi.org/10.1093/acprof:oso/9780199836963.003.0013
+[^simonton-nd]: Simonton, D. K., “Hierarchies of Creative Domains: Disciplinary Constraints on Blind Variation and Selective Retention”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn. <https://doi.org/10.1093/acprof:oso/9780199836963.003.0013>
 
 [^snyder-1997]: Snyder, L.J., 1997, “Discoverers’ Induction”, *Philosophy of Science*, 64: 580–604.
 

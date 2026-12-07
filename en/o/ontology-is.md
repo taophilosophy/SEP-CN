@@ -195,7 +195,7 @@ While description logics are the most widely used family of languages for ontolo
 
 * [Upper Ontology](https://en.wikipedia.org/wiki/Upper_ontology), entry in Wikipedia
 * [Ontologies](https://github.com/semantalytics/awesome-semantic-web?tab=readme-ov-file#ontologies), at GitHub.
-* [Resource Description Framework](https://www.w3.org/RDF/), at www.w3.org
+* [Resource Description Framework](https://www.w3.org/RDF/), at <www.w3.org>
 * [Drools rule engine](https://www.drools.org)
 
 ## Related Entries

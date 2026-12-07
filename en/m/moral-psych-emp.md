@@ -19,7 +19,7 @@ For philosophers, the special interest of this interdisciplinary inquiry lies in
 With this in mind, problems in ethical theory choice making reference to moral psychology can be framed by two related inquiries:
 
 1. What empirical claims about human psychology do advocates of competing perspectives on ethical theory assert or presuppose?
-2. How empirically well supported are these claims?
+1. How empirically well supported are these claims?
 
 The first question is one of philosophical scholarship: what are the psychological commitments of various positions in philosophical ethics? The second question takes us beyond the corridors of philosophy departments and to the sorts of questions asked, and sometimes answered, by the human sciences, including psychology, anthropology, sociology, history, cognitive science, linguistics and neuroscience. Thus, contemporary moral psychology is *methodologically pluralistic*: it aims to answer philosophical questions, but in an empirically responsible way.
 
@@ -45,13 +45,14 @@ As part of their famous research on the “heuristics and biases” that underli
 
 > Imagine that the U.S. is preparing for the outbreak of an unusual Asian disease, which is expected to kill 600 people. Two alternative programs to combat the disease have been proposed. Assume that the exact scientific estimate of the consequences of the programs are as follows:
 >
-> - If Program A is adopted, 200 people will be saved.
-> - If Program B is adopted, there is a 1/3 probability that 600 people will be saved, and a 2/3 probability that no people will be saved.
+>
+> * If Program A is adopted, 200 people will be saved.
+> * If Program B is adopted, there is a 1/3 probability that 600 people will be saved, and a 2/3 probability that no people will be saved.
 
 A second group of subjects was given an identical problem, except that the programs were described as follows:
 
-> - If Program C is adopted, 400 people will die.
-> - If Program D is adopted, there is a 1/3 probability that nobody will die and a 2/3 probability that 600 people will die.
+> * If Program C is adopted, 400 people will die.
+> * If Program D is adopted, there is a 1/3 probability that nobody will die and a 2/3 probability that 600 people will die.
 
 On the first version of the problem, most subjects thought that Program A should be adopted. But on the second version, most chose Program D, despite the fact that the outcome described in A is identical to the one described in C. The disconcerting implication of this study is that ethical responses may be strongly influenced by the manner in which cases are described or *framed*. It seems that such framing sensitivities constitute ethically irrelevant influences on ethical responses. Unless this sort of possibility can be confidently eliminated, one should hesitate to rely on responses to a thought experiment for adjudicating theoretical controversies. Such possibilities can only be eliminated through systematic empirical work.[^note-5]
 
@@ -320,7 +321,7 @@ Progress in ethical theorizing often requires progress on difficult psychologica
 
 [^note-12]: For responses to character skepticism, see Adams (2006)[^adams-2006], Annas (2005)[^annas-2005], Appiah (2008: 33–72)[^appiah-2008], Arpaly (2005)[^arpaly-2005], Badhwar (2009)[^badhwar-2009], Besser-Jones (2008)[^besser-jones-2008], Flanagan (2009: 54–6)[^flanagan-2009], Kamtekar (2004)[^kamtekar-2004], Knobe & Leiter (2007), Kupperman (2001)[^kupperman-2001], Miller (2003)[^miller-2003], Montmarquet (2003)[^montmarquet-2003], Prinz (2009)[^prinz-2009]; Russell (2009: 227–331)[^russell-2009], Samuels & Casebeer (2005), Sarkissian (2010)[^sarkissian-2010], Solomon (2003, 2005)[^solomon-2003][^solomon-2005], Snow (2010)[^snow-2010], Sreenivasan (2002)[^sreenivasan-2002], Swanton (2003: 30–1)[^swanton-2003], Upton (2009)[^upton-2009], and Webber (2006a,b; 2007a,b).
 
-[^note-13]: For an extensive bibliography, see: [http://philpapers.org/browse/skepticism-about-character](http://philpapers.org/browse/skepticism-about-character).
+[^note-13]: For an extensive bibliography, see: [<http://philpapers.org/browse/skepticism-about-character](http://philpapers.org/browse/skepticism-about-character).>
 
 [^note-14]: The terms “egoism” and “altruism” are used here for descriptive views about the nature of human motivation. Some prefer to call these views “psychological egoism” and “psychological altruism” to distinguish them from “ethical egoism” and “ethical altruism”, which are *prescriptive* views about how people should behave.
 

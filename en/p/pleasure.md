@@ -270,21 +270,7 @@ Supplementing memory by more objective methods may thus increase our confidence 
 
 [^note-8]: Walther von der Vogelweide, “*Elegie*”, from the middle of the second stanza. The Middle High German text of lines 21–23, 26–29 and my own verse translation, which omits line 23 to facilitate verse translation, follows. (Lines should be read across the break, which marks a caesural pause.)
 
-| swar ich zer werlte kêre | dâ ist nieman frô: |
-| ------------------------ | ------------------ |
-| tanzen, lachen, singen | zergât mit sorgen gar: |
-| nie kristenman gesach sô | jæmerlîche schar…. |
-| uns sint unsenften brieve | her von Rôme komen, |
-| uns ist erloubet trûren | und fröide gar benomen. |
-| daz müet mich inneclîchen | (wir lebten ie viel wol!), |
-| daz ich nû für mîn lachen | weinen kiesen sol. |
-| | |
-| Wherever in the world I turn | no one’s joyous there: |
-| Dancing, laughing, singing | are quite collapsed from cares… |
-| Letters without charity | for us from Rome arrive: |
-| Sorrow is allowed us | but all joy is denied, |
-| So that (we always lived so well!) | I’m troubled so inside, |
-| That I now must choose | not to laugh but cry. |
+<table> <tr> <td>swar ich zer werlte k&ecirc;re</td> <td>d&acirc; ist nieman fr&ocirc;:</td> </tr> <tr> <td>tanzen, lachen, singen</td> <td>zerg&acirc;t mit sorgen gar:</td> </tr> <tr> <td>nie kristenman gesach s&ocirc;</td> <td>j&aelig;merl&icirc;che schar&hellip;.</td> </tr> <tr> <td>uns sint unsenften brieve</td> <td>her von R&ocirc;me komen,</td> </tr> <tr> <td>uns ist erloubet tr&ucirc;ren</td> <td>und fr&ouml;ide gar benomen.</td> </tr> <tr> <td>daz m&uuml;et mich innecl&icirc;chen</td> <td>(wir lebten ie viel wol!),</td> </tr> <tr> <td>daz ich n&ucirc; f&uuml;r m&icirc;n lachen</td> <td>weinen kiesen sol.</td> </tr> <tr> <td colspan="2">&nbsp;</td> </tr> <tr> <td>Wherever in the world I turn</td> <td>no one&rsquo;s joyous there:</td> </tr> <tr> <td>Dancing, laughing, singing</td> <td>are quite collapsed from cares&hellip;</td> </tr> <tr> <td>Letters without charity</td> <td>for us from Rome arrive:</td> </tr> <tr> <td>Sorrow is allowed us</td> <td>but all joy is denied,</td> </tr> <tr> <td>So that (we always lived so well!)&nbsp;&nbsp;</td> <td>I&rsquo;m troubled so inside,</td> </tr> <tr> <td>That I now must choose</td> <td>not to laugh but cry.</td> </tr> </table>
 
 Textual Note: The complete poem, a very famous one, is available in many editions and anthologies. I follow a version widely printed at least from the nineteenth century until the late twentieth. Recent editions may diverge, notably in omitting “*lachen*” in line 22 (but not in line 29), which, however, has some manuscript support.
 
@@ -784,7 +770,7 @@ Bertrand Russell, in his behaviorist-influenced 1921, also accomodates inactive 
 
 [^katz-1982]: Katz, Leonard D., 1982, “Hedonic arousal, memory and motivation,” *Behavioral and Brain Sciences*, 5(1): 60. A commentary on Wise 1982 by a philosopher, showing how to interpret and state Wise’s scientific views in a way friendly to elements of the simple picture of pleasure.
 
-[^katz-1986]: Katz, Leonard D., 1986, *Hedonism as Metaphysics of Mind and Value*. Ph.D. diss., Princeton University, published and distributed through ProQuest/UMI (URL = http://www.umi.com/umi/dissertations). An attempt to revive and reform pleasure-centered theorizing in both areas, in the spirit of the simple picture of pleasure. Includes discussion of the ancients, utilitarians, and of neuroscience through 1985. The last is updated in §3 below. Some points are used and some improved upon or corrected here.
+[^katz-1986]: Katz, Leonard D., 1986, *Hedonism as Metaphysics of Mind and Value*. Ph.D. diss., Princeton University, published and distributed through ProQuest/UMI (URL = <http://www.umi.com/umi/dissertations).> An attempt to revive and reform pleasure-centered theorizing in both areas, in the spirit of the simple picture of pleasure. Includes discussion of the ancients, utilitarians, and of neuroscience through 1985. The last is updated in §3 below. Some points are used and some improved upon or corrected here.
 
 [^katz-2005a]: Katz, Leonard D., 2005a, Review of Fred Feldman, *Pleasure and the Good Life*, *Notre Dame Philosophical Reviews*, 2005.03.02. [[Available online](http://ndpr.nd.edu/review.cfm?id=2021)]
 

@@ -311,8 +311,8 @@ The most gripping example of uniformly difform motion is accelerated motion, lik
 According to this rule, the distance traversed by a uniformly accelerated body in a given time is equal to the distance which would be traversed in the same time in a uniform motion with its middle degree of speed (half of the sum of the initial and final speed). A number of conclusions follow from this theorem:
 
 1. Since the medium degree of uniformly acquired latitude of speed [in uniformly difform motion] which commences at no-degree and ends at some finite degree is precisely half the degree of that terminating the motion, it follows that a body which moves with a uniformly difform motion commencing at no-degree and terminating at some finite degree [of speed] traverses less than half [the distance] which would be traversed by a body moving uniformly during the same time with a speed equal to a given degree terminating the motion.[^note-44] (DML 2020: § 27, 272; see also Wilson 1960: 123)
-2. [Given that] the medium degree of uniformly difform latitude of speed which commences at some degree and ends at another is greater than half the degree terminating the latitude of its more intense extreme, it follows that a body which moves with uniformly difform motion commencing at some degree of speed and terminating at another traverses more than half the distance which would be traversed by a body moving uniformly during the same time with a speed equal to the most intense speed in the uniformly difform motion.[^note-45] (DML 2020: § 28, 272; see also Wilson 1960: 123)
-3. In a uniformly difform motion commencing with no-degree speed and ending with some finite degree, the distance traversed in the first half of the time is one third of that traversed in the second half. And conversely, in a motion in which the speed decreases uniformly from some degree to no-degree the distance traversed in the first half of the time is three times that traversed in the second half.[^note-46] (DML 2020: § 35, 276; see Wilson 1960: 124).
+1. [Given that] the medium degree of uniformly difform latitude of speed which commences at some degree and ends at another is greater than half the degree terminating the latitude of its more intense extreme, it follows that a body which moves with uniformly difform motion commencing at some degree of speed and terminating at another traverses more than half the distance which would be traversed by a body moving uniformly during the same time with a speed equal to the most intense speed in the uniformly difform motion.[^note-45] (DML 2020: § 28, 272; see also Wilson 1960: 123)
+1. In a uniformly difform motion commencing with no-degree speed and ending with some finite degree, the distance traversed in the first half of the time is one third of that traversed in the second half. And conversely, in a motion in which the speed decreases uniformly from some degree to no-degree the distance traversed in the first half of the time is three times that traversed in the second half.[^note-46] (DML 2020: § 35, 276; see Wilson 1960: 124).
 
 By the end of the chapter, Heytesbury states that an infinite number of sophisms can be made concerning speed in local motion, as well as the intension and remission of such speed (DML 2020: § 61, 294).[^note-47]
 
@@ -704,9 +704,9 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^duhem-1985]: Duhem, Pierre, 1985, *Medieval Cosmology: Theories of Infinity, Place, Time, Void, and the Plurality of Worlds*, Roger Ariew (trans.), Chicago: The University of Chicago Press. [the partial English translation of *Le Système du monde*]
 
-[^dutilh-2005]: Dutilh Novaes, Catarina, 2005, “Medieval *Obligationes* as Logical Games of Consistency Maintenance”, *Synthese* 145(3): 371–395. doi: https://doi.org/10.1007/s11229-005-6197-y
+[^dutilh-2005]: Dutilh Novaes, Catarina, 2005, “Medieval *Obligationes* as Logical Games of Consistency Maintenance”, *Synthese* 145(3): 371–395. doi: <https://doi.org/10.1007/s11229-005-6197-y>
 
-[^dutilh-2007a]: –––, 2007a, *Formalizing Medieval Logical Theories: Suppositio, Consequentiae and Obligationes*, Dordrecht: Springer. doi: https://doi.org/10.1007/978-1-4020-5853-0
+[^dutilh-2007a]: –––, 2007a, *Formalizing Medieval Logical Theories: Suppositio, Consequentiae and Obligationes*, Dordrecht: Springer. doi: <https://doi.org/10.1007/978-1-4020-5853-0>
 
 [^dutilh-2007b]: –––, 2007b, “Theory of Supposition vs. Theory of Fallacies in Ockham”, *Vivarium*, 45(2): 343–359. doi:10.1163/156853407X217812
 
@@ -722,19 +722,19 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^hanke-2018b]: –––, 2018b, “Scholastická logika “vědění” II.: Axiomy introspekce a iterované modality mezi 15. a 16. stoletím”, *Studia Neoaristotelica*, 15: 207–262. [[Hanke 2018b available online](https://www.pdcnet.org/studneoar/content/studneoar_2018_0015_0006_0207_0262)] doi:10.5840/studneoar20181569
 
-[^hanke-2021a]: –––, 2021a, “Scholastická logika “vědění” III.: Logická vševědoucnost a logika inferenčního poznání”, *Studia Neoaristotelica*, 18(3): 1–107. [[Hanke 20](https://www.pdcnet.org/852577E000563C54/file/E94000516E12B5A3852588CC00704615/\$FILE/studneoar_2021_0018_0003_0001_0107.pdf)[21 available online](https://www.pdcnet.org/852577E000563C54/file/E94000516E12B5A3852588CC00704615/\$FILE/studneoar_2021_0018_0003_0001_0107.pdf)] doi: https://doi.org/10.5840/studneoar202118310
+[^hanke-2021a]: –––, 2021a, “Scholastická logika “vědění” III.: Logická vševědoucnost a logika inferenčního poznání”, *Studia Neoaristotelica*, 18(3): 1–107. [[Hanke 20](https://www.pdcnet.org/852577E000563C54/file/E94000516E12B5A3852588CC00704615/\$FILE/studneoar_2021_0018_0003_0001_0107.pdf)[21 available online](https://www.pdcnet.org/852577E000563C54/file/E94000516E12B5A3852588CC00704615/\$FILE/studneoar_2021_0018_0003_0001_0107.pdf)] doi: <https://doi.org/10.5840/studneoar202118310>
 
 [^hanke-2021b]: –––, 2021b,“The Casus Obligationis Attributed to William Heytesbury”, *Cahiers de l’Institut du Moyen-Âge Grec et Latin* 90: 226–264. [available online](https://cimagl.saxo.ku.dk/download/90/90hanke226-264.pdf)
 
-[^hanke-2022]: –––, 2022, “Epistemic Sophisms, Calculatores and John Mair’s Circle”, *Noctua* 9(3) *Logic and Modalities in the Late Middle Ages. The Tradition of the Oxford Calculators*: 89–133. [[Hanke 20](https://ojs.unito.it/index.php/noctua/article/view/10626)[22 available online](https://ojs.unito.it/index.php/noctua/article/view/10626)] doi: https://doi.org/10.14640/NoctuaIX13
+[^hanke-2022]: –––, 2022, “Epistemic Sophisms, Calculatores and John Mair’s Circle”, *Noctua* 9(3) *Logic and Modalities in the Late Middle Ages. The Tradition of the Oxford Calculators*: 89–133. [[Hanke 20](https://ojs.unito.it/index.php/noctua/article/view/10626)[22 available online](https://ojs.unito.it/index.php/noctua/article/view/10626)] doi: <https://doi.org/10.14640/NoctuaIX13>
 
-[^hanke-2023]: –––, 2023, “Richard Lavenham’s *Tractatus terminorum naturalium*”, *Vivarium*, 61(2): 167–243. doi: https://doi.org/10.1163/15685349-06102001
+[^hanke-2023]: –––, 2023, “Richard Lavenham’s *Tractatus terminorum naturalium*”, *Vivarium*, 61(2): 167–243. doi: <https://doi.org/10.1163/15685349-06102001>
 
-[^hanke-2024]: –––, 2024, “Scholastická logika “vědění” V.: Systémy epistemické logiky”, *Studia Neoaristotelica*, 21(3): 1–42. [[Hanke 20](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)[25a available online](https://www.pdcnet.org/852577E000563C54/file/C9D361BA1F96933B85258C5100681B4E/\$FILE/studneoar_2024_0021_0003_0001_0042.pdf)] doi: https://doi.org/10.5840/studneoar202421311
+[^hanke-2024]: –––, 2024, “Scholastická logika “vědění” V.: Systémy epistemické logiky”, *Studia Neoaristotelica*, 21(3): 1–42. [[Hanke 20](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)[25a available online](https://www.pdcnet.org/852577E000563C54/file/C9D361BA1F96933B85258C5100681B4E/\$FILE/studneoar_2024_0021_0003_0001_0042.pdf)] doi: <https://doi.org/10.5840/studneoar202421311>
 
-[^hanke-2025a]: –––, 2025a, “John of Holland on Epistemic Sophisms”, *Vivarium*, 63(1): 1–27. doi: https://doi.org/10.1163/15685349-06301001. [[Hanke 20](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)[25a available online](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)]
+[^hanke-2025a]: –––, 2025a, “John of Holland on Epistemic Sophisms”, *Vivarium*, 63(1): 1–27. doi: <https://doi.org/10.1163/15685349-06301001.> [[Hanke 20](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)[25a available online](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)]
 
-[^hanke-2025b]: –––, 2025b, “Epistemic Sophisms in ‘Conclusiones Hesbri’ (Also Known as ‘Probationes Conclusionum’)”, *Studia Neoaristotelica*, 22(2): 109–161. doi: https://doi.org/10.5840/studneoar20252224
+[^hanke-2025b]: –––, 2025b, “Epistemic Sophisms in ‘Conclusiones Hesbri’ (Also Known as ‘Probationes Conclusionum’)”, *Studia Neoaristotelica*, 22(2): 109–161. doi: <https://doi.org/10.5840/studneoar20252224>
 
 [^johnston-2013]: Johnston, Spencer, 2013, “‘This Is Socrates’: a Mertonian Sophism about Signification”, working Paper WP6/2013/02, Series WP6. Higher School of Economics, National Research University, Moscow. [[Johnston 2013 available online](https://www.hse.ru/data/2013/09/19/1278642948/WP6_2013_02_19sent.pdf)]
 
@@ -782,7 +782,7 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^read-2013]: Read, Stephen, 2013, “Obligations, Sophisms and Insolubles”, Working Paper WP6/2013/01 (Higher School of Economics, National Research University, Moscow). [[Read 2013 available online](https://www.hse.ru/data/2013/04/26/1296133419/WP6_2013_01_26apr.pdf)]
 
-[^read-2022a]: –––, 2022a, “The Calculators on the Insolubles: Bradwardine, Kilvington, Heytesbury, Swyneshed, and Dumbleton”, in Daniel A. Di Liscia, Edith D. Sylla and Paul J. J. M. Bakker (eds.) *Quantifying Aristotle:* *The Impact, Spread and Decline of the Calculatores Tradition* (Medieval and Early Modern Philosophy and Science, vol. 34), Leiden, Boston: Brill, pp. 126–152. doi: https://doi.org/10.1163/9789004512054_007
+[^read-2022a]: –––, 2022a, “The Calculators on the Insolubles: Bradwardine, Kilvington, Heytesbury, Swyneshed, and Dumbleton”, in Daniel A. Di Liscia, Edith D. Sylla and Paul J. J. M. Bakker (eds.) *Quantifying Aristotle:* *The Impact, Spread and Decline of the Calculatores Tradition* (Medieval and Early Modern Philosophy and Science, vol. 34), Leiden, Boston: Brill, pp. 126–152. doi: <https://doi.org/10.1163/9789004512054_007>
 
 [^read-2022b]: –––, 2022b, “‘Everything True Will Be False’: Paul of Venice and a Medieval Yablo Paradox”, *History and Philosophy of Logic*, 43: 332–346. doi: 10.1080/01445340.2022.2040797
 
@@ -808,7 +808,7 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^strobino-2012]: Strobino, Riccardo, 2012, “Truth and Paradox in Late XIVth Century Logic: Peter of Mantua’s Treatise on Insoluble Propositions”, *Documenti e studi sulla tradizione filosofica medievale*, 23: 475–519.
 
-[^strobino-2022]: Strobino, Riccardo and Simmo Knuuttila, 2022, “William of Heytesbury and Peter of Mantua on Demonstrative Pronouns in Epistemic Contexts”, in Francesco Ademollo, Fabrizio Amerini, Vincenzo De Risi (eds.), *Thinking and Calculating: Essays in Logic, Its History and Its Philosophical Applications in Honour of Massimo Mugnai* (Logic, Epistemology, and the Unity of Science, vol. 54), Springer, Cham, pp. 205–230. doi: https://doi.org/10.1007/978-3-030-97303-2_10.
+[^strobino-2022]: Strobino, Riccardo and Simmo Knuuttila, 2022, “William of Heytesbury and Peter of Mantua on Demonstrative Pronouns in Epistemic Contexts”, in Francesco Ademollo, Fabrizio Amerini, Vincenzo De Risi (eds.), *Thinking and Calculating: Essays in Logic, Its History and Its Philosophical Applications in Honour of Massimo Mugnai* (Logic, Epistemology, and the Unity of Science, vol. 54), Springer, Cham, pp. 205–230. doi: <https://doi.org/10.1007/978-3-030-97303-2_10.>
 
 [^stump-1989]: Stump, Eleonore, 1989, *Dialectic and Its Place in the Development of Medieval Logic*, London: Cornell University Press.
 
@@ -824,13 +824,13 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^sylla-2010]: –––, 2010, “The Oxford Calculators’ Middle Degree Theorem in Context”, *Early Science and Medicine*, 15: 338–370. doi:10.1163/157338210X516251.
 
-[^sylla-2020]: –––, 2020, “Logic and Mathematics: The Oxford Calculators”, in Suzanne Conklin Akbari and James Simpson (eds.), *The Oxford Handbook of Chaucer*, Oxford: Oxford University Press, pp. 456–471. doi: https://doi.org/10.1093/oxfordhb/9780199582655.013.24
+[^sylla-2020]: –––, 2020, “Logic and Mathematics: The Oxford Calculators”, in Suzanne Conklin Akbari and James Simpson (eds.), *The Oxford Handbook of Chaucer*, Oxford: Oxford University Press, pp. 456–471. doi: <https://doi.org/10.1093/oxfordhb/9780199582655.013.24>
 
 [^tabarroni-1984]: Tabarroni, A., 1984, “A Note on a Short Treatise Attributed to Ockham: the ‘Super Terminos Naturales’”, *Franciscan Studies*, 44: 329–349.
 
 [^thorndike-1963]: Thorndike, L. and P. Kibre, 1963, *A Catalogue of Incipits of Medieval Scientific Writings in Latin*, Cambridge, MA: The Medieval Academy of America.
 
-[^uckelman-2024]: Uckelman, Sara, 2024, “Whether Something Known by You is Uncertain to You: A Puzzle in Paul of Venice”, in Jari Kaukua, Vili Lähteenmäki, Juhana Toivanen (eds.), *Mind and Obligation in the Long Middle Ages: Studies in the History of Philosophy in Honour of Mikko Yrjönsuuri* (Investigating Medieval Philosophy, vol. 23), Leiden: Brill, pp. 83–105. doi: https://doi.org/10.1163/9789004713260_006
+[^uckelman-2024]: Uckelman, Sara, 2024, “Whether Something Known by You is Uncertain to You: A Puzzle in Paul of Venice”, in Jari Kaukua, Vili Lähteenmäki, Juhana Toivanen (eds.), *Mind and Obligation in the Long Middle Ages: Studies in the History of Philosophy in Honour of Mikko Yrjönsuuri* (Investigating Medieval Philosophy, vol. 23), Leiden: Brill, pp. 83–105. doi: <https://doi.org/10.1163/9789004713260_006>
 
 [^van-2014]: Van Benthem, Johan, 2014, *Logic in Games*, Cambridge, MA, London: MIT Press.
 
@@ -852,7 +852,7 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^wilson-1972]: –––, 1972, “Heytesbury, William”, *Dictionary of Scientific Biography*, New York: Scribner, 6: 376–380.
 
-[^wilson-1984]: Wilson, Gordon and Paul Vincent Spade, 1984, “*Richard Lavenham’s Treatise Scire: an Edition, with Remarks on the Identification of Martin (?) Bilond’s Obiectiones Consequentiarum*”, *Mediaeval Studies* 46(1): 1–30. doi: https://doi.org/10.1484/j.ms.2.306310
+[^wilson-1984]: Wilson, Gordon and Paul Vincent Spade, 1984, “*Richard Lavenham’s Treatise Scire: an Edition, with Remarks on the Identification of Martin (?) Bilond’s Obiectiones Consequentiarum*”, *Mediaeval Studies* 46(1): 1–30. doi: <https://doi.org/10.1484/j.ms.2.306310>
 
 [^yrjönsuuri-1990]: Yrjönsuuri, Mikko, 1990, “Obligationes, Sophismata and Oxford Calculators”, in Simo Knuuttila, Reijo Työrinoja, Sten Ebbesen (eds.), *Knowledge and the Sciences in Medieval Philosophy. Proceedings of the Eighth International Congress of Medieval Philosophy (S.I.E.P.M.) Vol. II.*, Helsinki: Luther Agricola Society, pp. 645–654.
 

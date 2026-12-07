@@ -159,12 +159,12 @@ The “foundations of DisCrit in Black and critical race feminist scholarship an
 Annamma, Ferri, and Connor provide a thorough lineage of DisCrit and review existing literature (2018). Out of this intensive review of themes and topics, they surface seven foundational tenets of DisCrit and include examples in the literature of each. These tenets are as follows:
 
 1. “DisCrit focuses on ways that the forces of racism and ableism circulate interdependently, often in neutralized and invisible ways, to uphold notions of normalcy” (2018: 55);
-2. “DisCrit values multidimensional identities and troubles singular notions of identity such as race or dis/ability or class or gender or sexuality, and so on” (2018: 56);
-3. “DisCrit emphasizes the social constructions of race and ability and yet recognizes the material and psychological impacts of being labeled as raced or dis/abled, which sets one outside of the western cultural norms” (2018: 57);
-4. “DisCrit privileges voices of marginalized populations, traditionally not acknowledged within research” (2018: 58);
-5. “DisCrit considers legal and historical aspects of dis/ability and race and how both have been used separately and together to deny the rights of some citizens” (2018: 58);
-6. “DisCrit recognizes Whiteness and ability as property and that gains for people labeled with dis/abilities have largely been made as the result of interest convergence of White, middle-class citizens” (2018: 60);
-7. “DisCrit requires activism and supports all forms of resistance” (2018: 61).
+1. “DisCrit values multidimensional identities and troubles singular notions of identity such as race or dis/ability or class or gender or sexuality, and so on” (2018: 56);
+1. “DisCrit emphasizes the social constructions of race and ability and yet recognizes the material and psychological impacts of being labeled as raced or dis/abled, which sets one outside of the western cultural norms” (2018: 57);
+1. “DisCrit privileges voices of marginalized populations, traditionally not acknowledged within research” (2018: 58);
+1. “DisCrit considers legal and historical aspects of dis/ability and race and how both have been used separately and together to deny the rights of some citizens” (2018: 58);
+1. “DisCrit recognizes Whiteness and ability as property and that gains for people labeled with dis/abilities have largely been made as the result of interest convergence of White, middle-class citizens” (2018: 60);
+1. “DisCrit requires activism and supports all forms of resistance” (2018: 61).
 
 While DisCrit literature is growing, with contributions from a circle of dedicated scholars, Annamma, Ferri, and Connor note that in their original field of special education thinkers are largely “quite resistant to engage in the racialized nature of education and dis/ability in meaningful or sustained ways” (2018: 48). The three are “cautiously optimistic” that growth in DisCrit will involve more “engagement across disciplines” and “studies that take up all seven tenets in a sustained way” (2018: 63).
 
@@ -301,7 +301,7 @@ Theorists explicitly invite conversations about future directions of critical di
 * [The Harriet Tubman Collective](https://harriettubmancollective.tumblr.com/)
 * [Helping Educate to Advance the Rights of Deaf Communities](https://www.behearddc.org)
 * [Leaving Evidence](https://leavingevidence.wordpress.com/)
-* Moore, Leroy, T. Lewis, and Lydia X. Z. Brown, 2018, [ “Accountable Reporting on Disability, Race, & Policy Violence: A Community Response to the ‘Ruderman White Paper on the Media Coverage of Use of Force and Disability”](https://docs.google.com/document/d/117eoVeJVP594L6-1bgL8zpZrzgojfsveJwcWuHpkNcs/edit)
+* Moore, Leroy, T. Lewis, and Lydia X. Z. Brown, 2018, [“Accountable Reporting on Disability, Race, & Policy Violence: A Community Response to the ‘Ruderman White Paper on the Media Coverage of Use of Force and Disability”](https://docs.google.com/document/d/117eoVeJVP594L6-1bgL8zpZrzgojfsveJwcWuHpkNcs/edit)
 * [National Black Disability Coalition](http://www.blackdisability.org)
 * [National Coalition for Latinxs with Disabilities](http://www.latinxdisabilitycoalition.com)
 * [Ramp Your Voice!](https://www.rampyourvoice.com)

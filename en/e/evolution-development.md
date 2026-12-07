@@ -237,7 +237,7 @@ At the moment, philosophical debates about the appropriate conceptual and explan
 
 [^brown-2014]: Brown, Rachael L., 2014, “What Evolvability Really Is”, *The British Journal for the Philosophy of Science*, 65(3): 549–572. doi:10.1093/bjps/axt014
 
-[^brown-2021]: –––, 2021, “Proximate Versus Ultimate Causation and Evo-Devo,” in *Evolutionary Developmental Biology*, Laura Nuño De La Rosa and Gerd B. Müller (eds.), Cham: Springer, 425–433. https://doi.org/10.1007/978-3-319-32979-6_97
+[^brown-2021]: –––, 2021, “Proximate Versus Ultimate Causation and Evo-Devo,” in *Evolutionary Developmental Biology*, Laura Nuño De La Rosa and Gerd B. Müller (eds.), Cham: Springer, 425–433. <https://doi.org/10.1007/978-3-319-32979-6_97>
 
 [^browne-2017]: Browne, Hilary P., B. Anne Neville, Samuel C. Forster, and Trevor D. Lawley, 2017, “Transmission of the Gut Microbiota: Spreading of Health”, *Nature Reviews Microbiology*, 15(9): 531–543. doi:10.1038/nrmicro.2017.50
 
@@ -697,7 +697,7 @@ At the moment, philosophical debates about the appropriate conceptual and explan
 
 [^pradeu-2016]: Pradeu, Thomas, 2016, “Organisms or Biological Individuals? Combining Physiological and Evolutionary Individuality”, *Biology & Philosophy*, 31(6): 797–817. doi:10.1007/s10539-016-9551-1
 
-[^pradeu-2012]: Pradeu, Thomas, and Edwin L. Cooper, 2012, “The Danger Theory: 20 Years Later”, *Frontiers in Immunology*, 3(September). https://doi.org/10.3389/fimmu.2012.00287.
+[^pradeu-2012]: Pradeu, Thomas, and Edwin L. Cooper, 2012, “The Danger Theory: 20 Years Later”, *Frontiers in Immunology*, 3(September). <https://doi.org/10.3389/fimmu.2012.00287.>
 
 [^provine-1989]: Provine, Will B., 1989, “Progress in Evolution and Meaning in Life”, in Matthew H. Nitecki, *Evolutionary Progress*, Chicago: University of Chicago Press, 49–74.
 

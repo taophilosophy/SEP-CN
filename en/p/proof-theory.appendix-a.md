@@ -26,9 +26,9 @@ Where we indicated the ellipsis, Dedekind inserted a remarkable statement, in pa
 What is Dedekind’s *theory* of real numbers?—It is best understood as the theory of *complete* (or continuous) *ordered* fields. The notion of a *field*, prominent in Dedekind’s work on algebraic number theory, was introduced in a supplement to Lejeune Dirichlet et al. 1871. It is highlighted in the 1872 essay already in section 1, entitled “Properties of rational numbers”. The system $\rR$ of rational numbers is said to have, with respect to the four fundamental operations (addition, subtraction, multiplication and division), that “completeness and closure” which he designated in the Supplement as the *characteristic property* (*Merkmal*) of a number field. In this very section, Dedekind also introduces the usual ordering between rational numbers that is compatible with the algebraic operations. Dedekind’s treatment foreshadows that of simply infinite systems in the later and methodologically sophisticated essay *Was sind und was sollen die Zahlen?* (1888). There, any system **N** of “things” is simply infinite just in case there is an element 1 in **N** and a mapping *φ* of **N**, such that
 
 1. $\varphi[{\bN}]$ is a subset of **N**,
-2. **N** is the chain of the system $\{1\}$,
-3. 1 is not an element of $\varphi[{\bN}]$, and
-4. the mapping *φ* is injective.[^note-35]
+1. **N** is the chain of the system $\{1\}$,
+1. 1 is not an element of $\varphi[{\bN}]$, and
+1. the mapping *φ* is injective.[^note-35]
 
 Using this approach, any system **R** of things is a *complete ordered field* just in case there is an ordering **O** and there are four operations on **R**, such that (1) **R** with **O** is a continuous ordered system (in Dedekind’s sense) and (2) **R** with the four operations is a field (and the operations are compatible with the ordering). Dedekind’s theory of real numbers is thus given as a “structural definition”.
 

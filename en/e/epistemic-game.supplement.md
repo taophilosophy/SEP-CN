@@ -19,8 +19,8 @@ A two-player game $G=\langle S_1, S_2, u_1, u_2\rangle $ is **zero-sum** provide
 **Theorem S2 (von Neumann’s minimax theorem)** For every two-player zero- sum game with finite strategy sets $S_1$ and $S_2$, there is a number $v$, called the **value** of the game such that:
 
 1. $v =\max_{p\in\Delta(S_1)}\min_{q\in \Delta(S_2)} U_1(p,q)$ $ = \min_{q\in \Delta(S_2)}\max_{p\in\Delta(S_1)} U_1(p,q)$
-2. The set of mixed Nash equilibria is nonempty. A mixed strategy profile $(p,q)$ is a Nash equilibrium if and only if $$ \begin{multline} \shoveleft p\in \textrm{argmax}_{p\in\Delta(S_1)}\min_{q\in\Delta(S_2)} U_1(p,q) \\ \shoveleft q\in \textrm{argmax}_{q\in\Delta(S_2)}\min_{p\in\Delta(S_1)} U_1(p,q) \\ \end{multline} $$
-3. For all mixed Nash equilibria $(p,q)$, $U_1(p,q)=v$
+1. The set of mixed Nash equilibria is nonempty. A mixed strategy profile $(p,q)$ is a Nash equilibrium if and only if $$ \begin{multline} \shoveleft p\in \textrm{argmax}_{p\in\Delta(S_1)}\min_{q\in\Delta(S_2)} U_1(p,q) \\ \shoveleft q\in \textrm{argmax}_{q\in\Delta(S_2)}\min_{p\in\Delta(S_1)} U_1(p,q) \\ \end{multline} $$
+1. For all mixed Nash equilibria $(p,q)$, $U_1(p,q)=v$
 
 Now, we can proceed with the proof of the Lemma. Suppose that $G=\langle N, \{S_i, u_i\}_{i\in N}\rangle$ is a strategic game where each $S_i$ is finite.
 
@@ -71,7 +71,7 @@ To prove this theorem, we follow an idea from Abramsky & Zvesper (2015). Suppose
 For all $X\in \cC_a$ there is a $x_0\in T_a$ such that
 
 1. $\lambda_a(x_0)\ne\emptyset$: “in state $x_0$, Ann has consistent beliefs”
-2. $\lambda_a(x_0)\subseteq \{y \mid \lambda_b(y)=X\}$: “in state $x_0$, Ann believes that Bob assumes $X$”
+1. $\lambda_a(x_0)\subseteq \{y \mid \lambda_b(y)=X\}$: “in state $x_0$, Ann believes that Bob assumes $X$”
 
 To prove the theorem, we need the following lemma.
 
@@ -96,7 +96,7 @@ Suppose that $X\in\cC_a$ is defined by the formula $\neg\phi(x)$.
 Suppose that there is a $x_0\in T_a$ such that
 
 1. $\lambda_a(x_0)\ne\emptyset$: Ann’s beliefs at $x_0$ are consistent.
-2. $\lambda_a(x_0)\subseteq \{y \mid \lambda_b(y)=X\}$: At $x_0$, Ann believes that Bob assumes $X=\{x \mid \phi(x)\}$ (i.e., Ann believes that Bob assumes that Ann believes that Bob’s assumption is wrong.)
+1. $\lambda_a(x_0)\subseteq \{y \mid \lambda_b(y)=X\}$: At $x_0$, Ann believes that Bob assumes $X=\{x \mid \phi(x)\}$ (i.e., Ann believes that Bob assumes that Ann believes that Bob’s assumption is wrong.)
 
 We have
 

@@ -25,7 +25,7 @@ Various authors appeal to a notion of directness in outlining our ordinary conce
 This starting point gives rise to the following questions (cf. Martin 1998: 176)[^martin-1998]:
 
 1. The Objects Question: what is the nature of the direct *objects* of experience?
-2. The Structure Question: in what sense are experiences *directly of* their objects?
+1. The Structure Question: in what sense are experiences *directly of* their objects?
 
 Let’s turn to the answers to these questions suggested by Strawson and McDowell’s remarks (for a more critical stance on these remarks see Mackie (2020)[^mackie-2020]).
 
@@ -100,7 +100,7 @@ The Problem of Perception is that if illusions and hallucinations are possible, 
 The two central arguments have a similar structure which we can capture as follows:
 
 1. In an illusory/hallucinatory experience, a subject is not directly presented with an ordinary object.
-2. The same account of experience must apply to veridical experiences as applies to illusory/hallucinatory experiences.
+1. The same account of experience must apply to veridical experiences as applies to illusory/hallucinatory experiences.
 
 Therefore,
 
@@ -119,7 +119,7 @@ Now, the argument here is purely negative. But many philosophers have moved from
 Applying the above structure, the argument from illusion is:
 
 1. In illusory experiences, we are not directly presented with ordinary objects.
-2. The same account of experience must apply to veridical experiences as applies to illusory experiences.
+1. The same account of experience must apply to veridical experiences as applies to illusory experiences.
 
 Therefore,
 
@@ -128,14 +128,14 @@ Therefore,
 Moving beyond the simple formulation, the argument is typically presented as involving these steps, for an arbitrary subject S:
 
 1. In an illusion, it seems to S that something has a sensible quality, F, which the ordinary object supposedly being perceived does not have.
-2. When it seems to S that something has a sensible quality, F, then there is something directly presented to S which does have this quality.
-3. Since the ordinary object in question is, by hypothesis, not-F, then it follows that in an illusion, S is not directly presented with the ordinary object supposedly being perceived.
-4. The same account of experience must apply to both veridical and illusory experiences.
+1. When it seems to S that something has a sensible quality, F, then there is something directly presented to S which does have this quality.
+1. Since the ordinary object in question is, by hypothesis, not-F, then it follows that in an illusion, S is not directly presented with the ordinary object supposedly being perceived.
+1. The same account of experience must apply to both veridical and illusory experiences.
 
 Therefore,
 
 1. In veridical experience, S is not directly presented with the ordinary object supposedly being perceived.
-2. If S is not directly presented with the ordinary object supposedly being perceived in veridical experience, S is never directly presented with an ordinary object.
+1. If S is not directly presented with the ordinary object supposedly being perceived in veridical experience, S is never directly presented with an ordinary object.
 
 Therefore,
 
@@ -166,7 +166,7 @@ The argument from hallucination relies on the possibility of hallucinations as u
 The argument from hallucination runs as follows:
 
 1. In hallucinatory experiences, we are not directly presented with ordinary objects
-2. The same account of experience must apply to veridical experiences as applies to hallucinatory experiences.
+1. The same account of experience must apply to veridical experiences as applies to hallucinatory experiences.
 
 Therefore,
 
@@ -330,7 +330,7 @@ The belief theory (and related theories, like the judgement theory of Craig (197
 
 Intentionalists hold that what is in common between veridical experiences and indistinguishable hallucinations/illusions is their *intentional content*: roughly speaking, how the world is represented as being by the experiences. Many intentionalists hold that the sameness of phenomenal character in perception and hallucination/illusion is exhausted or constituted by this sameness in content (see Tye (2000)[^tye-2000], Byrne (2001)[^byrne-2001]). But this latter claim is not essential to intentionalism (see the discussion of intentionalism and qualia above). What is essential is that the intentional content of perception explains (whether wholly or partly) its phenomenal character.
 
-The intentional content of perceptual experience is sometimes called “perceptual content” (see the entry on [the contents of perception](../p/perception-contents.md)). What is perceptual content? A standard approach to intentionality treats all intentional states as propositional attitudes: states which are ascribed by sentences of the form “S ___ that p” where ‘S’ is to be replaced by a term for a subject, ‘p’ with a sentence, and the ‘___’ with a psychological verb. The distinguishing feature of the propositional attitudes is that their content—how they represent the world to be—is something which is assessable as true or false. Hence the canonical form of ascriptions of perceptual experiences is: “S perceives/experiences that p”. Perceptual experience, on this kind of intentionalist view, is a propositional attitude (see Byrne (2001)[^byrne-2001], Siegel (2010)[^siegel-2010]).
+The intentional content of perceptual experience is sometimes called “perceptual content” (see the entry on [the contents of perception](../p/perception-contents.md)). What is perceptual content? A standard approach to intentionality treats all intentional states as propositional attitudes: states which are ascribed by sentences of the form “S \_\_\_ that p” where ‘S’ is to be replaced by a term for a subject, ‘p’ with a sentence, and the ‘\_\_\_’ with a psychological verb. The distinguishing feature of the propositional attitudes is that their content—how they represent the world to be—is something which is assessable as true or false. Hence the canonical form of ascriptions of perceptual experiences is: “S perceives/experiences that p”. Perceptual experience, on this kind of intentionalist view, is a propositional attitude (see Byrne (2001)[^byrne-2001], Siegel (2010)[^siegel-2010]).
 
 But intentionalism is not committed to the view that experience is a propositional attitude. For one thing, it is controversial whether all intentional states are propositional attitudes (see Crane (2001: Chapter 4)). Among the intentional phenomena there are relations like love and hate which do not have propositional content; and there are also non-relational states expressed by the so-called “intensional transitive” verbs like seek, fear, expect (see the entry on [intensional transitive verbs](../i/intensional-trans-verbs.md)). All these states of mind have contents which are not, on the face of it, assessable as true or false. If I am seeking a bottle of inexpensive Burgundy, what I am seeking—the intentional content of my seeking, or the intentional object under a certain mode of presentation—is not something true or false. Some argue that these intentional relations and intentional transitives are analysable or reducible to propositional formulations (see Larson (2003) for an attempt to defend this view of intensional transitives; and Sainsbury (2010)[^sainsbury-2010] for a less radical defence). But the matter is controversial; and it is especially controversial where experience is concerned. For we have many ways of talking about experience which do not characterize its content in propositional terms: for example, “Vladimir sees a snail on the grass”, or “Vladimir is watching a snail on the grass” can be distinguished from the propositional formulation “Vladimir sees that there is a snail on the grass” (for discussion of watching, see Crowther 2009)[^crowther-2009].
 

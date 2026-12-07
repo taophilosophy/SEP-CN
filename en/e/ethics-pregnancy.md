@@ -159,7 +159,7 @@ It is unclear, however, how best to craft appropriate standards for inclusion. N
 * [Women’s Health](https://www.nichd.nih.gov/health/topics/womenshealth/Pages/default.aspx), information page by the National Institutes of Health (NIH).
 * [Women’s Bioethics Project Blog (Archives)](http://womensbioethics.blogspot.ca/)
 * [Society for Women in Philosophy](http://www.uh.edu/~cfreelan/SWIP/)
-* [International Journal of Feminist Approaches to Bioethics ](http://www.fabnet.org/)
+* [International Journal of Feminist Approaches to Bioethics](http://www.fabnet.org/)
 
 ## Related Entries
 

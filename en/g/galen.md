@@ -503,7 +503,7 @@ The author wishes to acknowledge the support of both the Wellcome Trust and the 
 
 [^hankinson-2014]: –––, 2014, “Galen and the Ontology of Powers”, *British Journal for the History of Philosophy*, 22(5): 951–73.
 
-[^hankinson-2017]: –––, 2017, “Substance, Element, Quality, Mixture: Galen’s Physics and his Hippocratic Inheritance”, *Aitia: Regards sur la culture hellénistique au XXIe siècle*, 7(2) (*Études sur le De elementis de Galien*), https://doi.org/10.4000/aitia.1863
+[^hankinson-2017]: –––, 2017, “Substance, Element, Quality, Mixture: Galen’s Physics and his Hippocratic Inheritance”, *Aitia: Regards sur la culture hellénistique au XXIe siècle*, 7(2) (*Études sur le De elementis de Galien*), <https://doi.org/10.4000/aitia.1863>
 
 [^hankinson-2021]: –––, 2021, “Discovery, Method, and Justification: Galen and the Determination of Therapy”, in Hankinson and Havrda 2021, pp. 79–115.
 

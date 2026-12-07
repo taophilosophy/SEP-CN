@@ -555,7 +555,7 @@ Except for the *Confessiones* and the Cassiciacum dialogues, detailed commentari
 
 [^karfíková-2021a]: –––, 2021a, “Die Liebe als ein Gleichnis der Dreifaltigkeit. Platonische Motive in Augustins *De trinitate* VIII”, *Augustiniana*, 71(2): 181–213. doi: 10.2143/AUG.71.2.3290226
 
-[^karfíková-2021b]: –––, 2021b, “Attention in Augustine”, *Rhizomata*, 9(2): 247–270. https://doi.org/10.1515/rhiz-2021-0014
+[^karfíková-2021b]: –––, 2021b, “Attention in Augustine”, *Rhizomata*, 9(2): 247–270. <https://doi.org/10.1515/rhiz-2021-0014>
 
 [^kenney-2005]: Kenney, John Peter, 2005, *The Mysticism of Saint Augustine: Rereading the Confessions*, New York: Routledge.
 
@@ -777,7 +777,7 @@ Except for the *Confessiones* and the Cassiciacum dialogues, detailed commentari
 
 [^oort-2020]: –––, 2020, *Mani* *and Augustine. Collected Essays on Mani, Manichaeism and Augustine*, Leiden/Boston: Brill.
 
-[^oort-2023]: –––, 2023, “Black and slave? ‘*Mestizo*’ Augustine on Ham”, *HTS Teologiese Studies/Theological Studies* 79(1), a8689. https://doi.org/10.4102/hts.v79i1.8689
+[^oort-2023]: –––, 2023, “Black and slave? ‘*Mestizo*’ Augustine on Ham”, *HTS Teologiese Studies/Theological Studies* 79(1), a8689. <https://doi.org/10.4102/hts.v79i1.8689>
 
 [^van-2007]: Van Riel, Gerd, 2007, “Augustine’s Exegesis of ‘Heaven and Earth’ in Conf. XII: Finding Truth amidst Philosophers, Heretics and Exegetes”, *Quaestio*, 7: 191–228. doi: 10.1484/J.QUAESTIO.1.100154
 

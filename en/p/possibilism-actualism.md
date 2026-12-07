@@ -27,7 +27,7 @@ There is someone such that, possibly, they free solo the Dawn Wall.
 A bit more generally (and philosophically) put, (1) is true in virtue of the *modal* properties of actually existing things, that is, equivalently put, in virtue of properties they *could* have had and, indeed, *would* have had if only things had been different in certain ways. Crucially, the same appears not to be so in the case of (2). For on the reasonable assumption that
 
 1. no one could have had different parents than the ones they in fact have[^note-2] and
-2. no non-human thing could have been human,
+1. no non-human thing could have been human,
 
 it follows straightaway that no actually existing thing could have been Prevost’s child. Hence, the parallel to (3), viz.,
 
@@ -70,7 +70,7 @@ For the actualist, then, the possibilist’s purported mode of contingent non-ac
 Actualism is quite clearly the preferred common sense position here: on a first hearing, the idea that the Pope’s unborn children dwell in some shadowy corner of reality is to most ears ludicrous on its face—and defending against this common sense intuition remains arguably the central challenge facing the possibilist. But the motivations for possibilism are surprisingly strong. We have already noted what is perhaps the strongest of these: possibilism yields a straightforward, unified semantics for our modal discourse. By appealing to *possibilia*, the possibilist can provide satisfying truth conditions for otherwise semantically problematic modal statements like (2) along the lines of those for (1) that *ground* their intuitive truth in the modal properties of individuals. As we might also put it: possibilism provides [*truthmakers*](../t/truthmakers.md) for such statements as (2) that actualism is apparently unable to supply. But a powerful second motivation is that possibilism falls out as a *consequence* of the most natural quantified modal logic. In particular, in that logic, (4) is an immediate logical consequence of (2). (We will spell out these motivations further in the following two sections.) These motivations in turn present a ***twofold challenge for the actualist***:
 
 1. to provide a systematic and philosophically satisfying account of truth conditions for the likes of (2); and
-2. to develop a robust quantified modal logic that invalidates such inferences as the one from (2) to (4).
+1. to develop a robust quantified modal logic that invalidates such inferences as the one from (2) to (4).
 
 What makes the possibilism-actualism debate so interesting is that, while actualism is the overwhelming metaphysical choice of most philosophers, there is no easy or obvious way for the actualist to meet these challenges. We will explore a number of attempts in this essay.
 
@@ -239,9 +239,9 @@ We say that a formula *φ* of $\scrL_\Box$ is *true in* an SQML interpretation $
 The definition of truth *simpliciter* above for formulas of an applied non-modal language $\scrL$ stems from the fact that a Tarskian interpretation $\calI$ for $\scrL$ can take the things in (some relevant chunk of) the actual world and represent how they actually exemplify the properties and relations expressed by the predicates of $\scrL$. But if we can represent the actual world (or a relevant chunk of it) by means of an intended Tarskian interpretation, then there is no reason that we can’t represent a merely *possible* world in which those same things exist but have different properties and stand in different relations and, hence, define objective notions of truth at a world and of truth *simpliciter* for the formulas of a modal language as well, that is, notions of truth that are not simply relative to formal, mathematical interpretations but, rather, correspond to objective modal reality. So let $\scrL_\Box$ be an applied modal language whose individual constants and predicates represent those in some ordinary range of modal discourse and let $D$ be its intended domain. Say that $\calM$ is an *intended* interpretation of $\scrL_\Box$ if
 
 1. its set $W$ of “possible worlds” is in fact a sufficiently comprehensive set of honest-to-goodness possible worlds,[^note-35]
-2. its designated “actual world” is in fact the actual world,
-3. its universe is the intended domain $D$ of $\scrL_\Box,$ and
-4. the referents assigned to the constants of $\scrL_\Box$ are the ones they actually refer to and the extensions assigned to the predicates of $\scrL_\Box$ at each world $w \in W$ are the ones they in fact have at $w$.
+1. its designated “actual world” is in fact the actual world,
+1. its universe is the intended domain $D$ of $\scrL_\Box,$ and
+1. the referents assigned to the constants of $\scrL_\Box$ are the ones they actually refer to and the extensions assigned to the predicates of $\scrL_\Box$ at each world $w \in W$ are the ones they in fact have at $w$.
 
 Then, where $\calM$ is an intended interpretation of $\scrL_\Box,$ we can say that a formula *φ* of $\scrL_\Box$ is *true at* a world $w$—*true*$_w$—just in case $w \in W$ and *φ* is true$_w^\calM$, and that *φ* is *true* just in case it is true$_{w^\ast}$.
 
@@ -1293,12 +1293,7 @@ which, of course, requires exactly the principle we are trying to prove.
 
 [^note-61]: As the annotation suggests, given **KQ2** in place of **Q2**, the derivation of line 2 from line 1 is not entirely straightforward:
 
-| 1. | $\forall \sfx(\forall \sfy\,\neg \sfx=\sfy \to \neg \sfx=\sfx)$ | | **KQ2** |
-| -- | --------------------------------------------------------------- | - | ------- |
-| 2. | $(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to (\sfx=\sfx \to \neg\forall\neg \sfx = \sfy)$ | | *PL* |
-| 3. | $\forall\sfx[(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to (\sfx=\sfx \to \exists\sfx = \sfy)]$ | | 2, **Gen**, $\exists$**Def** |
-| 4. | $\forall\sfx(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to \forall\sfx(\sfx=\sfx \to \exists\sfx = \sfy)$ | | 3, **Q1**, *PL* |
-| 5. | $\forall \sfx(\sfx=\sfx \to \exists \sfy\,\sfx=\sfy)$ | | 1, 4 **MP** |
+<table> <tbody> <tr> <td class="wid15em">1.</td> <td>$\forall \sfx(\forall \sfy\,\neg \sfx=\sfy \to \neg \sfx=\sfx)$</td> <td>&nbsp;</td> <td><strong>KQ2</strong></td> </tr> <tr> <td class="wid15em">2.</td> <td>$(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to (\sfx=\sfx \to \neg\forall\neg \sfx = \sfy)$</td> <td>&nbsp;</td> <td><em>PL</em></td> </tr> <tr> <td class="wid15em">3.</td> <td>$\forall\sfx[(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to (\sfx=\sfx \to \exists\sfx = \sfy)]$</td> <td>&nbsp;</td> <td>2, <strong>Gen</strong>, $\exists$<strong>Def</strong></td> </tr> <tr> <td class="wid15em">4.</td> <td>$\forall\sfx(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to \forall\sfx(\sfx=\sfx \to \exists\sfx = \sfy)$</td> <td>&nbsp;</td> <td>3, <strong>Q1</strong>, <em>PL</em></td> </tr> <tr> <td>5.</td> <td>$\forall \sfx(\sfx=\sfx \to \exists \sfy\,\sfx=\sfy)$</td> <td>&nbsp;</td> <td>1, 4 <strong>MP</strong></td> </tr> </tbody> </table>
 
 Note that line 2 here violates Quine's proscription on free variable occurrences. The approach Kripke adopts to avoid this in his axiomatic system *KQML* (described in the main entry) enables him to assert line 3 here directly as an axiom; likewise line 6 ($\Box\forall\sfx\,\sfx=\sfx$) in the proof of $\Box\forall\sfx\,\exists\sfy\,\sfx=\sfy$.
 
@@ -1320,24 +1315,17 @@ Strictly speaking, of course, the notion of a propositional tautology is essenti
 
 [^note-64]: Enforcing the serious actualism constraint axiomatically becomes somewhat problematic if the identity symbol ‘$=$’ is taken to be a predicate (as has been assumed here). The natural schema for axiomatizing serious actualism is:
 
-> - *Serious Actualism Schema* **SA**: $\pi\nu_1\ldots\nu_n \to \exists \nu\,\nu = \nu_i,$ for $1 \leq i \leq n$ and where *ν* is a variable other than $\nu_i$
+> * *Serious Actualism Schema* **SA**: $\pi\nu_1\ldots\nu_n \to \exists \nu\,\nu = \nu_i,$ for $1 \leq i \leq n$ and where *ν* is a variable other than $\nu_i$
 
 However, if ‘$=$’ is a predicate, then the simple necessitism principle **N** can be proved straightaway:
 
-| 1. | $\forall \sfx[\Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy) \to (\Box \sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)]$ | | Closure of **K** |
-| -- | ------------------------------------------------------------------------------------------------------------------------ | - | ---------------- |
-| 2. | $\forall \sfx \Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy) \to \forall \sfx (\Box \sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)$ | | 1, **Q1**, *PL* |
-| 3. | $\forall \sfx \Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy)$ | | Closure of **SA** |
-| 4. | $\forall \sfx (\Box\sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)$ | | 2, 3, **MP** |
-| 5. | $\forall \sfx \Box\sfx = \sfx \to \forall \sfx \Box\exists \sfy\,\sfx = \sfy$ | | 4, **Q1**, *PL* |
-| 6. | $\forall \sfx \Box\sfx = \sfx$ | | Closure of **Id1** |
-| 7. | $\forall \sfx \Box\exists \sfy\,\sfx = \sfy$ | | 5, 6, **MP** |
+<table> <tbody> <tr> <td class="wid15em">1.</td> <td>$\forall \sfx[\Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy) \to (\Box \sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)]$</td> <td>&nbsp;</td> <td>Closure of <strong>K</strong></td> </tr> <tr> <td class="wid15em">2.</td> <td>$\forall \sfx \Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy) \to \forall \sfx (\Box \sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)$</td> <td>&nbsp;</td> <td>1, <strong>Q1</strong>, <em>PL</em></td> </tr> <tr> <td class="wid15em">3.</td> <td>$\forall \sfx \Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy)$</td> <td>&nbsp;</td> <td>Closure of <strong>SA</strong></td> </tr> <tr> <td class="wid15em">4.</td> <td>$\forall \sfx (\Box\sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)$</td> <td>&nbsp;</td> <td>2, 3, <strong>MP</strong></td> </tr> <tr> <td class="wid15em">5.</td> <td>$\forall \sfx \Box\sfx = \sfx \to \forall \sfx \Box\exists \sfy\,\sfx = \sfy$</td> <td>&nbsp;</td> <td>4, <strong>Q1</strong>, <em>PL</em></td> </tr> <tr> <td class="wid15em">6.</td> <td>$\forall \sfx \Box\sfx = \sfx$</td> <td>&nbsp;</td> <td>Closure of <strong>Id1</strong></td> </tr> <tr> <td class="wid15em">7.</td> <td>$\forall \sfx \Box\exists \sfy\,\sfx = \sfy$</td> <td>&nbsp;</td> <td>5, 6, <strong>MP</strong></td> </tr> </tbody> </table>
 
 A proof of the full necessitism principle $\Box$**N** is provable with just a bit more work. See §§4.4.3-4 below and Menzel (1991)[^menzel-1991] for more on integrating serious actualism with quantified modal logic.
 
 [^note-65]: For more discussion of this point see, e.g, Plantinga 1976: §1; Linsky & Zalta 1994: §3; and Menzel 1990: §3.
 
-[^note-66]: In addition to the serious actualism constraint, Jager also opts for what he calls *de re* interpretations of the necessity and negation operators that count formulas of the form $\Box\varphi$ and $\neg\varphi$ to be true at a world $w$ of an interpretation $\calH$ only if the denotations of the variables *ν* with free occurrences in *φ* all exist in $w$, that is, only if, for such *ν*, $\nu^{\calH} \in \textit{dom}(w)$. The motivation here appears to be that formulas of this form are to be thought of as predications, i.e., using familiar *λ* notation for properties, of the form $[\lambda\nu_1\ldots\nu_n\,\Box\varphi]$ and $[\lambda\nu_1\ldots\nu_n\,\neg\varphi]$. However, were he to add an identity predicate to his framework, Jager’s semantics would have the unfortunate effect of trivially validating the necessitism principle **$\Box$N**. For let $w$ be an arbitrary world of $\calH$ and suppose $\sfx^{\calH} \in \textit{dom}(w)$. Then $\Box\exists \sfy\,\sfy=\sfx$ will be true at $w$ just in case $\exists \sfy\,\sfy=\sfx$ is true at every world $u$ of $\calH$ in which $\sfx^{\calH} \in \textit{dom}(u)$, i.e., every world *in which $\sfx^{\calH}$ exists*! Hence, one wouldn’t be able to express that there are contingent_{∃} beings. More critically still, if we were to add to Jager’s framework an “actually” operator $@$ with associated *de re* truth conditions along the lines of those for $\Box$ and $\neg,$ the natural rendering of
+[^note-66]: In addition to the serious actualism constraint, Jager also opts for what he calls *de re* interpretations of the necessity and negation operators that count formulas of the form $\Box\varphi$ and $\neg\varphi$ to be true at a world $w$ of an interpretation $\calH$ only if the denotations of the variables *ν* with free occurrences in *φ* all exist in $w$, that is, only if, for such *ν*, $\nu^{\calH} \in \textit{dom}(w)$. The motivation here appears to be that formulas of this form are to be thought of as predications, i.e., using familiar *λ* notation for properties, of the form $[\lambda\nu_1\ldots\nu_n\,\Box\varphi]$ and $[\lambda\nu_1\ldots\nu_n\,\neg\varphi]$. However, were he to add an identity predicate to his framework, Jager’s semantics would have the unfortunate effect of trivially validating the necessitism principle **$\Box$N**. For let $w$ be an arbitrary world of $\calH$ and suppose $\sfx^{\calH} \in \textit{dom}(w)$. Then $\Box\exists \sfy\,\sfy=\sfx$ will be true at $w$ just in case $\exists \sfy\,\sfy=\sfx$ is true at every world $u$ of $\calH$ in which $\sfx^{\calH} \in \textit{dom}(u)$, i.e., every world *in which $\sfx^{\calH}$ exists*! Hence, one wouldn’t be able to express that there are contingent<sub>∃</sub> beings. More critically still, if we were to add to Jager’s framework an “actually” operator $@$ with associated *de re* truth conditions along the lines of those for $\Box$ and $\neg,$ the natural rendering of
 
 $(*)$
 
@@ -1448,11 +1436,11 @@ In fact, the modal situation Adams describes can be at least roughly expressed w
 
 Let $p$ be the proposition that Adams exists and consider a world story $A$ that doesn’t contain $p$. By the first conjunct of $\textbf{WS}_{74}$, $\neg p$ is in $A$. Now let $A^+$ be the (obviously inconsistent) set $A \cup \{p\}$. Since (by hypothesis) $A$ is a world story, the second conjunct of $\textbf{WS}_{74}$ holds for $A$: $\Diamond\forall p(p \in A \to p)$; that is, informally put, circumstances could have been such that, all the propositions in $A$ that would have existed *under those circumstances* would have been true. But in any such circumstances, Adams would not exist, and hence, under strict actualism, neither would the propositions $p$ and $\neg p$. (If Adams *did* exist under those circumstances, $\neg p$ would exist and be false and, hence, those would not be circumstances in which all the members of $A$ that exist are true.) But this means that, necessarily, all the members of $A$ that exist are true if and only if all the members of $A^+$ that exist are true, since $A$ and $A^+$ differ only in that $p \in A^+$ and, necessarily, $p$ doesn’t exist if all the members of $A$ that exist are true. So $A$ satisfies the second conjunct of $\textbf{WS}_{74}$ if and only if $A^+$ does. And, since $A$ satisfies the first conjunct (by hypothesis), so does $A^+$. So $A^+$ satisfies the definition of a world story. But it is inconsistent so, assuming strict actualism, $\textbf{WS}_{74}$ will not do.
 
-[^note-87]: What Adams appears to have in mind here can be expressed formally by means of a language with propositional quantifiers and with generalized actuality operators of the sort studied in Stephanou 2001. Specifically, Adams’ revised notion of maximality—call it *maximality*_{*α*}—can be expressed for sets $S$ of *actually existing* propositions as follows:
+[^note-87]: What Adams appears to have in mind here can be expressed formally by means of a language with propositional quantifiers and with generalized actuality operators of the sort studied in Stephanou 2001. Specifically, Adams’ revised notion of maximality—call it *maximality*<sub>*α*</sub>—can be expressed for sets $S$ of *actually existing* propositions as follows:
 
 $$ \Box_1(\textit{Max}_{\alpha}(S) \leftrightarrow (\sfE !S \land @_0\forall p(@_1\exists q\, p=q \to (p \in S \lor \neg p \in S)))) $$
 
-That is, informally put, no matter how things might have gone, such a set $S$ would have been maximal_{*α*} if and only if, for every actually existing proposition $p$ that there would have been, either $p$ or $\neg p$ is a member of $S$. (Serious actualism principles will preclude the possibility that $S$ contains singular propositions about actually existing things that wouldn’t have existed.)
+That is, informally put, no matter how things might have gone, such a set $S$ would have been maximal<sub>*α*</sub> if and only if, for every actually existing proposition $p$ that there would have been, either $p$ or $\neg p$ is a member of $S$. (Serious actualism principles will preclude the possibility that $S$ contains singular propositions about actually existing things that wouldn’t have existed.)
 
 Adding the requirement of consistency yields Adams’ intended definition of a world:
 
@@ -1500,7 +1488,7 @@ But this will follow from **SA** by means of his underlying quantification theor
 >
 > $\Diamond\varphi \to \Box\neg\Box\neg\varphi$
 
-But, given $\Box\Diamond_A$, these are equivalent to **4**_{*A*}, **B**_{*A*}, and **5**_{*A*}, respectively.
+But, given $\Box\Diamond_A$, these are equivalent to **4**<sub>*A*</sub>, **B**<sub>*A*</sub>, and **5**<sub>*A*</sub>, respectively.
 
 [^note-94]: In fact, Adams (1981: 31–2)[^adams-1981] discusses at some length a “full” perspectivalist principle (his principle (C6′)) that would count a modal proposition—hence the likes of $\Diamond \sfP\sfa$—true at an arbitrary world simply if it is true at the actual world. This would, of course, invalidate **MSA**. Adams acknowledges that (C6′) is “[t]he most tempting alternative” to his principles (C6) and (C7) which motivate **MSA** and render $\Diamond \sfP\sfa$ false at worlds where $a$ does not exist. However, he rejects (C6′) on the grounds that it would
 

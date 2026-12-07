@@ -154,9 +154,9 @@ Thomas Nagel (1979)[^nagel-1979] influentially argued that adopting a view like 
 Nagel’s argument involves four premises:
 
 1. *Material Composition*—Living organisms are complex material systems with no immaterial parts. The matter composing us is not special; the matter composing any material entity, if broken down far enough and rearranged, could in principle be incorporated into a living organism.
-2. *Realism*—Mental states are genuine properties of living organisms.
-3. *No Radical Emergence*—All the properties of a complex organism are intelligibly derived from the properties of its parts.
-4. *Non*-*Reductionism*—The mental states of an organism are not intelligibly derived from its physical properties alone (including the physical properties of its parts).
+1. *Realism*—Mental states are genuine properties of living organisms.
+1. *No Radical Emergence*—All the properties of a complex organism are intelligibly derived from the properties of its parts.
+1. *Non*-*Reductionism*—The mental states of an organism are not intelligibly derived from its physical properties alone (including the physical properties of its parts).
 
 Nagel concludes from these premises that there must be non-physical properties of basic matter that, when combined in the right way, intelligibly imply the existence of mental states. It is worth noting that, although Nagel calls the resulting view “panpsychism”, it seems compatible with panprotopsychism (discussed above).
 
@@ -647,7 +647,7 @@ This entry, beginning with the July 2017 version, is almost entirely written by 
 
 [^schaffer-2010]: Schaffer, Jonathan, 2010, “Monism: The Priority of the Whole”, *Philosophical Review*, 119(1): 31–76; reprinted in P. Goff (ed.), 2012, *Spinoza on Monism*, London: Palgrave Macmillan, pp. 9–50. doi:10.1215/00318108-2009-025
 
-[^schneider-2018]: Schneider, Susan, 2018, “Spacetime Emergence, Panpsychism, and the Nature of Consciousness”, *Scientific American*, https://blogs.scientificamerican.com/observations/spacetime-emergence-panpsychism-and-the-nature-of-consciousness/
+[^schneider-2018]: Schneider, Susan, 2018, “Spacetime Emergence, Panpsychism, and the Nature of Consciousness”, *Scientific American*, <https://blogs.scientificamerican.com/observations/spacetime-emergence-panpsychism-and-the-nature-of-consciousness/>
 
 [^seager-1995]: Seager, William E., 1995, “Consciousness, information, and panpsychism”, *Journal of Consciousness Studies*, 2(3):272–288.
 

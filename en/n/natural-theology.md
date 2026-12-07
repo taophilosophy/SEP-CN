@@ -57,10 +57,10 @@ An early and now-canonical formulation of the ontological argument is found in t
 Anselm’s argument can be reconstructed in various ways (see the entry on [Saint Anselm](../a/anselm.md)), but here is one:
 
 1. By the term “God” we understand something than which nothing greater can be thought. [premise]
-2. When we think using the term “God”, God is in the understanding. [premise]
-3. Therefore, something than which nothing greater can be thought is in the understanding. [by (1) and (2)]
-4. What is in the understanding *and* in reality is greater than what is in the understanding alone. [premise]
-5. Therefore, God exists in the understanding and in reality, and not just in the understanding alone. [by (3) and (4)]
+1. When we think using the term “God”, God is in the understanding. [premise]
+1. Therefore, something than which nothing greater can be thought is in the understanding. [by (1) and (2)]
+1. What is in the understanding *and* in reality is greater than what is in the understanding alone. [premise]
+1. Therefore, God exists in the understanding and in reality, and not just in the understanding alone. [by (3) and (4)]
 
 In support of (2), Anselm notes that
 
@@ -77,11 +77,11 @@ In order to deduce (5) from (3) and (4), Anselm uses a *reductio ad absurdum* ar
 More explicitly:
 
 1. Suppose a certain being, *B*₁, is conceived of as God is in the proof, and *B*₁ is in the understanding alone. [supposition for *reductio*]
-2. But we can conceive of another being, *B*₂, that is exactly like *B*₁, except that *B*₂ exists in reality as well as in the understanding. [introspection]
-3. Thus, *B*₂ is greater than *B*₁. [by (4)]
-4. It is impossible to conceive of a being that is greater than *B*₁. [by (a) and (1)]
-5. Contradiction. [by (c) and (d)]
-6. Therefore, (a) is false: If *B*₁ is conceived of as God is in the proof, then *B*₁ must exist in reality as well as in the understanding. [by (e)]
+1. But we can conceive of another being, *B*₂, that is exactly like *B*₁, except that *B*₂ exists in reality as well as in the understanding. [introspection]
+1. Thus, *B*₂ is greater than *B*₁. [by (4)]
+1. It is impossible to conceive of a being that is greater than *B*₁. [by (a) and (1)]
+1. Contradiction. [by (c) and (d)]
+1. Therefore, (a) is false: If *B*₁ is conceived of as God is in the proof, then *B*₁ must exist in reality as well as in the understanding. [by (e)]
 
 Philosophers and theologians have made numerous efforts to revive or demolish Anselm’s argument over the centuries (see Leftow 2012, 2022 for discussion)[^leftow-2012][^leftow-2022]. The most influential proponents include René Descartes, Gottfried Leibniz, Charles Hartshorne, Norman Malcolm, Robert M. Adams, and Alvin Plantinga. Its main detractors include Anselm’s contemporaneous interlocutor—a monk named Gaunilo—as well as Thomas Aquinas, Descartes’ correspondents Johannes Caterus, Marin Mersenne, and Antoine Arnauld, Immanuel Kant, and, more recently, David Lewis (1970)[^lewis-1970], Peter van Inwagen (1977), and Graham Oppy (1996, 2009)[^oppy-2009]. In what follows, a number of the relevant moves in the early modern discussion will be considered, as well as some contemporary developments of the 17ᵗʰ century modal argument.
 
@@ -90,11 +90,11 @@ Philosophers and theologians have made numerous efforts to revive or demolish An
 Descartes’ ontological argument, first presented in the Fifth Meditation, aims to prove the existence of God from the idea of God (Descartes 1641, cited below from the edition by Adam and Tannery (1962–1976) and referred to as “AT”). Here is one way to formulate the argument (compare Pereboom 1996, 2010; for alternatives see the entry on [Descartes’ Ontological Argument](../d/descartes-ontological.md)):
 
 1. When I have an idea of an object, the object really has whatever characteristics I clearly and distinctly understand it to have. (premise)
-2. I have an idea of God in which I clearly and distinctly understand God as the being that has all perfections. (premise)
-3. Therefore, God has all perfections. [by (1) and (2)]
-4. Everlasting existence is a perfection. (premise)
-5. Therefore, God has everlasting existence. [by (3) and (4)]
-6. Therefore, God exists. [by (5)] (AT 7.63–71)
+1. I have an idea of God in which I clearly and distinctly understand God as the being that has all perfections. (premise)
+1. Therefore, God has all perfections. [by (1) and (2)]
+1. Everlasting existence is a perfection. (premise)
+1. Therefore, God has everlasting existence. [by (3) and (4)]
+1. Therefore, God exists. [by (5)] (AT 7.63–71)
 
 One prominent way of resisting this argument is to reduce it to absurdity by appeal to “parity of reasoning”. Johannes Caterus, for instance, objected to Descartes that by a precisely parallel form of reasoning we could prove the real existence of the object of an idea of an existent lion (AT 7.99). Gaunilo’s reply to Anselm centuries earlier was similar: by parity of reasoning, one can prove the existence in reality (and not just in the understanding) of the maximally perfect island (Anselm 102).
 
@@ -117,18 +117,18 @@ To the third problem, concerning the real possibility of God, Descartes replies 
 Leibniz addresses several of the central objections to Descartes’ ontological argument (in, e.g., Leibniz 1676 [PP]: 167–8; 1677 [PP]: 177–80; 1684 [PP]: 292–3; 1692 [PP]: 386; 1678 [PE]: 237–39; 1699 [PE]: 287–88; Adams 1994: 135–56)[^adams-1994][^leibniz-1676]. These include:
 
 1. the claim that the essence of a most perfect being includes its existence—that existence is a perfection—hasn’t been substantiated;
-2. the claim that all this argument can establish is the conditional “If an object of the concept of God exists, then God exists”; and
-3. the claim that the real possibility of a most perfect being cannot be demonstrated
+1. the claim that all this argument can establish is the conditional “If an object of the concept of God exists, then God exists”; and
+1. the claim that the real possibility of a most perfect being cannot be demonstrated
 
 In several places Leibniz addresses (A) by arguing that by “God” we understand a necessary being, and that from this it follows that the essence of God involves necessary existence. In this way we supposedly avoid altogether the premise that existence is a perfection. (One wonders, however, whether the argument for including “necessary existence” in the idea of God will need to rely on the premise that necessary existence is a perfection.)
 
 In some writings Leibniz tries to bypass (B) by presenting an argument with a different conditional as its conclusion (see Adams 1994: 135–42)[^adams-1994]:
 
 1. If there is a divine essence, then the divine essence involves necessary existence. [premise]
-2. If God is a possible being, then there is a divine essence. [premise]
-3. If God is a possible being, then the divine essence involves necessary existence. [by (1), (2)]
-4. If God is a possible being, then God necessarily exists. [by (3)]
-5. Therefore, if God is a possible being, then God actually exists. [by (4)]
+1. If God is a possible being, then there is a divine essence. [premise]
+1. If God is a possible being, then the divine essence involves necessary existence. [by (1), (2)]
+1. If God is a possible being, then God necessarily exists. [by (3)]
+1. Therefore, if God is a possible being, then God actually exists. [by (4)]
 
 What has yet to be dealt with, clearly, is Mersenne’s problem above—(C), that the real possibility of a most perfect being cannot be demonstrated. Leibniz offers several types of arguments against this. One relies on the fact that *other* things are clearly possible, together with the claim that only a necessary being provides a satisfactory ground or explanation for the possible existence of contingent beings. So on the assumption that contingent beings possibly exist, it must be at least possible for God, as a necessary being, to exist (for more on this kind of argument from possibility, see section 2.3 below).
 
@@ -143,14 +143,14 @@ Kant’s most famous criticism of the ontological argument is encapsulated in hi
 One way to interpret the objection is as follows:
 
 1. Suppose *A* and *B* are two entities, and *A* is greater than *B* at *t*₁. [premise]
-2. If *B* becomes as great as *A* at *t*₂, then *B* changes. [by (1)]
-3. For every entity *x*, if *x* changes, then:
-4. there is a time *t*₁ at which *x* has (or lacks) some property *P*, and
-5. there is a later time *t*₂ at which *x* lacks (or has) *P* as a result of *x*’s acting or being acted upon. [premise]
-6. For every entity *x*, if *x* comes into existence in reality, conditions (3a) and (3b) are not satisfied. [premise]
-7. Therefore, when an entity comes into existence in reality, it doesn’t change. [by (3), (4)]
-8. Therefore, *B* cannot become as great as *A* solely in virtue of *B*’s coming into existence in reality. [by (2), (5)]
-9. Therefore, *A* cannot be greater than *B* solely in virtue of existing in reality. [by (6)]
+1. If *B* becomes as great as *A* at *t*₂, then *B* changes. [by (1)]
+1. For every entity *x*, if *x* changes, then:
+1. there is a time *t*₁ at which *x* has (or lacks) some property *P*, and
+1. there is a later time *t*₂ at which *x* lacks (or has) *P* as a result of *x*’s acting or being acted upon. [premise]
+1. For every entity *x*, if *x* comes into existence in reality, conditions (3a) and (3b) are not satisfied. [premise]
+1. Therefore, when an entity comes into existence in reality, it doesn’t change. [by (3), (4)]
+1. Therefore, *B* cannot become as great as *A* solely in virtue of *B*’s coming into existence in reality. [by (2), (5)]
+1. Therefore, *A* cannot be greater than *B* solely in virtue of existing in reality. [by (6)]
 
 (4) is the key premise in this formulation—does coming into existence involve a genuine change? There is clearly a technical sense in which saying that a concept applies to something does not enlarge the concept or change our conception of the being it refers to. But it might remain open that a being that has all perfections but does not exist is not as great as a being that has all perfections and also exists.
 
@@ -175,13 +175,13 @@ Versions of the ontological argument discussed by Leibniz and Kant have been ela
 The argument then proceeds as follows:
 
 1. It’s possible that God exists. [premise]
-2. Therefore, God exists in some possible world (call it *w*\*). [by (1), (Assumption 1)]
-3. If God exists, then God necessarily exists. [by definition of “God”]
-4. Therefore, in *w*\* God necessarily exists. [by (2), (3)]
-5. Therefore, in *w*\* God is such that God exists in every possible world [by (4), (Assumption 2)]
-6. The actual world is one of the possible worlds [premise]
-7. Therefore, in *w*\* God is such that God exists in the actual world [by (5), (6)]
-8. Therefore, God exists in the actual world [by (7)]
+1. Therefore, God exists in some possible world (call it *w*\*). [by (1), (Assumption 1)]
+1. If God exists, then God necessarily exists. [by definition of “God”]
+1. Therefore, in *w*\* God necessarily exists. [by (2), (3)]
+1. Therefore, in *w*\* God is such that God exists in every possible world [by (4), (Assumption 2)]
+1. The actual world is one of the possible worlds [premise]
+1. Therefore, in *w*\* God is such that God exists in the actual world [by (5), (6)]
+1. Therefore, God exists in the actual world [by (7)]
 
 Critics have resisted numerous aspects of the argument (for comprehensive discussion, see Oppy 1995)[^oppy-1995]. The inference to (7), for instance, assumes that the actual world is possible *relative* to *w*\*. But that assumption is only legitimate on some models of how talk of modality (i.e. of possibility and necessity) works. Thus, the critic claims, it hasn’t been shown that *w*\* has the relation to the actual world that licenses the conclusion that God actually exists.
 
@@ -210,9 +210,9 @@ An *a posteriori* argument involves at least one premise whose justification ess
 Avicenna (980–1037), whose Arabic name is Ibn Sina, sets out cosmological arguments in a number of works, but a detailed version is found in his *Remarks and Admonitions* (*Kitab al-Isharat wa l-Tanbihat*) (Avicenna [ISR]; Mayer 2001)[^mayer-2001]. He begins with a claim about contingently existing things: since it is possible for a contingent thing either to exist or not to exist, whether it exists or not hangs in the balance (ISR, Class 4, Chapter 10). But then, if a contingent thing does exist, there must be something external to it, a cause, that accounts for its existing rather than not. This establishes a principle crucial to the argument: the existence of any contingent thing is from [caused by] something distinct from it. Avicenna next considers the aggregate of all the existing contingent individual things or “units” – past, present, and future – the totality, and proposes and evaluates four options for accounting for the totality’s existence (ISR, Class 4, ch. 12):
 
 1. The existence of the totality does not require a cause. However, given the principle that the existence of any contingent thing must have a cause, the world would then have to exist necessarily. But the world’s existing necessarily is ruled out by the fact that all of the units in it are contingent things.
-2. The cause of the existence of the totality is “the units in it all together.” But then the world would cause itself to exist, which is ruled out by the principle that the existence of any contingent thing requires a cause distinct from it.
-3. The cause of the totality is some (subset) of the units in it. But each of those individual units are caused to exist by other units in the world, so no one unit is qualified to be the cause of the existence of the totality.
-4. The only remaining option is that the existence of the totality has a cause distinct from the totality. Because all of the contingently existing things or units are in the totality, the cause must be that whose existence is necessary in itself. (ISR, Class 4, ch. 15)
+1. The cause of the existence of the totality is “the units in it all together.” But then the world would cause itself to exist, which is ruled out by the principle that the existence of any contingent thing requires a cause distinct from it.
+1. The cause of the totality is some (subset) of the units in it. But each of those individual units are caused to exist by other units in the world, so no one unit is qualified to be the cause of the existence of the totality.
+1. The only remaining option is that the existence of the totality has a cause distinct from the totality. Because all of the contingently existing things or units are in the totality, the cause must be that whose existence is necessary in itself. (ISR, Class 4, ch. 15)
 
 Avicenna is fully aware that the argument shouldn’t end here, since it must be shown that the necessarily existing thing is God, and he provides a number of considerations in favor of this claim (Adamson 2013)[^adamson-2013].
 
@@ -235,9 +235,9 @@ Kant, too, objects to the cosmological argument, but mainly on the grounds that 
 In general, objections to the cosmological argument (both historical and contemporary) take one of the following forms:
 
 1. not every fact requires explanation, and the fact that the cosmological arguer is pointing to is one of those;
-2. each being in the cosmos has an explanation, but the cosmos as an entire series does not require an *additional* explanation, over and above the explanations of each member of the series;
-3. the sort of explanation required to explain the empirical data cited by the cosmological arguer does not amount to a supernatural explanation (e.g., the Big Bang could suffice);
-4. the sort of explanation required to explain the empirical data cited by the cosmological arguer is not going to deliver anything as august as the God of traditional religious doctrine but rather, in Hume’s terms, a somewhat “mediocre deity”.
+1. each being in the cosmos has an explanation, but the cosmos as an entire series does not require an *additional* explanation, over and above the explanations of each member of the series;
+1. the sort of explanation required to explain the empirical data cited by the cosmological arguer does not amount to a supernatural explanation (e.g., the Big Bang could suffice);
+1. the sort of explanation required to explain the empirical data cited by the cosmological arguer is not going to deliver anything as august as the God of traditional religious doctrine but rather, in Hume’s terms, a somewhat “mediocre deity”.
 
 ### 3.2 Teleological or design arguments
 
@@ -256,15 +256,15 @@ Hume’s *Dialogues Concerning Natural Religion* pre-date Paley, of course, but 
 Hume’s assault on the teleological argument begins by formulating it as follows (compare Pereboom 1996, 2010)[^pereboom-1996][^pereboom-2010]:
 
 1. Nature is a great machine, composed of lesser machines, all of which exhibit order (especially adaptation of means to ends). [premise]
-2. Machines caused by human minds exhibit order (especially adaptation of means to ends). [premise]
-3. Nature resembles machines caused by human minds. [by (1), (2)]
-4. If effects resemble each other, their causes resemble each other as well. [premise]
-5. The cause of nature resembles human minds. [by (3), (4)]
-6. Greater effects demand greater causes (causes adequate to the effects). [premise]
-7. Nature is much greater than machines caused by human minds. [premise]
-8. The cause of nature resembles but is much greater than human minds. [by (5), (6), (7)]
-9. The cause of nature is God. [by (8)]
-10. Therefore, God exists. [by (9)]
+1. Machines caused by human minds exhibit order (especially adaptation of means to ends). [premise]
+1. Nature resembles machines caused by human minds. [by (1), (2)]
+1. If effects resemble each other, their causes resemble each other as well. [premise]
+1. The cause of nature resembles human minds. [by (3), (4)]
+1. Greater effects demand greater causes (causes adequate to the effects). [premise]
+1. Nature is much greater than machines caused by human minds. [premise]
+1. The cause of nature resembles but is much greater than human minds. [by (5), (6), (7)]
+1. The cause of nature is God. [by (8)]
+1. Therefore, God exists. [by (9)]
 
 Hume’s objections to this argument include the claims that the analogies on which it is dependent are not exact, and thus that there are alternative explanations for order and apparent design in the universe. One response to these objections is that the teleological argument should be conceived as an argument to the *best* explanation, on the model of many scientific arguments. In that case the analogy need not be exact, but might still show that a theistic explanation is best (and again, Paley himself may have recognized this). Hume, in the voice of his character Philo, concedes
 
@@ -588,7 +588,7 @@ Our thanks to Monica Burnett, Ryan Darr, Hugh Gauch, Chad McIntosh, Alejandro Na
 
 [^pruss-2006]: Pruss, Alexander, 2006, *The Principle of Sufficient Reason: A Reassessment*, New York: Cambridge University Press.
 
-[^pruss-2009]: –––, 2009, “The Leibnizian Cosmological Argument”, in Craig and Moreland 2009: 24–100. [[ Pruss 2009 available online](http://alexanderpruss.com/papers/LCA.html)]
+[^pruss-2009]: –––, 2009, “The Leibnizian Cosmological Argument”, in Craig and Moreland 2009: 24–100. [[Pruss 2009 available online](http://alexanderpruss.com/papers/LCA.html)]
 
 [^pruss-2018]: Pruss, Alexander R. and Joshua L. Rasmussen, 2018, *Necessary Existence*, Oxford: Oxford University Press. doi:10.1093/oso/9780198746898.001.0001.
 

@@ -339,13 +339,13 @@ The problems of the very concept of AI through computation have played a promine
 * [AAAI/AIES](http://www.aies-conference.com/)
 * [ACM FAT/FAccT](https://www.fatconference.org)
 * ETHICOMP (different venues, annually)
-* [International Association for Computing and Philosophy (IACAP) ](https://www.iacap.org)
+* [International Association for Computing and Philosophy (IACAP)](https://www.iacap.org)
 * [Philosophy of AI](https://www.pt-ai.org/)
 * WE ROBOT (different venues, annually)
 
 ### Policy Documents
 
-* [OECD & GPAI ](https://oecd.ai/en/)
+* [OECD & GPAI](https://oecd.ai/en/)
 * [Artificial Intelligence Governance Online](https://www.ai-governance.online)
 * [Singapore Consensus 2025](https://aisafetypriorities.org)
 * [Turing Institute, London, AI Ethics and Governance in Practice](https://www.turing.ac.uk/research/research-projects/ai-ethics-and-governance-practice)

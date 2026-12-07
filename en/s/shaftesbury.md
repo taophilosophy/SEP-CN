@@ -401,7 +401,7 @@ The following are works referenced in this entry:
 
 [aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [contractarianism](../c/contractarianism.md) | [creationism](../c/creationism.md) | deism | [egoism](../e/egoism.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [Locke, John](../l/locke.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Stoicism](../s/stoicism.md) | [teleology: teleological arguments for God’s existence](../t/teleological-arguments.md)
 
-[^shaftesbury’s-1981]: The most comprehensive collection of Shaftesbury’s writings is *Standard Edition: Complete Works, Selected Letters and Posthumous Writings*, edited by Wolfram Benda et al., Stuttgard-Bad Cannstatt: Frommann-Holzboog, 1981–present. Information on the *Standard Edition* can be found at: http://www.dozenten.anglistik/phil.uni-erlangen.de/shaftesbury/standard.html.
+[^shaftesbury’s-1981]: The most comprehensive collection of Shaftesbury’s writings is *Standard Edition: Complete Works, Selected Letters and Posthumous Writings*, edited by Wolfram Benda et al., Stuttgard-Bad Cannstatt: Frommann-Holzboog, 1981–present. Information on the *Standard Edition* can be found at: <http://www.dozenten.anglistik/phil.uni-erlangen.de/shaftesbury/standard.html.>
 
 [^shaftesbury-nd]: [The Shaftesbury Project](https://www.anglistik.phil.fau.de/fields/enst/lit/shaftesbury/shaftesbury-bibliography/works-correspondence-editions-and-translations/)
 

@@ -162,7 +162,7 @@ Beyond this, he could not pass, yearn though he might to reach God himself (BOI 
 
 ![a diagram of concentric circles and hexagons](../assets/bruno/concentric.png)
 
-*Figure 4:* Giordano Bruno, “Figura intellectus”, discussed in *Corpus iconographicum. Le incisioni nelle opere a stampa*, ed. M. Gabriele (Milan, 2001) 374–379; and reconstructed by Raymond Kotty at [https://www.youtube.com/watch?v=rAw8thcZsgU](https://www.youtube.com/watch?v=rAw8thcZsgU)
+*Figure 4:* Giordano Bruno, “Figura intellectus”, discussed in *Corpus iconographicum. Le incisioni nelle opere a stampa*, ed. M. Gabriele (Milan, 2001) 374–379; and reconstructed by Raymond Kotty at [<https://www.youtube.com/watch?v=rAw8thcZsgU](https://www.youtube.com/watch?v=rAw8thcZsgU)>
 
 ## 10. Religion
 
@@ -359,7 +359,7 @@ My thanks to: Leen Spruit and Richard Blum for their comments on, and correction
 
 [^thomas-1882]: –––, *Opera omnia*, vol. 1–, Rome: Ex typographia polyglotta S. C. Propaganda Fide, 1882–.
 
-[^thomas-1952]: –––, [*Disputed Questions about Truth.*] *Quaestiones disputatae de veritate*, in Thomas Aquinas, *Opera omnia* (as above), vol. 22. Composed 1256–59. English translation: *Truth*, 3 vols, tr. Robert W. Mulligan, James V. McGlynn and Robert W. Schmidt, Chicago: Henry Regnery, 1952–54. Latin text [available online (Aquinas Institute)](https://aquinas.cc/la/en/~QDeVer), with the English translation by Mulligan, MacGlynn and Schmidt, under the title*[ Disputed Questions about Truth](https://aquinas.cc/la/en/~QDeVer).*
+[^thomas-1952]: –––, [*Disputed Questions about Truth.*] *Quaestiones disputatae de veritate*, in Thomas Aquinas, *Opera omnia* (as above), vol. 22. Composed 1256–59. English translation: *Truth*, 3 vols, tr. Robert W. Mulligan, James V. McGlynn and Robert W. Schmidt, Chicago: Henry Regnery, 1952–54. Latin text [available online (Aquinas Institute)](https://aquinas.cc/la/en/~QDeVer), with the English translation by Mulligan, MacGlynn and Schmidt, under the title*[Disputed Questions about Truth](https://aquinas.cc/la/en/~QDeVer).*
 
 [^thomas-1929]: –––, *Scriptum super libros Sententiarum magistri Petri Lombardi* (incomplete: up to *Super IV Sent.*, dist. 22 only), 4 vols, eds Pierre Mandonnet and M. Fabien Moos, Paris: P. Lethielleux, 1929–56. Composed 1252–1256. The Latin text of the complete work, together with an English translation by Chris Decaen, Beth Mortensen and Dylan Schrader, is [available online (Aquinas Institute)](https://aquinas.cc/la/en/~Sent.IV).
 

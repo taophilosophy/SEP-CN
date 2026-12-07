@@ -325,8 +325,8 @@ The third possibility, depicted in Figure 1(c), is that dehumanization is a type
 The fourth possibility, depicted in Figure 1(d), is that dehumanization and objectification are partially overlapping categories. On this view, we should recognize that
 
 1. some things count as both dehumanization and objectification;
-2. some things only count as dehumanization; and
-3. some things only count as objectification.
+1. some things only count as dehumanization; and
+1. some things only count as objectification.
 
 It is not clear whether anyone explicitly defends this view in the literature. However, elements of it have been defended by various theorists. For instance, a proponent of the psychological approach could defend (1), (2), and (3) in the following way. They could defend (1) by arguing that when someone is seen in a purely instrumental way, they are both objectified *and* dehumanized. Following Haslam and colleagues (2005), they could defend (2) by arguing that when someone is seen as animal-like, but not object-like, they are dehumanized, but not objectified. Finally, they could defend (3) by arguing that when a nonhuman animal is perceived in a purely instrumental way, the animal is objectified, but not dehumanized (for discussion of the objectification of nonhuman animals, see Adams 1990; Loughnan, Haslam, & Bastian 2010; Bastian et al. 2012)[^adams-1990][^bastian-2012][^loughnan-2010].
 
@@ -812,7 +812,7 @@ Finally, another major challenge is addressing the broad contexts in which dehum
 
 [^soble-2002]: Soble, Alan, 2002, *Pornography, Sex, and Feminism*, Amherst, NY: Prometheus Books.
 
-[^stanton-1998]: Stanton, Gregory H., 1998, “The 8 Stages of Genocide”, published on *Genocide watch: The international campaign to end genocide*. Originally presented as a briefing paper at the US State Department in 1996. [[ Stanton 1998 available online](https://web.archive.org/web/20110514052954/http://www.genocidewatch.org/aboutgenocide/8stagesofgenocide.html)]
+[^stanton-1998]: Stanton, Gregory H., 1998, “The 8 Stages of Genocide”, published on *Genocide watch: The international campaign to end genocide*. Originally presented as a briefing paper at the US State Department in 1996. [[Stanton 1998 available online](https://web.archive.org/web/20110514052954/http://www.genocidewatch.org/aboutgenocide/8stagesofgenocide.html)]
 
 [^staub-1989]: Staub, Ervin, 1989, *The Roots of Evil: The Origins of Genocide and Other Group Violence*, Cambridge/New York: Cambridge University Press.
 

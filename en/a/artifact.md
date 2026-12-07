@@ -261,7 +261,7 @@ Cognition is intimately bound up with action on any construal, but the situated 
 
 [^hilpinen-1995]: –––, 1995, “Belief Systems as Artifacts”, *The Monist*, 78(2): 136–155. doi:10.5840/monist19957828
 
-[^hilpinen-2011]: –––, 2011, “Artifact”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[ target=“other”>https://plato.stanford.edu/archives/win2011/entries/artifact/](../a/artifact.md)>.
+[^hilpinen-2011]: –––, 2011, “Artifact”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[target=“other”><https://plato.stanford.edu/archives/win2011/entries/artifact/](../a/artifact.md)>>.
 
 [^holm-2017]: Holm, Sune, 2017, “The Problem of Phantom Functions”, *Erkenntnis*, 82(1): 233–241. doi:10.1007/s10670-016-9814-x
 

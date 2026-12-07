@@ -59,9 +59,9 @@ Poincaré discusses the sciences in a sequence, starting with arithmetic. Mathem
 Poincaré makes hypotheses central to his analysis of science, distinguishing four kinds, which are actually given in two lists of three each (Poincaré 1902: 24, 166–167 [2017: 1, 109–110]). Combining the two lists, these are:
 
 1. Verifiable hypotheses
-2. Indifferent (or neutral) hypotheses
-3. Natural hypotheses
-4. Apparent hypotheses
+1. Indifferent (or neutral) hypotheses
+1. Natural hypotheses
+1. Apparent hypotheses
 
 By verifiable hypotheses, Poincaré means general statements that have been confirmed by experiment. These are the backbone of natural science and can be seen non-controversially to be compatible with standard accounts of, say, the hypothetical-deductive method. However, it is important for Poincaré that this is not all of science, as he is arguing for a view of science that is between empiricism and rationalism.
 
@@ -112,7 +112,7 @@ Here then is the methodological analogy and link between the principle of induct
 Concerning logic and foundations of mathematics, Poincaré’s position is governed by two theses:
 
 1. Logical inferences alone are epistemically inadequate to express the essential structure of a genuine mathematical reasoning in view of its understandability (see Poincaré 1908: 159 [1913b: 452]): Although a logically flawless proof is sufficient to show that it is correct, it is not yet sufficient to “grasp the real meaning of the demonstration” (see Poincaré 1905b: 35–36 [1913b: 217–218]).
-2. Because of the logical antinomies, one should avoid any impredicative concept formation.
+1. Because of the logical antinomies, one should avoid any impredicative concept formation.
 
 Historically, both theses are directed broadly against the founders of modern logic and set theory such as Cantor, Peano, Frege, Russell, Zermelo, and Hilbert. On closer inspection, the historical situation is more complicated. With respect to Georg Cantor, for example, we must distinguish, on the one hand, his work as a logical/set-theoretical method useful in treating mathematical problems especially in the theory of functions, and on the other hand, set theory as a tool for foundations or for considerations on infinite cardinality. Through Gösta Mittag-Leffler, Poincaré was familiar with Cantor’s work of the first type and uses it in his theory of Fuchsian functions in 1882 (Poincaré 1882: 1167), even having personal contact with Cantor (see Gray 1991: 22; Cantor 1991: 188; Décaillot 2008: 281)[^cantor-1991][^décaillot-2008][^gray-1991]. However, Poincaré rejected the later foundational work of Cantor, saying that
 
@@ -192,9 +192,9 @@ An answer to this difficulty can be found by examining four steps of Poincaré�
 The first step of Poincaré’s construction of geometrical space via groups proceeds from the observable fact that a set of impressions can be modified in two distinct ways: on the one hand without our feeling muscular sensations, and on the other, by a voluntary motor action accompanied by muscular sensations. So, as in Carnap’s *Aufbau*, the starting point here is the definition (guided by experience) of two two-place relations: an external change *a* (with ‘$x a y$’ for ‘*x* changes in *y* without muscular sensation’) and an internal change *S* (with ‘$x S y$’ for ‘*x* changes in *y* accompanied by muscular sensations’). In the second step, he introduces a classification of external changes, some of which can be brought back to the starting point by an internal change (changes of position), while others (changes of state) cannot. One presupposes “by convention”, or better by decision, that the internal compensation for external changes is exact and not approximate. In the third step, Poincaré defines the equivalence class of changes of position through an identity condition with respect to the compensation by internal changes and calls it a displacement:
 
 1. Two internal changes have to be considered identical iff they have induced the same muscular sensations (Poincaré 1905b: 79; 1913b: 258 ff.).
-2. $ \dfrac{\alpha, \beta \text{ external}}{S \text{ internal}} \Bigg\} \text{ changes}$ $\alpha \sim \beta$ *iff* $\exists S (S\alpha \doteq S\beta \doteq I)$ This means that two external changes are equivalent iff they possess a common character (i.e., to be canceled by *S*).
-3. $S = S'$ iff $\exists \alpha(\alpha S \doteq \alpha S \doteq I)$
-4. If “$\sim$” and “$\approx$” are equivalent relations, then each equivalence class of the changes of position is a *displacement*, so we can recognize that two displacements are identical.
+1. $ \dfrac{\alpha, \beta \text{ external}}{S \text{ internal}} \Bigg\} \text{ changes}$ $\alpha \sim \beta$ *iff* $\exists S (S\alpha \doteq S\beta \doteq I)$ This means that two external changes are equivalent iff they possess a common character (i.e., to be canceled by *S*).
+1. $S = S'$ iff $\exists \alpha(\alpha S \doteq \alpha S \doteq I)$
+1. If “$\sim$” and “$\approx$” are equivalent relations, then each equivalence class of the changes of position is a *displacement*, so we can recognize that two displacements are identical.
 
 The fourth step and Poincaré’s main result is that each set of displacement classes (external and internal) forms a group in the mathematical sense. The general concept of a group is a form of our understanding that “pre-exists in our mind” (1902: 107 [2017: 56, 68]; 1898: 42–43) or is an *ante rem* structure, which the specific displacement structure $(=$ transformation group) exemplifies. Thus, the genesis of geometry is based on an epistemological process founded on previous classifications, carried out as a relationship between a structure as norm of invariance and conventionally adapted systems as instantiations or exemplifications of these norms.
 
@@ -268,9 +268,9 @@ Poincaré’s writings influenced artists (Henderson 1983)[^henderson-1983], esp
 
 ### Selected Works of Poincaré
 
-The Henri Poincaré Papers website at the University of Nantes gives a complete list of Poincaré’s works and makes his correspondence available open access, along with manuscripts and some articles: https://henripoincarepapers.univ-nantes.fr/
+The Henri Poincaré Papers website at the University of Nantes gives a complete list of Poincaré’s works and makes his correspondence available open access, along with manuscripts and some articles: <https://henripoincarepapers.univ-nantes.fr/>
 
-An edition of Poincaré’s correspondance is published by Springer under the general editorship of Gerhard Heinzmann: https://link.springer.com/series/6872
+An edition of Poincaré’s correspondance is published by Springer under the general editorship of Gerhard Heinzmann: <https://link.springer.com/series/6872>
 
 ### Secondary Literature
 
@@ -396,7 +396,7 @@ Thanks go to Scott A. Walter and to an anonymous referee for helpful comments on
 
 [^duerr-2024]: Duerr, P. M., and J. Read, 2024, “An Invitation to Conventionalism: A Philosophy for Modern (Space-)Times,” *Synthese*, 204(1): 1–55.
 
-[^dunham-2010]: Dunham, D., 2010, “M. C. Escher’s Use of the Poincaré Models of Hyperbolic Geometry”, https://www.math-art.eu/Documents/pdfs/Dunham.pdf
+[^dunham-2010]: Dunham, D., 2010, “M. C. Escher’s Use of the Poincaré Models of Hyperbolic Geometry”, <https://www.math-art.eu/Documents/pdfs/Dunham.pdf>
 
 [^dunlop-2016]: Dunlop, K., 2016, “Poincaré on the Foundations of Arithmetic and Geometry, Part 1: Against ‘Dependence-Hierarchy’ Interpretations”, *HOPOS* *(The Journal of the International Society for the History of Philosophy of Science)*, 6(2): 274–308.
 

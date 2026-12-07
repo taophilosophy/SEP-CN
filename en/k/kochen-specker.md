@@ -35,7 +35,7 @@ In the following, we will presuppose some familiarity with elementary QM notions
 The present section states some elements of the historical and systematic background of the KS theorem. Most importantly, an argument by von Neumann (1932), a theorem by Gleason (1957)[^gleason-1957], and a critical discussion of both plus a later argument by Bell (1966)[^bell-1966] have to be considered. Von Neumann, in his famous 1932 book *Die mathematischen Grundlagen der Quantenmechanik*, disputed the possibility of providing QM with an HV underpinning. He gave an argument that boils down to the following: Consider the mathematical fact that, if **A** and **B** are self-adjoint operators, then any real linear combination of them (any **C** = α**A** + β**B**, where α, β are arbitrary real numbers) is also a self-adjoint operator. QM further dictates that:
 
 1. If *A* and *B* (represented by self-adjoint operators **A** and **B**) are observables on a system, then there is an observable *C* (represented by self-adjoint operator **C** defined as before) on the same system.
-2. If, for any QM state, the expectation values of *A* and *B* are given by <*A*> and <*B*>, then the expectation value of *C* is given by <*C*>=α<*A*> + β<*B*>.
+1. If, for any QM state, the expectation values of *A* and *B* are given by <*A*> and <*B*>, then the expectation value of *C* is given by <*C*>=α<*A*> + β<*B*>.
 
 Now consider *A*, *B*, *C*, as above, and assume they have definite values *v*(*A*), *v*(*B*), *v*(*C*). Consider a ‘hidden state’ *V* which determines *v*(*A*), *v*(*B*), *v*(*C*). We can then derive from *V* trivial ‘expectation values’ which are just the possessed values themselves: <*A*><sub>*V*</sub> = *v*(*A*), and so on.[^note-2] Of course, these ‘expectation values’ do not, in general, equal the QM ones: <*A*><sub>*V*</sub> ≠ <*A*> (we would indeed think of the latter as averages over the former for different hidden states *V*!). However, von Neumann requires that the <*A*><sub>*V*</sub>, like the <*A*>, conform to (2). This automatically entails that the values themselves must conform to a condition parallel to (2), i.e.:
 
@@ -316,17 +316,17 @@ So, in sum it seems that, as long as we assume that there are continuously many 
 
 [^note-9]: Both arguments, i.e., von Neumann’s and Clifton’s, presuppose faithful measurement (FM) (see also fn 1). Indeed, an eventual failure of FM would be the natural way to explain why a certain constraint on possessed values does not show up in the measurement statistics.
 
-[^note-10]: A state of a spin-1 particle where prob(*v*(*S*_{*x*}²)=0)=1 is |*S*_{*x*}=0>. Expanding this state in the eigenvectors of *S*_{*x*′} yields
+[^note-10]: A state of a spin-1 particle where prob(*v*(*S*<sub>*x*</sub>²)=0)=1 is |*S*<sub>*x*</sub>=0>. Expanding this state in the eigenvectors of *S*<sub>*x*′</sub> yields
 
-> |*S*_{*x*}=0> =
-> cos φ (1 + sin² φ) ^{−½} |*S*_{*x*′} = 0> + sin φ (1 + sin² φ) ^{−½} (|*S*_{*x*′} = −1> − |*S*_{*x*′} = +1>)
+> |*S*<sub>*x*</sub>=0> =
+> cos φ (1 + sin² φ) <sup>−½</sup> |*S*<sub>*x*′</sub> = 0> + sin φ (1 + sin² φ) <sup>−½</sup> (|*S*<sub>*x*′</sub> = −1> − |*S*<sub>*x*′</sub> = +1>)
 
 Now, with cos φ=1/3, we get:
 
-> | prob(*v*(*S*_{*x*′}²) = 0) | = | prob(*v*(*S*_{*x*′}) = 0) |
-> | -------------------------- | - | ------------------------- |
+> | prob(*v*(*S*<sub>*x*′</sub>²) = 0) | = | prob(*v*(*S*<sub>*x*′</sub>) = 0) |
+> | ---------------------------------- | - | --------------------------------- |
 > | | = | (cos φ)² / (1 + sin² φ) |
-> | | = | 1/9 (1 + 8/9)^{−1} |
+> | | = | 1/9 (1 + 8/9)<sup>−1</sup> |
 > | | = | 1/17 |
 
 [^note-11]: See Redhead (1987: 121)[^redhead-1987]. See also Kochen and Specker (1967: 64/299, eq. 4) and Fine and Teller (1978: 631) where the principle appears under the name “functional relation condition”.
@@ -335,7 +335,7 @@ Now, with cos φ=1/3, we get:
 
 Fortunately, no such distinction is really necessary. First, distinguish a strong sense of possessed values where possessed value are values a system possesses independently from being measured and a weak sense of possessed values where possessed values are possessed *simpliciter*, i.e. the system just has them, perhaps as a result of measurement, perhaps not. Second, consider the hedge phrase of a system ‘displaying a value’ as a result of a measurement. It is minimally a phrase like this which must go into the description of the events for which the Statistical Algorithm yields probabilities. But the hedge phrase is actually superfluous. Physical systems do not display anything unless they have it. Accordingly, if a system displays a value upon measurement, then it possesses this value (in the weak sense). By contrast, if a system displays a value upon measurement and measurement is faithful, then it possesses that value independently of measurement (thus, possessed it in the strong sense). (See the main text below, § 5.3, for more on faithful measurement; see also Redhead, p. 131 after eq. (11), for the connection between faithful measurement and possessed values.) Now, the weak sense of possessing a value is fully sufficient to formulate FUNC and Redhead’s plausibility argument for STAT FUNC remains untouched. (Indeed, the derivation FUNC → STAT FUNC itself uses the Statistical Algorithm, which would be an illegitimate procedure if the latter did not refer to probabilities for possessed values, in some sense.)
 
-[^note-13]: It is not exactly true that the QM formalism prescribes *any* observable to have a value. In fact, the formalism itself is entirely silent about values, apart from the statistical predictions it entails via the statistical algorithm (see Redhead 1987: 8)[^redhead-1987]. But a crucial assumption of orthodox interpretations is the eigenstate-eigenvalue link (see Fine 1973: 20)[^fine-1973]: Observable *A* on a system has value a_{*k*} iff the system is in state |a_{*k*}>. The only if direction of this principle which leads to a minimum of value ascriptions is endorsed in van Fraassen’s original version of the modal interpretation (this direction is equivalent to the Eigenvector Rule in Redhead 1987: 73, 120)[^redhead-1987] while it denies the if direction, which prevents that more than a minimum of values are ascribed to a system.
+[^note-13]: It is not exactly true that the QM formalism prescribes *any* observable to have a value. In fact, the formalism itself is entirely silent about values, apart from the statistical predictions it entails via the statistical algorithm (see Redhead 1987: 8)[^redhead-1987]. But a crucial assumption of orthodox interpretations is the eigenstate-eigenvalue link (see Fine 1973: 20)[^fine-1973]: Observable *A* on a system has value a<sub>*k*</sub> iff the system is in state |a<sub>*k*</sub>>. The only if direction of this principle which leads to a minimum of value ascriptions is endorsed in van Fraassen’s original version of the modal interpretation (this direction is equivalent to the Eigenvector Rule in Redhead 1987: 73, 120)[^redhead-1987] while it denies the if direction, which prevents that more than a minimum of values are ascribed to a system.
 
 [^note-14]: This is Redhead’s (1987: 135–36)[^redhead-1987] construal of a proposal by Fine (1974)[^fine-1974].
 

@@ -63,11 +63,11 @@ An mentioned above, Kant earliest reflections on religious themes include a comp
 Already in these passages we find hints of the main features of Kant’s pre-Critical metaphysics, all of which point back to this religious context, namely:
 
 1. his framing of the concept of God in terms of a single all-sufficient (*allgenugsam*) being,
-2. his rejection of the Ontological argument,
-3. his own proof of the existence of such a being based upon its status as the absolutely necessary ground of all real possibility,
-4. the metaphysical derivation of the further properties of the divine being, i.e., unity and wisdom, from this concept,
-5. the subjection of the inner possibility of things and so also the necessary and contingent laws of physical nature to a being with such properties, and finally
-6. the carving out of a new and more consistent method for reflecting on the design of nature and its relation to God, a so-called revised method of physico-theology.
+1. his rejection of the Ontological argument,
+1. his own proof of the existence of such a being based upon its status as the absolutely necessary ground of all real possibility,
+1. the metaphysical derivation of the further properties of the divine being, i.e., unity and wisdom, from this concept,
+1. the subjection of the inner possibility of things and so also the necessary and contingent laws of physical nature to a being with such properties, and finally
+1. the carving out of a new and more consistent method for reflecting on the design of nature and its relation to God, a so-called revised method of physico-theology.
 
 Kant’s engagement with this last point in particular relates to his lifelong preference for, and interest in, the Physico-Theological Argument (see section 3.1.2.3 below).
 
@@ -772,7 +772,7 @@ The co-authors jointly authored Section 1 (“Overview”). Fugate wrote most of
 
 [^wood-1999]: –––, 1999, *Kant’s Ethical Thought*, Cambridge: Cambridge University Press. doi:10.1017/CBO9781139173254
 
-[^wood-2005]: –––, 2005, “Kant’s History of Ethics”, *Studies in the History of Ethics*, June 2005. URL = <[https://www.historyofethics.org/062005/062005Wood.shtml ](https://www.historyofethics.org/062005/062005Wood.shtml)>
+[^wood-2005]: –––, 2005, “Kant’s History of Ethics”, *Studies in the History of Ethics*, June 2005. URL = <[https://www.historyofethics.org/062005/062005Wood.shtml](https://www.historyofethics.org/062005/062005Wood.shtml)>
 
 [^wood-2020]: –––, 2020, *Kant and Religion*, Cambridge: Cambridge University Press. doi: 10.1017/9781108381512
 

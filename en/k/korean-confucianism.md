@@ -129,15 +129,15 @@ T’oegye’s *Ten Diagrams* represents the finest synthesis of this Neo-Confuci
 The first two diagrams reflect the underpinnings of Neo-Confucian ontologico-cosmology:
 
 1. Zhou Dunyi’s *Diagram of the Supreme Ultimate* (太極之圖, K. *T’aegŭk chido*), and
-2. Zhang Zai’s *Western Inscription* (西銘圖, K. *Sŏmyŏngdo*)
-3. (see [Kalton’s translations online](https://faculty.washington.edu/mkalton/10dia%20contents%20web.htm)).
+1. Zhang Zai’s *Western Inscription* (西銘圖, K. *Sŏmyŏngdo*)
+1. (see [Kalton’s translations online](https://faculty.washington.edu/mkalton/10dia%20contents%20web.htm)).
 
 These diagrams articulate the Neo-Confucian vision of a morally ordered cosmos. The first depicts the Supreme Ultimate (*T’aegŭk*) as *Principle* (理), the generative source from which yin and yang forces emerge, subsequently giving rise to the Five Elements (also referred to as the Five Phases). The second diagram further concretizes this ontological schema, illustrating how the originating *Principle* inscribes itself hierarchically within the material world. Because *Principle* permeates all things, it becomes the normative ground for human social relations and distinctions—such as those between ruler and subject, elder and younger. The remaining three diagrams shift from cosmology to pedagogy, presenting the foundations of Confucian moral education: the *Diagram of Elementary Learning*, the *Diagram of the Great Learning*, and the *Diagram of Rules for the White Deer Hollow Academy*—the latter codifying Zhu Xi’s own retreat for scholarly cultivation. This educational framework establishes Confucian morality as the foundation for engaging with more intricate questions concerning mind and human nature. *The Diagram of Elementary Learning*—created by T’oegye as an adaptation of Zhu Xi’s widely studied text—served as a cornerstone of Korean scholarship. Likewise, the *Diagram of the Great Learning*, originally composed by Kwŏn Kŭn and included in his collection of diagrams, reinforces the primacy of moral education within the Korean Neo-Confucian tradition.
 
 It is the sixth diagram in T’oegye’s collection where we find his view of the “Four-Seven” issue that was first mentioned by Kwŏn Kŭn, but which really addressed the questions: if human nature is completely good—why do people do things that are “not good” and how/why are there negative feelings? Is this due to *Principle* or the material force? This was a conundrum for Neo-Confucians just as good and evil was for the Scholastics in Europe trying to explain why there was evil if their God was good. Michael Kalton (1985: 119)[^kalton-1985] describes the subsequent debate, outlined below, as “the single most important intellectual controversy of the Yi [Chosŏn] dynasty”, ultimately related to the different roles of *Principle* and material force, their interactions and significance in regard to one’s human nature and the mind. T’oegye’s sixth diagram (see Kalton (trans. 1988:119–124) is actually divided into three parts, relating to the saying *The Mind Combines and Governs the Nature and the Feelings* (心統性情圖) and they describe different but interrelated aspects of the mind:
 
 1. “the not yet aroused state” (未發, K. *mibal*), linked to the four beginnings, and pure *Principle*, and
-2. the seven feelings linked to “the aroused state” (已發, K. *ibal*) when *Principle* interacts with the material force.
+1. the seven feelings linked to “the aroused state” (已發, K. *ibal*) when *Principle* interacts with the material force.
 
 In this instance, both *Principle* and material force interpenetrate each other, but this was not T’oegye’s initial interpretation, which had changed due to his “Four-Seven” debate with another scholar. The “Four-Seven” debate (which was clearly deeply related to *Principle* and material force) originated from a series of correspondences between T’oegye and Kobong, penname of Ki Taesŭng (1527–1572), and later it was continued on between Yulgok and Ugye, penname of Sŏng Hon (1536–1598). T’oegye originally suggested that the four beginnings and seven feelings had different origins, and this instigated the original debate with Kobong, who did not agree with T’oegye’s dualistic approach: that *Principle* (*i*) was the source of the four beginnings, while the material force was the source of the seven feelings. Kobong was more interested in *ki*’s moral and activating function, and considered *i* and *ki* as inseparable, especially when it came to “their presence in actual things” (Kalton 1994: 6)[^kalton-1994]. The issue at hand was how could the morally good *Principle*, manifested to its highest form in (wo)mankind, be corrupt, or led astray, in the sense that people clearly do not always conduct themselves in a kind-hearted manner towards others. Though T’oegye revised his view, he still gave primacy to *Principle* and maintained that it always initially preceded *ki* when we act morally, or rather that *Principle* guided *ki*, like a rider guiding a horse. Hence, T’oegye upheld the moralistic perfection and integrity of *Principle* by suggesting that things could be less than perfect, and human behaviour sometimes not good, as a result of the interaction with the material force, which could be affected/corrupted depending on the concrete circumstances of its actualisation in concrete form/action.
 
@@ -184,8 +184,8 @@ Thus, allegiance to T’oegye or Yulgok was never a matter of mere factional pol
 Though Yi Kan underscored the central role of *Principle*, Han posited the operation of the human mind as dependent on *ki*—both original *ki*, and corrupted *ki*. These ideas were related, not only to the emotions and how they affect the actualised mind (thoughts/actions), but led to other speculative questions:
 
 1. How should one describe the unaroused mind (*mibal*), in terms of *ki* or *Principle*, or a mixture? (see Yoo, W. 2017)[^yoo-2017]
-2. Whether sages and ordinary people have the same nature?, and
-3. Is the nature of human beings and nonhuman animals identical? (Richard Kim 2017: 90; Choi Y. 2011)[^choi-2011][^kim-2017][^kim-2017-2][^kim-2017-3][^kim-2017-4]
+1. Whether sages and ordinary people have the same nature?, and
+1. Is the nature of human beings and nonhuman animals identical? (Richard Kim 2017: 90; Choi Y. 2011)[^choi-2011][^kim-2017][^kim-2017-2][^kim-2017-3][^kim-2017-4]
 
 Richard Kim (2017: 90)[^kim-2017][^kim-2017-2][^kim-2017-3][^kim-2017-4] notes that such questions became the debates’ “foundational issue”, thought it also brought up some of issues related to the previous debate, in regard to the effects of the emotions on the mind, and whether minds of sages and normal people were originally the same.
 
@@ -283,8 +283,8 @@ As the Chosŏn dynasty approached its end and Korea began opening to Western nat
 Han Hyong-jo (2016) articulates that more recent understandings of Korean Confucianism “has mirrored its chief nemesis, modernity” and outlines three stages:
 
 1. Denial (1890s–1930s), where Confucianism was blamed for the loss of Korea’s sovereignty;
-2. Excuse (1930s–1980s): *Sirhak*, whereby “practical” ideas were “fished” out of the tradition as a sort of retrospective consolation had things gone differently;
-3. Rehabilitation (1980s–1997): suggesting that Confucianism is behind of the economic rise of Korea and linked to the emergence of its democracy, despite the fact that Confucians were against industry and labour, and they supported unelected rulers from a royal clan.
+1. Excuse (1930s–1980s): *Sirhak*, whereby “practical” ideas were “fished” out of the tradition as a sort of retrospective consolation had things gone differently;
+1. Rehabilitation (1980s–1997): suggesting that Confucianism is behind of the economic rise of Korea and linked to the emergence of its democracy, despite the fact that Confucians were against industry and labour, and they supported unelected rulers from a royal clan.
 
 Indeed, rulers’ challengers were easily disposed of—even if they should be senior members of their own family—contravening teachings on filial piety. Confucianism has also been linked with a resurgence of “Asian” values, or recalibrated (yet again) to permit a feminist turn, and possibly even found in some of the Juche ideas of North Korea’s state ideology, which commands undisputed loyalty (*chung*) to its Dear Leader.
 
@@ -296,7 +296,7 @@ Recent scholarship reinforces this vision. Yao’s edited volume, *Reconceptuali
 
 > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
 
-See the supplementary document [ (Figures and their Works)](korean-confucianism.supplement.md) for a list of figures and works discussed in the entry.
+See the supplementary document [(Figures and their Works)](korean-confucianism.supplement.md) for a list of figures and works discussed in the entry.
 
 ### Primary Literature
 

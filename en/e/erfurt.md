@@ -152,9 +152,9 @@ For more recent influence, we need look no further than Jacques Derrida, who men
 
 [^grotz-1998]: Grotz, Stephan (tr.), 1998, *Thomas von Erfurt, Abhandlung über die bedeutsamen Verhaltensweisen der Sprache.* Tractatus De modis significandi, Amsterdam-Philadelphia: John Benjamins. [German translation of *De Modis Significandis*]
 
-[^quero-sánchez-2020]: Quero-Sánchez, Andrés (ed.), 2020, “Thomas of Erfurt, *Commentary on Porphyry’s ‘Isagoge’ (Commentum in Isagogas Porphirii)*: Three Selected Passages,” in Markus Vinzent and Christopher M. Wojtulewicz (eds.), *Meister Eckhart and Thomas of Erfurt: Modism and the Philosophy of Grammar*, Leuven: Peeters, 237–65. URL: https://www.jstor.org/stable/j.ctv1q26jr5.13.
+[^quero-sánchez-2020]: Quero-Sánchez, Andrés (ed.), 2020, “Thomas of Erfurt, *Commentary on Porphyry’s ‘Isagoge’ (Commentum in Isagogas Porphirii)*: Three Selected Passages,” in Markus Vinzent and Christopher M. Wojtulewicz (eds.), *Meister Eckhart and Thomas of Erfurt: Modism and the Philosophy of Grammar*, Leuven: Peeters, 237–65. URL: <https://www.jstor.org/stable/j.ctv1q26jr5.13.>
 
-[^quero-sánchez-2020-2]: ––– (ed. & tr.), 2020, “Thomas von Erfurt, *Kommentar zu Porphyrios’ ‘Isagoge’ (Commentum in Isagogas Porphirii)*: Edition und deutsche Übersetzung des einleitenden Teils,” in Markus Vinzent and Christopher M. Wojtulewicz (eds.), *Meister Eckhart and Thomas of Erfurt: Modism and the Philosophy of Grammar*, Leuven: Peeters, 267–303. URL: https://www.jstor.org/stable/j.ctv1q26jr5.14.
+[^quero-sánchez-2020-2]: ––– (ed. & tr.), 2020, “Thomas von Erfurt, *Kommentar zu Porphyrios’ ‘Isagoge’ (Commentum in Isagogas Porphirii)*: Edition und deutsche Übersetzung des einleitenden Teils,” in Markus Vinzent and Christopher M. Wojtulewicz (eds.), *Meister Eckhart and Thomas of Erfurt: Modism and the Philosophy of Grammar*, Leuven: Peeters, 267–303. URL: <https://www.jstor.org/stable/j.ctv1q26jr5.14.>
 
 [^wadding-1639]: Wadding, Luke (ed.), 1639, *Ioannis Duns Scoti Opera Omnia*, vol. 1, Lyons: Durand, 45–76.
 

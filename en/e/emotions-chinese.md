@@ -67,11 +67,11 @@ As these interpretations and reports show, *qing*, unlike the common meaning in 
 Harbsmeier (2004: 71)[^harbsmeier-2004] provides probably the most comprehensive list of *qing*’s meanings. According to him, *qing* has following meanings in the pre-Buddhist (before 1st century CE) China.
 
 1. Factual: The basic facts of a matter. This particularly common in historical and “scientific” prose.
-2. Metaphysical: Underlying and basic dynamic factors. This is particularly common in YI [*Yijing*, the *Book of Changes*] and philosophical writings.
-3. Political: Basic popular sentiments/responses. This occurs in writings on political theory.
-4. Anthropological: General basic instincts/propensities. This is particularly common in writings on ritual and philosophy.
-5. Positive: Essential sensibilities and sentiments, viewed as commendable. This is particularly cultivated in Taoist writings.
-6. Personal: Basic motivation/attitude. This is particularly common in historical texts and texts on political philosophy.
+1. Metaphysical: Underlying and basic dynamic factors. This is particularly common in YI [*Yijing*, the *Book of Changes*] and philosophical writings.
+1. Political: Basic popular sentiments/responses. This occurs in writings on political theory.
+1. Anthropological: General basic instincts/propensities. This is particularly common in writings on ritual and philosophy.
+1. Positive: Essential sensibilities and sentiments, viewed as commendable. This is particularly cultivated in Taoist writings.
+1. Personal: Basic motivation/attitude. This is particularly common in historical texts and texts on political philosophy.
 
 Regarding the diverse semantic dimensions and definitions of emotions, Santangelo and Donatella (2007: 3) discuss the ambiguous and polysemous nature of emotions:
 
@@ -467,7 +467,7 @@ As Hansen describes in his comparison between Xunzi’s and Zhuangzi’s views, 
 
 ### B. Chinese Text Project
 
-The chapter and section numbers of the primary sources of early Chinese texts used in this essay follow the chapter and section numbers posted in the Chinese Text Project site ([https://ctext.org/](https://ctext.org/)). For example, the first section of the first chapter of the *Xunzi*, as posted in the Chinese Text Project, is notated as “*Xunzi*, 1.1” in this essay.
+The chapter and section numbers of the primary sources of early Chinese texts used in this essay follow the chapter and section numbers posted in the Chinese Text Project site ([<https://ctext.org/](https://ctext.org/)).> For example, the first section of the first chapter of the *Xunzi*, as posted in the Chinese Text Project, is notated as “*Xunzi*, 1.1” in this essay.
 
 ### C. Works Cited
 
@@ -479,15 +479,15 @@ The chapter and section numbers of the primary sources of early Chinese texts us
 
 * [Ancient Chinese Civilization: Bibliography of Materials in Western Languages](https://www.academia.edu/37490636/Ancient_Chinese_Civilization_Bibliography_of_Materials_in_Western_Languages) (Paul Goldin)
 * [Chad Hansen’s Chinese Philosophy Pages](https://philosophy.hku.hk/ch/) (Chad Hansen)
-* [China Related Links ](http://sangle.web.wesleyan.edu/china.html) (Stephen Angle)
-* [Chinese Philosophy Etext Archive ](http://sangle.web.wesleyan.edu/etext/)(Stephen Angle)
-* [Chinese Philosophy Links ](http://cjfraser.net/links/)(Chris Fraser)
-* [Chinese Philosophy, Overview of Topics ](https://iep.utm.edu/chin-ovr/) (Ronnie Littlejohn) Internet Encyclopedia of Philosophy
-* [Chinese Philosophy and Thought ](http://www.chinaknowledge.de/Literature/Religion/philosophy.html) (Ulrich Theobald) An Encyclopaedia on Chinese History, Literature and Art
-* [Chinese Text Projects ](https://ctext.org/) (Donald Sturgeon)
+* [China Related Links](http://sangle.web.wesleyan.edu/china.html) (Stephen Angle)
+* [Chinese Philosophy Etext Archive](http://sangle.web.wesleyan.edu/etext/)(Stephen Angle)
+* [Chinese Philosophy Links](http://cjfraser.net/links/)(Chris Fraser)
+* [Chinese Philosophy, Overview of Topics](https://iep.utm.edu/chin-ovr/) (Ronnie Littlejohn) Internet Encyclopedia of Philosophy
+* [Chinese Philosophy and Thought](http://www.chinaknowledge.de/Literature/Religion/philosophy.html) (Ulrich Theobald) An Encyclopaedia on Chinese History, Literature and Art
+* [Chinese Text Projects](https://ctext.org/) (Donald Sturgeon)
 * [Resources for East Asian Language and Thought](http://www.acmuller.net/) (Charles Muller)
-* [Theories of Emotion ](https://iep.utm.edu/emotion/) (Gregory Johnson) Internet Encyclopedia of Philosophy
-* [Role of Emotions in Classical Chinese Medicine ](https://www.thehealingorder.com/blog/all-disease-comes-from-heart-pivotal-role-classical-chinese-medicine) (Heiner Fruehauf)
+* [Theories of Emotion](https://iep.utm.edu/emotion/) (Gregory Johnson) Internet Encyclopedia of Philosophy
+* [Role of Emotions in Classical Chinese Medicine](https://www.thehealingorder.com/blog/all-disease-comes-from-heart-pivotal-role-classical-chinese-medicine) (Heiner Fruehauf)
 
 ## Related Entries
 

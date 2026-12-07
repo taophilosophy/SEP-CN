@@ -23,7 +23,7 @@ In the case of substances, Spinoza claims that every existing substance necessar
 Spinoza’s argument for these conclusions can be divided into two major stages:
 
 1. Every possible substance necessarily exists.
-2. God is the only possible substance.
+1. God is the only possible substance.
 
 Let us consider Spinoza’s reasoning for each of these steps in turn, as doing so will help us understand some of Spinoza’s most important and basic metaphysical commitments.
 
@@ -44,29 +44,29 @@ So, returning to our opening questions, could there have been more substances th
 Here is a sketch of the main steps of this argument:
 
 1. There must be a sufficient reason why each existing substance exists and a sufficient reason why non-existing substances do not exist [PSR; see Ip11d].
-2. Causes provide necessary and sufficient reasons for the existence and non-existence of substances [nature of causation and PSR; see Ip11d].
-3. Substances are causally isolated [Ip6].
-4. If a substance exists, it is self-caused [3–5; see Ip7].
-5. If a substance is self-caused, its existence is necessary [nature of necessity and self-causation; see Ip7d and Id1].
-6. If a substance exists, it necessarily exists [6–7].
-7. If a substance does not exist, its non-existence is explained entirely by facts about the concept of its nature [3–5 and nature of causation; see Ip11d].
-8. If facts about the concept of a thing’s nature entirely explains its non-existence, then the concept of its nature contains a contradiction [nature of concepts and explanation; see Ip11d].
-9. If a substance does not exist, then the concept of its nature contains a contradiction [9–10].
-10. If the concept of a thing’s nature contains a contradiction, then its existence is not possible [intuition; see Ip11d].
-11. If a substance does not exist, then its existence is not possible [11–12]
+1. Causes provide necessary and sufficient reasons for the existence and non-existence of substances [nature of causation and PSR; see Ip11d].
+1. Substances are causally isolated [Ip6].
+1. If a substance exists, it is self-caused [3–5; see Ip7].
+1. If a substance is self-caused, its existence is necessary [nature of necessity and self-causation; see Ip7d and Id1].
+1. If a substance exists, it necessarily exists [6–7].
+1. If a substance does not exist, its non-existence is explained entirely by facts about the concept of its nature [3–5 and nature of causation; see Ip11d].
+1. If facts about the concept of a thing’s nature entirely explains its non-existence, then the concept of its nature contains a contradiction [nature of concepts and explanation; see Ip11d].
+1. If a substance does not exist, then the concept of its nature contains a contradiction [9–10].
+1. If the concept of a thing’s nature contains a contradiction, then its existence is not possible [intuition; see Ip11d].
+1. If a substance does not exist, then its existence is not possible [11–12]
 
 1. Therefore, every possible substance necessarily exists [8 and 13].
 
 The second major stage of Spinoza’s argument is to prove that God is the only possible substance. We will not here rehearse all the details of Spinoza’s argument to this conclusion (for two discussions, see Lin 2007 and Della Rocca 2001)[^della-2001][^lin-2007]. Like his argument for (1), Spinoza’s argument for (2) relies on the PSR. Here is one sketch of Spinoza’s overall argument for (2):
 
 1. At least one substance exists.[^note-4]
-2. The concept of God is the concept of the most real substance with the most power and greatest reason for existing [Id6, Ip9, and Ip11d].
-3. The concept of God is internally consistent [assumption].
-4. It would be inexplicable if the internally consistent concept of the most real substance with the most power and greatest reason for existing was not instantiated while the concept of a substance with less power and less reason for existing was instantiated [Ip11d].
-5. Nothing is inexplicable [PSR].
-6. Therefore, the concept of God is instantiated [14–18].
-7. Therefore, God necessarily exists [1 and 19].
-8. The existence of God and the existence of other substances are not compossible [20 and Ip5].
+1. The concept of God is the concept of the most real substance with the most power and greatest reason for existing [Id6, Ip9, and Ip11d].
+1. The concept of God is internally consistent [assumption].
+1. It would be inexplicable if the internally consistent concept of the most real substance with the most power and greatest reason for existing was not instantiated while the concept of a substance with less power and less reason for existing was instantiated [Ip11d].
+1. Nothing is inexplicable [PSR].
+1. Therefore, the concept of God is instantiated [14–18].
+1. Therefore, God necessarily exists [1 and 19].
+1. The existence of God and the existence of other substances are not compossible [20 and Ip5].
 
 1. Therefore, God is the only possible substance [20–21].
 
@@ -193,10 +193,10 @@ According to one prominent interpretation (Garrett 1991 and 2018)[^garrett-2018]
 Garrett’s account presents a five-fold division of Spinoza’s expression “following from God’s nature”:
 
 1. The immediate infinite modes follow directly from God’s absolute nature.
-2. The mediate infinite modes follow indirectly from God’s absolute nature.
-3. The infinite collection of finite modes, considered as a whole, follows indirectly from God’s absolute nature.[^note-13]
-4. Each particular finite mode, considered in relation to the other members of the series, follows from God’s non-absolute nature.
-5. Each finite mode, considered independently of its relation to the other members of the series, does not follow from God’s nature.
+1. The mediate infinite modes follow indirectly from God’s absolute nature.
+1. The infinite collection of finite modes, considered as a whole, follows indirectly from God’s absolute nature.[^note-13]
+1. Each particular finite mode, considered in relation to the other members of the series, follows from God’s non-absolute nature.
+1. Each finite mode, considered independently of its relation to the other members of the series, does not follow from God’s nature.
 
 If we apply Spinoza’s modal transfer principle to this division, the objects described in [i] and [ii] exist necessarily. Similarly, the necessity of God’s nature in [iii] trickles down the following-from relation, and so even though the series as a whole follows only indirectly from God, its existence would nonetheless be necessary, as with mediate infinite modes.
 

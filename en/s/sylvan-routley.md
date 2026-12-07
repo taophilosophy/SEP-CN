@@ -58,8 +58,8 @@ A basic idea here (e.g., in Routley 1980)[^routley-1980] is to reassess the stat
 
 This work, both the metaphysics and logic, led to a number of debates with David Lewis. Lewis (1990)[^lewis-1990] argues that the apparently deep disagreement Sylvan has with ontologically loaded quantification might be dispelled by a translation manual, between his unconventional Meinongian reading and a conventional one (cf. Priest 2005, Section 7.9.)[^priest-2005]:
 
-> - when [Sylvan] says ‘is an object’ this can be replaced by ‘exists’;
-> - when [Sylvan] says ‘exists’ this can be replaced by ‘is a concrete object’
+> * when [Sylvan] says ‘is an object’ this can be replaced by ‘exists’;
+> * when [Sylvan] says ‘exists’ this can be replaced by ‘is a concrete object’
 
 If this is right, then it appears Sylvan is in danger of doing little more than quibbling about the use of the word ‘exists’ when it comes to abstract objects. But Lewis is self-critically aware that any misunderstanding may be mutual, and cautions that
 
@@ -109,7 +109,7 @@ This section describes Sylvan’s work as part of the Canberra Logic Group’s p
 In 1975 Sylvan took up the idea of a *universal semantics* directly (although the title of his paper “Universal Semantics?” is in the uncertain form of a question). Inspired by recent advances in Montague grammar and categorial languages, he became speculatively interested in whether there is some common form beneath all natural languages, that could be adequately represented though logical symbolism. Specifically, he was interested in some “leading assumptions” of the time, namely (1975, 327):
 
 1. that the surface structure of a grammar can be transformed, or translated, or reduced, into a “deep structure”; and
-2. that the semantics of the deep structure is (some complication of) a two-valued possible worlds semantics.
+1. that the semantics of the deep structure is (some complication of) a two-valued possible worlds semantics.
 
 Here we can see two recurring concerns in Sylvan’s logical work: a sceptical interest in the idea of a model-theoretic reduction (to be lambasted most vociferously with Meyer in their paper “Extensional Reduction” of 1977)[^meyer-1977], and the uses of worlds semantics to do it.
 
@@ -299,9 +299,9 @@ To begin with, Sylvan tried to move the focus of his attention from the existenc
 Secondly, Sylvan tried to extend and deepen the catalogue of items he dealt with in Routley (1980)[^routley-1980]. In an unpublished manuscript, Sylvan described an imaginary museum in which all sorts of items are accepted. Among those items that have not been (comprehensively) discussed in his (1980), Sylvan listed:
 
 1. *vacancies*, *vacuums* (such as holes, empty bowls, valleys, and absences);
-2. *wholes, aggregations* (such as the totality, everything, the universal set, and the Cosmos);
-3. *significant ideological objects* (such as the Tao, Buddhist ultimate reality, Nirvana, Jehovah); and
-4. *inconsistent objects* (such as the square circle).
+1. *wholes, aggregations* (such as the totality, everything, the universal set, and the Cosmos);
+1. *significant ideological objects* (such as the Tao, Buddhist ultimate reality, Nirvana, Jehovah); and
+1. *inconsistent objects* (such as the square circle).
 
 In particular, Sylvan devoted significant effort to this last cluster of items, underscoring the idea they require the employment of a paraconsistent logic. Given that inconsistent items have inconsistent properties, if classical logic is employed then triviality immediately follows. In order to avoid trivialism, the adoption of a paraconsistent logic is required.
 

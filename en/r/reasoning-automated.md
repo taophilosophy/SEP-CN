@@ -1178,7 +1178,7 @@ Initially, computers were used to aid scientists with their complex and often te
 
 [^kerber-1998]: Kerber, M., Kohlhase and V. Sorge, 1998, “Integrating Computer Algebra into Proof Planning”, *Journal of Automated Reasoning*, 21: 327–355.
 
-[^kirchner-2017]: Kirchner, D., 2017, “Representation and Partial Automation of the Principia Logico-Metaphysica in Isabelle/HOL”, *Archive of Formal Proofs*. Formal proof development. ISSN: 2150–914x. URL: http://isa-afp.org/entries/PLM.html.
+[^kirchner-2017]: Kirchner, D., 2017, “Representation and Partial Automation of the Principia Logico-Metaphysica in Isabelle/HOL”, *Archive of Formal Proofs*. Formal proof development. ISSN: 2150–914x. URL: <http://isa-afp.org/entries/PLM.html.>
 
 [^kirchner-2021]: –––, 2021, *Computer-Verified Foundations of Metaphysics and an Ontology of Natural Numbers in Isabelle/HOL*, Ph.D. Dissertation, Fachbereich Mathematik und Informatik, Freie Universität Berlin.
 
@@ -1372,6 +1372,6 @@ Initially, computers were used to aid scientists with their complex and often te
 
 [^zalta-2018]: –––, 2018, “How Computational Investigations Improved an Ontology”, *2018 Annual Meeting of the International Association for Computing and Philosophy*, Warsaw, Polska Akademia Nauk (PAN), Copernicus Center,
 
-[^zalta-2022]: –––, 2022, *Principia Logico-Metaphysica*, Draft/Excerpt dated September 2, 2022, URL: https://mally.stanford.edu/principia.pdf
+[^zalta-2022]: –––, 2022, *Principia Logico-Metaphysica*, Draft/Excerpt dated September 2, 2022, URL: <https://mally.stanford.edu/principia.pdf>
 
 [^zhang-2002]: Zhang, L. and S. Malik, 2002, “The Quest for Efficient Boolean Satisfiability Solvers”, *CADE-18: Proceedings of the 18th International Conference on Automated Deduction*, (Lecture Notes in Artificial Intelligence: Volume 2392), A. Voronkov (ed.), Berlin: Springer-Verlag, pp. 295-313.

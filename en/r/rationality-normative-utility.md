@@ -289,8 +289,9 @@ Allais (1953)[^allais-1953] and Ellsberg (1961)[^ellsberg-1961] propose examples
 
 > *Independence*. Suppose that $A$ and $A^*$ are two acts that produce the same outcomes in the event that $E$ is false. Then, for any act $B$, one must have
 >
-> - $A$ is preferred to $A^*$ if and only if $A_E \amp B_{\sim E}$ is preferred to $A^*_E \amp B_{\sim E}$
-> - The agent is indifferent between $A$ and $A^*$ if and only if she is indifferent between $A_E \amp B_{\sim E}$ and $A^*_E \amp B_{\sim E}$
+>
+> * $A$ is preferred to $A^*$ if and only if $A_E \amp B_{\sim E}$ is preferred to $A^*_E \amp B_{\sim E}$
+> * The agent is indifferent between $A$ and $A^*$ if and only if she is indifferent between $A_E \amp B_{\sim E}$ and $A^*_E \amp B_{\sim E}$
 
 In other words, if two acts have the same consequences whenever $E$ is false, then the agent’s preferences between those two acts should depend only on their consequences when $E$ is true. On Savage’s definition of expected utility, expected utility theory entails Independence. And on Jeffrey’s definition, expected utility theory entails Independence in the presence of the assumption that the states are probabilistically independent of the acts.
 

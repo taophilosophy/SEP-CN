@@ -27,6 +27,8 @@ static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 static IMG_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\((?:[^()\s]|\([^()]*\))*\)").unwrap());
+/// 引用组内的行内链接：链接目标的 `(` 会让 `GROUP_PAREN_RE` 误判括号边界。
+static LINK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[[^\[\]\n]*\]\([^()\n]*\)").unwrap());
 static BARE_CITE_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r"^\(\s*\d{4}[a-e]?(?:(?:\s*[,;]\s*\d{4}[a-e]?)*)(?:\s*[,:]\s*\d+(?:\s*[–—-]\s*\d+)?)?\s*\)$").unwrap()
 });
@@ -359,6 +361,13 @@ pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSe
             format!("\x04IMG{}\x04", imgs.len() - 1)
         })
         .to_string();
+    let mut links: Vec<String> = Vec::new();
+    let stashed = LINK_RE
+        .replace_all(&stashed, |caps: &regex::Captures| {
+            links.push(caps.get(0).unwrap().as_str().to_string());
+            format!("\x04LINK{}\x04", links.len() - 1)
+        })
+        .to_string();
     let mut used: HashSet<String> = HashSet::new();
     let mut count = 0usize;
     let mut out = String::with_capacity(stashed.len());
@@ -399,6 +408,9 @@ pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSe
         last = ge;
     }
     out.push_str(&stashed[last..]);
+    for (i, t) in links.iter().enumerate() {
+        out = out.replace(&format!("\x04LINK{i}\x04"), t);
+    }
     for (i, t) in imgs.iter().enumerate() {
         out = out.replace(&format!("\x04IMG{i}\x04"), t);
     }

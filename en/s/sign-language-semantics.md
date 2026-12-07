@@ -168,13 +168,13 @@ In influential work, Wilbur (2003, 2008; Wilbur & Malaia 2008)[^wilbur-2008][^wi
 
 **(13)**
 
-ARRIVE in ASL (telic) ![Drawing of a human with the open left hand is at the front lower chest with palm upwards. The open right hand is nearer the right should, palm facing towards the signer. An arrow indicates that the second hand moves down to the front lower chest where it stops when meeting the second hand.](../assets/sign-language-semantics/image006-crop.png) [Short video clip of ARRIVE (ASL), no audio ](https://www.signingsavvy.com/sign/ARRIVE/12/1) *Picture credits:* Valli, Clayton: 2005, *The Gallaudet Dictionary of American Sign Language*, Gallaudet University Press.
+ARRIVE in ASL (telic) ![Drawing of a human with the open left hand is at the front lower chest with palm upwards. The open right hand is nearer the right should, palm facing towards the signer. An arrow indicates that the second hand moves down to the front lower chest where it stops when meeting the second hand.](../assets/sign-language-semantics/image006-crop.png) [Short video clip of ARRIVE (ASL), no audio](https://www.signingsavvy.com/sign/ARRIVE/12/1) *Picture credits:* Valli, Clayton: 2005, *The Gallaudet Dictionary of American Sign Language*, Gallaudet University Press.
 
 In contrast, *WAIT* is realized with a trilled movement of the fingers and optional circular movement of the hands, without a sharp boundary:
 
 **(14)**
 
-WAIT in ASL (atelic) ![both hands are open and in front of the upper chest, not touching, palms facing towards the signer and a symbol indicating the hand are moving ](../assets/sign-language-semantics/image007-crop.png) [Short video clip of WAIT (ASL), no audio](https://www.signingsavvy.com/sign/wait/463/4) *Picture credits:* Valli, Clayton: 2005, *The Gallaudet Dictionary of American Sign Language*, Gallaudet University Press.
+WAIT in ASL (atelic) ![both hands are open and in front of the upper chest, not touching, palms facing towards the signer and a symbol indicating the hand are moving](../assets/sign-language-semantics/image007-crop.png) [Short video clip of WAIT (ASL), no audio](https://www.signingsavvy.com/sign/wait/463/4) *Picture credits:* Valli, Clayton: 2005, *The Gallaudet Dictionary of American Sign Language*, Gallaudet University Press.
 
 Similarly, in LSF *UNDERSTAND*, which is telic, is realized with three fingers forming a tripod that ends up closing on the forehead; the closure is realized quickly, and thus displays a sharp boundary. By contrast, *REFLECT,* which is atelic, is realized by the repeated movement of the curved index finger towards the temple, without sharp boundaries.
 
@@ -184,7 +184,7 @@ a. UNDERSTAND (LSF) ![COMPRENDRE (UNDERSTAND): thumb and first two fingers apart
 
 **b.**
 
-REFLECT (LSF) ![REFLÉCHIR (REFLECT): curved index finger touches the forehead ](../assets/sign-language-semantics/image009-crop.png) [Short video clip of REFLECT (LSF), no audio](https://www.elix-lsf.fr/spip.php?page=signes&id_article=206984&lang=fr)
+REFLECT (LSF) ![REFLÉCHIR (REFLECT): curved index finger touches the forehead](../assets/sign-language-semantics/image009-crop.png) [Short video clip of REFLECT (LSF), no audio](https://www.elix-lsf.fr/spip.php?page=signes&id_article=206984&lang=fr)
 
 *Credits: La langue des signes - dictionnaire bilingue LSF-français*. IVT 1986
 
@@ -285,7 +285,7 @@ In the verbal domain, pluractionals (referring to pluralities of events) can be 
 Iconic plurals and pluractionals alike are now treated by way of mixed lexical entries that include a grammatical/logical component and an iconic component. For instance, if *N* is a (singular) noun denoting a set of entities *S*, then the iconic plural *N-rep* denotes the set of entities *x* such that:
 
 1. *x* is the sum of atomic elements in *S* (i.e., $x \in *S$), and
-2. the form of *N-rep* iconically represents *x*.
+1. the form of *N-rep* iconically represents *x*.
 
 Condition (i) is the standard definition of a plural; condition (ii) is the iconic part, which is itself in need of an elucidation using general tools of pictorial semantics (see Section 4).
 
@@ -357,7 +357,7 @@ Semantically, the difference between the two forms is that only the classifier g
 
 **(27)**
 
-HERE ANYTIME __ SAME-TIME TAKE-OFF, DANGEROUS. ‘Here, whenever ___ take off at the same time, there is danger.’ a. ⁷PLANE<sub>*a*</sub> PLANE<sub>*b*</sub> ‘two planes’
+HERE ANYTIME \_\_ SAME-TIME TAKE-OFF, DANGEROUS. ‘Here, whenever \_\_\_ take off at the same time, there is danger.’ a. ⁷PLANE<sub>*a*</sub> PLANE<sub>*b*</sub> ‘two planes’
 
 **b.**
 
@@ -384,8 +384,8 @@ With this pictorial semantics in hand, we can make a more explicit comparison to
 A number of further refinements need to be made to any analysis of classifiers. First, to have a fully explicit iconic semantics, one must contend with several differences between classifiers and pictures.
 
 1. Classifier predicates have a conventional shape; only their position, orientation and movement is interpreted iconically (sometimes modifications of the conventional handshape can be interpreted iconically as well). This requires projection rules with a partly conventional component (of the type: a certain symbol appears in a certain position of the picture if an object of the right types projects onto that position).
-2. Many classifier predicates are dynamic (in the sense of involving movement) rather than static; this requires the development of a semantics for visual animations.
-3. Sign language classifiers are not two-dimensional pictures, but rather 3D representations. One can think of them as puppets whose shape needn’t be interpreted literally, but whose position, orientation and movement can be iconically precise. This requires formal means that go beyond pictorial semantics.
+1. Many classifier predicates are dynamic (in the sense of involving movement) rather than static; this requires the development of a semantics for visual animations.
+1. Sign language classifiers are not two-dimensional pictures, but rather 3D representations. One can think of them as puppets whose shape needn’t be interpreted literally, but whose position, orientation and movement can be iconically precise. This requires formal means that go beyond pictorial semantics.
 
 The interaction between iconic representations and the sentences they appear in also requires further refinements. A first refinement pertains to the semantics. For simplicity, we assumed above that the viewpoint relative to which the iconic component of classifier predicates is evaluated is fixed by the context. Notably, though, in some cases, viewpoint choice can be dependent on a quantifier. In the example below, the meaning obtained is that in all classes, during the break, *for some salient viewpoint π associated with the class*, there is a student who leaves with the movement depicted relative to π; a recent proposal (Schlenker and Lamberton forthcoming) has viewpoint variables in the object language, and they may be left free or bound by default existential quantifiers, as illustrated in (30). (While there is a strong intuition that Role Shift manipulates viewpoints as well, a formal account has yet to be developed.)
 
@@ -417,7 +417,7 @@ By contrast, gestures that accompany spoken words have been argued in several st
 
 **(31)**
 
-a. Co-speech: His enemy, Asterix will ![slapping gesture](../assets/sign-language-semantics/image027-black.png) _punish.
+a. Co-speech: His enemy, Asterix will ![slapping gesture](../assets/sign-language-semantics/image027-black.png) \_punish.
 
 **b.**
 
@@ -431,7 +431,7 @@ When different tests are applied, such as embedding under negation, these three 
 
 **(32)**
 
-a. Co-speech: His enemy, Asterix won’t ![slapping gesture](../assets/sign-language-semantics/image027-black.png) _punish. $\Rightarrow$ if Asterix were to punish his enemy, slapping would be involved
+a. Co-speech: His enemy, Asterix won’t ![slapping gesture](../assets/sign-language-semantics/image027-black.png) \_punish. $\Rightarrow$ if Asterix were to punish his enemy, slapping would be involved
 
 **b.**
 

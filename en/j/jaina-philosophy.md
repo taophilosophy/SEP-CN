@@ -19,34 +19,34 @@ Jaina philosophy is composed in Ardhamāgadhī, Jaina Māhārāṣṭrī, Śaura
 Jaina teaching firstly aims to promote a type of behavior, a method to concretely modify an unsatisfying situation, not by modifying one’s environment, but by modifying oneself. More precisely, individuals aim at freeing themselves from the infinite cycle of painful rebirths. In order to achieve this, they are meant to progress within a spiritual path thanks to an internal sacrifice based on ascetic practices of renunciation. The Jain who aspires to final emancipation abandons worldly life, notably all her possession. This correct behavior (*samyak carita*) consists in an extreme self-control. Jainism is an arduous path, in which the disciple needs methods to assist her, as described in length notably in the *Later Chapters* (*Uttarādhyayana*, 2ⁿᵈ century BCE–1ˢᵗ century CE [Utt.]). One such method is an incitement to cultivate a pessimistic attitude towards the world. For example, the twelve contemplations (*anuprekṣā*), which are pre-meditative states, are incitements towards the contemplation of human beings and of their relation to the surrounding world, which prompt the awareness that:
 
 1. everything in the world is not enduring;
-2. all beings are helpless;
-3. when an individual is spiritually free, only she has been able to achieve it, and only she can enjoy it, no other individual can assist and share, each individual is isolated;
-4. all the relationships of an embodied self are temporary, not real;
-5. empirical reality from life to death to life is endless and full of calamities;
-6. the empirical universe is an abode for selves that do not know their real nature;
-7. embodied selves are bound in impure, rotten and stinking bodies;
-8. the influx of karmic matter is the main cause of miseries;
-9. the stoppage of the influx of karmic matter is possible by means of penances;
-10. the purification of karmic matter that is already bound is possible by means of penances;
-11. the doctrine (*dharma*) preached by the Jinas leads to spiritual freedom;
-12. human enlightenment is rare and difficult to obtain, it is an essential duty of all humans to get it prior to their death (*Treatise on What There Is*, TS 9.7).
+1. all beings are helpless;
+1. when an individual is spiritually free, only she has been able to achieve it, and only she can enjoy it, no other individual can assist and share, each individual is isolated;
+1. all the relationships of an embodied self are temporary, not real;
+1. empirical reality from life to death to life is endless and full of calamities;
+1. the empirical universe is an abode for selves that do not know their real nature;
+1. embodied selves are bound in impure, rotten and stinking bodies;
+1. the influx of karmic matter is the main cause of miseries;
+1. the stoppage of the influx of karmic matter is possible by means of penances;
+1. the purification of karmic matter that is already bound is possible by means of penances;
+1. the doctrine (*dharma*) preached by the Jinas leads to spiritual freedom;
+1. human enlightenment is rare and difficult to obtain, it is an essential duty of all humans to get it prior to their death (*Treatise on What There Is*, TS 9.7).
 
 ### 1.2 Non-violence as a characteristic mark of Jainism
 
 A peculiarity of Jainism is to essentially associate these renunciatory liberating practices with the imperative of non-violence (*ahiṃsā*) (Donaldson & Bajželj 2021)[^donaldson-2021]. More precisely, at the heart of Jainism is the belief according to which each living being is the transitory embodiment of a permanent divine-like self (*jīva*), which is unobstructed consciousness. In this conception, a human being can clear her self from all the obstructions she currently experiences until she becomes the unobstructed consciousness she essentially is. Now, this conception also implies the non-harming (*ahiṃsā*) of the other divine-like selves which, in turns, implies a constant awareness of their presence and true nature, as well as self-mastery and careful behavior. In one of the most ancient Jaina texts, the *Canonical Text on Behavior* (*Ācārāṅgasūtra*, ĀS), written in early Ardhamāgadhī around the 4ᵗʰ–3ʳᵈ centuries BCE, practices conducive to liberation are presented in the following way:
 
-> - ĀS 1.1.21. For the sake of survival, for the sake of praise, honor, reverence, for the sake of birth, death, liberation, for the sake of prevention of miseries…
-> - ĀS 1.1.22. …some monk either indulges himself in action causing violence to the beings or earth-body through various kinds of weapons, makes others to cause violence to the beings of earth-body, or approve of others causing violence to the beings of earth-body.
-> - ĀS 1.1.23. Such an act of violence proves baneful for him. Such an act of violence deprives him of enlightenment.
-> - ĀS 1.1.24. He (the true ascetic), comprehending it, becomes vigilant over the practice of self-discipline.
-> - ĀS 1.1.25. Hearing from the Venerable Mahāvīra himself or from the monks, one comes to know: it (i.e., causing violence to the beings of earth-body), in fact, is the knot of bondage; it, in fact, is the delusion; it, in fact, is the death; it, in fact, is the hell.
+> * ĀS 1.1.21. For the sake of survival, for the sake of praise, honor, reverence, for the sake of birth, death, liberation, for the sake of prevention of miseries…
+> * ĀS 1.1.22. …some monk either indulges himself in action causing violence to the beings or earth-body through various kinds of weapons, makes others to cause violence to the beings of earth-body, or approve of others causing violence to the beings of earth-body.
+> * ĀS 1.1.23. Such an act of violence proves baneful for him. Such an act of violence deprives him of enlightenment.
+> * ĀS 1.1.24. He (the true ascetic), comprehending it, becomes vigilant over the practice of self-discipline.
+> * ĀS 1.1.25. Hearing from the Venerable Mahāvīra himself or from the monks, one comes to know: it (i.e., causing violence to the beings of earth-body), in fact, is the knot of bondage; it, in fact, is the delusion; it, in fact, is the death; it, in fact, is the hell.
 
 Concretely, to get closer to the realization of our real nature consists of being aware of the presence of other selves in living beings around oneself and of acting in a non-harming way towards them. This gave rise to practices of renunciation:
 
 1. practices of non-violence, such as not eating meat, not drinking non-filtered water containing microscopic forms of life, or walking with extreme caution and restrictions;
-2. practices towards self-control, like meditation or mortification of the flesh;
-3. practices of abstinence, in the line of no sexual intercourse, no food for given periods of time, non-possession up to the nudity of some monks; and
-4. penances, today mainly consisting in fasts and recitation of prayers.
+1. practices towards self-control, like meditation or mortification of the flesh;
+1. practices of abstinence, in the line of no sexual intercourse, no food for given periods of time, non-possession up to the nudity of some monks; and
+1. penances, today mainly consisting in fasts and recitation of prayers.
 
 One can only notice the strict character of these norms of action. Jaina thinkers have developed thorough classifications as a backdrop of these norms (Balbir 1999)[^balbir-1999]. First, classifications on the types of violence to be avoided, that include not only direct harmful acts, but also delegated ones, as well as the bare fact of permitting a harmful act by letting it happen. Besides, acts can be physical, verbal or mental ones. This forms the ground of a moral theory in which our responsibility extends far beyond commonly shared conceptions.
 
@@ -62,12 +62,12 @@ Now, next to be able to determine whether an act is harmful or not is the questi
 
 The *Treatise on What There Is* (*Tattvārthasūtra*, TS), associated with the name of Umāsvāmin and probably written by multiple authors around 150–400 CE, is traditionally considered as the first work and main representative of classical Jaina philosophy. It is the oldest extant Jaina treatise in Sanskrit. It aims to integrate themes tackled in canonical literature in a coherent philosophical system. The *Treatise on what there is*, opens with the following verses:
 
-> - TS 1.1. The path to liberation is constituted by right view (*darśana*), right knowledge, and right conduct.
-> - TS 1.2. Right view is confidence in the categories.
-> - TS 1.4. The categories are self, non-self, inflow [of karmic matter], bondage [with karmic matter], stoppage [of the inflow], destruction [of the bondage], liberation.
-> - TS 5.1. The inanimate entities (= non-self) are medium of motion (*dharma*), medium of rest, space and matter.
-> - TS 5.2. [These] together with the selves are the substances.
-> - TS 5.38. (exists only in some textual traditions). Time is also a substance.
+> * TS 1.1. The path to liberation is constituted by right view (*darśana*), right knowledge, and right conduct.
+> * TS 1.2. Right view is confidence in the categories.
+> * TS 1.4. The categories are self, non-self, inflow [of karmic matter], bondage [with karmic matter], stoppage [of the inflow], destruction [of the bondage], liberation.
+> * TS 5.1. The inanimate entities (= non-self) are medium of motion (*dharma*), medium of rest, space and matter.
+> * TS 5.2. [These] together with the selves are the substances.
+> * TS 5.38. (exists only in some textual traditions). Time is also a substance.
 
 So, there are seven categories and six types of substance. The first category consists in selves, which are a type of substance, while the second category, the non-self stuff, encompasses the five remaining types of substance. These two categories will be dealt with in more depth in the section on metaphysics (§2.1). Next to these, are the inflow of harmful and harmless karmic matter into a sentient substance (*āsrava*); the mutual intermingling of sentient and non-sentient karmic matter caused by wrong belief, non-renunciation, carelessness, passions and vibrations set in the soul through mind, body and speech (*bandha*); the stoppage of the inflow of karmic matter into a sentient substance that results from right conduct (*saṃvara*); the gradual dissociation of karmic matter from a sentient substance (*nirjarā*); and the state of complete annihilation of karmic matter in the pure sentient substance (*mokṣa*). For this section on ethics, what is important to keep in mind is that five out of the seven elementary categories are not ontological ones, but define the way by means of which the self, which is primarily active consciousness, relates to things which are not conscious and passive.
 
@@ -85,7 +85,7 @@ Third, the core categorical differentiation distinguishes between what is animat
 
 Next to these considerations, epistemological concerns are likewise prevalent in the shaping of the metaphysical and soteriological edifices. This is due to the fact that Jaina practices aim at the practitioner’s liberation from wrong conceptions (*mithyātva*). In the *Treatise on What There Is*, the self is defined in the following way:
 
-> - TS 2.8. The defining characteristic of the self is experience (*upayoga*).
+> * TS 2.8. The defining characteristic of the self is experience (*upayoga*).
 
 This definition is further commented in the *Commentary on the Treatise on What There Is* (*Tattvārthasūtrabhāṣya* [TSBh]), written in Sanskrit by Umāsvāti (400–450 CE), by dividing this experience into cognition (*jñāna*) and indeterminate perception (*darśana*) (TSBh 2.9.1).
 
@@ -96,8 +96,8 @@ Nor is the fact that our spiritual progress consists in a progress which is virt
 In general, within a framework that admits the karma theory:
 
 1. The acquisition of higher epistemic abilities is ensured by moral behavior and the corresponding destruction of karma. In this dynamic, theories of karma blur the distinction between epistemology and soteriology.
-2. Metaphysical investigations focus on the world *qua* knowable. For example, Jainas derive the expression “*loka*”, “the universe”, not from the Sanskrit etymology “open space”, but from the root “*lok*-”, “to see”, inasmuch as the universe is conceived as “that which is seen by the omniscient one” (Dundas 2002)[^dundas-2002]. In general, theories of karma blur the distinction between epistemology and metaphysics.
-3. Even a clod of earth exists as earth *because* it has earned its particular niche in the wider system of life processes due to its previous deeds. In consequence, the world of nature cannot be separated from the moral order. In general, theories of karma blur the distinction between metaphysics and soteriology.
+1. Metaphysical investigations focus on the world *qua* knowable. For example, Jainas derive the expression “*loka*”, “the universe”, not from the Sanskrit etymology “open space”, but from the root “*lok*-”, “to see”, inasmuch as the universe is conceived as “that which is seen by the omniscient one” (Dundas 2002)[^dundas-2002]. In general, theories of karma blur the distinction between epistemology and metaphysics.
+1. Even a clod of earth exists as earth *because* it has earned its particular niche in the wider system of life processes due to its previous deeds. In consequence, the world of nature cannot be separated from the moral order. In general, theories of karma blur the distinction between metaphysics and soteriology.
 
 ## 2. A complete worldview: metaphysics, taxonomies, cosmology
 
@@ -173,7 +173,7 @@ Second, since everything is already determined at the moment of death, one’s t
 
 To come back to our main discussion, and try to understand how one’s acts in the previous life also engender a duration determination for this experience, a parallel with the process of sedimentation is helpful. Take a muddy water, leave it without any movement for a sufficient amount of time, and the different types of substances involved in this mixture will separate, the more gross particles being at the bottom. In this process, time differs for each mixture, since the speed of the disentanglement depends upon the nature of the substances involved. The same phenomenon happens with the self and its bodies, since their type of entanglement in the previous life mechanically has an effect on the lapse of time that the next entanglement will last. And this has nothing to do with a deserved punishment after some fault, nor with a deserved reward after some good deed. This has to do with the laws of physics. In the *Treatise on What There Is*, we can find calculations such as this one:
 
-> - TS 8.15. Bondage to life karma lasts up to thirty-three ocean-measured periods (that is, 1/3 × 8,400,00 × 8,400,00 × 10⁷ years).
+> * TS 8.15. Bondage to life karma lasts up to thirty-three ocean-measured periods (that is, 1/3 × 8,400,00 × 8,400,00 × 10⁷ years).
 
 With the sedimentation metaphor, it is still not clear why the efficient cause of death, the exhaustion of one’s life force, is not enough, and why material factors are here also needed. This cannot mean that Jainism is a type of occasionalism, since originated aggregates are efficient causes in their own realm. But at least, such a conception is only possible if one conceives the world as a rational whole in which things make sense together, even though only the omniscient ones can experience that.
 
@@ -223,11 +223,11 @@ Fourth, direct disciples of the liberated beings also experience extra mundane t
 
 In the *Manual for the behavior of laymen which is casket of jewel* (*Ratna-karaṇḍa-śrāvakâcāra* [RKŚĀ]), Samantabhadra (530–590 CE) characterizes the authoritative teacher in the following way:
 
-> - RKŚĀ 1.6. This one is called the reliable one who has no hunger, thirst, old age, affliction (of body and of mind), birth, death, fear, pride, attachment, aversion, delusion.
+> * RKŚĀ 1.6. This one is called the reliable one who has no hunger, thirst, old age, affliction (of body and of mind), birth, death, fear, pride, attachment, aversion, delusion.
 
 The fact that the authoritative speaker is presented as a God-like entity who has moral aptitudes before he has intellectual ones, since, as we have seen, this is a step to reach unobstructed, absolute, knowledge, has a series of consequences on Jaina epistemology (Gorisse 2022a)[^gorisse-2022a]. Especially, since these liberated beings have no intention, an authoritative teacher who gives instructions does good to the people without being motivated by passions. He acts for the benefit of humanity on account of his very nature, like a drum giving out sound at the touch of a beater does not want anything for itself:
 
-> - RKŚĀ 1.8. Un-egoistically and dispassionately a teacher instructs from truth what is suitable. What (else) does a *muraja*-drum require to sound but the touch of a skillful hand?
+> * RKŚĀ 1.8. Un-egoistically and dispassionately a teacher instructs from truth what is suitable. What (else) does a *muraja*-drum require to sound but the touch of a skillful hand?
 
 One consequence is that in Jainism, testimonial cognition can be considered as a proper means of knowledge, because knowledge acquired thanks to the teaching of an authoritative person is proper knowledge of what exists *as it is*, and not knowledge of what exists *as intended*. Now, this holds only if he authoritative speaker belongs to the very specific category of speakers that we have seen. This has the consequence that what is recognized as an authoritative discourse are the Jaina sacred Scriptures and their commentaries.
 
@@ -245,11 +245,11 @@ From these observations, it comes as no surprise that the study of the rules to 
 
 The more systematic analysis of inference in Jainism begins with the Śvetāmbara philosopher Siddhasena Mahāmati and his younger Digambara contemporary Akalaṅka Bhaṭṭa (720–780), author of the *Royal Commentary [to the Treatise on What there is]* (*Rājavārttika* [RV]) (Balcerowicz 2016b; Shah 1967)[^balcerowicz-2016b][^shah-1967], and develops through a continued line of commentaries until authors like Vādi Devasūri (1143 CE) in his *Commentary on the explanation of the nature of modes of knowledge and perspectives* (*Pramāṇanayatattvālokālaṃkāra* [PNT]) and later authors like Yaśovijaya (1638–1688 CE) and his *Manual of Jain Logic* (*Jainatarkabhāṣā* [JTBh]) (Ganeri 2008)[^ganeri-2008]. One of the main inter-doctrinal line of discussions and controversies in this conceptual framework is to bring the probative inferential argument to its minimal form by reducing the number of necessary statements. In these attempts, Jaina philosophers are traditionally considered as the ones to go the furthest. More precisely, the *Treatise on Logic* and its *Commentary to the Treatise on Logic* (*Nyāyasūtrabhāṣya*, NSBh) by Vātsyāyana (450–500 CE) had brought an old model with explicit psychological conditions like doubt and desire to know, to a model linked only with the structure of the argument. There, the only good way to express a truth-preserving argument consists of a group of five statements expressing the thesis, the evidence, the account, the application and the conclusion in the inference. Jaina authors acknowledge this model and use Naiyāyika traditional examples, like:
 
-> - [Thesis] Sound is impermanent,
-> - [Evidence] Because it is a product.
-> - [Account] Whatever is such is alike, like a pot.
-> - [Application] And this is a product.
-> - [Conclusion] Therefore it is impermanent.
+> * [Thesis] Sound is impermanent,
+> * [Evidence] Because it is a product.
+> * [Account] Whatever is such is alike, like a pot.
+> * [Application] And this is a product.
+> * [Conclusion] Therefore it is impermanent.
 
 But for Jaina authors, only pedagogical reasons can motivate a philosopher to fully state an argument in this way. To explain, only the first two statements are necessary steps to ensure the adhesion of the interlocutor. In his *Guide of logic*, Siddhasena makes it clear, first, that the evidence is the central cog of the inferential reasoning; second, that the statement of the thesis is also indispensable, as it indicates the goal of the inference. Its absence would be like observing an archer without knowing what his target is, that is to say without the possibility to know whether he is skillful or not.
 
@@ -293,7 +293,7 @@ To explain, it is not so obvious that we are legitimate in considering ourselves
 
 While philosophers from different lineages have been variously depicted as holding one or the other of these alternatives, Jainas are consistently depicted as holding the last one and it is regularly considered as a Jaina specificity to hold that something both exists and does not exist prior to the causation process. But of course, Jains are far from being the only ones to claim so. Besides, they claim more precisely that what exists is at once originating, decaying and persisting in an essential and simultaneous way:
 
-> - TS 5.29. Existence is endowed with production, decay and duration.
+> * TS 5.29. Existence is endowed with production, decay and duration.
 
 Indeed, any existing entity is both made of permanent atoms, sometimes including a permanent self; and partaking to the manifold and changing world we experience (Soni 1991)[^soni-1991]. Here, while it is produced:
 
@@ -306,8 +306,8 @@ Jaina philosophers insist on the fact that none of these aspects is more importa
 
 Now, this conception led Jaina thinkers to claim that what surrounds us is at the same time existent and non-existent. Because, this complex object is existent as permanent with respect to its substance, yet non-existent as permanent with respect to its states. The Jaina author who spends the most time on elucidating in which sense existence and non-existence can be predicated to an object is probably Haribhadrasūri in his *Victory banner of the theory of non-one-sidedness* (*Anekāntajayapatākā* [AJP]) (Mundra 2022; Van Den Bossche 1995)[^mundra-2022][^van-1995]. Now, Jainas are known to go further and to introduce not two, but seven modes of predication. Haribhadra is deeply influenced by the *Investigation on Authority* (*Āptamīmāṃsā* [Āmī]) of Samantabhadra, which is amongst the first to teach that:
 
-> - Āmī 14. An entity is somehow possessed of the character “being”, somehow possessed of the character “non-being”, somehow possessed of both, and somehow indescribable—all these four features characterizing it in accordance with the speaker’s intention and not in an absolute fashion.
-> - Āmī 15. Certainly, who will not allow that an entity is possessed of the character “being” so far as its own form etc. are concerned; while it is possessed of the character “non-being” so far as opposite is the case? For if that be not so, this entity will not be viewed as having a fixed nature of its own.
+> * Āmī 14. An entity is somehow possessed of the character “being”, somehow possessed of the character “non-being”, somehow possessed of both, and somehow indescribable—all these four features characterizing it in accordance with the speaker’s intention and not in an absolute fashion.
+> * Āmī 15. Certainly, who will not allow that an entity is possessed of the character “being” so far as its own form etc. are concerned; while it is possessed of the character “non-being” so far as opposite is the case? For if that be not so, this entity will not be viewed as having a fixed nature of its own.
 
 This means that existence is a property of something, inasmuch as this thing exists in relation to the substance, locus, time and state that are its own. In this dynamic, existence is identity with oneself. While non-existence is difference, and accounts for change. We need to recognize the non-existence of the thing in relation with forms, etc. which are alien to it. As such, the not-being blue is part of the essence of the red pot. Only thanks to this can the thing have that particular essence, because something is what it is *as opposed to* what it is not. This is close to the Mīmāṃsā doctrine of identity in difference (*bhedābheda*) (Uno 1997)[^uno-1997]. Now, when we act in our every day life, our decisions involve objects more complex than that, i.e., objects which are existent with respect to some parameters and non-existent with respect to other parameters. Besides, also inexpressibility is somehow a property of the thing, in the sense that sometimes, existence and non-existence are considered simultaneously, and that this is impossible to express. In my everyday life, I act being surrounded by things which are all this, this is why existence, non-existence and inexpressible combine into not two, but seven modes of predication, namely, I can say that something exist; does not exist; exist and does not exists; is inexpressible; exist and is inexpressible; does not exist and is inexpressible; or exist, does not exist and is inexpressible.
 
@@ -318,12 +318,12 @@ Trying to make sense of the fact that a substance is at the same time persistent
 Building on this, Jaina philosophers came to explain the resisting divergences between the different philosophical systems as resulting from an initial choice of an epistemic perspective. In this dynamic, they classify the historical philosophical systems with which they interact as developed not within a perspective, but within the erroneous radicalization of a perspective, because each tradition depicted focuses on a given aspect of the knowable, since each also refutes other unaddressed aspects. This will get clearer if we introduce each perspective:
 
 1. The first type of perspective, called the “comprehensive” (*naigama*), is close to the Jaina position. It is the attitude of the knowing subjects who focus on both unity and difference, but not at the same time. The Nyāya-Vaiśeṣika thinkers are representatives of its erroneous developments, because they consider that what exists, the reality robust to philosophical investigations, is either a substance or a property. They excel in identifying the fundamental differences between the types of objects of knowledge, but they fail to understand that it is the very same object that is grasped under it substantial or its modal aspect.
-2. The second type of perspective, called the “synthesizing” (*saṃgraha*) is the attitude of the knowing subjects who focus on unity, either unity of all things that exist, or unity of all things which are a given type of substance. For Jaina philosophers, Advaita-vedānta and Sāṃkhya thinkers are representatives of its erroneous developments, as they consider that the only robust reality is a single permanent reality that includes everything. Hence, they excel in identifying the imperceptible connections and the homogeneity underlying the diversity of objects of knowledge, but they fail to also understand the fundamental differences between them.
-3. In contrast to this epistemic attitude, the third type of perspective, called the “empirical”, on worldly transactions (*vyavahāra*), is that of the knowing subjects who focus on difference. Cārvāka thinkers are representatives of its erroneous developments, because they consider that the robust reality is the one that human beings encounter every day and that is useful to them. As such, they excel at identifying modes and epistemic constructs active in the formulation of theses that rely on more than just sense faculties, but they fail to see that also metaphysical theses are relevant and that what we call “substance”, like selves, exists and are not entirely similar with the modes that we encounter in every day life.
-4. Besides, the fourth type of perspective, the “actual”, on what is directly present to the senses (*ṛjusūtra*) is the stance of the knowing subjects who focus on what is present in front of us at the moment, that is to say on difference that is currently manifested. Buddhist thinkers are representatives of its erroneous developments, because they consider that only what is grasped in experience exists, nothing beyond, and that the only robust reality is an extremely transient and particular reality. They therefore excel in identifying the epistemic constructions active when operations of synthesis are performed on objects of knowledge, but they fail to understand also the elements of fundamental permanence that exist in them.
-5. The three last perspectives are those of the knowing subjects who focus on the word. Grammarians are representatives of their erroneous developments, because they consider that the robust reality is the linguistic element that expresses the world. They excel at identifying the semantic distinctions relevant to denote a given referent. But while they do so, they fail to also understand that only a plurality of frames of reference could enable to cover the integrality of referential situations that one might experience. The fifth type of perspective, the “semantic” (*śabda*), deals more precisely with grammatical rules. It is the perspective of the knowing subjects who focus on the word as expressing difference based on grammatical categories.
-6. While the sixth, “etymological” (*samabhirūḍha*) is concerned with difference based on etymology.
-7. And the seventh, the “actual etymological” (*evaṃbhūta*), with difference based on etymology that is currently manifested.
+1. The second type of perspective, called the “synthesizing” (*saṃgraha*) is the attitude of the knowing subjects who focus on unity, either unity of all things that exist, or unity of all things which are a given type of substance. For Jaina philosophers, Advaita-vedānta and Sāṃkhya thinkers are representatives of its erroneous developments, as they consider that the only robust reality is a single permanent reality that includes everything. Hence, they excel in identifying the imperceptible connections and the homogeneity underlying the diversity of objects of knowledge, but they fail to also understand the fundamental differences between them.
+1. In contrast to this epistemic attitude, the third type of perspective, called the “empirical”, on worldly transactions (*vyavahāra*), is that of the knowing subjects who focus on difference. Cārvāka thinkers are representatives of its erroneous developments, because they consider that the robust reality is the one that human beings encounter every day and that is useful to them. As such, they excel at identifying modes and epistemic constructs active in the formulation of theses that rely on more than just sense faculties, but they fail to see that also metaphysical theses are relevant and that what we call “substance”, like selves, exists and are not entirely similar with the modes that we encounter in every day life.
+1. Besides, the fourth type of perspective, the “actual”, on what is directly present to the senses (*ṛjusūtra*) is the stance of the knowing subjects who focus on what is present in front of us at the moment, that is to say on difference that is currently manifested. Buddhist thinkers are representatives of its erroneous developments, because they consider that only what is grasped in experience exists, nothing beyond, and that the only robust reality is an extremely transient and particular reality. They therefore excel in identifying the epistemic constructions active when operations of synthesis are performed on objects of knowledge, but they fail to understand also the elements of fundamental permanence that exist in them.
+1. The three last perspectives are those of the knowing subjects who focus on the word. Grammarians are representatives of their erroneous developments, because they consider that the robust reality is the linguistic element that expresses the world. They excel at identifying the semantic distinctions relevant to denote a given referent. But while they do so, they fail to also understand that only a plurality of frames of reference could enable to cover the integrality of referential situations that one might experience. The fifth type of perspective, the “semantic” (*śabda*), deals more precisely with grammatical rules. It is the perspective of the knowing subjects who focus on the word as expressing difference based on grammatical categories.
+1. While the sixth, “etymological” (*samabhirūḍha*) is concerned with difference based on etymology.
+1. And the seventh, the “actual etymological” (*evaṃbhūta*), with difference based on etymology that is currently manifested.
 
 In his *Establishment of all objects* (*Sarvārthasiddhi* [SAS]), Pūjyapāda (540–600 CE) explains that like a piece of cloth fulfils a purpose only if its different threads are woven; in the same way, the different perspectives fulfil a purpose only if they work together, and that isolated, they do not convey even a little faith. The doctrine of perspectives seems to be the Jaina reaction to philosophical and religious pluralism in classical India. To explain, there exist resisting divergences concerning the nature of the ultimate constituent of the world, the ways in which they interact, their origin; the position of human beings in all this and the conception of the way in which we should act. No strictly regulated philosophical debate has been able to overcome these differences. Jaina thinkers are likewise not trying to flatten these irreducible views within a single conception. Rather, they show how each could contribute to the whole picture.
 

@@ -17,9 +17,9 @@ The theory of value begins with a subject matter. It is hard to specify in some 
 The word “value” doesn’t appear anywhere on this list; it is full, however, of “good”, “better”, and “best”, and correspondingly of “bad”, “worse”, and “worst”. And these words are used in a number of different kinds of constructions, of which we may take these four to be the main exemplars:
 
 1. Pleasure is good.
-2. It is good that you came.
-3. It is good for him to talk to her.
-4. That is a good knife.
+1. It is good that you came.
+1. It is good for him to talk to her.
+1. That is a good knife.
 
 Sentences like 1, in which “good” is predicated of a mass term, constitute a central part of traditional axiology, in which philosophers have wanted to know what things (of which there can be more or less) are good. I’ll stipulatively call them value claims, and use the word “stuff” for the kind of thing of which they predicate value (like pleasure, knowledge, and money). Sentences like 2 make claims about what I’ll (again stipulatively) call goodness *simpliciter*; this is the kind of goodness appealed to by traditional utilitarianism. Sentences like 3 are *good for* sentences, and when the subject following “for” is a person, we usually take them to be claims about welfare or well-being. And sentences like 4 are what, following Geach [1956], I’ll call *attributive* uses of “good”, because “good” functions as a predicate modifier, rather than as a predicate in its own right.
 
@@ -197,9 +197,9 @@ The basic idea behind all kinds of Fitting Attitudes account is that “good” 
 
 #### 3.2.1 Two Fitting Attitudes Accounts
 
-Different Fitting Attitudes accounts, however, work by appealing to different deontic concepts. Some of the problems facing Fitting Attitudes views can be exhibited by considering a couple exemplars. According to a formula from Sidgwick, for example, the good is what ought to be desired. But this slogan is not by itself very helpful until we know more: desired by whom? By everyone? By at least someone? By someone in particular? And for which of our senses of “good” does this seek to provide an account? Is it an account of good *simpliciter*, saying that it would be good if *p* just in case ____ ought to desire that *p*, where “____” is filled in by whoever it is, who is supposed to have the desire? Or is it an account of “value” claims, saying that pleasure is good just in case pleasure ought to be desired by ____?
+Different Fitting Attitudes accounts, however, work by appealing to different deontic concepts. Some of the problems facing Fitting Attitudes views can be exhibited by considering a couple exemplars. According to a formula from Sidgwick, for example, the good is what ought to be desired. But this slogan is not by itself very helpful until we know more: desired by whom? By everyone? By at least someone? By someone in particular? And for which of our senses of “good” does this seek to provide an account? Is it an account of good *simpliciter*, saying that it would be good if *p* just in case \_\_\_\_ ought to desire that *p*, where “\_\_\_\_” is filled in by whoever it is, who is supposed to have the desire? Or is it an account of “value” claims, saying that pleasure is good just in case pleasure ought to be desired by \_\_\_\_?
 
-The former of these two accounts would fit in with the “good-first” theory from section 1.1.4; the latter would fit in with the “value-first” theory. We observed in section 1.1.4 that “value” claims don’t admit of comparatives in the same way that other uses of “good” do; this is important here because if “better” simpliciter is prior to “good” simpliciter, then strictly speaking a “good-first” theorist needs to offer a Fitting Attitudes account of “better”, rather than of “good”. Such a modification of the Sidgwickian slogan might say that it would be better if *p* than if *q* just in case ____ ought to desire that *p* more than that *q* (or alternatively, to prefer *p* to *q*).
+The former of these two accounts would fit in with the “good-first” theory from section 1.1.4; the latter would fit in with the “value-first” theory. We observed in section 1.1.4 that “value” claims don’t admit of comparatives in the same way that other uses of “good” do; this is important here because if “better” simpliciter is prior to “good” simpliciter, then strictly speaking a “good-first” theorist needs to offer a Fitting Attitudes account of “better”, rather than of “good”. Such a modification of the Sidgwickian slogan might say that it would be better if *p* than if *q* just in case \_\_\_\_ ought to desire that *p* more than that *q* (or alternatively, to prefer *p* to *q*).
 
 In *What We Owe to Each Other*, T.M. Scanlon offered an influential contemporary view with much in common with Fitting Attitudes accounts, which he called the *Buck-Passing* theory of value. According to Scanlon’s slogan, “to call something valuable is to say that it has other properties that provide reasons for behaving in certain ways with respect to it.” One important difference from Sidgwick’s view is that it appeals to a different deontic concept: *reasons* instead of *ought*. But it also aspires to be more neutral than Sidgwick’s slogan on the specific response that is called for. Sidgwick’s slogan required that it is *desire* that is always relevant, whereas Scanlon’s slogan leaves open that there may be different “certain ways” of responding to different kinds of values.
 
@@ -351,7 +351,7 @@ The questions of whether there is such a thing as agent-relative value, and if s
 
 [^scheffler-1983]: Scheffler, Samuel, 1983. *The Rejection of Consequentialism*, Oxford: Oxford University Press.
 
-[^schroeder-2005]: Schroeder, Mark, 2005. Cudworth and Normative Explanations. *Journal of Ethics and Social Philosophy*, vol 1, issue 3. www.jesp.org.
+[^schroeder-2005]: Schroeder, Mark, 2005. Cudworth and Normative Explanations. *Journal of Ethics and Social Philosophy*, vol 1, issue 3. <www.jesp.org.>
 
 [^schroeder-2007]: –––, 2007. “Teleology, Agent-Relative Value, and ‘Good’”, *Ethics*, 116: 265–295.
 

@@ -60,16 +60,17 @@ Like Leitgeb and Pettigrew, D’Agostino and Sinigaglia (2010) offer a set of co
 
 > **Difference and Order Sensitivity** Every legitimate measure of inaccuracy is *difference and order sensitive*. That is:
 >
+>
 > 1. Difference Sensitivity: For any credence function $C$ and any world $w$, $$\mathfrak{I}(C, w) = \sum_{X \in \mathcal{F}} f(|V_w(X) - C(X)|)$$
-> 2. Order Sensitivity: If
-> 3. $C$ and $C'$ are both credence functions defined on an agenda $\mathcal{F}$;
-> 4. $X_i, X_j, X_k, X_l$ are propositions in $\mathcal{F}$;
-> 5. $C$ and $C'$ order $X_i$ and $X_j$ in the same way;
-> 6. $C$ and $C'$ order $X_k$ and $X_l$ in the same way;
-> 7. $|C(X_i) - C(X_j)| = |C(X_k) - C(X_j)|$;
-> 8. $|C'(X_i)- C'(X_j)| = |C'(X_k) - C'(X_j)|$;
-> 9. $C'_{ij}$ is the credence function exactly like $C'$, but with the credences assigned to $X_i$ and $X_j$ swapped;
-> 10. $C'_{kl}$ is the credence function exactly like $C'$, but with the credences assigned to $X_k$ and $X_l$ swapped; then $$\sum_{X \in \mathcal{F}} f(|C(X) - C'_{ij}(X)|) = \sum_{X \in \mathcal{F}} f(|C(X) - C'_{kl}(X)|)$$
+> 1. Order Sensitivity: If
+> 1. $C$ and $C'$ are both credence functions defined on an agenda $\mathcal{F}$;
+> 1. $X_i, X_j, X_k, X_l$ are propositions in $\mathcal{F}$;
+> 1. $C$ and $C'$ order $X_i$ and $X_j$ in the same way;
+> 1. $C$ and $C'$ order $X_k$ and $X_l$ in the same way;
+> 1. $|C(X_i) - C(X_j)| = |C(X_k) - C(X_j)|$;
+> 1. $|C'(X_i)- C'(X_j)| = |C'(X_k) - C'(X_j)|$;
+> 1. $C'_{ij}$ is the credence function exactly like $C'$, but with the credences assigned to $X_i$ and $X_j$ swapped;
+> 1. $C'_{kl}$ is the credence function exactly like $C'$, but with the credences assigned to $X_k$ and $X_l$ swapped; then $$\sum_{X \in \mathcal{F}} f(|C(X) - C'_{ij}(X)|) = \sum_{X \in \mathcal{F}} f(|C(X) - C'_{kl}(X)|)$$
 
 Difference Sensitivity says that the inaccuracy of a credence function is the sum of the inaccuracies of the credences it assigns, and the inaccuracy of a credence is a continuous and strictly increasing function of the difference between it and the omniscience credence. Order Sensitivity then says, very roughly, that, if we use that continuous and strictly increasing function to define a measure of distance between any two credence functions, and not just between a credence function and an omniscient credence function, then, other things being equal, the distance of one credence function from another is sensitive to the way in which the credence functions order the propositions. In particular, it says that if two credence functions order one pair of credence functions in the same way, and also another pair, and if, for both credence functions, the difference between the credences it assigns to the first pair is the same as the difference between the credences it assigns to the second pair, then if we simply take the second credence function and first swap the credences it assigns to the propositions in the first pair and measure the distance from the first credence function, and if we take the second credence function and instead swap the credences it assigns to the propositions in the second pair and measure the distance from the first credence function, we’ll get the same distance.
 

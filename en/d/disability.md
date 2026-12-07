@@ -91,7 +91,7 @@ Though Boorse only broaches the possibility of such a definition, without defend
 *S* is disabled, in a context *C*, iff
 
 1. *S* has a pathology—that is, some part of their body performs its normal function at statistically subtypical levels,
-2. In *C*, that pathology causes effects that make a difference, of kind *D*, to how *S* ought legally or morally to be treated
+1. In *C*, that pathology causes effects that make a difference, of kind *D*, to how *S* ought legally or morally to be treated
 
 To fully develop this view, of course, one would need to say what sort of moral/legal difference pathology is supposed to make—not just any difference will do, since it would not follow from the fact, say, that everyone has a legal or moral right to treatment for transient injuries or diseases that all these conditions are disabilities. Note also that, though this view mentions the medical concept of pathology, as a *definition* of disability it does not entail a medical model, or indeed even the denial of the affirmational model. The medical/social debate will turn on the extent to which it is pathology *itself* that makes a moral difference, rather than pathology in combination with social factors. The affirmational model debate will turn on just which effects are definitive of disability; if these are all negative or harmful, it will be harder to understand disability as something to be proud of. But the bare fact that disability arises from pathology, on this definition, does not necessarily preclude pride in it, given Boorse’s normatively neutral definition of pathology.
 
@@ -120,7 +120,7 @@ Elizabeth Barnes’ critique of definitional claims implicit in the social model
 Barnes develops an alternative view which still defines disability as a social property—but in a way that fits the affirmational model better than the definitions suggested by classic social models, doing away with the distinction between disability and impairment and making no direct reference whatsoever to injustice or disadvantage. Barnes (2016)[^barnes-2016] proposes to define disability in terms of the judgments of disabled people themselves, not society as a whole. To wit, *S* is (physically) disabled if and only if:
 
 1. *S* is in some bodily state *x*; [such that]
-2. The rules for making judgments about solidarity employed by the disability rights movement classify *x* in context *C* as among the physical conditions that they are seeking to promote justice for.
+1. The rules for making judgments about solidarity employed by the disability rights movement classify *x* in context *C* as among the physical conditions that they are seeking to promote justice for.
 
 This makes who is disabled a social construction—dependent on the attitudes and commitments of a particular, self-identified group of people in contemporary society, the “disability rights movement”, composed of self-identified disabled and nondisabled members. It thus raises the concern that a disability movement might seek justice for the wrong people. Couldn’t some of those people complain that they should be included in the aims of that movement, precisely, because they are disabled? Barnes responds in two ways. The first is to note that she appeals to the *rules* for judgment-making, rather than judgments themselves; some people might not *actually* be included in the disability rights movement—say, because of internal prejudices on the part of those within the movement—but if this is inconsistent with the reasons for including others, then the excluded people will count as disabled too, on Barnes’ account. Still one might ask, what if the rules themselves were bad rules, wrongly but consistently excluding some people from the ambit of the struggle against ableism? Barnes, in response to this, rigidifies, insisting that we judge disability relative to the rules of the *actual* disability movement, even when we are imagining situations where that movement should use different rules than it actually does.
 
@@ -131,9 +131,9 @@ This last concern can be generalized. Chong-min Lim, responding to Barnes, quest
 *S*, is disabled in context, *C*, if and only if:
 
 1. *S* is in some state, *x*;
-2. *x* is constitutive, in *C*, of some constraint on *S*’s legitimate interests;
-3. *x* is regarded, in *C*, as the subject of legitimate medical interest;
-4. the rules employed by the disability rights movement classify *x* in *C* as among the traits that they are seeking to promote progress and change for. (Lim 2018: 987)[^lim-2018]
+1. *x* is constitutive, in *C*, of some constraint on *S*’s legitimate interests;
+1. *x* is regarded, in *C*, as the subject of legitimate medical interest;
+1. the rules employed by the disability rights movement classify *x* in *C* as among the traits that they are seeking to promote progress and change for. (Lim 2018: 987)[^lim-2018]
 
 Relative to Barnes, II and III are new restrictions, while IV is a substantially broadened version of the main clause of Barnes’ approach—in effect, broadening the relevant goals to include any improvement in the lives of putatively disabled people, whether that comes from social change or bodily transformation. Relatedly, III seems to bring back in medicalization—though now constrained by the requirement that the medical interest in question be “legitimate”, meaning, not *apt* in the traditional sense (not, *concerned with pathology*) but rather *just* or *right*; morally legitimate in light of whatever morally appropriate role medicine has to play in our society. Lim introduces these conditions to reflect the fact that expert communities outside of the disability rights movement have expertise relevant to constituting the disability population; parents or caregivers, even those not part of the movement itself, may have insight into whether and how a condition affects legitimate interests, while physicians will have important (though not exclusive) knowledge of which limitations on function are legitimately subject to medical interest.
 
@@ -142,9 +142,9 @@ The (intended) effect of Lim’s modifications, then, would be to limit the auth
 Howard and Aas (2018) respond to Barnes in a different way, developing a definition that harkens back to the classic social model of disability. Building on the work of Sally Haslanger (2000)[^haslanger-2000] on gender and race, they define disability classically as a certain sort of social response to impairment. On their view, person *S* is disabled in a context *C*, iff
 
 1. *S* is in some bodily or psychological state *x* [such that]
-2. *x* is regularly assumed in the ideology in *C* to involve an impairment: a dysfunctional bodily state that limits a major life activity, and
-3. in the dominant ideology of *C*, that someone in *x* has an impairment explains why they can be appropriately pitied, stigmatized, and excluded from socially valued activities and statuses.
-4. The fact that *S* is in this state plays a role in *S*’s systemic disadvantage: that is, (i)–(iii) actually explains why *S* is involuntarily excluded from certain valued activities or relegated to a marginal status along some significant social dimension. (2018: 1128–1129)
+1. *x* is regularly assumed in the ideology in *C* to involve an impairment: a dysfunctional bodily state that limits a major life activity, and
+1. in the dominant ideology of *C*, that someone in *x* has an impairment explains why they can be appropriately pitied, stigmatized, and excluded from socially valued activities and statuses.
+1. The fact that *S* is in this state plays a role in *S*’s systemic disadvantage: that is, (i)–(iii) actually explains why *S* is involuntarily excluded from certain valued activities or relegated to a marginal status along some significant social dimension. (2018: 1128–1129)
 
 Impairment is critical on this analysis. Disability is distinct from other bodily-based social categories on this definition precisely because it is a response, of a certain distinctive sort, to social perception about bodily properties, namely *impairment*. Race, gender, and orientation identity would be different (thought possibly overlapping) responses to different (again, possibly overlapping) bodily properties. Howard and Aas do not, however, defend the biological reality of impairment; it suffices for their account that society itself employs some notion of biological abnormality or insufficiency, saying with the classic social model that disability is a matter of being classified as impaired, and excluded on that basis.
 
@@ -155,7 +155,7 @@ Jenkins and Webster (2021) propose a different sort of social-construct definiti
 **MF1**: A subject *S* is [physically] disabled if they have marginalized functioning relative to a context, *C*, where this is the case iff:
 
 1. there is a set of social norms *N*, comprising $n_1,$ $n_2,$ …$n_n,$ each of which serves as a default for the purposes of constructing common social environments and structuring common social interactions in *C*; and
-2. there is some norm in *N*, $n_x,$ such that *S* cannot physically function in a way that satisfies it. (2021: 8)
+1. there is some norm in *N*, $n_x,$ such that *S* cannot physically function in a way that satisfies it. (2021: 8)
 
 It might seem that this account, and indeed Howard and Aas’s, implies that there could be no disability in a just society. Though this is a classic claim of the traditional British social model of disability (UPIAS 1976)[^upias-1976], some find it implausible. Note, however, that neither of these views in fact implies the impossibility of disability in a just society (even if their language sometimes suggests it). For neither view, in itself, implies that the social responses that constitute most disabled people as such are *necessarily* unjust (though surely all four authors would agree that in the actual world, they usually are). If it is morally legitimate to set society up in a way that is designed for the functioning of most but not all its members—and it may well be, given how costly it would be to get anywhere near complete and comprehensive inclusion (Barclay 2018)[^barclay-2018]—then some forms of functioning could be marginalized or be a source of disadvantage, even in a just society. And, thus, those that function in those marginalized ways, could be disabled.
 
@@ -194,8 +194,8 @@ This proposal raises other problems, however. Recall race and sexual orientation
 Why not? The social constructionist views considered above would give one kind of answer—pointing to the facts that (depending on the view):
 
 1. the disability rights movement is rationally unconcerned with properties like race and orientation; or
-2. that race and orientation are not targeted by *ableist* ideology for exclusion and stigmatization; or
-3. that our actual social norms do not marginalize these configurations of bodily function, in the way they marginalize paradigm impairments.
+1. that race and orientation are not targeted by *ableist* ideology for exclusion and stigmatization; or
+1. that our actual social norms do not marginalize these configurations of bodily function, in the way they marginalize paradigm impairments.
 
 An alternative, more positive approach, which remains focused squarely on ability, would hold that these inabilities, like the minor inabilities considered above, are not relevant to disability because their absence does not place claims on others, in justice. To wit, Jessica Begon (2021)[^begon-2021]
 
@@ -243,7 +243,7 @@ Whether and to what extent the practical aims these various models of disability
 
 ## Other Internet Resources
 
-* [ADA] [[*Americans with Disabilities Act of 1990, As Amended* ](https://www.ada.gov/pubs/ada.htm)
+* [ADA] [[*Americans with Disabilities Act of 1990, As Amended*](https://www.ada.gov/pubs/ada.htm)
 * [*American Philosophical Association Studies* (formerly Newsletters)](https://www.apaonline.org/page/APAStudies), These includes (among others) studies/newsletters on: Philosophy and the Black Experience; Feminism and Philosophy; Philosophy and Lesbian, Gay, Bisexual, and Transgender Issues; Hispanic/Latino Issues in Philosophy.
 * [*Disability Discrimination Act 1995*](https://www.legislation.gov.uk/ukpga/1995/50/contents), United Kingdom
 * [International Classification of Functioning, Disability and Health](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health), World Health Organization web page.

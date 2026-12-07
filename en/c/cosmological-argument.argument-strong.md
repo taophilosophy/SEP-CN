@@ -15,12 +15,12 @@ We cannot digress here into modal realism (for discussion of possible worlds, se
 Since Almeida does not advance a detailed version of the cosmological argument, we might attempt to reconstruct his view.
 
 1. “Possible worlds are composite concrete objects… [that] *necessarily* coexist” (2018: 75). This is a central contention of his Lewisian modal realism (75).
-2. The pluriverse exists as “the collection of all possible worlds” (7, 75).
-3. Everything that exists has an absolute explanation for its existence. Strong PSR
-4. “Therefore, there is an absolute explanation for the pluriverse” (75).
-5. An absolute explanation is possible “only if there are no contingent facts,” that is, only if everything exists necessarily (78–79).
-6. Therefore, there are no brute or contingent facts.
-7. This absolute explanation is found in the fact that God necessarily exists (75, 82).
+1. The pluriverse exists as “the collection of all possible worlds” (7, 75).
+1. Everything that exists has an absolute explanation for its existence. Strong PSR
+1. “Therefore, there is an absolute explanation for the pluriverse” (75).
+1. An absolute explanation is possible “only if there are no contingent facts,” that is, only if everything exists necessarily (78–79).
+1. Therefore, there are no brute or contingent facts.
+1. This absolute explanation is found in the fact that God necessarily exists (75, 82).
 
 The pluriverse is the necessary, creative manifestation of the necessarily existing God (5).
 

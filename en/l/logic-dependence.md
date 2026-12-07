@@ -148,7 +148,7 @@ Similarly, the successors of $(\psi \land \theta, s)$ are $(\psi, s)$ and $(\the
 A sequence of positions $\overline \rho = \rho_0 \rho_1 \ldots \rho_n$ is a *play* of $G_M(\phi)$ if and only if
 
 1. $\rho_0 = (\phi, \emptyset)$;
-2. For all $i = 1 \ldots n$, $\rho_{i}$ is a successor of $\rho_{i-1}$.
+1. For all $i = 1 \ldots n$, $\rho_{i}$ is a successor of $\rho_{i-1}$.
 
 If furthermore $\rho_{i+1} \in \sigma_0(\rho_i)$ whenever $\rho_i$ corresponds to a disjunction or an existential quantifier, we say that $\overline \rho$ *respects* the strategy $\sigma_0$; and as mentioned, we write $\Pi(G_M(\phi), \sigma_0)$ for the set of all plays over $G_M(\phi)$ which respect $\sigma_0$.
 
@@ -195,8 +195,8 @@ However, matters are more delicate when it comes to formulas with free variables
 **Team definability in dependence logic** A set $\mathcal X$ of teams over a model $M$ and a set $V$ of variables is of the form $\{X : M, X \models \phi\}$ for some dependence logic formula *φ*, with free variables in $V$, if and only if
 
 1. $\mathcal X$ is nonempty;
-2. $\mathcal X$ is downwards closed, that is, $Y \subseteq X \in \mathcal X \Rightarrow Y \in \mathcal X$;
-3. $\mathcal X$ is $\Sigma_1^1$-definable in $M$, that is, there exists a $\Sigma_1^1$ *sentence* $\Psi(R)$, over the vocabulary of $M$ plus the new $|V|$-ary relation symbol $R$, such that $$X \in \mathcal X \textrm{ if and only if } M, \textrm{Rel}(X) \models \Psi(R)$$ where $\textrm{Rel}(X)$ is the $|V|$-ary relation $\{s(V) : s \in X\}$ which corresponds to the team $X$.
+1. $\mathcal X$ is downwards closed, that is, $Y \subseteq X \in \mathcal X \Rightarrow Y \in \mathcal X$;
+1. $\mathcal X$ is $\Sigma_1^1$-definable in $M$, that is, there exists a $\Sigma_1^1$ *sentence* $\Psi(R)$, over the vocabulary of $M$ plus the new $|V|$-ary relation symbol $R$, such that $$X \in \mathcal X \textrm{ if and only if } M, \textrm{Rel}(X) \models \Psi(R)$$ where $\textrm{Rel}(X)$ is the $|V|$-ary relation $\{s(V) : s \in X\}$ which corresponds to the team $X$.
 
 ### 3.2 Hierarchies in dependence logic
 
@@ -296,10 +296,10 @@ The variants and extensions of Dependence Logic seen above are all generated fro
 No complete answer to these questions is known at the moment. Some partial results, however, are known:
 
 1. If $\mathcal D$ is a collection of upwards closed dependencies (that is to say, dependencies that, if true of some team $X$ in some model $M$, are also true of any superteam $Y \supseteq X$ in the same model), plus possibly the constancy atom (that is, the already-mentioned special case of the dependence atom that states that some variable is constant over a team), then $\mathcal D$ is strongly first order (Galliani 2015)[^galliani-2015][^galliani-2015-2];
-2. Not all strongly first order dependencies are safe for all dependencies: in particular, the constancy atom is not safe for *unary* inclusion dependencies $x \subseteq y$, where $x$ and $y$ are single variables; the possibility operator $\diamond \phi$, which is satisfied by a team $X$ in a model $M$ if and only if there is a nonempty subset of X that satisfies *φ* in $M$, is instead safe for all collections of dependencies, as are the totality atom (that states that some variable, or tuple of variables, takes all possible values) and the non-constancy atom (that states that some variable takes at least two different values in a team) (Galliani 2021)[^galliani-2021];
-3. If $\mathcal D$ is a strongly first order collection of dependencies and $\mathcal E$ is a collection of downwards closed dependencies (that is, dependencies that whenever true of some team they are also true of every subteam), then $\mathcal D$ is safe for $\mathcal E$ (Galliani 2019)[^galliani-2019];
-4. If $\mathcal D$ is a collection of dependencies that are downwards closed and *relativizable* (that is to say, adding relativizations of dependencies in $\mathcal D$ to unary predicates $P$ to the language is no more expressive than adding the dependencies themselves), then $\mathcal D$ is strongly first order if and only if every dependence in it can be defined in terms of constancy atoms (Galliani 2019)[^galliani-2019].
-5. (Somewhat more involved) characterizations are available for the dependencies that are relativizable and safe to add to First Order Logic *together with their contradictory negations* (Galliani 2024)[^galliani-2024] as well as for the ones that are strongly first order, closed by unions, and domain independent (Galliani 2022)[^galliani-2022].
+1. Not all strongly first order dependencies are safe for all dependencies: in particular, the constancy atom is not safe for *unary* inclusion dependencies $x \subseteq y$, where $x$ and $y$ are single variables; the possibility operator $\diamond \phi$, which is satisfied by a team $X$ in a model $M$ if and only if there is a nonempty subset of X that satisfies *φ* in $M$, is instead safe for all collections of dependencies, as are the totality atom (that states that some variable, or tuple of variables, takes all possible values) and the non-constancy atom (that states that some variable takes at least two different values in a team) (Galliani 2021)[^galliani-2021];
+1. If $\mathcal D$ is a strongly first order collection of dependencies and $\mathcal E$ is a collection of downwards closed dependencies (that is, dependencies that whenever true of some team they are also true of every subteam), then $\mathcal D$ is safe for $\mathcal E$ (Galliani 2019)[^galliani-2019];
+1. If $\mathcal D$ is a collection of dependencies that are downwards closed and *relativizable* (that is to say, adding relativizations of dependencies in $\mathcal D$ to unary predicates $P$ to the language is no more expressive than adding the dependencies themselves), then $\mathcal D$ is strongly first order if and only if every dependence in it can be defined in terms of constancy atoms (Galliani 2019)[^galliani-2019].
+1. (Somewhat more involved) characterizations are available for the dependencies that are relativizable and safe to add to First Order Logic *together with their contradictory negations* (Galliani 2024)[^galliani-2024] as well as for the ones that are strongly first order, closed by unions, and domain independent (Galliani 2022)[^galliani-2022].
 
 These are all partial results, however, and the general theory of dependencies and connectives in Team Semantics is still in its infancy.
 
@@ -396,7 +396,7 @@ In (Barbero and Sandu 2021)[^barbero-2021], a generalization of Team Semantics i
 
 [^abramsky-2009]: Abramsky, Samson and Jouko Väänänen, 2009, “From IF to BI: A Tale of Dependence and Separation”, *Synthese*, 167(2): 207–230. doi:10.1007/s11229-008-9415-6
 
-[^anttila-2025]: Anttila, Aleksi, Matilda Häggblom and Fan Yang, 2025, “Axiomatizing modal inclusion logic and its variants”, *Arch. Math. Logic*. https://doi.org/10.1007/s00153-024-00957-y
+[^anttila-2025]: Anttila, Aleksi, Matilda Häggblom and Fan Yang, 2025, “Axiomatizing modal inclusion logic and its variants”, *Arch. Math. Logic*. <https://doi.org/10.1007/s00153-024-00957-y>
 
 [^arrow-1950]: Arrow, Kenneth J., 1950, “A Difficulty in the Concept of Social Welfare”, *The Journal of Political Economy*, pp.328–346. doi:10.1086/256963
 

@@ -419,7 +419,7 @@ We’ve seen that in the one-shot PD the only NE is mutual defection. This may n
 One simple, and famous (but *not*, contrary to widespread myth, necessarily optimal) strategy for preserving cooperation in repeated PDs is called *Tit-for-tat*. This strategy tells each player to behave as follows:
 
 1. Always cooperate in the first round.
-2. Thereafter, take whatever action your opponent took in the previous round.
+1. Thereafter, take whatever action your opponent took in the previous round.
 
 A group of players *all* playing Tit-for-tat will never see any defections. Since, in a population where others play tit-for-tat, no tit-for-tat player could do (strictly) better by adopting an alternative strategy, everyone playing tit-for-tat is a NE. You may frequently hear people who know a *little* (but not enough) game theory talk as if this is the end of the story. It is not at all. There are three major complications.
 
@@ -602,13 +602,13 @@ For the replicator dynamics, we introduce a new dynamic stability (‘equilibriu
 The principles of evolutionary game theory are best explained through examples. Skyrms begins by investigating the conditions under which a sense of justice—understood for purposes of his specific analysis as a disposition to view equal divisions of resources as fair unless efficiency considerations suggest otherwise in special cases—might arise. He asks us to consider a population in which individuals regularly meet each other and must bargain over resources. Begin with three types of individuals:
 
 1. *Fairmen* always demand exactly half the resource.
-2. *Greedies* always demand more than half the resource. When a greedy encounters another greedy, they waste the resource in fighting over it.
-3. *Modests* always demand less than half the resource. When a modest encounters another modest, they take less than all of the available resource and waste some.
+1. *Greedies* always demand more than half the resource. When a greedy encounters another greedy, they waste the resource in fighting over it.
+1. *Modests* always demand less than half the resource. When a modest encounters another modest, they take less than all of the available resource and waste some.
 
 Each *single* encounter where the total demands sum to 100% is a NE of that individual game. Similarly, there can be many dynamic equilibria. Suppose that Greedies demand 2/3 of the resource and Modests demand 1/3. Then, given random pairing for interaction, the following two proportions are ESSs:
 
 1. Half the population is greedy and half is modest. We can calculate the average payoff here. Modest gets 1/3 of the resource in every encounter. Greedy gets 2/3 when she meets Modest, but nothing when she meets another Greedy. So her average payoff is also 1/3. This is an ESS because Fairman can’t invade. When Fairman meets Modest he gets 1/2. But when Fairman meets Greedy he gets nothing. So his average payoff is only 1/4. No Modest has an incentive to change strategies, and neither does any Greedy. A mutant Fairman arising in the population would do worst of all, and so selection will not encourage the propagation of any such mutants.
-2. All players are Fairmen. Everyone always gets half the resource, and no one can do better by switching to another strategy. Greedies entering this population encounter Fairmen and get an average payoff of 0. Modests get 1/3 as before, but this is less than Fairman’s payoff of 1/2.
+1. All players are Fairmen. Everyone always gets half the resource, and no one can do better by switching to another strategy. Greedies entering this population encounter Fairmen and get an average payoff of 0. Modests get 1/3 as before, but this is less than Fairman’s payoff of 1/2.
 
 Notice that equilibrium (i) is inefficient, since the average payoff across the whole population is smaller. However, just as inefficient outcomes can be NE of static games, so they can be ESSs of evolutionary ones.
 
@@ -785,7 +785,7 @@ In the following section, books and articles which no one seriously interested i
 * Abbas, A., 2003, “[The Algebra of Utility Inference](https://arxiv.org/abs/cs/0310044),” Cornell University working paper.
 * [What is Game Theory?](http://www.dklevine.com/general/whatis.htm), David K. Levine, Economics, UCLA.
 * [Game Theory, Experimental Economics, and Market Design](https://web.stanford.edu/~alroth/alroth.html), page maintained by Al Roth (Economics, Stanford).
-* [ Mindshapring, Conditional Games, and the Harsanyi Doctrone, Don Ros and Wynn C. Stirling](https://cear.gsu.edu/files/2023/03/Mindshaping-Conditional-Games-and-the-Harsanyi-Doctrine-March-2.pdf). Center for the Economic Analysis of Risk (CEAR) Working Paper 2023–03.
+* [Mindshapring, Conditional Games, and the Harsanyi Doctrone, Don Ros and Wynn C. Stirling](https://cear.gsu.edu/files/2023/03/Mindshaping-Conditional-Games-and-the-Harsanyi-Doctrine-March-2.pdf). Center for the Economic Analysis of Risk (CEAR) Working Paper 2023–03.
 
 ## Related Entries
 

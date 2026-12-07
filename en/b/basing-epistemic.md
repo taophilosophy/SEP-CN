@@ -44,9 +44,11 @@ An interesting possible solution to the problem is provided by Kevin McCain (McC
 
 > A person *S*’s belief that *p* at time *t* is based on her reasons *R* if and only if at *t*:
 >
+>
 > 1. each *rᵢ* ∈ *R* is a direct cause of *S*’s believing that *p*, and
-> 2. each *rᵢ* ∈ *R* is an actual cause of *S*’s believing that *p*, and
-> 3. It is not the case that intervening to set the values of all direct causes of *S*’s believing that *p*, other than the members of *R*, to zero will result in *S*’s not believing that *p* when every *rᵢ* ∈ *R* is held fixed at its actual value.
+> 1. each *rᵢ* ∈ *R* is an actual cause of *S*’s believing that *p*, and
+> 1. It is not the case that intervening to set the values of all direct causes of *S*’s believing that *p*, other than the members of *R*, to zero will result in *S*’s not believing that *p* when every *rᵢ* ∈ *R* is held fixed at its actual value.
+>
 >
 > (McCain 2012, p. 364)[^mccain-2012]
 
@@ -84,10 +86,11 @@ Among the most widely discussed theories of the basing relation is that presente
 
 > (DPO) Where *c* and *e* are occurrent events, *c* is a pseudo-overdeterminant of *e* if and only if:
 >
+>
 > 1. *c* is not a cause of *e* (that is, there is no causal chain from *c* to *e* and *c* is not a genuine overdeterminant of *e*); and
-> 2. there is some set of occurrent events, *D* = {*d*₁, *d*₂,…, *dₙ*} (possibly having only one member), such that
-> 3. each *dᵢ* in *D* is a cause of *e*; and
-> 4. if no member of *D* had occurred, but *c* and *e* had occurred anyway, then there would have been a causal chain from *c* to *e*, and *c* would have been causally prior to *e*.
+> 1. there is some set of occurrent events, *D* = {*d*₁, *d*₂,…, *dₙ*} (possibly having only one member), such that
+> 1. each *dᵢ* in *D* is a cause of *e*; and
+> 1. if no member of *D* had occurred, but *c* and *e* had occurred anyway, then there would have been a causal chain from *c* to *e*, and *c* would have been causally prior to *e*.
 
 Here ‘*c*’ stands for a cause and ‘*e*’ for an effect. If we restrict the application of (DPO) to reasons and beliefs, *c* will be the reason and *e* will be the belief caused by the reason. The “*dᵢ*” will stand for the actual reason(s) for the belief. So, (DPO) in effect states that if the actual reason(s) *dᵢ* for the belief had not occurred, then if another reason *c* and the belief had occurred anyway, and only the minimum necessary changes in the person’s epistemic situation (e.g., the person’s other beliefs, reasons, etc.) are made, then reason *c* would have caused the belief and is therefore a pseudo-overdeterminant of the belief.
 
@@ -97,13 +100,14 @@ Swain’s theory of the basing relation counts pseudo-overdeterminants of a beli
 
 > (DB) *S*’s belief that *h* is based upon the set of causal reasons *R* at a time *t* =*<sub>df</sub>*
 >
+>
 > 1. *S* believes that *h* at *t*; and
-> 2. For every member *rⱼ* of *R*, there is some time *tₙ* (which may be identical with or earlier than *t*) such that
-> 3. *S* has (or had) *rⱼ* at *tₙ*; and
-> 4. Either
-> 5. *S*’s having *rⱼ* at *tₙ* is a cause (including genuine overdetermination) of *S*’s believing *h* at *t* or *S*’s having *rⱼ* at *tₙ* is a pseudo-overdeterminant of *S*’s believing that *h* at *t*; or
-> 6. for some *rᵢ* and *tᵢ* that satisfy condition (i), with ‘*rᵢ*’ substituted for ‘*rⱼ*’ and ‘*tᵢ*’ for ‘*tₙ*’, *S*’s having *rⱼ* at *tₙ* is either a cause or a pseudo-overdeterminant of *S*’s having *rᵢ* at *tᵢ*, or
-> 7. … , etc.
+> 1. For every member *rⱼ* of *R*, there is some time *tₙ* (which may be identical with or earlier than *t*) such that
+> 1. *S* has (or had) *rⱼ* at *tₙ*; and
+> 1. Either
+> 1. *S*’s having *rⱼ* at *tₙ* is a cause (including genuine overdetermination) of *S*’s believing *h* at *t* or *S*’s having *rⱼ* at *tₙ* is a pseudo-overdeterminant of *S*’s believing that *h* at *t*; or
+> 1. for some *rᵢ* and *tᵢ* that satisfy condition (i), with ‘*rᵢ*’ substituted for ‘*rⱼ*’ and ‘*tᵢ*’ for ‘*tₙ*’, *S*’s having *rⱼ* at *tₙ* is either a cause or a pseudo-overdeterminant of *S*’s having *rᵢ* at *tᵢ*, or
+> 1. … , etc.
 
 Genuine causal overdeterminants occur when two or more causes both occur and each is sufficient to generate a particular effect. For example, perhaps a table has five legs, four at the corners and one at the center. It may be the case that the four legs at the corners are sufficient to cause the table to remain upright, but if the four legs at the corners were removed, the center leg would also be sufficient to keep the table upright. Here, the effect of the table’s remaining upright is overdetermined by the center leg, on the one hand, and the four legs at the corners, on the other. Similarly, perhaps a person has two good reasons for holding a belief, and either one alone would be sufficient to cause the belief. In this case, the two reasons would be said to overdetermine the belief. Assuming that the causal relations were not deviant, the belief would be based on both of the reasons. The ‘*rᵢ*’ and ‘*rⱼ*’ in (DB) are simply reasons on which the belief is based. Condition (ii) allows that a reason *rⱼ*, which is in turn a reason for *rᵢ*, which in turn is a reason for the belief that *h*, is also a reason on which the belief that *h* is based, and the “or …, etc.” clause is intended to include each of the reasons in a long chain of reasoning leading to the belief to count as reasons upon which the belief is based.
 
@@ -145,16 +149,17 @@ Keith Allen Korcz’s version of a causal-doxastic theory, somewhat simplified, 
 
 > (CD) Person *S*’s belief that *p* is based on reason *r* possessed by *S* at time *t* if and only if
 >
+>
 > 1. *S* believes that *p* at *t*, and
-> 2. Either
-> 3. the following two conditions are met:
-> 4. *r* is an (or contributes to the) internal cause, internal causal overdeterminant or internal causal sustainer, at or prior to *t*, of *S*’s belief that *p*, and
-> 5. *r* is not rejected at *t*, or
-> 6. the following four conditions are met:
-> 7. *S* at *t* has a meta-belief or *de re* awareness to the effect that *r* is a good reason to believe *p*, and
-> 8. the causal explanation of *S*’s having this meta-belief or state of awareness involves both *S*’s belief that *p* and *r*, and
-> 9. *r*, the belief that *p*, and any other reason the meta-belief or state of awareness is causally based on meets all the requirements of condition (2)(a), and
-> 10. *S* has no other meta-belief or state of awareness contrary to the meta-belief described in condition (b)(i).
+> 1. Either
+> 1. the following two conditions are met:
+> 1. *r* is an (or contributes to the) internal cause, internal causal overdeterminant or internal causal sustainer, at or prior to *t*, of *S*’s belief that *p*, and
+> 1. *r* is not rejected at *t*, or
+> 1. the following four conditions are met:
+> 1. *S* at *t* has a meta-belief or *de re* awareness to the effect that *r* is a good reason to believe *p*, and
+> 1. the causal explanation of *S*’s having this meta-belief or state of awareness involves both *S*’s belief that *p* and *r*, and
+> 1. *r*, the belief that *p*, and any other reason the meta-belief or state of awareness is causally based on meets all the requirements of condition (2)(a), and
+> 1. *S* has no other meta-belief or state of awareness contrary to the meta-belief described in condition (b)(i).
 
 Note that (CD) makes no allowance for a belief’s being based on a reason when the reason is no longer possessed. There are no such basing relations, given (CD).
 
@@ -163,7 +168,7 @@ An internal cause is a causal chain of events such that each link in the chain i
 Condition (a)(ii) (and, in effect, condition (b)(iv)) requires that the reason a belief is based on not be rejected. A reason for a belief is rejected when the following two conditions are met:
 
 1. *S* has a meta-belief to the effect that the reason is no longer a good reason to hold the belief, and
-2. one has no meta-beliefs which contradict the meta-belief described in (I).
+1. one has no meta-beliefs which contradict the meta-belief described in (I).
 
 By virtue of condition (I), this account of rejecting a reason for a belief allows for a belief to cease to be based on a reason even when the reason is still retained (not, e.g., forgotten). For example, suppose I believe that Pablo Neruda was a great poet because all great poets are revolutionaries and Neruda was a revolutionary. Later, I come to believe that this inference is invalid, yet also come to believe that all Nobel Prize winners in literature are great poets and that Neruda won the Nobel prize in literature. Thus, I never lose my belief that Neruda is a great poet and I never lose (at least some of) my original reasons for believing that Neruda was a great poet (I still believe that all great poets are revolutionaries and that Neruda was a revolutionary). Instead, the reasons for which I believe that Neruda was a great poet have shifted, in part by virtue of the fact that I have come to believe that my original reasons did not support my belief.
 
@@ -196,7 +201,7 @@ Finally, novel arguments for various forms of skepticism about justification can
 ## Other Internet Resources
 
 * [*The Epistemology Research Guide*](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), Subject Index, contains a section on the basing relation.
-* [*PhilPapers* ](https://philpapers.org/browse/the-basing-relation) contains a section on the basing relation.
+* [*PhilPapers*](https://philpapers.org/browse/the-basing-relation) contains a section on the basing relation.
 
 ## Related Entries
 

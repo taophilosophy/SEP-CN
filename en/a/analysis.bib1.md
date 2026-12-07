@@ -82,7 +82,7 @@ The bibliography is divided into sections which correspond to the sections of th
 * Coffa, J. Alberto, 1991, *The Semantic Tradition from Kant to Carnap*, Cambridge: Cambridge University Press [Part I: semantic tradition from Kant to the early Wittgenstein; Part II: logical empiricism] {§6.1}
 * Cohen, L. Jonathan, 1986, *The Dialogue of Reason: An Analysis of Analytical Philosophy*, Oxford: Oxford University Press [chs. 1–2] {§6.9}
 * Collingwood, R. G., 1933, *An Essay on Philosophical Method*, Oxford: Oxford University Press; rev. edn. 2005, ed. James Connelly and Giuseppina D’Oro [§3: Socratic method and Meno’s paradox {Quotation}] {§5.6}
-* Ducasse, Curt J., 1941, *Philosophy as a Science*, Oskar Piest [ch. 3: Collingwood {§5.6}; ch. 5: Russell {§6.3}; ch. 7: Carnap {§6.7}] [http://www.ditext.com/ducasse/duc-cont.html](http://www.ditext.com/ducasse/duc-cont.html)
+* Ducasse, Curt J., 1941, *Philosophy as a Science*, Oskar Piest [ch. 3: Collingwood {§5.6}; ch. 5: Russell {§6.3}; ch. 7: Carnap {§6.7}] [<http://www.ditext.com/ducasse/duc-cont.html](http://www.ditext.com/ducasse/duc-cont.html)>
 * Dummett, Michael, 1991a, *Frege: Philosophy of Mathematics*, London: Duckworth [chs. 3–4, 9–16] {§6.2}
 * Engfer, Hans-Jürgen, 1982, *Philosophie als Analysis*, Stuttgart-Bad Cannstatt: Frommann-Holzboog [ch. 1: analysis and synthesis in the German Enlightenment and Kant; ch. 2: forms of analysis and synthesis; ch. 3: Descartes; ch. 4: Leibniz; ch. 5: Wolff] {§4.1}
 * Gaukroger, Stephen, 1989, *Cartesian Logic*, Oxford: Oxford University Press [esp. ch. 3: ‘Discovery and Proof’] {§4.2}
@@ -105,4 +105,4 @@ The bibliography is divided into sections which correspond to the sections of th
 #### 1.3 First (2003) Version of this Entry
 
 * Beaney, Michael, 2006, ‘Appreciating the Varieties of Analysis: a Reply to Ongley’, *The Bertrand Russell Society Quarterly* 128–9 (Double Issue, Nov. 2005/Feb. 2006): 42–9 [reply to Ongley 2005]
-* Ongley, John, 2005, ‘What is Analysis?’, *The Bertrand Russell Society Quarterly* 127 (Aug. 2005): 33–52 [review of the first (2003) version of this Stanford Ency. entry on analysis] [http://www.lehman.edu/deanhum/philosophy/BRSQ/05aug/ongley.htm](https://web.archive.org/web/20120112035002/http://www.lehman.edu/deanhum/philosophy/BRSQ/05aug/ongley.htm)
+* Ongley, John, 2005, ‘What is Analysis?’, *The Bertrand Russell Society Quarterly* 127 (Aug. 2005): 33–52 [review of the first (2003) version of this Stanford Ency. entry on analysis] [<http://www.lehman.edu/deanhum/philosophy/BRSQ/05aug/ongley.htm](https://web.archive.org/web/20120112035002/http://www.lehman.edu/deanhum/philosophy/BRSQ/05aug/ongley.htm)>

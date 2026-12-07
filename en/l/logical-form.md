@@ -152,7 +152,7 @@ The first principle reflects the sense in which universal quantification is tran
 
 Alas, matters become more complicated once we consider relations.
 
-Sentences like ‘Juliet kissed Romeo’ do not seem to have Subject-copula-Predicate form. One might suggest ‘Juliet was a kisser of Romeo’ as a paraphrase. But ‘kisser of Romeo’ differs, in ways that matter to inference, from general terms like ‘politician’. If Juliet (or anyone) was a kisser of Romeo, it follows that someone was kissed; whereas if Juliet was a politician, there is no corresponding logical consequence to the effect that someone was __-ed. Put another way, the proposition that Juliet kissed someone exhibits interesting logical structure, even if we can express this proposition via the sentence ‘Juliet was a kisser of someone’. A quantifier can be part of a complex predicate. But classical logic did not capture the validity of inferences involving predicates that have quantificational constituents. Consider (11).
+Sentences like ‘Juliet kissed Romeo’ do not seem to have Subject-copula-Predicate form. One might suggest ‘Juliet was a kisser of Romeo’ as a paraphrase. But ‘kisser of Romeo’ differs, in ways that matter to inference, from general terms like ‘politician’. If Juliet (or anyone) was a kisser of Romeo, it follows that someone was kissed; whereas if Juliet was a politician, there is no corresponding logical consequence to the effect that someone was \_\_-ed. Put another way, the proposition that Juliet kissed someone exhibits interesting logical structure, even if we can express this proposition via the sentence ‘Juliet was a kisser of someone’. A quantifier can be part of a complex predicate. But classical logic did not capture the validity of inferences involving predicates that have quantificational constituents. Consider (11).
 
 **(11)**
 
@@ -318,7 +318,7 @@ A different strand of thought in analytic philosophy—pressed by Wittgenstein i
 
 On the other hand, more recent work on quantifiers suggests that the divergence had been exaggerated, in part because of how Frege’s idea of variable-binding was originally implemented. Consider again the proposition that some boy sang, and the proposed logical division into the quantifier and the rest: $\exists x [\textrm{Boy}(x) \land \textrm{Sang}(x)]$; something is both a boy and an individual that sang. This is one way to regiment the English sentence. But one can also offer a logical paraphrase that more closely parallels the grammatical division between ‘some boy’ and ‘sang’: for some individual $x$ such that $x$ is a boy, $x$ sang. One can formalize this paraphrase with restricted quantifiers, which incorporate a restriction on the domain over which the variable in question ranges. For example, ‘$\exists x{:}B(x)$’ can be an existential quantifier that binds a variable ranging over the boys in the relevant domain, with ‘$\exists x{:}B(x) [S(x)]$’ being true iff some boy sang. Since ‘$\exists x{:}B(x) [S(x)]$’ and ‘$\exists x [B(x) \land S(x)]$’ are logically equivalent, logic provides no reason for preferring the latter regimentation of the English sentence. And choosing the latter does not show that the proposition expressed with ‘Some boy sang’ has a structure that differs from grammatical structure of the sentence.
 
-Universal quantifiers can also be restricted, as in ‘$\forall x{:}B(x) [S(x)]$’, interpreted as follows: for every individual $x$ such that $x$ is a boy, $x$ sang. Restrictors can also be logically complex, as in ‘Some boy from Canada sang’ or ‘Some boy who respects Mary sang’, rendered as ‘$\exists x{:}B(x) \land F(x, c)[S(x)]$’ and ‘$\exists x{:}B(x) \land R(x, m)[S(x)]$’. Given these representations, the inferential difference between ‘some boy sang’ and ‘every boy sang’ lies with the propositional contributions of ‘some’ and ‘every’ after all, and not partly with the contribution of connectives like ‘$\land$’ and ‘$\rightarrow$’.
+Universal quantifiers can also be restricted, as in ‘$\forall x{:}B(x) [S(x)]$’, interpreted as follows: for every individual $x$ such that $x$ is a boy, $x$ sang. Restrictors can also be logically complex, as in ‘Some boy from Canada sang’ or ‘Some boy who respects Mary sang’, rendered as ‘$\exists x{:}B(x) \land F(x, c)\[S(x)]$’ and ‘$\exists x{:}B(x) \land R(x, m)\[S(x)]$’. Given these representations, the inferential difference between ‘some boy sang’ and ‘every boy sang’ lies with the propositional contributions of ‘some’ and ‘every’ after all, and not partly with the contribution of connectives like ‘$\land$’ and ‘$\rightarrow$’.
 
 Words like ‘someone’, and the grammatical requirement that ‘every’ must be followed by a noun (or noun phrase), suggest that natural language employs restricted quantifiers. Phrases like ‘every boy’ are composed of a determiner and a noun. Correspondingly, one can think of determiners as expressions that can combine with an ordered pair of predicates to form a sentence, much as one can think of transitive verbs as expressions that can combine with an ordered pair of names to form a sentence. And this grammatical analogy, between determiners and transitive verbs, invites a semantic correlate.
 
@@ -330,17 +330,17 @@ Using restricted quantifiers, and thinking about determiners as devices for indi
 
 $$\lsquo \exists x \{B(x) \land \forall y [B(y) \rightarrow x = y] \land S(x)\}\rsquo$$
 
-can be rewritten as ‘$\exists x{:}B(x)[S(x)] \land |B| = 1$’, interpreted as follows: for some individual $x$ such that $x$ is a boy, $x$ sang; and the number of (relevant) boys is exactly one. On this view, ‘the boy’ still does not correspond to a constituent of the formalism; nor does ‘the’. But one can depart farther from Russell’s notation, while emphasizing his idea that ‘the’ is relevantly like ‘some’ and ‘every’. For one can analyze ‘the boy sang’ as ‘$!x:\textrm{Boy}(x)[\textrm{Sang}(x)]$’, specifying the propositional contribution of ‘$!$’—on a par with as ‘$\exists$’ and ‘$\forall$’—as follows:
+can be rewritten as ‘$\exists x{:}B(x)\[S(x)] \land |B| = 1$’, interpreted as follows: for some individual $x$ such that $x$ is a boy, $x$ sang; and the number of (relevant) boys is exactly one. On this view, ‘the boy’ still does not correspond to a constituent of the formalism; nor does ‘the’. But one can depart farther from Russell’s notation, while emphasizing his idea that ‘the’ is relevantly like ‘some’ and ‘every’. For one can analyze ‘the boy sang’ as ‘$!x:\textrm{Boy}(x)\[\textrm{Sang}(x)]$’, specifying the propositional contribution of ‘$!$’—on a par with as ‘$\exists$’ and ‘$\forall$’—as follows:
 
-$$!x:Y(x)[X(x)] = \textbf{T} \text{ iff the extensions of } X \text{ and } Y \text{ intersect & } |Y| = 1.$$
+$$!x:Y(x)\[X(x)] = \textbf{T} \text{ iff the extensions of } X \text{ and } Y \text{ intersect & } |Y| = 1.$$
 
-This way of encoding Russell’s theory preserves his central claim. While there may be a certain boy that a speaker refers to in saying ‘The boy sang’, that boy is not a constituent of the quantificational proposition expressed with ‘$!x:\textrm{Boy}(x)[\textrm{Sang}(x)]$’; see Neale (1990) for discussion. But far from showing that the logical form of ‘The boy sang’ *diverges* dramatically from its grammatical form, the restricted quantifier notation suggests that the logical form closely *parallels* the grammatical form. For ‘the boy’ and ‘the’ do correspond to constituents of ‘$!x:B(x)[S(x)]$’, at least if we allow for logical forms that represent quantificational propositions in terms of second-order relations; see Montague (1970)[^montague-1970], and for discussion of relevant constraints on how such relations can be expressed with quantificational determiners, see Barwise and Cooper (1981), Higginbotham and May (1981), Keenan (1996)[^keenan-1996], and the article on [generalized quantifiers](../g/generalized-quantifiers.md).
+This way of encoding Russell’s theory preserves his central claim. While there may be a certain boy that a speaker refers to in saying ‘The boy sang’, that boy is not a constituent of the quantificational proposition expressed with ‘$!x:\textrm{Boy}(x)\[\textrm{Sang}(x)]$’; see Neale (1990) for discussion. But far from showing that the logical form of ‘The boy sang’ *diverges* dramatically from its grammatical form, the restricted quantifier notation suggests that the logical form closely *parallels* the grammatical form. For ‘the boy’ and ‘the’ do correspond to constituents of ‘$!x:B(x)\[S(x)]$’, at least if we allow for logical forms that represent quantificational propositions in terms of second-order relations; see Montague (1970)[^montague-1970], and for discussion of relevant constraints on how such relations can be expressed with quantificational determiners, see Barwise and Cooper (1981), Higginbotham and May (1981), Keenan (1996)[^keenan-1996], and the article on [generalized quantifiers](../g/generalized-quantifiers.md).
 
 It is worth noting, briefly, a potential implication for inferences like ‘The boy sang, so some boy sang’. If the logical form of ‘The boy sang’ is
 
 $$\lsquo\exists x{:}B(x) [S(x)] \land |B| = 1\rsquo ,$$
 
-then the inference is an instance of the schema ‘$\textbf{A} \land \textbf{B}$, so $\textbf{A}$’. But if the logical form of ‘The boy sang’ is simply ‘$!(x){:}B(x)[S(x)]$’, the premise and conclusion have the same form, differing only by substitution of ‘$!$’ for ‘$\exists$’. In which case, the impeccability of the inference depends on the specific contributions of ‘the/$!$’ and ‘some/$\exists$’. Only when these contributions are “spelled out,” perhaps in terms of set-intersection, would the validity of the inference be manifest; see, e.g., King (2002)[^king-2002]. So even if grammar and logic do not diverge in this case, one might say that grammatical structure does not *reveal* the logical structure. From this perspective, further analysis of ‘the’ is required. Those who are skeptical of an analytic/synthetic distinction can say that it remains more a decision than a discovery to say that ‘Some boy sang’ follows from ‘The boy sang’. In general, and especially with regard to aspects of propositional form indicated with individual words, issues about logical form are connected with issues about the [analytic-synthetic distinction](../a/analytic-synthetic.md).
+then the inference is an instance of the schema ‘$\textbf{A} \land \textbf{B}$, so $\textbf{A}$’. But if the logical form of ‘The boy sang’ is simply ‘$!(x){:}B(x)\[S(x)]$’, the premise and conclusion have the same form, differing only by substitution of ‘$!$’ for ‘$\exists$’. In which case, the impeccability of the inference depends on the specific contributions of ‘the/$!$’ and ‘some/$\exists$’. Only when these contributions are “spelled out,” perhaps in terms of set-intersection, would the validity of the inference be manifest; see, e.g., King (2002)[^king-2002]. So even if grammar and logic do not diverge in this case, one might say that grammatical structure does not *reveal* the logical structure. From this perspective, further analysis of ‘the’ is required. Those who are skeptical of an analytic/synthetic distinction can say that it remains more a decision than a discovery to say that ‘Some boy sang’ follows from ‘The boy sang’. In general, and especially with regard to aspects of propositional form indicated with individual words, issues about logical form are connected with issues about the [analytic-synthetic distinction](../a/analytic-synthetic.md).
 
 ## 8. Transformational Grammar
 
@@ -350,7 +350,7 @@ $$\forall y{:}\textrm{Doctor}(y) [\textrm{Likes}(\textrm{Juliet}, y)] $$
 
 We can rewrite ‘$\textrm{Likes}(\textrm{Juliet}, y)$’ as ‘$[\textrm{Likes}(y)](\textrm{Juliet})$’, to reflect the fact that ‘likes’ combines with a direct object to form a phrase, which in turn combines with a subject. But this does not affect the main point: ‘every’ seems to be a grammatical constituent of the verb phrase ‘likes every doctor’; yet it also seems to indicate the main quantifier of the expressed proposition. In natural language, ‘likes’ and ‘every doctor’ form a phrase. But with respect to logical form, it is as if ‘likes’ combines with ‘Juliet’ and a variable to form a complex predicate that is in turn an external argument of the higher-order predicate ‘every’. Similar remarks apply to ‘Some boy likes every doctor’ and
 
-$$\lsquo[\exists x{:}\textrm{Boy}(x)][\forall y{:}\textrm{Doctor}(y)]\{\textrm{Likes}(x,y)\}\rsquo.$$
+$$\lsquo[\exists x{:}\textrm{Boy}(x)]\[\forall y{:}\textrm{Doctor}(y)]\{\textrm{Likes}(x,y)\}\rsquo.$$
 
 So it seems that mismatches remain in the very places that troubled medieval logicians—viz., quantificational direct objects and other examples of complex predicates with quantificational constituents.
 
@@ -392,7 +392,7 @@ It seems John likes Mary
 
 **(18S)**
 
-{John<sub>*i*</sub> [seems { ( _ )<sub>*i*</sub> [to like Mary]}]}
+{John<sub>*i*</sub> [seems { ( \_ )<sub>*i*</sub> [to like Mary]}]}
 
 If every English sentence needs a subject of some kind, (18D) must be modified: either by displacing ‘John’, as in (18S); or by inserting a pleonastic subject, as in (19). Note that in (19), ‘It’ does not indicate an argument; compare ‘There’ in ‘There is something in the garden’. Appeal to displacement also lets one distinguish the superficially parallel sentences (20) and (21).
 
@@ -408,11 +408,11 @@ If (20) is true, John is easily pleased. In which case, it is easy (for someone)
 
 **(20S)**
 
-{John<sub>*i*</sub> [is easy { e [to please ( _ )<sub>*i*</sub> ]}]}
+{John<sub>*i*</sub> [is easy { e [to please ( \_ )<sub>*i*</sub> ]}]}
 
 **(21S)**
 
-{John<sub>*i*</sub> [is eager { ( _ )<sub>*i*</sub> [to please e ]}]}
+{John<sub>*i*</sub> [is eager { ( \_ )<sub>*i*</sub> [to please e ]}]}
 
 It may be that in (21S), which does not mean that it is eager for John to please someone, ‘John’ is grammatically linked to the coindexed position without being displaced from that position. But whatever the details, the “surface subject” of a sentence can be the object of a verb embedded within the main predicate, as in (20S). Of course, such hypotheses about grammatical structure require defense. But Chomsky and others have long argued that such hypotheses are needed to account for various facts concerning human linguistic capacities; see, e.g., Berwick et.al. (2011). As an illustration of the kind of data that is relevant, note that while (22–24) are perfectly fine as expressions of English, (25) is not.
 
@@ -440,7 +440,7 @@ This suggests that the auxiliary verb ‘was’ can be displaced from some posit
 
 **(23S)**
 
-Was<sub>*i*</sub> {[the [boy [who sang]]] [ ( _ )<sub>*i*</sub> happy]}
+Was<sub>*i*</sub> {[the [boy [who sang]]] [ ( \_ )<sub>*i*</sub> happy]}
 
 **(24D)**
 
@@ -448,7 +448,7 @@ Was<sub>*i*</sub> {[the [boy [who sang]]] [ ( _ )<sub>*i*</sub> happy]}
 
 **(25S)**
 
-\*Was<sub>*i*</sub> {[the [boy [who [ ( _ )<sub>*i*</sub> happy]]]] sang}
+\*Was<sub>*i*</sub> {[the [boy [who [ ( \_ )<sub>*i*</sub> happy]]]] sang}
 
 In (25), the asterisk indicates intuitive deviance; in (25S), it indicates the hypothesized source of this deviance—viz., that the auxiliary verb cannot be displaced from the embedded relative clause. The ill-formedness of (25S) is striking, since one can sensibly ask whether or not the boy who was happy sang. One can also ask whether or not (26) is true. But (27) is not the yes/no question corresponding to (26).
 
@@ -460,7 +460,7 @@ The boy who was lost kept crying
 
 Was the boy who lost kept crying
 
-Rather, (27) is the yes/no question corresponding to ‘The boy who lost was kept crying’, which has an unexpected meaning. So we want some account of why (27) cannot have the interpretation corresponding to (26). But this “negative fact” concerning (27) is precisely what one would expect if ‘was’ cannot be displaced from its position in (26), as in the following logically possible but grammatically illicit structure: \*Was<sub>*i*</sub> {[the [boy [who [( _ )<sub>*i*</sub> lost]]]] [kept crying]}.
+Rather, (27) is the yes/no question corresponding to ‘The boy who lost was kept crying’, which has an unexpected meaning. So we want some account of why (27) cannot have the interpretation corresponding to (26). But this “negative fact” concerning (27) is precisely what one would expect if ‘was’ cannot be displaced from its position in (26), as in the following logically possible but grammatically illicit structure: \*Was<sub>*i*</sub> {[the [boy [who [( \_ )<sub>*i*</sub> lost]]]] [kept crying]}.
 
 By contrast, if we merely specify an algorithm that associates (27) with its actual meaning—or if we merely hypothesize that (27) is the English translation of a certain mental sentence—we have not yet explained why (27) cannot also be used to ask whether or not (26) is true. Explanations of such facts appeal to nonobvious grammatical structure, and constraints on natural language transformations. (For example, an auxiliary verb in a relative clause cannot be “fronted;” though of course, theorists try to find deeper explanations for such constraints.)
 
@@ -472,9 +472,9 @@ The idea was that a sentence has both a deep structure (DS), which reflects sema
 
 **(28L)**
 
-{[every doctor]<sub>*i*</sub> {Juliet [ likes ( _ )<sub>*i*</sub> ]}}
+{[every doctor]<sub>*i*</sub> {Juliet [ likes ( \_ )<sub>*i*</sub> ]}}
 
-Clearly, (28L) does not reflect the pronounced word order in English. But the idea was that PF determines pronunciation, while LF was said to be the level at which the scope of a natural language quantifier is determined; see May (1985)[^may-1985][^may-1985-2]. If we think about ‘every’ as a kind of second-order transitive predicate, which can combine with two predicates like ‘doctor’ and ‘Juliet likes ( _ )<sub>*i*</sub>’ to form a complete sentence, we should expect that at some level of analysis, the sentence ‘Juliet likes every doctor’ has the structure indicated in (28L). And mapping (28L) to the Fregean logical form
+Clearly, (28L) does not reflect the pronounced word order in English. But the idea was that PF determines pronunciation, while LF was said to be the level at which the scope of a natural language quantifier is determined; see May (1985)[^may-1985][^may-1985-2]. If we think about ‘every’ as a kind of second-order transitive predicate, which can combine with two predicates like ‘doctor’ and ‘Juliet likes ( \_ )<sub>*i*</sub>’ to form a complete sentence, we should expect that at some level of analysis, the sentence ‘Juliet likes every doctor’ has the structure indicated in (28L). And mapping (28L) to the Fregean logical form
 
 $$\lsquo [\forall x{:}\textrm{Doctor}(x)]\{\textrm{Likes}(\textrm{Juliet}, x)\}\rsquo$$
 
@@ -486,19 +486,19 @@ is trivial. Similarly, consider the following:
 
 **(29L)**
 
-{[some boy]<sub>*i*</sub> {[every doctor]j<sub>*j*</sub> {( _ )<sub>*i*</sub> [likes ( _ )<sub>*j*</sub> ]}}
+{[some boy]<sub>*i*</sub> {[every doctor]j<sub>*j*</sub> {( \_ )<sub>*i*</sub> [likes ( \_ )<sub>*j*</sub> ]}}
 
 **(29L′)**
 
-{[every doctor]<sub>*j*</sub> {[some boy]<sub>*i*</sub> { ( _ )<sub>*i* </sub>[likes ( _ )<sub>*j*</sub> ]}}}
+{[every doctor]<sub>*j*</sub> {[some boy]<sub>*i*</sub> { ( \_ )<sub>*i* </sub>[likes ( \_ )<sub>*j*</sub> ]}}}
 
 If the surface structure (29S) can be mapped onto either (29L) or (29L′), then (29S) can be easily mapped onto the Fregean logical forms
 
-$$\lsquo[\exists x{:}\textrm{Boy}(x)][\forall y{:}\textrm{Doctor}(y)]\{\textrm{Likes}(x,y)\}\rsquo$$
+$$\lsquo[\exists x{:}\textrm{Boy}(x)]\[\forall y{:}\textrm{Doctor}(y)]\{\textrm{Likes}(x,y)\}\rsquo$$
 
 and
 
-$$\lsquo [\forall y{:}\textrm{Doctor}(y)][\exists x{:} \textrm{Boy}(x)]\{\textrm{Likes}(x,y)\}\rsquo . $$
+$$\lsquo [\forall y{:}\textrm{Doctor}(y)]\[\exists x{:} \textrm{Boy}(x)]\{\textrm{Likes}(x,y)\}\rsquo . $$
 
 This assimilates quantifier scope ambiguity to the structural ambiguity of examples like ‘Juliet saw the boy with binoculars’. More generally, many apparent examples of grammar/logic mismatches were rediagnosed as mismatches between different aspects of grammatical structure—between those aspects that determine pronunciation, and those that determine interpretation. In one sense, this is fully in keeping with the idea that in natural language, “surface appearances” are often misleading with regard to propositional structure. But it also makes room for the idea that grammatical structure and logical structure converge, in ways that can be discovered through investigation, once we move beyond traditional subject-predicate conceptions of structure with regard to both logic and grammar.
 
@@ -568,11 +568,11 @@ The meanings of (35) and (36) seem to be roughly as indicated in (35a) and (36a)
 
 **(35a)**
 
-$[\forall x{:}\textrm{Boy}(x)][!y{:}\textrm{Doctor}(y) \land \textrm{Treated}(y,y)] \{\textrm{Saw}(x,y)\}$
+$[\forall x{:}\textrm{Boy}(x)]\[!y{:}\textrm{Doctor}(y) \land \textrm{Treated}(y,y)] \{\textrm{Saw}(x,y)\}$
 
 **(36a)**
 
-$[\forall x{:}\textrm{Boy}(x)][!y{:}\textrm{Doctor}(y) \land \textrm{Treated}(y,x)] \{\textrm{Saw}(x,y)\}$
+$[\forall x{:}\textrm{Boy}(x)]\[!y{:}\textrm{Doctor}(y) \land \textrm{Treated}(y,x)] \{\textrm{Saw}(x,y)\}$
 
 This suggests that ‘himself’ is behaving like a variable bound by ‘the doctor’, while ‘every boy’ can bind ‘him’. And there are independent grammatical reasons for saying that ‘himself’ must be linked to ‘the doctor’, while ‘him’ must not be so linked. Note that in ‘Pat thinks Chris treated himself/him’, the antecedent of ‘himself’ must be the subject of ‘treated’, while the antecedent of ‘him’ must not be; see Chomsky (1981)[^chomsky-1981].
 

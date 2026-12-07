@@ -58,7 +58,7 @@ For *intuitionism*, see the entry on [intuitionistic logic](../l/logic-intuition
 
 For *anti-realism*, see the entry on [challenges to metaphysical realism](../r/realism-sem-challenge.md) as well as Tennant (1987; 1997)[^tennant-1987][^tennant-1997] and Tranchini (2010; 2012a)[^tranchini-2010][^tranchini-2012a].
 
-For *Gentzen-style proof-theory and the theory of natural deduction*, see the entry on [natural deduction systems in logic](../n/natural-deduction.md) as well as, in addition to Gentzen’s (1934/35) original presentation, Jaśkowski’s (1934)[^jaśkowski-1934] theory of suppositions, Prawitz’s (1965)[^prawitz-1965] classical monograph, Tennant (1978; 2017)[^tennant-1978][^tennant-2017], Troelstra and Schwichtenberg (2000), Negri and von Plato (2001), Mancosu, Galvan and Zach (2021), and Andrzej Indrzejczak’s entry on [natural deduction in the *Internet Encyclopedia of Philosophy*. ](https://iep.utm.edu/nat-ded/)
+For *Gentzen-style proof-theory and the theory of natural deduction*, see the entry on [natural deduction systems in logic](../n/natural-deduction.md) as well as, in addition to Gentzen’s (1934/35) original presentation, Jaśkowski’s (1934)[^jaśkowski-1934] theory of suppositions, Prawitz’s (1965)[^prawitz-1965] classical monograph, Tennant (1978; 2017)[^tennant-1978][^tennant-2017], Troelstra and Schwichtenberg (2000), Negri and von Plato (2001), Mancosu, Galvan and Zach (2021), and Andrzej Indrzejczak’s entry on [natural deduction in the *Internet Encyclopedia of Philosophy*.](https://iep.utm.edu/nat-ded/)
 
 ## 2. Some versions of proof-theoretic semantics
 
@@ -131,8 +131,8 @@ For *variants of proof-theoretic harmony*, see Francez (2015)[^francez-2015][^fr
 Proof-theoretic validity is the leading approach in proof-theoretic semantics. As a technical concept it was developed by Prawitz (1971; 1973; 1974)[^prawitz-1971][^prawitz-1973][^prawitz-1974], by turning a proof-theoretic validity notion based on ideas by Tait (1967)[^tait-1967] and originally used to prove strong normalization, into a semantical concept. Dummett provided much philosophical underpinning to this notion (see Dummett, 1991)[^dummett-1991]. The objects which are primarily valid are proofs as representations of arguments. In a secondary sense, single rules can be valid if they lead from valid proofs to valid proofs. In this sense, validity is a global rather than a local notion. It applies to arbitrary derivations over a given atomic system, which defines derivability for atoms. Calling a proof *canonical*, if it uses an introduction rule in the last step, proof-theoretic validity is based on the following three ideas:
 
 1. The priority of closed canonical proofs.
-2. The reduction of closed non-canonical proofs to canonical ones.
-3. The substitutional view of open proofs.
+1. The reduction of closed non-canonical proofs to canonical ones.
+1. The substitutional view of open proofs.
 
 *Ad 1:* The definition of validity is based on Gentzen’s idea that introduction rules are ‘self-justifying’ and give the logical constants their meaning. This self-justifying feature is only used for closed proofs, which are considered primary over open ones.
 
@@ -143,9 +143,9 @@ Proof-theoretic validity is the leading approach in proof-theoretic semantics. A
 This yields the following definition of proof-theoretic validity:
 
 1. Every closed proof in the underlying atomic system is valid.
-2. A closed canonical proof is considered valid, if its immediate subproofs are valid.
-3. A closed noncanonical proof is considered valid, if it reduces to a valid closed canonical proof or to a closed proof in the atomic system.
-4. An open proof is considered valid, if every closed proof obtained by replacing its open assumptions with closed valid proofs and its open variables with closed terms is valid.
+1. A closed canonical proof is considered valid, if its immediate subproofs are valid.
+1. A closed noncanonical proof is considered valid, if it reduces to a valid closed canonical proof or to a closed proof in the atomic system.
+1. An open proof is considered valid, if every closed proof obtained by replacing its open assumptions with closed valid proofs and its open variables with closed terms is valid.
 
 Formally, this definition has to be relativized to the atomic system considered (see section 2.6), and to a set of available justifications (proof reductions). Furthermore, *proofs* are here understood as *candidates* of valid proofs (“arguments” in Prawitz’s terminology), which means that the rules from which they are composed are not fixed. They look like proof trees, but their individual steps can have an arbitrary (finite) number of premisses and can eliminate arbitrary assumptions. The definition of validity singles out those proof structures which are ‘real’ proofs on the basis of the given reduction procedures.
 
@@ -166,7 +166,7 @@ For a *computational interpretation of proof-theoretic validity* as a method for
 Martin-Löf’s type theory (Martin-Löf, 1984)[^martin-löf-1984] is a leading approach in constructive logic and mathematics. Philosophically, it shares with Prawitz the three fundamental assumptions of standard proof-theoretic semantics, mentioned in section 2.2.2: the priority of closed canonical proofs, the reduction of closed non-canonical proofs to canonical ones and the substitutional view of open proofs. However, Martin-Löf’s type theory has at least two characteristic features which go beyond other approaches in proof-theoretic semantics:
 
 1. The consideration of proof objects and the corresponding distinction between proofs-as-objects and proofs-as-demonstrations.
-2. The view of formation rules as intrinsic to the proof system rather than as external rules.
+1. The view of formation rules as intrinsic to the proof system rather than as external rules.
 
 The first idea goes back to the Curry-Howard correspondence (see de Groote, 1995; Sørensen and Urzyczyn, 2006)[^groote-1995][^sørensen-2006], according to which the fact that a formula *A* has a certain proof can be codified as the fact that a certain term *t* is of type *A*, whereby the formula *A* is identified with the type *A*. This can be formalized in a calculus for type assignment, whose statements are of the form $t {:} A$. A proof of $t {:} A$ in this system can be read as showing that *t* is a proof of *A*. Martin-Löf (1995; 1998)[^martin-löf-1995][^martin-löf-1998] has put this into a philosophical perspective by distinguishing this two-fold sense of proof in the following way. First we have proofs of statements of the form $t {:} A$. These statements are called *judgements*, their proofs are called *demonstrations*. *Within* such judgements the term *t* represents a *proof* of the *proposition* *A*. A proof in the latter sense is also called a *proof object*. When demonstrating a judgement $t {:} A$, we demonstrate that *t* is a proof (object) for the proposition *A*. Within this two-layer system the *demonstration* layer is the layer of argumentation. Unlike proof objects, demonstrations have epistemic significance; their judgements carry assertoric force. The proof layer is the layer at which meanings are explained: The meaning of a proposition *A* is explained by telling what counts as a proof (object) for *A*. The distinction made between canonical and non-canonical proofs is a distinction at the propositional and not at the judgemental layer. This implies a certain explicitness requirement. When I have proved something, I must not only have a justification for my proof *at my disposal* as in Prawitz’s notion of validity, but at the same time have to be *certain* that this justification fulfills its purpose. This certainty is guaranteed by a demonstration. Mathematically, this two-fold sense of proof develops its real power only when types may depend on terms. Dependent types are a basic ingredient of of Martin-Löf’s type theory and related approaches.
 
@@ -281,9 +281,9 @@ Instead of defining the validity of proofs of sentences, one can define the proo
 One possible definition of the validity of sentences in minimal propositional logic with respect to an atomic system *S* as its atomic base in propositional logic would be the following:
 
 1. An atomic formula *A* is *S*-valid, if it is derivable in *S*.
-2. A conjunction $A\land B$ is *S*-valid, if both *A* and *B* are *S*-valid.
-3. A disjunction $A\lor B$ is *S*-valid, if either *A* or *B* is *S*-valid.
-4. An implication $A \rightarrow B$ is *S* valid, if for every extension $S'$ of *S*, if *A* if $S'$-valid then *B* is $S'$-valid.
+1. A conjunction $A\land B$ is *S*-valid, if both *A* and *B* are *S*-valid.
+1. A disjunction $A\lor B$ is *S*-valid, if either *A* or *B* is *S*-valid.
+1. An implication $A \rightarrow B$ is *S* valid, if for every extension $S'$ of *S*, if *A* if $S'$-valid then *B* is $S'$-valid.
 
 Note that in the statement of hypothetical validity reference is made to arbitrary extensions of the atomic base considered. As in the formal definition of the validity of proofs, considering base-extensions is used to ensure monotonicity and to avoid vacuous validity. In the literature, following Sandqvist (2015a)[^sandqvist-2015a], the term “base-extension semantics” is often used in a more specific sense: namely for a special form of sentence-based semantics, in which disjunction receives a deviant interpretation.
 

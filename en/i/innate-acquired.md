@@ -139,13 +139,13 @@ Paul Griffiths (2002)[^griffiths-2002] has clarified what is ontologically at st
 This position was developed in Bateson’s later work with philosopher Matteo Mameli (Mameli and Bateson 2006; 2011; Bateson and Mameli 2007)[^bateson-2007][^mameli-2006]. Expanding on Bateson’s (1991)[^bateson-1991] original list, they identify a total of twenty-six candidate definitions of innateness in the scientific and philosophical literature (Mameli and Bateson 2006)[^mameli-2006]. Many of these proposals are deemed unsatisfactory because “they appeal to unclear, unexplained, or controversial notions such as ‘genetic information’, ‘learning’, ‘developmental induction’, and ‘normal development’” (2006, 176). Other candidate definitions are rejected by Mameli and Bateson because they fail to pick out any trait whatsoever. For instance, no trait is (strictly speaking) genetically determined or unacquired. Other candidates are rejected because they apply to all possible traits. For example, every trait is (to some degree) genetically influenced or insensitive to the environment. By the end of their analysis, Mameli and Bateson arrive at a shortlist of just eight candidates. These “i-properties” (as they call them) are relatively promising definitions in that they suffer from no obvious conceptual or empirical shortcoming. Their shortlist of candidate definitions for “innate” are as follows:
 
 1. It appears reliably at a particular stage of the lifecycle.
-2. It develops abnormally in response to environmental manipulations which were not encountered in the organism’s evolutionary history.
-3. It is not produced by a developmental mechanism that evolved to generate different phenotypes in response to particular environmental conditions (i.e., adaptive phenotypic plasticity), and it is also not the result of exposure to abnormal environmental conditions.
-4. Any modification to the trait would have a negative impact on the development of other traits (the ‘generatively entrenchment’ of Schank and Wimsatt 1986)[^schank-1986].
-5. It is insensitive to certain environmental changes during development.
-6. It is insensitive to certain environmental changes after development.
-7. The trait is species typical.
-8. The trait is a standard Darwinian adaptation.
+1. It develops abnormally in response to environmental manipulations which were not encountered in the organism’s evolutionary history.
+1. It is not produced by a developmental mechanism that evolved to generate different phenotypes in response to particular environmental conditions (i.e., adaptive phenotypic plasticity), and it is also not the result of exposure to abnormal environmental conditions.
+1. Any modification to the trait would have a negative impact on the development of other traits (the ‘generatively entrenchment’ of Schank and Wimsatt 1986)[^schank-1986].
+1. It is insensitive to certain environmental changes during development.
+1. It is insensitive to certain environmental changes after development.
+1. The trait is species typical.
+1. The trait is a standard Darwinian adaptation.
 
 Mameli and Bateson maintain that it is an empirical question whether any of these properties cluster together. Moreover, they propose that in the absence of a known unifying causal process, we should not assume that they do cluster. Mameli (2008)[^mameli-2008] has dubbed this the “clutter hypothesis” (in contrast to “cluster hypothesis”). Their work has inspired some recent philosophical discussion over which hypothesis (clutter or cluster) is best supported by available evidence and theory. For instance, Nicholas Shea (2012)[^shea-2012] argues that recent developments in evolutionary and developmental biology suggest that i-properties do not cluster. In contrast, Muhammad Ali Khalidi (2016)[^khalidi-2016] argues that innateness properties *do* cluster provided that we focus strictly on psychology and not biology (assuming that such a distinction can be drawn). This question remains an important area for future research.
 
@@ -465,7 +465,7 @@ The authors and editors would like to thank Taylor & Francis for granting permis
 
 [^knobe-2013]: Knobe, Joshua, and Richard Samuels, 2013, “Thinking like a Scientist: Innateness as a Case Study,” *Cognition*, 126(1): 72–86.
 
-[^kuo-1921]: Kuo, Zing Yang, 1921, “Giving up Instincts in Psychology,” *The Journal of Philosophy*, 18(24): 645–664. https://doi.org/10.2307/2939656.
+[^kuo-1921]: Kuo, Zing Yang, 1921, “Giving up Instincts in Psychology,” *The Journal of Philosophy*, 18(24): 645–664. <https://doi.org/10.2307/2939656.>
 
 [^kuo-1922]: –––, 1922, “How Are Our Instincts Acquired?” *Psychological Review*, 29: 344–365.
 

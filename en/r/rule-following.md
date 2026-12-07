@@ -635,7 +635,7 @@ However, it seems to us that the criticism misses the dialectical force of the a
 
 [^sultanescu-2023a]: –––, 2023a, “Meaning, Rationality, and Guidance”, *The Philosophical Quarterly*, 73(1): 227–247. doi:10.1093/pq/pqac004
 
-[^sultanescu-2023b]: –––, 2023b, “Review of *Wittgenstein on Rules: Justification, Grammar, and Agreement*, by James R. Shaw”, *Notre Dame Philosophical Reviews*. https://ndpr.nd.edu/reviews/wittgenstein-on-rules-justification-grammar-and-agreement/
+[^sultanescu-2023b]: –––, 2023b, “Review of *Wittgenstein on Rules: Justification, Grammar, and Agreement*, by James R. Shaw”, *Notre Dame Philosophical Reviews*. <https://ndpr.nd.edu/reviews/wittgenstein-on-rules-justification-grammar-and-agreement/>
 
 [^sultanescu-2024]: –––, 2024, “How Not to Brush Questions under the Rug”, in *Kripke’s Wittgenstein on Rules and Private Language at 40*, Claudine Verheggen (ed.), Cambridge: Cambridge University Press, 163–180.
 
@@ -669,7 +669,7 @@ However, it seems to us that the criticism misses the dialectical force of the a
 
 [^warren-2020]: Warren, Jared, 2020, “Killing Kripkenstein’s Monster”, *Noûs*, 54(2): 257–289. doi:10.1111/nous.12242
 
-[^weatherson-2009]: Weatherson, Brian, 2009 [2021], “David Lewis”, in *The Stanford Encyclopedia of Philosophy* (Winter2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/david-lewis/](../d/david-lewis.md)
+[^weatherson-2009]: Weatherson, Brian, 2009 [2021], “David Lewis”, in *The Stanford Encyclopedia of Philosophy* (Winter2021), Edward N. Zalta (ed.), URL = <[<https://plato.stanford.edu/archives/win2021/entries/david-lewis/](../d/david-lewis.md)>
 
 [^whiting-2006]: Whiting, Daniel, 2006, “Between Primitivism and Naturalism: Brandom’s Theory of Meaning”, *Acta Analytica*, 21(3): 3–22. doi:10.1007/s12136-006-1007-9
 

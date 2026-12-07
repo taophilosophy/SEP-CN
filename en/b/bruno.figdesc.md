@@ -55,4 +55,4 @@ which express themselves extrinsically as (the next list is labeled “God extri
 that concomitantly inform sensible matter to produce (the last list labeled “God’s image”):
 
 1. the **One Being**, that is, the physical **universe** as an infinite & eternal corporal whole, & hence
-2. each **thing** in it, the variegated presence of being-intelligence-life in things constituting, collectively, **Nature**
+1. each **thing** in it, the variegated presence of being-intelligence-life in things constituting, collectively, **Nature**

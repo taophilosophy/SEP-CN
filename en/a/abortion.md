@@ -378,7 +378,7 @@ One might object that pregnancy cannot force anyone into motherhood as long as o
 
 [^english-1975]: English, Jane, 1975, “Abortion and the Concept of a Person”, *Canadian Journal of Philosophy* 5(2): 233–243.
 
-[^frowe-2024]: Frowe, Helen and Jonathan Parry, 2024, “Self-defense”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = https://plato.stanford.edu/archives/sum2024/entries/self-defense/
+[^frowe-2024]: Frowe, Helen and Jonathan Parry, 2024, “Self-defense”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <https://plato.stanford.edu/archives/sum2024/entries/self-defense/>
 
 [^hare-1975]: Hare, R. M., 1975, “Abortion and the Golden Rule”, *Philosophy and Public Affairs*, 4(3): 201–222.
 

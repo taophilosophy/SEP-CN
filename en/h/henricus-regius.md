@@ -130,27 +130,27 @@ This entry was originally written by the late Desmond Clarke, but since October 
 
 [^henricus-regius-1641b]: 1641b. *Disputatio medica prima [–tertia] De illustribus aliquot quaestionibus physiologicis*, Utrecht: Aeg. Roman. [*Disputatio medica tertia* (8 December 1641), resp. H. van Loon, is [1641b available online](https://nubis.bis-sorbonne.fr/ark:/15733/n7jh).]
 
-[^henricus-regius-1642]: 1642. *Responsio, sive Notae in Appendicem ad Corollaria Theologico-Philosophica Viri Reverendi et Celeberrimi D. Gisberti Voetii, SS. Theologiae Doctoris et Professoris, et in Academiâ Ultrajectina p.t. Rectoris Magnifici, verbique Divini in Ecclesia Ministri*, Utrecht: J. van Doorn. [[1642 available online](https://dspace.library.uu.nl/handle/1874/13826).]
+[^henricus-regius-1642]: 1642\. *Responsio, sive Notae in Appendicem ad Corollaria Theologico-Philosophica Viri Reverendi et Celeberrimi D. Gisberti Voetii, SS. Theologiae Doctoris et Professoris, et in Academiâ Ultrajectina p.t. Rectoris Magnifici, verbique Divini in Ecclesia Ministri*, Utrecht: J. van Doorn. [[1642 available online](https://dspace.library.uu.nl/handle/1874/13826).]
 
-[^henricus-regius-1646]: 1646. *Fundamenta physices*, Amsterdam: L. Elsevier. [[1646 available online](https://dspace.library.uu.nl/handle/1874/10268).]
+[^henricus-regius-1646]: 1646\. *Fundamenta physices*, Amsterdam: L. Elsevier. [[1646 available online](https://dspace.library.uu.nl/handle/1874/10268).]
 
 [^henricus-regius-1647a]: 1647a. *Fundamenta medica*, Utrecht: Th. van Ackersdijck. [[1647a available online](https://books.google.nl/books?id=LsSLmohtfpoC&dq;).]
 
 [^henricus-regius-1647b]: 1647b. *Medicatio viri cachexia leucophlegmatica affecti. Corollaria*, Utrecht: J. van Noortdyck. [[1647b available online](https://opendata.uni-halle.de//handle/1981185920/94658).]
 
-[^henricus-regius-1648]: 1648. *Brevis explicatio mentis humanae, sive animae rationalis: ubi explicatur, quid sit, & quid esse possit*, Utrecht: Th. van Ackersdijck and G. van Zijll. [[1648 available online](https://books.google.nl/books?id=pSVAAAAAcAAJ&dq;).]
+[^henricus-regius-1648]: 1648\. *Brevis explicatio mentis humanae, sive animae rationalis: ubi explicatur, quid sit, & quid esse possit*, Utrecht: Th. van Ackersdijck and G. van Zijll. [[1648 available online](https://books.google.nl/books?id=pSVAAAAAcAAJ&dq;).]
 
-[^henricus-regius-1650]: 1650. *De Affectibus animi dissertatio*, Utrecht: Th. van Ackersdijck. [[1650 available online](https://dspace.library.uu.nl/handle/1874/31212).]
+[^henricus-regius-1650]: 1650\. *De Affectibus animi dissertatio*, Utrecht: Th. van Ackersdijck. [[1650 available online](https://dspace.library.uu.nl/handle/1874/31212).]
 
-[^henricus-regius-1654]: 1654. *Philosophia naturalis*, Amsterdam: L. Elsevier (2ⁿᵈ enlarged edn. of Regius 1646). [[1654 available online](https://books.google.nl/books?id=9Pe8qthjUbYC&hl;).]
+[^henricus-regius-1654]: 1654\. *Philosophia naturalis*, Amsterdam: L. Elsevier (2ⁿᵈ enlarged edn. of Regius 1646). [[1654 available online](https://books.google.nl/books?id=9Pe8qthjUbYC&hl;).]
 
-[^henricus-regius-1657]: 1657. *Brevis explicatio mentis humanae, sive animae rationalis: antea publico examini proposita, et deinde operâ Henrici Regii Ultrajectini nonnihil dilucidata, et à notis Cartesii vindicata*, Utrecht: Th. van Ackersdijck and G. van Zijll (2ⁿᵈ enlarged edn. of Regius 1648). [[1657 available online](https://dspace.library.uu.nl/handle/1874/10155).]
+[^henricus-regius-1657]: 1657\. *Brevis explicatio mentis humanae, sive animae rationalis: antea publico examini proposita, et deinde operâ Henrici Regii Ultrajectini nonnihil dilucidata, et à notis Cartesii vindicata*, Utrecht: Th. van Ackersdijck and G. van Zijll (2ⁿᵈ enlarged edn. of Regius 1648). [[1657 available online](https://dspace.library.uu.nl/handle/1874/10155).]
 
 [^henricus-regius-1661a]: 1661a. *Philosophia naturalis*, Amsterdam: L. and D. Elsevier (3ʳᵈ edn. of Regius 1646). [[1661a available online](https://books.google.nl/books?id=QeskK1D8tToC&hl;).]
 
 [^henricus-regius-1661b]: 1661b. *Epistola Henrici Regii ad V. Cl. Clerselierum JCtum Parisiensem*, Utrecht: Th. van Ackersdijck and G. van Zijll. [[1661b available online](https://dspace.library.uu.nl/handle/1874/10156).]
 
-[^henricus-regius-1687]: 1687. *Philosophie naturelle*, Utrecht: R. van Zyll (French translation of Regius 1661a). [[1687 available online](https://dspace.library.uu.nl/handle/1874/31207).]
+[^henricus-regius-1687]: 1687\. *Philosophie naturelle*, Utrecht: R. van Zyll (French translation of Regius 1661a). [[1687 available online](https://dspace.library.uu.nl/handle/1874/31207).]
 
 [^see-2002]: See also Erik-Jan Bos (ed.), *The Correspondence between Descartes and Henricus Regius*, Utrecht: ZENO, The Leiden-Utrecht Research Institute of Philosophy, 2002. This includes significant changes to the correspondence as published in Descartes 1964–76. [[Bos (ed.) 2002 available online](https://dspace.library.uu.nl/handle/1874/88).]
 

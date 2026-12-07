@@ -221,7 +221,7 @@ Traditionally salespersons have not viewed their obligations of beneficence in t
 
 [^egonsson-1999]: Egonsson, Dan, 1999, “Local Solidarity,” *Ethical Theory and Moral Practice*, 2: 149–58.
 
-[^epstein-2018]: Epstein, Richard A., 2018, “[Libertarian Paternalism Is a Nice Phrase for Controlling People](http://thefederalist.com/2018/04/26/libertarian-paternalism-nice-phrase-controlling-people/),” *The Federalist*, available at http://thefederalist.com/2018/04/26/libertarian-paternalism-nice-phrase-controlling-people/ (accessed August 18, 2018), an article reprinted from *Defining Ideas*, a Hoover Institution Journal.
+[^epstein-2018]: Epstein, Richard A., 2018, “[Libertarian Paternalism Is a Nice Phrase for Controlling People](http://thefederalist.com/2018/04/26/libertarian-paternalism-nice-phrase-controlling-people/),” *The Federalist*, available at <http://thefederalist.com/2018/04/26/libertarian-paternalism-nice-phrase-controlling-people/> (accessed August 18, 2018), an article reprinted from *Defining Ideas*, a Hoover Institution Journal.
 
 [^feinberg-1988]: Feinberg, Joel, 1988, *The Moral Limits of the Criminal Law*, 4 volumes, New York: Oxford University Press.
 
@@ -281,11 +281,11 @@ Traditionally salespersons have not viewed their obligations of beneficence in t
 
 [^nussbaum-1993]: Nussbaum, Martha C., and Amartya Sen (eds.), 1993, *The Quality of Life*, Oxford: Clarendon Press.
 
-[^pellegrino-1987]: Pellegrino, Edmund D., and David C. Thomasma, 1987, “The Conflict between Autonomy and Beneficence in Medical Ethics: Proposal for a Resolution,” *Journal of Contemporary Health Law & Policy,* 3, available at http://scholarship.law.edu/jchlp/vol3/iss1/7 (accessed August 20, 2018).
+[^pellegrino-1987]: Pellegrino, Edmund D., and David C. Thomasma, 1987, “The Conflict between Autonomy and Beneficence in Medical Ethics: Proposal for a Resolution,” *Journal of Contemporary Health Law & Policy,* 3, available at <http://scholarship.law.edu/jchlp/vol3/iss1/7> (accessed August 20, 2018).
 
 [^pellegrino-1988]: –––, 1988, *For the Patient’s Good: The Restoration of Beneficence in Health Care*, New York: Oxford University Press.
 
-[^pellegrino-1987-2]: –––, 1987, “The Conflict between Autonomy and Beneficence in Medical Ethics: Proposal for a Resolution,” *Journal of Contemporary Health Law & Policy,* 3, available at http://scholarship.law.edu/jchlp/vol3/iss1/7 (accessed August 20, 2018).
+[^pellegrino-1987-2]: –––, 1987, “The Conflict between Autonomy and Beneficence in Medical Ethics: Proposal for a Resolution,” *Journal of Contemporary Health Law & Policy,* 3, available at <http://scholarship.law.edu/jchlp/vol3/iss1/7> (accessed August 20, 2018).
 
 [^pellegrino-1994]: Pellegrino, Edmund, 1994, “The Four Principles and The Doctor-Patient Relationship: The Need For A Better Linkage.” In *Principles of Health Care Ethics*, R. Gillon (ed.), 1ˢᵗ ed. London: John Wiley & Sons.
 

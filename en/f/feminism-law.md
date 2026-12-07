@@ -86,7 +86,7 @@ Beyond equal citizenship, feminist jurisprudence also criticizes legal or politi
 
 ### 2.2 Marriage
 
-Nowhere than in marriage is the legal bias towards the status quo more apparent, yet many jurisdictions across the globe now recognize same sex marriage. Since Denmark first instantiated legal rights for same sex partnerships in 1989 and the Netherlands legalized same-sex marriages in 2001, thirty-six countries have implemented full marriage equality. The United States became a part of this group in 2015, *Obergefell v. Hodges*, 576 US 644 (2015). Recognition of marriage equality, however, is not the same as recognition of equality in other respects. In many US jurisdictions, for example, legal protection for marriage equality does not extend to protection against adverse decisions by employers, evictions, or refusals of service by other private actors, *303 Creative LLC v. Elenis*, 600 U.S. __ (2023).
+Nowhere than in marriage is the legal bias towards the status quo more apparent, yet many jurisdictions across the globe now recognize same sex marriage. Since Denmark first instantiated legal rights for same sex partnerships in 1989 and the Netherlands legalized same-sex marriages in 2001, thirty-six countries have implemented full marriage equality. The United States became a part of this group in 2015, *Obergefell v. Hodges*, 576 US 644 (2015). Recognition of marriage equality, however, is not the same as recognition of equality in other respects. In many US jurisdictions, for example, legal protection for marriage equality does not extend to protection against adverse decisions by employers, evictions, or refusals of service by other private actors, *303 Creative LLC v. Elenis*, 600 U.S. \_\_ (2023).
 
 Support for marriage equality has been criticized by feminists who argue that marriage itself is a fundamentally inegalitarian institution. Critics urge that marriage itself must be rethought if gendered inequalities are to be overcome (Brake 2012)[^brake-2012]. Valorizing marriage also potentially harms those whose relationships take other, less valued forms, such as asexual relationships, polyamorous relationships, or care networks (Brake 2012)[^brake-2012]. People in these other relationship structures will not have the advantage of legal entitlements such as retirement income or child custody if they are dependent on marriage.
 
@@ -420,7 +420,7 @@ As of 2025, this entry is solely authored by Leslie Francis. Earlier versions we
 
 [^nedelsky-2012]: Nedelsky, Jennifer, 2012, *Law’s Relations: A Relational Theory of Self, Autonomy, and Law*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780195147964.001.0001
 
-[^oecd-2024]: OECD, 2024, PF2.1. Parental leave systems, 11 March 2024. [[ OECD 2024 available online](https://www.oecd.org/els/soc/PF2_1_Parental_leave_systems.pdf)]
+[^oecd-2024]: OECD, 2024, PF2.1. Parental leave systems, 11 March 2024. [[OECD 2024 available online](https://www.oecd.org/els/soc/PF2_1_Parental_leave_systems.pdf)]
 
 [^otto-2005]: Otto, Dianne, 2005, “Disconcerting ‘Masculinities’ : Reinventing the Gendered Subject(s) of International Human Rights Law”, in Buss and Manji 2005: ch. 6.
 

@@ -86,16 +86,16 @@ To summarise: to prove $\neg p$, we may, and normally do, assume $p$ and derive 
 We turn now to intuitionistic logic in practice. What sort of things are we looking for if we are serious about developing mathematics in such a way that when a theorem asserts the existence of an object $x$ with a property $P(x)$, then the proof of the theorem embodies algorithms for constructing $x$ and for demonstrating, by whatever calculations are necessary, that $x$ has the property $P(x)$. Here are some examples of theorems, each followed by an informal description of the requirements for its constructive proof.
 
 1. For each real number $x$, either $x = 0$ or $x \ne 0$. *Proof requirement*: An algorithm which, applied to a given real number $x$, decides whether $x = 0$ or $x \ne 0$. Note that, in order to make this decision, the algorithm might use not only the data describing $x$ but also the data showing that $x$ is actually a real number.
-2. Each nonempty subset $S$ of $\bR$ *that is bounded above has a least upper bound*. *Proof requirement*: An algorithm which, applied to a set $S$ of real numbers, a member $s$ of $S$, and an upper bound for $S$,
-3. computes an object $b$ and shows that $b$ is a real number;
-4. shows that $x \le b$ for each $x \in S$; and
-5. given a real number $b' \lt b$, computes an element $x$ of $S$ such that $x \gt b'$.
-6. If $f$ is a continuous real-valued mapping on the closed interval $[0,1]$ such that $f(0)\cdot f(1) \lt 0$, then there exists $x$ such that $0 \lt x \lt 1$ and $f(x) = 0$. *Proof requirement*: An algorithm which, applied to the function $f$, a modulus of continuity for $f$, and the values $f(0)$ and $f(1)$,
-7. computes an object $x$ and shows that $x$ is a real number between 0 and 1; and
-8. shows that $f(x) = 0$.
-9. If $f$ is a continuous real-valued mapping on the closed interval $[0,1]$ such that $f(0)\cdot f(1) \lt 0$, then for each $\varepsilon \gt 0$ there exists $x$ such that $0 \lt x \lt 1$ and $\abs{f(x)} \lt \varepsilon$. *Proof requirement*: An algorithm which, applied to the function $f$, a modulus of continuity for $f$, the values $f(0)$ and $f(1)$, and a positive number *ε*,
-10. computes an object $x$ and shows that $x$ is a real number between 0 and 1; and
-11. shows that $\abs{f(x)} \lt \varepsilon$.
+1. Each nonempty subset $S$ of $\bR$ *that is bounded above has a least upper bound*. *Proof requirement*: An algorithm which, applied to a set $S$ of real numbers, a member $s$ of $S$, and an upper bound for $S$,
+1. computes an object $b$ and shows that $b$ is a real number;
+1. shows that $x \le b$ for each $x \in S$; and
+1. given a real number $b' \lt b$, computes an element $x$ of $S$ such that $x \gt b'$.
+1. If $f$ is a continuous real-valued mapping on the closed interval $[0,1]$ such that $f(0)\cdot f(1) \lt 0$, then there exists $x$ such that $0 \lt x \lt 1$ and $f(x) = 0$. *Proof requirement*: An algorithm which, applied to the function $f$, a modulus of continuity for $f$, and the values $f(0)$ and $f(1)$,
+1. computes an object $x$ and shows that $x$ is a real number between 0 and 1; and
+1. shows that $f(x) = 0$.
+1. If $f$ is a continuous real-valued mapping on the closed interval $[0,1]$ such that $f(0)\cdot f(1) \lt 0$, then for each $\varepsilon \gt 0$ there exists $x$ such that $0 \lt x \lt 1$ and $\abs{f(x)} \lt \varepsilon$. *Proof requirement*: An algorithm which, applied to the function $f$, a modulus of continuity for $f$, the values $f(0)$ and $f(1)$, and a positive number *ε*,
+1. computes an object $x$ and shows that $x$ is a real number between 0 and 1; and
+1. shows that $\abs{f(x)} \lt \varepsilon$.
 
 We already have reasons for doubting that (A) has a constructive proof. If the proof requirements for (B) can be fulfilled, then, given any mathematical statement $P$, we can apply our proof of (B) to compute a rational approximation $z$ to the supremum *σ* of the set
 
@@ -234,8 +234,9 @@ It is remarkable what can be deduced cleanly and quickly using this principle. F
 
 > There is a total function $f : \bN \times \bN \rightarrow \{0,1\}$ such that
 >
-> - for each $m$ there exists at most one $n$ such that $f(m,n) = 1$; and
-> - for each total function $f : \bN \rightarrow \{0,1\}$, there exist $m,k$ in $\bN$ such that $f(m,2k+f(m)) = 1$.
+>
+> * for each $m$ there exists at most one $n$ such that $f(m,n) = 1$; and
+> * for each total function $f : \bN \rightarrow \{0,1\}$, there exist $m,k$ in $\bN$ such that $f(m,2k+f(m)) = 1$.
 
 Of more interest, however, are results such as the following within RUSS.
 
@@ -542,7 +543,7 @@ For further information about the state of modern constructive mathematics, we r
 * [Coq](https://en.wikipedia.org/wiki/Coq), entry in Wikipedia.
 * [James Dent’s Diagram](https://docs.zoho.com/file/3rxha57eec879e68f420c810738a9e966f4e9).
 * Bauer, A., 2005, “[Realizability as the connection between computable and constructive mathematics](http://math.andrej.com/2005/08/23/realizability-as-the-connection-between-computable-and-constructive-mathematics/)”.
-* Veldman, W., 2014, “[Brouwer’s Fan Theorem as an Axiom and as a Contrast to Kleene’s Alternative](https://arxiv.org/abs/1106.2738)”, arxiv:1106.2738https://arxiv.org/abs/1106.2738.
+* Veldman, W., 2014, “[Brouwer’s Fan Theorem as an Axiom and as a Contrast to Kleene’s Alternative](https://arxiv.org/abs/1106.2738)”, arxiv:1106.2738<https://arxiv.org/abs/1106.2738.>
 
 ## Related Entries
 

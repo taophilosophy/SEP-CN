@@ -9,12 +9,12 @@ So much of what we know about the world, e.g., history, science, politics, one a
 To this end, a lot (but certainly not all) of the interest in the epistemology of testimony has centered on the following questions:
 
 1. Is testimony a basic source of justification, or can testimonial justification be reduced to a combination of other epistemic sources, e.g., perception, memory, and inference?
-2. Can testimony generate knowledge, or can it merely transmit it?
-3. When one acquires testimonial justification, is one’s belief justified by evidence, or by something else, e.g., non-evidential assurances?
-4. Should testimonial justification be understood individualistically (in the sense that one’s testimonial justification depends entirely on factors having to do with one’s self), or should it be understood anti-individualistically (in the sense that one’s testimonial justification depends at least in part on factors having to do with the speaker)?
-5. How should we understand the difference between expert and novice testimony?
-6. Do groups testify? And if so, how can we learn from a group’s say-so?
-7. What is testimony itself?
+1. Can testimony generate knowledge, or can it merely transmit it?
+1. When one acquires testimonial justification, is one’s belief justified by evidence, or by something else, e.g., non-evidential assurances?
+1. Should testimonial justification be understood individualistically (in the sense that one’s testimonial justification depends entirely on factors having to do with one’s self), or should it be understood anti-individualistically (in the sense that one’s testimonial justification depends at least in part on factors having to do with the speaker)?
+1. How should we understand the difference between expert and novice testimony?
+1. Do groups testify? And if so, how can we learn from a group’s say-so?
+1. What is testimony itself?
 
 The aim of this article is to provide an overview of the major debates surrounding these issues.
 
@@ -49,8 +49,8 @@ Now, while all Reductionists endorse Positive Reasons, there is disagreement ove
 According to Global Reductionism, in order to be justified in accepting a speaker’s testimony, you need to have positive reasons for believing that testimony is generally reliable, i.e., that accepting the reports of others is a reliable way of forming true beliefs. For instance, suppose that your friend tells you that he got a puppy. Global Reductionists maintain that you are only justified in accepting this report if you have positive reasons that support inferences like the following:
 
 1. My friend said that he got a puppy.
-2. Relying on testimony is generally a reliable way to form true beliefs, i.e., most people tend to say true things.
-3. Therefore, my friend got a puppy.
+1. Relying on testimony is generally a reliable way to form true beliefs, i.e., most people tend to say true things.
+1. Therefore, my friend got a puppy.
 
 It is in this sense that Global Reductionists think that testimonial justification can be reduced to a combination of perceptual, memorial, and inferential justification. That is, testimonial justification can be reduced to a combination of other epistemic sources because it only involves you (i) perceiving that the speaker made an utterance (ii) remembering that when people have told you things in the past, they turned out to be right most of the time and (iii) inferring on this basis that what you were told on this occasion is likely to be true.
 
@@ -65,8 +65,8 @@ To see the third worry with Global Reductionism, notice that Global Reductionist
 According to Local Reductionism, in order to be justified in accepting a speaker’s testimony, the hearer needs to have non-testimonially based reasons for thinking that the speaker in question is a reliable testifier on this occasion (as opposed to having positive reasons for thinking that testimony in general is reliable). For instance, suppose your friend tells you that he got a puppy and that you make the following inference:
 
 1. My friend said that he got a puppy
-2. My friend usually speaks the truth (especially when they are in contexts like these and when they are reporting about things in this domain, e.g., things having to do with getting new pets).
-3. Therefore, my friend got a puppy.
+1. My friend usually speaks the truth (especially when they are in contexts like these and when they are reporting about things in this domain, e.g., things having to do with getting new pets).
+1. Therefore, my friend got a puppy.
 
 Local Reductionists maintain that you are only justified in accepting what you are told on this occasion if you have non-testimonially based reasons that support (1) and (2). For instance, perhaps you know that your friend usually speaks the truth about these sorts of things because you have known them for a long time. Or perhaps it is because you know that, generally speaking, anyone who takes the time to talk to you about their pets is probably telling the truth. Or perhaps it is because you know that when you ask people about their pets in this kind of context, it is highly likely that you will get an honest answer.
 
@@ -124,9 +124,11 @@ According to the Transmission View, testimonial knowledge can only be transmitte
 
 > **TV-S**: For every speaker, *A*, and hearer, *B*, if
 >
+>
 > 1. *A* knows that *p*,
-> 2. *B* comes to believe that *p* on the basis of *A*’s testimony and
-> 3. *B* has no undefeated defeaters for believing that *p*, then *B* comes to know that *p* too.
+> 1. *B* comes to believe that *p* on the basis of *A*’s testimony and
+> 1. *B* has no undefeated defeaters for believing that *p*, then *B* comes to know that *p* too.
+>
 >
 > (See Austin 1946 [1979]; Welbourne 1979, 1981, 1986, 1994; Evans 1982; E. Fricker 1987; Coady 1992; McDowell 1994; Adler 1996, 2002; Owens 2000, 2006; Burge 1993; Williamson 1996, 2000; and Audi 1997)[^adler-1996][^adler-2002][^audi-1997][^austin-1946][^burge-1993][^coady-1992][^evans-1982][^fricker-1987][^mcdowell-1994][^owens-2000][^owens-2006][^welbourne-1979][^welbourne-1981][^welbourne-1986][^welbourne-1994][^williamson-1996][^williamson-2000].
 >
@@ -214,10 +216,11 @@ First, proponents of the Assurance View maintain that the speech act of *telling
 
 > Telling: *S* tells *A* that *p* iff
 >
+>
 > 1. *A* recognizes that *S*, in asserting that *p*, intends:
-> 2. that *A* gain access to an epistemic reason to believe that *p*,
-> 3. that *A* recognize *S*’s (ii)-intention, and
-> 4. that *A* gain access to the epistemic reason to believe that *p* as a direct result of *A*’s recognition of *S*’s (ii)-intention (Hinchman 2005: 567)[^hinchman-2005].
+> 1. that *A* gain access to an epistemic reason to believe that *p*,
+> 1. that *A* recognize *S*’s (ii)-intention, and
+> 1. that *A* gain access to the epistemic reason to believe that *p* as a direct result of *A*’s recognition of *S*’s (ii)-intention (Hinchman 2005: 567)[^hinchman-2005].
 
 The idea is that when your friend testifies to you that the ice cream shop is open (= *p*), they are not merely uttering something; rather, they are *telling* you that *p*. And by telling you that *p*, they are thereby *assuring* you that this really is the case.[^note-13]
 
@@ -321,15 +324,15 @@ Before moving on, it is worth noting that while we have been focusing on testimo
 
 Here is a conversation that we might have:
 
-> - You: This plant is Pacific Poison Oak. Don’t touch it!
-> - Me: How do you know that?
-> - You: Suneet told me. He lives in this area a knows a little bit about plants.
+> * You: This plant is Pacific Poison Oak. Don’t touch it!
+> * Me: How do you know that?
+> * You: Suneet told me. He lives in this area a knows a little bit about plants.
 
 And here is another:
 
-> - You: This plant is Pacific Poison Oak. Don’t touch it!
-> - Me: How do you know that?
-> - You: Margae told me. She has a PhD in plant biology and studies this plant in particular.
+> * You: This plant is Pacific Poison Oak. Don’t touch it!
+> * Me: How do you know that?
+> * You: Margae told me. She has a PhD in plant biology and studies this plant in particular.
 
 In both cases you have acquired testimonial knowledge. But in the second case it seems like your belief is better off, epistemically speaking. This is because in the first case your belief is based on the testimony of a layman who is somewhat knowledgeable about the topic at hand, whereas in the second case your belief is based on the testimony of an *epistemic authority* (or, someone who is both your epistemic superior and an expert about the domain in question). (See Zagzebski 2012; Jäger 2016; Croce 2018; and Constantin & Grundmann 2020 for more on how the notion of an epistemic authority should be understood.)[^constantin-2020][^croce-2018][^jäger-2016][^zagzebski-2012]
 

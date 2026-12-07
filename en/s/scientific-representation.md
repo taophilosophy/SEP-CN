@@ -12,7 +12,7 @@ In most general terms, any representation that is the product of a scientific en
 
 The first thing that strikes the novice in the debate about scientific representation is that there seems to be little agreement about what the problem is. Different authors frame the problem of scientific representation in different ways, and eventually they examine different issues. So a discussion of scientific representation has to begin with a clarification of the problem itself. Reviewing the literature on the subject leads us to the conclusion that there is no such thing as *the* problem of scientific representation—in fact, there are at least five different problems concerning scientific representation (Frigg and Nguyen 2020: ch. 1)[^frigg-2020][^nguyen-2020]. In this section we formulate these problems and articulate five conditions of adequacy that every account of scientific representation has to satisfy.
 
-The first problem is: what turns something into a scientific representation of something else? It has become customary to phrase this problem in terms of necessary and sufficient conditions and ask: what fills the blank in “$S$ is a scientific representation of $T$ iff ___”, where “$S$” stands for the object doing the representing and “$T$” for “target system”, the part or aspect of the world the representation is about?[^note-1] Let us call this the *Scientific Representation Problem* (or *SR-Problem* for short).
+The first problem is: what turns something into a scientific representation of something else? It has become customary to phrase this problem in terms of necessary and sufficient conditions and ask: what fills the blank in “$S$ is a scientific representation of $T$ iff \_\_\_”, where “$S$” stands for the object doing the representing and “$T$” for “target system”, the part or aspect of the world the representation is about?[^note-1] Let us call this the *Scientific Representation Problem* (or *SR-Problem* for short).
 
 A number of contributors to the debate have emphasised that scientific representation is an intentional concept, depending on factors such as a user’s intentions, purposes and objectives, contextual standards of accuracy, intended audiences, and community practices (see, for instance, Boesch 2017; Giere 2010; Mäki 2011; Suárez 2004; and van Fraassen 2008)[^boesch-2017][^giere-2010][^mäki-2011][^suárez-2004][^fraassen-2008]. We will discuss these in detail below. At this point it needs to be emphasised that framing the problem in terms of a biconditional does not preclude such factors to be part of the analysis. The blank can be filled with a $(n+2)$-ary relation $C(S, T, x_1, \ldots, x_n)$ ($C$ for “constitutes”), where $n \ge 0$ is a natural number and the $x_i$ are factors such as intentions and purposes.
 
@@ -22,7 +22,7 @@ Unfortunately this condition does not constrain answers sufficiently because any
 
 Callender and Cohen voice scepticism about there being a solution to this problem and suggest that the distinction between scientific and non-scientific representations is circumstantial (2006: 83): scientific representations are representations that are used or developed by someone who is a scientist. Other authors do not explicitly discuss the representational demarcation problem, but stances similar to Callender and Cohen’s are implicit in any approach that analyses scientific representation alongside other kinds of representation. Elgin (2010)[^elgin-2010], French (2003)[^french-2003], Frigg (2006)[^frigg-2006], Hughes (1997)[^hughes-1997], Suárez (2004)[^suárez-2004], and van Fraassen (2008)[^fraassen-2008], for instance, all draw parallels between scientific and pictorial representation, which would make little sense if pictorial and scientific representation were categorically different.
 
-Those who reject the notion that there is an essential difference between scientific and non-scientific representation can follow a suggestion of Contessa’s (2007)[^contessa-2007] and broaden the scope of the investigation. Rather than analysing scientific representation, they can analyse the broader category of *epistemic representation*. This category comprises scientific representations, but it also includes other representations that allow for surrogative reasoning. The task then becomes to fill the blank in “$S$ is an epistemic representation of $T$ iff ___”. We call this the *Epistemic Representation Problem* (*ER-Problem*, for short), and the biconditional the *ER-Scheme*. So one can say that the ER-Problem is to fill the blank in the ER-Scheme.
+Those who reject the notion that there is an essential difference between scientific and non-scientific representation can follow a suggestion of Contessa’s (2007)[^contessa-2007] and broaden the scope of the investigation. Rather than analysing scientific representation, they can analyse the broader category of *epistemic representation*. This category comprises scientific representations, but it also includes other representations that allow for surrogative reasoning. The task then becomes to fill the blank in “$S$ is an epistemic representation of $T$ iff \_\_\_”. We call this the *Epistemic Representation Problem* (*ER-Problem*, for short), and the biconditional the *ER-Scheme*. So one can say that the ER-Problem is to fill the blank in the ER-Scheme.
 
 Not all representations are of the same kind, not even if we restrict our attention to scientific representations (assuming they are found to be relevantly different to non-scientific epistemic representations). An X-ray photograph represents an ankle joint in a different way than a biomechanical model, a mercury thermometer represents the temperature of a gas in a different way than statistical mechanics does, and chemical theory represents a C60 fullerene in different way that an electron-microscope image of the molecule. Even when restricting attention to the same kind of representation, there are important differences: Weizsäcker’s liquid drop model, for instance, represents the nucleus of an atom in a manner that seems to be different from the one of the shell model, and an electric circuit model represents the brain function in a different way than a neural network model. In brief, there seem to be different representational styles. This raises the question: what styles are there and how can they be characterised?[^note-3] We call this the *Problem of Style*.[^note-4] There is no expectation that a *complete* list of styles be provided in response. Indeed, it is unlikely that such a list can ever be drawn up, and new styles will be invented as science progresses. For this reason a response to the problem of style will always be open-ended, providing a taxonomy of what is currently available while leaving room for later additions.
 
@@ -41,18 +41,18 @@ In answering the above questions one invariably runs up against a further proble
 In sum, a theory of scientific representation has to respond to the following issues:
 
 1. Address the *Representational Demarcation Problem* (the question how scientific representations differ from other kinds of representations).
-2. Those who demarcate scientific from non-scientific representations have to provide an answer to the *Scientific Representation Problem* (fill the blank in “$S$ is a scientific representation of $T$ iff ___”). Those who reject the representational demarcation problem can address the *Epistemic Representation Problem* (fill the blank in ER-Scheme: “$S$ is an epistemic representation of $T$ iff ___”).
-3. Respond to the *Problem of Style* (what styles are there and how can they be characterised?).
-4. Formulate *Standards of Accuracy* (how do we identify what constitutes an accurate representation?).
-5. Address the *Problem of Ontology* (what are the kind of objects that serve as representations?).
+1. Those who demarcate scientific from non-scientific representations have to provide an answer to the *Scientific Representation Problem* (fill the blank in “$S$ is a scientific representation of $T$ iff \_\_\_”). Those who reject the representational demarcation problem can address the *Epistemic Representation Problem* (fill the blank in ER-Scheme: “$S$ is an epistemic representation of $T$ iff \_\_\_”).
+1. Respond to the *Problem of Style* (what styles are there and how can they be characterised?).
+1. Formulate *Standards of Accuracy* (how do we identify what constitutes an accurate representation?).
+1. Address the *Problem of Ontology* (what are the kind of objects that serve as representations?).
 
 Any satisfactory answer to these five issues will have to meet the following five conditions of adequacy:
 
 1. *Surrogative Reasoning* (scientific representations allow us to generate hypotheses about their target systems).
-2. *Possibility of Misrepresentation* (if $S$ does not accurately represent $T$, then it is a misrepresentation but not a non-representation).
-3. *Targetless Models* (what are we to make of scientific representations that lack targets?).
-4. *Requirement of Directionality* (scientific representations are about their targets, but targets are not about their representations).
-5. *Applicability of Mathematics* (how does the mathematical apparatus used in some scientific representations latch onto the physical world).
+1. *Possibility of Misrepresentation* (if $S$ does not accurately represent $T$, then it is a misrepresentation but not a non-representation).
+1. *Targetless Models* (what are we to make of scientific representations that lack targets?).
+1. *Requirement of Directionality* (scientific representations are about their targets, but targets are not about their representations).
+1. *Applicability of Mathematics* (how does the mathematical apparatus used in some scientific representations latch onto the physical world).
 
 Listing the problems in this way is not to say that these are separate and unrelated issues. This division is analytical, not factual. It serves to structure the discussion and to assess proposals; it does not imply that an answer to one of these questions can be dissociated from what stance we take on the other issues.
 
@@ -307,9 +307,9 @@ Gathering the various pieces together leads to the following account of represen
 DEKI: Let $M = \langle X, I \rangle$ be a model, where $X$ is an object and $I$ an interpretation. Let $T$ be the target system. $M$ represents $T$ as $Z$ iff all of the following conditions are satisfied:
 
 1. $M$ denotes $T$.
-2. $M$ exemplifies $Z$-properties $P_1, \ldots , P_n$.
-3. $M$ comes with key $K$ associating the set $\{P_1, \ldots , P_n\}$ with a (possibly identical) set of properties $\{Q_1, \ldots , Q_m\}$.
-4. $M$ imputes at least one of the properties $Q_1, \ldots , Q_m$ to $T$.
+1. $M$ exemplifies $Z$-properties $P_1, \ldots , P_n$.
+1. $M$ comes with key $K$ associating the set $\{P_1, \ldots , P_n\}$ with a (possibly identical) set of properties $\{Q_1, \ldots , Q_m\}$.
+1. $M$ imputes at least one of the properties $Q_1, \ldots , Q_m$ to $T$.
 
 $M$ is a scientific representation of $T$ iff $M$ represents $T$ as $Z$ as defined in (i)–(iv).
 

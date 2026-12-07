@@ -21,8 +21,8 @@ In what follows, we provide a definition of Turing machines that stays quite clo
 The machine is an automatic machine ($a$-machine) which means that at any given moment, the behavior of the machine is completely determined by the current state and symbol (called the *configuration*) being scanned. This is the so-called *determinacy condition* (Section 3). These *a*-machines are contrasted with the so-called choice machines for which the next state depends on the decision of an external device or operator (Turing 1936–7: 232)[^turing-1936]. A Turing machine is capable of three types of action:
 
 1. Print $S_i$, move one square to the left (*L*) and go to state $q_{j}$
-2. Print $S_i$, move one square to the right (*R*) and go to state $q_{j}$
-3. Print $S_i$, do not move (*N*) and go to state $q_{j}$
+1. Print $S_i$, move one square to the right (*R*) and go to state $q_{j}$
+1. Print $S_i$, do not move (*N*) and go to state $q_{j}$
 
 The ‘program’ of a Turing machine can then be written as a finite set of quintuples of the form:
 
@@ -57,9 +57,9 @@ It was however proven by Turing that **PRINT?** is not Turing computable and so 
 While the uncomputability of **PRINT?** plays a central role in Post’s proof, Post believed that Turing’s proof of that was affected by the “spurious Turing convention” (Post 1947: 9)[^post-1947], viz. the system of *F* and *E*-squares. Thus, Post introduced a modified version of the Turing machine. The most important differences between Post’s and Turing’s definition are:
 
 1. Post’s Turing machine, when in a given state, either prints or moves and so its transition rules are more ‘atomic’ (it does not have the composite operation of moving and printing). This results in the quadruple notation of Turing machines, where each quadruple is in one of the three forms of Table 3: Table 3: Post’s Quadruple notation $$ \begin{aligned}\hline & q_iS_jS_{i,j}q_{i,j}\\ & q_iS_jLq_{i,j}\\ & q_iS_jRq_{i,j}\\\hline \end{aligned} $$
-2. Post’s Turing machine has only one kind of symbol and so does not rely on the Turing system of *F* and *E*-squares.
-3. Post’s Turing machine has a two-way infinite tape.
-4. Post’s Turing machine halts when it reaches a state for which no actions are defined.
+1. Post’s Turing machine has only one kind of symbol and so does not rely on the Turing system of *F* and *E*-squares.
+1. Post’s Turing machine has a two-way infinite tape.
+1. Post’s Turing machine halts when it reaches a state for which no actions are defined.
 
 Note that Post’s reformulation of the Turing machine is much rooted in (Post 1936)[^post-1936]. That short paper introduced a formalism that is almost identical to Turing’s machines. However, unlike Turing, Post did not focus on the computation of real numbers but on a formalism to define solvability. This explains why Post needed a halting state, unlike Turing.
 
@@ -137,7 +137,7 @@ Table 4 gives the transition table of a Turing machine $T_{\textrm{Add}_2}$ whic
 
 The idea of doing an addition with Turing machines when using unary representation is to shift the leftmost number *n* one square to the right. This is achieved by erasing the leftmost 1 of the $n +1$ 1s (this is done in state $q_1$) and then setting the 0 between the $n+1$ and $m+1$ 1s to 1 (state $q_2$). We then have $n + m + 2$ 1s on the tape and so we still need to erase one additional 1. This is done by erasing the leftmost 1 (states $q_3$ and $q_4$). Figure 4 shows this computation for $3 + 4$.
 
-![an animated Turing machine: link to extended description below ](../assets/turing-machine/tm1.svg)
+![an animated Turing machine: link to extended description below](../assets/turing-machine/tm1.svg)
 
 *Figure 4:* The computation of $3+4$ by $T_{\textrm{Add}_2}$ (The animation can be started by clicking on the picture and then using the left and right arrows to move through it.) A full simulation, with the possibility of changing the input and the behavior, can be found [here](https://www.turingmachine.io/?import-gist=9d3685d569594da278897b7c1f1f488c) [An extended description of figure 4 is in the supplement.]
 
@@ -265,11 +265,11 @@ Using the basic functions COPY, REPLACE and COMPARE, Turing constructs a univers
 
 Below is an outline of the universal Turing machine indicating how these basic functions indeed allow for the construction of a Turing machine which can emulate the behavior of any other Turing machine. It is assumed that upon initialization, *U* has on its tape the S.D. of some Turing machine $T_n$. Remember that Turing uses the system of alternating *F* and *E*-squares and so, for instance, the S.D. of $T_{\textrm{Simple}}$ will be written on the tape of *U* as:
 
-;_*D*_*A*_*D*_*D*_*R*_*D*_*A*_*A*_*;*_*D*_*A*_*D*_*C*_*D*_*R*_*D*_*A*_*A*_*;*_*D*_*A*_*A*_*D*_*D*_*C*_*R*_*D*_*A*_*;*_*D*_*A*_*A*_*D*_*C*_*D*_*C*_*R*_*D*_*A*_
+;\_*D*\_*A*\_*D*\_*D*\_*R*\_*D*\_*A*\_*A*\_*;*\_*D*\_*A*\_*D*\_*C*\_*D*\_*R*\_*D*\_*A*\_*A*\_*;*\_*D*\_*A*\_*A*\_*D*\_*D*\_*C*\_*R*\_*D*\_*A*\_*;*\_*D*\_*A*\_*A*\_*D*\_*C*\_*D*\_*C*\_*R*\_*D*\_*A*\_
 
-where “_” indicates an unmarked *E*-square.
+where “\_” indicates an unmarked *E*-square.
 
-* INIT: To the right of the rightmost quintuple of *T*_*n*, *U* prints ::_:_*D*_*A*_, where _ indicates an unmarked *E*-square.
+* INIT: To the right of the rightmost quintuple of *T*\_*n*, *U* prints ::\_:\_*D*\_*A*\_, where _ indicates an unmarked *E*-square.
 * FIND_NEXT_STATE: The machine first marks (1) with *y* the configuration $q_{CC,i}S_{CC,j}$ of the rightmost (and so last) complete configuration computed by *U* in the *B* part of the tape and (2) with *x* the configuration $q_{q,m}S_{q,n}$ of the leftmost quintuple which is not preceded by a marked (with the letter *z*) semicolon in the *A* part of the tape. The two configurations are compared. If they are identical, the machine moves to MARK_OPERATIONS, if not, it marks the semicolon preceding $q_{q,m}S_{q,n}$ with *z* and goes to FIND_NEXT_STATE. This is easily achieved using the function COMPARE_ALL which means that, whatever the outcome of the comparison, the marks *x* and *y* will be erased. For instance, suppose that $T_n = T_{\textrm{Simple}}$ and that the last complete configuration of $T_{\textrm{Simple}}$ as computed by *U* is: $$\tag{1} \label{CC_univ} :\_\underbrace{D\_}_{S_0}\underbrace{D\_C\_}_{S_1}\underbrace{D\_}_{S_0}\textcolor{Sienna}{\underbrace{D\_A\_A\_}_{q_{2}}\underbrace{D\_}_{S_0}} $$ Then *U* will move to region *A* and determine that the corresponding quintuple is: $$\tag{2}\label{quint_univ} \textcolor{Sienna}{\underbrace{D\_A\_A\_}_{q_{2}}\underbrace{D\_}_{S_{0}}}\underbrace{D\_C\_}_{S_1}\underbrace{R\_}\underbrace{D\_A\_}_{q_1}$$
 * MARK_OPERATIONS: The machine *U* marks the operations that it needs to execute in order to compute the next complete configuration of $T_n$. The printing and move (L,R, N) operations are marked with *u* and the next state with *y*. All marks *z* are erased. Continuing with our example, *U* will mark (2) as follows: $$D\_A\_A\_D\_\textcolor{DarkOrchid}{DuCuRu}\textcolor{green}{DyAy}$$
 * MARK_COMPCONFIG: The last complete configuration of $T_n$ as computed by *U* is marked into four regions: the configuration $q_{CC,i}S_{CC,j}$ itself is left unmarked; the symbol just preceding it is marked with an *x* and the remaining symbols to the left or marked with *v*. Finally, all symbols to the right, if any, are marked with *w* and a “:” is printed to the right of the rightmost symbol in order to indicate the beginning of the next complete configuration of $T_n$ to be computed by *U*. Continuing with our example, (1) will be marked as follows by *U*: $$\textcolor{Crimson}{\underbrace{Dv}_{S_0}\underbrace{DvCv}_{S_1}}\textcolor{blue}{\underbrace{Dx}_{S_0}}\underbrace{D\_A\_A\_}_{q_2}\underbrace{D\_}_{S_0}:\_$$ *U* then goes to PRINT
@@ -316,7 +316,7 @@ Based on the uncomputability of **CIRC?**, Turing then shows that also **PRINT?*
 Finally, based on the uncomputability of **PRINT?** Turing shows that the Entscheidungsproblem is not decidable. This is achieved by showing:
 
 1. how for each Turing machine *T*, it is possible to construct a corresponding formula **T** in first-order logic and
-2. if there is a general method for determining whether **T** is provable, then there is a general method for proving that *T* will ever print 0. This is the problem **PRINT?** and so cannot be decidable (provided we accept Turing’s thesis).
+1. if there is a general method for determining whether **T** is provable, then there is a general method for proving that *T* will ever print 0. This is the problem **PRINT?** and so cannot be decidable (provided we accept Turing’s thesis).
 
 It thus follows from the uncomputability of **PRINT?**, that the Entscheidungsproblem is not computable.
 
@@ -455,8 +455,8 @@ In 1936 Post published a short note from which one can derive Post’s second th
 Formulation 1 is very similar to Turing machines but the ‘program’ is given as a list of directions which a human worker needs to follow. Instead of a one-way infinite tape, Post’s ‘machine’ consists of a two-way infinite symbol space divided into boxes. The idea is that a worker is working in this symbol space, being capable of a set of five primitive acts ($O_{1}$ mark a box, $O_{2}$ unmark a box, $O_{3}$ move one box to the left, $O_{4}$ move one box to the right, $O_{5}$ determining whether the box he is in is marked or unmarked), following a finite set of directions $d_{1}$,…, $d_{n}$ where each direction $d_{i}$ always has one of the following forms:
 
 1. Perform one of the operations ($O_{1}$–$O_4$) and go to instruction $d_{j}$
-2. Perform operation $O_{5}$ and according as the box the worker is in is marked or unmarked follow direction $d_{j'}$ or $d_{j''}$.
-3. Stop.
+1. Perform operation $O_{5}$ and according as the box the worker is in is marked or unmarked follow direction $d_{j'}$ or $d_{j''}$.
+1. Stop.
 
 Post also defined a specific terminology for his formulation 1 in order to define the solvability of a problem in terms of formulation 1. These notions are applicability, finite-1-process, 1-solution and 1-given. Roughly speaking these notions assure that a decision problem is solvable with formulation 1 on the condition that the solution given in the formalism always terminates with a correct solution.
 
@@ -574,10 +574,10 @@ The version of this entry published on September 24, 2018 is essentially a new e
 [^note-1]: The new version of this entry published in September 2018 was influenced by the work of S. Barry Cooper in 2015. He was going to update an older version of the entry, but he died shortly after he began work. His most important change at that time was to sketch some of the points he was planning to discuss in an updated entry. We used these points as a guideline to shape the 2018 version. They can be summarized as follows:
 
 1. The description of the algorithmic activity is explicitly aimed at the machine, rather than at an attendant human. And this activity is reduced by Turing to its simplest elements, yielding an honesty about the work done appropriate to the measuring of computational complexity or allowing more general computations of infinite length.
-2. The role of the data to be manipulated is clear and relatively flexible within the logical structure of the algorithm, a spotlighting appropriate to today’s informational world.
-3. The focus on a ‘machine’, based on Turing’s modelling of it on the *human* computer following instructions, makes clearer the dependence of the implementation of abstract computation on the provision of a physical host. And conversely, Turing’s clear description of the modelling and its incorporation of all possibilities, persuaded Gödel and others of the validity of the Church-Turing thesis.
-4. Turing’s predilection for ingenious programs arose from an early awareness of the flexibility of the balance between computer hardware and software. But it was his description of the program using language representable as data readable by the machine that anticipated the program-as-data paradigm. And the latter led to Turing’s *Universal machine* (see below), and the theoretical underpinning of John von Neumann’s *logical architecture*, so important in the history of today’s stored-program computer.
-5. In Turing 1936–7, the unsolvability of Hilbert’s *Entscheidungsproblem* becomes more clearly associated with the *sampling* of *collated* computable data—clarifying the association of incomputability with descriptions involving the use of quantifiers. The relationship of descriptions using natural language to the underlying computability, or lack of it, is an ongoing area of research and speculation.
+1. The role of the data to be manipulated is clear and relatively flexible within the logical structure of the algorithm, a spotlighting appropriate to today’s informational world.
+1. The focus on a ‘machine’, based on Turing’s modelling of it on the *human* computer following instructions, makes clearer the dependence of the implementation of abstract computation on the provision of a physical host. And conversely, Turing’s clear description of the modelling and its incorporation of all possibilities, persuaded Gödel and others of the validity of the Church-Turing thesis.
+1. Turing’s predilection for ingenious programs arose from an early awareness of the flexibility of the balance between computer hardware and software. But it was his description of the program using language representable as data readable by the machine that anticipated the program-as-data paradigm. And the latter led to Turing’s *Universal machine* (see below), and the theoretical underpinning of John von Neumann’s *logical architecture*, so important in the history of today’s stored-program computer.
+1. In Turing 1936–7, the unsolvability of Hilbert’s *Entscheidungsproblem* becomes more clearly associated with the *sampling* of *collated* computable data—clarifying the association of incomputability with descriptions involving the use of quantifiers. The relationship of descriptions using natural language to the underlying computability, or lack of it, is an ongoing area of research and speculation.
 
 We note here that Section 5 was written based on point iv.
 

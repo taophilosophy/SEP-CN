@@ -36,7 +36,7 @@ Certain theories of content and concepts directly entail the conceptual constrai
 But the conceptual constraint does not depend upon adopting any particular theory of content. Its plausibility stems, rather, from the conjunction of two thoughts.
 
 1. In specifying what a thinker believes, what a perceiver perceives or what a speaker is saying by uttering a certain sentence in a particular context one has to be as faithful as possible to how that thinker, perceiver or speaker apprehends the world.
-2. How a thinker, perceiver or speaker apprehends the world in having beliefs about it, perceiving it or speaking about it is a function of the concepts he possesses.
+1. How a thinker, perceiver or speaker apprehends the world in having beliefs about it, perceiving it or speaking about it is a function of the concepts he possesses.
 
 This way of motivating the conceptual constraint has been explicitly put forward by several authors who argue forcibly for the second thesis (see, for example, Peacocke 1983, McDowell 1994a, Brewer 1999, and Noë 1999)[^brewer-1999][^mcdowell-1994a][^noë-1999][^peacocke-1983]. Theorists of nonconceptual content, in contrast, accept the first constraint without the second. They hold that specifications of content must respect the way a thinker, perceiver or speaker apprehends the world and *because of this* they cannot be circumscribed by the concepts possessed by the thinker, perceiver or speaker. Theorists of nonconceptual content postulate the existence of ways of representing the world (and hence the existence of a type of content) that outstrip the concepts possessed by the thinker.
 
@@ -45,8 +45,8 @@ The conceptual constraint can be lifted in two different ways. It can be lifted 
 It is more interesting to think about what might happen if we retain the first motivation, but question the second, looking for ways in which thinkers/perceivers/speakers represent the world that are not a function of the concepts they possess. There are three different representational domains for which such a *local* lifting of the conceptual constraint may be plausible:
 
 1. Perceptual states (see further 4.1 below)
-2. Representational states at the subpersonal or subdoxastic level (see further 4.2 below)
-3. Representational states of non-human animals and human infants who do not seem to be concept possessors (see further 4.3 below)
+1. Representational states at the subpersonal or subdoxastic level (see further 4.2 below)
+1. Representational states of non-human animals and human infants who do not seem to be concept possessors (see further 4.3 below)
 
 Of course, the plausibility of a local lifting of the conceptual constraint will be a function of how concepts are understood. In the following we make two assumptions about concepts. These assumptions do not fix a single notion of concept, but they do however determine the logical space within which accounts can be developed of the correlative notions of conceptual and nonconceptual content.
 
@@ -154,7 +154,7 @@ The first global account of nonconceptual content, which was already mentioned a
 
 The second global account of nonconceptual content is the *Russellian* account. Proponents of this view also hold that the content of a mental representation should be understood as a proposition. However, they follow Russell, broadly, in arguing that propositions are ordered *n*-tuples of objects and properties. Propositional attitudes are then relations between a person and an ordered *n*-tuple that is the proposition that is the content of the attitude. For example, to have the belief that Norman shot Susan is to stand in the belief relation towards the proposition <<Norman, Susan>, being shot by>. (Theories falling under this heading differ greatly; as representatives, see Salmon 1986, Soames 1987, Perry 1979, 1980, and other various articles in the collection edited by Salmon and Soames 1988.)[^perry-1979][^perry-1980][^salmon-1986][^salmon-1988][^soames-1987] Similarly, the contents of a perceptual representation are just the objects that are represented and the properties that appear to characterize them. To perceive a blue carpet is to have a representational state the content of which is the carpet and the property blueness, that is, <carpet, blueness>. (Some Russellians, e.g., Tye 1995, 2000, 2005, hold that only the *properties* things appear to have constitute the content of perception.)[^tye-1995][^tye-2000][^tye-2005]
 
-Both possible world semantics and Russellian accounts of content are considered to be *coarse grained* accounts of content (in contrast to the Fregean *fine grained* account of content). For example, it seems to follow from the possible worlds account that a thinker who entertains the thought expressed by the sentences ‘bachelors are unmarried men’ and ‘unmarried men are unmarried men’ is related in both cases to the same set of possible worlds, and hence is having thoughts with the same content. Similarly regarding the Russellian account of content. A thinker who entertains the thought expressed by the sentences ‘Jocasta is beautiful’ and ‘Oedipus’ mother is beautiful’ is related in both cases to the same objects and properties (since Jocasta *just is* Oedipus’ mother), and hence is having thoughts with the same content. Some have argued that this implication and other related ones are detrimental to any coarse-grained account of content, in particular when applied to the propositional attitudes. We will not review these arguments here, since they are elaborated elsewhere. (For more detailed discussion of these global accounts of content, see the entries on [structured propositions](../p/propositions-structured.md), [ propositional attitude reports](../p/prop-attitude-reports.md), and [belief](../b/belief.md).)
+Both possible world semantics and Russellian accounts of content are considered to be *coarse grained* accounts of content (in contrast to the Fregean *fine grained* account of content). For example, it seems to follow from the possible worlds account that a thinker who entertains the thought expressed by the sentences ‘bachelors are unmarried men’ and ‘unmarried men are unmarried men’ is related in both cases to the same set of possible worlds, and hence is having thoughts with the same content. Similarly regarding the Russellian account of content. A thinker who entertains the thought expressed by the sentences ‘Jocasta is beautiful’ and ‘Oedipus’ mother is beautiful’ is related in both cases to the same objects and properties (since Jocasta *just is* Oedipus’ mother), and hence is having thoughts with the same content. Some have argued that this implication and other related ones are detrimental to any coarse-grained account of content, in particular when applied to the propositional attitudes. We will not review these arguments here, since they are elaborated elsewhere. (For more detailed discussion of these global accounts of content, see the entries on [structured propositions](../p/propositions-structured.md), [propositional attitude reports](../p/prop-attitude-reports.md), and [belief](../b/belief.md).)
 
 Turning now to the *local* accounts of nonconceptual content, we can expect that a substantive account of nonconceptual content will be tailored to a specific explanatory task—and each of the three motivations discussed in the previous section for introducing the notion will lend itself to a different such account.
 
@@ -251,7 +251,7 @@ An [enhanced copy of the bibliography for this entry with links at PhilPapers](h
 
 [^many-2003]: Many of the papers listed below are reprinted in the anthology *Essays on Nonconceptual Content*, York Gunther (ed.), Cambridge, MA: MIT Press, 2003.
 
-[^ablondi-2002]: Ablondi, F., 2002. Kelly and McDowell on perceptual content. *Electronic Journal of Analytic Philosophy*, 7, URL = [http://ejap.louisiana.edu/EJAP/2002/Ablondi.pdf](http://ejap.louisiana.edu/EJAP/2002/Ablondi.pdf).
+[^ablondi-2002]: Ablondi, F., 2002. Kelly and McDowell on perceptual content. *Electronic Journal of Analytic Philosophy*, 7, URL = [<http://ejap.louisiana.edu/EJAP/2002/Ablondi.pdf](http://ejap.louisiana.edu/EJAP/2002/Ablondi.pdf).>
 
 [^arcangeli-2021]: Arcangeli, M., 2021. The conceptual nature of imaginative content. *Synthese*, 199(1): 3189–3205.
 
@@ -429,7 +429,7 @@ An [enhanced copy of the bibliography for this entry with links at PhilPapers](h
 
 [^millikan-1984]: Millikan, R. G., 1984. *Language, Thought and Other Biological Categories*, Cambridge MA: MIT Press.
 
-[^mitchell-2018]: Mitchell, J., 2018. On the non-conceptual content of affective-evaluative experience. *Synthese*. https://doi.org/10.1007/s11229-018-1872-y.
+[^mitchell-2018]: Mitchell, J., 2018. On the non-conceptual content of affective-evaluative experience. *Synthese*. <https://doi.org/10.1007/s11229-018-1872-y.>
 
 [^mithen-1996]: Mithen, S., 1996. *The Prehistory of the Mind*, London: Thames and Hudson.
 

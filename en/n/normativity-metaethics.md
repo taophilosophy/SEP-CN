@@ -87,7 +87,7 @@ This new formulation also entails that all (positive) *normative principles* are
 But there is still a problem in this formulation. If all basic normative claims are false, this appears to generate straightforward contradictions. Here are two apparently basic normative claims:
 
 1. John’s action is morally wrong.
-2. John’s action is morally permissible.
+1. John’s action is morally permissible.
 
 And it would certainly seem that if the first is false, then the second is true, and vice versa. So if being morally wrong and being morally permissible are both normative properties, then both of these claims are basic normative claims. It follows, therefore, on this formulation, that error theory is not only false, but false of logical necessity, since it entails a contradiction.
 
@@ -193,10 +193,10 @@ Of course, perhaps the error theorist could reply that it’s not queerness *alo
 The argument from queerness is not the only argument for error theory. Here we’ll just briefly outline one other – one that is more explicitly for *normative* error theory in general. The argument runs roughly as follows:
 
 1. There are no necessarily coextensive but distinct properties. (I.e, all necessarily coextensive properties are identical.)
-2. If any normative property *N* exists, then it is necessarily coextensive with some natural property.
-3. So, if any normative property *N* exists, then it is identical to some natural property.
-4. Normative properties are not identical to natural properties.
-5. Therefore, there are no normative properties.
+1. If any normative property *N* exists, then it is necessarily coextensive with some natural property.
+1. So, if any normative property *N* exists, then it is identical to some natural property.
+1. Normative properties are not identical to natural properties.
+1. Therefore, there are no normative properties.
 
 Bart Streumer has given this argument, across a number of articles and a book (see his 2011, 2013, and 2017).
 
@@ -434,7 +434,7 @@ There are at least the following two “kinds of goodness” that seem to be nat
 
 Perhaps the most straightforward of these theories is Foot’s proposal that the virtues of human beings are the general psychological properties needed by humans to thrive in living the kind of life that we do. Just as it is good for a wolf to be able to fit into the pack, it is good for a human to be sociable – to be charitable, honest, trustworthy, and so on. For Foot, the virtues are grounded in the distinctive kind of life human beings have, which is not to say they are grounded in our species membership. Any agent that lived this kind of life would have the same virtues, regardless of the agent’s species. So, for Foot, human goodness is merely analogous to the good for the wolf and the cheetah. For Paul Bloomfield, however, there is more than merely an analogy. He develops a theory that is similar to Foot’s, but one that rests on the nature of our species and on what members of the species need in order to achieve their natural function (2001, 2014, forthcoming).
 
-Views of this kind are examples of mind-independent normative realism and of reductive normative naturalism. They can be seen as neo-Aristotelian, and they have been developed chiefly, although not exclusively, in tandem with virtue theories. For discussion, see Fitzpatrick 2014 as well as entries on [morality and evolutionary biology ](../m/morality-biology.md) and [virtue ethics](../e/ethics-virtue.md).
+Views of this kind are examples of mind-independent normative realism and of reductive normative naturalism. They can be seen as neo-Aristotelian, and they have been developed chiefly, although not exclusively, in tandem with virtue theories. For discussion, see Fitzpatrick 2014 as well as entries on [morality and evolutionary biology](../m/morality-biology.md) and [virtue ethics](../e/ethics-virtue.md).
 
 There are things to worry about in theories of this kind. If a person is thriving even though she does not have the psychological properties that are *generally* needed in order to thrive, one might think she need have no reason to change. If a person is not living in typical conditions for a human, it is not clear that it would be good for her to have the psychological properties that are *generally* needed in order to thrive. This might actually be bad for her.
 
@@ -501,8 +501,8 @@ The puzzles around mind-dependence remain not fully explored, and it seems to us
 We will cover four main arguments for the mind-dependence of (some significant subdomain of) the normative. The first is an epistemological argument. The general form of that argument is as follows:
 
 1. If normative facts were mind-independent, then we would not have substantive normative knowledge.
-2. But we do have substantive normative knowledge.
-3. Therefore, normative facts are mind-dependent.
+1. But we do have substantive normative knowledge.
+1. Therefore, normative facts are mind-dependent.
 
 The “substantive” qualifier is here because, even according to those who embrace premise (1), we could have knowledge of “non-substantive” claims such as “Either Bob’s act was wrong or it wasn’t”. Defining substantiveness more precisely is hard, but we could focus on the important case of (knowledge of) atomic normative truths.
 
@@ -511,8 +511,8 @@ Premise (2) of the argument is taken as given by those who advance this argument
 Of far more popularity recently are evolutionary debunking arguments (or “EDAs”), which aim to establish (1) by way of genealogical arguments. (However, see White (2010)[^white-2010] for discussion of non-evolutionary genealogical arguments.) The basic form of an EDA is as follows:
 
 1. If normative facts were mind-independent and evolution had influenced our normative faculties in such-and-such a way, then we would not have substantive normative knowledge.
-2. Evolution has influenced our normative faculties in such-and-such a way.
-3. Therefore, if normative facts were mind-independent, then we would not have substantive normative knowledge.
+1. Evolution has influenced our normative faculties in such-and-such a way.
+1. Therefore, if normative facts were mind-independent, then we would not have substantive normative knowledge.
 
 Sharon Street (2006)[^street-2006], Richard Joyce (2006: ch. 6), and Allan Gibbard (2003: ch. 13) all present early versions of this argument, though it has spawned an extensive literature. The argument is typically aimed at moral realism, but it is clear that mind-independence is the tenet of realism that is supposed to be causing the problem. (This is explicit in various places, e.g., Street 2006: 110)[^street-2006]. However, it could certainly be argued that it is not mind-independence in general that causes the problem, but non-naturalistic views in particular (see the debate between Street 2008 and Copp 2008)[^copp-2008][^street-2008]. We’ll put that debate aside for now and present the argument according to most of its proponents’ view of it – that it targets mind-independence in general.
 

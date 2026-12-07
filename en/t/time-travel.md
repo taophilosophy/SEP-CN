@@ -12,21 +12,24 @@ There is a number of rather different scenarios which would seem, intuitively, t
 
 > **Time travel**
 >
-> - *Doctor*. Doctor Who steps into a machine in 2024. Observers outside the machine see it disappear. Inside the machine, time seems to Doctor Who to pass for ten minutes. Observers in 1984 (or 3072) see the machine appear out of nowhere. Doctor Who steps out.[^note-2]
-> - *Leap*. The time traveller takes hold of a special device (or steps into a machine) and suddenly disappears; she appears at an earlier (or later) time. Unlike in *Doctor*, the time traveller experiences no lapse of time between her departure and arrival: from her point of view, she instantaneously appears at the destination time.[^note-3]
-> - *Putnam*. Oscar Smith steps into a machine in 2024. From his point of view, things proceed much as in *Doctor* : time seems to Oscar Smith to pass for a while; then he steps out in 1984. For observers outside the machine, things proceed differently. Observers of Oscar’s arrival in the past see a time machine suddenly appear out of nowhere and immediately divide into two copies of itself: Oscar Smith steps out of one; and (through the window) they see inside the other something that looks just like what they would see if a film of Oscar Smith were played backwards (his hair gets shorter; food comes out of his mouth and goes back into his lunch box in a pristine, uneaten state; etc.). Observers of Oscar’s departure from the future do not simply see his time machine disappear after he gets into it: they see it collide with the apparently backwards-running machine just described, in such a way that both are simultaneously annihilated.[^note-4]
-> - *Gödel*. The time traveller steps into an ordinary rocket ship (not a special time machine) and flies off on a certain course. At no point does she disappear (as in *Leap*) or ‘turn back in time’ (as in *Putnam*)—yet thanks to the overall structure of spacetime (as conceived in the General Theory of Relativity), the traveller arrives at a point in the past (or future) of her departure. (Compare the way in which someone can travel continuously westwards, and arrive to the east of her departure point, thanks to the overall curved structure of the surface of the earth.)[^note-5]
-> - *Einstein*. The time traveller steps into an ordinary rocket ship and flies off at high speed on a round trip. When he returns to Earth, thanks to certain effects predicted by the Special Theory of Relativity, only a very small amount of time has elapsed for him—he has aged only a few months—while a great deal of time has passed on Earth: it is now hundreds of years in the future of his time of departure.[^note-6]
+>
+> * *Doctor*. Doctor Who steps into a machine in 2024. Observers outside the machine see it disappear. Inside the machine, time seems to Doctor Who to pass for ten minutes. Observers in 1984 (or 3072) see the machine appear out of nowhere. Doctor Who steps out.[^note-2]
+> * *Leap*. The time traveller takes hold of a special device (or steps into a machine) and suddenly disappears; she appears at an earlier (or later) time. Unlike in *Doctor*, the time traveller experiences no lapse of time between her departure and arrival: from her point of view, she instantaneously appears at the destination time.[^note-3]
+> * *Putnam*. Oscar Smith steps into a machine in 2024. From his point of view, things proceed much as in *Doctor* : time seems to Oscar Smith to pass for a while; then he steps out in 1984. For observers outside the machine, things proceed differently. Observers of Oscar’s arrival in the past see a time machine suddenly appear out of nowhere and immediately divide into two copies of itself: Oscar Smith steps out of one; and (through the window) they see inside the other something that looks just like what they would see if a film of Oscar Smith were played backwards (his hair gets shorter; food comes out of his mouth and goes back into his lunch box in a pristine, uneaten state; etc.). Observers of Oscar’s departure from the future do not simply see his time machine disappear after he gets into it: they see it collide with the apparently backwards-running machine just described, in such a way that both are simultaneously annihilated.[^note-4]
+> * *Gödel*. The time traveller steps into an ordinary rocket ship (not a special time machine) and flies off on a certain course. At no point does she disappear (as in *Leap*) or ‘turn back in time’ (as in *Putnam*)—yet thanks to the overall structure of spacetime (as conceived in the General Theory of Relativity), the traveller arrives at a point in the past (or future) of her departure. (Compare the way in which someone can travel continuously westwards, and arrive to the east of her departure point, thanks to the overall curved structure of the surface of the earth.)[^note-5]
+> * *Einstein*. The time traveller steps into an ordinary rocket ship and flies off at high speed on a round trip. When he returns to Earth, thanks to certain effects predicted by the Special Theory of Relativity, only a very small amount of time has elapsed for him—he has aged only a few months—while a great deal of time has passed on Earth: it is now hundreds of years in the future of his time of departure.[^note-6]
+>
 >
 > **Not time travel**
 >
-> - *Sleep*. One is very tired, and falls into a deep sleep. When one awakes twelve hours later, it seems from one’s own point of view that hardly any time has passed.
-> - *Coma*. One is in a coma for a number of years and then awakes, at which point it seems from one’s own point of view that hardly any time has passed.
-> - *Cryogenics*. One is cryogenically frozen for hundreds of years. Upon being woken, it seems from one’s own point of view that hardly any time has passed.
-> - *Virtual*. One enters a highly realistic, interactive virtual reality simulator in which some past era has been recreated down to the finest detail.
-> - *Crystal*. One looks into a crystal ball and sees what happened at some past time, or will happen at some future time. (Imagine that the crystal ball really works—like a closed-circuit security monitor, except that the vision genuinely comes from some past or future time. Even so, the person looking at the crystal ball is not thereby a time traveller.)
-> - *Waiting*. One enters one’s closet and stays there for seven hours. When one emerges, one has ‘arrived’ seven hours in the future of one’s ‘departure’.
-> - *Dateline*. One departs at 8pm on Monday, flies for fourteen hours, and arrives at 10pm on Monday.
+>
+> * *Sleep*. One is very tired, and falls into a deep sleep. When one awakes twelve hours later, it seems from one’s own point of view that hardly any time has passed.
+> * *Coma*. One is in a coma for a number of years and then awakes, at which point it seems from one’s own point of view that hardly any time has passed.
+> * *Cryogenics*. One is cryogenically frozen for hundreds of years. Upon being woken, it seems from one’s own point of view that hardly any time has passed.
+> * *Virtual*. One enters a highly realistic, interactive virtual reality simulator in which some past era has been recreated down to the finest detail.
+> * *Crystal*. One looks into a crystal ball and sees what happened at some past time, or will happen at some future time. (Imagine that the crystal ball really works—like a closed-circuit security monitor, except that the vision genuinely comes from some past or future time. Even so, the person looking at the crystal ball is not thereby a time traveller.)
+> * *Waiting*. One enters one’s closet and stays there for seven hours. When one emerges, one has ‘arrived’ seven hours in the future of one’s ‘departure’.
+> * *Dateline*. One departs at 8pm on Monday, flies for fourteen hours, and arrives at 10pm on Monday.
 
 A satisfactory definition of time travel would, at least, need to classify the cases in the right way. There might be some surprises—perhaps, on the best definition of ‘time travel’, *Cryogenics* turns out to be time travel after all—but it should certainly be the case, for example, that *Gödel* counts as time travel and that *Sleep* and *Waiting* do not.[^note-7]
 
@@ -99,8 +102,8 @@ Now consider the time traveller setting off to kill her younger self. As discuss
 We can set out Horwich’s argument this way:
 
 1. If time travel were ever to occur, we should see extensive uncaused correlations.
-2. It is extremely unlikely that we should ever see extensive uncaused correlations.
-3. Therefore time travel is extremely unlikely to occur.
+1. It is extremely unlikely that we should ever see extensive uncaused correlations.
+1. Therefore time travel is extremely unlikely to occur.
 
 The conclusion is not that time travel is impossible, but that we should treat it the way we treat the possibility of, say, tossing a fair coin and getting heads one thousand times in a row. As Price (1996, 278 n.7) puts it—in the context of endorsing Horwich’s conclusion: “the hypothesis of time travel can be made to imply propositions of arbitrarily low probability. This is not a classical reductio, but it is as close as science ever gets.”
 
@@ -139,7 +142,7 @@ Gödel (1949a [1990a])—in which Gödel presents models of Einstein’s General
 The first thing that we need to do is set up the various metaphysical positions whose relationships with time travel will then be discussed. Consider two metaphysical questions:
 
 1. Are the past, present and future equally real?
-2. Is there an objective flow or passage of time, and an objective now?
+1. Is there an objective flow or passage of time, and an objective now?
 
 We can label some views on the first question as follows. *Eternalism* is the view that past and future times, objects and events are just as real as the present time and present events and objects. *Nowism* is the view that only the present time and present events and objects exist. *Now-and-then-ism* is the view that the past and present exist but the future does not. We can also label some views on the second question. The *A-theory* answers in the affirmative: the flow of time and division of events into past (before now), present (now) and future (after now) are objective features of reality (as opposed to mere features of our experience). Furthermore, they are linked: the objective flow of time arises from the movement, through time, of the objective now (from the past towards the future). The *B-theory* answers in the negative: while we certainly experience now as special, and time as flowing, the B-theory denies that what is going on here is that we are detecting objective features of reality in a way that corresponds transparently to how those features are in themselves. The flow of time and the now are not objective features of reality; they are merely features of our experience. By combining answers to our first and second questions we arrive at positions on the metaphysics of time such as:[^note-26]
 
@@ -159,7 +162,7 @@ Gödel (1949b [1990b]) argues from the possibility of time travel (more precisel
 Earlier we posed two questions:
 
 1. Are the past, present and future equally real?
-2. Is there an objective flow or passage of time, and an objective now?
+1. Is there an objective flow or passage of time, and an objective now?
 
 Gödel’s argument is related to the second question. Let’s turn now to the first question. Godfrey-Smith (1980, 72)[^godfrey-smith-1980] writes “The metaphysical picture which underlies time travel talk is that of the block universe [i.e. eternalism, in the terminology of the present entry], in which the world is conceived as extended in time as it is in space.” In his report on the *Analysis* problem to which Godfrey-Smith’s paper is a response, Harrison (1980, 67)[^harrison-1980] replies that he would like an argument in support of this assertion. Here is an argument:[^note-29]
 

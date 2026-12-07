@@ -11,7 +11,7 @@ The *strong* version of logicism maintains that all mathematical *truths* in the
 Both versions of logicism—strong and weak—maintain that
 
 1. *All* the objects forming the subject matter of those branches of mathematics are logical objects; and
-2. Logic—in some suitably general and powerful sense that the logicist will have to define—is capable of furnishing definitions of the primitive concepts of these branches of mathematics, allowing one to derive the mathematician’s ‘first principles’ therein as results within Logic itself. (The branch of mathematics in question is thereby said to have been *reduced* to Logic.)
+1. Logic—in some suitably general and powerful sense that the logicist will have to define—is capable of furnishing definitions of the primitive concepts of these branches of mathematics, allowing one to derive the mathematician’s ‘first principles’ therein as results within Logic itself. (The branch of mathematics in question is thereby said to have been *reduced* to Logic.)
 
 For the foundationalist who accepts Kant’s distinction between analytic and synthetic truth, the truths of logic are paradigm cases of analytic truths. They are true *solely by virtue of the meanings of the linguistic expressions involved* in expressing them; or, as Kant might have preferred it, by virtue of internal relations among the concepts involved. A successful logicist reduction of any branch of mathematics will therefore show that its truths (strong version) or its theorems (weak version) are analytic.
 
@@ -113,7 +113,7 @@ $(\nu)$ is definitely a statement ‘about number’. Yet all one is saying, whe
 
 There are exactly two apples in the basket.
 
-For Frege, $(\gamma)$ is an assertion about the *concept* “___is an apple in the basket”. It is not an assertion about the number 2, since the *adjectival* occurrence of ‘two’ in $(\gamma)$ can be avoided. One could re-phrase $(\gamma)$ as
+For Frege, $(\gamma)$ is an assertion about the *concept* “\_\_\_is an apple in the basket”. It is not an assertion about the number 2, since the *adjectival* occurrence of ‘two’ in $(\gamma)$ can be avoided. One could re-phrase $(\gamma)$ as
 
 **$(\gamma')$**
 
@@ -165,11 +165,11 @@ $$ Rxy[Fx \underset{\text{onto}}{\overset{1\text{-}1}{\mapsto}} Gy]. $$
 
 Secondly, HP involves two predicates, $F$ and $G$. It does so in order to state an important *criterion of identity* for numbers denoted, respectively, as $\# xFx$ and as $\# xGx$. Note that both terms in the identity-statement on the left-hand side are abstractive terms.
 
-Let us call (neo-)Fregean abstraction principles (like HP) that seek to specify the truth conditions of identities involving *two* distinct abstractive terms (involving the same abstraction operator @) *double-barreled abstraction principles*. (Contrasting single-barreled abstraction principles for identities will be discussed shortly.)[^note-14] Double-barreled abstraction principles have the general form
+Let us call (neo-)Fregean abstraction principles (like HP) that seek to specify the truth conditions of identities involving *two* distinct abstractive terms (involving the same abstraction operator \@) *double-barreled abstraction principles*. (Contrasting single-barreled abstraction principles for identities will be discussed shortly.)[^note-14] Double-barreled abstraction principles have the general form
 
-$$ @xFx = @xGx \leftrightarrow \Psi(F,G), $$
+$$ \@xFx = \@xGx \leftrightarrow \Psi(F,G), $$
 
-where the right-hand side expresses a second-order equivalence relation *Ψ* between $F$ and $G$, and is stated without use of $ @$. But that does not preclude instances of such a principle where either $F$ or $G$, or both, contain occurrences of $@$.
+where the right-hand side expresses a second-order equivalence relation *Ψ* between $F$ and $G$, and is stated without use of $ \@$. But that does not preclude instances of such a principle where either $F$ or $G$, or both, contain occurrences of $\@$.
 
 Typically these double-barreled abstraction principles are laid down as postulates, or axioms (or axiom schemes). But that is not absolutely necessary. All that is important is whether the theory in question contains such a principle as a theorem (or theorem-scheme). Like the earlier abstraction principle for directions, HP is a double-barreled abstraction principle. So too is Frege’s ill-fated Basic Law V, which we shall discuss in due course.
 
@@ -191,7 +191,7 @@ Unfortunately, in this regard he arguably failed (and did so quite independently
 
 > My definition [of Number] is … as follows:
 >
-> > the Number which belongs to the concept $F$ is the extension [*Umfang*][fn.] of the concept “equal [*gleichzahlig*] to the concept $F$”.
+> > the Number which belongs to the concept $F$ is the extension [*Umfang*]\[fn.] of the concept “equal [*gleichzahlig*] to the concept $F$”.
 
 And the footnote to “*Umfang*” ends with the sentence “I assume that it is known what the extension of a concept is.” For those who nevertheless needed some instruction in this regard, the *Grundgesetze* were intended to supply it.
 
@@ -199,9 +199,9 @@ The Julius Caesar problem would, in principle, bedevil any double-barreled abstr
 
 The general form of a single-barreled abstraction principle, when expressed by a sentence rather than by rules of inference, is
 
-$$ t = @xFx \leftrightarrow \ldots t \ldots F\ldots, $$
+$$ t = \@xFx \leftrightarrow \ldots t \ldots F\ldots, $$
 
-where $t$ is a placeholder for *singular terms in general* (including parameters), and not just for $@$-terms. The right-hand side may contain occurrences of $@$; moreover, when taking instances, expressions substituted for either $F$ or $t$ may contain occurrences of $@$. And all that is important with a single-barreled abstraction principle is whether the theory in question contains it as a theorem (or theorem-scheme).
+where $t$ is a placeholder for *singular terms in general* (including parameters), and not just for $\@$-terms. The right-hand side may contain occurrences of $\@$; moreover, when taking instances, expressions substituted for either $F$ or $t$ may contain occurrences of $\@$. And all that is important with a single-barreled abstraction principle is whether the theory in question contains it as a theorem (or theorem-scheme).
 
 Some examples of single-barreled abstraction principles are the following. Here, $\exists !t$ is short for $\exists x x = t$. It may be read as “$t$ exists”.
 
@@ -269,12 +269,12 @@ $\Box$
 
 This schema is known nowadays as ‘Naïve Comprehension’. (Comprehension is the abstraction of sets or classes.) Basic Law V committed Frege to claiming that, corresponding to *any* defining predicate *Φ*, there exists the class of all and only those things that satisfy *Φ*.
 
-Note that *any* double-barreled abstraction principle for an abstraction operator $@$, whose right-hand side
+Note that *any* double-barreled abstraction principle for an abstraction operator $\@$, whose right-hand side
 
 1. adverts to concepts or predicates *Φ* and *Ψ* and
-2. is logically true upon taking *Φ* for *Ψ*,
+1. is logically true upon taking *Φ* for *Ψ*,
 
-will generate existential commitment to a denotation for any well-formed abstract term $@x\Phi x$. This is because, in light of (ii), the self-identity $@x\Phi x = @x\Phi x$ will also be logically true. And $@x\Phi x = @x\Phi x$ is true only if $\exists!@x\Phi x$. This consideration holds for *any* defining predicate *Φ*. This invites the objection, raised both by Tennant (1987: 236)[^tennant-1987] and by Boolos (1987: 184)[^boolos-1987] that in certain conspicuous cases there is no *a priori* justification for commitment to the existence of denotations for these terms, in the case of particularly problematic concepts *Φ* (such as self-identity). This was the earliest form of the ‘Bad Company objection’.[^note-19]
+will generate existential commitment to a denotation for any well-formed abstract term $\@x\Phi x$. This is because, in light of (ii), the self-identity $\@x\Phi x = \@x\Phi x$ will also be logically true. And $\@x\Phi x = \@x\Phi x$ is true only if $\exists!\@x\Phi x$. This consideration holds for *any* defining predicate *Φ*. This invites the objection, raised both by Tennant (1987: 236)[^tennant-1987] and by Boolos (1987: 184)[^boolos-1987] that in certain conspicuous cases there is no *a priori* justification for commitment to the existence of denotations for these terms, in the case of particularly problematic concepts *Φ* (such as self-identity). This was the earliest form of the ‘Bad Company objection’.[^note-19]
 
 #### 1.2.4 Frege’s treatment of the natural numbers
 
@@ -583,12 +583,12 @@ The pursuit of analyticity in the foundations of arithmetic is one that could be
 A theory of this kind, called *constructive logicism*, was presented in Tennant (1987)[^tennant-1987]. Its distinguishing features may be summarized as follows.
 
 1. **Finitude:** It proves the existence of numbers of concepts with at most *finite* extensions;
-2. **Logical weakness:** it uses only *free intuitionistic relevant* logic;
-3. **Conceptual Adequacy:** It proves all instances of Schema N (for which, see below);
-4. **Rigor:** It provides a ‘fully rigorous deduction of the Peano postulates’ (Burgess 2005: 147)[^burgess-2005].[^note-45]
-5. **Single-barreled abstraction:** Its basic principles are rules of inference effecting ‘single-barreled’ abstraction.
+1. **Logical weakness:** it uses only *free intuitionistic relevant* logic;
+1. **Conceptual Adequacy:** It proves all instances of Schema N (for which, see below);
+1. **Rigor:** It provides a ‘fully rigorous deduction of the Peano postulates’ (Burgess 2005: 147)[^burgess-2005].[^note-45]
+1. **Single-barreled abstraction:** Its basic principles are rules of inference effecting ‘single-barreled’ abstraction.
 
-Constructive logicism departs altogether from both the formal method of the *Grundgesetze*, with its double-barreled abstraction principle Basic Law V, and from the use of use Hume’s Principle, which is many neo-logicists’ choice of starting point—but double-barreled once again. It is essential (and prophylactically sufficient) to make this departure in a *free* logic, that is, a logic free of the dogmatic (and straitjacketing) Fregean assumption that every well-formed singular term of one’s language must denote some object. Single-barreled abstraction principles can be formulated in free logic as introduction and elimination rules for any variable-binding abstraction operator *α*, governing its occurrences in *canonical identity statements* of the form $t = @ xA(x)$. The constructive logicist, of course, seeks to take $\#$ for $@$.
+Constructive logicism departs altogether from both the formal method of the *Grundgesetze*, with its double-barreled abstraction principle Basic Law V, and from the use of use Hume’s Principle, which is many neo-logicists’ choice of starting point—but double-barreled once again. It is essential (and prophylactically sufficient) to make this departure in a *free* logic, that is, a logic free of the dogmatic (and straitjacketing) Fregean assumption that every well-formed singular term of one’s language must denote some object. Single-barreled abstraction principles can be formulated in free logic as introduction and elimination rules for any variable-binding abstraction operator *α*, governing its occurrences in *canonical identity statements* of the form $t = \@ xA(x)$. The constructive logicist, of course, seeks to take $\#$ for $\@$.
 
 Details of this alternative approach, in pursuit of neologicist derivation of the theories not only of natural numbers, but also of rational and real numbers, are to be found in Tennant 2022. The approach can also be applied to set theory itself; see Tennant forthcoming. There, the revealed ‘logic of sets’ is what Quine called virtual set theory: the body of doctrine that *we* would call analytic, concerning the interconnections among set-abstraction, predication, and membership, without making any ontological commitments. Zermelo’s Axiom of Extensionality is derivable as a logical theorem on this approach.
 
@@ -673,8 +673,8 @@ In this regard Zalta’s system is as powerful as Wright’s: they both guarante
 We note the following three points, in concluding our exposition of Zalta’s system. In his sense of ‘concrete’ and ‘abstract’,
 
 1. Properties holding of *ordinary* objects can be assigned numbers.
-2. Properties holding of *abstract* objects (including numbers themselves), cannot be assigned numbers.
-3. The existence of all infinitely many natural numbers depends on the possible existence of unboundedly (but finitely) many concrete objects.
+1. Properties holding of *abstract* objects (including numbers themselves), cannot be assigned numbers.
+1. The existence of all infinitely many natural numbers depends on the possible existence of unboundedly (but finitely) many concrete objects.
 
 In points (2) and (3), Zalta departs explicitly from Frege and all other (neo-)logicists discussed above.
 
@@ -682,15 +682,15 @@ In points (2) and (3), Zalta departs explicitly from Frege and all other (neo-)l
 
 We have seen that there has been a revival of interest in neologicism since the early 1980s. One of the ways in which work in this period has sought to rescue logicism from Fregean disaster (without sacrificing Basic Law V altogether, and without invoking HP as a starting point) has been the study of various ‘fragments of *Grundgesetze*’. The collectively shared idea of this company of scholars, deriving from Parsons 1987, is as follows: *Frege’s Grundgesetze succumbed to Russell’s Paradox. But Frege’s system is a big one. Let us see if we can extract a fragment of it that is (a) consistent, and (b) strong enough to afford a decent amount of Arithmetik*.[^note-48] This is typical of standard consistency-restoring revisions of theories troubled by inconsistency, but whose main goal(s) one is trying to salvage from the wreckage. The progress that has been made in this direction thus far is worth reporting. We shall call these theoretical efforts ‘fragmenting’.
 
-The fragmenting scholars just mentioned all take as primitive a term-forming variable-binding abstraction operator that applies to predicates to form singular terms. Their notational choices for this operator vary. Here we shall speak generically of terms of the form $@xA(x)$. For $@$, Parsons follows Frege in using a breath mark (like a comma) placed *above* the variable $x$. Heck uses a caret (circumflex) placed immediately *before* $x$, and places a period immediately after $x$ in the variable-binding prefix. Wehmeier uses the caret placed immediately *above* $x$. Boccuni (not exactly a fragmenter—see below) uses the formulation $\{x:A(x)\}$ with a colon where contemporary set theorists would have a solidus: $\{x \mid A(x)\}$. Each of these authors is therefore using some form of set- or class-abstraction terms, formed by means of a variable-binding abstraction operator.
+The fragmenting scholars just mentioned all take as primitive a term-forming variable-binding abstraction operator that applies to predicates to form singular terms. Their notational choices for this operator vary. Here we shall speak generically of terms of the form $\@xA(x)$. For $\@$, Parsons follows Frege in using a breath mark (like a comma) placed *above* the variable $x$. Heck uses a caret (circumflex) placed immediately *before* $x$, and places a period immediately after $x$ in the variable-binding prefix. Wehmeier uses the caret placed immediately *above* $x$. Boccuni (not exactly a fragmenter—see below) uses the formulation $\{x:A(x)\}$ with a colon where contemporary set theorists would have a solidus: $\{x \mid A(x)\}$. Each of these authors is therefore using some form of set- or class-abstraction terms, formed by means of a variable-binding abstraction operator.
 
-Returning to our use of $@$ as a generic symbol covering each of these idiosyncratic variants, we remind the reader that Basic Law V, in *schematic* form (where $A(x)$ and $B(x)$ are placeholders for formulae), would be expressed as
+Returning to our use of $\@$ as a generic symbol covering each of these idiosyncratic variants, we remind the reader that Basic Law V, in *schematic* form (where $A(x)$ and $B(x)$ are placeholders for formulae), would be expressed as
 
-$$@xA(x)=@xB(x)\leftrightarrow\forall x(A(x)\leftrightarrow B(x)).$$
+$$\@xA(x)=\@xB(x)\leftrightarrow\forall x(A(x)\leftrightarrow B(x)).$$
 
 Basic Law V in *axiomatic* form would be second-order:
 
-$$ \forall F \forall G [@xF(x) = @xG(x) \leftrightarrow \forall x(F(x) \leftrightarrow G(x))]. $$
+$$ \forall F \forall G [\@xF(x) = \@xG(x) \leftrightarrow \forall x(F(x) \leftrightarrow G(x))]. $$
 
 Parsons 1987 gives a model-theoretic proof that *schema* V is consistent with first-order logic. (This had been conjectured by Schroeder-Heister 1987.)[^schroeder-heister-1987] J. Burgess 1998 gives a proof-theoretic and constructive proof of the same result. Heck 1996 extends Parsons’ argument to prove that both the simple and the ramified *predicative* fragments of Frege’s system are consistent. Wehmeier 1999 provides a consistency proof for a theory in monadic second-order logic, consisting of *axiom* V and a higher-order comprehension principle. Ferreira and Wehmeier 2002 proves the consistency of *schema* V and the same comprehension principle. The higher-order principle in question is known as $\Delta^{1}_1$-comprehension.[^note-49]
 
@@ -715,16 +715,16 @@ We see from the foregoing discussion that there are various problems to be faced
 Some of these problems confront any version of logicism, and their solutions might be required as ‘conditions of adequacy’ on the latter. Others among these problems arise only in response to the particular methods or posits employed by the version of logicism under consideration. The following problems appear to have loomed large in the foregoing discussion.
 
 1. **Frege’s ‘conceptualization problem’** How do we apprehend numbers, if we are persuaded that arithmetic is *not* grounded in Kant’s “pure form of intuition of time”? As Frege put it in *Grundlagen* §62: “How … are numbers to be given to us, if we cannot have any ideas or intuitions of them?”
-2. **Frege’s ‘Julius Caesar problem’** How can one show that, given a would-be logicist account of the nature of numbers, *Julius Caesar is not a number?* More generally: how can one show, on such an account, that *no number is a concrete individual*?
-3. **The ‘applicability problem’** Can the logicist account for (i) how *natural* numbers may be applied in counting finite collections, and (ii) how *real* numbers may be applied in measuring continuously varying magnitudes such as lengths, periods of time, etc.?
-4. **The ‘inclusion problem’** How does one show that the *natural* number $n$ is the very same abstract object as the *integer* $n$, the *rational* number $n$, and the *real* number $n$? (See footnote 40.)
-5. **The ‘abstraction problem’** What is the correct form for number-abstraction principles (to be espoused by those who hold that numbers are logical *abstracta*)?
-6. **The ‘analyticity problem’** Can one demonstrate that one’s chosen number-abstraction principles are analytic?
-7. **The ‘existence problem’** Can Logic commit one to the existence of any thing, or kind of thing?[^note-51]
-8. **The ‘infinity problem’** Is the logicist permitted to simply *postulate* an Axiom of Infinity, to the effect that there are infinitely many things (perhaps of a certain kind)?
-9. **The ‘demarcation problem’** What makes something a logical constant? Which notions commonly held to be mathematical can actually be defined, implicitly or otherwise, in a properly formulated Logic for logicism?[^note-52]
-10. **‘Bad Company’,**[^note-53] or **‘Embarrassment of Riches’** Some abstraction principles are inconsistent. Yet others, though individually consistent, are mutually inconsistent. How then can we know, of any proposed abstraction principle, whether we should accept it?
-11. **‘Theoretical Invariance’** Natural numbers are universally applicable; they enjoy their arithmetical properties and enter into their arithmetical relations necessarily, independently of what other kinds of things there might be, and of how these things might be. So abstraction principles for natural numbers should be consistent with any consistent theory about any domain of discourse. Are they?
+1. **Frege’s ‘Julius Caesar problem’** How can one show that, given a would-be logicist account of the nature of numbers, *Julius Caesar is not a number?* More generally: how can one show, on such an account, that *no number is a concrete individual*?
+1. **The ‘applicability problem’** Can the logicist account for (i) how *natural* numbers may be applied in counting finite collections, and (ii) how *real* numbers may be applied in measuring continuously varying magnitudes such as lengths, periods of time, etc.?
+1. **The ‘inclusion problem’** How does one show that the *natural* number $n$ is the very same abstract object as the *integer* $n$, the *rational* number $n$, and the *real* number $n$? (See footnote 40.)
+1. **The ‘abstraction problem’** What is the correct form for number-abstraction principles (to be espoused by those who hold that numbers are logical *abstracta*)?
+1. **The ‘analyticity problem’** Can one demonstrate that one’s chosen number-abstraction principles are analytic?
+1. **The ‘existence problem’** Can Logic commit one to the existence of any thing, or kind of thing?[^note-51]
+1. **The ‘infinity problem’** Is the logicist permitted to simply *postulate* an Axiom of Infinity, to the effect that there are infinitely many things (perhaps of a certain kind)?
+1. **The ‘demarcation problem’** What makes something a logical constant? Which notions commonly held to be mathematical can actually be defined, implicitly or otherwise, in a properly formulated Logic for logicism?[^note-52]
+1. **‘Bad Company’,**[^note-53] or **‘Embarrassment of Riches’** Some abstraction principles are inconsistent. Yet others, though individually consistent, are mutually inconsistent. How then can we know, of any proposed abstraction principle, whether we should accept it?
+1. **‘Theoretical Invariance’** Natural numbers are universally applicable; they enjoy their arithmetical properties and enter into their arithmetical relations necessarily, independently of what other kinds of things there might be, and of how these things might be. So abstraction principles for natural numbers should be consistent with any consistent theory about any domain of discourse. Are they?
 
 ## References（引用注释）
 

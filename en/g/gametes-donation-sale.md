@@ -27,8 +27,8 @@ First, this entry focuses on the donation of human gametes *for reproductive pur
 Second, there is the question of what counts as (reproductive) gamete donation. At least for the purposes of this entry, we intend the term ‘gamete donation’ to apply to those situations in which –
 
 1. *A* (the donor) voluntarily provides *B* (the recipient or recipients) with gametes (paid or otherwise); *and*
-2. *A* expects that and/or intends that *B* will use those gametes to create *C* (a child or some children); *and*
-3. Both *A* and *B* expect that and/or intend that *A* will *not* become a social or legal parent of *C*.
+1. *A* expects that and/or intends that *B* will use those gametes to create *C* (a child or some children); *and*
+1. Both *A* and *B* expect that and/or intend that *A* will *not* become a social or legal parent of *C*.
 
 ## 1. The Rights and Duties of Gamete Donors
 
@@ -432,7 +432,7 @@ This work was supported by Wellcome [grant numbers: 097897/Z/11/Z & 222858/Z/21/
 
 [^bennett-2009]: –––, 2009, “The Fallacy of the Principle of Procreative Beneficence”, *Bioethics*, 23(5): 265–273. doi:10.1111/j.1467-8519.2008.00655.x
 
-[^berg-2025]: Berg, R. S. Fovargue, L. O’Donovan, N. Williams, and S. Wilkinson, 2025, *In Vitro Gametogenesis: A Review of Ethical and Policy Questions*, Nuffield Council of Bioethics, [https://www.nuffieldbioethics.org/publication/in-vitro-gametogenesis-a-review-of-ethical-and-policy-questions/](https://www.nuffieldbioethics.org/publication/in-vitro-gametogenesis-a-review-of-ethical-and-policy-questions/)
+[^berg-2025]: Berg, R. S. Fovargue, L. O’Donovan, N. Williams, and S. Wilkinson, 2025, *In Vitro Gametogenesis: A Review of Ethical and Policy Questions*, Nuffield Council of Bioethics, [<https://www.nuffieldbioethics.org/publication/in-vitro-gametogenesis-a-review-of-ethical-and-policy-questions/](https://www.nuffieldbioethics.org/publication/in-vitro-gametogenesis-a-review-of-ethical-and-policy-questions/)>
 
 [^berkowitz-1998]: Berkowitz, Jonathan M. and Snyder, Jack, W., 1998, “Racism and Sexism in Medically Assisted Conception”, *Bioethics*, 12(1): 25–44.
 
@@ -626,7 +626,7 @@ This work was supported by Wellcome [grant numbers: 097897/Z/11/Z & 222858/Z/21/
 
 [^newson-2005]: Newson, Ainsley J., Anna C. Smajdor, 2005, “Artificial Gametes: New Paths to Parenthood?”, *Journal of Medical Ethics*, 31(3): 184–186.
 
-[^nuffield-2013]: Nuffield Council on Bioethics, 2013, *Donor Conception: Ethical Aspects of Information Sharing*, https://www.nuffieldbioethics.org/publication/donor-conception-ethical-aspects-of-information-sharing/
+[^nuffield-2013]: Nuffield Council on Bioethics, 2013, *Donor Conception: Ethical Aspects of Information Sharing*, <https://www.nuffieldbioethics.org/publication/donor-conception-ethical-aspects-of-information-sharing/>
 
 [^o’neill-1979]: O’Neill, Onora, 1979, “Begetting, Bearing, and Rearing”, in O. O’Neill and W. Ruddick (eds.), 1979: 25–38.
 
@@ -718,7 +718,7 @@ This work was supported by Wellcome [grant numbers: 097897/Z/11/Z & 222858/Z/21/
 
 [^suter-2015]: Suter, S.M., 2015, “In Vitro Gametogenesis: Just Another Way to Have a Baby?”, *Journal of Law and the Biosciences*, 3(1): 87–119.
 
-[^sutton-2018]: Sutton, Agneta, 2018, “Is Payment for Egg Donation an Undue Inducement?”, *The New Bioethics*, 24(3): 240–248. https://doi.org/10.1080/20502877.2018.1521497
+[^sutton-2018]: Sutton, Agneta, 2018, “Is Payment for Egg Donation an Undue Inducement?”, *The New Bioethics*, 24(3): 240–248. <https://doi.org/10.1080/20502877.2018.1521497>
 
 [^thompson-2007]: Thompson, Charis, 2007, “Why We Should, in Fact, Pay for Egg Donation”, *Regenerative Medicine*, 2(2): 203–209. doi:10.2217/17460751.2.2.203
 

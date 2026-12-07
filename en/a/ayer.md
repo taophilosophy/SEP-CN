@@ -216,7 +216,7 @@ Combining his belief in freedom of the will with a thoroughgoing fallibilism and
 
 [^ayer-1956]: 1956, *The Problem of Knowledge*, London: Macmillan.
 
-[^ayer-1962]: 1962. “Philosophy and Science”, *Soviet Studies in Philosophy*, 1 (1): 14–19.
+[^ayer-1962]: 1962\. “Philosophy and Science”, *Soviet Studies in Philosophy*, 1 (1): 14–19.
 
 [^ayer-1963]: 1963, *The Concept of a Person and other Essays*, London: Macmillan. (Essays on truth, privacy and private languages, laws of nature, the concept of a person, probability.)
 

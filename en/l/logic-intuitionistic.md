@@ -47,8 +47,8 @@ On the other hand:
 * Every intuitionistic proof of a closed statement of the form $A \vee B$ can be effectively transformed into an intuitionistic proof of $A$ or an intuitionistic proof of $B,$ and similarly for closed existential statements.
 * Intuitionistic propositional logic is effectively decidable, in the sense that a finite constructive process applies uniformly to every propositional formula, either producing an intuitionistic proof of the formula or demonstrating that no such proof can exist.
 * The negative fragment of intuitionistic logic (without $\vee$ or $\exists$) contains a faithful translation of classical logic, and similarly for intuitionistic and classical arithmetic.
-* Intuitionistic arithmetic can consistently be extended by axioms which contradict classical arithmetic, enabling the formal study of [ recursive mathematics.](../m/mathematics-constructive.md)
-* Brouwer’s controversial [ intuitionistic analysis,](../i/intuitionism.md) which conflicts with LEM, can be formalized and shown consistent relative to a classically *and* intuitionistically correct subtheory.
+* Intuitionistic arithmetic can consistently be extended by axioms which contradict classical arithmetic, enabling the formal study of [recursive mathematics.](../m/mathematics-constructive.md)
+* Brouwer’s controversial [intuitionistic analysis,](../i/intuitionism.md) which conflicts with LEM, can be formalized and shown consistent relative to a classically *and* intuitionistically correct subtheory.
 
 ## 2. Intuitionistic First-Order Predicate Logic
 
@@ -125,22 +125,22 @@ This fundamental result, roughly expressing the rule $(\rightarrow I)$ of $\math
 To illustrate the usefulness of the Deduction Theorem, consider the (apparently trivial) theorem schema $(A \rightarrow A).$ A correct proof in $\mathbf{H–IPC}$ takes five lines:
 
 1. $A \rightarrow (A \rightarrow A)$
-2. $(A \rightarrow (A \rightarrow A)) \rightarrow ((A \rightarrow ((A \rightarrow A) \rightarrow A)) \rightarrow (A \rightarrow A))$
-3. $(A \rightarrow ((A \rightarrow A) \rightarrow A)) \rightarrow(A \rightarrow A)$
-4. $A \rightarrow((A \rightarrow A) \rightarrow A)$
-5. $A \rightarrow A$
+1. $(A \rightarrow (A \rightarrow A)) \rightarrow ((A \rightarrow ((A \rightarrow A) \rightarrow A)) \rightarrow (A \rightarrow A))$
+1. $(A \rightarrow ((A \rightarrow A) \rightarrow A)) \rightarrow(A \rightarrow A)$
+1. $A \rightarrow((A \rightarrow A) \rightarrow A)$
+1. $A \rightarrow A$
 
 where 1, 2 and 4 are axioms and 3, 5 come from earlier lines by *modus ponens*. However, $A$ is derivable from $A$ (as assumption) in one obvious step, so the Deduction Theorem allows us to conclude that a proof of $A \rightarrow A$ exists. (In fact, the formal proof of $A \rightarrow A$ just presented is part of the constructive proof of the Deduction Theorem!)
 
 It is important to note that, in the definition of a derivation from assumptions in $\mathbf{H–IQC},$ the assumption formulas are treated as if all their free variables were universally quantified, so that $\forall x A(x)$ is derivable from the hypothesis $A(x).$ However, the variable $x$ will be *varied* (not held constant) in that derivation, by use of the rule of $\forall$-introduction; and so the Deduction Theorem cannot be used to conclude (falsely) that $A(x) \rightarrow \forall x A(x)$ (and hence, by $\exists$-elimination, $\exists x A(x) \rightarrow \forall x A(x))$ are provable in $\mathbf{H–IQC}.$ As an example of a correct use of the Deduction Theorem for predicate logic, consider the implication $\exists x A(x) \rightarrow \neg \forall x\neg A(x).$ To show this is provable in $\mathbf{H–IQC},$ we first derive $\neg \forall x\neg A(x)$ from $A(x)$ with all free variables held constant:
 
 1. $\forall x\neg A(x) \rightarrow \neg A(x)$
-2. $A(x) \rightarrow (\forall x\neg A(x) \rightarrow A(x))$
-3. $A(x)$ (assumption)
-4. $\forall x\neg A(x) \rightarrow A(x)$
-5. $(\forall x\neg A(x) \rightarrow A(x)) \rightarrow ((\forall x\neg A(x) \rightarrow \neg A(x)) \rightarrow \neg \forall x\neg A(x))$
-6. $(\forall x\neg A(x) \rightarrow \neg A(x)) \rightarrow \neg \forall x\neg A(x)$
-7. $\neg \forall x\neg A(x)$
+1. $A(x) \rightarrow (\forall x\neg A(x) \rightarrow A(x))$
+1. $A(x)$ (assumption)
+1. $\forall x\neg A(x) \rightarrow A(x)$
+1. $(\forall x\neg A(x) \rightarrow A(x)) \rightarrow ((\forall x\neg A(x) \rightarrow \neg A(x)) \rightarrow \neg \forall x\neg A(x))$
+1. $(\forall x\neg A(x) \rightarrow \neg A(x)) \rightarrow \neg \forall x\neg A(x)$
+1. $\neg \forall x\neg A(x)$
 
 Here 1, 2 and 5 are axioms; 4 comes from 2 and 3 by *modus ponens*; and 6 and 7 come from earlier lines by *modus ponens*; so no variables have been varied. The Deduction Theorem tells us there is a proof $P$ in $\mathbf{H–IQC}$ of $A(x) \rightarrow \neg \forall$x$\neg A(x),$ and one application of $\exists$-*elimination* converts $P$ into a proof of $\exists x A(x) \rightarrow \neg \forall x\neg A(x).$ The converse is not provable in $\mathbf{H–IQC},$ as shown in Section 5.1 below.
 
@@ -206,9 +206,10 @@ Peano arithmetic $\mathbf{PA}$ comes from Heyting arithmetic $\mathbf{HA}$ by ad
 
 > **Burr’s Theorem:**
 >
-> - Every arithmetical formula is provably equivalent in $\mathbf{HA}$ to a formula in one of the classes $\Phi_n.$
-> - Every formula in $\Phi_n$ is provably equivalent in $\mathbf{PA}$ to a formula in $\Pi_n,$ and conversely.
-> - Every formula in $\Psi_n$ is provably equivalent in $\mathbf{PA}$ to a formula in $\Sigma_n,$ and conversely.
+>
+> * Every arithmetical formula is provably equivalent in $\mathbf{HA}$ to a formula in one of the classes $\Phi_n.$
+> * Every formula in $\Phi_n$ is provably equivalent in $\mathbf{PA}$ to a formula in $\Pi_n,$ and conversely.
+> * Every formula in $\Psi_n$ is provably equivalent in $\mathbf{PA}$ to a formula in $\Sigma_n,$ and conversely.
 
 $\mathbf{HA}$ and $\mathbf{PA}$ are proof-theoretically equivalent, as will be shown in Section 4. Each is capable of (numeralwise) expressing its own proof predicate. By Gödel’s famous Incompleteness Theorem, if $\mathbf{HA}$ is consistent then neither $\mathbf{HA}$ nor $\mathbf{PA}$ can prove its own consistency.
 
@@ -227,8 +228,8 @@ $$ \tag{DNS} \forall x\neg \neg B(x) \rightarrow \neg \neg \forall x B(x) $$
 The more sophisticated **negative translation** of classical into intuitionistic theories, due independently to Gödel and Gentzen, associates with each formula $A$ of the language $L$ another formula $g(A)$ (with no $\vee$ or $\exists),$ such that:
 
 1. Classical predicate logic proves $A \leftrightarrow g(A).$
-2. Intuitionistic predicate logic proves $g(A) \leftrightarrow \neg \neg g(A).$
-3. If classical predicate logic proves $A,$ then intuitionistic predicate logic proves $g(A).$
+1. Intuitionistic predicate logic proves $g(A) \leftrightarrow \neg \neg g(A).$
+1. If classical predicate logic proves $A,$ then intuitionistic predicate logic proves $g(A).$
 
 The proofs are straightforward from the following inductive definition of $g(A)$ (using Gentzen’s direct translation of implication, rather than Gödel’s in terms of $\neg$ and $\oldand$):
 
@@ -410,8 +411,9 @@ Without claiming that number-realizability coincides with intuitionistic arithme
 > **Troelstra’s Characterization Theorem (for number-realizability over $\mathbf{HA}$) [1973]**
 > If $A$ is a closed formula of the language $L(\mathbf{HA}),$ then:
 >
+>
 > 1. $\mathbf{HA}$ + ECT $\vdash$ $(A \leftrightarrow \exists y (y \realizesrel A)).$
-> 2. $\mathbf{HA}$ + ECT $\vdash$ $A$ if and only if $\mathbf{HA}$ $\vdash$ $\exists y (y \realizesrel A).$
+> 1. $\mathbf{HA}$ + ECT $\vdash$ $A$ if and only if $\mathbf{HA}$ $\vdash$ $\exists y (y \realizesrel A).$
 
 In $\mathbf{HA}$ $+$ MP $+$ ECT, which Troelstra considers to be a formalization of Russian recursive mathematics (cf. section 3.2 of the entry on [constructive mathematics](../m/mathematics-constructive.md)), every formula of the form $(y \realizesrel A)$ has an equivalent “classical” prenex form $A'(y)$ consisting of a quantifier-free subformula preceded by alternating “classical” quantifiers of the forms $\neg \neg \exists x $ and $\forall z \neg \neg ,$ and so $\exists y A'(y)$ is a kind of prenex form of $A.$
 
