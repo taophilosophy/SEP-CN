@@ -118,9 +118,9 @@ accepted | 2026-12-06
 
 ### 6 CI 与门禁
 
-* `format.yml` 增 `lint-en` 作业：`workflow_dispatch` 时只读跑 `--no-globs "en/**/*.md"`，`continue-on-error: true`，只报告不写盘。PR 只读 lint 仍按改动文件过滤，不把 `en/` 的存量债务压到每个 PR。
-* 中文三工具继续在 `format.yml` 的 fix 矩阵中出 PR，合并前人工核 diff；`md-padding`／`autocorrect` 的配置适配随本 ADR 落地。
-* 全量 `en/` 清理完成后，是否把 `lint-en` 升为硬门，另立任务评估；升门前须给全量命中数与回退命令（`rules/08` §14）。
+* `format.yml` 的 `lint-en` 作业：2026-12-08 全量清零（2,421 件，0 issues）后，由 `workflow_dispatch` 告警级升为 **main push 与手动触发的硬门**，只读跑 `--no-globs "en/**/*.md"`，不写盘；PR 只读 lint 仍按改动文件过滤，不把 `en/` 存量债务压到每个 PR。回退：删除 `format.yml` 的 `push` 触发并给 `lint-en` 加回 `continue-on-error: true`，即可退回告警级（对应改动可用 `git revert` 单独撤销）。
+* 中文三工具继续在 `format.yml` 的 fix 矩阵中出 PR，合并前人工核 diff；`md-padding` 增两条字面 ignore-pattern（`P\*hilosophy`、`Principia\*[:：]`），专挡上游星号错位被误加空格，不掩盖 `2013a, b`、`R-$ 等价类`、`(W, R, V)` 等真空格修正。
+* 中文已译 17 件（11 主条＋6 补充）2026-12-08 复跑：markdownlint 0、autocorrect 4 处全角括号前空格已人工修、md-padding 除上述 3 处源侧星号假阳性外全部采纳。
 
 ## 后果
 

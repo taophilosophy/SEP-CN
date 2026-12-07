@@ -89,3 +89,17 @@
 - `python tools/check_all.py`：27 项全绿。
 - `cargo test --locked`：456＋集成测试全绿；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 绿；`cargo deny check` 绿（`serde_json` 升至 1.0.157 消除 RUSTSEC 通告）。
 - 顺手收口 073 尾巴：`link_citations` 先暂存引用组内的行内链接，避免链接目标的 `(` 破坏括号分组；`feminist-science` reassemble parity 转绿。
+
+### 6.1 中文已译条目复核（同日）
+
+17 件（11 主条＋6 日本美学补充材料）复跑三件套：
+
+| 工具 | 结果 | 处置 |
+| ---- | ---- | ---- |
+| markdownlint | **0 issues / 0 files** | — |
+| autocorrect | 4 处全角括号前空格 | 已人工修（habermas 标题、newton 三处引证） |
+| md-padding | 采纳 `2013a, b`／`2008a, b`／`$R-$ 等价类`／`(W, R, V)`／`quam proxime` 前空格；3 处源侧星号错位（`P*hilosophy`、`Principia*:`）为假阳性 | 已加两条字面 ignore-pattern，不掩盖真空格修正 |
+
+### 6.2 CI 硬门补遗（同日）
+
+`format.yml` 的 `lint-en` 已由 `workflow_dispatch` 告警级升为 **main push／手动触发硬门**；全量 2,421 件、0 issues 为升门依据。`pre-commit` 的 Mimosa 告警仍为存量 `tools/`／`state/` 路径穿越，不在本轮改动面。

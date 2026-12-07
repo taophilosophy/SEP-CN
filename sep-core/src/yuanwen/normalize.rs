@@ -1088,6 +1088,26 @@ mod tests {
         let out = normalize_markdown(input);
         assert_eq!(out, "   | A | B |\n   | - | - |\n   | 1 | 2 |");
     }
+
+    #[test]
+    fn defined_refs_and_footnotes_left_alone() {
+        let out = normalize_markdown("[a][b] [^x][^y]\n\n[b]: https://example.org");
+        assert!(out.contains("[a][b]"), "{out}");
+        assert!(out.contains("[^x][^y]"), "{out}");
+    }
+
+    #[test]
+    fn spaced_autolink_fixed() {
+        let out = normalize_markdown("see < https://example.org/>.");
+        assert_eq!(out, "see <https://example.org/>.");
+    }
+
+    #[test]
+    fn soft_hyphen_counts_zero_width() {
+        let input = "| Dimen\u{00AD}sions | A |\n| --- | --- |\n| 1 | 2 |";
+        let out = normalize_markdown(input);
+        assert_eq!(out, "| Dimen\u{00AD}sions | A |\n| ---------- | - |\n| 1 | 2 |");
+    }
     #[test]
     fn blockquote_table_after_paragraph() {
         let input = "**The cumulative hierarchy**. There is a unique operation taking ordinals α to sets *V*_{α} such that\n\n> | *V*₀ | = | ∅ |\n> | --- | --- | --- |\n> | *V*_{α+1} | = | ℘*V*_{α} |\n> | *V*_{λ} | = | ∪_{β<λ} *V*_{β} for λ a limit ordinal |\n\n**The *ZFC* axioms**.";

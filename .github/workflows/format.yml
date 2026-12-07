@@ -15,6 +15,8 @@ permissions:
 # 不直接推 main。
 on:
   pull_request:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -70,8 +72,9 @@ jobs:
 
   # en/ 由转换器生成，禁止 --fix 直接写（ADR-0120 千文件前置批准、ADR-0062 派生保真）。
   # 本作业只读跑同一规则面；不通过项由转换器或补丁修，不关闭 markdownlint 规则。
+  # 2026-12-08 全量清零后升为 main push 与手动触发的硬门（ADR-0121 §6）。
   lint-en:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -84,8 +87,7 @@ jobs:
       - name: Setup Bun
         uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6  # v2
 
-      - name: markdownlint en（只读，告警级）
-        continue-on-error: true
+      - name: markdownlint en（只读，硬门）
         run: |
           bunx markdownlint-cli2@0.24.2 --config .markdownlint-cli2.jsonc --no-globs "en/**/*.md"
 
@@ -154,6 +156,8 @@ jobs:
             --ignore-patterns='\[[A-Za-z]\]' \
             --ignore-patterns='⌜[^⌝]*⌝' \
             --ignore-patterns='“[^”]*\d;\d[^”]*”' \
+            --ignore-patterns='P\*hilosophy' \
+            --ignore-patterns='Principia\*[:：]' \
             -f --read-files -i
 
       - name: 开 PR（只含 Markdown，人工核 diff 再合并）
