@@ -1,4 +1,5 @@
 # Religious Language
+
 **First published Fri Aug 4, 2017; substantive revision Tue Mar 8, 2022**
 
 *Scott, Michael*
@@ -15,7 +16,7 @@ A distinction that guides the selection of material for this article is between 
 
 A useful starting point for thinking about religious language is a *face value* theory that promises to give an interpretation of religious sentences and utterances that adheres as closely as possible to what they appear to say. Take, for instance, the affirmation of an indicative religious sentence such as
 
-- (1)God is omnipotent
+* (1)God is omnipotent
 
 According to the face value theory, (1) has various apparent characteristics: (a) It has the propositional—or “linguistic” or “semantic”—content *that God is omnipotent* and is true just in case God is omnipotent; (b) it is an assertion that conventionally expresses the speaker’s belief that God is omnipotent; (c) it is a descriptive utterance that represents (truly or falsely) the fact that God is omnipotent, just as other descriptive utterances in other fields of discourse (in science, history, etc.) represent facts. For proponents of face value theory, generalisations of (a), (b) and (c) that extend to indicative religious utterances such as (1)—(a\*), (b\*) and (c\*) respectively—provide the starting point for the interpretation of religious discourse. It should be treated in the same way as the interpretation of other descriptive areas of discourse: there’s nothing special about religious discourse other than its distinctive subject matter.
 
@@ -77,15 +78,15 @@ One of the distinctive characteristics of Berkeley’s account is his attempt to
 
 On the second problem, suppose for example we follow Berkeley giving a face value account of
 
-- (4)God is good
+* (4)God is good
 
 and a non-cognitive interpretation of
 
-- (5)Salvation is given by divine grace.
+* (5)Salvation is given by divine grace.
 
 That is, (5) does not have a propositional content but is used to encourage faith and virtue. How should (6), be interpreted?
 
-- (6)If God is good then salvation is given by divine grace.
+* (6)If God is good then salvation is given by divine grace.
 
 The mixed theory has two problems. This sentence combines (4) and (5) in a conditional sentence but since the consequent is taken to express an attitude it is unclear how it should be understood. This is because one can assert (6) without expressing the attitude in (5); one might, for example, think that the antecedent and consequent are false but nevertheless think that (6) is true because *if* the antecedent were true then the consequent would be true. It seems, therefore, that if the mixed theorist is right that (5) expresses a non-cognitive attitude then it must have a different meaning in (6) where it is not tied to the expression of any attitude. This brings us to a second problem, which is that (4) and (6) together entail (5). Together these sentences make an evidently valid modus ponens argument. However, if (5) means something different when asserted and when embedded in the conditional (6), then this argument is invalid. More generally, the mixed theory looks in difficulty when trying to explain the meaning of conditionals or valid arguments that contain expressive and cognitive religious sentences.
 
@@ -123,8 +124,8 @@ Linguistic reductionism has never received widespread support, and has never bee
 
 Since all human actions are, according to Spinoza, the product of the predetermined order of nature, we can—following the reductive strategy—say that nobody acts except by the will of God. Similarly, since anything that we can achieve is produced by either our own actions and/or by external conditions, all such achievements can be understood as the result of divine providence. So, for example, (6) is true if (5) is true.
 
-- (5)Nobody acts except by the will of God.
-- (6)All actions are the product of the predetermined order of nature.
+* (5)Nobody acts except by the will of God.
+* (6)All actions are the product of the predetermined order of nature.
 
 Spinoza also proposes naturalistic reductions of talk about the Holy Spirit (1667 [2002, 525]), divine action and providence (1667 [2002, 445]) and miracles (1667 [2002, 448]).
 
@@ -142,9 +143,9 @@ For further discussion of reductionism see Alston 2005 and Scott 2013: ch. 9; th
 
 Suppose that religious sentences represent a religious subject matter, i.e., that (a\*) is true. There remains the further question of what speakers mean when they *use* religious sentences. The semantic or propositional content of a sentence and its truth conditions is one thing, the information that a sentence is used to communicate is another. Any philosophical account of religious discourse must allow for non-literal utterances, where the propositional content of the utterance and the thought that it is used to communicate appear to diverge. However, according to the face value theory, utterances such as (7), (8) and (9) should—unless the context indicates otherwise—be understood as literal assertions that, if sincerely stated by a religious believer, express the speaker’s belief in what is said.[^note-3]
 
-- (7)God created the world.
-- (8) The authors of the Bible were inspired by the Holy Spirit.
-- (9)God is omnipotent.
+* (7)God created the world.
+* (8) The authors of the Bible were inspired by the Holy Spirit.
+* (9)God is omnipotent.
 
 There are two main types of opposition to (b\*). The first is that religious utterances—including utterances of indicative sentences that are apparently literal—are not literal assertions but fall under some other standard category of speech act. Speech acts—or *illocutionary* acts in Austin’s (1955 [1975, 95]) terminology—are what a speaker does in saying something. Examples include assertions, questions, commands, warnings, threats, statements of intention, requests. So, according to the first type of opposition to (b\*) religious utterances, while many of them appear to be literal assertions, are in fact some other kind of speech act. Proposals include analogy or metaphor (3.1), praise or prayer (3.2), and pretence or other kinds of quasi-assertion (3.3). The second type of opposition to (b\*), considered in (3.4), proposes that religious sentences are used for various (non-assertoric) purposes but does not identify a unified speech act as characteristic of religious discourse.
 
@@ -156,8 +157,8 @@ A detailed contemporary account of analogy by Richard Swinburne (1993: ch. 4) pr
 
 It is notable that on Swinburne’s theory analogy can be seen as a commonplace feature of language use that is both compatible with a face value theory and found much more widely than in religious discourse. For example, consider the following utterances:
 
-- (10)The lawn is square.
-- (11)The audience was silent.
+* (10)The lawn is square.
+* (11)The audience was silent.
 
 Lawns do not, of course, have four sides of equal length and in saying (11) the speaker does not mean that the audience was not making any noise whatsoever. According to modern pragmatic theories of interpretation (such as Sperber & Wilson 1986; Carston 2002; Recanti 2004)[^carston-2002][^sperber-1986], constituent expressions or concepts undergo an ad hoc modification prompted by the context in which they are uttered and understood. For instance, (10) might involve a loosening of the concept SQUARE, i.e., SQUARE\* that includes not just objects that are square but also objects (like lawns) that look square or are approximately square. Akin to Swinburne’s account of rule modification in analogy, the condition that squares have four sides of equal length and internal angles of ninety degrees is relaxed. Understood in this way, however, analogy is not distinctive of religious discourse but a prevalent characteristic of normal communication. When God is the subject matter, expressions undergo a suitable ad hoc loosening as part of normal, literal communication.
 
@@ -165,7 +166,7 @@ Recent research has focused more on religious metaphors.[^note-5] The importance
 
 Since metaphors are commonplace in various areas of discourse, it may seem that questions about *religious* metaphor should be subsumed under questions about metaphor in general raised in the philosophy of language. However, some have proposed that what is said about God is *irreducibly metaphorical*. Tillich’s (1951)[^tillich-1951] theory that religious language is symbolic is perhaps an early expression of the view, and Anthony Kenny and Sally McFague are more recent proponents of a view of this type (see also Jüngel 1974; Sarot 1992)[^jüngel-1974][^sarot-1992]. William Alston, the chief critic of the theory, offers the following statement of irreducibility theory (1989: 17–19):
 
-- (IT)Religious metaphors are the only way of stating truths about God, and the content of a metaphorical utterance about God cannot be stated, even in part, in literal terms.
+* (IT)Religious metaphors are the only way of stating truths about God, and the content of a metaphorical utterance about God cannot be stated, even in part, in literal terms.
 
 Alston sees the supporter of IT as construing even apparently literal claims about God as metaphorical. However, Alston’s formulation may be overly modest, since both Kenny and McFague seem to take the view that *all* talk of God is irreducibly metaphorical, irrespective of whether it is true or false.
 
@@ -191,12 +192,12 @@ Derrida proposes instead that religious talk about God should be understood as p
 
 Derrida’s objection is unconvincing. (12) and (13), for example, appear to have the same “style and structure”:
 
-- (12) God is good.
-- (13)The table is round.
+* (12) God is good.
+* (13)The table is round.
 
 However, Marion’s point is presumably that the similarity of (12) and (13) is purely superficial. Marion does not give specifics, but one way of developing his is account is to take (12) to be communicating (something like):
 
-- (14)Oh, God you are good!
+* (14)Oh, God you are good!
 
 Where (14) is understood as an expression of (say) the speaker’s respect and admiration of God and the speaker recognises the descriptive inadequacy of “good”. Derrida is, in effect, reading too much into the surface appearance of utterances: (12) and (13) may look similar but they are not thereby speech acts of the same type.
 
@@ -296,19 +297,15 @@ Does religious language adhere to a non-classical logic? This issue has been rai
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religious-language). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/religious-language/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=religious-language&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/religious-language/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religious-language" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/religious-language/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=religious-language&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/religious-language/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Religious Language](http://www.iep.utm.edu/rel-lang/), maintained by Jennifer Hart Weed, University of New Brunswick.
+* [Religious Language](http://www.iep.utm.edu/rel-lang/), maintained by Jennifer Hart Weed, University of New Brunswick.
 
 ## Related Entries
 
-Ayer, Alfred Jules | cognitivism vs. non-cognitivism, moral | Pseudo-Dionysius the Areopagite | Wittgenstein, Ludwig
+[Ayer, Alfred Jules](../a/ayer.md) | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ## Notes（原文脚注）
 
@@ -398,7 +395,7 @@ Ayer, Alfred Jules | cognitivism vs. non-cognitivism, moral | Pseudo-Dionysius t
 
 [^gellman-1997]: Gellman, Jerome I., 1997, *Experience of God and the Rationality of Theistic Belief*, Ithaca, NY: Cornell University Press.
 
-[^graham-2017]: Graham, George, 2017, “Behaviorism”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/behaviorism/](https://plato.stanford.edu/archives/spr2017/entries/behaviorism/)>.
+[^graham-2017]: Graham, George, 2017, “Behaviorism”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/behaviorism/](../b/behaviorism.md)>.
 
 [^gregory-2007]: Gregory of Nyssa, [4ᵗʰ century], *Contra Eunomium II*, in L. Karfíková, S. Douglass and J. Zachhuber (eds.), *Gregory of Nyssa: Contra Eunomium II*, Leiden: Brill, 2007.
 
@@ -464,7 +461,7 @@ Ayer, Alfred Jules | cognitivism vs. non-cognitivism, moral | Pseudo-Dionysius t
 
 [^marion-1982]: –––, 1982 [1985], *God without Being* (*Dieu sans l’être*), Thomas A. Carlson (trans.), Chicago: Chicago University Press, 1995.
 
-[^markosian-2016]: Markosian, Ned, 2016, “Time”, *The Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/time/](https://plato.stanford.edu/archives/fall2016/entries/time/)>.
+[^markosian-2016]: Markosian, Ned, 2016, “Time”, *The Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/time/](../t/time.md)>.
 
 [^martin-1990]: Martin, Martin, 1990, *Atheism: A Philosophical Justification*, Philadelphia, PA: Temple University Press.
 
@@ -474,7 +471,7 @@ Ayer, Alfred Jules | cognitivism vs. non-cognitivism, moral | Pseudo-Dionysius t
 
 [^mcfague-1983]: McFague, Sally, 1983, *Metaphorical Theology: Models of God in Religious Language*, London: SCM Press.
 
-[^macdonald-2010]: Macdonald, Graham, 2010, “Alfred Jules Ayer”, *The Stanford Encyclopedia of Philosophy* (Winter 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/ayer/](https://plato.stanford.edu/archives/win2010/entries/ayer/)>.
+[^macdonald-2010]: Macdonald, Graham, 2010, “Alfred Jules Ayer”, *The Stanford Encyclopedia of Philosophy* (Winter 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/ayer/](../a/ayer.md)>.
 
 [^macdonald-1993]: MacDonald, Scott, 1993, “Christian Faith”, in Eleanore Stump (ed.), *Reasoned Faith: Essays in Honour of Norman Kretzmann*. Vermont: Echo Point Books, pp. 42–69.
 
@@ -492,7 +489,7 @@ Ayer, Alfred Jules | cognitivism vs. non-cognitivism, moral | Pseudo-Dionysius t
 
 [^pedersen-2013]: Pedersen, Nikolaj J.L.L. and Cory D. Wright, (eds.), 2013, *Truth and Pluralism: Current Debates*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780195387469.001.0001
 
-[^pedersen-2016]: –––, 2016, “Pluralist Theories of Truth”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/truth-pluralist/](https://plato.stanford.edu/archives/spr2016/entries/truth-pluralist/)>.
+[^pedersen-2016]: –––, 2016, “Pluralist Theories of Truth”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/truth-pluralist/](../t/truth-pluralist.md)>.
 
 [^phillips-1976]: Phillips, D.Z., 1976, *Religion Without Explanation*, Oxford: Blackwell.
 
@@ -552,7 +549,7 @@ Ayer, Alfred Jules | cognitivism vs. non-cognitivism, moral | Pseudo-Dionysius t
 
 [^spinoza-1677]: Spinoza, Baruch, 1677 [2002], *Theological-Political Treatise*, in S. Shirley (trans.) and M. L. Morgan (ed.), *Spinoza: Complete Works* Indianapolis: Hackett, 2002, pp. 383–583.
 
-[^stoljar-2014]: Stoljar, Daniel and Nic Damnjanovic, 2014, “The Deflationary Theory of Truth”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/truth-deflationary/](https://plato.stanford.edu/archives/fall2014/entries/truth-deflationary/)>.
+[^stoljar-2014]: Stoljar, Daniel and Nic Damnjanovic, 2014, “The Deflationary Theory of Truth”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/truth-deflationary/](../t/truth-deflationary.md)>.
 
 [^sullivan-2012]: Sullivan, Meghan, 2012, “Semantics for Blasphemy”, in Jonathan L. Kvanvig (ed.), *Oxford Studies in Philosophy of Religion* (Volume 4), Oxford: Oxford University Press, pp. 159–72. doi:10.1093/acprof:oso/9780199656417.003.0009
 
@@ -578,7 +575,7 @@ Ayer, Alfred Jules | cognitivism vs. non-cognitivism, moral | Pseudo-Dionysius t
 
 [^inwagen-2006]: van Inwagen, Peter, 2006, *The Problem of Evil: The Gifford Lectures delivered in the University of St Andrews in 2003*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199245604.001.0001
 
-[^roojen-2016]: van Roojen, Mark, 2016, “Moral Cognitivism vs. Non-Cognitivism”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/moral-cognitivism/](https://plato.stanford.edu/archives/win2016/entries/moral-cognitivism/)>.
+[^roojen-2016]: van Roojen, Mark, 2016, “Moral Cognitivism vs. Non-Cognitivism”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/moral-cognitivism/](../m/moral-cognitivism.md)>.
 
 [^white-2010]: White, Roger M., 2010, *Talking about God: The Concept of Analogy and the Problem of Religious Language*, (Transcending boundaries in philosophy and theology), Aldershot: Ashgate.
 

@@ -1,4 +1,5 @@
 # Normative Theories of Rational Choice: Expected Utility
+
 **First published Fri Aug 8, 2014; substantive revision Mon Sep 18, 2023**
 
 *Briggs, R. A.*
@@ -17,23 +18,19 @@ This informal problem description can be recast, slightly more formally, in term
 
 Following general convention, I will make the following assumptions about the relationships between acts, states, and outcomes.
 
-- States, acts, and outcomes are propositions, i.e., sets of possibilities. There is a maximal set of possibilities, $\Omega$, of which each state, act, or outcome is a subset.
-- The set of acts, the set of states, and the set of outcomes are all partitions on $\Omega$. In other words, acts and states are individuated so that every possibility in $\Omega$ is one where exactly one state obtains, the agent performs exactly one act, and exactly one outcome ensues.
-- Acts and states are logically independent, so that no state rules out the performance of any act.
-- I will assume for the moment that, given a state of the world, each act has exactly one possible outcome. (Section 1.1 briefly discusses how one might weaken this assumption.)
+* States, acts, and outcomes are propositions, i.e., sets of possibilities. There is a maximal set of possibilities, $\Omega$, of which each state, act, or outcome is a subset.
+* The set of acts, the set of states, and the set of outcomes are all partitions on $\Omega$. In other words, acts and states are individuated so that every possibility in $\Omega$ is one where exactly one state obtains, the agent performs exactly one act, and exactly one outcome ensues.
+* Acts and states are logically independent, so that no state rules out the performance of any act.
+* I will assume for the moment that, given a state of the world, each act has exactly one possible outcome. (Section 1.1 briefly discusses how one might weaken this assumption.)
 
 So the example of the umbrella can be depicted in the following matrix, where each column corresponds to a state of the world; each row corresponds to an act; and each entry corresponds to the outcome that results when the act is performed in the state of the world.
 
-|   | **states** |   |   |
-| --- | --- | --- | --- |
-| *it rains* | *it does not rain* |   |   |
-| **acts** | *take umbrella* | encumbered, dry | encumbered, dry |
-| *leave umbrella* | wet | free, dry |   |
+<table> <tr> <td colspan="2" rowspan="2" style="border-top: 0px; border-left: 0px;"></td> <td colspan="2"><strong>states</strong></td> </tr> <tr> <td><em>it rains</em></td> <td><em>it does not rain</em></td> </tr> <tr> <td rowspan="2"><strong>acts</strong></td> <td><em>take umbrella</em></td> <td>encumbered, dry</td> <td>encumbered, dry</td> </tr> <tr> <td><em>leave umbrella</em></td> <td>wet</td> <td>free, dry</td> </tr> </table>
 
 Having set up the basic framework, I can now rigorously define expected utility. The expected utility of an act $A$ (for instance, taking my umbrella) depends on two features of the problem:
 
-- The value of each outcome, measured by a real number called a *utility*.
-- The probability of each outcome conditional on $A$.
+* The value of each outcome, measured by a real number called a *utility*.
+* The probability of each outcome conditional on $A$.
 
 Given these three pieces of information, $A$’s expected utility is defined as:
 
@@ -45,9 +42,9 @@ The next two subsections will unpack the conditional probability function $P_A$ 
 
 ### 1.1 Conditional Probabilities
 
-The term $P_{A}(o)$ represents the probability of $o$ given $A$—roughly, how likely it is that outcome $o$ will occur, on the supposition that the agent chooses act $A$. (For the axioms of probability, see the entry on interpretations of probability.) To understand what this means, we must answer two questions. First, which interpretation of probability is appropriate? And second, what does it mean to assign a probability on the supposition that the agent chooses act $A$?
+The term $P_{A}(o)$ represents the probability of $o$ given $A$—roughly, how likely it is that outcome $o$ will occur, on the supposition that the agent chooses act $A$. (For the axioms of probability, see the entry on [interpretations of probability](../p/probability-interpret.md).) To understand what this means, we must answer two questions. First, which interpretation of probability is appropriate? And second, what does it mean to assign a probability on the supposition that the agent chooses act $A$?
 
-Expected utility theorists often interpret probability as measuring individual degree of belief, so that a proposition $E$ is likely (for an agent) to the extent that that agent is confident of $E$ (see, for instance, Ramsey 1926, Savage 1972, Jeffrey 1983)[^jeffrey-1983][^ramsey-1926][^savage-1972]. But nothing in the formalism of expected utility theory forces this interpretation on us. We could instead interpret probabilities as objective chances (as in von Neumann and Morgenstern 1944)[^neumann-1944], or as the degrees of belief that are warranted by the evidence, if we thought these were a better guide to rational action. (See the entry on interpretations of probability for discussion of these and other options.)
+Expected utility theorists often interpret probability as measuring individual degree of belief, so that a proposition $E$ is likely (for an agent) to the extent that that agent is confident of $E$ (see, for instance, Ramsey 1926, Savage 1972, Jeffrey 1983)[^jeffrey-1983][^ramsey-1926][^savage-1972]. But nothing in the formalism of expected utility theory forces this interpretation on us. We could instead interpret probabilities as objective chances (as in von Neumann and Morgenstern 1944)[^neumann-1944], or as the degrees of belief that are warranted by the evidence, if we thought these were a better guide to rational action. (See the entry on [interpretations of probability](../p/probability-interpret.md) for discussion of these and other options.)
 
 What is it to have a probability on the supposition that the agent chooses $A$? Here, there are two basic types of answer, corresponding to evidential decision theory and causal decision theory.
 
@@ -57,15 +54,11 @@ Against Jeffrey’s definition of expected utility, Spohn (1977)[^spohn-1977] an
 
 Nozick (1969)[^nozick-1969] raises another objection: Jeffrey’s definition gives strange results in the *Newcomb Problem*. A predictor hands you a closed box, containing either \$0 or \$1 million, and offers you an open box, containing an additional \$1,000. You can either refuse the open box (“one-box”) or take the open box (“two-box”). But there’s a catch: the predictor has predicted your choice beforehand, and all her predictions are 90% accurate. In other words, the probability that you one-box, given that she predicts you one-box, is 90%, and the probability that you two-box, given that she predicts you two-box, is 90%. Finally, the contents of the closed box depend on the prediction: if the predictor thought you would two-box, she put nothing in the closed box, while if she thought you would one-box, she put \$1 million in the closed box. The matrix for your decision looks like this:
 
-|   | **states** |   |   |
-| --- | --- | --- | --- |
-| *\$1 million in closed box* | *\$0 in closed box* |   |   |
-| **acts** | *one-box* | \$1,000,000 | \$0 |
-| *two-box* | \$1,001,000 | \$1,000 |   |
+<table> <tr> <td colspan="2" rowspan="2" style="border-top: 0px; border-left: 0px;"></td> <td colspan="2"><strong>states</strong></td> </tr> <tr> <td><em>$1 million in closed box</em></td> <td><em>$0 in closed box</em></td> </tr> <tr> <td rowspan="2"><strong>acts</strong></td> <td><em>one-box</em></td> <td>$1,000,000</td> <td>$0</td> </tr> <tr> <td><em>two-box</em></td> <td>$1,001,000</td> <td>$1,000</td> </tr> </table>
 
 Two-boxing *dominates* one-boxing: in every state, two-boxing yields a better outcome. Yet on Jeffrey’s definition of conditional probability, one-boxing has a higher expected utility than two-boxing. There is a high conditional probability of finding \$1 million is in the closed box, given that you one-box, so one-boxing has a high expected utility. Likewise, there is a high conditional probability of finding nothing in the closed box, given that you two-box, so two-boxing has a low expected utility.
 
-Causal decision theory is an alternative proposal that gets around these problems. It does not require (but still permits) acts to have probabilities, and it recommends two-boxing in the Newcomb problem.
+[Causal decision theory](../d/decision-causal.md) is an alternative proposal that gets around these problems. It does not require (but still permits) acts to have probabilities, and it recommends two-boxing in the Newcomb problem.
 
 Causal decision theory comes in many varieties, but I’ll consider a representative version proposed by Savage (1972)[^savage-1972], which calculates $P_{A}(o)$ by summing the probabilities of states that, when combined with the act $A$, lead to the outcome $o$. Let $f_{A,s}(o)$ be a of outcomes, which maps $o$ to 1 if $o$ results from performing $A$ in state *s*, maps $o$ to 0 otherwise. Then
 
@@ -87,8 +80,8 @@ We can generalze Savage’s proposal by letting $f_{A,s}$ be a probability funct
 
 In some cases—most famously the Newcomb problem—the Jeffrey definition and the Savage definition of expected utility come apart. But whenever the following two conditions are satisfied, they agree.
 
-- Acts are probabilistically independent of states. In formal terms, for all acts $A$ and states $s$, $$ P(s) = P(s \mid A) = \frac{P(s \amp A)}{P(A)}. $$ (This is the condition that is violated in the Newcomb problem.)
-- For all outcomes $o$, acts $A$, and states $s$, $f_{A,s}(o)$ is equal to the conditional probability of $o$ given $A$ and $s$; in formal terms, $$ f_{A,s}(o) = P(o \mid A \amp s) = \frac{P(o \amp A \amp s)}{P(A \amp s)}.$$ (The need for this condition arises when acts and states fail to uniquely determine an outcome; see Lewis 1981.)[^lewis-1981]
+* Acts are probabilistically independent of states. In formal terms, for all acts $A$ and states $s$, $$ P(s) = P(s \mid A) = \frac{P(s \amp A)}{P(A)}. $$ (This is the condition that is violated in the Newcomb problem.)
+* For all outcomes $o$, acts $A$, and states $s$, $f_{A,s}(o)$ is equal to the conditional probability of $o$ given $A$ and $s$; in formal terms, $$ f_{A,s}(o) = P(o \mid A \amp s) = \frac{P(o \amp A \amp s)}{P(A \amp s)}.$$ (The need for this condition arises when acts and states fail to uniquely determine an outcome; see Lewis 1981.)[^lewis-1981]
 
 ### 1.2 Outcome Utilities
 
@@ -112,11 +105,7 @@ Now is a good time to consider which features of the utility function carry mean
 
 To see why, consider the umbrella example again. This time, I’ve filled in a probability for each state, and a utility for each outcome.
 
-|   | **states** |   |   |
-| --- | --- | --- | --- |
-| *it rains* $(P = 0.6)$ | *it does not rain* $(P = 0.4)$ |   |   |
-| **acts** | *take umbrella* | encumbered, dry $(U = 5)$ | encumbered, dry $(U = 5)$ |
-| *leave umbrella* | wet $(U = 0)$ | free, dry $(U =10)$ |   |
+<table> <tr> <td colspan="2" rowspan="2" style="border-top: 0px; border-left: 0px;"></td> <td colspan="2"><strong>states</strong></td> </tr> <tr> <td><em>it rains</em> $(P = 0.6)$</td> <td><em>it does not rain</em> $(P = 0.4)$</td> </tr> <tr> <td rowspan="2"><strong>acts</strong></td> <td><em>take umbrella</em></td> <td>encumbered, dry $(U = 5)$</td> <td>encumbered, dry $(U = 5)$</td> </tr> <tr> <td><em>leave umbrella</em></td> <td>wet $(U = 0)$</td> <td>free, dry $(U =10)$</td> </tr> </table>
 
 The expected utility of taking the umbrella is
 
@@ -130,11 +119,7 @@ Since $EU(\take) \gt EU(\leave)$, expected utility theory tells me that taking t
 
 But now, suppose we change the utilities of the outcomes: instead of using $U$, we use $U'$.
 
-|   | **states** |   |   |
-| --- | --- | --- | --- |
-| *it rains* $(P=0.6)$ | *it does not rain* $(P=0.4)$ |   |   |
-| **acts** | *take umbrella* | encumbered, dry $(U'=4)$ | encumbered, dry $(U'=4)$ |
-| *leave umbrella* | wet $(U'=2)$ | free, dry $(U'=8)$ |   |
+<table> <tr> <td colspan="2" rowspan="2" style="border-top: 0px; border-left: 0px;"></td> <td colspan="2"><strong>states</strong></td> </tr> <tr> <td><em>it rains</em> $(P=0.6)$</td> <td><em>it does not rain</em> $(P=0.4)$</td> </tr> <tr> <td rowspan="2"><strong>acts</strong></td> <td><em>take umbrella</em></td> <td>encumbered, dry $(U'=4)$</td> <td>encumbered, dry $(U'=4)$</td> </tr> <tr> <td><em>leave umbrella</em></td> <td>wet $(U'=2)$</td> <td>free, dry $(U'=8)$</td> </tr> </table>
 
 The new expected utility of taking the umbrella is
 
@@ -264,12 +249,7 @@ Joyce (1999)[^joyce-1999] shows that with additional resources, Bolker’s theor
 
 Together, these four representation theorems above can be summed up in the following table.
 
-| **Theorem** | **Objects of preference** | **Order of construction** | **Allowable transformations: probability** | **Allowable transformations: utility** |
-| --- | --- | --- | --- | --- |
-| Ramsey | gambles | preference → utility → probability | identity | positive linear |
-| von Neumann/ Morgenstern | lotteries | (preference & probability) → utility | N/A | positive linear |
-| Savage | acts | preference → probability → utility | identity | positive linear |
-| Jeffrey/Bolker | propositions | preference → (probability & utility) | — fractional linear — |   |
+<table> <tr class="vert-bot"> <td><strong>Theorem</strong></td> <td><strong>Objects of<br />preference</strong></td> <td><strong>Order of<br />construction</strong></td> <td><strong>Allowable<br />transformations:<br />probability</strong></td> <td><strong>Allowable<br />transformations:<br /> utility</strong></td> </tr> <tr> <td>Ramsey</td> <td>gambles</td> <td>preference &rarr; utility &rarr; probability</td> <td>identity</td> <td>positive linear</td> </tr> <tr> <td>von&nbsp;Neumann/<br/>Morgenstern</td> <td>lotteries</td> <td>(preference &amp; probability) &rarr; utility</td> <td>N/A</td> <td>positive linear</td> </tr> <tr> <td>Savage</td> <td>acts</td> <td>preference &rarr; probability &rarr; utility</td> <td>identity</td> <td>positive linear</td> </tr> <tr> <td>Jeffrey/Bolker</td> <td>propositions</td> <td>preference &rarr; (probability &amp; utility)</td> <td colspan="2" class="center">&mdash;&nbsp;fractional&nbsp;linear&nbsp;&mdash;</td> </tr> </table>
 
 Notice that the order of construction differs between theorems: Ramsey constructs a representation of probability using utility, while von Neumann and Morgenstern begin with probabilities and construct a representation of utility. Thus, although the arrows represent a mathematical relationship of representation, they cannot represent a metaphysical relationship of grounding. The Reality Condition needs to be justified independently of any representation theorem.
 
@@ -285,7 +265,7 @@ Ought implies can, but is it humanly possible to maximize expected utility? Marc
 
 McGee (1991)[^mcgee-1991] argues that maximizing expected utility is not mathematically possible even for an ideal computer with limitless memory. In order to maximize expected utility, we would have to accept any bet we were offered on the truths of arithmetic, and reject any bet we were offered on false sentences in the language of arithmetic. But arithmetic is undecidable, so no Turing machine can determine whether a given arithmetical sentence is true or false.
 
-One response to these difficulties is the bounded rationality approach, which aims to replace expected utility theory with some more tractable rules. Another is to argue that the demands of expected utility theory are more tractable than they appear (Burch-Brown 2014; see also Greaves 2016)[^burch-brown-2014][^greaves-2016], or that the relevant “ought implies can” principle is false (Srinivasan 2015)[^srinivasan-2015].
+One response to these difficulties is the [bounded rationality](../b/bounded-rationality.md) approach, which aims to replace expected utility theory with some more tractable rules. Another is to argue that the demands of expected utility theory are more tractable than they appear (Burch-Brown 2014; see also Greaves 2016)[^burch-brown-2014][^greaves-2016], or that the relevant “ought implies can” principle is false (Srinivasan 2015)[^srinivasan-2015].
 
 ### 3.2 Maximizing Expected Utility is Irrational
 
@@ -301,7 +281,7 @@ It also seems rationally permissible to have incomplete preferences. For some pa
 
 There is one key difference between the two examples considered above. Jane’s preferences can be *extended*, by adding new preferences without removing any of the ones she has, in a way that lets us represent her as an expected utility maximizer. On the other hand, there is no way of extended the self-torturer’s preferences so that he can be represented as an expected utility maximizer. Some of his preferences would have to be altered. One popular response to incomplete preferences is to claim that, while rational preferences need not satisfy the axioms of a given representation theorem (see section 2.2), it must be possible to extend them so that they satisfy the axioms. From this weaker requirement on preferences—that they be extendible to a preference ordering that satisfies the relevant axioms—one can prove the *existence* halves of the relevant representation theorems. However, one can no longer establish that each preference ordering has a representation which is *unique* up to allowable transformations.
 
-No such response is available in the case of the self-torturer, whose preferences cannot be extended to satisfy the axioms of expected utility theory. See the entry on preferences for a more extended discussion of the self-torturer case.
+No such response is available in the case of the self-torturer, whose preferences cannot be extended to satisfy the axioms of expected utility theory. See the entry on [preferences](../p/preferences.md) for a more extended discussion of the self-torturer case.
 
 #### 3.2.2 Counterexamples Involving Independence
 
@@ -316,23 +296,23 @@ In other words, if two acts have the same consequences whenever $E$ is false, th
 
 The first counterexample, the Allais Paradox, involves two separate decision problems in which a ticket with a number between 1 and 100 is drawn at random. In the first problem, the agent must choose between these two lotteries:
 
-- *Lottery* $A$
-- • \$100 million with certainty
+* *Lottery* $A$
+* • \$100 million with certainty
 
-- *Lottery* $B$
-- • \$500 million if one of tickets 1–10 is drawn
-- • \$100 million if one of tickets 12–100 is drawn
-- • Nothing if ticket 11 is drawn
+* *Lottery* $B$
+* • \$500 million if one of tickets 1–10 is drawn
+* • \$100 million if one of tickets 12–100 is drawn
+* • Nothing if ticket 11 is drawn
 
 In the second decision problem, the agent must choose between these two lotteries:
 
-- *Lottery* $C$
-- • \$100 million if one of tickets 1–11 is drawn
-- • Nothing otherwise
+* *Lottery* $C$
+* • \$100 million if one of tickets 1–11 is drawn
+* • Nothing otherwise
 
-- *Lottery* $D$
-- • \$500 million if one of tickets 1–10 is drawn
-- • Nothing otherwise
+* *Lottery* $D$
+* • \$500 million if one of tickets 1–10 is drawn
+* • Nothing otherwise
 
 It seems reasonable to prefer $A$ (which offers a sure \$100 million) to $B$ (where the added 10% chance at \$500 million is more than offset by the risk of getting nothing). It also seems reasonable to prefer $D$ (an 10% chance at a \$500 million prize) to $C$ (a slightly larger 11% chance at a much smaller \$100 million prize). But together, these preferences (call them the *Allais preferences*) violate Independence. Lotteries $A$ and $C$ yield the same \$100 million prize for tickets 12–100. They can be converted into lotteries $B$ and $D$ by replacing this \$100 million prize with \$0.
 
@@ -344,23 +324,23 @@ It is easy to see that the condition under which $EU(A) \gt EU(B)$ is exactly th
 
 The Ellsberg Paradox also involves two decision problems that generate a violation of the sure-thing principle. In each of them, a ball is drawn from an urn containing 30 red balls, and 60 balls that are either white or yellow in unknown proportions. In the first decision problem, the agent must choose between the following lotteries:
 
-- *Lottery* $R$
-- • Win \$100 if a red ball is drawn
-- • Lose \$100 otherwise
+* *Lottery* $R$
+* • Win \$100 if a red ball is drawn
+* • Lose \$100 otherwise
 
-- *Lottery* $W$
-- • Win \$100 if a white ball is drawn
-- • Lose \$100 otherwise
+* *Lottery* $W$
+* • Win \$100 if a white ball is drawn
+* • Lose \$100 otherwise
 
 In the second decision problem, the agent must choose between the following lotteries:
 
-- *Lottery* $RY$
-- • Win \$100 if a red or yellow ball is drawn
-- • Lose \$100 otherwise
+* *Lottery* $RY$
+* • Win \$100 if a red or yellow ball is drawn
+* • Lose \$100 otherwise
 
-- *Lottery* $WY$
-- • Win \$100 if a white or yellow ball is drawn
-- • Lose \$100 otherwise
+* *Lottery* $WY$
+* • Win \$100 if a white or yellow ball is drawn
+* • Lose \$100 otherwise
 
 It seems reasonable to prefer $R$ to $W$, but at the same time prefer $WY$ to $RY$. (Call this combination of preferences the *Ellsberg preferences*.) Like the Allais preferences, the Ellsberg preferences violate Independence. Lotteries $W$ and $R$ yield a \$100 loss if a yellow ball is drawn; they can be converted to lotteries $RY$ and $WY$ simply by replacing this \$100 loss with a sure \$100 gain.
 
@@ -384,11 +364,7 @@ Above, we’ve seen purported examples of rational preferences that violate expe
 
 On a typical understanding of expected utility theory, when two acts are tied for having the highest expected utility, agents are required to be indifferent between them. Skyrms (1980, p. 74) points out that this view lets us derive strange conclusions about events with probability 0. For instance, suppose you are about to throw a point-sized dart at a round dartboard. Classical probability theory countenances situations in which the dart has probability 0 of hitting any particular point. You offer me the following lousy deal: if the dart hits the board at its exact center, then you will charge me \$100; otherwise, no money will change hands. My decision problem can be captured with the following matrix:
 
-|   | **states** |   |   |
-| --- | --- | --- | --- |
-| *hit center* ($P=0$) | *miss center* ($P=1$) |   |   |
-| **acts** | *accept deal* | $-100$ | $0$ |
-| *refuse deal* | $0$ | $0$ |   |
+<table> <tr> <td colspan="2" rowspan="2" style="border-top: 0px; border-left: 0px;"></td> <td colspan="2"><strong>states</strong></td> </tr> <tr> <td><em>hit center</em> ($P=0$)</td> <td><em>miss center</em> ($P=1$)</td> </tr> <tr> <td rowspan="2"><strong>acts</strong></td> <td><em>accept deal</em></td> <td>$-100$</td> <td>$0$</td> </tr> <tr> <td><em>refuse deal</em></td> <td>$0$</td> <td>$0$</td> </tr> </table>
 
 Expected utility theory says that it is permissible for me to accept the deal—accepting has expected utility of 0. (This is so on both the Jeffrey definition and the Savage definition, if we assume that how the dart lands is probabilistically independent of how you bet.) But common sense says it is not permissible for me to accept the deal. Refusing *weakly dominates* accepting: it yields a better outcome in some states, and a worse outcome in no state.
 
@@ -434,11 +410,7 @@ Expected utility theory can be used to address practical questions in epistemolo
 
 Bayesians, such as Maher (1993)[^maher-1993], suggest that this decision be made on expected utility grounds. Whether to accept a hypothesis is a decision problem, with acceptance and rejection as acts. It can be captured by the following decision matrix:
 
-|   | **states** |   |   |
-| --- | --- | --- | --- |
-| *hypothesis is true* | *hypothesis is false* |   |   |
-| **acts** | *accept* | correctly accept | erroneously accept |
-| *reject* | erroneously reject | correctly reject |   |
+<table> <tr> <td colspan="2" rowspan="2" style="border-top: 0px; border-left: 0px;"></td> <td colspan="2"><strong>states</strong></td> </tr> <tr> <td><em>hypothesis is true</em></td> <td><em>hypothesis is false</em></td> </tr> <tr> <td rowspan="2"><strong>acts</strong></td> <td><em>accept</em></td> <td>correctly accept</td> <td>erroneously accept</td> </tr> <tr> <td><em>reject</em></td> <td>erroneously reject</td> <td>correctly reject</td> </tr> </table>
 
 On Savage’s definition, the expected utility of accepting the hypothesis is determined by the probability of the hypothesis, together with the utilities of each of the four outcomes. (We can expect Jeffrey’s definition to agree with Savage’s on the plausible assumption that, given the evidence in our possession, the hypothesis is probabilistically independent of whether we accept or reject it.) Here, the utilities can be understood as purely epistemic values, since it is epistemically valuable to believe interesting truths, and to reject falsehoods.
 
@@ -446,17 +418,13 @@ Critics of the Bayesian approach, such as Mayo (1996)[^mayo-1996], object that s
 
 Expected utility theory also provides guidance about when to gather evidence. Good (1967)[^good-1967] argues on expected utility grounds that it is always rational to gather evidence before acting, provided that evidence is free of cost. The act with the highest expected utility after the extra evidence is in will always be always at least as good as the act with the highest expected utility beforehand.
 
-In *epistemic decision theory*, expected utilities are used to assess belief states as rational or irrational. If we think of belief formation as a mental act, facts about the contents of the agent’s beliefs as events, and closeness to truth as a desirable feature of outcomes, then we can use expected utility theory to evaluate degrees of belief in terms of their expected closeness to truth. The entry on epistemic utility arguments for probabilism includes an overview of expected utility arguments for a variety of epistemic norms, including conditionalization and the Principal Principle.
+In *epistemic decision theory*, expected utilities are used to assess belief states as rational or irrational. If we think of belief formation as a mental act, facts about the contents of the agent’s beliefs as events, and closeness to truth as a desirable feature of outcomes, then we can use expected utility theory to evaluate degrees of belief in terms of their expected closeness to truth. The entry on [epistemic utility arguments for probabilism](../e/epistemic-utility.md) includes an overview of expected utility arguments for a variety of epistemic norms, including conditionalization and the Principal Principle.
 
 ### 4.4 Law
 
 Kaplan (1968)[^kaplan-1968], argues that expected utility considerations can be used to fix a standard of proof in legal trials. A jury deciding whether to acquit or convict faces the following decision problem:
 
-|   | **states** |   |   |
-| --- | --- | --- | --- |
-| *guilty* | *innocent* |   |   |
-| **acts** | *convict* | true conviction | false conviction |
-| *acquit* | false acquittal | true acquittal |   |
+<table> <tr> <td colspan="2" rowspan="2" style="border-top: 0px; border-left: 0px;"></td> <td colspan="2"><strong>states</strong></td> </tr> <tr> <td><em>guilty</em></td> <td><em>innocent</em></td> </tr> <tr> <td rowspan="2"><strong>acts</strong></td> <td><em>convict</em></td> <td>true conviction</td> <td>false conviction</td> </tr> <tr> <td><em>acquit</em></td> <td>false acquittal</td> <td>true acquittal</td> </tr> </table>
 
 Kaplan shows that $EU(convict) > EU(acquit)$ whenever
 
@@ -472,23 +440,19 @@ Critics of this decision-theoretic approach, such as Laudan (2006)[^laudan-2006]
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-normative-utility). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rationality-normative-utility/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rationality-normative-utility&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rationality-normative-utility/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-normative-utility" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rationality-normative-utility/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rationality-normative-utility&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rationality-normative-utility/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Decisions, Games, and Rational Choice](http://ocw.mit.edu/courses/linguistics-and-philosophy/24-222-decisions-games-and-rational-choice-spring-2008/), materials for a course taught in Spring 2008 by Robert Stalnaker, MIT OpenCourseWare.
-- [Microeconomic Theory III](http://dspace.mit.edu/handle/1721.1/99213), materials for a course taught in Spring 2010 by Muhamet Yildiz, MIT OpenCourseWare.
-- [Choice Under Uncertainty](http://web.stanford.edu/~jdlevin/Econ%20202/Uncertainty.pdf), class lecture notes by Jonathan Levin.
-- [Expected Utility Theory](https://philarchive.org/rec/MONEUT), by Philippe Mongin, entry for The Handbook of Economic Methodology.
-- [The Origins of Expected Utility Theory](http://www.researchgate.net/publication/228900877_The_Origins_of_Expected_Utility_Theory/links/0c96052b159831042a000000), essay by Yvan Lengwiler.
+* [Decisions, Games, and Rational Choice](http://ocw.mit.edu/courses/linguistics-and-philosophy/24-222-decisions-games-and-rational-choice-spring-2008/), materials for a course taught in Spring 2008 by Robert Stalnaker, MIT OpenCourseWare.
+* [Microeconomic Theory III](http://dspace.mit.edu/handle/1721.1/99213), materials for a course taught in Spring 2010 by Muhamet Yildiz, MIT OpenCourseWare.
+* [Choice Under Uncertainty](http://web.stanford.edu/~jdlevin/Econ%20202/Uncertainty.pdf), class lecture notes by Jonathan Levin.
+* [Expected Utility Theory](https://philarchive.org/rec/MONEUT), by Philippe Mongin, entry for The Handbook of Economic Methodology.
+* [The Origins of Expected Utility Theory](http://www.researchgate.net/publication/228900877_The_Origins_of_Expected_Utility_Theory/links/0c96052b159831042a000000), essay by Yvan Lengwiler.
 
 ## Related Entries
 
-decision theory | decision theory: causal | Pascal’s wager | preferences | probability, interpretations of | Ramsey, Frank: and intergenerational welfare economics | rational choice, normative: rivals to expected utility | risk
+[decision theory](../d/decision-theory.md) | [decision theory: causal](../d/decision-causal.md) | [Pascal’s wager](../p/pascal-wager.md) | [preferences](../p/preferences.md) | [probability, interpretations of](../p/probability-interpret.md) | [Ramsey, Frank: and intergenerational welfare economics](../r/ramsey-economics.md) | [rational choice, normative: rivals to expected utility](../r/rationality-normative-nonutility.md) | [risk](../r/risk.md)
 
 [^allais-1953]: Allais M., 1953, “Le Comportement de l’Homme Rationnel devant le Risque: Critique des Postulats et Axiomes de l’École Americaine”, *Econometrica*, 21: 503–546.
 

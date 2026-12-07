@@ -1,4 +1,5 @@
 # Defeasible Reasoning
+
 **First published Fri Jan 21, 2005; substantive revision Fri Jun 13, 2025**
 
 *Koons, Robert*
@@ -119,7 +120,7 @@ Pollock’s theory of warrant is intended to provide normative rules for belief,
 
 Wolfgang Spohn (Spohn 2002)[^spohn-2002] has argued that Pollock’s system is *normatively defective* because, in the end, Pollock has no normative standard to appeal to, other than ad hoc intuitions about how a reasonable person would respond to this or that cognitive situation. Spohn suggests that, with respect to the state of development of the study of defeasible reasoning, Pollock’s theory corresponds to C. I. Lewis’s early investigations into modal logic. Lewis suggested a number of possible axiom systems, but lacked an adequate semantic theory that could provide an independent check on the correctness or completeness of any given list (of the kind that was later provided by Kripke and Kanger). Analogously, Spohn argues that Pollock’s system is in need of a unifying normative standard. This very same criticism can be lodged, with equal justice, against a number of other theories of defeasible reasoning, including semantic inheritance networks and default logic.
 
-Stipe Pandžić has investigated the connections between defeasible logic and justification logic, a modal logic in which we can state that certain propositions are reasons for accepting other propositions (see also Artemov 2008 and Fitting 2014)[^fitting-2014].
+Stipe Pandžić has investigated the connections between defeasible logic and [justification logic](../l/logic-justification.md), a modal logic in which we can state that certain propositions are reasons for accepting other propositions (see also Artemov 2008 and Fitting 2014)[^fitting-2014].
 
 ### 4.2 Semantic Inheritance Networks
 
@@ -131,8 +132,8 @@ Semantic inheritance networks differ from Pollock’s system in two important wa
 
 David Makinson (Makinson 1994)[^makinson-1994] has pointed out that semantic network theory is very sensitive to the form in which defeasible information is represented. There is a great difference between having a direct link between two nodes and having a path between the two nodes being supported by the graph as a whole. The notion of preemption gives special powers to explicitly given premises over conclusions. Direct links always take priority over longer paths. Consequently, inheritance networks lack two desirable metalogical properties: cut and cautious monotony (which will be covered in more detail in the section on Logical Approaches).
 
-- Cut: If $G$ is a subgraph of $G'$, and every link in $G'$ corresponds to a path supported by $G$, then every path supported by $G$ is also supported by $G'$.
-- Cautious Monotony: If $G$ is a subgraph of $G'$, and every link in $G'$ corresponds to a path supported by $G$, then every path supported by $G'$ is also supported by $G$.
+* Cut: If $G$ is a subgraph of $G'$, and every link in $G'$ corresponds to a path supported by $G$, then every path supported by $G$ is also supported by $G'$.
+* Cautious Monotony: If $G$ is a subgraph of $G'$, and every link in $G'$ corresponds to a path supported by $G$, then every path supported by $G'$ is also supported by $G$.
 
 Cumulativity (Cut plus Cautious Monotony) corresponds to reasoning by lemmas or subconclusions. The Horty-Thomason-Touretzky system does satisfy special cases of Cut and Cautious Monotony: if $A$ is an atomic statement (a link from an individual to a category), then if graph $G$ supports $A$, then for any statement $B, G \cup \{A\}$ supports $B$ if and only if $G$ supports $B$.
 
@@ -284,7 +285,7 @@ A very natural condition has been found by Kraus, Lehmann, and Magidor that corr
 
 Freund proved an analogous representation result for preferential logics that satisfy *disjunctive rationality*, replacing the ranking condition with a weaker condition of *filtered models*: a filtered model is one such that, for every formula, if two worlds non-minimally satisfy the formula, then there is a world less than both of them that also satisfies the formula (Freund 1993)[^freund-1993].
 
-Sten Lindström, in a paper written in 1991 (Rott 2022)[^rott-2022] but first published in 2022 (Lindström 2022)[^lindström-2022], applied principles drawn from social choice theory (Sen 1986)[^sen-1986] to the problem of ranking models. Lindström’s theory is a generalization of preferential logic, since the conditional logic relies on a set-selection function instead of an ordering on worlds This is a fascinating proposal, deserving of further investigaion.
+Sten Lindström, in a paper written in 1991 (Rott 2022)[^rott-2022] but first published in 2022 (Lindström 2022)[^lindström-2022], applied principles drawn from [social choice theory](../s/social-choice.md) (Sen 1986)[^sen-1986] to the problem of ranking models. Lindström’s theory is a generalization of preferential logic, since the conditional logic relies on a set-selection function instead of an ordering on worlds This is a fascinating proposal, deserving of further investigaion.
 
 [Social Choice Postulates](reasoning-defeasible.suppl7.md)
 
@@ -398,13 +399,13 @@ When we draw classical conclusions from infinite theories, we can rely confident
 
 Hanks and McDermott, computer scientists at Yale, demonstrated that the existing systems of nonmonotonic logic were unable to give the right solution to a simple problem about predicting the course of events (Hanks and McDermott 1987)[^hanks-1987]. The problem became known as *the Yale shooting problem*. Hanks and McDermott assume that some sort of *law of inertia* can be assumed: that normally properties of things do not change. In the Yale shooting problem, there are two relevant properties: being loaded (a property of a gun) and being alive (a property of the intended victim of the shooting). Let’s assume that in the initial situation, $s_0$, the gun is loaded and the victim is alive, *Loaded*$(s_0)$ and *Alive*$(s_0)$, and that two actions are performed in sequence: *Wait* and *Shoot*. Let’s call the situation that results from a moment of waiting $s_1$, and the situation that follows both waiting and then shooting $s_2$. There are then three instances of the law of inertia that are relevant:
 
-- *Alive*$(s_0) \Rightarrow$ *Alive*$(s_1)$
-- *Loaded*$(s_0) \Rightarrow$ *Loaded*$(s_1)$
-- *Alive*$(s_1) \Rightarrow$ *Alive*$(s_2)$
+* *Alive*$(s_0) \Rightarrow$ *Alive*$(s_1)$
+* *Loaded*$(s_0) \Rightarrow$ *Loaded*$(s_1)$
+* *Alive*$(s_1) \Rightarrow$ *Alive*$(s_2)$
 
 We need to make one final assumption: that shooting the victim with a loaded gun results in death (not being alive):
 
-- ((*Alive*$(s_1)$ & *Loaded*$(s_1)) \rightarrow \neg$*Alive*$(s_2)$
+* ((*Alive*$(s_1)$ & *Loaded*$(s_1)) \rightarrow \neg$*Alive*$(s_2)$
 
 Intuitively, we should be able to derive the defeasible conclusion that the victim is still alive after waiting, but dead after waiting and shooting: *Alive*$(s_1) \amp \neg$*Alive*$(s_2)$. However, none of the nonmonotonic logics described above give us this result, since each of the three instances of the law of inertia can be violated: by the victim’s inexplicably dying while we are waiting, by the gun’s miraculously becoming unloaded while we are waiting, or by the victim’s dying as a result of the shooting. Nothing introduced into nonmonotonic logic up to this point provides us with a basis for preferring the second exception to the law of inertia to the first or third. What’s missing is a recognition of the importance of causal structure to defeasible consequence.[^note-10]
 
@@ -462,20 +463,16 @@ Beishui Liao and his collaborators (Liao et al. 2011)[^liao-2011] addressed the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-defeasible). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reasoning-defeasible/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reasoning-defeasible&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/reasoning-defeasible/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-defeasible" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reasoning-defeasible/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reasoning-defeasible&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reasoning-defeasible/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Online papers, Cognitive Systems Laboratory, UCLA Computer Science Department](http://bayes.cs.ucla.edu/csl_papers.html)
-- [Daniel Lehmann’s home page, Hebrew University](http://www.cs.huji.ac.il/~lehmann/)
+* [Online papers, Cognitive Systems Laboratory, UCLA Computer Science Department](http://bayes.cs.ucla.edu/csl_papers.html)
+* [Daniel Lehmann’s home page, Hebrew University](http://www.cs.huji.ac.il/~lehmann/)
 
 ## Related Entries
 
-artificial intelligence: logic-based | causation: probabilistic | epistemology: Bayesian | logic: justification | logic: modal | logic: non-monotonic | logic: of belief revision | moral particularism | probability, interpretations of
+[artificial intelligence: logic-based](../l/logic-ai.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [logic: justification](../l/logic-justification.md) | [logic: modal](../l/logic-modal.md) | [logic: non-monotonic](../l/logic-nonmonotonic.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [moral particularism](../m/moral-particularism.md) | [probability, interpretations of](../p/probability-interpret.md)
 
 ## Notes（原文脚注）
 
@@ -502,7 +499,7 @@ artificial intelligence: logic-based | causation: probabilistic | epistemology: 
 [^note-8]: Under an extension of 1-entailment or the maximum entropy approach, we could defeasibly infer that $\neg q$ is not exceptional, that is, that $\neg(\top \Rightarrow q)$, unless the exceptional character of $\neg q$ follows monotonically from our theory. (The symbol $\top$ represents any logical tautology.) From $(p \Rightarrow q)$ and $\neg(\top \Rightarrow q)$, the contraposed conditional $(\neg q \Rightarrow \neg p)$ follows monotonically (in $VC$ minus centering), as the following derivation shows:
 
 | $(p \Rightarrow q)$ | [Assumption] |
-| --- | --- |
+| ------------------- | ------------ |
 | $\neg(\top \Rightarrow q)$ | [Assumption] |
 | $(p \Rightarrow(\neg p \vee q))$ | [1, right weakening] |
 | $(\neg p \Rightarrow \neg p)$ | [Reflexivity] |

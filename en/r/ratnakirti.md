@@ -1,4 +1,5 @@
 # Ratnakīrti
+
 **First published Wed Aug 26, 2026**
 
 *McAllister, Patrick*
@@ -215,19 +216,15 @@ Ratnakīrti, “Sthirasiddhidūṣaṇa”, in Thakur (ed.) 1975b: 112–128.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ratnakirti). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ratnakirti/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ratnakirti&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ratnakirti/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ratnakirti" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ratnakirti/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ratnakirti&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ratnakirti/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [EAST: Epistemology and Argumentation in South Asia and Tibet](https://east.ikga.oeaw.ac.at)
+* [EAST: Epistemology and Argumentation in South Asia and Tibet](https://east.ikga.oeaw.ac.at)
 
 ## Related Entries
 
-Dharmakīrti | Indian Philosophy (Classical): epistemology | Indian Philosophy (Classical): language and testimony | Yogācāra
+[Dharmakīrti](../d/dharmakiirti.md) | [Indian Philosophy (Classical): epistemology](../e/epistemology-india.md) | [Indian Philosophy (Classical): language and testimony](../l/language-india.md) | [Yogācāra](../y/yogacara.md)
 
 ## Notes（原文脚注）
 
@@ -431,7 +428,7 @@ I follow the German translation in Bühnemann 1980: 66. SJS, 23, 3–6: *nanu yo
 
 [^mookerjee-1935]: Mookerjee, Satkari, 1935, *The Buddhist Philosophy of Universal Flux: An Exposition of the Philosophy of Critical Realism as Expounded by the School of Dignāga*, Calcutta: University of Calcutta.
 
-[^mortensen-2002]: Mortensen, Chris, 2002 [2020], “Change and Inconsistency”, in *The Stanford Encyclopedia of Philosophy* (Spring 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/change/](https://plato.stanford.edu/archives/spr2020/entries/change/)>.
+[^mortensen-2002]: Mortensen, Chris, 2002 [2020], “Change and Inconsistency”, in *The Stanford Encyclopedia of Philosophy* (Spring 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/change/](../c/change.md)>.
 
 [^nyman-2005]: Nyman, Patrik, 2005, “On the Meaning of *Yathārtha*”, *Journal of Indian Philosophy*, 33(5–6): 553–570. [doi:10.1007/s10781-005-2099-z](https://doi.org/10.1007/s10781-005-2099-z)
 
@@ -471,7 +468,7 @@ I follow the German translation in Bühnemann 1980: 66. SJS, 23, 3–6: *nanu yo
 
 [^stoltz-2021]: Stoltz, Jonathan, 2021, *Illuminating the Mind: An Introduction to Buddhist Epistemology* (Buddhist Philosophy for Philosophers), New York: Oxford University Press. [doi:10.1093/oso/9780190907532.001.0001](https://doi.org/10.1093/oso/9780190907532.001.0001)
 
-[^szanyi-2024]: Szanyi, Szilvia, 2024, “Yogācāra”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2024/entries/yogacara/](https://plato.stanford.edu/archives/fall2024/entries/yogacara/)>.
+[^szanyi-2024]: Szanyi, Szilvia, 2024, “Yogācāra”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2024/entries/yogacara/](../y/yogacara.md)>.
 
 [^taber-2020]: Taber, John, 2020, “Philosophical Reflections on the *sahopalambhaniyama* Argument”, in Kellner, McAllister, Lasic, and McClintock 2020: 441–462 (ch. 25).
 
@@ -487,7 +484,7 @@ I follow the German translation in Bühnemann 1980: 66. SJS, 23, 3–6: *nanu yo
 
 [^tillemans-1999]: Tillemans, Tom J. F., 1999, *Scripture, Logic, Language: Essays on Dharmakīrti and His Tibetan Successors* (Studies in Indian and Tibetan Buddhism), Boston: Wisdom Publications.
 
-[^tillemans-2011]: –––, 2011 [2026], “Dharmakīrti”, in *The Stanford Encyclopedia of Philosophy* (Summer 2026 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2026/entries/dharmakiirti/](https://plato.stanford.edu/archives/sum2026/entries/dharmakiirti/)>.
+[^tillemans-2011]: –––, 2011 [2026], “Dharmakīrti”, in *The Stanford Encyclopedia of Philosophy* (Summer 2026 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2026/entries/dharmakiirti/](../d/dharmakiirti.md)>.
 
 [^tomlinson-2019]: Tomlinson, David Kerman, 2019, “Buddhahood and philosophy of mind: Ratnākaraśānti, Jñānaśrīmitra, and the debate over mental content (*ākāra*)”, Ph.D. thesis, Faculty of the Divinity School, University of Chicago. [[Tomlinson 2019 available online](https://knowledge.uchicago.edu/record/1840?v=pdf)]
 

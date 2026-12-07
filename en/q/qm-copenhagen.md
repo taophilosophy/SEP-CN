@@ -1,4 +1,5 @@
 # Copenhagen Interpretation of Quantum Mechanics
+
 **First published Fri May 3, 2002; substantive revision Fri May 31, 2024**
 
 *Faye, Jan*
@@ -31,18 +32,18 @@ Between 1913 and 1925 Bohr, Arnold Sommerfeld and others were able to improve Bo
 
 Bohr saw quantum mechanics as a generalization of classical physics although it violates some of the basic ontological principles on which classical physics rests. Some of these principles are:
 
-- *The principles of physical objects and their identity*:
-- Physical objects (systems of objects) exist in space and time and physical processes take place in space and time, i.e., it is a fundamental feature of all changes and movements of physical objects (systems of objects) that they happen on a background of space and time;
-- Physical objects (systems) are localizable, i.e., they do not exist everywhere in space and time; rather, they are confined to definite places and times;
-- A particular place can only be occupied by one object of the same kind at a time;
-- Two physical objects of the same kind exist separately; i.e., two objects that belong to the same kind cannot have identical location at an identical time and must therefore be separated in space and time;
-- Physical objects are countable, i.e., two alluded objects of the same kind count numerically as one if both share identical location at a time and counts numerically as two if they occupy different locations at a time;
-- *The principle of separated properties*, i.e., two objects (systems) separated in space and time have each independent inherent states or properties;
-- *The principle of value determinateness*, i.e., all inherent states or properties have a specific value or magnitude independent of the value or magnitude of other properties;
-- *The principle of causality*, i.e., every event, every change of a system, has a cause;
-- *The principle of determination*, i.e., every later state of a system is uniquely determined by any earlier state;
-- *The principle of continuity*, i.e., all processes exhibiting a difference between the initial and the final state have to go through every possible intervening state; in other words, the evolution of a system is an unbroken path through its state space; and finally
-- *The principle of the conservation of energy*, i.e., the energy of a closed system can be transformed into various forms but is never gained, lost or destroyed.
+* *The principles of physical objects and their identity*:
+* Physical objects (systems of objects) exist in space and time and physical processes take place in space and time, i.e., it is a fundamental feature of all changes and movements of physical objects (systems of objects) that they happen on a background of space and time;
+* Physical objects (systems) are localizable, i.e., they do not exist everywhere in space and time; rather, they are confined to definite places and times;
+* A particular place can only be occupied by one object of the same kind at a time;
+* Two physical objects of the same kind exist separately; i.e., two objects that belong to the same kind cannot have identical location at an identical time and must therefore be separated in space and time;
+* Physical objects are countable, i.e., two alluded objects of the same kind count numerically as one if both share identical location at a time and counts numerically as two if they occupy different locations at a time;
+* *The principle of separated properties*, i.e., two objects (systems) separated in space and time have each independent inherent states or properties;
+* *The principle of value determinateness*, i.e., all inherent states or properties have a specific value or magnitude independent of the value or magnitude of other properties;
+* *The principle of causality*, i.e., every event, every change of a system, has a cause;
+* *The principle of determination*, i.e., every later state of a system is uniquely determined by any earlier state;
+* *The principle of continuity*, i.e., all processes exhibiting a difference between the initial and the final state have to go through every possible intervening state; in other words, the evolution of a system is an unbroken path through its state space; and finally
+* *The principle of the conservation of energy*, i.e., the energy of a closed system can be transformed into various forms but is never gained, lost or destroyed.
 
 Due to these principles it is possible within, say, classical mechanics, to define a state of a system at any later time with respect to a state at any earlier time. So whenever we know the initial state consisting of the system’s position and momentum, and know all external forces acting on it, we also know what will be its later states. The knowledge of the initial state is usually acquired by observing the state properties of the system at the time selected as the initial moment. Furthermore, the observation of a system does not affect its later behavior or, if observation somehow should influence this behavior, it is always possible to incorporate the effect into the prediction of the system’s later state. Thus, in classical physics we can always draw a sharp distinction between the state of the measuring instrument being used on a system and the state of the physical system itself. It means that the physical description of the system is objective because the definition of any later state is not dependent on measuring conditions or other observational conditions.
 
@@ -279,7 +280,7 @@ A re-assessment of Bohr’s philosophy of quantum mechanics is made by Whitaker 
 ### References to Work by Bohr
 
 | *CW* | Bohr, N. (1972–2006), *Collected Works, Vol. 1–12*, Amsterdam: Elsevier. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------ |
 | *ATDN* | Bohr, N. (1934/1987), *Atomic Theory and the Description of Nature*, reprinted as *The Philosophical Writings of Niels Bohr, Vol. I*, Woodbridge: Ox Bow Press. |
 | *APHK* | Bohr, N. (1958/1987), *Essays 1932–1957 on Atomic Physics and Human Knowledge*, reprinted as *The Philosophical Writings of Niels Bohr, Vol. II*, Woodbridge: Ox Bow Press. |
 | *Essays* | Bohr, N. (1963/1987), *Essays 1958–1962 on Atomic Physics and Human Knowledge*, reprinted as *The Philosophical Writings of Niels Bohr, Vol. III*, Woodbridge: Ox Bow Press. |
@@ -289,23 +290,19 @@ A re-assessment of Bohr’s philosophy of quantum mechanics is made by Whitaker 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-copenhagen). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qm-copenhagen/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qm-copenhagen&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qm-copenhagen/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-copenhagen" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm-copenhagen/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm-copenhagen&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm-copenhagen/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Kober, M., 2009, “[The Copenhagen Interpretation of Quantum Theory and the Measurement Problem](http://arxiv.org/abs/0905.0408),” at arXiv.org.
-- Schlosshauer, M & Camilleri K., 2008, “[The quantum-to-classical transition: Bohr’s doctrine of classical concepts, emergent classicality, and decoherence](http://arxiv.org/abs/0804.1609),” in arXiv.org.
-- [Entry on Niels Bohr](https://mathshistory.st-andrews.ac.uk/Biographies/Bohr_Niels/) (MacTutor History of Mathematics Archive, University of St. Andrews)
+* Kober, M., 2009, “[The Copenhagen Interpretation of Quantum Theory and the Measurement Problem](http://arxiv.org/abs/0905.0408),” at arXiv.org.
+* Schlosshauer, M & Camilleri K., 2008, “[The quantum-to-classical transition: Bohr’s doctrine of classical concepts, emergent classicality, and decoherence](http://arxiv.org/abs/0804.1609),” in arXiv.org.
+* [Entry on Niels Bohr](https://mathshistory.st-andrews.ac.uk/Biographies/Bohr_Niels/) (MacTutor History of Mathematics Archive, University of St. Andrews)
 
 ## Related Entries
 
-Bohr, Niels: correspondence principle | quantum mechanics | quantum theory: philosophical issues in | quantum theory: quantum entanglement and information | quantum theory: the Einstein-Podolsky-Rosen argument in | Uncertainty Principle
+[Bohr, Niels: correspondence principle](../b/bohr-correspondence.md) | [quantum mechanics](../q/qm.md) | [quantum theory: philosophical issues in](../q/qt-issues.md) | [quantum theory: quantum entanglement and information](../q/qt-entangle.md) | [quantum theory: the Einstein-Podolsky-Rosen argument in](../q/qt-epr.md) | [Uncertainty Principle](../q/qt-uncertainty.md)
 
-[^bacciagaluppi-2016]: Bacciagaluppi, G., 2016, “The Role of Decoherence in Quantum Mechanics”, *Stanford Encyclopedia of Philosophy*, (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/qm-decoherence/](https://plato.stanford.edu/archives/fall2016/entries/qm-decoherence/)>.
+[^bacciagaluppi-2016]: Bacciagaluppi, G., 2016, “The Role of Decoherence in Quantum Mechanics”, *Stanford Encyclopedia of Philosophy*, (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/qm-decoherence/](../q/qm-decoherence.md)>.
 
 [^bacciagaluppi-2017]: –––, 2017, “An Everett Perspective on Bohr and EPR”, in J. Faye and H. Folse (eds.), *Niels Bohr and the Philosophy of Physics*, London: Bloomsbury, pp. 289–302.
 

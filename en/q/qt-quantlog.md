@@ -1,4 +1,5 @@
 # Quantum Logic and Probability Theory
+
 **First published Mon Feb 4, 2002; substantive revision Tue Aug 10, 2021**
 
 *Wilce, Alexander*
@@ -11,11 +12,11 @@ What are we to make of this? Some have argued that the empirical success of quan
 
 It is uncontroversial (though remarkable) that the formal apparatus of quantum mechanics reduces neatly to a generalization of classical probability in which the role played by a Boolean algebra of events in the latter is taken over by the “quantum logic” of projection operators on a Hilbert space.[^note-1] Moreover, the usual statistical interpretation of quantum mechanics asks us to take this generalized quantum probability theory quite literally—that is, not as merely a formal analogue of its classical counterpart, but as a genuine doctrine of chances. In this section, I survey this quantum probability theory and its supporting quantum logic.[^note-2]
 
-[For further background on Hilbert spaces, see the entry on quantum mechanics. For further background on ordered sets and lattices, see the supplementary document: [The Basic Theory of Ordering Relations](qt-quantlog.supplement.md). Concepts and results explained these supplements will be used freely in what follows.]
+[For further background on Hilbert spaces, see the entry on [quantum mechanics](../q/qm.md). For further background on ordered sets and lattices, see the supplementary document: [The Basic Theory of Ordering Relations](qt-quantlog.supplement.md). Concepts and results explained these supplements will be used freely in what follows.]
 
 ### 1.1 Quantum Probability in a Nutshell
 
-The quantum-probabilistic formalism, as developed by von Neumann [1932], assumes that each physical system is associated with a (separable) Hilbert space $\mathbf{H}$, the unit vectors of which correspond to possible physical *states* of the system. Each “observable” real-valued random quantity is represented by a self-adjoint operator $A$ on $\mathbf{H}$, the spectrum of which is the set of possible values of $A$. If $u$ is a unit vector in the domain of $A$, representing a state, then the expected value of the observable represented by $A$ in this state is given by the inner product $\langle Au,u\rangle$. The observables represented by two operators $A$ and $B$ are commensurable iff $A$ and $B$ commute, i.e., *AB = BA*. (For further discussion, see the entry on quantum mechanics.)
+The quantum-probabilistic formalism, as developed by von Neumann [1932], assumes that each physical system is associated with a (separable) Hilbert space $\mathbf{H}$, the unit vectors of which correspond to possible physical *states* of the system. Each “observable” real-valued random quantity is represented by a self-adjoint operator $A$ on $\mathbf{H}$, the spectrum of which is the set of possible values of $A$. If $u$ is a unit vector in the domain of $A$, representing a state, then the expected value of the observable represented by $A$ in this state is given by the inner product $\langle Au,u\rangle$. The observables represented by two operators $A$ and $B$ are commensurable iff $A$ and $B$ commute, i.e., *AB = BA*. (For further discussion, see the [entry on quantum mechanics](../q/qm.md).)
 
 ### 1.2 The “Logic” of Projections
 
@@ -69,7 +70,7 @@ From the single premise that the “experimental propositions” associated with
 
 The reduction of QM to probability theory based on $L(\mathbf{H})$ is mathematically compelling, but what does it tell us about QM—or, assuming QM to be a correct and complete physical theory, about the world? How, in other words, are we to interpret the quantum logic $L(\mathbf{H})$? The answer will turn on how we unpack the phrase, freely used above,
 
-- (\*) The value of the observable $A$ lies in the range $B$.
+* (\*) The value of the observable $A$ lies in the range $B$.
 
 One possible reading of (\*) is *operational*: “measurement of the observable $A$ would yield (or will yield, or has yielded) a value in the set $B$”. On this view, projections represent statements about the possible results of measurements. This sits badly with realists of a certain stripe, who, shunning reference to “measurement”, prefer to understand (\*) as a *property ascription*:
 
@@ -278,7 +279,7 @@ Since it is semi-classical, $\mathcal{A}^{\sim}$ admits a classical interpretati
 
 Note that the simple random variables on $\mathcal{A}$ correspond exactly to the simple random variables on $\mathcal{A}^{\sim}$, and that these, in turn, correspond to *some* of the simple random variables (in the usual sense) on the measurable space $S(\mathcal{A}^{\sim}$). Thus, we have the following picture: The model $(\mathcal{A},\Delta)$ can always be obtained from a classical model simply by omitting some random variables, and identifying outcomes that can no longer be distinguished by those that remain.
 
-All of this might suggest that our generalized probability theory presents no significant conceptual departure from classical probability theory. On the other hand, models constructed along the foregoing lines have a distinctly ad hoc character. In particular, the set of “physical” states in one of the classical (or semi-classical) models constructed above is determined not by any independent physical principle, but only by consistency with the original, non-semiclassical model. Another objection is that the contextual hidden variables introduced in this section are badly non-local. It is by now widely recognized that this non-locality is the principal locus of non-classicality in quantum (and more general) probability models. (For more on this, see the entry on Bell’s theorem.)
+All of this might suggest that our generalized probability theory presents no significant conceptual departure from classical probability theory. On the other hand, models constructed along the foregoing lines have a distinctly ad hoc character. In particular, the set of “physical” states in one of the classical (or semi-classical) models constructed above is determined not by any independent physical principle, but only by consistency with the original, non-semiclassical model. Another objection is that the contextual hidden variables introduced in this section are badly non-local. It is by now widely recognized that this non-locality is the principal locus of non-classicality in quantum (and more general) probability models. (For more on this, see the entry on [Bell’s theorem](../b/bell-theorem.md).)
 
 ## 7. Composite Systems
 
@@ -351,11 +352,11 @@ Thus, $PQP$ represents the “(yes,yes)”-outcome in a sequential measurement o
 
 More generally, the sequential product $a \odot b := \sqrt{a}b\sqrt{a}$ of two effects is another effect, representing the result of observing first $a$ and then $b$ in a sequential measurement (and assuming the state updates according to $W \mapsto (\textrm{Tr}(Wa))^{-1} \sqrt{a} W \sqrt{a}$ after measurement of $a$). Abstracting from this example, S. Gudder and R. J. Greechie ([2002]) defined a *sequential effect algebra* to be an effect algebra $(\mathbf{L},\oplus,0,1)$ equipped with a binary operation $\odot : \mathbf{L} \times \mathbf{L} \rightarrow \mathbf{L}$ satisfying the following conditions for all $a,b,c \in \mathbf{L}$, where $a | b$ means $a \odot b = b \odot a$:
 
-- If $b \perp c$, then $a \circ b \perp a \circ c$ and $a \circ (b \oplus c) = (a \circ b) \oplus (a \circ c)$
-- $1 \circ a = a$
-- If $a \circ b = 0$, then $b \circ a = 0$
-- If $a | b$ then $a | b'$, and $a \circ (b \circ c) = (a \circ b) \circ c$
-- If $a | b$ and $a | c$, then (i) $a | b \circ c$ and, (ii) if $b \perp c$, $c | a \oplus b$
+* If $b \perp c$, then $a \circ b \perp a \circ c$ and $a \circ (b \oplus c) = (a \circ b) \oplus (a \circ c)$
+* $1 \circ a = a$
+* If $a \circ b = 0$, then $b \circ a = 0$
+* If $a | b$ then $a | b'$, and $a \circ (b \circ c) = (a \circ b) \circ c$
+* If $a | b$ and $a | c$, then (i) $a | b \circ c$ and, (ii) if $b \perp c$, $c | a \oplus b$
 
 A remarkable recent result of J. van de Wetering ([2019]) shows that any finite-dimensional order-unit space whose order interval $[0,u]$ is an SEA under a binary operation continuous in the first variable, is a euclidean (equivalently, formally real) Jordan algebra in a natural way.[^note-22]
 
@@ -365,21 +366,17 @@ A remarkable recent result of J. van de Wetering ([2019]) shows that any finite-
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qt-quantlog). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qt-quantlog/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qt-quantlog&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qt-quantlog/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qt-quantlog" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qt-quantlog/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qt-quantlog&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qt-quantlog/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Cabello, Adan, 2012, “[Specker’s fundamental principle of quantum mechanics](https://arxiv.org/abs/1212.1756)”, unpublished paper, available at arXiv.org
-- Hardy, Lucien, 2001, “[Quantum Theory from Five Reasonable Axioms](https://arxiv.org/abs/quant-ph/0101012)”, unpublished paper, available at arXiv.org
-- Henson, Joe, 2012, “[Quantum contextuality from a simple principle?](https://arxiv.org/abs/1210.5978)”, unpublished manuscript, available at arXiv.org
+* Cabello, Adan, 2012, “[Specker’s fundamental principle of quantum mechanics](https://arxiv.org/abs/1212.1756)”, unpublished paper, available at arXiv.org
+* Hardy, Lucien, 2001, “[Quantum Theory from Five Reasonable Axioms](https://arxiv.org/abs/quant-ph/0101012)”, unpublished paper, available at arXiv.org
+* Henson, Joe, 2012, “[Quantum contextuality from a simple principle?](https://arxiv.org/abs/1210.5978)”, unpublished manuscript, available at arXiv.org
 
 ## Related Entries
 
-Bell’s Theorem | quantum mechanics | quantum mechanics: Kochen-Specker theorem | quantum mechanics: modal interpretations of | quantum theory: and mathematical rigor
+[Bell’s Theorem](../b/bell-theorem.md) | [quantum mechanics](../q/qm.md) | [quantum mechanics: Kochen-Specker theorem](../k/kochen-specker.md) | [quantum mechanics: modal interpretations of](../q/qm-modal.md) | [quantum theory: and mathematical rigor](../q/qt-nvd.md)
 
 ## Notes（原文脚注）
 
@@ -393,7 +390,7 @@ Bell’s Theorem | quantum mechanics | quantum mechanics: Kochen-Specker theorem
 
 [^note-5]: The first explicit formulation of this interpretation seems to have been given by Jauch and Piron (1969).
 
-[^note-6]: So-called *modal* interpretations of quantum mechanics do not attempt to assign actual values (or ranges of values) to *all* observables. Rather, they identify (in various different ways) a privileged observable or class of observables as having “definite values”, and thereby avoid the various no-go theorems for hidden variables. For references and further details, see the entry on modal interpretations of quantum mechanics.
+[^note-6]: So-called *modal* interpretations of quantum mechanics do not attempt to assign actual values (or ranges of values) to *all* observables. Rather, they identify (in various different ways) a privileged observable or class of observables as having “definite values”, and thereby avoid the various no-go theorems for hidden variables. For references and further details, see the [entry on modal interpretations of quantum mechanics](../q/qm-modal.md).
 
 [^note-7]: Of course, another possible response to such a question is to dismiss it, perhaps with the observation that mathematical models of natural phenomena evolve, more or less organically, to fit the facts, and require no a priori justification. Or, to put it differently, we can insist that quantum logic has the structure that it does just because the *world* has that structure.
 

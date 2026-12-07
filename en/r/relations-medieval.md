@@ -1,4 +1,5 @@
 # Medieval Theories of Relations
+
 **First published Tue May 29, 2001; substantive revision Sat May 11, 2024**
 
 *Brower, Jeffrey*
@@ -39,10 +40,10 @@ Whatever their disagreements about the appropriateness of these terms, it was ge
 
 Since ‘relation’ is the term most familiar to us, in what follows we shall rely on it whenever possible. It is important to recognize, however, that the medievals introduce a host of other abstract terms more or less synonymous with ‘relation’ (*relatio*) but whose connotations they often regard as more informative than any of those discussed so far. A partial list of such terms includes:
 
-- ‘Comparison’ (*comparatio*), which has psychological overtones, and so is often (though not exclusively) used by conceptualists;
-- ‘Outward-looking-ness’ (*respectus*), which draws on a visual metaphor to suggest that relations are that in virtue of which a substance ‘looks out toward something’ (*respicit ad aliquid*);
-- ‘Disposition’ (*habitudo*) or ‘relative disposition’ (*habitudo relativa*), which suggests that relations account for the way a thing ‘holds itself toward something’ (*se habere ad aliquid*);
-- ‘Order’ (*ordo*), ‘ordering’ (*ordinatio*), and ‘directionality’ or ‘toward-ness’ (*aditas*), which are used to indicate that relations account for the order or structure we find in the world.[^note-8]
+* ‘Comparison’ (*comparatio*), which has psychological overtones, and so is often (though not exclusively) used by conceptualists;
+* ‘Outward-looking-ness’ (*respectus*), which draws on a visual metaphor to suggest that relations are that in virtue of which a substance ‘looks out toward something’ (*respicit ad aliquid*);
+* ‘Disposition’ (*habitudo*) or ‘relative disposition’ (*habitudo relativa*), which suggests that relations account for the way a thing ‘holds itself toward something’ (*se habere ad aliquid*);
+* ‘Order’ (*ordo*), ‘ordering’ (*ordinatio*), and ‘directionality’ or ‘toward-ness’ (*aditas*), which are used to indicate that relations account for the order or structure we find in the world.[^note-8]
 
 Although Aristotle makes scattered remarks about relations throughout the *Categories*, it is only in chapter 7 that he singles them out for detailed independent consideration. Thus, in order to complete our survey of the relevant Aristotelian background, we need to consider briefly how this chapter was commonly understood by medieval philosophers.
 
@@ -320,22 +321,18 @@ In the end, therefore, it is fair to say that the fourteenth century marks a shi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=relations-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/relations-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=relations-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/relations-medieval/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=relations-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/relations-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=relations-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/relations-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [John Kilcullen’s Medieval Philosophy Teaching Materials](http://www.humanities.mq.edu.au/Ockham/medph.html).
-- [Paul Spade’s Medieval Logic and Philosophy site](http://www.pvspade.com/Logic/index.html).
-- Spade, P. V. 1996a. [*Thoughts, Words and Things: An Introduction to Late Mediaeval Logic and Semantic Theory,*](http://www.pvspade.com/Logic/docs/thoughts.pdf) Version 1.0. (PDF file)
-- Spade, P. V. 1985. [*A Survey of Medieval Philosophy*](http://www.pvspade.com/Logic/docs/Survey%202%20Interim.pdf), Version 2.0. (PDF file)
+* [John Kilcullen’s Medieval Philosophy Teaching Materials](http://www.humanities.mq.edu.au/Ockham/medph.html).
+* [Paul Spade’s Medieval Logic and Philosophy site](http://www.pvspade.com/Logic/index.html).
+* Spade, P. V. 1996a. [*Thoughts, Words and Things: An Introduction to Late Mediaeval Logic and Semantic Theory,*](http://www.pvspade.com/Logic/docs/thoughts.pdf) Version 1.0. (PDF file)
+* Spade, P. V. 1985. [*A Survey of Medieval Philosophy*](http://www.pvspade.com/Logic/docs/Survey%202%20Interim.pdf), Version 2.0. (PDF file)
 
 ## Related Entries
 
-categories: medieval theories of | medieval philosophy | Ockham [Occam], William | properties | realism | substance | tropes | universals: the medieval problem of
+[categories: medieval theories of](../m/medieval-categories.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Ockham \[Occam\], William](../o/ockham.md) | [properties](../p/properties.md) | [realism](../r/realism.md) | [substance](../s/substance.md) | [tropes](../t/tropes.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 ### Acknowledgments
 

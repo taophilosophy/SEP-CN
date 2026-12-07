@@ -1,4 +1,5 @@
 # Eugen Rosenstock-Huessy
+
 **First published Thu Mar 20, 2008; substantive revision Thu Sep 10, 2020**
 
 *Cristaudo, Wayne*
@@ -66,7 +67,7 @@ In *Ja und Nein*, a work written a little over four years before his death, Rose
 For Rosenstock-Huessy, speech’s significance was not to describe a litany of factual statements about the world of the sort ‘it is raining’—see “*Es Regnet oder die Sprache steht auf dem Kopf*” in *Die Sprache des Menschengeschlects*). Nor is it, as Saussure held, simply a means of *A* expressing his or her intention to *B*. Moreover, Rosenstock-Huessy’s interest in speech is restricted to what he calls, in *The Origins of Speech*, ‘authentic speech’. This is not the kind of speech which has its parallels in the animal kingdom. Authentic speech is the foundation and perpetuation of constitutions and institutions—social acts that reach across generations and establish patterns of social complexity which show us the difference in our self- and world-making and that of animals.
 
 > We exist in a social reality which has been made by others and which we make for others. And thus speech gives us a plasticity which separates us from other animals and which enables us to work with time and space like no other species familiar to us. Speech is the way that we reorganize the universe (1970a, 19).
-
+>
 > No language is communication with others only, it is communication with the universe. We try by speaking to communicate our experience of the universe to our fellow men; by listening, reading, learning, we try to get hold of their experience of the universe. To speak means to reenact cosmic processes so that these processes may reach others. In every sentence, man acts within the cosmos and establishes a social relation for the sake of saving the cosmos from wasting acts in vain. Man economizes the cosmic processes by making them available to all other men. Man, by speech, establishes the solidarity of all men for the acceptance of our universe (1970a, 122–123).
 
 That solidarity is ultimately historical, for it is only by being able to draw upon the powers of the past and future that the human being can survive the crises of their present. Thus speech and history form an indissoluble connection. As he says, ‘Language is the vehicle on which history invades the animal life of man. And the study of history and the study of language are one and the same study’ (1943, 173).
@@ -219,21 +220,17 @@ According to Rosenstock-Huessy the lesson of history and the accumulated memory 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rosenstock-huessy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rosenstock-huessy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rosenstock-huessy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/rosenstock-huessy/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rosenstock-huessy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rosenstock-huessy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rosenstock-huessy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/rosenstock-huessy/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Some open access materials at the Eugen Rosenstock-Huessy Fund:
-- [Eugen Rosenstock-Huessy Live!](http://www.erhfund.org/eugen-rosenstock-huessy-live/), over 400 hours of free lecture audio with transcript.
-- [The “Gritli” Letters](http://www.erhfund.org/the-gritli-letters-gritli-briefe/)
+* Some open access materials at the Eugen Rosenstock-Huessy Fund:
+* [Eugen Rosenstock-Huessy Live!](http://www.erhfund.org/eugen-rosenstock-huessy-live/), over 400 hours of free lecture audio with transcript.
+* [The “Gritli” Letters](http://www.erhfund.org/the-gritli-letters-gritli-briefe/)
 
 ## Related Entries
 
-Buber, Martin | Christian theology, philosophy and | Heidegger, Martin | Kant, Immanuel | Nietzsche, Friedrich | Rosenzweig, Franz
+[Buber, Martin](../b/buber.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [Heidegger, Martin](../h/heidegger.md) | [Kant, Immanuel](../k/kant.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Rosenzweig, Franz](../r/rosenzweig.md)
 
 ## Notes（原文脚注）
 

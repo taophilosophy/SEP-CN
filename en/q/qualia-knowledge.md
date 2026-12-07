@@ -1,4 +1,5 @@
 # Qualia: The Knowledge Argument
+
 **First published Tue Sep 3, 2002; substantive revision Fri Mar 1, 2024**
 
 *Nida-Rümelin, Martine, O Conaill, Donnchadh*
@@ -311,20 +312,16 @@ The appropriate evaluation of the knowledge argument remains controversial. The 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qualia-knowledge). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qualia-knowledge/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qualia-knowledge&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qualia-knowledge/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qualia-knowledge" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qualia-knowledge/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qualia-knowledge&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qualia-knowledge/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Nordby, Knut, 1996, ‘[Vision in a Complete Achromat: A Personal Account](http://consc.net/misc/achromat.html)’, online paper.
-- [Bibliography on The Knowledge Argument](https://philpapers.org//browse/the-knowledge-argument/), edited by David Chalmers.
+* Nordby, Knut, 1996, ‘[Vision in a Complete Achromat: A Personal Account](http://consc.net/misc/achromat.html)’, online paper.
+* [Bibliography on The Knowledge Argument](https://philpapers.org//browse/the-knowledge-argument/), edited by David Chalmers.
 
 ## Related Entries
 
-dualism | epiphenomenalism | physicalism | propositional attitude reports | qualia | self-knowledge
+[dualism](../d/dualism.md) | [epiphenomenalism](../e/epiphenomenalism.md) | [physicalism](../p/physicalism.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [qualia](../q/qualia.md) | [self-knowledge](../s/self-knowledge.md)
 
 ## Notes（原文脚注）
 
@@ -580,7 +577,7 @@ dualism | epiphenomenalism | physicalism | propositional attitude reports | qual
 
 [^stoljar-2011]: –––, 2011, “On the Self-Locating Response to the Knowledge Argument”, *Philosophical Studies*, 155: 437–443.
 
-[^stoljar-2017]: –––, 2017, “Physicalism”, in *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/physicalism/](https://plato.stanford.edu/archives/win2017/entries/physicalism/)>.
+[^stoljar-2017]: –––, 2017, “Physicalism”, in *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/physicalism/](../p/physicalism.md)>.
 
 [^stoljar-2018]: –––, 2018, “The Knowledge Argument and Two Interpretations of ‘Knowing What it’s Like’”, in D. Jacquette (ed.), *The Bloomsbury Companion to the Philosophy of Consciousness*, London/New York: Bloomsbury Academic, 2018, 108–125.
 

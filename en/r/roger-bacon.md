@@ -1,4 +1,5 @@
 # Roger Bacon
+
 **First published Thu Apr 19, 2007; substantive revision Wed Apr 15, 2020**
 
 *Hackett, Jeremiah*
@@ -381,7 +382,7 @@ The later Roger Bacon has a good knowledge of the geography and history of the w
 #### Roger Bacon’s Work
 
 | [OQHI] | *Opera quaedam hactenus inedita* (=*Opus tertium, Opus minus, Compendium studii philosophiae, Epistola de secretis operibus Artis et Naturae, et de nullitate Magiae)*, ed. J. S. Brewer, London, 1859; reprint 1965, Nendeln, Lichtenstein: Kraus. |
-| --- | --- |
+| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [OMB] | *Opus maius, 3 Vols*., ed. John Henry Bridges, Oxford and Edinburgh. (Vols. 1 & 2, Oxford 1897; Vol. 3 with corrections, Edinburgh, 1900; reprint, Frankfurt: Minerva, 1964). |
 | [UFRB] | F. Gasquet, “An Unpublished Fragment of Roger Bacon,” in *The English Historical Review*, 1894, 495–517; *Epistola Fratris Rogeri Baconi*, ed. and trs., P. E. Bettoni, Milan, 1964. |
 | [GGHG] | *The Greek Grammar of Roger Bacon and a Fragment of His Hebrew Grammar*, ed. Edmund Nolan and S. A. Hirsch, Cambridge University Press, 1902. |
@@ -395,52 +396,48 @@ The later Roger Bacon has a good knowledge of the geography and history of the w
 #### Modern Critical Editions
 
 | [RBMP] | *Rogeri Baconis Moralis Philosophia*, ed. Eugenio Massa, Zurich: Thesaurus Mundi, 1953. |
-| --- | --- |
+| ------ | --------------------------------------------------------------------------------------- |
 | [DS] | “An Unedited Part of Roger Bacon’s ‘*Opus maius’: ‘De signis*,’” ed. K. M. Fredborg, Lauge Nielsen, Jan Pinborg, *Traditio* 34 (1978), 75–136. |
 | [SD] | *Summulae dialectices*, ed. Alain de Libera, “Les *Summulae dialectices* de Roger Bacon,” *Archives d’Histoire Doctrinale et Littéraire du Moyen Age* 53 (1986): 139–289, 54 (1987): 171–278. |
 | [CSTM] | *Compendium studii theologiae*, ed. Thomas S. Maloney, Leiden: Brill, 1988. |
 | [DMP]/[DSC] | *De multiplicatione specierum* and *De speculis comburentibus*, ed., David C. Lindberg, Oxford: Clarendon Press, 1983. |
-|   | Thomas S. Maloney, Compendium of the Study of Philosophy, Oxford University Press for The British Academy, 2018 [Auctores Britannici Medii Aevi, 32] |
-|   | Nikolaus Egel, Edition and Translation, Roger Bacon: Opus Tertium, Hamburg: Felilx Meiner Verlag, 2019. |
+| | Thomas S. Maloney, Compendium of the Study of Philosophy, Oxford University Press for The British Academy, 2018 [Auctores Britannici Medii Aevi, 32] |
+| | Nikolaus Egel, Edition and Translation, Roger Bacon: Opus Tertium, Hamburg: Felilx Meiner Verlag, 2019. |
 | [TFT] | Theodoric of Freiberg, *Tractatus de iride et de radialibus impressionibus*, eds. L. Sturlese/M.R. Pagnoni-Sturlese, in *Corpus Philosophorum Teutonicorum Medii Aevi*, II, 4, 1985, 95–286. |
 | [PRSP] | *Perspectiva*, ed. David C. Lindberg, Oxford: Clarendon Press, 1996. |
 
 #### Translations
 
 | [MOA] | Stanton J. Linden, *The Mirror of Alchemy*, New York: Garland Press, 1992. |
-| --- | --- |
+| ----- | -------------------------------------------------------------------------- |
 | [TTUM] | Thomas S. Maloney, *Three Treatments of Universals by Roger Bacon*, Binghamton, New York: MARTS, 1989. |
 | [RBASL] | Thomas S. Maloney, *Roger Bacon: The Art and Science of Logic*, Toronto: PIMS, 2009. |
 | [RBOS] | Thomas S. Maloney, *Roger Bacon: On Signs*, Toronto: PIMS, 2013. |
-|   | Nilolaus Egel and Katherina Molner, Roger Bacon: Opus maius, Hamburg: Felix Meiner Verlag, 2017. |
-|   | Nikolaus Egel, Roger Bacon: Kompendium fur das Studium der Philosophie, Hamburg: Felix Meiner Verlag, 2015. |
-|   | Pia A. Antilic-Piper, Opus Maius (Selected Texts), Latin-German, Freiburg-Basel-Wein: Herder Verlag, 2008. |
-|   | V.Sorge and F. Seller, Filosofia, scienza, theologia dall’ Opus Maius, Rome: Armando Editore, 2010. |
-|   | Francesco Bottin, Ruggero Bacone: La Scienze Sperimentale-Lettere a Clement IV- I Segreti Dell’Arte E Della Natura, Milan: Rusconi, 1990. |
-|   | Carlos Arthuro R. Do Nascimento et al., *Rogerio Bacon, Obras Escolhides*, Porto Alegre, Braganca Publista, 2006. |
+| | Nilolaus Egel and Katherina Molner, Roger Bacon: Opus maius, Hamburg: Felix Meiner Verlag, 2017. |
+| | Nikolaus Egel, Roger Bacon: Kompendium fur das Studium der Philosophie, Hamburg: Felix Meiner Verlag, 2015. |
+| | Pia A. Antilic-Piper, Opus Maius (Selected Texts), Latin-German, Freiburg-Basel-Wein: Herder Verlag, 2008. |
+| | V.Sorge and F. Seller, Filosofia, scienza, theologia dall’ Opus Maius, Rome: Armando Editore, 2010. |
+| | Francesco Bottin, Ruggero Bacone: La Scienze Sperimentale-Lettere a Clement IV- I Segreti Dell’Arte E Della Natura, Milan: Rusconi, 1990. |
+| | Carlos Arthuro R. Do Nascimento et al., *Rogerio Bacon, Obras Escolhides*, Porto Alegre, Braganca Publista, 2006. |
 
 #### Richard Rufus of Cornwall
 
 | [IPA] | Richard Rufus of Cornwall, *In Physicam Aristotelis*, Rega Wood (ed.), Oxford University Press, for The British Academy, (ABMA, XVI), 2003; See Stanford University Richard Rufus of Cornwall Website, Dir. Rega Wood |
-| --- | --- |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 ### Secondary Sources
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=roger-bacon). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/roger-bacon/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=roger-bacon&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/roger-bacon/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=roger-bacon" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/roger-bacon/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=roger-bacon&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/roger-bacon/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bacon, Roger. [*Opera Majoris, Pars Quarta, Mathematicae in Divinas Utilitas*](http://www.geography.wisc.edu/histcart/bacon.html) (*Mathematics in the Service of Theology*), Herbert M. Howe trans., maintained by the History of Cartography Project.
+* Bacon, Roger. [*Opera Majoris, Pars Quarta, Mathematicae in Divinas Utilitas*](http://www.geography.wisc.edu/histcart/bacon.html) (*Mathematics in the Service of Theology*), Herbert M. Howe trans., maintained by the History of Cartography Project.
 
 ## Related Entries
 
-al-Farabi | al-Kindi | Aquinas, Thomas | Aristotle | Aristotle, General Topics: ethics | Aristotle, Special Topics: natural philosophy | Augustine of Hippo | Bacon, Francis | Cicero | Duhem, Pierre | Duns Scotus, John | form vs. matter | Giles of Rome | Grosseteste, Robert | Ibn al-Haytham | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | individuals and individuation | Kilwardby, Robert | logic: ancient | natural philosophy: in the Renaissance | nominalism: medieval versions of | Ockham [Occam], William | properties | realism | Richard the Sophister [*Ricardus Sophista, Magister abstractionum*] | semiotics: medieval | Seneca | soul, ancient theories of | substance | William of Auvergne
+[al-Farabi](../a/al-farabi.md) | [al-Kindi](../a/al-kindi.md) | [Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Aristotle, Special Topics: natural philosophy](../a/aristotle-natphil.md) | [Augustine of Hippo](../a/augustine.md) | [Bacon, Francis](../f/francis-bacon.md) | [Cicero](../c/cicero.md) | [Duhem, Pierre](../d/duhem.md) | [Duns Scotus, John](../d/duns-scotus.md) | [form vs. matter](../f/form-matter.md) | [Giles of Rome](../g/giles.md) | [Grosseteste, Robert](../g/grosseteste.md) | Ibn al-Haytham | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | individuals and individuation | [Kilwardby, Robert](../r/robert-kilwardby.md) | [logic: ancient](../l/logic-ancient.md) | [natural philosophy: in the Renaissance](../n/natphil-ren.md) | nominalism: medieval versions of | [Ockham \[Occam\], William](../o/ockham.md) | [properties](../p/properties.md) | [realism](../r/realism.md) | [Richard the Sophister \[*Ricardus Sophista, Magister abstractionum*\]](../r/richard-sophister.md) | [semiotics: medieval](../s/semiotics-medieval.md) | [Seneca](../s/seneca.md) | [soul, ancient theories of](../a/ancient-soul.md) | [substance](../s/substance.md) | [William of Auvergne](../w/william-auvergne.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Richard the Sophister
+
 **First published Wed Aug 4, 1999; substantive revision Sat Nov 26, 2016**
 
 *Streveler, Paul*
@@ -92,11 +93,7 @@ A complete answer to these questions would require not only a detailed examinati
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=richard-sophister). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/richard-sophister/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=richard-sophister&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/richard-sophister/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=richard-sophister" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/richard-sophister/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=richard-sophister&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/richard-sophister/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -104,7 +101,7 @@ A complete answer to these questions would require not only a detailed examinati
 
 ## Related Entries
 
-Burley [Burleigh], Walter | Ockham [Occam], William | Simon of Faversham | *sophismata* [= sophisms] | William of Sherwood | Wodeham, Adam de
+[Burley \[Burleigh\], Walter](../b/burley.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Simon of Faversham](../s/simon-faversham.md) | [*sophismata* \[= sophisms\]](../s/sophismata.md) | [William of Sherwood](../w/william-sherwood.md) | [Wodeham, Adam de](../w/wodeham.md)
 
 ## Notes（原文脚注）
 

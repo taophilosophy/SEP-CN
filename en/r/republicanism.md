@@ -1,4 +1,5 @@
 # Republicanism
+
 **First published Mon Jun 19, 2006; substantive revision Wed Aug 12, 2026**
 
 *Lovett, Frank*
@@ -7,7 +8,7 @@ In political theory and philosophy, the term ‘republicanism’ is generally us
 
 Beyond this brief sketch, there exists considerable historiographical controversy—with respect to who the tradition’s members are, and their relative significance; with respect to how we should interpret its underlying philosophical commitments; and with respect to its role (especially vis-à-vis liberalism) in the historical development of modern political thought. This brings us to the second sense of the term ‘republicanism’. In contemporary political theory and philosophy, it most often refers to a specific (and still contested) interpretation of the classical republican tradition, associated especially with the work of Quentin Skinner; together with a research program dedicated to developing insights from this tradition into an attractive contemporary political doctrine, associated especially with the work of Philip Pettit. According to republicans in this second sense (sometimes called ‘civic republicans’ or ‘neo-republicans’), the paramount republican value is political liberty, understood as non-domination or independence from arbitrary power. This entry will primarily discuss republicanism in this second sense.
 
-In their interpretation of the classical republicanism tradition, civic republicans are often in debate with civic humanists, with whom they are often confused (see the entry on civic humanism). Developed as a contemporary political doctrine, civic republicanism is broadly speaking progressive and liberal, but not without important distinctive features. Some of its policy implications diverge from mainstream liberalism in particular ways, and for this reason civic republicans are sometimes also confused with communitarians (see the entry on communitarianism). For the strengths or weakness of civic republicanism to be fairly assessed, both confusions should be assiduously avoided.
+In their interpretation of the classical republicanism tradition, civic republicans are often in debate with civic humanists, with whom they are often confused (see the entry on [civic humanism](../h/humanism-civic.md)). Developed as a contemporary political doctrine, civic republicanism is broadly speaking progressive and liberal, but not without important distinctive features. Some of its policy implications diverge from mainstream liberalism in particular ways, and for this reason civic republicans are sometimes also confused with communitarians (see the entry on [communitarianism](../c/communitarianism.md)). For the strengths or weakness of civic republicanism to be fairly assessed, both confusions should be assiduously avoided.
 
 ## 1. Political Liberty as Non-Domination
 
@@ -169,20 +170,16 @@ In many respects, civic republicanism remains a still underdeveloped political d
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=republicanism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/republicanism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=republicanism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/republicanism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=republicanism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/republicanism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=republicanism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/republicanism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Lovett, Frank. “[Republicanism,](http://www.oxfordbibliographies.com/abstract/document/obo-9780199756223/obo-9780199756223-0136.xml)” *Oxford Bibliographies in Political Science* (2015), L. Sandy Maisel (ed.).
-- Pettit, Philip. “Republicanism,” *The Stanford Encyclopedia of Philosophy* (2003), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2003/entries/republicanism/](https://plato.stanford.edu/archives/spr2003/entries/republicanism/)>. [This was the previous entry on republicanism in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=republicanism).]
+* Lovett, Frank. “[Republicanism,](http://www.oxfordbibliographies.com/abstract/document/obo-9780199756223/obo-9780199756223-0136.xml)” *Oxford Bibliographies in Political Science* (2015), L. Sandy Maisel (ed.).
+* Pettit, Philip. “Republicanism,” *The Stanford Encyclopedia of Philosophy* (2003), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2003/entries/republicanism/](../r/republicanism.md)>. [This was the previous entry on republicanism in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=republicanism).]
 
 ## Related Entries
 
-civic humanism | communitarianism | domination | liberalism | liberty: positive and negative | rule of law and procedural fairness
+[civic humanism](../h/humanism-civic.md) | [communitarianism](../c/communitarianism.md) | [domination](../d/domination.md) | [liberalism](../l/liberalism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [rule of law and procedural fairness](../r/rule-of-law.md)
 
 [^arendt-1958]: Arendt, Hannah, 1958. *The Human Condition*, Chicago: University of Chicago Press.
 

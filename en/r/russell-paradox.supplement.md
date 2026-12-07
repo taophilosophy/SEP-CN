@@ -2,7 +2,7 @@
 
 > （《russell-paradox》词条补充材料，源：plato.stanford.edu/entries/russell-paradox/supplement.html）
 
-#### Supplement to Russell’s Paradox
+## Supplement to Russell’s Paradox
 
 ## Frege’s and Russell’s Ways Out of the Paradox
 

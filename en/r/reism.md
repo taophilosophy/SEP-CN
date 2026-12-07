@@ -1,4 +1,5 @@
 # Reism
+
 **First published Tue Aug 17, 2004; substantive revision Fri Apr 10, 2020**
 
 *Woleński, Jan*
@@ -91,9 +92,9 @@ Some points of Kotarbiński’s reism can be illuminated by pointing out its con
 
 (Leśniewski wanted to have names in the predicative position). It is assumed that the copula ‘is’ has so-called fundamental meaning. It is established by the axiom of LO, which is, the conjuction of three following sentences:
 
-- There is some *x*, such that *x* is *a*.
-- For any *x*, if *x* is *a*, then *x* is *b*.
-- For any *x* and *y*, if *x* is *a* and *y* is *a*, then *x* is *y*.
+* There is some *x*, such that *x* is *a*.
+* For any *x*, if *x* is *a*, then *x* is *b*.
+* For any *x* and *y*, if *x* is *a* and *y* is *a*, then *x* is *y*.
 
 This axiom implies that, in order to be true, any sentence of the form (9) must have a singular name (that is, a name denoting exactly one object) at the place *a*. Furthermore, the copula ‘is’ is devoid of any temporal or spatial connotations. Any sentence with an empty name in the position of *a* or *b* is false; thus, (8) is false. The sentence,
 
@@ -141,11 +142,7 @@ On the other hand, the inventory of particulars is different in all three cases.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/reism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -153,7 +150,7 @@ On the other hand, the inventory of particulars is different in all three cases.
 
 ## Related Entries
 
-Brentano, Franz | Brentano, Franz: theory of judgement | Lvov-Warsaw School | mereology | nominalism: in metaphysics
+[Brentano, Franz](../b/brentano.md) | [Brentano, Franz: theory of judgement](../b/brentano-judgement.md) | [Lvov-Warsaw School](../l/lvov-warsaw.md) | [mereology](../m/mereology.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md)
 
 [^an-1990]: An extensive bibliography on reism (current to 1990) is to be found in Woleński 1990. Brentano’s reism is mostly expounded in his works published in 1911, 1930, 1933 and 1954.
 

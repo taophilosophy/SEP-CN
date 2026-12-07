@@ -1,4 +1,5 @@
 # Realism and Theory Change in Science
+
 **First published Thu May 3, 2018; substantive revision Mon Jul 11, 2022**
 
 *Psillos, Stathis*
@@ -160,19 +161,19 @@ Laudan substantiated (L) by means of what he has called “the historical gambit
 
 Laudan’s list of successful-yet-false theories
 
-- the crystalline spheres of ancient and medieval astronomy
-- the humoral theory of medicine
-- the effluvial theory of static electricity
-- catastrophist geology, with its commitment to a universal (Noachian) deluge
-- the phlogiston theory of chemistry
-- the caloric theory of heat
-- the vibratory theory of heat
-- the vital force theory of physiology
-- the theory of circular inertia
-- theories of spontaneous generation
-- the contact-action gravitational ether of Fatio and LeSage
-- the optical ether
-- the electromagnetic ether
+* the crystalline spheres of ancient and medieval astronomy
+* the humoral theory of medicine
+* the effluvial theory of static electricity
+* catastrophist geology, with its commitment to a universal (Noachian) deluge
+* the phlogiston theory of chemistry
+* the caloric theory of heat
+* the vibratory theory of heat
+* the vital force theory of physiology
+* the theory of circular inertia
+* theories of spontaneous generation
+* the contact-action gravitational ether of Fatio and LeSage
+* the optical ether
+* the electromagnetic ether
 
 This is a list of a dozen of cases, but Laudan boldly noted the famous 6 to 1 ratio:
 
@@ -192,42 +193,42 @@ The second flaw of (I) becomes (even more) apparent when one takes a closer look
 
 Lyons’s list
 
-- Caloric Theory
-- Phlogiston Theory
-- Rankine’s 19ᵗʰ Century Vortex Theory
-- Newtonian Mechanics
-- Fermat’s Principle of Least Time
-- Fresnel’s Wave Theory of Light and of the Optical Ether
-- Maxwell’s Ether Theory
-- Dalton’s Atomic Theory
-- Kekulé’s Theory of Benzene Molecule
-- Mendeleev’s Periodic Law
-- Bohr’s Theory of the Atom
-- Dirac’s Relativistic Wave Equation
-- The Original (pre-inflationary) Big Bang Theory
+* Caloric Theory
+* Phlogiston Theory
+* Rankine’s 19ᵗʰ Century Vortex Theory
+* Newtonian Mechanics
+* Fermat’s Principle of Least Time
+* Fresnel’s Wave Theory of Light and of the Optical Ether
+* Maxwell’s Ether Theory
+* Dalton’s Atomic Theory
+* Kekulé’s Theory of Benzene Molecule
+* Mendeleev’s Periodic Law
+* Bohr’s Theory of the Atom
+* Dirac’s Relativistic Wave Equation
+* The Original (pre-inflationary) Big Bang Theory
 
 Vickers’s list
 
-- Caloric Theory
-- Phlogiston Theory
-- Fresnel’s theory of light and the luminiferous ether
-- Rankine’s vortex theory of thermodynamics
-- Kekulé’s Theory of Benzene Molecule
-- Dirac and the positron
-- Teleomechanism and gill slits
-- Reduction division in the formation of sex cells
-- The Titius-Bode law
-- Kepler’s predictions concerning the rotation of the sun
-- Kirchhoff’s theory of diffraction
-- Bohr’s prediction of the spectral lines of ionized helium
-- Sommerfeld’s prediction of the hydrogen fine structure
-- Velikovsky and Venus
-- Steady state cosmology
-- The achromatic telescope
-- The momentum of light
-- S-matrix theory
-- Variation of electron mass with velocity
-- Taking the thermodynamic limit
+* Caloric Theory
+* Phlogiston Theory
+* Fresnel’s theory of light and the luminiferous ether
+* Rankine’s vortex theory of thermodynamics
+* Kekulé’s Theory of Benzene Molecule
+* Dirac and the positron
+* Teleomechanism and gill slits
+* Reduction division in the formation of sex cells
+* The Titius-Bode law
+* Kepler’s predictions concerning the rotation of the sun
+* Kirchhoff’s theory of diffraction
+* Bohr’s prediction of the spectral lines of ionized helium
+* Sommerfeld’s prediction of the hydrogen fine structure
+* Velikovsky and Venus
+* Steady state cosmology
+* The achromatic telescope
+* The momentum of light
+* S-matrix theory
+* Variation of electron mass with velocity
+* Taking the thermodynamic limit
 
 These lists summarize much of the work done by historians of science and historically informed philosophers of science. They are meant to present cases of empirical successes that were (supposedly) brought about by false theoretical hypotheses, hence offering a fresh source of historical challenges to realism. At first sight, the cases provided look substantially different from the majority of Laudan’s examples (viz. the successes, in at least some of them, are more impressive). Yet, it remains to be seen whether they are more troublesome for scientific realism.
 
@@ -475,20 +476,16 @@ When it comes to the realist commitment to theories, the proper philosophical ta
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-theory-change). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/realism-theory-change/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=realism-theory-change&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/realism-theory-change/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-theory-change" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/realism-theory-change/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=realism-theory-change&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/realism-theory-change/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Scientific Realism and Antirealism](http://www.iep.utm.edu/sci-real/), entry by Michael Liston in the *Internet Encyclopedia of Philosophy*.
-- [Research Guide on Realism and anti-realism in the philosophy of Science](https://www.hps.cam.ac.uk/students/research-guide/realism-anti-realism-philosophy-science), by Paul Dicken, History and Philoosphy of Science, Cambridge University.
+* [Scientific Realism and Antirealism](http://www.iep.utm.edu/sci-real/), entry by Michael Liston in the *Internet Encyclopedia of Philosophy*.
+* [Research Guide on Realism and anti-realism in the philosophy of Science](https://www.hps.cam.ac.uk/students/research-guide/realism-anti-realism-philosophy-science), by Paul Dicken, History and Philoosphy of Science, Cambridge University.
 
 ## Related Entries
 
-Boltzmann, Ludwig | Duhem, Pierre | Poincaré, Henri | scientific realism | structural realism | truthlikeness
+Boltzmann, Ludwig | [Duhem, Pierre](../d/duhem.md) | [Poincaré, Henri](../p/poincare.md) | [scientific realism](../s/scientific-realism.md) | [structural realism](../s/structural-realism.md) | [truthlikeness](../t/truthlikeness.md)
 
 ### Acknowledgments
 

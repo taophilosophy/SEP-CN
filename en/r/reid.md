@@ -341,7 +341,7 @@ Reid's theory of memory informs his theory of personal identity, as does his thr
 
 Reid affirms that humans have diachronic personal identity, and denies Hume's so-called ‘bundle theory’. Reid asserts the relation between memory and personal identity in the second of his first principles dealing with these issues: “Another first principle is our own personal identity and continued existence, as far back as we remember anything distinctly. This we know immediately, and not by reasoning. It seems, indeed, to be a part of the testimony of memory” (EIP 6.5, 476). (See 1.1 Common Sense and First Principles above for discussion of Reid's first principles.)
 
-Despite Reid's certainty on this point, he gives few further details about the nature of personal identity and the self. Personal identity implies the “continued existence of that indivisible thing which I call myself. Whatever this self may be, it is something which thinks, and deliberates, and resolves, and acts, and suffers. I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers. ...that self or I, to which they belong, is permanent... Such are the notions that I have of my personal identity” (EIP 3.4, 264). Here Reid echoes Descartes' operational definition of the self in *Meditation* 2. Reid also argues that persons are not identical to their bodies (EIP 3.4, 264). (For more on Reid's theories of memory and personal identity, see Reid on Memory and Personal Identity.)
+Despite Reid's certainty on this point, he gives few further details about the nature of personal identity and the self. Personal identity implies the “continued existence of that indivisible thing which I call myself. Whatever this self may be, it is something which thinks, and deliberates, and resolves, and acts, and suffers. I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers. ...that self or I, to which they belong, is permanent... Such are the notions that I have of my personal identity” (EIP 3.4, 264). Here Reid echoes Descartes' operational definition of the self in *Meditation* 2. Reid also argues that persons are not identical to their bodies (EIP 3.4, 264). (For more on Reid's theories of memory and personal identity, see [Reid on Memory and Personal Identity](../r/reid-memory-identity.md).)
 
 Reid refuses to speculate on the substance of the enduring self, however. Despite the fact that Reid is a substance dualist who believes that selves are eternal souls, he does not defend that view in the work that he published. In manuscript lectures he describes souls as “beings of a quite different Nature” than material bodies and says that the death of the body does not imply the death of the soul (*Animate Creation* 617–618). As Reid spells out his metaphysics of the self and soul here, his arguments become theological and appeal to God's existence, love and justice. He offers a moral argument about the necessity of reward and punishment for the thesis that the self survives bodily death (*Animate Creation* 623). Though survival of the self after bodily death is “of the highest Importance to Mankind yet it must be acknowledged that [all] the Arguments that Philosophy suggests upon this head are not of such Strength but that they may leave some doubt even in the Minds of wise and thinking Men” (*Animate Creation* 629).
 
@@ -368,7 +368,7 @@ Reid uses a method in his development of a deontic normative ethics similar to t
 The first type is about “virtue in general.” This set includes statements such as:
 
 > | 1. | There are some things in human conduct that merit approbation and praise, others that merit blame and punishment; and different degrees either of approbation or of blame, are due to different actions. |
-> | --- | --- |
+> | -- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 > | 2. | What is in no degree voluntary, can neither deserve moral approbation nor blame. |
 > | 4. | Men may be highly culpable in omitting what they ought to have done, as well as in doing what they ought not. |
 > | 6. | It ought to be our most serious concern to do our duty as far as we know it, and to fortify our minds against every temptation to deviate from it. (EAP 5.1, 271) |
@@ -378,7 +378,7 @@ Reid says that these and the other principles “must appear self-evident to eve
 The next set of Reid's moral first principles is about “more particular” aspects of virtue:
 
 > | 1. | We ought to prefer a greater good, though more distant, to a less; and a less evil to a greater. |
-> | --- | --- |
+> | -- | ------------------------------------------------------------------------------------------------ |
 > | 2. | As far as the intention of nature appears in the constitution of man, we ought to comply with that intention, and to act agreeably to it. |
 > | 3. | No man is born for himself only. |
 > | 5. | To every man who believes the existence, the perfections, and the providence of God, the veneration and submission we owe to him is self-evident. (EAP 5.1, 272, 273, 274, 276) |
@@ -425,7 +425,7 @@ One means by which to interpret these passages is through the lens of a teleolog
 
 > Nor can we conceive a greater depravity in the heart of man, than it would be to see and acknowledge worth without feeling any respect to it; or to see and acknowledge the highest worthlessness without any degree of dislike and indignation. (EAP 3.3.7, 181)
 
-Reid's account of moral motivation exemplifies his philosophical style in general, which eschews a priori speculation, the crafting of universal generalizations, and necessary and sufficient conditions in favor of keeping close to his observations of others and his introspection about himself. In the present context, Reid's account of moral motivation does not endorse any universal generalizations about what does and does not motivate us to moral action. What this sacrifices in philosophical clarity it, perhaps, gains in its ability to respond to real life cases. (For more on Reid's moral philosophy, see Reid's Ethics.)
+Reid's account of moral motivation exemplifies his philosophical style in general, which eschews a priori speculation, the crafting of universal generalizations, and necessary and sufficient conditions in favor of keeping close to his observations of others and his introspection about himself. In the present context, Reid's account of moral motivation does not endorse any universal generalizations about what does and does not motivate us to moral action. What this sacrifices in philosophical clarity it, perhaps, gains in its ability to respond to real life cases. (For more on Reid's moral philosophy, see [Reid's Ethics](../r/reid-ethics.md).)
 
 ## 7. Aesthetics
 
@@ -520,7 +520,7 @@ Other works by Reid include:
 #### Special Journal Issues
 
 | 2008 | *Journal of Scottish Philosophy*, v. 6 |
-| --- | --- |
+| ---- | -------------------------------------- |
 | 2002 | *Philosophical Quarterly*, v. 52 |
 | 2000 | *American Catholic Philosophical Quarterly*, v. 74 |
 | 1987 | *The Monist*, v. 70 |
@@ -528,20 +528,16 @@ Other works by Reid include:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reid). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reid/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reid&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/reid/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reid" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reid/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reid&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/reid/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The International Association for Scottish Philosophy](http://www.scottishphilosophy.org/).
-- [Center for the Study of Scottish Philosophy](http://www.ptsem.edu/library/cssp/), at the Princeton Theological Seminary.
+* [The International Association for Scottish Philosophy](http://www.scottishphilosophy.org/).
+* [Center for the Study of Scottish Philosophy](http://www.ptsem.edu/library/cssp/), at the Princeton Theological Seminary.
 
 ## Related Entries
 
-action | aesthetics: British, in the 18th century | Berkeley, George | causation: the metaphysics of | Collins, Anthony | free will | Gassendi, Pierre | Hobbes, Thomas | Hume, David | incompatibilism: (nondeterministic) theories of free will | legalpunishment | Locke, John | memory: epistemological problems of | Molyneux’s problem | ordinary language | perception: epistemological problems of | primary and secondary qualities in early modern philosophy | realism | Scottish Philosophy: in the 18th Century | skepticism
+[action](../a/action.md) | [aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [Berkeley, George](../b/berkeley.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [Collins, Anthony](../c/collins.md) | [free will](../f/freewill.md) | [Gassendi, Pierre](../g/gassendi.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | legalpunishment | [Locke, John](../l/locke.md) | [memory: epistemological problems of](../m/memory-episprob.md) | [Molyneux’s problem](../m/molyneux-problem.md) | ordinary language | [perception: epistemological problems of](../p/perception-episprob.md) | [primary and secondary qualities in early modern philosophy](../q/qualities-prim-sec.md) | [realism](../r/realism.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [skepticism](../s/skepticism.md)
 
 [^an-nd]: [1748] *An Essay on Quantity; Occasioned by Reading a Treatise in which Simple and Compound Ratios are Applied to Virtue and Merit*
 

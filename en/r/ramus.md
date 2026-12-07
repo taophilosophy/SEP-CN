@@ -1,4 +1,5 @@
 # Petrus Ramus
+
 **First published Tue May 9, 2006; substantive revision Tue Nov 19, 2024**
 
 *Sellberg, Erland*
@@ -257,11 +258,7 @@ Another controversy concerns Ramus’ impact on literature and the humanities. G
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ramus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ramus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ramus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ramus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ramus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ramus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ramus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ramus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -269,7 +266,7 @@ Another controversy concerns Ramus’ impact on literature and the humanities. G
 
 ## Related Entries
 
-Aristotle | Peter of Spain [= Petrus Hispanus] | Plato | skepticism | Stoicism | syllogism: medieval theories of
+[Aristotle](../a/aristotle.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [Plato](../p/plato.md) | [skepticism](../s/skepticism.md) | [Stoicism](../s/stoicism.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md)
 
 [^aristotelicae-1964]: *Aristotelicae Animadversiones* — *Dialecticae institutiones*, Paris, 1543; reprinted with an introduction by W. Risse, Stuttgart-Bad Cannstatt: Frommann-Holzboog, 1964.
 

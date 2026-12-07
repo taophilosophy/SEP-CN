@@ -1,4 +1,5 @@
 # Gilbert Ryle
+
 **First published Tue Dec 18, 2007; substantive revision Tue Mar 24, 2026**
 
 *Tanney, Julia*
@@ -163,7 +164,7 @@ For discussion of the importance of skill, drill, powers and propensities, see B
 
 For more discussion on some of the themes in this section, see the supplement:
 
-- [Some Problems in Contemporary Work on Knowing-How and Knowing-That](ryle.knowing-how.md)
+* [Some Problems in Contemporary Work on Knowing-How and Knowing-That](ryle.knowing-how.md)
 
 ## 8. Behaviourism
 
@@ -325,8 +326,8 @@ According to Ryle, seeing a misprint involves the possession of the exploitation
 
 Readers interested in Ryle’s thoughts about perception and imagination are referred to the following supplementary documents:
 
-- [Ryle on Perception](ryle.perception.md)
-- [Ryle on Imagination](ryle.imagination.md)
+* [Ryle on Perception](ryle.perception.md)
+* [Ryle on Imagination](ryle.imagination.md)
 
 ## 13. Ryle’s Wittgenstein? or Wittgenstein’s Ryle?
 
@@ -358,11 +359,7 @@ Here is a list of Ryle’s works cited in this entry.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ryle). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ryle/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ryle&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ryle/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ryle" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ryle/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ryle&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ryle/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -370,7 +367,7 @@ Here is a list of Ryle’s works cited in this entry.
 
 ## Related Entries
 
-analysis | behaviorism | categories | dualism | functionalism | mind/brain identity theory | other minds | physicalism | pleasure | propositions | self-knowledge | Wittgenstein, Ludwig
+[analysis](../a/analysis.md) | [behaviorism](../b/behaviorism.md) | [categories](../c/categories.md) | [dualism](../d/dualism.md) | [functionalism](../f/functionalism.md) | [mind/brain identity theory](../m/mind-identity.md) | [other minds](../o/other-minds.md) | [physicalism](../p/physicalism.md) | [pleasure](../p/pleasure.md) | [propositions](../p/propositions.md) | [self-knowledge](../s/self-knowledge.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ### Acknowledgments
 
@@ -425,7 +422,7 @@ This article uses material from my *Re-thinking Ryle*, in progress; “Une Carto
 [^note-18]: 18\. For the contrasting view, consider the interpretation of Bengson and Moffett (*ibid*., 7) of Ryle’s view of Intellectualism as follows:
 
 > As suggested by [the] quotation from Ryle [“there are many activities which directly display qualities of mind which are neither intellectual operations nor yet effects of intellectual operations”], intellectualism can be understood as the conjunction of two theses, the first of which concerns the aforementioned states of Intelligence and the second of which concerns the relation between these states and action (the exercise of Intelligence):
-
+>
 > [I_{MIND}] A state σ is a state of Intelligence if and only if σ is or involves[…] a certain type of internal state of engaging propositional content.
 >
 > [I_{ACTION}] An individual x exercises a state of Intelligence in performing an action φ (i.e., x φ-s Intelligently) if and only if x φ-s and x has some state σ such that (i) σ is or involves a certain type of internal state of engaging propositional content and (ii) σ is appropriately causally (or otherwise explanatorily[…]) related to the production of φ.
@@ -516,7 +513,7 @@ What is to count as manifesting knowledge-that? Is it that, for example, “[t]h
 
 [^block-1980]: Block, N., 1980, *Readings in Philosophy of Psychology*, (Volume I) , Cambridge, MA: Harvard University Press.
 
-[^fantl-2017]: Fantl, Jeremy, 2017, “Knowledge How”, *Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/knowledge-how/](https://plato.stanford.edu/archives/fall2017/entries/knowledge-how/)>.
+[^fantl-2017]: Fantl, Jeremy, 2017, “Knowledge How”, *Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/knowledge-how/](../k/knowledge-how.md)>.
 
 [^fodor-1968]: Fodor, J.A. 1968, *Psychological Explanation: An Introduction to the Philosophy of Psychology*, New York: Random House.
 

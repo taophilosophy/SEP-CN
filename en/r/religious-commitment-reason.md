@@ -1,4 +1,5 @@
 # Reason and Religious Commitment
+
 **First published Tue Nov 5, 2024**
 
 *Schellenberg, J. L.*
@@ -191,20 +192,16 @@ As we conclude this discussion of the six ways, it is important to note that man
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religious-commitment-reason). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/religious-commitment-reason/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=religious-commitment-reason&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/religious-commitment-reason/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religious-commitment-reason" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/religious-commitment-reason/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=religious-commitment-reason&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/religious-commitment-reason/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Clark, Kelly James, [Religious Epistemology](https://iep.utm.edu/relig-ep/) (Internet Encyclopedia of Philosophy).
-- Swindal, James, [Faith: Historical Perspectives](https://iep.utm.edu/faith-re/) (Internet Encyclopedia of Philosophy).
+* Clark, Kelly James, [Religious Epistemology](https://iep.utm.edu/relig-ep/) (Internet Encyclopedia of Philosophy).
+* Swindal, James, [Faith: Historical Perspectives](https://iep.utm.edu/faith-re/) (Internet Encyclopedia of Philosophy).
 
 ## Related Entries
 
-Alexander, Samuel | atheism and agnosticism | Bayes’ Theorem | cosmological argument | Cusanus, Nicolaus [Nicolas of Cusa] | evolution: cultural | God: and other ultimates | hiddenness of God | ineffability | Maimonides | miracles | monotheism | mysticism | naturalism | ontological arguments | panentheism | pantheism | pragmatic arguments and belief in God | process theism | religion: and science | religion: concept of | religion: epistemology of | religion: philosophy of | religious diversity | religious experience | teleology: teleological arguments for God’s existence | testimony: epistemological problems of | theology, natural and natural religion
+[Alexander, Samuel](../a/alexander.md) | [atheism and agnosticism](../a/atheism-agnosticism.md) | [Bayes’ Theorem](../b/bayes-theorem.md) | [cosmological argument](../c/cosmological-argument.md) | [Cusanus, Nicolaus \[Nicolas of Cusa\]](../c/cusanus.md) | [evolution: cultural](../e/evolution-cultural.md) | [God: and other ultimates](../g/god-ultimates.md) | [hiddenness of God](../d/divine-hiddenness.md) | ineffability | [Maimonides](../m/maimonides.md) | [miracles](../m/miracles.md) | [monotheism](../m/monotheism.md) | [mysticism](../m/mysticism.md) | [naturalism](../n/naturalism.md) | [ontological arguments](../o/ontological-arguments.md) | [panentheism](../p/panentheism.md) | [pantheism](../p/pantheism.md) | [pragmatic arguments and belief in God](../p/pragmatic-belief-god.md) | [process theism](../p/process-theism.md) | [religion: and science](../r/religion-science.md) | [religion: concept of](../c/concept-religion.md) | [religion: epistemology of](../r/religion-epistemology.md) | [religion: philosophy of](../p/philosophy-religion.md) | [religious diversity](../r/religious-pluralism.md) | [religious experience](../r/religious-experience.md) | [teleology: teleological arguments for God’s existence](../t/teleological-arguments.md) | [testimony: epistemological problems of](../t/testimony-episprob.md) | [theology, natural and natural religion](../n/natural-theology.md)
 
 [^alexander-1920]: Alexander, Samuel, 1920, *Space, Time, and Deity: The Gifford Lectures at Glasgow, 1916–1918*, 2 vols., London: Macmillan.
 

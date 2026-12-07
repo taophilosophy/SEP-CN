@@ -1,4 +1,5 @@
 # Quine’s New Foundations
+
 **First published Wed Jan 4, 2006; substantive revision Wed Apr 2, 2025**
 
 *Forster, Thomas*
@@ -144,21 +145,17 @@ The current status of NF studies is uncertain. It now seems clear beyond all per
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=quine-nf). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/quine-nf/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=quine-nf&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/quine-nf/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=quine-nf" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/quine-nf/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=quine-nf&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/quine-nf/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Holmes, M. Randall, and Sky Wilshaw, 2024, “[New Foundations is Consistent](https://arxiv.org/abs/1503.01406)”, manuscript available at arxiv.org.
-- Specker, E.P., 1958 [2018], “[Duality](https://thomasedwardforster.github.io/dualityquinevolume.pdf),” a translation of Specker 1958 (“Dualität”), with commentary, by T. Forster, 2018.
-- Wilshaw, Sky, m.s., “[New Foundations is consistent](https://leanprover-community.github.io/con-nf/)”, website describing the implementation of the consistency proof in Lean, at the Lean github community webpages.
+* Holmes, M. Randall, and Sky Wilshaw, 2024, “[New Foundations is Consistent](https://arxiv.org/abs/1503.01406)”, manuscript available at arxiv.org.
+* Specker, E.P., 1958 [2018], “[Duality](https://thomasedwardforster.github.io/dualityquinevolume.pdf),” a translation of Specker 1958 (“Dualität”), with commentary, by T. Forster, 2018.
+* Wilshaw, Sky, m.s., “[New Foundations is consistent](https://leanprover-community.github.io/con-nf/)”, website describing the implementation of the consistency proof in Lean, at the Lean github community webpages.
 
 ## Related Entries
 
-infinity | proof theory | set theory | type theory
+[infinity](../i/infinity.md) | [proof theory](../p/proof-theory.md) | [set theory](../s/set-theory.md) | [type theory](../t/type-theory.md)
 
 ### Acknowledgments
 

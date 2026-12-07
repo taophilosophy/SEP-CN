@@ -1,4 +1,5 @@
 # Reid on Memory and Personal Identity
+
 **First published Wed Mar 18, 2009; substantive revision Thu Nov 7, 2024**
 
 *Copenhaver, Rebecca*
@@ -69,7 +70,7 @@ On Reid’s theory of memory, an apprehension establishes a direct relation to a
 
 ## 3. Objecting to Locke on Personal Identity
 
-Reid, Locke and others are interested in the notion of episodic memory not only for its own sake, but also because of its conceptual connection to the notion of personal identity. If Joe remembers, episodically, winning the World Series, then Joe must have existed at the time of his winning the World Series. This is why the Previous Awareness Condition characterizes episodic but not semantic memory. Unlike Joe’s memory that Napoleon was defeated at Waterloo, his memory of winning the World Series logically entails Joe’s existence at the time of the event remembered. In other words, episodic memory is logically sufficient for personal identity: if *S* remembers at time *t*_{*n*} (episodically) an event at time *t*₁, then *S* existed at time *t*₁. In addition, memory reports are often taken to be *prima facie* evidence for statements about the past history of the person reporting.
+Reid, Locke and others are interested in the notion of episodic memory not only for its own sake, but also because of its conceptual connection to the notion of personal identity. If Joe remembers, episodically, winning the World Series, then Joe must have existed at the time of his winning the World Series. This is why the Previous Awareness Condition characterizes episodic but not semantic memory. Unlike Joe’s memory that Napoleon was defeated at Waterloo, his memory of winning the World Series logically entails Joe’s existence at the time of the event remembered. In other words, episodic memory is logically sufficient for personal identity: if *S* remembers at time *t*<sub>*n*</sub> (episodically) an event at time *t*₁, then *S* existed at time *t*₁. In addition, memory reports are often taken to be *prima facie* evidence for statements about the past history of the person reporting.
 
 Reid’s main criticism of Locke’s theory of personal identity is that Locke moves from these truisms concerning the conceptual and evidential relations among the notions of memory and personal identity to a hypothesis concerning the metaphysical relations among them (*Essays*, 277). In this, Reid follows Butler’s influential dissertation “Of Personal Identity,” appended to *The Analogy of Religion* in 1736.
 
@@ -90,12 +91,12 @@ Reid’s first criticism rests on his interpreting Locke’s definition as commi
 Reid’s second criticism is his most famous and is often referred to as the case of the Brave Officer:
 
 > Suppose a brave officer to have been flogged when a boy at school, for robbing an orchard, to have taken a standard from the enemy in his first campaign, and to have been made a general in advanced life: Suppose also, which must be admitted to be possible, that when he took the standard, he was conscious of his having been flogged at school, and that when made a general he was conscious of his taking the standard, but had absolutely lost the consciousness of his flogging.
-
+>
 > These things being supposed, it follows, from Mr LOCKE’s doctrine, that he who was flogged at school is the same person who took the standard, and that he who took the standard is the same person who was made a general. When it follows, if there be any truth in logic, that the general is the same person with him who was flogged at school. But the general’s consciousness does not reach so far back as his flogging, therefore, according to Mr LOCKE’s doctrine, he is not the person who was flogged. Therefore the general is, and at the same time is not the same person as him who was flogged at school (*Essays*, 276).
 
-According to the Memory Theory, personal identity *consists* in memory; that is, sameness of memory is metaphysically necessary and sufficient for sameness of person. On this account, given that sameness of memory is sufficient for sameness of person, if a person at time *t*_{*n*} remembers (episodically) an event that occurred at time *t*₁ then the person at time *t*_{*n*} is identical with the person who was witness or agent to the event at time *t*₁. If the brave officer who has just taken the flag of the enemy remembers being beaten at school, then the brave officer is identical with the boy who was beaten. So too, if the general remembers taking the enemy’s flag, then the general is identical with the brave officer. If the general is identical with the brave officer, and the brave officer is identical with the boy, then by the transitivity of identity, the general is identical with the boy.
+According to the Memory Theory, personal identity *consists* in memory; that is, sameness of memory is metaphysically necessary and sufficient for sameness of person. On this account, given that sameness of memory is sufficient for sameness of person, if a person at time *t*<sub>*n*</sub> remembers (episodically) an event that occurred at time *t*₁ then the person at time *t*<sub>*n*</sub> is identical with the person who was witness or agent to the event at time *t*₁. If the brave officer who has just taken the flag of the enemy remembers being beaten at school, then the brave officer is identical with the boy who was beaten. So too, if the general remembers taking the enemy’s flag, then the general is identical with the brave officer. If the general is identical with the brave officer, and the brave officer is identical with the boy, then by the transitivity of identity, the general is identical with the boy.
 
-However, on this account, given that sameness of memory is a necessary condition for sameness of person, if a person at time *t*_{*n*} does not remember (episodically) an event that occurred at time *t*₁, then the person at time *t*_{*n*} cannot be identical with any person who was witness or agent to the event at time *t*₁. If the general cannot remember being beaten at school, he cannot be identical with the boy who was beaten. Thus, the Memory Theory is committed to mutually incompatible theses: that the General is identical with the boy and that he is not.
+However, on this account, given that sameness of memory is a necessary condition for sameness of person, if a person at time *t*<sub>*n*</sub> does not remember (episodically) an event that occurred at time *t*₁, then the person at time *t*<sub>*n*</sub> cannot be identical with any person who was witness or agent to the event at time *t*₁. If the general cannot remember being beaten at school, he cannot be identical with the boy who was beaten. Thus, the Memory Theory is committed to mutually incompatible theses: that the General is identical with the boy and that he is not.
 
 Reid’s third criticism is terminological: he argues that Locke confounds consciousness with memory—elsewhere Reid also argues that Locke confounds consciousness with reflection (*Essays*, 58). Consciousness and memory are distinct phenomena, according to Reid. The former is directed towards present mental acts and operations, while the latter is directed towards past events to which one was agent or witness. If consciousness could extend to past events, then memory would be redundant (*Essays*, 277).
 
@@ -129,20 +130,16 @@ Reid’s picture is one on which each of us is immediately and justifiably aware
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reid-memory-identity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reid-memory-identity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reid-memory-identity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/reid-memory-identity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reid-memory-identity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reid-memory-identity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reid-memory-identity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reid-memory-identity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Works of Thomas Reid](http://www.earlymoderntexts.com/authors/reid.html), at Early Modern Philosophy Texts
-- [The papers of Thomas Reid](http://www.abdn.ac.uk/diss/heritage/collects/reid/), held by Aberdeen University Library
+* [Works of Thomas Reid](http://www.earlymoderntexts.com/authors/reid.html), at Early Modern Philosophy Texts
+* [The papers of Thomas Reid](http://www.abdn.ac.uk/diss/heritage/collects/reid/), held by Aberdeen University Library
 
 ## Related Entries
 
-identity | Locke, John | memory | personal identity | personal identity: and ethics | Reid, Thomas | substance
+[identity](../i/identity.md) | [Locke, John](../l/locke.md) | [memory](../m/memory.md) | [personal identity](../i/identity-personal.md) | [personal identity: and ethics](../i/identity-ethics.md) | [Reid, Thomas](../r/reid.md) | [substance](../s/substance.md)
 
 ## Notes（原文脚注）
 

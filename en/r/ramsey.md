@@ -1,11 +1,12 @@
 # Frank Ramsey
+
 **First published Wed Aug 14, 2019; substantive revision Mon Oct 23, 2023**
 
 *MacBride, Fraser, Marion, Mathieu, Frápolli, María José, Edgington, Dorothy, Elliott, Edward, Lutz, Sebastian, Paris, Jeffrey*
 
 Frank Plumpton Ramsey (1903–30) made seminal contributions to philosophy, mathematics and economics. Whilst he was acknowledged as a genius by his contemporaries, some of his most important ideas were not appreciated until decades later; now better appreciated, they continue to bear an influence upon contemporary philosophy. His historic significance was to usher in a new phase of analytic philosophy, which initially built upon the logical atomist doctrines of Bertrand Russell and Ludwig Wittgenstein, raising their ideas to a new level of sophistication, but ultimately he became their successor rather than remain a mere acolyte.
 
-This entry covers all of Ramsey’s contributions except to the discipline of economics, which is covered in the separate entry Ramsey and Intergenerational Welfare Economics. Note that all citations beginning solely with a date refer to works by Ramsey; these are listed by date in a subsection of the Bibliography. Also, collections of Ramsey’s works are cited by two-letter abbreviations, the keys to which are given in the first subsection of the Bibliography.
+This entry covers all of Ramsey’s contributions except to the discipline of economics, which is covered in the separate entry [Ramsey and Intergenerational Welfare Economics](../r/ramsey-economics.md). Note that all citations beginning solely with a date refer to works by Ramsey; these are listed by date in a subsection of the Bibliography. Also, collections of Ramsey’s works are cited by two-letter abbreviations, the keys to which are given in the first subsection of the Bibliography.
 
 ## 1. Life and Works
 
@@ -101,11 +102,11 @@ Ramsey diagnosed that Russell had been led astray by supposing the subject-predi
 
 Ramsey begins ‘Universals’ with what was to became a celebrated argument of early analytic philosophy (see Sahlin 1990, 192–202 and Simons 1991 for helpful accounts of Ramsey’s main lines of argument in “Universals”)[^sahlin-1990]. To persuade us there are serious issues to engage here, Ramsey compared
 
-- (3.1) Socrates is wise.
+* (3.1) Socrates is wise.
 
 and,
 
-- (3.2) Wisdom is a characteristic of Socrates.
+* (3.2) Wisdom is a characteristic of Socrates.
 
 Whilst they are different sentences, Ramsey invites us to agree that they say the same about what’s out there even though they differ in their surface forms. He reflected, ‘Now of one these sentences ‘Socrates’ is the subject, of the other ‘wisdom’; and so which of the two is subject, which predicate, depends upon what particular sentence we use to express our proposition, and so had nothing to do with the logical nature of Socrates or wisdom, but is a matter entirely for language’ (1925b, 404). Ramsey hypothesises that the subject-predicate distinction isn’t a semantic or representational distinction at all, hence not in the business of marking a division of things, but rather a distinction which we employ to communicate to conversational partners the focus of our discussion: “If the centre of our interest is Socrates we say ‘Socrates is wise’, if we are discussing wisdom we may say ‘wisdom is a characteristic of Socrates’; but whichever we say we mean the same thing”.
 
@@ -123,11 +124,11 @@ Having completed his examination, Ramsey concluded that we can know nothing what
 
 Ramsey’s less well-known arguments against the ontology of facts and propositions appear in the context of Ramsey’s discussion of the nature of truth and belief. In “Facts and Propositions” (1927a) he argued against the existence of facts on the grounds that the expression ‘the fact that…’ cannot be completed to make either a name or a description of a fact (1927a, 155–7). Indeed, he claimed, ‘the fact that…’ disappears upon paraphrase of the contexts in which it occurs. As Ramsey put the point (1927a, 159):
 
-- (3.3) the fact that $a$ *has* $R$ *to* $b$ exists
+* (3.3) the fact that $a$ *has* $R$ *to* $b$ exists
 
 is no different from
 
-- (3.4) $a$ has $R$ to $b$
+* (3.4) $a$ has $R$ to $b$
 
 By ‘is no different from’ (his words) Ramsey meant something like “semantically equivalent”. So his argument is that (3.3) is just a long-winded way of saying (3.4) and because (3.4) has no constituent expression that refers to a fact, it follows that (3.3) has no constituent expression that refers to a fact either.
 
@@ -183,15 +184,15 @@ Nevertheless, there is more to Ramsey’s view than what the label ‘redundancy
 
 Let us consider the following three examples of truth ascriptions in English:
 
-- (4.1) All Joan’s thoughts are true.
-- (4.2) What follows from a true premise is true.
-- (4.3) Evolutionism is true.
+* (4.1) All Joan’s thoughts are true.
+* (4.2) What follows from a true premise is true.
+* (4.3) Evolutionism is true.
 
 To *say* what truth consists in, and deal with any kind of truth ascription, Ramsey enriches ordinary English into English\* by the addition of single propositional variables – ‘*p*’, ‘*q*’, etc., ranging over the set of declarative sentences – and propositional quantifiers. In English\* the truth predicate vanishes and its role is taken over by propositional variables and quantifiers. The semi-formal sentences (4.1\*)–(4.3\*) are translations of (4.1)–(4.3) into English\*:
 
-- (4.1\*) For all *p*, if Joan thinks that *p*, *p*.
-- (4.2\*) For all *p* and *q*, if *q* follows from *p*, and *p*, then *q*.
-- (4.3\*) For all *p*, if *p* follows from the theory of evolution, then *p*.
+* (4.1\*) For all *p*, if Joan thinks that *p*, *p*.
+* (4.2\*) For all *p* and *q*, if *q* follows from *p*, and *p*, then *q*.
+* (4.3\*) For all *p*, if *p* follows from the theory of evolution, then *p*.
 
 Note that the translation shows that the truth apparatus is redundant in English\*, but *not* that it is redundant in English.
 
@@ -241,7 +242,7 @@ That is, a degree of belief in $q$ given $p$ exists only when the degree of beli
 
 Bruno de Finetti (1937, based on lectures of 1935), shortly after Ramsey and independently, also developed an account of probability as degree of belief. (Unlike Ramsey, de Finetti argued that this was the only kind of probability.) In a separate lecture (1936) he gave a theory of “conditional events” or “tri-events” as he called them. Like Ramsey, he provided an account of conditional judgements in terms of conditional probabilities, and gave a three-valued account of such a conditional “if $p$, $q$”: true if $p \:\&\: q$, false if $p \:\&\: \neg q$, void if $\neg p$. He also connects this with conditional bets: won if $p \:\&\: q$, lost if $p \:\&\: \neg q$, called off if $\neg p$. He gives three-valued truth tables for the other connectives when applied to conditionals, and claims that the probability of a “tri-event” is the probability of its truth given that it has a truth value – which, in the case of “if $p$, $q$” is just the probability of $q$ given $p$. The results for more complex sentences are controversial, but there has been a fair amount of work in this tradition, much of it summarised by Peter Milne (1997)[^milne-1997]. It is interesting that this second exposition of probability as degree of belief also connected conditional degree of belief to ordinary conditional judgements, and also recognised that the latter could not then be treated as ordinary propositions.
 
-Ernest Adams wrote two papers (1965, 1966), and later a book (1975) developing a logic for conditionals assessed as conditional probabilities. Like Ramsey, he was sceptical of the idea of conditionals as propositions with truth conditions, and developed a logic based on probability. He showed that valid arguments have an interesting probability-preserving property: the uncertainty (i.e. 1 − the probability) of the conclusion cannot exceed the sum of the uncertainties of the premises. He applied this criterion to arguments with conditionals, and an interesting logic emerged. The paradoxes of material implication are invalid. Specifically, with material implication, $\neg A$ guarantees the truth of $A \to B$. But here, the probability of $\neg A$ can be high while the probability of $B$ given $A$ is low. ($B$ given $A$ is the analog of $A \to B$.) More surprisingly, there are counterexamples to transitivity, contraposition, and strengthening of the antecedent (see Section 3.2 of the entry on indicative conditionals, for examples and more details).
+Ernest Adams wrote two papers (1965, 1966), and later a book (1975) developing a logic for conditionals assessed as conditional probabilities. Like Ramsey, he was sceptical of the idea of conditionals as propositions with truth conditions, and developed a logic based on probability. He showed that valid arguments have an interesting probability-preserving property: the uncertainty (i.e. 1 − the probability) of the conclusion cannot exceed the sum of the uncertainties of the premises. He applied this criterion to arguments with conditionals, and an interesting logic emerged. The paradoxes of material implication are invalid. Specifically, with material implication, $\neg A$ guarantees the truth of $A \to B$. But here, the probability of $\neg A$ can be high while the probability of $B$ given $A$ is low. ($B$ given $A$ is the analog of $A \to B$.) More surprisingly, there are counterexamples to transitivity, contraposition, and strengthening of the antecedent (see Section 3.2 of the entry on [indicative conditionals](../c/conditionals.md), for examples and more details).
 
 Robert Stalnaker’s first paper on the subject, “A Theory of Conditionals”, appeared in 1968. Stalnaker refers to Ramsey. He also mentions Adams (1966)[^adams-1966] in a footnote, and indicates that he will devote another paper to the probabilistic aspects of the theory. This is his “Probability and Conditionals” (1970), and its abstract announces that “conditional propositions are introduced as propositions whose absolute probability is equal to the conditional probability of the consequent given the antecedent”. Then David Lewis (1976)[^lewis-1976] proved that there is no proposition the probability of whose truth can be systematically equated with the conditional probability of $B$ given $A$ – a result which Ramsey and de Finetti appear to have foreseen.
 
@@ -273,7 +274,7 @@ Many philosophers have followed the path along which Ramsey took the first steps
 
 ## 6. Partial Belief and Subjective Probability
 
-In ‘Truth and Probability’ (1926a), Ramsey sets out an influential account of the nature, measurement, and norms of partial belief. The essay is a pioneering work on *subjectivist* interpretations of probability (also known as *personalist* interpretations; see the entry on interpretations of probability). According to subjectivism, probabilities can be interpreted as numerical representations of an individual’s subjective degrees of confidence. First written in 1926 and still incomplete at the time of its publication in 1931 (a year after Ramsey’s death), ‘Truth and Probability’ was not very widely discussed until after the publication of Savage’s *The Foundations of Statistics* (1954), at which time subjectivism came to prominence. Many of the key ideas and arguments original to the essay have reappeared in later foundational works in the subjectivist tradition (e.g., de Finetti 1937, Savage 1954, Jeffrey 1965)[^finetti-1937][^jeffrey-1965][^savage-1954]. This section outlines some of Ramsey’s major contributions to this tradition, focusing primarily on the procedure he suggests for measuring subjective probability.
+In ‘Truth and Probability’ (1926a), Ramsey sets out an influential account of the nature, measurement, and norms of partial belief. The essay is a pioneering work on *subjectivist* interpretations of probability (also known as *personalist* interpretations; see the entry on [interpretations of probability](../p/probability-interpret.md)). According to subjectivism, probabilities can be interpreted as numerical representations of an individual’s subjective degrees of confidence. First written in 1926 and still incomplete at the time of its publication in 1931 (a year after Ramsey’s death), ‘Truth and Probability’ was not very widely discussed until after the publication of Savage’s *The Foundations of Statistics* (1954), at which time subjectivism came to prominence. Many of the key ideas and arguments original to the essay have reappeared in later foundational works in the subjectivist tradition (e.g., de Finetti 1937, Savage 1954, Jeffrey 1965)[^finetti-1937][^jeffrey-1965][^savage-1954]. This section outlines some of Ramsey’s major contributions to this tradition, focusing primarily on the procedure he suggests for measuring subjective probability.
 
 Ramsey’s central goal in ‘Truth and Probability’ is to show that the laws of probability provide us with a ‘logic of partial belief’. That is, the laws specify necessary conditions on any consistent set of partial beliefs, in a manner analogous to how the laws of classical logic might be taken to generate necessary conditions on any consistent set of full beliefs. The argument for this claim is grounded in Ramsey’s subjectivist approach to probability. The essay begins, however, with a discussion of the two major approaches to understanding probabilities at the time in Cambridge: frequentism, and a version of the logical interpretation put forward by the economist John Maynard Keynes in *A Treatise on Probability* (1921).
 
@@ -295,8 +296,8 @@ It is plausible that Ramsey intended a similar account for partial beliefs – t
 
 Like other quantities throughout the sciences, Ramsey argues, ‘the degree of a belief… has no precise meaning unless we specify more exactly how it is to be measured’ (1926a, [FM] 167). To precisify his account, therefore, Ramsey sketches a procedure for the measurement of partial belief, which includes as an initial part also the measurement of desires (or ‘utilities’). The procedure takes as input the subject’s preferences over
 
-- *worlds*, or more accurately propositions that are maximally specific with respect to matters the subject cares about, and
-- *gambles*, including especially binary gambles of the form ‘world $\omega_1$ if $p$, and world $\omega_2$ otherwise’, and ternary gambles of the form ‘$\omega_1$ if $p \amp q$, $\omega_2$ if $p \amp \neg{q}$, and $\omega_3$ otherwise’.
+* *worlds*, or more accurately propositions that are maximally specific with respect to matters the subject cares about, and
+* *gambles*, including especially binary gambles of the form ‘world $\omega_1$ if $p$, and world $\omega_2$ otherwise’, and ternary gambles of the form ‘$\omega_1$ if $p \amp q$, $\omega_2$ if $p \amp \neg{q}$, and $\omega_3$ otherwise’.
 
 With those as inputs, the procedure supplies precise numerical representations of her partial beliefs and utilities provided the agents’ preferences satisfy a number of ‘coherence’ requirements. The procedure can be roughly summarised as follows. First, we elicit the subject’s preferences by offering her a sequence of choices between pairs of worlds and/or gambles. Then, on the assumption that the subject is an expected utility maximiser, we can use her preferences to determine her numerical utilities. Given her utilities, we can finally define the subject’s degree of belief towards the proposition $p$ in terms of her utilities for gambles conditional on $p$. The following paragraphs will briefly discuss these three steps in turn. More thorough treatments of Ramsey’s procedure can be found in Sahlin 1990, Bradley 2001, and Elliott 2017; see also Neth 2019 for an extension of the Ramseyan procedure beyond expected utility theory.
 
@@ -312,9 +313,9 @@ The second step of Ramsey’s procedure takes us from preferences to utilities. 
 
 Ramsey’s point here is that, given some background psychological assumptions, it will be possible – at least sometimes – to specify *exactly* what a subject’s degrees of belief and utilities are once we have enough information about her preferences. However, Ramsey leaves the details of this ‘general psychological theory’ almost entirely implicit. We can clarify matters on his behalf by breaking the theory into three parts:
 
-- First, there exists a function *φ* that associates gambles with real numbers, such that the subject weakly prefers a gamble $\gamma_1$ to another gamble $\gamma_2$ just in case $\varphi(\gamma_1)\geq\varphi(\gamma_2)$
-- Second, this function *φ* ‘decomposes’ into two further real-valued functions $\bel$ and $des,$ in the sense that if *γ* is the binary gamble ‘$\omega_1$ if $p$, $\omega_2$ if $\neg{p}$’ then $\varphi(\gamma) = bel(p){\cdot}des(\omega_1\&{}p) + (1-bel(p)){\cdot}des(\omega_2\&\neg{}p)$ (and likewise for ternary gambles, *mutatis mutandis*)
-- Third, $bel$ and $des$ represent the subject’s partial beliefs and utilities respectively; for instance, $bel(p)\geq\bel(q)$ just in case the subject’s degree of belief towards $p$ is at least as great as their degree of belief towards $q$, and likewise $des(p)\geq{}des(q)$ just in case the subject desires that $p$ at least as much as they desire that $q$
+* First, there exists a function *φ* that associates gambles with real numbers, such that the subject weakly prefers a gamble $\gamma_1$ to another gamble $\gamma_2$ just in case $\varphi(\gamma_1)\geq\varphi(\gamma_2)$
+* Second, this function *φ* ‘decomposes’ into two further real-valued functions $\bel$ and $des,$ in the sense that if *γ* is the binary gamble ‘$\omega_1$ if $p$, $\omega_2$ if $\neg{p}$’ then $\varphi(\gamma) = bel(p){\cdot}des(\omega_1\&{}p) + (1-bel(p)){\cdot}des(\omega_2\&\neg{}p)$ (and likewise for ternary gambles, *mutatis mutandis*)
+* Third, $bel$ and $des$ represent the subject’s partial beliefs and utilities respectively; for instance, $bel(p)\geq\bel(q)$ just in case the subject’s degree of belief towards $p$ is at least as great as their degree of belief towards $q$, and likewise $des(p)\geq{}des(q)$ just in case the subject desires that $p$ at least as much as they desire that $q$
 
 In other words, Ramsey assumes that our preferences conform to the rule of *expected utility maximisation*, where the expected utility of a gamble is given by the weighted average of the utilities of its outcomes, the weights being provided by the subject’s degrees of belief. While Ramsey recognised that these assumptions involve some idealisation, he justifies them by noting that the development of any measurement process ‘cannot be accomplished without introducing a certain amount of hypothesis or fiction’ (1926a, [FM] 168), and that the assumptions come close enough to the truth to render them still useful (1926a, [FM] 173).
 
@@ -350,19 +351,19 @@ Ramsey goes on to say:
 
 > These are the laws of probability, which we have proved to be necessarily true of any consistent set of degrees of belief. Any definite set of degrees of belief which broke them would be inconsistent in the sense that it violated the laws of preference between options… (1926a, [FM] 182)
 
-In this passage we find an early version of what has come to be known as a *representation theorem argument* for probabilistic norms on partial belief and for expected utility theory, of the kind later made popular by Savage. (See also Skyrms 1987, Hajek 2008, and the entry on normative theories of rational choice: expected utility, §2.2, for discussion)[^skyrms-1987]. It is dubious, however, that Ramsey ‘proved’ that the stated laws must be true of any consistent set of partial beliefs, even where ‘consistency’ is understood as being tied to the ‘laws of preference’ in the manner that Ramsey suggests. Among the axioms of his representation theorem are some (like those regarding the ethically neutral proposition) which are not plausible as conditions of the *consistency* on those preferences. Furthermore, Ramsey’s ‘proof’ requires substantive psychological assumptions about the connection between partial beliefs and preferences, which Ramsey admits are idealizations. Even if those assumptions happen to be true as a matter of fact, though, or close to the truth, they are presupposed in the derivation and require independent justification.
+In this passage we find an early version of what has come to be known as a *representation theorem argument* for probabilistic norms on partial belief and for expected utility theory, of the kind later made popular by Savage. (See also Skyrms 1987, Hajek 2008, and the entry on [normative theories of rational choice: expected utility](../r/rationality-normative-utility.md), §2.2, for discussion). It is dubious, however, that Ramsey ‘proved’ that the stated laws must be true of any consistent set of partial beliefs, even where ‘consistency’ is understood as being tied to the ‘laws of preference’ in the manner that Ramsey suggests. Among the axioms of his representation theorem are some (like those regarding the ethically neutral proposition) which are not plausible as conditions of the *consistency* on those preferences. Furthermore, Ramsey’s ‘proof’ requires substantive psychological assumptions about the connection between partial beliefs and preferences, which Ramsey admits are idealizations. Even if those assumptions happen to be true as a matter of fact, though, or close to the truth, they are presupposed in the derivation and require independent justification.
 
 Immediately following, Ramsey also states that:
 
 > If anyone’s mental condition violated these laws, his choice would depend on the precise form in which the options were offered him, which would be absurd. He could have a book made against him by a cunning better and would then stand to lose in any event. (1926a, [FM] 182)
 
-The reasoning behind this claim is never made explicit, though it is evident that Ramsey was putting forward what has come to be known as a Dutch Book Argument, later made more precise by de Finetti (1937; see the entry on Dutch book arguments for details).
+The reasoning behind this claim is never made explicit, though it is evident that Ramsey was putting forward what has come to be known as a Dutch Book Argument, later made more precise by de Finetti (1937; see the entry on [Dutch book arguments](../d/dutch-book.md) for details).
 
 Having established what he takes to be the conditions of *consistency* for partial beliefs, Ramsey concludes his paper with a lengthy discussion on what (in addition) might make a set of partial beliefs *reasonable* (as opposed to just *consistent*). He proposes a condition of *calibration*, or fit with known frequencies:
 
 > Let us take a habit of forming opinion in a certain way; e.g. the habit of proceeding from the opinion that a toadstool is yellow to the opinion that it is unwholesome. Then we can accept the fact that the person has a habit of this sort, and ask merely what degree of opinion that the toadstool is unwholesome it would be best for him to entertain when he sees it… And the answer is that it will in general be best for his degree of belief that a yellow toadstool is unwholesome to be equal to the proportion of yellow toadstools which are in fact unwholesome. (This follows from the meaning of degree of belief.) (1926a, [FM] 195)
 
-So, for example, if 1 in 100 yellow toadstools is unwholesome, then *ceteris paribus* one should believe that *this* toadstool is unwholesome, given that it is yellow, to degree $0.01$.Something like this condition has reappeared in a number of later works (e.g., Shimony 1988; Lewis 1980)[^lewis-1980][^shimony-1988]; see the entry on Interpretations of Probability, §3.3.4, for more discussion.
+So, for example, if 1 in 100 yellow toadstools is unwholesome, then *ceteris paribus* one should believe that *this* toadstool is unwholesome, given that it is yellow, to degree $0.01$.Something like this condition has reappeared in a number of later works (e.g., Shimony 1988; Lewis 1980)[^lewis-1980][^shimony-1988]; see the entry on [Interpretations of Probability](../p/probability-interpret.md), §3.3.4, for more discussion.
 
 It would be hard to understate the importance of the above ideas to the subjectivist tradition. It is a major testament to the originality of Ramsey’s essay that it contains not only the first appearances of two of the main contemporary arguments for probabilistic norms on partial belief, but also an influential case for a normative link between partial beliefs and known frequencies. Furthermore, most attempts to characterise degrees of belief in the subjectivist tradition have made central appeal to their connection with preferences. (See de Finetti 1937, Savage 1954, Anscombe & Aumann 1963, Maher 1993, Elliott 2021; for criticisms of the approach, see Joyce 1999, §1.3; Eriksson & Hájek 2007; Meacham & Weisberg 2011; Stefánsson 2017.)[^anscombe-1963][^finetti-1937][^elliott-2021][^eriksson-2007][^joyce-1999][^maher-1993][^meacham-2011][^savage-1954][^stefánsson-2017] Indeed, in much of philosophy, economics and psychology still today, the default or orthodox way to operationalise degrees of belief is in terms of choices, along essentially the same lines that Ramsey put forward.
 
@@ -528,7 +529,7 @@ In addition to these contributions to mathematics Frank Ramsey (1925a) devoted m
 #### 1. Collections of Ramsey’s Works
 
 | [FM] | *The Foundations of Mathematics and Other Logical Essays*, R.B. Braithwaite (ed.), with a preface by G.E. Moore, London: Kegan Paul, Trench, Trubner, & Co., 1931. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [EP] | *Foundations: Essays in Philosophy, Logic, Mathematics and Economics*, D. H. Mellor (ed.), Atlantic Highlands, NJ: Humanities Press, 1978. |
 | [PP] | *F.P. Ramsey: Philosophical Papers*, D. H. Mellor (ed.), Cambridge: Cambridge University Press, 1990. |
 | [OT] | *On Truth*: *Original Manuscript Materials (1927–1929) from the Ramsey Collection at the University of Pittsburgh*, N. Rescher and U. Majer (eds.), Dordrecht: Kluwer Academic Publishers, 1991. |
@@ -546,20 +547,16 @@ Other short, posthumously-published works, all of which are reprinted in the col
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ramsey). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ramsey/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ramsey&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ramsey/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ramsey" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ramsey/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ramsey&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ramsey/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Guide to the Frank Plumpton Ramsey Papers, 1920–1930](https://digital.library.pitt.edu/islandora/object/pitt%3AUS-PPiU-asp198301/viewer), University of Pittsburgh Library System (ULS) Digital Collections.
-- Mellor, D. H., 1978, “Better Than the Stars”, radio broadcast (BBC Radio 3), 27 February 1978, [available online](http://www.dspace.cam.ac.uk/handle/1810/3484).
+* [Guide to the Frank Plumpton Ramsey Papers, 1920–1930](https://digital.library.pitt.edu/islandora/object/pitt%3AUS-PPiU-asp198301/viewer), University of Pittsburgh Library System (ULS) Digital Collections.
+* Mellor, D. H., 1978, “Better Than the Stars”, radio broadcast (BBC Radio 3), 27 February 1978, [available online](http://www.dspace.cam.ac.uk/handle/1810/3484).
 
 ## Related Entries
 
-belief | conditionals | decision theory | Dutch book arguments | epistemology: Bayesian | facts | laws of nature | logic: conditionals | logic: of belief revision | logical atomism: Russell’s | object | pragmatism | *Principia Mathematica* | probability, interpretations of | properties | propositional function | Ramsey, Frank: and intergenerational welfare economics | theoretical terms in science | truth | truth: deflationism about | truthmakers | type theory | Wittgenstein, Ludwig: logical atomism | Wittgenstein, Ludwig: philosophy of mathematics
+[belief](../b/belief.md) | [conditionals](../c/conditionals.md) | [decision theory](../d/decision-theory.md) | [Dutch book arguments](../d/dutch-book.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [facts](../f/facts.md) | [laws of nature](../l/laws-of-nature.md) | [logic: conditionals](../l/logic-conditionals.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [logical atomism: Russell’s](../l/logical-atomism.md) | [object](../o/object.md) | [pragmatism](../p/pragmatism.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [probability, interpretations of](../p/probability-interpret.md) | [properties](../p/properties.md) | [propositional function](../p/propositional-function.md) | [Ramsey, Frank: and intergenerational welfare economics](../r/ramsey-economics.md) | [theoretical terms in science](../t/theoretical-terms-science.md) | [truth](../t/truth.md) | [truth: deflationism about](../t/truth-deflationary.md) | [truthmakers](../t/truthmakers.md) | [type theory](../t/type-theory.md) | [Wittgenstein, Ludwig: logical atomism](../w/wittgenstein-atomism.md) | [Wittgenstein, Ludwig: philosophy of mathematics](../w/wittgenstein-mathematics.md)
 
 ### Acknowledgments
 
@@ -667,7 +664,7 @@ Since it is assumed that $des$ represents the subject’s utilities, it follows 
 
 [^adams-1975]: –––, 1975, *The Logic of Conditionals*, Dordrecht: Reidel.
 
-[^andreas-2017]: Andreas, H., 2017, “Theoretical Terms in Science”, in *The Stanford Encyclopedia of Philosophy* (Fall 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/theoretical-terms-science/](https://plato.stanford.edu/archives/fall2017/entries/theoretical-terms-science/)>.
+[^andreas-2017]: Andreas, H., 2017, “Theoretical Terms in Science”, in *The Stanford Encyclopedia of Philosophy* (Fall 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/theoretical-terms-science/](../t/theoretical-terms-science.md)>.
 
 [^anscombe-1959]: Anscombe, G.E.M., 1959, *An Introduction to Wittgenstein’s* Tractatus, London: Hutchinson.
 
@@ -675,7 +672,7 @@ Since it is assumed that $des$ represents the subject’s utilities, it follows 
 
 [^anscombe-1963]: Anscombe, F. J., & Aumann, R. J., 1963, “A Definition of Subjective Probability”, *The Annals of Mathematical Statistics*, 34: 199–205.
 
-[^arlo-costa-2016]: Arlo-Costa, H., 2016, “The Logic of Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-conditionals/](https://plato.stanford.edu/archives/win2016/entries/logic-conditionals/)>.
+[^arlo-costa-2016]: Arlo-Costa, H., 2016, “The Logic of Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-conditionals/](../l/logic-conditionals.md)>.
 
 [^barcan-1993]: Barcan Marcus, R., 1993, “On Some Post-1920’s Views of Russell on Particularity, Identity and Individuation”, in R. Barcan Marcus, *Modalities: Philosophical Essays*, New York: Oxford University Press, pp. 177–88.
 
@@ -703,7 +700,7 @@ Since it is assumed that $des$ represents the subject’s utilities, it follows 
 
 [^carnap-1963]: –––, 1963, “Replies and Systematic Expositions”, in P.A. Schilpp (ed.), *The Philosophy of Rudolf Carnap* (The Library of Living Philosophers: Volume 11), Chicago and LaSalle, IL: Open Court Publishing Company, pp. 859–1016.
 
-[^carroll-2016]: Carroll, J. W., 2016, “Laws of Nature”, in *The Stanford Encyclopedia of Philosophy* (Fall 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/laws-of-nature/](https://plato.stanford.edu/archives/fall2016/entries/laws-of-nature/)>.
+[^carroll-2016]: Carroll, J. W., 2016, “Laws of Nature”, in *The Stanford Encyclopedia of Philosophy* (Fall 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/laws-of-nature/](../l/laws-of-nature.md)>.
 
 [^church-1936]: Church, A., 1936, “An Unsolvable Problem of Elementary Number Theory”, *American Journal of Mathematics*, 58(2): 345–363.
 
@@ -727,7 +724,7 @@ Since it is assumed that $des$ represents the subject’s utilities, it follows 
 
 [^edgington-1995]: Edgington, Dorothy, 1995, “Conditionals and the Ramsey Test”, *Proceedings of the Aristotelian Society Supplementary Volume*, 69: 67–86.
 
-[^edgington-2014]: –––, 2014, “Indicative Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/conditionals/](https://plato.stanford.edu/archives/win2014/entries/conditionals/)>.
+[^edgington-2014]: –––, 2014, “Indicative Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/conditionals/](../c/conditionals.md)>.
 
 [^elliott-2017]: Elliott, E., 2017, “Ramsey Without Ethical Neutrality”, *Mind*, 126 (501): 1–51.
 
@@ -759,13 +756,13 @@ Since it is assumed that $des$ represents the subject’s utilities, it follows 
 
 [^grover-1992]: Grover, D., 1992, *A Prosentential Theory of Truth*, Princeton: Princeton University Press.
 
-[^gupta-2015]: Gupta, A., 2015, “Definitions”, in *The Stanford Encyclopedia of Philosophy,* (Summer 2015 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/definitions/](https://plato.stanford.edu/archives/sum2015/entries/definitions/)>.
+[^gupta-2015]: Gupta, A., 2015, “Definitions”, in *The Stanford Encyclopedia of Philosophy,* (Summer 2015 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/definitions/](../d/definitions.md)>.
 
 [^hájek-2008]: Hájek, A., 2008, “Arguments For, or Against, Probabilism?”, *The British Journal for the Philosophy of Science*, 59(4): 793–819.
 
 [^hansson-1994]: Hansson, S.O., 1994. “In Defense of the Ramsey Test”, *Journal of Philosophy*, 89: 522–40.
 
-[^hansson-2017]: –––, 2017, “Logic of Belief Revision”, in *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/logic-belief-revision/](https://plato.stanford.edu/archives/win2017/entries/logic-belief-revision/)>.
+[^hansson-2017]: –––, 2017, “Logic of Belief Revision”, in *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/logic-belief-revision/](../l/logic-belief-revision.md)>.
 
 [^harper-1975]: Harper, William, 1975. “Rational Belief Change, Popper Functions and Counterfactuals”, *Synthese*, 30: 221–62.
 
@@ -803,11 +800,11 @@ Since it is assumed that $des$ represents the subject’s utilities, it follows 
 
 [^koslow-2005]: Koslow, A., 2005, “Ramsey on Simplicity and Truth”, in N-E. Sahlin (ed.) 2005, pp. 89–117.
 
-[^ladyman-2016]: Ladyman, J., 2016, “Structural Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/structural-realism/](https://plato.stanford.edu/archives/win2016/entries/structural-realism/)>.
+[^ladyman-2016]: Ladyman, J., 2016, “Structural Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/structural-realism/](../s/structural-realism.md)>.
 
 [^lehman-1955]: Lehman, R.S., 1955, “On Confirmation and Rational Betting”, *Journal of Symbolic Logic*, 20(3): 251–262.
 
-[^levin-2017]: Levin, J., 2017, “Functionalism”, in *The Stanford Encyclopedia of Philosophy* (Winter 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/functionalism/](https://plato.stanford.edu/archives/win2017/entries/functionalism/)>.
+[^levin-2017]: Levin, J., 2017, “Functionalism”, in *The Stanford Encyclopedia of Philosophy* (Winter 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/functionalism/](../f/functionalism.md)>.
 
 [^lewis-1970]: Lewis, D., 1970, “How to Define Theoretical Terms”, *The Journal of Philosophy*, 67(13): 427–446. doi:10.2307/2023861
 
@@ -891,7 +888,7 @@ Since it is assumed that $des$ represents the subject’s utilities, it follows 
 
 [^nešetřil-1990]: Nešetřil, J. & Rödl, V. (eds.), 1990, *Mathematics of Ramsey Theory* (Algorithms and Combinatorics 5), Berlin, Heidelberger, New York: Springer-Verlag.
 
-[^papineau-2016]: Papineau, D., 2016, “Naturalism”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/naturalism/](https://plato.stanford.edu/archives/win2016/entries/naturalism/)>.
+[^papineau-2016]: Papineau, D., 2016, “Naturalism”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/naturalism/](../n/naturalism.md)>.
 
 [^paris-1977]: Paris, J. & Harrington, L., 1977, “A Mathematical Incompleteness in Peano Arithmetic”, *Handbook of Mathematical Logic*, J. Barwise (ed.), Amsterdam: North Holland, 1133–1142.
 
@@ -921,7 +918,7 @@ Since it is assumed that $des$ represents the subject’s utilities, it follows 
 
 [^savage-1954]: Savage, L.J., 1954, *The Foundations of Statistics*, New York: Wiley.
 
-[^schmidt-2014]: Schmidt, H.-J., 2014, “Structuralism in Physics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/physics-structuralism/](https://plato.stanford.edu/archives/win2014/entries/physics-structuralism/)>.
+[^schmidt-2014]: Schmidt, H.-J., 2014, “Structuralism in Physics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/physics-structuralism/](../p/physics-structuralism.md)>.
 
 [^scholz-1952]: Scholz, H., 1952, “Ein ungelöstes Problem in der symbolischen Logik”, *Journal of Symbolic Logic*, 17: 160.
 
@@ -957,11 +954,11 @@ Since it is assumed that $des$ represents the subject’s utilities, it follows 
 
 [^turing-1937]: Turing, A. M., 1937, “On Computable Numbers, with an Application to the Entscheidungsproblem”, *Proceedings of the London Mathematical Society* (Series 2), 42: 230–265.
 
-[^uebel-2016]: Uebel, T., 2016, “Vienna Circle”, in *The Stanford Encyclopedia of Philosophy,* (Spring 2015 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/vienna-circle/](https://plato.stanford.edu/archives/spr2016/entries/vienna-circle/)>.
+[^uebel-2016]: Uebel, T., 2016, “Vienna Circle”, in *The Stanford Encyclopedia of Philosophy,* (Spring 2015 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/vienna-circle/](../v/vienna-circle.md)>.
 
 [^van-1978]: Van Benthem, J., 1978, “Ramsey Eliminability”, *Studia Logica*, 37: 321–336.
 
-[^vineberg-2016]: Vineberg, S., 2016, “Dutch Book Arguments”, in *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/dutch-book/](https://plato.stanford.edu/archives/spr2016/entries/dutch-book/)>.
+[^vineberg-2016]: Vineberg, S., 2016, “Dutch Book Arguments”, in *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/dutch-book/](../d/dutch-book.md)>.
 
 [^wehmeier-2008]: Wehmeier, K., 2008, “Wittgensteinian Tableaux, Identity, and Co-Denotation”, *Erkenntnis*, 69: 363–76.
 

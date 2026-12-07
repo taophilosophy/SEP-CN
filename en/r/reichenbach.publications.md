@@ -2,7 +2,7 @@
 
 > （《reichenbach》词条补充材料，源：plato.stanford.edu/entries/reichenbach/publications.html）
 
-#### Supplement to Hans Reichenbach
+## Supplement to Hans Reichenbach
 
 ## Chronological List of Reichenbach’s Publications
 
@@ -10,7 +10,7 @@ We list all the Reichenbach publications we could find references for. They are 
 
 1911 | 1912 | 1913 | 1914 | 1915 | 1916 | 1918 | 1919 1920 | 1921 | 1922 | 1923 | 1924 | 1925 | 1926 | 1927 | 1928 | 1929 1930 | 1931 | 1932 | 1933 | 1934 | 1935 | 1936 | 1937 | 1938 | 1939 1940 | 1941 | 1942 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 1950 | 1951 | 1952 | 1953 | 1954 | 1956 | 1958 | 1959 1965 | 1967 | 1969 | 1976 | 1977 | 1978 | 1991 | 2006 | 2008
 
-#### 1911
+### 1911
 
 1. ‘Universität und Technische Hochschule. Ein Vergleich’, *Berliner Freistudentische Blätter*, 4(16): 243–247.
 2. ‘Universität und Technische Hochschule’, *Berliner Freistudentische Blätter*, 4(20): 310–312.
@@ -379,51 +379,51 @@ We list all the Reichenbach publications we could find references for. They are 
 
 *Gesammelte Werke in 9 Bänden*, A. Kamlah and Maria Reichenbach (eds.), Vieweg, Braunschweig-Wiesbaden. Reichenbach’s Collected Works in German in 9 volumes.
 
-- Vol. 1: *Der Aufstieg der Wissenschaftlichen Philosophie*, German trans. of *The Rise of Scientific Philosophy*, Reichenbach (1951a), with an introductory essay to the collection by W. C. Salmon and the essay ‘Rationalism and Empiricism’, Reichenbach (1948a).
-- Vol. 2: *Philosophie der Raum-Zeit-Lehre*, with a brief foreword by R. Carnap to the 1st English trans. Reichenbach (1928h), and the essay ‘Zur Einordnung des neuen Einsteinschen Ansatzes über Gravitation und Elektrizität’, Reichenbach (1929j).
-- Vol. 3: *Die philosophische Bedeutung der Relativitätstheorie*
-- Relativitätstheorie und Erkenntnis Apriori, Reichenbach (1920f)
-- Axiomatik der relativistischen Raum-Zeit-Lehre, Reichenbach (1924h)
-- ‘Die relativistische Zeitlehre’, Reichenbach (1924f)
-- ‘Über die physikalischen Konsequenzen der relativistischen Axiomatik’, Reichenbach (1925c)
-- ‘Planetenuhr und Einsteinsche Gleichzeitigkeit’, Reichenbach (1925b)
-- ‘Die philosophische Bedeutung der Relativitätstheorie’, German transl. of Reichenbach (1949b)
-- ‘Der gegenwärtige Stand der Relativitätsdiskussion’, Reichenbach (1922f)
-- ‘Die Bewegungslehre bei Newton, Leibniz und Huygens’, Reichenbach (1924d)
-- Vol. 4: *Erfahrung und Prognose*, German transl. of *Experience and Prediction*, Reichenbach (1938c) by M. Reichenbach.
-- Vol. 5: *Philosophische Grundlagen der Quantenmechanik und Wahrscheinlichkeit*
-- Philosophische Grundlagen der Quantenmechanik, Gerrnan transl. of Philosophic Foundations of Quantum Mechanics, Reichenbach (1944b).
-- ‘Über die erkenntnistheoretische Problemlage und den Gebrauch einer dreiwertigen Logik in der Quantenmechanik’, Reichenbach (1951g)
-- Der Begriff der Wahrscheinlichkeit für die mathematische Darstellung der Wirklichkeit, Reichenbach (1915b)
-- ‘Die physikalischen Voraussetzungen der Wahrscheinlichkeitstheorie’, Reichenbach (1920c)
-- ‘Philosophische Kritik der Wahrscheinlichkeitsrechnung’, Reichenbach (1920e)
-- ‘Die logischen Grundlagen des Wahrscheinlichkeitsbegriffs’, Reichenbach (1933e)
-- ‘Eine Unterhaltung zwischen B. Russell und D. Hume’, German transl. of ‘A Conversation between Bertrand Russell and David Hume’, Reichenbach (1949d)
-- Vol. 6: *Grundzüge der symbolischen Logik*, German transl. of *Elements of Symbolic Logic*, Reichenbach (1947c).
-- Vol. 7: *Wahrscheinlichkeitslehre (Theory of Probability)*, back-transl. to German of Reichenbach (1949f).
-- Vol. 8: *Kausalität und Zeitrichtung*
-- *Die Richtung der Zeit*, German transl. of *The Direction of Time*, Reichenbach (1956b)
-- ‘Die Kausalstruktur der Welt und der Unterschied zwischen Vergangenheit und Zukunft’, Reichenbach (1925d)
-- ‘Die Kausalbehauptung und die Möglichkeit ihrer empirischen Nachprüfung’, Reichenbach (1932d)
-- ‘Das Kausalproblern in der Physik’, Reichenbach (1931i)
-- ‘Kausalität und Wahrscheinlichkeit’, Part III, Reichenbach (1930g)
-- Vol. 9: *Wissenschaft und logischer Empirismus*
-- *Gesetzesaussagen und sinnvolle logische Verknüpfungen*, German transl. of *Nomological Statements and Admissible Operations*, Reichenbach (1954e)
-- ‘Eine erneute Untersuchung des Syllogismus’, German transl. of ‘The Syllogism Revised’, Reichenbach (1952b).
-- ‘Bertrand Russell’s Logik’, German transl. of Reichenbach (1944a)
-- ‘Deweys Wissenschaftstheorie’, German transl. of ‘Dewey’s Theory of Science’, Reichenbach (1939a)
-- ‘Die Verifizierbarkeitstheorie der Bedeutung’, German transl. of ‘The Verifiability Theory of Meaning’, Reichenbach (1951c)
-- ‘Sind Wahrnehmungsberichte absolut sicher?’, German transl. of ‘Are Phenomenal Reports Absolutely Certain?’, Reichenbach (1952a)
-- ‘Die Willensfreiheit’, German transl. of ‘The Freedom of the Will’, Reichenbach (1951i)
-- ‘Über die Explikation ethischer Äusserungen’, German transl. of ‘On the Explication of Ethical Utterances’, Reichenbach (1952e)
-- ‘Kant und die [moderne] Naturwissenschaft’, Reichenbach (1932i)
-- ‘Die philosophische Bedeutung der modernen Physik’, Reichenbach (1930e)
-- ‘Ziele und Wege der heutigen Naturphilosophie’, Reichenbach (1931j)
-- ‘Metaphysik und Naturwissenschaft’ Reichenbach (1925a)
-- ‘Der physikalische Wahrheitsbegriff’, Reichenbach (1931g)
-- ‘Logistic Empiricism in Germany and the Present State of its Problems’, Reichenbach (1936e)
-- Complete Bibliography of the Works of Reichenbach
-- Table of Contents for the Full Collected Works
+* Vol. 1: *Der Aufstieg der Wissenschaftlichen Philosophie*, German trans. of *The Rise of Scientific Philosophy*, Reichenbach (1951a), with an introductory essay to the collection by W. C. Salmon and the essay ‘Rationalism and Empiricism’, Reichenbach (1948a).
+* Vol. 2: *Philosophie der Raum-Zeit-Lehre*, with a brief foreword by R. Carnap to the 1st English trans. Reichenbach (1928h), and the essay ‘Zur Einordnung des neuen Einsteinschen Ansatzes über Gravitation und Elektrizität’, Reichenbach (1929j).
+* Vol. 3: *Die philosophische Bedeutung der Relativitätstheorie*
+* Relativitätstheorie und Erkenntnis Apriori, Reichenbach (1920f)
+* Axiomatik der relativistischen Raum-Zeit-Lehre, Reichenbach (1924h)
+* ‘Die relativistische Zeitlehre’, Reichenbach (1924f)
+* ‘Über die physikalischen Konsequenzen der relativistischen Axiomatik’, Reichenbach (1925c)
+* ‘Planetenuhr und Einsteinsche Gleichzeitigkeit’, Reichenbach (1925b)
+* ‘Die philosophische Bedeutung der Relativitätstheorie’, German transl. of Reichenbach (1949b)
+* ‘Der gegenwärtige Stand der Relativitätsdiskussion’, Reichenbach (1922f)
+* ‘Die Bewegungslehre bei Newton, Leibniz und Huygens’, Reichenbach (1924d)
+* Vol. 4: *Erfahrung und Prognose*, German transl. of *Experience and Prediction*, Reichenbach (1938c) by M. Reichenbach.
+* Vol. 5: *Philosophische Grundlagen der Quantenmechanik und Wahrscheinlichkeit*
+* Philosophische Grundlagen der Quantenmechanik, Gerrnan transl. of Philosophic Foundations of Quantum Mechanics, Reichenbach (1944b).
+* ‘Über die erkenntnistheoretische Problemlage und den Gebrauch einer dreiwertigen Logik in der Quantenmechanik’, Reichenbach (1951g)
+* Der Begriff der Wahrscheinlichkeit für die mathematische Darstellung der Wirklichkeit, Reichenbach (1915b)
+* ‘Die physikalischen Voraussetzungen der Wahrscheinlichkeitstheorie’, Reichenbach (1920c)
+* ‘Philosophische Kritik der Wahrscheinlichkeitsrechnung’, Reichenbach (1920e)
+* ‘Die logischen Grundlagen des Wahrscheinlichkeitsbegriffs’, Reichenbach (1933e)
+* ‘Eine Unterhaltung zwischen B. Russell und D. Hume’, German transl. of ‘A Conversation between Bertrand Russell and David Hume’, Reichenbach (1949d)
+* Vol. 6: *Grundzüge der symbolischen Logik*, German transl. of *Elements of Symbolic Logic*, Reichenbach (1947c).
+* Vol. 7: *Wahrscheinlichkeitslehre (Theory of Probability)*, back-transl. to German of Reichenbach (1949f).
+* Vol. 8: *Kausalität und Zeitrichtung*
+* *Die Richtung der Zeit*, German transl. of *The Direction of Time*, Reichenbach (1956b)
+* ‘Die Kausalstruktur der Welt und der Unterschied zwischen Vergangenheit und Zukunft’, Reichenbach (1925d)
+* ‘Die Kausalbehauptung und die Möglichkeit ihrer empirischen Nachprüfung’, Reichenbach (1932d)
+* ‘Das Kausalproblern in der Physik’, Reichenbach (1931i)
+* ‘Kausalität und Wahrscheinlichkeit’, Part III, Reichenbach (1930g)
+* Vol. 9: *Wissenschaft und logischer Empirismus*
+* *Gesetzesaussagen und sinnvolle logische Verknüpfungen*, German transl. of *Nomological Statements and Admissible Operations*, Reichenbach (1954e)
+* ‘Eine erneute Untersuchung des Syllogismus’, German transl. of ‘The Syllogism Revised’, Reichenbach (1952b).
+* ‘Bertrand Russell’s Logik’, German transl. of Reichenbach (1944a)
+* ‘Deweys Wissenschaftstheorie’, German transl. of ‘Dewey’s Theory of Science’, Reichenbach (1939a)
+* ‘Die Verifizierbarkeitstheorie der Bedeutung’, German transl. of ‘The Verifiability Theory of Meaning’, Reichenbach (1951c)
+* ‘Sind Wahrnehmungsberichte absolut sicher?’, German transl. of ‘Are Phenomenal Reports Absolutely Certain?’, Reichenbach (1952a)
+* ‘Die Willensfreiheit’, German transl. of ‘The Freedom of the Will’, Reichenbach (1951i)
+* ‘Über die Explikation ethischer Äusserungen’, German transl. of ‘On the Explication of Ethical Utterances’, Reichenbach (1952e)
+* ‘Kant und die [moderne] Naturwissenschaft’, Reichenbach (1932i)
+* ‘Die philosophische Bedeutung der modernen Physik’, Reichenbach (1930e)
+* ‘Ziele und Wege der heutigen Naturphilosophie’, Reichenbach (1931j)
+* ‘Metaphysik und Naturwissenschaft’ Reichenbach (1925a)
+* ‘Der physikalische Wahrheitsbegriff’, Reichenbach (1931g)
+* ‘Logistic Empiricism in Germany and the Present State of its Problems’, Reichenbach (1936e)
+* Complete Bibliography of the Works of Reichenbach
+* Table of Contents for the Full Collected Works
 
 #### 1978
 

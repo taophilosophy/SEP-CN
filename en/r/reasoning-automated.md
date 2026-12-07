@@ -1,4 +1,5 @@
 # Automated Reasoning
+
 **First published Wed Jul 18, 2001; substantive revision Sat Feb 10, 2024**
 
 *Portoraro, Frederic*
@@ -86,27 +87,27 @@ Let $C_1$and $C_2$ be two clauses. Then, a **resolvent** obtained by **resolutio
 Resolution proofs, more precisely refutations, are constructed by deriving the empty clause [ ] from $\Gamma \cup \{{\sim}\alpha \}$ using resolution; this will always be possible if $\Gamma \cup \{{\sim}\alpha \}$ is unsatisfiable since resolution is refutation complete (Robinson 1965a). As an example of a resolution proof, we show that the set $\{\forall x(P(x) \vee Q(x)), \forall x(P(x) \supset R(x)),\forall x(Q(x) \supset R(x))\}$, denoted by *Γ*, entails the formula $\exists xR(x)$. The first step is to find the clausal form of $\Gamma \cup \{{\sim}\exists xR(x)\}$; the resulting clause set, denoted by $S_0$, is shown in steps 1 to 4 in the refutation below. The refutation is constructed by using a level-saturation method: Compute all the resolvents of the initial set, $S_0$, add them to the set and repeat the process until the empty clause is derived. (This produces the sequence of increasingly larger sets: $S_0, S_1, S_2,\ldots)$ The only constraint that we impose is that we do not resolve the same two clauses more than once.
 
 > | $S_0$ | 1 | $P(x) \vee Q(x)$ | Assumption |
-> | --- | --- | --- | --- |
-> |   | 2 | *${\sim}$P*$(x) \vee R(x)$ | Assumption |
-> |   | 3 | *${\sim}$Q*$(x) \vee R(x)$ | Assumption |
-> |   | 4 | ${\sim}R(a)$ | Negate conclusion |
+> | ----- | - | ---------------- | ---------- |
+> | | 2 | *${\sim}$P*$(x) \vee R(x)$ | Assumption |
+> | | 3 | *${\sim}$Q*$(x) \vee R(x)$ | Assumption |
+> | | 4 | ${\sim}R(a)$ | Negate conclusion |
 > | $S_1$ | 5 | $Q(x) \vee R(x)$ | Res 1 2 |
-> |   | 6 | $P(x) \vee R(x)$ | Res 1 3 |
-> |   | 7 | ${\sim}P(a)$ | Res 2 4 |
-> |   | 8 | ${\sim}Q(a)$ | Res 3 4 |
+> | | 6 | $P(x) \vee R(x)$ | Res 1 3 |
+> | | 7 | ${\sim}P(a)$ | Res 2 4 |
+> | | 8 | ${\sim}Q(a)$ | Res 3 4 |
 > | $S_2$ | 9 | $Q(a)$ | Res 1 7 |
-> |   | 10 | $P(a)$ | Res 1 8 |
-> |   | 11 | $R(x)$ | Res 2 6 |
-> |   | 12 | $R(x)$ | Res 3 5 |
-> |   | 13 | $Q(a)$ | Res 4 5 |
-> |   | 14 | $P(a)$ | Res 4 6 |
-> |   | 15 | $R(a)$ | Res 5 8 |
-> |   | 16 | $R(a)$ | Res 6 7 |
+> | | 10 | $P(a)$ | Res 1 8 |
+> | | 11 | $R(x)$ | Res 2 6 |
+> | | 12 | $R(x)$ | Res 3 5 |
+> | | 13 | $Q(a)$ | Res 4 5 |
+> | | 14 | $P(a)$ | Res 4 6 |
+> | | 15 | $R(a)$ | Res 5 8 |
+> | | 16 | $R(a)$ | Res 6 7 |
 > | $S_3$ | 17 | $R(a)$ | Res 2 10 |
-> |   | 18 | $R(a)$ | Res 2 14 |
-> |   | 19 | $R(a)$ | Res 3 9 |
-> |   | 20 | $R(a)$ | Res 3 13 |
-> |   | 21 | [ ] | Res 4 11 |
+> | | 18 | $R(a)$ | Res 2 14 |
+> | | 19 | $R(a)$ | Res 3 9 |
+> | | 20 | $R(a)$ | Res 3 13 |
+> | | 21 | [ ] | Res 4 11 |
 
 Although the resolution proof is successful in deriving [ ], it has some significant drawbacks. To start with, the refutation is too long as it takes 21 steps to reach the contradiction, [ ]. This is due to the naïve brute-force nature of the implementation. The approach not only generates too many formulas but some are clearly redundant. Note how $R(a)$ is derived six times; also, $R(x)$ has more “information content” than $R(a)$ and one should keep the former and disregard the latter. Resolution, like all other automated deduction methods, must be supplemented by strategies aimed at improving the efficiency of the deduction process. The above sample derivation has 21 steps but research-type problems command derivations with thousands or hundreds of thousands of steps.
 
@@ -119,7 +120,7 @@ Instead of removing redundant clauses, some strategies prevent the generation of
 Independently co-discovered, **linear resolution** (Loveland 1970, Luckham 1970)[^loveland-1970][^luckham-1970] always resolves a clause against the most recently derived resolvent. This gives the deduction a simple “linear” structure affording a straightforward implementation; yet, linear resolution preserves refutation completeness. Using linear resolution we can derive the empty clause in the above example in only eight steps:
 
 > | 1 | $P(x) \vee Q(x)$ | Assumption |
-> | --- | --- | --- |
+> | - | ---------------- | ---------- |
 > | 2 | *${\sim}$P*$(x) \vee R(x)$ | Assumption |
 > | 3 | *${\sim}$Q*$(x) \vee R(x)$ | Assumption |
 > | 4 | ${\sim}R(a)$ | Negated conclusion |
@@ -147,25 +148,13 @@ In other words,
 
 If *Γ* or $\Delta$ are empty then they are respectively valid or unsatisfiable. An **axiom of LK** is a sequent $\Gamma \rightarrow \Delta$ where $\Gamma \cap \Delta \ne \varnothing$. Thus, the requirement that the same formula occurs at each side of the $\rightarrow$ sign means that the axioms of LK are valid, for no interpretation can then make all the formulas in *Γ* true and, simultaneously, make all those in $\Delta$ false. LK has two rules per logical connective, plus one extra rule: the cut rule.
 
-| Axioms | Cut Rule |   |   |
-| --- | --- | --- | --- |
-| <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> &nbsp;&nbsp; </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , \alpha \rightarrow \Delta , \alpha$ </td> </tr> </table> | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha$ </td> <td style="border-bottom:1px solid black;"> $\alpha , \lambda \rightarrow \Sigma$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma , \lambda \rightarrow \Delta , \Sigma$ </td> </tr> </table> |   |   |
-| Antecedent Rules $(\Theta \rightarrow)$ | Succedent Rules $(\rightarrow \Theta)$ |   |   |
-| $\amp\rightarrow$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha , \beta \rightarrow \Delta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , \alpha \amp \beta \rightarrow \Delta$ </td> </tr> </table> | $\rightarrow\amp$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha$ </td> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \beta$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma \rightarrow \Delta , \alpha \amp \beta$ </td> </tr> </table> |
-| $\vee \rightarrow$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha \rightarrow \Delta$ </td> <td style="border-bottom:1px solid black;"> $\Gamma , \beta \rightarrow \Delta$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma , \alpha \vee \beta \rightarrow \Delta$ </td> </tr> </table> | $\rightarrow \vee$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha , \beta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , \alpha \vee \beta$ </td> </tr> </table> |
-| $\supset \rightarrow$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha$ </td> <td style="border-bottom:1px solid black;"> $\Gamma , \beta \rightarrow \Delta$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma , \alpha \supset \beta \rightarrow \Delta$ </td> </tr> </table> | $\rightarrow \supset$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha \rightarrow \Delta , \beta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , \alpha \supset \beta$ </td> </tr> </table> |
-| $\supset \equiv$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha , \beta \rightarrow \Delta$ </td> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha , \beta$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma , \alpha \equiv \beta \rightarrow \Delta$ </td> </tr> </table> | $\equiv \supset$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha \rightarrow \Delta , \beta$ </td> <td style="border-bottom:1px solid black;"> $\Gamma , \beta , \rightarrow \Delta , \alpha$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma \rightarrow \Delta , \alpha \equiv \beta$ </td> </tr> </table> |
-| ${\sim}\rightarrow$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , {\sim}\alpha \rightarrow \Delta$ </td> </tr> </table> | $\rightarrow{\sim}$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha \rightarrow \Delta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , {\sim}\alpha$ </td> </tr> </table> |
-| $\exists \rightarrow$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha(a/x) \rightarrow \Delta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , \exists x\alpha(x) \rightarrow \Delta$ </td> </tr> </table> | $\rightarrow \exists$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha(t/x), \exists x\alpha(x)$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , \exists x\alpha(x)$ </td> </tr> </table> |
-| $\forall \rightarrow$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha(t/x), \forall x\alpha(x) \rightarrow \Delta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , \forall x\alpha(x) \rightarrow \Delta$ </td> </tr> </table> | $\rightarrow \forall$ | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha(a/x)$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , \forall x\alpha(x)$ </td> </tr> </table> |
+<table> <tr> <th colspan="2"> Axioms </th> <th colspan="2"> Cut Rule </th> </tr> <tr> <td colspan="2"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> &nbsp;&nbsp; </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , \alpha \rightarrow \Delta , \alpha$ </td> </tr> </table> </td> <td colspan="2"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha$ </td> <td style="border-bottom:1px solid black;"> $\alpha , \lambda \rightarrow \Sigma$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma , \lambda \rightarrow \Delta , \Sigma$ </td> </tr> </table> </td> </tr> <tr> <th colspan="2"> Antecedent Rules $(\Theta \rightarrow)$ </th> <th colspan="2"> Succedent Rules $(\rightarrow \Theta)$ </th> </tr> <tr> <td class="wid05">$\amp\rightarrow$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha , \beta \rightarrow \Delta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , \alpha \amp \beta \rightarrow \Delta$ </td> </tr> </table> </td> <td class="wid05">$\rightarrow\amp$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha$ </td> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \beta$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma \rightarrow \Delta , \alpha \amp \beta$ </td> </tr> </table> </td> </tr> <tr> <td class="wid05">$\vee \rightarrow$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha \rightarrow \Delta$ </td> <td style="border-bottom:1px solid black;"> $\Gamma , \beta \rightarrow \Delta$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma , \alpha \vee \beta \rightarrow \Delta$ </td> </tr> </table> </td> <td class="wid05">$\rightarrow \vee$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha , \beta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , \alpha \vee \beta$ </td> </tr> </table> </td> </tr> <tr> <td class="wid05">$\supset \rightarrow$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha$ </td> <td style="border-bottom:1px solid black;"> $\Gamma , \beta \rightarrow \Delta$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma , \alpha \supset \beta \rightarrow \Delta$ </td> </tr> </table> </td> <td class="wid05">$\rightarrow \supset$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha \rightarrow \Delta , \beta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , \alpha \supset \beta$ </td> </tr> </table> </td> </tr> <tr> <td class="wid05">$\supset \equiv$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha , \beta \rightarrow \Delta$ </td> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha , \beta$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma , \alpha \equiv \beta \rightarrow \Delta$ </td> </tr> </table> </td> <td class="wid05">$\equiv \supset$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha \rightarrow \Delta , \beta$ </td> <td style="border-bottom:1px solid black;"> $\Gamma , \beta , \rightarrow \Delta , \alpha$ </td> </tr> <tr> <td colspan="2" style="padding:0px;"> $\Gamma \rightarrow \Delta , \alpha \equiv \beta$ </td> </tr> </table> </td> </tr> <tr> <td class="wid05">${\sim}\rightarrow$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , {\sim}\alpha \rightarrow \Delta$ </td> </tr> </table> </td> <td class="wid05">$\rightarrow{\sim}$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha \rightarrow \Delta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , {\sim}\alpha$ </td> </tr> </table> </td> </tr> <tr> <td class="wid05">$\exists \rightarrow$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha(a/x) \rightarrow \Delta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , \exists x\alpha(x) \rightarrow \Delta$ </td> </tr> </table> </td> <td class="wid05">$\rightarrow \exists$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha(t/x), \exists x\alpha(x)$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , \exists x\alpha(x)$ </td> </tr> </table> </td> </tr> <tr> <td class="wid05">$\forall \rightarrow$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma , \alpha(t/x), \forall x\alpha(x) \rightarrow \Delta$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma , \forall x\alpha(x) \rightarrow \Delta$ </td> </tr> </table> </td> <td class="wid05">$\rightarrow \forall$</td> <td class="wid40"> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow \Delta , \alpha(a/x)$ </td> </tr> <tr> <td style="padding:0px;"> $\Gamma \rightarrow \Delta , \forall x\alpha(x)$ </td> </tr> </table> </td> </tr> </table>
 
 The sequents above a rule’s line are called the **rule’s premises** and the sequent below the line is the **rule’s conclusion**. The quantification rules $\exists \rightarrow$ and $\rightarrow \forall$ have an eigenvariable condition that restricts their applicability, namely that $a$ must not occur in $\Gamma , \Delta$ or in the quantified sentence. The purpose of this restriction is to ensure that the choice of parameter, $a$, used in the substitution process is completely “arbitrary”.
 
 Proofs in LK are represented as trees where each node in the tree is labeled with a sequent, and where the original sequent sits at the root of the tree. The children of a node are the premises of the rule being applied at that node. The leaves of the tree are labeled with axioms. Here is the LK-proof of $\exists xR(x)$ from the set $\{\forall x(P(x) \vee Q(x)), \forall x(P(x) \supset R(x)),\forall x(Q(x) \supset R(x))\}$. In the tree below, *Γ* stands for this set:
 
-| <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma ,P(a) \rightarrow$ $P(a),R(a),\exists xR(x)$ </td> <td style="border-bottom:1px solid black;"> $\Gamma ,P(a),R(a) \rightarrow$ $R(a),\exists xR(x)$ </td> </tr> <tr> <td colspan="2" style="border-bottom:1px solid black;"> $\Gamma ,P(a),P(a) \supset R(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> <tr> <td colspan="2"> $\Gamma ,P(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> </table> | <table class="cellpad-med-dense" style="border-spacing:0px; margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma ,Q(a) \rightarrow$ $Q(a),R(a),\exists xR(x)$ </td> <td style="border-bottom:1px solid black;"> $\Gamma ,Q(a),R(a) \rightarrow$ $R(a),\exists xR(x)$ </td> </tr> <tr> <td colspan="2" style="border-bottom:1px solid black;"> $\Gamma ,Q(a),Q(a) \supset R(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> <tr> <td colspan="2"> $\Gamma ,Q(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> </table> |
-| --- | --- |
-| <table class="centered cellpad-med-dense centercell"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma ,P(a) \vee Q(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow R(a),\exists xR(x)$ </td> </tr> <tr> <td> $\Gamma \rightarrow \exists xR(x)$ </td> </tr> </table> |   |
+<table> <tr> <td style="border-bottom:1px solid black;"> <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma ,P(a) \rightarrow$ $P(a),R(a),\exists xR(x)$ </td> <td style="border-bottom:1px solid black;"> $\Gamma ,P(a),R(a) \rightarrow$ $R(a),\exists xR(x)$ </td> </tr> <tr> <td colspan="2" style="border-bottom:1px solid black;"> $\Gamma ,P(a),P(a) \supset R(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> <tr> <td colspan="2"> $\Gamma ,P(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> </table> </td> <td style="border-bottom:1px solid black;"> <table class="cellpad-med-dense" style="border-spacing:0px; margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma ,Q(a) \rightarrow$ $Q(a),R(a),\exists xR(x)$ </td> <td style="border-bottom:1px solid black;"> $\Gamma ,Q(a),R(a) \rightarrow$ $R(a),\exists xR(x)$ </td> </tr> <tr> <td colspan="2" style="border-bottom:1px solid black;"> $\Gamma ,Q(a),Q(a) \supset R(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> <tr> <td colspan="2"> $\Gamma ,Q(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> </table> </td> </tr> <tr> <td colspan="2"> <table class="centered cellpad-med-dense centercell"> <tr> <td style="border-bottom:1px solid black;"> $\Gamma ,P(a) \vee Q(a) \rightarrow R(a),\exists xR(x)$ </td> </tr> <tr> <td style="border-bottom:1px solid black;"> $\Gamma \rightarrow R(a),\exists xR(x)$ </td> </tr> <tr> <td> $\Gamma \rightarrow \exists xR(x)$ </td> </tr> </table> </td> </tr> </table>
 
 In our example, all the leaves in the proof tree are labeled with axioms. This establishes the validity of $\Gamma \rightarrow \exists xR(x)$ and, hence, the fact that $\Gamma \vDash \exists xR(x)$. LK takes an indirect approach at proving the conclusion and this is an important difference between LK and NK. While NK constructs an actual proof (of the conclusion from the given assumptions), LK instead constructs a proof that proves the existence of a proof (of the conclusion from the assumptions). For instance, to prove that *α* is entailed by *Γ*, NK constructs a step-by-step proof of *α* from *Γ* (assuming that one exists); in contrast, LK first constructs the sequent $\Gamma \rightarrow \alpha$ which then attempts to prove valid by showing that it cannot be made false. This is done by searching for a counterexample that makes (all the sentences in) *Γ* true and makes *α* false: If the search fails then a counterexample does not exist and the sequent is therefore valid. In this respect, proof trees in LK are actually refutation proofs. Like resolution, LK is refutation complete: If $\Gamma \vDash \alpha$ then the sequent $\Gamma \rightarrow \alpha$ has a proof tree.
 
@@ -179,23 +168,13 @@ The use of sequent-type calculi in automated theorem proving was initiated by ef
 
 Although LK and NK are both commonly labeled as “natural deduction” systems, it is the latter which better deserves the title due to its more natural, human-like, approach to proof construction. The rules of NK are typically presented as acting on standard logic formulas in an implicitly understood context, but they are also commonly given in the literature as acting more explicitly on “judgements”, that is, expressions of the form $\Gamma \vdash \alpha$ where *Γ* is a set of formulas and *α* is a formula. This form is typically understood as making the metastatement that there is a proof of *α* from *Γ* (Kleene 1962)[^kleene-1962]. Following Gentzen 1935 and Prawitz 1965 here we take the former approach. The system NK has no logical axioms and provides two introduction-elimination rules for each logical connective:
 
-| Introduction Rules $(\Theta \mathbf{I})$ | Elimination Rules $(\Theta \mathbf{E})$ |   |   |
-| --- | --- | --- | --- |
-| $\amp$I | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha$ </td> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\beta$ </td> </tr> <tr> <td style="padding:0px; text-align:center;" colspan="2"> $\alpha \amp \beta$ </td> </tr> </table> | $\amp$E | <table class="no-rules centered" style="border-spacing:0px;"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha_1 \amp \alpha_2$ </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\alpha_i$ (for $i = 1,2)$ </td> </tr> </table> |
-| $\vee$I | <table class="no-rules centered" style="border-spacing:0px;"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha_i$ (for $i = 1,2)$ </td> </tr> <tr> <td> $\alpha_1 \vee \alpha_2$ </td> </tr> </table> | $\vee$E | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha \vee \beta$ </td> <td style="border-bottom:1px solid black; text-align:center;"> [$\alpha$ &mdash; $\gamma$] </td> <td style="border-bottom:1px solid black; text-align:center;"> [$\beta$ &mdash; $\gamma$] </td> </tr> <tr> <td style="padding:0px; text-align:center;" colspan="3"> $\gamma$ </td> </tr> </table> |
-| $\supset$I | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> [$\alpha$ &mdash; $\beta$] </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\alpha \supset \beta$ </td> </tr> </table> | $\supset$E | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha$ </td> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha \supset \beta$ </td> </tr> <tr> <td colspan="2"> $\beta$ </td> </tr> </table> |
-| $\equiv$I | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> [$\alpha$ &mdash; $\beta$] </td> <td style="border-bottom:1px solid black; text-align:center;"> [$\beta$ &mdash; $\alpha$] </td> </tr> <tr> <td colspan="2"> $\alpha \equiv \beta$ </td> </tr> </table> | $\equiv$E | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha_i (i = 0,1)$ </td> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha_0 \equiv \alpha_1$ </td> </tr> <tr> <td colspan="2"> $\alpha_{1-i}$ </td> </tr> </table> |
-| ${\sim}$I | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> [$\alpha$ &mdash; $\bot$] </td> </tr> <tr> <td style="padding:0px; text-align:center;"> ${\sim}\alpha$ </td> </tr> </table> | ${\sim}$E | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> [${\sim}\alpha$ &mdash; $\bot$] </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\alpha$ </td> </tr> </table> |
-| $\exists$I | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha(t/x)$ </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\exists x\alpha(x)$ </td> </tr> </table> | $\exists$E | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> $\exists x\alpha(x)$ </td> <td style="border-bottom:1px solid black; text-align:center;"> [$\alpha(a/x)$ &mdash; $\beta$] </td> </tr> <tr> <td colspan="2"> $\beta$ </td> </tr> </table> |
-| $\forall$I | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha(a/x)$ </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\forall x\alpha(x)$ </td> </tr> </table> | $\forall$E | <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\forall x\alpha(x)$ </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\alpha(t/x)$ </td> </tr> </table> |
+<table> <tr> <th colspan="2"> Introduction Rules $(\Theta \mathbf{I})$</th> <th colspan="2"> Elimination Rules $(\Theta \mathbf{E})$</th> </tr> <tr> <td>$\amp$I</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha$ </td> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\beta$ </td> </tr> <tr> <td style="padding:0px; text-align:center;" colspan="2"> $\alpha \amp \beta$ </td> </tr> </table> </td> <td>$\amp$E</td> <td> <table class="no-rules centered" style="border-spacing:0px;"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha_1 \amp \alpha_2$ </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\alpha_i$ (for $i = 1,2)$ </td> </tr> </table> </td> </tr> <tr> <td>$\vee$I</td> <td> <table class="no-rules centered" style="border-spacing:0px;"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha_i$ (for $i = 1,2)$ </td> </tr> <tr> <td> $\alpha_1 \vee \alpha_2$ </td> </tr> </table> </td> <td>$\vee$E</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha \vee \beta$ </td> <td style="border-bottom:1px solid black; text-align:center;"> [$\alpha$ &mdash; $\gamma$] </td> <td style="border-bottom:1px solid black; text-align:center;"> [$\beta$ &mdash; $\gamma$] </td> </tr> <tr> <td style="padding:0px; text-align:center;" colspan="3"> $\gamma$ </td> </tr> </table> </td> </tr> <tr> <td>$\supset$I</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> [$\alpha$ &mdash; $\beta$] </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\alpha \supset \beta$ </td> </tr> </table> </td> <td>$\supset$E</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha$ </td> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha \supset \beta$ </td> </tr> <tr> <td colspan="2"> $\beta$ </td> </tr> </table> </td> </tr> <tr> <td>$\equiv$I</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> [$\alpha$ &mdash; $\beta$] </td> <td style="border-bottom:1px solid black; text-align:center;"> [$\beta$ &mdash; $\alpha$] </td> </tr> <tr> <td colspan="2"> $\alpha \equiv \beta$ </td> </tr> </table> </td> <td>$\equiv$E</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha_i (i = 0,1)$ </td> <td style="border-bottom:1px solid black; text-align:center;"> $\alpha_0 \equiv \alpha_1$ </td> </tr> <tr> <td colspan="2"> $\alpha_{1-i}$ </td> </tr> </table> </td> </tr> <tr> <td>${\sim}$I</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> [$\alpha$ &mdash; $\bot$] </td> </tr> <tr> <td style="padding:0px; text-align:center;"> ${\sim}\alpha$ </td> </tr> </table> </td> <td>${\sim}$E</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> [${\sim}\alpha$ &mdash; $\bot$] </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\alpha$ </td> </tr> </table> </td> </tr> <tr> <td>$\exists$I</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha(t/x)$ </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\exists x\alpha(x)$ </td> </tr> </table> </td> <td>$\exists$E</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="border-bottom:1px solid black; text-align:center;"> $\exists x\alpha(x)$ </td> <td style="border-bottom:1px solid black; text-align:center;"> [$\alpha(a/x)$ &mdash; $\beta$] </td> </tr> <tr> <td colspan="2"> $\beta$ </td> </tr> </table> </td> </tr> <tr> <td>$\forall$I</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\alpha(a/x)$ </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\forall x\alpha(x)$ </td> </tr> </table> </td> <td>$\forall$E</td> <td> <table class="no-rules cellpad-med-dense centered"> <tr> <td style="padding:0px;border-bottom:1px solid black; text-align:center;"> $\forall x\alpha(x)$ </td> </tr> <tr> <td style="padding:0px; text-align:center;"> $\alpha(t/x)$ </td> </tr> </table> </td> </tr> </table>
 
 A few remarks: First, the expression [*α*—$ \gamma$] represents the fact that *α* is an auxiliary assumption in the proof of *γ* that eventually gets discharged, i.e. discarded. For example, $\exists$E tells us that if in the process of constructing a proof one has already derived $\exists x\alpha(x)$ and also *β* with $\alpha(a/x)$ as an auxiliary assumption then the inference to *β* is allowed. Second, the eigenparameter, $a$, in $\exists$E and $\forall$I must be foreign to the premises, undischarged—“active”—assumptions, to the rule’s conclusion and, in the case of $\exists$E, to $\exists x\alpha(x)$. Third, $\bot$ is shorthand for two contradictory formulas, *β* and ${\sim}\beta$. Finally, NK is complete: If $\Gamma \vDash \alpha$ then there is a proof of *α* from *Γ* using the rules of NK.
 
 As in LK, proofs constructed in NK are represented as trees with the proof’s conclusion sitting at the root of the tree, and the problem’s assumptions sitting at the leaves. (Proofs are also typically given as sequences of judgements, $\Gamma \vdash \alpha$, running from the top to the bottom of the printed page.) Here is a natural deduction proof tree of $\exists xR(x)$ from $\forall x(P(x) \vee Q(x)), \forall x(P(x) \supset R(x))$ and $\forall x(Q(x) \supset R(x))$:
 
-| <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\forall x(P(x)\vee Q(x))$ </td> </tr> <tr> <td> $P(a)\vee Q(a)$ </td> </tr> </table> | <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr style="vertical-align:bottom;"> <td style="border-bottom:1px solid black;"> <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\forall x(P(x)\supset R(x))$ </td> </tr> <tr> <td> $P(a)\supset R(a)$ </td> </tr> </table> </td> <td style="border-bottom:1px solid black;"> [$P(a)$&mdash;$R(a)$] </td> </tr> <tr> <td colspan="2"> $R(a)$ </td> </tr> </table> | <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr style="vertical-align:bottom;"> <td style="border-bottom:1px solid black;"> <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\forall x(Q(x)\supset R(x))$ </td> </tr> <tr> <td> $Q(a)\supset R(a)$ </td> </tr> </table> </td> <td style="border-bottom:1px solid black;"> [$Q(a)$&mdash;$R(a)$]</td> </tr> <tr> <td colspan="2"> $R(a)$ </td> </tr> </table> |
-| --- | --- | --- |
-| <table class="centered cell-center" style="margin-bottom:0px"> <tr> <td style="border-bottom:1px solid black;">$R(a)$</td></tr> <tr> <td>$\exists xR(x)$ </td></tr> </table> |   |   |
+<table> <tr> <td style="border-bottom:1px solid black; vertical-align:bottom;"> <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\forall x(P(x)\vee Q(x))$ </td> </tr> <tr> <td> $P(a)\vee Q(a)$ </td> </tr> </table> </td> <td style="border-bottom:1px solid black; vertical-align:bottom;"> <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr style="vertical-align:bottom;"> <td style="border-bottom:1px solid black;"> <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\forall x(P(x)\supset R(x))$ </td> </tr> <tr> <td> $P(a)\supset R(a)$ </td> </tr> </table> </td> <td style="border-bottom:1px solid black;"> [$P(a)$&mdash;$R(a)$] </td> </tr> <tr> <td colspan="2"> $R(a)$ </td> </tr> </table> </td> <td style="border-bottom:1px solid black;vertical-align:bottom;"> <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr style="vertical-align:bottom;"> <td style="border-bottom:1px solid black;"> <table class="cellpad-med-dense" style="margin-bottom:0px;"> <tr> <td style="border-bottom:1px solid black;"> $\forall x(Q(x)\supset R(x))$ </td> </tr> <tr> <td> $Q(a)\supset R(a)$ </td> </tr> </table> </td> <td style="border-bottom:1px solid black;"> [$Q(a)$&mdash;$R(a)$]</td> </tr> <tr> <td colspan="2"> $R(a)$ </td> </tr> </table> </td> </tr> <tr> <td colspan="3"> <table class="centered cell-center" style="margin-bottom:0px"> <tr> <td style="border-bottom:1px solid black;">$R(a)$</td></tr> <tr> <td>$\exists xR(x)$ </td></tr> </table> </td></tr> </table>
 
 As in LK, a forward-chaining strategy for proof construction is not well focused. So, although proofs are *read* forwards, that is, from leaves to root or, logically speaking, from assumptions to conclusion, that is not the way in which they are typically *constructed*. A backward-chaining strategy implemented by applying the rules in reverse order is more effective. Many of the obstacles that were discussed above in the implementation of sequent deduction are applicable to natural deduction as well. These issues can be handled in a similar way, but natural deduction introduces some issues of its own. For example, as suggested by the $\supset$-Introduction rule, to prove a goal of the form $\alpha \supset \beta$ one could attempt to prove *β* on the assumption that *α*. But note that although the goal $\alpha \supset \beta$ does not match the conclusion of any other introduction rule, it matches the conclusion of all *elimination* rules and the reasoning program would need to consider those routes too. Similarly to forward-chaining, here there is the risk of setting goals that are irrelevant to the proof and that could lead the program astray. To wit: What prevents a program from entering the never-ending process of building, say, larger and larger conjunctions? Or, what is there to prevent an uncontrolled chain of backward applications of, say, $\supset$-Elimination? Fortunately, NK enjoys the **subformula property** in the sense that each formula entering into a natural deduction proof can be restricted to being a subformula of $\Gamma \cup \Delta \cup \{\alpha \}$, where $\Delta$ is the set of auxiliary assumptions made by the ${\sim}$-Elimination rule. By exploiting the subformula property a natural deduction automated theorem prover can drastically reduce its search space and bring the backward application of the elimination rules under control (Portoraro 1998, Sieg & Byrnes 1996)[^portoraro-1998][^sieg-1996]. Further gains can be realized if one is willing to restrict the scope of NK’s logic to its intuitionistic fragment where every proof has a normal form in the sense that no formula is obtained by an introduction rule and then is eliminated by an elimination rule (Prawitz 1965)[^prawitz-1965].
 
@@ -214,15 +193,15 @@ $$(P \vee Q) \amp({\sim}P \vee R) \amp({\sim}Q \vee R) \amp{\sim}R$$
 This formula is then represented as a matrix, one conjunct per row and, within a row, one disjunct per column:
 
 | $P$ | $ Q$ |
-| --- | --- |
+| --- | ---- |
 | ${\sim}P$ | $R$ |
 | ${\sim}Q$ | $R$ |
-| ${\sim}R$ |   |
+| ${\sim}R$ | |
 
 The idea now is to explore all the possible vertical paths running through this matrix. A **vertical path** is a set of literals selected from each row in the matrix such that each literal comes from a different row. The vertical paths:
 
 | *Path 1* | $P, {\sim}P, {\sim}Q$ and ${\sim}R$ |
-| --- | --- |
+| -------- | ----------------------------------- |
 | *Path 2* | $P, {\sim}P, R$ and ${\sim}R$ |
 | *Path 3* | $P, R, {\sim}Q$ and ${\sim}R$ |
 | *Path 4* | $P, R, R$ and ${\sim}R$ |
@@ -243,19 +222,13 @@ $$\begin{align} \tag{R1} \der(x) & \Rightarrow 1\\ \tag{R2} \der(y) & \Rightarro
 
 Again, the symbol $\Rightarrow$ indicates that a term matching the left-hand side of a rewrite rule should be replaced by the rule’s right-hand side. To see the differentiation system at work, let us compute the derivative of $x \times x$ respect to $x$, $\der(x \times x)$:
 
-| $\der(x \times x)$ | $\Rightarrow$ | $(x \times \der(x)) + (\der(x) \times x)$ |   | by R4 |
-| --- | --- | --- | --- | --- |
-|   | $\Rightarrow$ | $(x \times 1) + (\der(x) \times x)$ |   | by R1 |
-|   | $\Rightarrow$ | $(x \times 1) + (1 \times x)$ |   | by R1 |
+<table> <tr> <td>$\der(x \times x)$</td> <td>$\Rightarrow$</td> <td>$(x \times \der(x)) + (\der(x) \times x)$</td> <td>&nbsp;</td> <td>by R4</td> </tr> <tr> <td>&nbsp;</td> <td>$\Rightarrow$</td> <td>$(x \times 1) + (\der(x) \times x)$</td> <td>&nbsp;</td> <td>by R1</td> </tr> <tr> <td>&nbsp;</td> <td>$\Rightarrow$</td> <td>$(x \times 1) + (1 \times x)$</td> <td>&nbsp;</td> <td>by R1</td> </tr> </table>
 
 At this point, since none of the rules (R1)–(R4) applies, no further reduction is possible and the rewriting process ends. The final expression obtained is called a **normal form**, and its existence motivates the following question: Is there an expression whose reduction process will never terminate when applying the rules (R1)–(R4)? Or, more generally: Under what conditions a set of rewrite rules will always stop, for any given expression, at a normal form after finitely many applications of the rules? This fundamental question is called the **termination** problem of a rewrite system, and we state without proof that the system (R1)–(R4) meets the termination condition.
 
 There is the possibility that when reducing an expression, the set of rules of a rewrite system could be applied in more than one way. This is actually the case in the system (R1)–(R4) where in the reduction of $\der(x \times x)$ we could have applied R1 first to the second sub-expression in $(x \times$ $\der(x)) + \der(x) \times x)$, as shown below:
 
-| $\der(x \times x)$ | $\Rightarrow$ | $(x \times \der(x)) + (\der(x) \times x)$ |   | by R4 |
-| --- | --- | --- | --- | --- |
-|   | $\Rightarrow$ | $(x \times \der(x)) + (1 \times x)$ |   | by R1 |
-|   | $\Rightarrow$ | $(x \times 1) + (1 \times x)$ |   | by R1 |
+<table> <tr> <td>$\der(x \times x)$</td> <td>$\Rightarrow$</td> <td>$(x \times \der(x)) + (\der(x) \times x)$</td> <td>&nbsp;</td> <td>by R4</td> </tr> <tr> <td>&nbsp;</td> <td>$\Rightarrow$</td> <td>$(x \times \der(x)) + (1 \times x)$</td> <td>&nbsp;</td> <td>by R1</td> </tr> <tr> <td>&nbsp;</td> <td>$\Rightarrow$</td> <td>$(x \times 1) + (1 \times x)$</td> <td>&nbsp;</td> <td>by R1</td> </tr> </table>
 
 Following this alternative course of action, the reduction terminates with the same normal form as in the previous case. This fact, however, should not be taken for granted: A rewriting system is said to be **(globally) confluent** if and only if independently of the order in which its rules are applied every expression always ends up being reduced to its one and only normal form. It can be shown that (R1)–(R4) is confluent and, hence, we are entitled to say: “Compute *the* derivative of an expression” (as opposed to simply “$a$” derivative). Adding more rules to a system in an effort to make it more practical can have undesired consequences. For example, if we add the rule
 
@@ -263,15 +236,11 @@ $$\tag{R5} u+0\Rightarrow u$$
 
 to (R1)–(R4) then we will be able to further reduce certain expressions but at the price of losing confluency. The following reductions show that $\der(x + 0)$ now has two normal forms: the computation
 
-| $\der(x + 0)$ | $\Rightarrow$ | $\der(x) + \der(0)$ |   | by R3 |
-| --- | --- | --- | --- | --- |
-|   | $\Rightarrow$ | $1 + \der(0)$ |   | by R1 |
+<table> <tr> <td>$\der(x + 0)$</td> <td>$\Rightarrow$</td> <td>$\der(x) + \der(0)$</td> <td>&nbsp;</td> <td>by R3</td> </tr> <tr> <td>&nbsp;</td> <td>$\Rightarrow$</td> <td>$1 + \der(0)$</td> <td>&nbsp;</td> <td>by R1</td> </tr> </table>
 
 gives one normal form, and
 
-| $\der(x + 0)$ | $\Rightarrow$ | $\der(x)$ |   | by R5 |
-| --- | --- | --- | --- | --- |
-|   | $\Rightarrow$ | 1 |   | by R1 |
+<table> <tr> <td>$\der(x + 0)$</td> <td>$\Rightarrow$</td> <td>$\der(x)$</td> <td>&nbsp;</td> <td>by R5</td> </tr> <tr> <td>&nbsp;</td> <td>$\Rightarrow$</td> <td>1</td> <td>&nbsp;</td> <td>by R1</td> </tr> </table>
 
 gives another. Adding the rule
 
@@ -335,7 +304,7 @@ The clause flight(toronto, london) is a fact while flight$(X, Y)$ :– flight$(X
 For instance, to find out if there is a flight from Toronto to Rome one asks the Prolog prover to see if the clause flight(toronto, rome) follows from the given program. To do this, the prover adds ${\sim}$flight(toronto,rome) to the program clauses and attempts to derive the empty clause, $[\,]$, by SLD-resolution:
 
 | 1 | flight(toronto, london) | Program clause |
-| --- | --- | --- |
+| - | ----------------------- | -------------- |
 | 2 | flight(london, rome) | Program clause |
 | 3 | flight(chicago, london) | Program clause |
 | 4 | flight$(X,Y) \vee{\sim}$flight$(X,Z) \vee{\sim}$flight$(Z,Y)$ | Program clause |
@@ -357,7 +326,7 @@ The problem of determining the satisfiability of logic formulas has received muc
 The Davis-Putnam-Logemann-Loveland $(\mathbf{DPLL})$ algorithm was one of the first SAT search algorithms (Davis & Putnam 1960; Davis, Logemman & Loveland 1962)[^davis-1962][^davis-1960] and is still considered one of the best complete SAT solvers; many of the complete SAT procedures in existence today can be considered optimizations and generalizations of DPLL. In essence, DPLL search procedures proceed by considering ways in which assignments can be chosen to make the original formula true. For example, consider the formula in CNF $$P \amp{\sim}Q \amp({\sim}P \vee Q \vee R) \amp(P \vee{\sim}S)$$ Since $P$ is a conjunct, but also a unit clause, $P$ must be true if the entire formula is to be true. Moreover, the value of ${\sim}P$ does not contribute to the truth of ${\sim}P \vee Q \vee R$ and $P \vee{\sim}S$ is true regardless of $S$. Thus, the whole formula reduces to $${\sim}Q \amp(Q \vee R)$$ Similarly, ${\sim}Q$ must be true and the formula further reduces to $$R$$ which forces $R$ to be true. From this process we can recover the assignment $(P \leftarrow$ true, $Q \leftarrow$ false, $R \leftarrow$ true, $S \leftarrow$ false) proving that the original formula is satisfiable. A formula may cause the algorithm to branch; the search through a branch reaches a dead end the moment a clause is deemed false—a **conflicting clause**—and all variations of the assignment that has been partially constructed up to this point can be discarded. To illustrate:
 
 | 1 | $R \amp(P \vee Q) \amp({\sim}P \vee Q) \amp({\sim}P \vee{\sim}Q)$ | Given |
-| --- | --- | --- |
+| - | ----------------------------------------------------------------- | ----- |
 | 2 | $(P \vee Q) \amp({\sim}P \vee Q) \amp({\sim}P \vee{\sim}Q)$ | By letting $R \leftarrow$ true |
 | 3 | $Q \amp{\sim}Q$ | By letting $P \leftarrow$ true |
 | 4 | ? | Conflict: $Q$ and ${\sim}Q$ cannot both be true |
@@ -382,7 +351,7 @@ $$\begin{align} \tag{G1} &e\cdot x = x &\text{(left identity)} \\ \tag{G2} & i(x
 MACE finds a six-element model of these axioms, where $\cdot$ is defined as:
 
 | $\cdot$ | 0 | 1 | 2 | 3 | 4 | 5 |
-| --- | --- | --- | --- | --- | --- | --- |
+| ------- | - | - | - | - | - | - |
 | 0 | 0 | 1 | 2 | 3 | 4 | 5 |
 | 1 | 1 | 0 | 4 | 5 | 2 | 3 |
 | 2 | 2 | 3 | 0 | 1 | 5 | 4 |
@@ -393,7 +362,7 @@ MACE finds a six-element model of these axioms, where $\cdot$ is defined as:
 and where $i$ are defined as:
 
 | $x$ | 0 | 1 | 2 | 3 | 4 | 5 |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | - | - | - | - | - | - |
 | $i(x)$ | 0 | 1 | 2 | 3 | 4 | 5 |
 
 This example also illustrates, once again, the benefits of using an automated deduction system: How long would have taken the human researcher to come up with the above or a similar model? For more challenging problems, the program is being used as a practical complement to the resolution-based theorem prover Prover9 (formerly Otter), with Prover9 searching for proofs and MACE jointly looking for (counter) models. To find such models, MACE converts the first-order problem into a set of "flattened" clauses which, for increasing model sizes, are instantiated into propositional clauses and solved as a SAT problem. The method has been implemented in other automated reasoning systems as well, most notably in the Paradox model finder where the MACE-style approach has been enhanced by four additional techniques resulting in some significant efficiency improvements (Claessen & Sörensson 2003)[^claessen-2003]: term definitions (to reduce the number of variables in flattened clauses), static symmetric reduction (to reduce the number of isomorphic models), sort inference (to apply symmetric reduction at a finer level) and incremental SAT (to reuse search information between consecutive model sizes). The strategy of pairing the complementary capabilities of separate automated reasoning systems has been applied to higher-order logic too as exemplified by Nitpick, a counterexample generator for Isabelle/HOL (Blanchette & Nipkow 2010)[^blanchette-2010]. Brown 2013 describes a theorem proving procedure for higher-order logic that uses SAT-solving to do most of the work; the procedure is a complete, cut-free, ground refutation calculus that incorporates restrictions on instantiations and has been implemented in the Satallax theorem prover (Brown 2012)[^brown-2012].
@@ -462,11 +431,11 @@ Automated reasoning has reached the level of maturity where theorem proving syst
 Depending on the task at hand, one can draw from a number of automated formal verification techniques, including SAT solvers in propositional logic, symbolic simulation using binary decision diagrams (BDDs), model checking in temporal logic, or conducting proofs in higher-order logic. In the latter case, using an automated theorem prover like HOL—see Section 3.1—has shown to be invaluable in practice. Proof construction in a system like HOL proceeds semi-automatically with the user providing a fair amount of guidance as to how the proof should proceed: The user tries to find a proof while being assisted by the theorem prover which, on request, can either automatically fill in a proof segment or verify proof steps given to it. Although some of the techniques mentioned above provide decision procedures which higher-order logic lacks, higher-order logic has the advantage of being very expressive. The tradeoff is justified since proving facts about **floating-point arithmetic** requires the formalization of a large body of real analysis, including many elementary statements such as:
 
 | \|- | (!x. a <= x /\\ x <= b ==> (f diffl (f' x)) x) /\\ |
-| --- | --- |
-|   | f(a) <= K /\\ |
-|   | f(b) <= K /\\ |
-|   | (!x. a <= x /\\ x <= b /\\ (f'(x) = 0) ==> f(x) <= K) ==> |
-|   | (!x. a <= x /\\ x <= b ==> f(x) <= K) |
+| --- | -------------------------------------------------- |
+| | f(a) <= K /\\ |
+| | f(b) <= K /\\ |
+| | (!x. a <= x /\\ x <= b /\\ (f'(x) = 0) ==> f(x) <= K) ==> |
+| | (!x. a <= x /\\ x <= b ==> f(x) <= K) |
 
 This statement from Harrison 2000 written in HOL says that if a function $f$ is differentiable with derivative $f'$ in an interval $[a, b]$ then a sufficient condition for $f(x) \le K$ throughout the interval is that $f(x) \le K$ at the endpoints $a, b$ and at all points of zero derivative. The result is used to determine error bounds when approximating transcendental functions by truncated power series. Conducting proofs in such a “painstakingly foundational system” (Harrison 2006)[^harrison-2006] has some significant benefits. First, one achieves a high degree of assurance that the proofs are valid since (admitedly lengthy) they are composed of small error-free deductive steps. Second, the formalization of these elementary statements and intermediate results can be reused in other tasks or projects. For example, a library of formal statements and proven results in floating-point division can be reused when proving other results of floating-point algorithms for square roots or transcendental functions. To further illustrate, different versions of the square root algorithm for the Intel Itanium share many similarities and the proof of correctness for one version of the algorithm can be carried over to another version after minor tweaking of the proof. A third benefit of using a prover like HOL is, of course, that such lengthy proofs are carried out mechanically and are deductively certain; the likelihood of introducing a human error if they were carried out manually would be just as certain.
 
@@ -485,7 +454,7 @@ Denney, Fischer & Schumann 2004 describe a system to automate the certification 
 **Simplified form** (when $r$ is 2x2):
 
 | $(\forall i)(\forall j)(0 \le i, j \le 1 \rightarrow \textit{sel}(r, i, j) = \textit{sel}(r, j, i)) \rightarrow$ |
-| --- |
+| ---------------------------------------------------------------------------------------------------------------- |
 | $(\forall k)(\forall l)(0 \le k, l \le 1 \rightarrow$ |
 | $\textit{sel}(\textit{upd}(\textit{upd}(r, 1, 1, r_{11}), 0, 0, r_{00}), k, l) = \textit{sel}(\textit{upd}(\textit{upd}(r, 1, 1, r_{11}), 0, 0, r_{00}), l, k)))$ |
 
@@ -495,10 +464,10 @@ In the field of **nuclear engineering**, techniques of automated reasoning are d
 
 **Quantum computing** is an emerging field at the intersection of physics and computer science. The field is expected to bring very significant practical applications and, given the nature of the quantum world, we can rest assured there will be no shortage of philosophical implications. These applications require a firm foundation, including the formalization and verification of quantum algorithms and results in quantum information theory. Aiming to this worthwhile objective, a number of results have already been formalized in Isabelle/HOL and added to its library so they can be made available for further work. After formalizing a number of concepts in quantum computing such as qubits, quantum states, quantum gates, entanglement, measurement, matrix representation of quantum circuits, and others, the work proceeds to the formalization of theorems and algorithms (Bordg, Lachnitt & He 2021)[^bordg-2021], including:
 
-- the no-clone theorem, which states that it is impossible to make an exact copy of an unknown quantum state (Wooters & Zurek 1982, Dieks 1982)[^dieks-1982][^wooters-1982];
-- the quantum teleportation protocol, whose formalization had been done previously in the Coq system (Boender, Kammüller & Nagarajan 2015)[^boender-2015] but now it is part of Isabelle’s library as well; the protocol allows the transmission of an unknown quantum state in the absence of a quantum channel using only an entangled pair and a classical channel;
-- the verification of Deutsch’s algorithm and its generalized version, the Deutsch-Jozsa’s algorithm (Deutsch 1985). Deutsch was the first to demonstrate that a quantum computer could perform a task faster than any von-Neumann—classical—computer; and,
-- a number of results in quantum game theory such as the quantum prisoner’s dilemma, i.e. the quantum version of the classical dilemma, and the unfair quantum prisoner’s dilemma, where one of the prisoners abides by the laws of classical physics while the other has the quantum advantage (Eisert, Wilkens & Lewenstein 1999)[^eisert-1999].
+* the no-clone theorem, which states that it is impossible to make an exact copy of an unknown quantum state (Wooters & Zurek 1982, Dieks 1982)[^dieks-1982][^wooters-1982];
+* the quantum teleportation protocol, whose formalization had been done previously in the Coq system (Boender, Kammüller & Nagarajan 2015)[^boender-2015] but now it is part of Isabelle’s library as well; the protocol allows the transmission of an unknown quantum state in the absence of a quantum channel using only an entangled pair and a classical channel;
+* the verification of Deutsch’s algorithm and its generalized version, the Deutsch-Jozsa’s algorithm (Deutsch 1985). Deutsch was the first to demonstrate that a quantum computer could perform a task faster than any von-Neumann—classical—computer; and,
+* a number of results in quantum game theory such as the quantum prisoner’s dilemma, i.e. the quantum version of the classical dilemma, and the unfair quantum prisoner’s dilemma, where one of the prisoners abides by the laws of classical physics while the other has the quantum advantage (Eisert, Wilkens & Lewenstein 1999)[^eisert-1999].
 
 Of notable mention is the fact that the formalization of the unfair quantum prisoner’s dilemma into Isabelle/HOL uncovered a flaw in the original “paper-and-pencil” publication and which had gone undetected for many years. Under the more formal and strict framework that Isabelle/HOL demands, the so-called quantum “miracle move” (as defined in Eisert, Wilkens & Lewenstein 1999)[^eisert-1999] was found to be of no advantage over a classical strategy. This error has now been rectified (Eisert, Wilkens & Lewenstein 2020)[^eisert-2020] thus re-establishing the advantage of a quantum strategy . Further use of Isabelle/HOL in quantum computing includes the verification of quantum cryptographic protocols and the addition to Isabelle’s library the formalization of the quantum Fourier transform which will pave the way for more advanced quantum algorithms.
 
@@ -506,11 +475,11 @@ Of notable mention is the fact that the formalization of the unfair quantum pris
 
 In the spirit of Wos, Overbeek, Lusk & Boyle 1992, we pose the question: What do the following statements about different systems of formal logic and exact philosophy have in common?
 
-- The implicational fragments of the modal logics S4 and S5 have been studied extensively over the years. Posed as an open question, it was eventually shown that there is a single axiom for implicational S4 as well as several new shortest axioms for implicational S5 (Ernst, Fitelson, Harris & Wos 2002)[^ernst-2002][^wos-2002].
-- The $L$ combinator is defined as $(Lx)y = x(yy)$. Although it was known that the $L$-based combinator $E_{12} = ((L(LL))(L(LL)))((L(LL))(L(LL)))$ satisfies $E_{12}E_{12} = E_{12}$ the question remained whether a shorter $L$-based combinator satisfying this property existed. (Glickfeld & Overbeek 1986) showed this to be the case with $E_8 = ((LL)(L(LL)))(L(LL))$.
-- Thirteen shortest single axioms of length eleven for classical equivalence had been discovered, and $XCB= e(x, e(e(e(x, y), e(z, y)), z))$ was the only remaining formula of that length whose status was undetermined—was it an axiom? For a quarter of a century this question remained open despite intense study by various researchers. It was finally settled that $XCB$ is indeed such a single axiom, thus ending the search for shortest single axioms for the equivalential calculus (Wos, Ulrich & Fitelson 2002)[^wos-2002].
-- Saint Anselm of Canterbury offered in his *Proslogium* a famous argument for the existence of God. But, quite recently, a simpler proof has been discovered in the sense that it is shorter and uses fewer assumptions (Oppenheimer & Zalta 2011)[^oppenheimer-2011]. In the same tradition, Gödel produced a proof of God’s existence but (Benzmüller & Paleo 2014)[^benzmüller-2014] have recently proved the same result using a weaker logic system while simultaneously addressing a major criticism of Gödel’s proof.
-- In the axioms defining a Robbins algebra, the Huntington’s equation $-(-(x + y) + -(x + -y)) = x$ can be replaced by a simpler one, namely the Robbins equation $-(-x + y) + -(-x + -y) = x$. This conjecture went unproved for more than 50 years resisting the attacks of many logicians including Tarski until it was eventually proved in (McCune 1997)[^mccune-1997].
+* The implicational fragments of the modal logics S4 and S5 have been studied extensively over the years. Posed as an open question, it was eventually shown that there is a single axiom for implicational S4 as well as several new shortest axioms for implicational S5 (Ernst, Fitelson, Harris & Wos 2002)[^ernst-2002][^wos-2002].
+* The $L$ combinator is defined as $(Lx)y = x(yy)$. Although it was known that the $L$-based combinator $E_{12} = ((L(LL))(L(LL)))((L(LL))(L(LL)))$ satisfies $E_{12}E_{12} = E_{12}$ the question remained whether a shorter $L$-based combinator satisfying this property existed. (Glickfeld & Overbeek 1986) showed this to be the case with $E_8 = ((LL)(L(LL)))(L(LL))$.
+* Thirteen shortest single axioms of length eleven for classical equivalence had been discovered, and $XCB= e(x, e(e(e(x, y), e(z, y)), z))$ was the only remaining formula of that length whose status was undetermined—was it an axiom? For a quarter of a century this question remained open despite intense study by various researchers. It was finally settled that $XCB$ is indeed such a single axiom, thus ending the search for shortest single axioms for the equivalential calculus (Wos, Ulrich & Fitelson 2002)[^wos-2002].
+* Saint Anselm of Canterbury offered in his *Proslogium* a famous argument for the existence of God. But, quite recently, a simpler proof has been discovered in the sense that it is shorter and uses fewer assumptions (Oppenheimer & Zalta 2011)[^oppenheimer-2011]. In the same tradition, Gödel produced a proof of God’s existence but (Benzmüller & Paleo 2014)[^benzmüller-2014] have recently proved the same result using a weaker logic system while simultaneously addressing a major criticism of Gödel’s proof.
+* In the axioms defining a Robbins algebra, the Huntington’s equation $-(-(x + y) + -(x + -y)) = x$ can be replaced by a simpler one, namely the Robbins equation $-(-x + y) + -(-x + -y) = x$. This conjecture went unproved for more than 50 years resisting the attacks of many logicians including Tarski until it was eventually proved in (McCune 1997)[^mccune-1997].
 
 We ask again, what do these results have in common? The answer is that each has been proved with the help of an automated reasoning program. Having disclosed the answer to this question prompts a new one: How much longer would have taken to settle these open problems without the application of such an automated reasoning tool?
 
@@ -596,15 +565,7 @@ A bird $L$ is a lark if for any birds $x$ and $y$ the following holds: $(Lx)y = 
 
 Smullyan challenges us to prove a most surprising thing about larks: Suppose we are not given any other information except that the forest contains a lark. Then, show that at least one bird in the forest must be egocentric! Below we give the salient steps in the proof found by the automated reasoning system, where ‘$S(x, y)$’ stands for ‘$xy$’ and where clauses (2) and (3) are, respectively, the definition of a lark and the denial of the theorem; numbers on the right are applications of paramodulation:
 
-> | 1 | (x1 = x1) |   |
-> | --- | --- | --- |
-> | 2 | (S(S(L, x1), x2) = S(x1, S(x2, x2))) |   |
-> | 3 | -(S(x1, x1) = x1) |   |
-> | 6 | (S(x1, S(S(L, S(x2, x2)), x2)) = S(S(L, x1), S(x2, x2))) | 2 2 |
-> | 8 | (S(x1, S(S(x2, x2), S(x2, x2))) = S(S(L, S(L, x1)), x2)) | 2 2 |
-> | 9 | (S(S(S(L, L), x1), x2) = S(S(x1, x1), S(x2, x2))) | 2 2 |
-> | 18 | -(S(S(L, S(S(L, S(L, L)), x1)), x1) = S(S(L, S(x1,x1)), x1)) | 6 3 6 9 8 8 |
-> | 19 | [] | 18 1 |
+> <table> <tr> <td>1</td> <td>(x1 = x1)</td> <td></td> </tr> <tr> <td>2</td> <td>(S(S(L, x1), x2) = S(x1, S(x2, x2)))</td> <td></td> </tr> <tr> <td>3</td> <td style="text-align:left;">-(S(x1, x1) = x1)</td> <td></td> </tr> <tr> <td>6</td> <td style="text-align:left;">(S(x1, S(S(L, S(x2, x2)), x2)) = S(S(L, x1), S(x2, x2)))</td> <td>2&nbsp;2</td> </tr> <tr> <td>8</td> <td style="text-align:left;">(S(x1, S(S(x2, x2), S(x2, x2))) = S(S(L, S(L, x1)), x2))</td> <td>2&nbsp;2</td> </tr> <tr> <td>9</td> <td style="text-align:left;">(S(S(S(L, L), x1), x2) = S(S(x1, x1), S(x2, x2)))</td> <td>2&nbsp;2</td> </tr> <tr> <td>18</td> <td style="text-align:left;">-(S(S(L, S(S(L, S(L, L)), x1)), x1) = S(S(L, S(x1,x1)), x1))</td> <td>6&nbsp;3&nbsp;6&nbsp;9&nbsp;8&nbsp;8</td> </tr> <tr> <td>19</td> <td style="text-align:left;">[]</td> <td>18&nbsp;1</td> </tr> </table>
 
 Closer inspection of the left and right hand sides of (18) under the application of unification revealed the discovery of a $10-L$ bird, i.e. a 10-symbol bird expressed solely in terms of larks, which was a strong candidate for egocentricity. This discovery was exciting because the shortest egocentric $L$-bird known to Smullyan was of length 12. A subsequent run of the automated reasoning system produced a proof of this fact as well as another new significant bird: A possible egocentric $8-L$ bird! A few more runs of the system eventually produced a 22-line proof (with terms with as many as 50 symbols, excluding commas and parentheses) of the fact that $((LL)(L(LL)))(L(LL))$ is indeed egocentric. The natural questions to ask next are, of course, whether there are other $8-L$ egocentric birds and whether there are shorter ones. The reader may want to attempt this with paper and pencil but, given that there are 429 such birds, it may be wiser to try it instead (or in conjunction) with an automated reasoning program; both approaches are explored in Glickfeld & Overbeek 1986. For a more formal, but admittedly less colorful, introduction to combinatory logic and lambda-conversion the reader is referred to Hindley & Seldin 1986.
 
@@ -617,7 +578,7 @@ $$\begin{align} \tag{E1}& e(x, x) &\text{(reflexivity)}\\ \tag{E2}& e(e(x, y), e
 We can dispense with reflexivity since it is derivable from the other two formulas. This brings the number of axioms down to two and a natural question to ask is whether there is a single axiom for the equivalential calculus. In 1933, Łukasiewicz found three formulas of length eleven that each could act as a single axiom for the calculus—here’s one of them: $e(e(x,y),e(e(z,y),e(x,z)))$—and he also showed that no shorter single axiom existed. Over time, other single axioms also of length eleven were found and the list kept growing with additions by Meredith, Kalman and Peterson to a total of 14 formulas of which 13 were known to be single axioms and one formula with a yet undetermined status: the formula $XCB= e(x, e(e(e(x, y), e(z, y)), z))$. (Actually, the list grew to 18 formulas but Wos, Winker, Veroff, Smith & Henschen 1983 reduced it to 14.)[^wos-1983] Resisting the intense study of various researchers, it remained as an open question for many years whether the 14th formula, $XCB$, was a single axiom for the equivalential calculus (Peterson 1977)[^peterson-1977]. One way to answer the question in the affirmative would be to show that at least one of the 13 known single axioms is derivable from $XCB$ alone; another approach would be to derive from $XCB$ the 3-axiom set (E1)–(E3). While Wos, Ulrich & Fitelson 2002 take shots at the former, their line of attack concentrates on the latter with the most challenging task being the proving of symmetry. Working with the assistance of a powerful automated reasoning program, Otter, they conducted a concerted, persistent and very aggressive assault on the open question. (Their article sometimes reads like a military briefing from the front lines!) For simpler problems, proofs can be found by the reasoning program automatically; deeper and more challenging ones like the one at hand require the guidance of the user. The relentless application of the reasoning tool involved much guidance in the setting of lemmas as targets and the deployment of an arsenal of strategies, including the set of support, forward and backward subsumption, lemma adjunction, formula complexity, hints strategy, ratio strategy, term avoidance, level saturation, and others. After much effort and CPU time, the open question finally succumbed to the combined effort of man and machine and a 61-step proof of symmetry was found, followed by one for transitivity after 10 more applications of condensed detachment. Subsequent runs of the theorem prover using demodulation blocking and the so-called cramming strategy delivered shorter proofs. Here are the last lines of their 25-step proof which in this case proves transitivity first followed by symmetry:
 
 | 123 | [hyper,51,106,122] | P(e(e(e(e(x,y),e(z,y)),z),x)). |
-| --- | --- | --- |
+| --- | ------------------ | ------------------------------ |
 | 124 | [hyper,51,53,123] | P(e(e(e(e(e(e(e(x,y),e(z,y)), z),x),u),e(v,u)),v)). |
 | 125 | [hyper,51,124,123] | P(e(e(e(x,y),x),y)). |
 | 127 | [hyper,51,124,108] | P(e(e(e(e(x,e(e(e(x,y),e(z,y)) ,z)),e(e(e(e(e(u,v),e(w,v)),w),u), v6)),v7),e(v6,v7))). |
@@ -633,19 +594,19 @@ With an effective methodology and a strategy that included the assistance of an 
 Fitelson & Zalta 2007, Oppenheimer & Zalta 2011, and Alama, Oppenheimer, & Zalta 2015 describe several applications of automated reasoning in **computational metaphysics**. By representing formal metaphysical claims as axioms and premises in an automated reasoning environment using programs like Prover9, Mace4, the E-prover system and Paradox, the logical status of metaphysical arguments is investigated. After the suitable formalization of axioms and premises, the model finder program Mace4 is used to help verify their consistency. Then, using Prover9, proofs are automatically generated for a number of theorems of the Theory of Plato’s Forms, twenty five fundamental theorems of the Theory of Possible Worlds, the theorems described in Leibniz’s unpublished paper of 1690 and in his modal metaphysics, and a fully automated construction of Saint Anselm’s Ontological Argument. In the latter application, Saint Anselm is understood in Oppenheimer & Zalta 2011 as having found a way of inferring God’s existence from His mere being as opposed to inferring God’s actuality from His mere possibility. This allows for a formalization that is free of modal operators, involving an underlying logic of descriptions, three non-logical premises, and a definition of God. Here are two key definitions in the formalization, as inputted into Prover9, that helped express the concept of God:
 
 > | Definition of none_greater: |
-> | --- |
+> | --------------------------- |
 > | all x (Object(x) -> (Ex1(none_greater,x) <-> |
 > | (Ex1(conceivable,x) & |
 > | -(exists y (Object(y) & Ex2(greater_than,y,x) & |
 > | Ex1(conceivable,y)))))). |
-> |   |
+> | |
 > | Definition of God: |
 > | Is_the(g,none_greater). |
 
 Part of the challenge when representing in Prover9 these and other statements from axiomatic metaphysics was to circumvent some of the prover’s linguistic limitations. For example, Prover9 does not have definite descriptions so statements of this kind as well as second-order concepts had to be expressed in terms of Prover9’s existing first-order logic. But the return is worth the investment since Prover9 not only delivered a proof of Ex1(e,g)—there is one and only one God—but does so with an added bonus. A close inspection of the output provides yet another example of an automated theorem prover "outreasoning" its users, revealing that some of the logical machinery is actually redundant: The proof can be constructed only using two of the logical theorems of the theory of descriptions (called "Theorem 2" and "Theorem 3" in their article), one of the non-logical premises (called "Premise 2"), and the definition of God. We cannot help but to include here Prover9’s shorter proof, written in the more elegant notation of standard logic (from Oppenheimer & Zalta 2011)[^oppenheimer-2011]:
 
 | 1. | ${\sim}E!\iota x\phi_1$ | Assumption, for *Reductio* |
-| --- | --- | --- |
+| -- | ----------------------- | -------------------------- |
 | 2. | $\exists y(Gy\iota x\phi_1 \amp Cy)$ | from (1), by Premise 2 and MP |
 | 3. | $Gh\iota x\phi_1 \amp Ch$ | from (2), by $\exists$E, ‘$h$’ arbitrary |
 | 4. | $Gh\iota x\phi_1$ | from (3), by &E |
@@ -716,7 +677,7 @@ $$\begin{align} \sim^{\bullet}_{\sigma\rightarrow\sigma} & =\lambda s_\sigma \la
 The other connectives can be defined in the usual way. Validity is expressed as a *λ*-term, $\lambda s_{\iota\rightarrow \omicron}\forall w_\iota sw$, that when applied to a term $s_{\sigma}$ we write as $[s_{\sigma}]$. For example, under the embedding, proving in HOML the possibility of God’s existence, $\Diamond_{\omicron\rightarrow \omicron}\exists_{(\mu \rightarrow \omicron)\rightarrow \omicron} X_{\mu} . g_{\mu \rightarrow\omicron} X$, is tantamount to proving its validity in HOL: $[\Diamond^{\bullet}_{\sigma \rightarrow \sigma}\exists^{\bullet}_{(\mu \rightarrow \sigma)\rightarrow \sigma} X_{\mu} . g_{\mu \rightarrow \sigma} X]_{\mu \rightarrow\omicron }$. To prove so, the type-raised HOL expression $[\Diamond^{\bullet}\exists^{\bullet}X_{\mu} . g_{\mu \rightarrow\sigma } X]$ is then encoded in the so-called THF0 syntax (Sutcliffe & Benzmüller 2010)[^sutcliffe-2010] prior to being fed, along with the above set of equality rules, to the provers that were used in completing the proof:
 
 | thf(corC, conjecture, |
-| --- |
+| --------------------- |
 | (v |
 | @(mdia |
 | @(mexists_ind |
@@ -726,7 +687,7 @@ The other connectives can be defined in the usual way. Validity is expressed as 
 The proof in Benzmüller & Paleo 2014 is presented here, including the axioms and definitions as well as the derivation of its four main results—T1, C, T2, T3—all written in the type-decorated type-raised higher-order logic notation resulting from the embedding. The proof steps are not fully expanded—note the presence of type-raised connectives—and the inferential moves are not broken down to lower levels of detail. Borrowing a phrase from Bertrand Russell (Urquhart 1994)[^urquhart-1994], this was done to spare the reader of the “kind of nausea” that the fully detailed automated proof would cause:
 
 | A1 | $[\forall^{\bullet}\varphi_{\mu\rightarrow \sigma} . p_{(\mu \rightarrow \sigma)\rightarrow\sigma} (\lambda X_{\mu} . {\sim}^{\bullet}\varphi$X))$ \equiv^{\bullet} {\sim}^{\bullet}p\varphi]$ | Axiom |
-| --- | --- | --- |
+| -- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
 | A2 | $[\forall^{\bullet}\varphi_{\mu\rightarrow \sigma} .\forall^{\bullet}\psi_{\mu \rightarrow \sigma} . (p_{(\mu \rightarrow \sigma)\rightarrow\sigma} \varphi\ \wedge^{\bullet}$ $\Box^{\bullet}\forall^{\bullet}X_{\mu}.(\varphi X \supset^{\bullet}\psi X)) \supset^{\bullet}\psi]$ | Axiom |
 | T1 | $[\forall^{\bullet}\varphi_{\mu\rightarrow \sigma} . p_{(\mu \rightarrow \sigma)\rightarrow\sigma} \varphi \supset^{\bullet} \Diamond^{\bullet}\exists^{\bullet}X_{\mu}. \varphi X]$ | A1, A2 (in K) |
 | D1 | $g_{\mu\rightarrow\sigma} =\lambda X_{\mu} .\forall^{\bullet}\varphi_{\mu\rightarrow\sigma } . p_{(\mu\rightarrow \sigma)\rightarrow\sigma} \varphi \supset^{\bullet}\varphi X$ | Definition |
@@ -779,7 +740,7 @@ AOT is under continuous development and for further details of the theory the re
 Key aspects of the SSE of AOT in Isabelle/HOL include the model construction of the embedding using Aczel models, reproducing the syntax of AOT, extending Isabelle’s “outer” syntax (to deal with certain challenges of reasoning in AOT), representing an abstract semantics of AOT, specifying the logic of the Hilbert *ε* operator, representing the logic of the actuality operator, representing hyperintensionality, deriving the axiom system and deductive system, and other considerations—see Kirchner 2021 for details. Salient among these is the use of **abstraction layers** (Kirchner 2017)[^kirchner-2017] which play an important role in determining the derivability of a statement from the deductive system of the target theory (AOT here). An abstraction layer is constructed by proving that the axioms and deduction rules of AOT are semantically valid in the SSE; after this, all subsequent reasoning (as conducted by e.g. sledgehammer, Isabelle/HOL’s main tool for automated reasoning) is restricted to rely on the derived axioms and deduction rules themselves and may not refer to the underlying semantics. The work took about 25,000 lines of Isabelle/HOL: About 5,000 lines to build the required model structure and semantics as well as the syntax representation of AOT, and the remaining 20,000 for the logic reasoning in AOT. Under the embedding, computational explorations of AOT can be conducted in a more “native” fashion as illustrated below in the 9-line proof in Isabelle/HOL notation that no object is both ordinary and abstract (Kirchner 2021)[^kirchner-2021]:
 
 | 7571 | **AOT_theorem** partition: ❬ ¬∃x (O!x & A!x) ❭ |
-| --- | --- |
+| ---- | ---------------------------------------------- |
 | 7572 | **proof**(rule "raa-cor:2") |
 | 7573 | **AOT_assume** ❬ ∃x (O!x & A!x) ❭ |
 | 7574 | then **AOT_obtain** a **where** ❬ O!a & A!a ❭ |
@@ -792,7 +753,7 @@ Key aspects of the SSE of AOT in Isabelle/HOL include the model construction of 
 An additional 1,000 lines of such computational derivations lead to the result that there are distinct abstract objects which cannot be distinguished by exemplification: $\exists x\exists y(A!x \amp A!y \amp x \ne y \amp \forall F(Fx \equiv Fy))$. A few more derivations land a significant novel discovery which provides the analytical means to determine if a *λ*-expression denotes in AOT: $[\lambda x \phi]\downarrow \equiv \Box \forall x\forall y(\forall F(Fx \equiv Fy) \rightarrow(\phi \equiv \phi(y/x))$ with $y$ not free in *φ*. And, as a corollary, $[\lambda x \phi]\downarrow \rightarrow \forall x\forall y(\forall F(Fx \equiv Fy) \rightarrow \Box(\phi \equiv \phi(y/x))$ with $y$ not free in *φ*. The proof of the latter in the context of the SSE takes the 20 lines in Isabelle/HOL given below:
 
 | 8761 | **AOT_theorem** "kirchner-thm-cor:1": |
-| --- | --- |
+| ---- | ------------------------------------- |
 | 8762 | ❬ [λx φ{x}]↓ → ∀x∀y(∀F([F]x ≡ [F]y) → □(φ{x} ≡ φ{y})) ❭ |
 | 8763 | **proof**(rule "→I"; rule GEN; rule GEN; rule "→I") |
 | 8764 | **fix** x y |
@@ -857,7 +818,7 @@ To compare the concepts, if $A$ is recursively enumerable then there is a sequen
 One of the main goals of automated reasoning has been the automation of mathematics. An early attempt at this was Automath (de Bruijn 1968)[^bruijn-1968] which was the first computer system used to check the correctness of proofs and whole books of mathematics, including Landau’s *Grundlagen der Analysis* (van Benthem Jutting 1977)[^benthem-1977]. Automath has been superseded by more modern and capable systems, most notably Mizar. The Mizar system (Trybulec 1979, Muzalewski 1993)[^muzalewski-1993] is based on Tarski-Grothendieck set theory and, like Automath, consists of a formal language which is used to write mathematical theorems and their proofs. Once a proof is written in the language, it can be checked automatically by Mizar for correctness. Mizar proofs are formal but quite readable, can refer to definitions and previously proved theorems and, once formally checked, can be added to the growing Mizar Mathematical Library (MML) (Bancerek & Rudnicki 2003, Bancerek *et al*. 2018)[^bancerek-2003][^bancerek-2018]. As of June 2018, MML contained about 12,000 definitions and 59,000 theorems. The Mizar language is a subset of standard English as used in mathematical texts and is highly structured to ensure the production of rigorous and semantically unambiguous texts. Here’s a sample proof in Mizar of the existence of a rational number *x$^y$* where $x$ and $y$ are irrational:
 
 | theorem T2: |
-| --- |
+| ----------- |
 | ex x, y st x is irrational & y is irrational & x.^.y is rational |
 | proof |
 | set w = √2; |
@@ -932,64 +893,60 @@ Initially, computers were used to aid scientists with their complex and often te
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-automated). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reasoning-automated/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reasoning-automated&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/reasoning-automated/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-automated" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reasoning-automated/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reasoning-automated&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reasoning-automated/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Publications
 
-- Hales, T. C., 2005b, [*The Flyspeck Project Fact Sheet*](http://code.google.com/p/flyspeck/wiki/FlyspeckFactSheet)
-- Hales, T. C., 2014, [*Flyspeck*](http://code.google.com/p/flyspeck/wiki/AnnouncingCompletion)
-- Kaufman, M. and J. S. Moore, 2024, “[A Walking Tour of ACL2](https://www.cs.utexas.edu/~moore/acl2/v8-6/combined-manual/index.html?topic=ACL2____A_02Walking_02Tour_02of_02ACL2)”, *ACL2 User’s Manual*.
-- Martin, U. and A. Pease, 2013, “[What does mathoverflow tell us about the production of mathematics?](http://arxiv.org/abs/1305.0904),” *Computing Research Repository*, at arxiv.org.
-- Sutcliffe, G., 2014, *Proceedings of the 7th IJCAR Automated Theorem Proving System Competition (CASC-J7)*, [available online](https://dl.acm.org/doi/10.3233/AIC-150668), pp. 1–36.
-- Sutcliffe, G., 2016, *Proceedings of the 8th IJCAR Automated Theorem Proving System Competition (CASC-J8)*, [available online](https://tptp.org/CASC/J8/Proceedings.pdf), pp. 1–40.
+* Hales, T. C., 2005b, [*The Flyspeck Project Fact Sheet*](http://code.google.com/p/flyspeck/wiki/FlyspeckFactSheet)
+* Hales, T. C., 2014, [*Flyspeck*](http://code.google.com/p/flyspeck/wiki/AnnouncingCompletion)
+* Kaufman, M. and J. S. Moore, 2024, “[A Walking Tour of ACL2](https://www.cs.utexas.edu/~moore/acl2/v8-6/combined-manual/index.html?topic=ACL2____A_02Walking_02Tour_02of_02ACL2)”, *ACL2 User’s Manual*.
+* Martin, U. and A. Pease, 2013, “[What does mathoverflow tell us about the production of mathematics?](http://arxiv.org/abs/1305.0904),” *Computing Research Repository*, at arxiv.org.
+* Sutcliffe, G., 2014, *Proceedings of the 7th IJCAR Automated Theorem Proving System Competition (CASC-J7)*, [available online](https://dl.acm.org/doi/10.3233/AIC-150668), pp. 1–36.
+* Sutcliffe, G., 2016, *Proceedings of the 8th IJCAR Automated Theorem Proving System Competition (CASC-J8)*, [available online](https://tptp.org/CASC/J8/Proceedings.pdf), pp. 1–40.
 
 ### Web Sites
 
-- [ACL2: A Computational Logic](http://www.cs.utexas.edu/users/moore/acl2/)
-- [Alfa/Agda](http://wiki.portal.chalmers.se/agda/pmwiki.php)
-- [The Coq Proof Assistant (now known as the Rocq Prover)](https://rocq-prover.org/)
-- [CVC4](http://cvc4.cs.stanford.edu/web/)
-- [E Theorem Prover](http://wwwlehre.dhbw-stuttgart.de/~sschulz/E/E.html)
-- [EQP Equational Prover](http://www.cs.unm.edu/~mccune/eqp/)
-- [HOL Automated Reasoning Group](http://www.cl.cam.ac.uk/research/hvg/HOL/)
-- [HOL Light](https://hol-light.github.io/)
-- [IMPS: An Interactive Mathematical Proof System](http://imps.mcmaster.ca)
-- [iProver](https://gitlab.com/korovin/iprover/)
-- [Isabelle](http://www.cl.cam.ac.uk/research/hvg/Isabelle/)
-- [leanCoP](http://www.leancop.de/)
-- [LEO-II](http://www.cl.cam.ac.uk/~lp15/Grants/LEO-II/index.html)
-- [LEO-III](https://github.com/leoprover/Leo-III/)
-- [Metamath](http://us.metamath.org/)
-- [MetiTarski](http://www.cl.cam.ac.uk/~lp15/papers/Arith/)
-- [The Minlog System](http://www.minlog-system.de)
-- [The Mizar Project](http://www.mizar.org/)
-- [The Nuprl Project](https://nuprl-web.cs.cornell.edu/)
-- [Paradox](http://vlsicad.eecs.umich.edu/BK/Slots/cache/www.cs.chalmers.se/~koen/paradox/)
-- [Prover 9 and Mace 4](http://www.cs.unm.edu/~mccune/prover9/)
-- [PVS Specification and Verification System](http://pvs.csl.sri.com/)
-- [Satallax](http://www.ps.uni-saarland.de/~cebrown/satallax/)
-- [Sledgehammer](https://isabelle.in.tum.de/website-Isabelle2009-1/sledgehammer.html)
-- [SPASS](http://www.spass-prover.org/)
-- [TPS Theorem Proving System](http://gtps.math.cmu.edu/tps.html)
-- [Vampire](http://vprover.github.io/)
-- [Yices 2](http://yices.csl.sri.com/)
-- [Z3](https://github.com/Z3Prover/z3/)
-- [The CADE ATP System Competition](https://tptp.org/CASC/)
-- [The TPTP Problem Library for Automated Theorem Proving](https://www.tptp.org/)
-- [The SMT-LIB Satisfiability Modulo Theories Library](http://smtlib.cs.uiowa.edu/)
-- [The QED Manifesto](http://www.cs.ru.nl/~freek/qed/qed.html)
-- [CADE: The Conference on Automated Deduction](http://www.cadeinc.org/)
-- [IJAR: The International Joint Conference on Automated Reasoning](http://ijcar.org/)
+* [ACL2: A Computational Logic](http://www.cs.utexas.edu/users/moore/acl2/)
+* [Alfa/Agda](http://wiki.portal.chalmers.se/agda/pmwiki.php)
+* [The Coq Proof Assistant (now known as the Rocq Prover)](https://rocq-prover.org/)
+* [CVC4](http://cvc4.cs.stanford.edu/web/)
+* [E Theorem Prover](http://wwwlehre.dhbw-stuttgart.de/~sschulz/E/E.html)
+* [EQP Equational Prover](http://www.cs.unm.edu/~mccune/eqp/)
+* [HOL Automated Reasoning Group](http://www.cl.cam.ac.uk/research/hvg/HOL/)
+* [HOL Light](https://hol-light.github.io/)
+* [IMPS: An Interactive Mathematical Proof System](http://imps.mcmaster.ca)
+* [iProver](https://gitlab.com/korovin/iprover/)
+* [Isabelle](http://www.cl.cam.ac.uk/research/hvg/Isabelle/)
+* [leanCoP](http://www.leancop.de/)
+* [LEO-II](http://www.cl.cam.ac.uk/~lp15/Grants/LEO-II/index.html)
+* [LEO-III](https://github.com/leoprover/Leo-III/)
+* [Metamath](http://us.metamath.org/)
+* [MetiTarski](http://www.cl.cam.ac.uk/~lp15/papers/Arith/)
+* [The Minlog System](http://www.minlog-system.de)
+* [The Mizar Project](http://www.mizar.org/)
+* [The Nuprl Project](https://nuprl-web.cs.cornell.edu/)
+* [Paradox](http://vlsicad.eecs.umich.edu/BK/Slots/cache/www.cs.chalmers.se/~koen/paradox/)
+* [Prover 9 and Mace 4](http://www.cs.unm.edu/~mccune/prover9/)
+* [PVS Specification and Verification System](http://pvs.csl.sri.com/)
+* [Satallax](http://www.ps.uni-saarland.de/~cebrown/satallax/)
+* [Sledgehammer](https://isabelle.in.tum.de/website-Isabelle2009-1/sledgehammer.html)
+* [SPASS](http://www.spass-prover.org/)
+* [TPS Theorem Proving System](http://gtps.math.cmu.edu/tps.html)
+* [Vampire](http://vprover.github.io/)
+* [Yices 2](http://yices.csl.sri.com/)
+* [Z3](https://github.com/Z3Prover/z3/)
+* [The CADE ATP System Competition](https://tptp.org/CASC/)
+* [The TPTP Problem Library for Automated Theorem Proving](https://www.tptp.org/)
+* [The SMT-LIB Satisfiability Modulo Theories Library](http://smtlib.cs.uiowa.edu/)
+* [The QED Manifesto](http://www.cs.ru.nl/~freek/qed/qed.html)
+* [CADE: The Conference on Automated Deduction](http://www.cadeinc.org/)
+* [IJAR: The International Joint Conference on Automated Reasoning](http://ijcar.org/)
 
 ## Related Entries
 
-artificial intelligence: logic-based | logic: classical | logic: modal | reasoning: defeasible
+[artificial intelligence: logic-based](../l/logic-ai.md) | [logic: classical](../l/logic-classical.md) | [logic: modal](../l/logic-modal.md) | [reasoning: defeasible](../r/reasoning-defeasible.md)
 
 [^alama-2015]: Alama, J., P. Oppenheimer, and E. Zalta, 2015, “Automating Leibniz’s Theory of Concepts”, *CADE 25: Proceedings of the 25th International Conference on Automated Deduction*, (Lecture Notes in Artificial Intelligence: Volume 9195), A. Felty and A. Middeldorp (eds.), Berlin: Springer, pp. 73–97.
 

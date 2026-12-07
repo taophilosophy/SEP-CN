@@ -1,4 +1,5 @@
 # Ramsey and Intergenerational Welfare Economics
+
 **First published Sat Jun 1, 2019; substantive revision Fri Jun 2, 2023**
 
 *Dasgupta, Partha*
@@ -278,11 +279,7 @@ The linear technology (eq. 11a) and the iso-elastic $U$-function (eq. 11b), when
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ramsey-economics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ramsey-economics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ramsey-economics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ramsey-economics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ramsey-economics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ramsey-economics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ramsey-economics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ramsey-economics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -290,7 +287,7 @@ The linear technology (eq. 11a) and the iso-elastic $U$-function (eq. 11b), when
 
 ## Related Entries
 
-consequentialism | economics: philosophy of | economics [normative] and economic justice | justice: intergenerational | Ramsey, Frank | rational choice, normative: expected utility
+[consequentialism](../c/consequentialism.md) | [economics: philosophy of](../e/economics.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [justice: intergenerational](../j/justice-intergenerational.md) | [Ramsey, Frank](../r/ramsey.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md)
 
 ## Notes（原文脚注）
 

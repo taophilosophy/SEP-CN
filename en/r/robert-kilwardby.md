@@ -1,4 +1,5 @@
 # Robert Kilwardby
+
 **First published Tue Apr 17, 2012; substantive revision Tue Dec 30, 2025**
 
 *Silva, José Filipe*
@@ -429,19 +430,15 @@ Time, hence, is dependent for its definition on motion (NSLP 7, 54). The continu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=robert-kilwardby). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/robert-kilwardby/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=robert-kilwardby&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/robert-kilwardby/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=robert-kilwardby" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/robert-kilwardby/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=robert-kilwardby&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/robert-kilwardby/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Podcast on Kilwardby](http://historyofphilosophy.net/kilwardby), by Peter Adamson, King’s College London.
+* [Podcast on Kilwardby](http://historyofphilosophy.net/kilwardby), by Peter Adamson, King’s College London.
 
 ## Related Entries
 
-Aristotle | Augustine of Hippo | Bacon, Roger | *binarium famosissimum* [= most famous pair] | Bonaventure | demonstration: medieval theories of
+[Aristotle](../a/aristotle.md) | [Augustine of Hippo](../a/augustine.md) | [Bacon, Roger](../r/roger-bacon.md) | [*binarium famosissimum* \[= most famous pair\]](../b/binarium.md) | [Bonaventure](../b/bonaventure.md) | [demonstration: medieval theories of](../d/demonstration-medieval.md)
 
 ## Notes（原文脚注）
 

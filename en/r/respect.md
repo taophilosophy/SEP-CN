@@ -1,4 +1,5 @@
 # Respect
+
 **First published Wed Sep 10, 2003; substantive revision Mon Aug 17, 2026**
 
 *Dillon, Robin S.*
@@ -191,11 +192,7 @@ Everyday discourse and practices insist that respect and self-respect are person
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=respect). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/respect/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=respect&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/respect/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=respect" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/respect/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=respect&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/respect/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -203,7 +200,7 @@ Everyday discourse and practices insist that respect and self-respect are person
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | egalitarianism | ethics: environmental | ethics: virtue | Kant, Immanuel: moral philosophy | love | moral particularism | moral psychology: empirical approaches | Rawls, John | rights | value: intrinsic vs. extrinsic
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [egalitarianism](../e/egalitarianism.md) | [ethics: environmental](../e/ethics-environmental.md) | [ethics: virtue](../e/ethics-virtue.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [love](../l/love.md) | [moral particularism](../m/moral-particularism.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [Rawls, John](../r/rawls.md) | [rights](../r/rights.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md)
 
 [^philosophical-nd]: Philosophical works chiefly on respect and related concepts
 

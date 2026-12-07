@@ -2,7 +2,7 @@
 
 > （《russell》词条补充材料，源：plato.stanford.edu/entries/russell/russell-soundclips.html）
 
-#### Supplement to Bertrand Russell
+## Supplement to Bertrand Russell
 
 ## Sound Clips of Bertrand Russell Speaking
 
@@ -10,15 +10,15 @@ The following two sound clips are from Bertrand Russell's Nobel Prize acceptance
 
 ### Bertrand Russell on Desire
 
-- QuickTime format (Apple)
-- .wav format (Microsoft)
-- .au format (Linux)
+* QuickTime format (Apple)
+* .wav format (Microsoft)
+* .au format (Linux)
 
 ### Bertrand Russell on Political Theory
 
-- QuickTime format (Apple)
-- .wav format (Microsoft)
-- .au format (Linux)
+* QuickTime format (Apple)
+* .wav format (Microsoft)
+* .au format (Linux)
 
 The Nobel Prize website includes a [video](https://www.nobelprize.org/prizes/literature/1950/award-video/) (in Swedish) of the 1950 Nobel Prize ceremony.
 

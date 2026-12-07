@@ -1,4 +1,5 @@
 # Russell’s Moral Philosophy
+
 **First published Mon Dec 17, 2007; substantive revision Sun May 3, 2026**
 
 *Pigden, Charles*
@@ -644,7 +645,7 @@ Indeed, I should emphasize that, lengthy as this entry is, I have said virtually
 
 ### Primary Literature
 
-Note: Many of Russell’s books have been through several editions with different publishers and the consequence is that pagination is not always uniform. Page numbers cited above are from the editions listed below. For the original dates and places of publication, see the Bibliography attached to the entry on Bertrand Russell.
+Note: Many of Russell’s books have been through several editions with different publishers and the consequence is that pagination is not always uniform. Page numbers cited above are from the editions listed below. For the original dates and places of publication, see the Bibliography attached to the entry on [Bertrand Russell](../r/russell.md).
 
 #### Books by Russell
 
@@ -658,25 +659,21 @@ Referred to as *Papers* in the text.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=russell-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/russell-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=russell-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/russell-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=russell-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/russell-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=russell-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/russell-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bertrand Russell Gallery](http://www.humanities.mcmaster.ca/~bertrand/)
-- [Bertrand Russell Research Centre](http://www.humanities.mcmaster.ca/~russell/)
-- [Bertrand Russell Society](http://www.users.drew.edu/~jlenz/brs.html)
-- [Bertrand Russell’s Nobel Prize in Literature 1950](http://nobelprize.org/literature/laureates/1950/)
-- [*Russell: The Journal of Bertrand Russell Studies*](http://www.humanities.mcmaster.ca/~russell/journal.htm)
-- [University of St Andrew’s MacTutor History of Mathematics Archive: Bertrand Russell](https://mathshistory.st-andrews.ac.uk/Biographies/Russell/)
-- [Writings by Bertrand Russell](http://www.users.drew.edu/~jlenz/brtexts.html)
+* [Bertrand Russell Gallery](http://www.humanities.mcmaster.ca/~bertrand/)
+* [Bertrand Russell Research Centre](http://www.humanities.mcmaster.ca/~russell/)
+* [Bertrand Russell Society](http://www.users.drew.edu/~jlenz/brs.html)
+* [Bertrand Russell’s Nobel Prize in Literature 1950](http://nobelprize.org/literature/laureates/1950/)
+* [*Russell: The Journal of Bertrand Russell Studies*](http://www.humanities.mcmaster.ca/~russell/journal.htm)
+* [University of St Andrew’s MacTutor History of Mathematics Archive: Bertrand Russell](https://mathshistory.st-andrews.ac.uk/Biographies/Russell/)
+* [Writings by Bertrand Russell](http://www.users.drew.edu/~jlenz/brtexts.html)
 
 ## Related Entries
 
-analysis | Ayer, Alfred Jules | Bradley, Francis Herbert | cognitivism vs. non-cognitivism, moral | consequentialism | consequentialism: rule | descriptions | Hobbes, Thomas | Hume, David | Hume, David: moral philosophy | metaethics | Moore, George Edward | Moore, George Edward: moral philosophy | moral anti-realism | moral epistemology | moral motivation | moral non-naturalism | moral relativism | moral skepticism | realism | Reid, Thomas | Russell, Bertrand | Sidgwick, Henry
+[analysis](../a/analysis.md) | [Ayer, Alfred Jules](../a/ayer.md) | [Bradley, Francis Herbert](../b/bradley.md) | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [consequentialism](../c/consequentialism.md) | [consequentialism: rule](../c/consequentialism-rule.md) | [descriptions](../d/descriptions.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [metaethics](../m/metaethics.md) | [Moore, George Edward](../m/moore.md) | [Moore, George Edward: moral philosophy](../m/moore-moral.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral epistemology](../m/moral-epistemology.md) | [moral motivation](../m/moral-motivation.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [moral relativism](../m/moral-relativism.md) | [moral skepticism](../s/skepticism-moral.md) | [realism](../r/realism.md) | [Reid, Thomas](../r/reid.md) | [Russell, Bertrand](../r/russell.md) | [Sidgwick, Henry](../s/sidgwick.md)
 
 [^russell-moral-2000]: 2000 [1896], *German Social Democracy*, Nottingham: Spokesman. Originally published 1896.
 

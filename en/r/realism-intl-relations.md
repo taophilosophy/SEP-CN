@@ -1,4 +1,5 @@
 # Political Realism in International Relations
+
 **First published Mon Jul 26, 2010; substantive revision Wed Jul 29, 2026**
 
 *Korab-Karpowicz, W. Julian*
@@ -183,26 +184,22 @@ Nevertheless, when it becomes a dogmatic enterprise, by focusing on conflict alo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-intl-relations). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/realism-intl-relations/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=realism-intl-relations&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/realism-intl-relations/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-intl-relations" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/realism-intl-relations/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=realism-intl-relations&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/realism-intl-relations/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Political Realism](http://www.iep.utm.edu/polreal/), entry the *Internet Encyclopedia of Philosophy*.
-- [Political Realism](http://en.wikipedia.org/wiki/Political_realism), entry in *Wikipedia*.
-- [Melian Dialogue](http://www.mtholyoke.edu/acad/intrel/melian.htm), by Thucydides.
-- [The Prince](http://www.fordham.edu/halsall/basis/machiavelli-prince.html), by Machiavelli.
-- [*The Twenty Years’ Crisis*](http://www.mtholyoke.edu/acad/intrel/carr.htm) (Chapter 4: The Harmony of Interests), by E.H. Carr.
-- [*Principles of Realism*](http://www.mtholyoke.edu/acad/intrel/morg6.htm), by H. Morgenthau.
-- [*Peace and War*](http://www.mtholyoke.edu/acad/intrel/aron.htm), by Raymond Aron.
-- [*Globalization and Governance*](http://www.mtholyoke.edu/acad/intrel/walglob.htm), by Kenneth Waltz.
+* [Political Realism](http://www.iep.utm.edu/polreal/), entry the *Internet Encyclopedia of Philosophy*.
+* [Political Realism](http://en.wikipedia.org/wiki/Political_realism), entry in *Wikipedia*.
+* [Melian Dialogue](http://www.mtholyoke.edu/acad/intrel/melian.htm), by Thucydides.
+* [The Prince](http://www.fordham.edu/halsall/basis/machiavelli-prince.html), by Machiavelli.
+* [*The Twenty Years’ Crisis*](http://www.mtholyoke.edu/acad/intrel/carr.htm) (Chapter 4: The Harmony of Interests), by E.H. Carr.
+* [*Principles of Realism*](http://www.mtholyoke.edu/acad/intrel/morg6.htm), by H. Morgenthau.
+* [*Peace and War*](http://www.mtholyoke.edu/acad/intrel/aron.htm), by Raymond Aron.
+* [*Globalization and Governance*](http://www.mtholyoke.edu/acad/intrel/walglob.htm), by Kenneth Waltz.
 
 ## Related Entries
 
-egoism | ethics: natural law tradition | game theory | Hobbes, Thomas: moral and political philosophy | justice: international distributive | liberalism | Machiavelli, Niccolò | sovereignty | war
+[egoism](../e/egoism.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [game theory](../g/game-theory.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [justice: international distributive](../i/international-justice.md) | [liberalism](../l/liberalism.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [sovereignty](../s/sovereignty.md) | [war](../w/war.md)
 
 [^allison-2017]: Allison, Graham T., 2017. *Destined for War: Can American and China Escape Thucydides’s Trap?*, Boston: Houghton Mifflin Harcourt.
 

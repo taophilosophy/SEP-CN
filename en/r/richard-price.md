@@ -1,4 +1,5 @@
 # Richard Price
+
 **First published Thu Oct 3, 2019; substantive revision Tue Sep 24, 2024**
 
 *McNaughton, David*
@@ -282,10 +283,10 @@ The upshot is that, in Price’s view, the debate about the credibility of the m
 
 Price distinguishes four different sorts of liberty all of which, he claims, have a common theme.
 
-- *Physical liberty* is “that principle of spontaneity, or self-determination, which constitutes us agents, or which gives us a command over our actions, rendering them properly ours, and not effects of the operation of any foreign cause” (P 21–2).
-- *Moral liberty* “is the power of following, in all circumstances, our sense of right and wrong, or of acting in conformity to our reflecting and moral principles, without being controuled by any contrary principles” (P 22)
-- *Religious liberty* “is the power of exercising, without molestation, that mode of religion which we think best” (P 22)
-- *Civil liberty* “is the power of a civil society … to govern itself by its own discretion, or by laws of its own making” (P 22).
+* *Physical liberty* is “that principle of spontaneity, or self-determination, which constitutes us agents, or which gives us a command over our actions, rendering them properly ours, and not effects of the operation of any foreign cause” (P 21–2).
+* *Moral liberty* “is the power of following, in all circumstances, our sense of right and wrong, or of acting in conformity to our reflecting and moral principles, without being controuled by any contrary principles” (P 22)
+* *Religious liberty* “is the power of exercising, without molestation, that mode of religion which we think best” (P 22)
+* *Civil liberty* “is the power of a civil society … to govern itself by its own discretion, or by laws of its own making” (P 22).
 
 The first two concern the issue of free will and moral responsibility; the second two concern issues of political governance. Nevertheless, Price contends, they are all forms of liberty because “there is one general idea that runs through them all; … the idea of self-direction or self-government” (P 22)
 
@@ -381,20 +382,16 @@ An extensive collection of extracts from the above authors can be found in:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=richard-price). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/richard-price/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=richard-price&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/richard-price/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=richard-price" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/richard-price/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=richard-price&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/richard-price/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Richard Price*](https://en.wikipedia.org/w/index.php?title=Richard_Price&oldid=916021377), Wikipedia entry.
-- [*Enlightenment and Dissent*](https://www.qmul.ac.uk/sed/religionandliterature/enlightenment-dissent/), a journal that includes archives, especially for the *Price-Priestley Newsletter*.
+* [*Richard Price*](https://en.wikipedia.org/w/index.php?title=Richard_Price&oldid=916021377), Wikipedia entry.
+* [*Enlightenment and Dissent*](https://www.qmul.ac.uk/sed/religionandliterature/enlightenment-dissent/), a journal that includes archives, especially for the *Price-Priestley Newsletter*.
 
 ## Related Entries
 
-Butler, Joseph: moral philosophy | Cambridge Platonists | Clarke, Samuel | Hume, David | Paine, Thomas | Reid, Thomas: ethics | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of] | Smith, Adam: moral and political philosophy | Wollstonecraft, Mary
+[Butler, Joseph: moral philosophy](../b/butler-moral.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [Clarke, Samuel](../c/clarke.md) | [Hume, David](../h/hume.md) | [Paine, Thomas](../p/paine.md) | [Reid, Thomas: ethics](../r/reid-ethics.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md) | [Smith, Adam: moral and political philosophy](../s/smith-moral-political.md) | [Wollstonecraft, Mary](../w/wollstonecraft.md)
 
 ### Acknowledgments
 

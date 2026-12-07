@@ -1,4 +1,5 @@
 # Paul Ricoeur
+
 **First published Mon Nov 11, 2002; substantive revision Mon Jan 5, 2026**
 
 *Pellauer, David, Dauenhauer, Bernard, Davidson, Scott*
@@ -91,22 +92,18 @@ Following his death in 2005, many new materials have been brought into publicati
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ricoeur). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ricoeur/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ricoeur&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ricoeur/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ricoeur" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ricoeur/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ricoeur&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ricoeur/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ricoeur Archive](http://www.fondsricoeur.fr/index.php?lang=en)
-- [Society for Ricoeur Studies](http://www.ricoeursociety.org/)
-- [*Études Ricoeuriennes/Ricoeur Studies*](http://ricoeur.pitt.edu/ojs/index.php/ricoeur)
-- [Digital Ricoeur](https://digitalricoeur.org/), an attempt to digitize Ricoeur’s publications. (Free but requires registration.)
+* [Ricoeur Archive](http://www.fondsricoeur.fr/index.php?lang=en)
+* [Society for Ricoeur Studies](http://www.ricoeursociety.org/)
+* [*Études Ricoeuriennes/Ricoeur Studies*](http://ricoeur.pitt.edu/ojs/index.php/ricoeur)
+* [Digital Ricoeur](https://digitalricoeur.org/), an attempt to digitize Ricoeur’s publications. (Free but requires registration.)
 
 ## Related Entries
 
-action | Gadamer, Hans-Georg | hermeneutics | identity | Kant, Immanuel | logic: action
+[action](../a/action.md) | [Gadamer, Hans-Georg](../g/gadamer.md) | [hermeneutics](../h/hermeneutics.md) | [identity](../i/identity.md) | [Kant, Immanuel](../k/kant.md) | [logic: action](../l/logic-action.md)
 
 [^karl-1947]: *Karl Jaspers et la philosophie de l’existence*, written with Michel Dufrenne, Paris: Seuil, 1947.
 

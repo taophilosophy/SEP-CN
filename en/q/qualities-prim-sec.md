@@ -1,11 +1,12 @@
 # Primary and Secondary Qualities in Early Modern Philosophy
+
 **First published Wed Jun 1, 2022**
 
 *Bolton, Martha*
 
 Many philosophers maintain there is a significant difference between primary and secondary qualities but disagree about its foundation. It may be plausible that we perceive things as having a small number of basic qualities which are determinates or degrees of the following: size, figure, extension, duration, motion, position, color, taste, odor, sound, heat, coldness, and tactual qualities such as hardness, softness, roughness and smoothness. The first six (to which solidity and number are sometimes added) are called “primary”; roughly speaking, they are said to be real objective properties of objects and to be distinctly known. The remaining, called “secondary”, are said to be in some way—metaphysically, epistemically, linguistically—derivative, less than fully real, or otherwise metaphysically feeble; or misleading, subjective, ambiguous, or otherwise not perspicuous. The lists map the extension of the division and the doctrine explains its basis.
 
-The distinction presupposes that things we perceive by our senses are mind-independent material objects, or substances, which possess qualities and quantities, have relations, and take part in events. Bases for the distinction come from the age-old attempt to learn what there is in the natural world, manage it for our purposes, and attain theoretical explanatory knowledge about it. They are located in the material and structural aspects of the universe, the psychology of sense perception, and their intersection. John Locke’s famous distinction has notably different variants in the seventeenth century and all of them are disputed. Other versions are advanced and debated through the eighteenth century. Although the distinction ceases to be of much interest during the heyday of idealism, it attracts attention during the mid to late twentieth century. More recently, questions about color that can be traced to the seventeenth century have come to the fore. (See M. Wilson 1992 on the early modern inheritance of twentieth century debates. See also the entries on color, auditory perception, and touch.)[^wilson-1992]
+The distinction presupposes that things we perceive by our senses are mind-independent material objects, or substances, which possess qualities and quantities, have relations, and take part in events. Bases for the distinction come from the age-old attempt to learn what there is in the natural world, manage it for our purposes, and attain theoretical explanatory knowledge about it. They are located in the material and structural aspects of the universe, the psychology of sense perception, and their intersection. John Locke’s famous distinction has notably different variants in the seventeenth century and all of them are disputed. Other versions are advanced and debated through the eighteenth century. Although the distinction ceases to be of much interest during the heyday of idealism, it attracts attention during the mid to late twentieth century. More recently, questions about color that can be traced to the seventeenth century have come to the fore. (See M. Wilson 1992 on the early modern inheritance of twentieth century debates. See also the entries on [color](../c/color.md), [auditory perception](../p/perception-auditory.md), and [touch](../t/touch.md).)
 
 Instead of trying to establish a canonical doctrine of primary and secondary qualities, it is better to recognize the close temporal and conceptual connection between seventeenth century variants of the distinction and the innovative non-Aristotelian theories of matter and sense perception inspired by Kepler’s amendments to the Copernican astronomy. This article considers the seventeenth and eighteenth century versions which have most influenced recent analytic philosophy. There are two reasons for this restriction. First, the historical debates are nuanced and subject to several interpretations; comparison helps to focus the questions they are meant to answer. Second, more recent work on particular secondary qualities is heavily influenced by diverse philosophical movements and changing views of the relation between philosophy and the sciences which cannot be adequately considered here (see Ross 2015)[^ross-2015]. This entry uses the following notational conventions: “PQ” stands for “primary quality”; “SQ”, for “secondary quality”; additional designations are formed in obvious ways. The name of one PQ or SQ is often used to indicate all qualities of the same type, e.g., “red, etc”. indicates red and the other SQs.)
 
@@ -47,9 +48,9 @@ Galileo objects specifically to two principles of a contemporary version of the 
 
 Descartes formulates no distinction of P/SQs but familiar doctrines to which he is committed point to one. He maintains that his mechanist theory of matter and motion can explain everything in the corporeal world (CSM 1.285; AT 8.323).[^note-2] He holds that bodies and minds are substances each of which can exist independently of the other (CSM 2.54; AT 7.78). According to him, knowledge of continuous extension, and the sizes, figures, positions, and local motions of its parts, is innate in the human intellect, or mind (CSM 2.44; AT 7.63). By contrast, we know SQs only with aid of the body (CSM 1.217; AT 8.33–4). The Cartesian P/SQ distinction implicit in these doctrines has three roots:
 
-- the theory of ideas which is central to Descartes’ epistemology and psychology,
-- the unity of a finite substance in general,
-- the composite unity of a human being. Brief explanations follow.
+* the theory of ideas which is central to Descartes’ epistemology and psychology,
+* the unity of a finite substance in general,
+* the composite unity of a human being. Brief explanations follow.
 
 #### 3.1.1 Ideas
 
@@ -67,10 +68,10 @@ In addition to unities of nature (substances), Descartes recognizes “unities o
 
 Four issues about Descartes’ P/SQ distinction are prominent in recent secondary literature:
 
-- How he purports to show that SQs as we sense them do not inhere in bodies
-- The metaphysical status of SQs
-- Whether ideas of SQs are mere (non-intentional) presentations or also intentional and if the latter, whether their content is internal or external
-- How the intellect affects sense perception of PQs by comparison with SQs.
+* How he purports to show that SQs as we sense them do not inhere in bodies
+* The metaphysical status of SQs
+* Whether ideas of SQs are mere (non-intentional) presentations or also intentional and if the latter, whether their content is internal or external
+* How the intellect affects sense perception of PQs by comparison with SQs.
 
 #### 3.2.1 An argument that bodies do not resemble SQs as we perceive them
 
@@ -88,8 +89,8 @@ A few scholars maintain that heat, e.g., is nothing other than a sensation on th
 
 Descartes repeatedly says we mistakenly suppose the things represented by ideas of SQs resemble the ideas. Is it possible for ideas to represent things and yet be misleading about what they are? The issue comes to a head in remarks about “materially false” ideas in *Mediation* 3. This is a non-judgmental sort of falsity “that occurs in ideas when they represent non-things as things”; for instance, ideas of heat and cold do not enable us to know whether one is the privation of the other, both are privative, or both are positive. Because there cannot be an idea that is not intentional, or of something, the idea that represents it as something positive should be called false (CSM 2.30; AT.7, 43–44). Arnauld objects that on Descartes’ theory, *X* cannot exist objectively in the mind as something other than it is; were the idea of *X* materially false, it would not be an idea of *X* (CSM 2.145–46; AT 7.206–07). Three points in Descartes’ reply are reasonably clear. First, material falsity does not have to do with the relation between an idea and its object but with the mental operation that makes the object appear in a manner that does not enable us to tell whether its object is privative or positive (CSM 2.162–3; AT 7.232). Second, ideas of SQs are confused and obscure; they involve sensations which are often wrongly taken to be the objects the ideas represent. Third, Descartes agrees with Arnauld: the idea of cold, e.g., cannot represent cold as something it is not (CSM 2.164; AT 7.234; for a different interpretation, see M. Wilson 1978: 114–16)[^wilson-1978]. The upshot is that ideas of color etc. are confused. They provide opportunity for error but are not erroneous representations (Hatfield 2011: 143–148)[^hatfield-2011]. Scholars disagree about how to interpret these texts in an internally consistent way. There are two basic positions:
 
-- Colors, etc. are non-intentional sensations;
-- Ideas of color, etc. are intentional but confused or obscure.
+* Colors, etc. are non-intentional sensations;
+* Ideas of color, etc. are intentional but confused or obscure.
 
 ##### SQs are non-intentional sensations
 
@@ -99,11 +100,11 @@ Several scholars urge that in Descartes’ considered opinion, SQs are sensation
 
 There are two things advocates of this view have to explain: what the intentional objects of these ideas are and what is the source of the confusion that stops short of misrepresentation. The literature offers several carefully developed accounts but brief descriptions will have to suffice here.
 
-- SQ ideas do not intrinsically or presentationally represent modifications of bodies but some texts imply they extrinsically represent things in our environment such as their causes (M. Wilson 1990 [1999]; Schmaltz 1992)[^schmaltz-1992][^wilson-1990]. See De Rosa (2010: 69–93) for critical discussion.
-- Simmons (2001)[^simmons-2001] maintains ideas of SQs have teleo-semantic content. They represent things in the external world that are beneficial or harmful to the perceiver. This is critically discussed by Detlefsen (2013a)[^detlefsen-2013a] and De Rosa (2010).
-- De Rosa (2010: 117–61) argues that the idea of color has two components: a manifest phenomenal presentation caused by interaction between parts of the body and the mind, and a latent clear and distinct idea of the external corporeal cause of the idea. The idea misrepresents the entity it represents because the representative aspect is latent. See Paul and Morrison (2014) for critical discussion.
-- Lilli Alanen (2003: 147–164)[^alanen-2003] offers a comprehensive, complex and subtle account of materially false ideas. Two features of this interpretation broadly considered can be mentioned here. Sensory ideas in general represent elements and events comprised in the mind/body union and do so by virtue of the complex relation that unites the mind and body. To this extent, they are intrinsically representative and ineliminably confused because the union is unintelligible to us. In addition, sensory ideas are signs of the external objects that cause them, informing us of their existence, changes, and effects on us. In this capacity, they have extrinsic content which is, again, incomprehensible to us. A second point is that sensory ideas comprise sensations and unnoticed judgments which accrue to them in childhood; some of these judgments ascribe qualities to objects they do not have. In this respect, ideas of SQs, and perhaps some PQs, are materially false.
-- Gary Hatfield (2013: 138–148)[^hatfield-2013] offers another comprehensive and subtle account. Here we can sketch three points. Ideas of colors, etc. are intrinsically representational; they represent by virtue of a similitude that is not phenomenally recognizable but understood with the aid of metaphysics and natural philosophy. They manifestly represent external objects as having colors, being red, e.g., and they obscurely represent micro-structural modes of bodies. So they accord with the account of material falsity in the Fourth Replies, i.e., they give opportunity for false belief and still represent their objects as they are. This comports well with relevant texts but the supposed similitude between SQs as we perceive them and configurations of insensible particles in motion may strain credulity.
+* SQ ideas do not intrinsically or presentationally represent modifications of bodies but some texts imply they extrinsically represent things in our environment such as their causes (M. Wilson 1990 [1999]; Schmaltz 1992)[^schmaltz-1992][^wilson-1990]. See De Rosa (2010: 69–93) for critical discussion.
+* Simmons (2001)[^simmons-2001] maintains ideas of SQs have teleo-semantic content. They represent things in the external world that are beneficial or harmful to the perceiver. This is critically discussed by Detlefsen (2013a)[^detlefsen-2013a] and De Rosa (2010).
+* De Rosa (2010: 117–61) argues that the idea of color has two components: a manifest phenomenal presentation caused by interaction between parts of the body and the mind, and a latent clear and distinct idea of the external corporeal cause of the idea. The idea misrepresents the entity it represents because the representative aspect is latent. See Paul and Morrison (2014) for critical discussion.
+* Lilli Alanen (2003: 147–164)[^alanen-2003] offers a comprehensive, complex and subtle account of materially false ideas. Two features of this interpretation broadly considered can be mentioned here. Sensory ideas in general represent elements and events comprised in the mind/body union and do so by virtue of the complex relation that unites the mind and body. To this extent, they are intrinsically representative and ineliminably confused because the union is unintelligible to us. In addition, sensory ideas are signs of the external objects that cause them, informing us of their existence, changes, and effects on us. In this capacity, they have extrinsic content which is, again, incomprehensible to us. A second point is that sensory ideas comprise sensations and unnoticed judgments which accrue to them in childhood; some of these judgments ascribe qualities to objects they do not have. In this respect, ideas of SQs, and perhaps some PQs, are materially false.
+* Gary Hatfield (2013: 138–148)[^hatfield-2013] offers another comprehensive and subtle account. Here we can sketch three points. Ideas of colors, etc. are intrinsically representational; they represent by virtue of a similitude that is not phenomenally recognizable but understood with the aid of metaphysics and natural philosophy. They manifestly represent external objects as having colors, being red, e.g., and they obscurely represent micro-structural modes of bodies. So they accord with the account of material falsity in the Fourth Replies, i.e., they give opportunity for false belief and still represent their objects as they are. This comports well with relevant texts but the supposed similitude between SQs as we perceive them and configurations of insensible particles in motion may strain credulity.
 
 ### 3.3 Intellect’s involvement in sense perception of PQs by comparison with SQs
 
@@ -116,17 +117,17 @@ A related issue is whether intellect is involved in perceptual knowledge of PQs 
 
 Advocates of the first position point to several texts:
 
-- the proof that in general, sensory ideas are caused by a substance that has all the qualities we clearly and distinctly perceive to exist in corporeal substance; clear and distinct perception is intellectual (CSM 2.55; AT 7.80; CSM 1.223; AT 8.40–41);
-- the pragmatic non-theoretical purpose of sense perception (CSM 2.57; AT 7.82–3; CSM 1.224;AT 8.42);
-- the theory that we see distance by a natural geometry (*Optics*, CSM 1.170; AT 6.137–80);
-- the doctrine that we know PQs and SQs of objects in quite different ways: “our knowledge of what it is for an object to have a shape is more clear than our knowledge of what it is for it be coloured” (CSM 1.18–9; AT 8.34).
+* the proof that in general, sensory ideas are caused by a substance that has all the qualities we clearly and distinctly perceive to exist in corporeal substance; clear and distinct perception is intellectual (CSM 2.55; AT 7.80; CSM 1.223; AT 8.40–41);
+* the pragmatic non-theoretical purpose of sense perception (CSM 2.57; AT 7.82–3; CSM 1.224;AT 8.42);
+* the theory that we see distance by a natural geometry (*Optics*, CSM 1.170; AT 6.137–80);
+* the doctrine that we know PQs and SQs of objects in quite different ways: “our knowledge of what it is for an object to have a shape is more clear than our knowledge of what it is for it be coloured” (CSM 1.18–9; AT 8.34).
 
 In opposition, critics note that most of these passages concern features of sense perception in general and the one exception is a passage that does not apply to sensory knowledge at all.
 
-- Perception of the particular figures of particular things is less certain than our knowledge that figures, etc. exist in the causes of our sensory ideas in general (CSM 2.27, 55, 57; AT 7.39, 80, 83); we make mistakes about the size and distance of the sun.
-- Sense perception in general has a pragmatic purpose (CSM 2.57; AT 7.82–3).
-- Our initial visual ideas of distance are, like our initial ideas of all sensible qualities, direct effects of motions in and around the pineal gland (*Optics*, CSM 1.167; AT 6.130; Hatfield 2015)[^hatfield-2015].
-- The greater clarity of our knowledge of PQs is not manifested by sense perception but by reflection on what we know *a priori* about the nature of corporeal substance and its modes (Ortín Nadal 2019: 1129–31)[^ortín-2019].
+* Perception of the particular figures of particular things is less certain than our knowledge that figures, etc. exist in the causes of our sensory ideas in general (CSM 2.27, 55, 57; AT 7.39, 80, 83); we make mistakes about the size and distance of the sun.
+* Sense perception in general has a pragmatic purpose (CSM 2.57; AT 7.82–3).
+* Our initial visual ideas of distance are, like our initial ideas of all sensible qualities, direct effects of motions in and around the pineal gland (*Optics*, CSM 1.167; AT 6.130; Hatfield 2015)[^hatfield-2015].
+* The greater clarity of our knowledge of PQs is not manifested by sense perception but by reflection on what we know *a priori* about the nature of corporeal substance and its modes (Ortín Nadal 2019: 1129–31)[^ortín-2019].
 
 #### 3.3.2 Perceptual knowledge is unified
 
@@ -154,11 +155,11 @@ This is usually discussed in connection with qualities of the sort Boyle calls �
 
 Scholars have taken five basic positions on this question.
 
-- Peter Alexander (1974: 229–238; 1985: 73–85) argues that qualities that are sensible are textures, but colors, green, blue, etc. are nothing but mind-dependent sensations. But textual evidence of this is compromised by the ambiguity of names of SQs (Anstey 2000)[^anstey-2000].
-- Mackie (1976: 14–15)[^mackie-1976] suggests SQs are dispositions based on the intrinsic MAs of the bodies to which the qualities belong, The main problem is that the texts do not clearly articulate the distinction between a disposition and its basis in things that are so disposed. Boyle’s terminology is unstable across different works, and less than precise (Stewart 1991: xiv)[^stewart-1991], and the texts focus on the horizontal two-place relation between bodies (or bodies and perceivers) that form a quality without saying much about the vertical presumably three-place relation between a quality and two sets of MAs.
-- According to Anstey (2000: 105–07)[^anstey-2000], Boyle’s natural philosophical work shows a deep interest in framing hypotheses about the corpuscular constitutions of specific qualities, i.e., physical reductions of qualities deemed possible, but his work also exhibits a deep investment in the CT which states that MAs are basic and qualities are dependent entities which are explained by them. Anstey concludes these commitments are inconsistent and irreconcilable.
-- Keating (1993)[^keating-1993] argues that Boyle’s strong inclination toward the reduction of qualities to MAs pushes him to say that colors, etc. are mind-dependent sensations.
-- O’Toole (1974: 307–13; followed by Kaufman (2006: 190–1)[^kaufman-2006]) argues that for Boyle, qualities are relational properties of bodies rather than intrinsic to any one body. He notes that the texts taken to say the SQs of a pair of bodies are identical to their MAs actually say that in each body there is nothing but its MAs while saying the quality is a relation over and above that We mentioned congruance and spatial and temporal co-existence; means of applying one body to the other are also suggested.
+* Peter Alexander (1974: 229–238; 1985: 73–85) argues that qualities that are sensible are textures, but colors, green, blue, etc. are nothing but mind-dependent sensations. But textual evidence of this is compromised by the ambiguity of names of SQs (Anstey 2000)[^anstey-2000].
+* Mackie (1976: 14–15)[^mackie-1976] suggests SQs are dispositions based on the intrinsic MAs of the bodies to which the qualities belong, The main problem is that the texts do not clearly articulate the distinction between a disposition and its basis in things that are so disposed. Boyle’s terminology is unstable across different works, and less than precise (Stewart 1991: xiv)[^stewart-1991], and the texts focus on the horizontal two-place relation between bodies (or bodies and perceivers) that form a quality without saying much about the vertical presumably three-place relation between a quality and two sets of MAs.
+* According to Anstey (2000: 105–07)[^anstey-2000], Boyle’s natural philosophical work shows a deep interest in framing hypotheses about the corpuscular constitutions of specific qualities, i.e., physical reductions of qualities deemed possible, but his work also exhibits a deep investment in the CT which states that MAs are basic and qualities are dependent entities which are explained by them. Anstey concludes these commitments are inconsistent and irreconcilable.
+* Keating (1993)[^keating-1993] argues that Boyle’s strong inclination toward the reduction of qualities to MAs pushes him to say that colors, etc. are mind-dependent sensations.
+* O’Toole (1974: 307–13; followed by Kaufman (2006: 190–1)[^kaufman-2006]) argues that for Boyle, qualities are relational properties of bodies rather than intrinsic to any one body. He notes that the texts taken to say the SQs of a pair of bodies are identical to their MAs actually say that in each body there is nothing but its MAs while saying the quality is a relation over and above that We mentioned congruance and spatial and temporal co-existence; means of applying one body to the other are also suggested.
 
 ### 4.2 The “dispositive sense” of having a sensible quality
 
@@ -211,15 +212,15 @@ In support of the positive resemblance between PQs and ideas of them, Locke appe
 
 Seventh, sections 22–6 stress that PQs are real qualities whereas SQs are imputed qualities. Two things are said to mark PQs as real:
 
-- mind-independence: PQs are in bodies whether they are perceived or not (E 2.8.23); bodies would have them if there were no sensible beings (E 2.31.2) and
-- the dependence of SQs on PQs of insensible particles (E 2.8.23).
+* mind-independence: PQs are in bodies whether they are perceived or not (E 2.8.23); bodies would have them if there were no sensible beings (E 2.31.2) and
+* the dependence of SQs on PQs of insensible particles (E 2.8.23).
 
 The vast secondary literature on this doctrine raises a large number of debatable questions. The following issues are considered here because they are particularly important for understanding what is distinctive about Locke’s version of the P/SQ distinction:
 
-- Whether SQs are a sort of quality or a sort of power
-- The epistemic basis of the criteria of PQs
-- The metaphysical status of SQs
-- What it is for the idea of a PQ to resemble a PQ of a body according to Locke.
+* Whether SQs are a sort of quality or a sort of power
+* The epistemic basis of the criteria of PQs
+* The metaphysical status of SQs
+* What it is for the idea of a PQ to resemble a PQ of a body according to Locke.
 
 ### 5.2 Issues
 
@@ -266,8 +267,8 @@ Without objecting to this account of the semantics of names of SQs, we can add t
 
 Locke’s RT has spawned confusion on at least two points of doctrine:
 
-- How resemblance between an idea of sensation and a quality existing in actual things is to be understood;
-- Why RT is important, or what Locke intends to convey by asserting it.
+* How resemblance between an idea of sensation and a quality existing in actual things is to be understood;
+* Why RT is important, or what Locke intends to convey by asserting it.
 
 ##### How is “resemblance” to be understood?
 
@@ -275,8 +276,8 @@ Ayers (2011: 151–57)[^ayers-2011] observes that Locke has more than one accoun
 
 But Jacovides (1999)[^jacovides-1999], undertakes to defend the literal interpretation of the positive RT. His defense is limited in two ways: it applies only to visual ideas that are products of experience and metnions only respects of resemblance that Locke and his contemporaries would have found acceptable, such as the image of a tri image of a square and a square. Two broad problems can be mentioned:
 
-- Locke appears to assert that all ideas of PQs—tactual as well as visual—resemble qualities of their causes and
-- on this interpretation, the resemblance might be far from exact; but the texts speak of “perfect resemblances” and mirror images (E 2.8.16).
+* Locke appears to assert that all ideas of PQs—tactual as well as visual—resemble qualities of their causes and
+* on this interpretation, the resemblance might be far from exact; but the texts speak of “perfect resemblances” and mirror images (E 2.8.16).
 
 ##### Why does Locke want to establish RT?
 
@@ -312,8 +313,8 @@ The second reflection concerns the “capitol part” sensations bear in the “
 
 Two main issues are debated in the literature on Reid’s P/SQ distinction:
 
-- Whether SQs as known by our senses are dispositions or causal bases of them;
-- Whether or not the capitol part thesis commits Reid to the view that sensations are semantic constituents of the meanings of SQ terms (Lehrer 1989: 27)[^lehrer-1989].
+* Whether SQs as known by our senses are dispositions or causal bases of them;
+* Whether or not the capitol part thesis commits Reid to the view that sensations are semantic constituents of the meanings of SQ terms (Lehrer 1989: 27)[^lehrer-1989].
 
 ### 6.1 Are SQs dispositions or causal bases?
 
@@ -351,11 +352,7 @@ Van Cleve reports his belief that Reid meant it to entail that SQs are dispositi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qualities-prim-sec). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qualities-prim-sec/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qualities-prim-sec&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qualities-prim-sec/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qualities-prim-sec" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qualities-prim-sec/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qualities-prim-sec&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qualities-prim-sec/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -363,7 +360,7 @@ Van Cleve reports his belief that Reid meant it to entail that SQs are dispositi
 
 ## Related Entries
 
-atomism: ancient | Boyle, Robert | color | Democritus | Descartes, René | Locke, John | Locke, John: on real essence | Locke, John: philosophy of science | perception: auditory | perception: olfactory | Reid, Thomas | touch
+[atomism: ancient](../a/atomism-ancient.md) | [Boyle, Robert](../b/boyle.md) | [color](../c/color.md) | [Democritus](../d/democritus.md) | [Descartes, René](../d/descartes.md) | [Locke, John](../l/locke.md) | [Locke, John: on real essence](../r/real-essence.md) | [Locke, John: philosophy of science](../l/locke-philosophy-science.md) | [perception: auditory](../p/perception-auditory.md) | perception: olfactory | [Reid, Thomas](../r/reid.md) | [touch](../t/touch.md)
 
 ## Notes（原文脚注）
 

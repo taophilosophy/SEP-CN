@@ -1,4 +1,5 @@
 # Reasons for Action: Agent-Neutral vs. Agent-Relative
+
 **First published Thu Aug 11, 2005; substantive revision Fri Dec 23, 2022**
 
 *Ridge, Michael*
@@ -25,7 +26,7 @@ In any event, for Nagel, the preceding principle (and hence the corresponding re
 
 > (*p*, *A*) (If *A* will make *p*’s friend happy then *p* has reason to promote *A*)
 
-This principle is agent-relative because the free-agent variable ‘*p*’ does appear in its antecedent. Basically, if the sufficient condition for the application of the reason predicate (the condition given by the antecedent of the principle corresponding to the reason) includes such a free-agent variable then the reason is agent-relative; otherwise it is agent-neutral. It is easy enough to see that on this conception, *ethical egoism* is an agent-relative theory (and hence concerns agent-relative reasons) while objective utilitarianism is an agent-neutral theory (and hence concerns agent-neutral reasons). For egoism holds that there is reason for a given agent to do something just in case his doing it would promote *his* welfare. Whereas objective *utilitarianism*, see the entry on consequentialism, (on at least one version) holds that someone ought to do something just insofar as it promotes welfare, period (no matter whose it is). It is also important to be clear that the principles Nagel has in mind must be understood as the basic normative principles of a theory rather than the theory’s account of what gives those principles their status as basic normative principles.[^note-2] Otherwise various meta-ethical (see entry on metaethics) theories of what it is to be a reason (e.g., informed desire accounts) might be taken to imply agent-relativity when in fact they should be understood as neutral on this issue.
+This principle is agent-relative because the free-agent variable ‘*p*’ does appear in its antecedent. Basically, if the sufficient condition for the application of the reason predicate (the condition given by the antecedent of the principle corresponding to the reason) includes such a free-agent variable then the reason is agent-relative; otherwise it is agent-neutral. It is easy enough to see that on this conception, *ethical egoism* is an agent-relative theory (and hence concerns agent-relative reasons) while objective utilitarianism is an agent-neutral theory (and hence concerns agent-neutral reasons). For egoism holds that there is reason for a given agent to do something just in case his doing it would promote *his* welfare. Whereas objective *utilitarianism*, see the entry on [consequentialism](../c/consequentialism.md), (on at least one version) holds that someone ought to do something just insofar as it promotes welfare, period (no matter whose it is). It is also important to be clear that the principles Nagel has in mind must be understood as the basic normative principles of a theory rather than the theory’s account of what gives those principles their status as basic normative principles.[^note-2] Otherwise various meta-ethical (see entry on [metaethics](../m/metaethics.md)) theories of what it is to be a reason (e.g., informed desire accounts) might be taken to imply agent-relativity when in fact they should be understood as neutral on this issue.
 
 Nagel’s version of the distinction is ‘principle-based’ in the fairly straightforward sense that one must first look to the principle corresponding to a given reason to determine whether it is agent-relative or agent-neutral. Nagel also makes this clear in his later work. In *The View From Nowhere* he holds that,
 
@@ -214,19 +215,15 @@ The agent-relative/agent-neutral distinction is extremely important to a wide ra
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasons-agent). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reasons-agent/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reasons-agent&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/reasons-agent/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasons-agent" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reasons-agent/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reasons-agent&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/reasons-agent/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Consequentializing: Part I](http://peasoup.typepad.com/peasoup/2004/06/consequentializ.html) by Douglas Portmore (PEA Soup blog entry)
+* [Consequentializing: Part I](http://peasoup.typepad.com/peasoup/2004/06/consequentializ.html) by Douglas Portmore (PEA Soup blog entry)
 
 ## Related Entries
 
-consequentialism | metaethics | moral particularism | obligations: special
+[consequentialism](../c/consequentialism.md) | [metaethics](../m/metaethics.md) | [moral particularism](../m/moral-particularism.md) | [obligations: special](../s/special-obligations.md)
 
 ### Acknowledgments
 
@@ -306,7 +303,7 @@ Many thanks to David Copp and Walter Sinnott-Armstrong for helpful feedback on a
 
 [^mckeever-2006]: –––, 2006. *Principled Ethics: Generalism as a Regulative Ideal*, New York: Oxford University Press.
 
-[^mckeever-2016]: –––, 2016. “Moral Particularism and Moral Generalism”, in *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/moral-particularism-generalism/](https://plato.stanford.edu/archives/win2016/entries/moral-particularism-generalism/)>
+[^mckeever-2016]: –––, 2016. “Moral Particularism and Moral Generalism”, in *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/moral-particularism-generalism/](../m/moral-particularism-generalism.md)>
 
 [^mcnaughton-1988]: McNaughton, D., 1988. *Moral Vision*, Oxford: Blackwell.
 

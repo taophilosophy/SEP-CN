@@ -2,7 +2,7 @@
 
 > （《reasoning-defeasible》词条补充材料，源：plato.stanford.edu/entries/reasoning-defeasible/suppl2.html）
 
-#### Supplement to Defeasible Reasoning
+## Supplement to Defeasible Reasoning
 
 ## Semantic Inheritance Networks
 

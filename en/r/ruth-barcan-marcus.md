@@ -1,4 +1,5 @@
 # Ruth Barcan Marcus
+
 **First published Tue Mar 5, 2024**
 
 *Ballarin, Roberta*
@@ -41,23 +42,23 @@ Barcan uses Greek letters in the metalanguage: upper case Greek letters represen
 
 *Barcan’s 1946 Quantified S2 System*
 
-- *Axiom Schemata*
-- $(A\land B)\Rightarrow(B\land A)$
-- $(A\land B)\Rightarrow A$
-- $A \Rightarrow (A \land A)$
-- $((A\land B) \land \Gamma) \Rightarrow (A\land (B \land \Gamma))$
-- $((A\Rightarrow B) \land (B\Rightarrow \Gamma)) \Rightarrow (A\Rightarrow \Gamma)$
-- $((A\land (A\Rightarrow B) )\Rightarrow B$
-- $\modalD (A\land B) \Rightarrow \modalD A$
-- $(\forall \alpha) A \Rightarrow B$, where *α* and *β* are individual variables, no free occurrence of *α* in $A$ is in a wf’d part of $A$ of the form $(\forall \beta)\Gamma$ and $B$ results from the substitution of *β* for all free occurrences of *α* in $A$.
-- $(\forall \alpha) (A \rightarrow B) \Rightarrow ((\forall \alpha) A \rightarrow (\forall \alpha B))$
-- $A \Rightarrow (\forall \alpha) A$, where *α* is not free in $A$.
-- $\modalD (\exists \alpha)A \Rightarrow (\exists\alpha)\modalD A$
-- *Rules of Inference*
-- Modus Ponens for $\Rightarrow$: from $A$ and $(A \Rightarrow B)$ infer $B$.
-- Adjunction: from $A$ and $B$ infer $(A \land B)$.
-- Substitution of Strict Equivalents: if $$(\forall\alpha_1)(\forall\alpha_2) \ldots (\forall\alpha_n) (\Gamma\Leftrightarrow E)$$ (where $\alpha_1$, $\alpha_2$, …, $\alpha_n$ are all the free variables in *Γ* and $E$) and $B$ results from $A$ by substituting $E$ for one or more occurrences of *Γ* in $A$, then infer $A$ from $B$ and $B$ from $A$.
-- Generalization: if $B$ is the result of substituting the individual variable *β* for all free occurrences of *α* in $A$, then infer $(\forall\beta)B$ from $A$.
+* *Axiom Schemata*
+* $(A\land B)\Rightarrow(B\land A)$
+* $(A\land B)\Rightarrow A$
+* $A \Rightarrow (A \land A)$
+* $((A\land B) \land \Gamma) \Rightarrow (A\land (B \land \Gamma))$
+* $((A\Rightarrow B) \land (B\Rightarrow \Gamma)) \Rightarrow (A\Rightarrow \Gamma)$
+* $((A\land (A\Rightarrow B) )\Rightarrow B$
+* $\modalD (A\land B) \Rightarrow \modalD A$
+* $(\forall \alpha) A \Rightarrow B$, where *α* and *β* are individual variables, no free occurrence of *α* in $A$ is in a wf’d part of $A$ of the form $(\forall \beta)\Gamma$ and $B$ results from the substitution of *β* for all free occurrences of *α* in $A$.
+* $(\forall \alpha) (A \rightarrow B) \Rightarrow ((\forall \alpha) A \rightarrow (\forall \alpha B))$
+* $A \Rightarrow (\forall \alpha) A$, where *α* is not free in $A$.
+* $\modalD (\exists \alpha)A \Rightarrow (\exists\alpha)\modalD A$
+* *Rules of Inference*
+* Modus Ponens for $\Rightarrow$: from $A$ and $(A \Rightarrow B)$ infer $B$.
+* Adjunction: from $A$ and $B$ infer $(A \land B)$.
+* Substitution of Strict Equivalents: if $$(\forall\alpha_1)(\forall\alpha_2) \ldots (\forall\alpha_n) (\Gamma\Leftrightarrow E)$$ (where $\alpha_1$, $\alpha_2$, …, $\alpha_n$ are all the free variables in *Γ* and $E$) and $B$ results from $A$ by substituting $E$ for one or more occurrences of *Γ* in $A$, then infer $A$ from $B$ and $B$ from $A$.
+* Generalization: if $B$ is the result of substituting the individual variable *β* for all free occurrences of *α* in $A$, then infer $(\forall\beta)B$ from $A$.
 
 Though formulated for strict implication ($\Rightarrow$), most axioms, as well as the rules, are standard for non-modal systems. The purely modal additions are Axiom 7, the so-called consistency axiom characteristic of S2, and Axiom 11, the Barcan formula, as Prior will later dub it (1956: 60).
 
@@ -369,7 +370,7 @@ One interesting, debated question is whether back in 1961 Marcus was already pro
 On the one hand, Marcus’s mention of ideal names and of making recourse to a dictionary seems to indicate that she is still, like Smullyan, thinking not of ordinary names, which are not defined in ordinary dictionaries, but of Russell’s logical ones. The use of Russellian names presupposes a special form of acquaintance with their referents that preserves the *a priori* status of necessarily true statements of the form “$a=b$”, in line with the logical and analytic interpretation of the modalities on which Quine, Smullyan and Marcus were focused at the time. If $a$ and $b$ are ideal Russellian names, then “$a=b$” is necessary but *a priori* too. Marcus is also thinking of logical constants, which belong to formal languages and do not have an ordinary interpretation in a natural language. Here are some expressions of the Russellian vein of Marcus’s view:
 
 > We are here talking of proper names in the ideal sense, as tags and not descriptions. Presumably, if a single object had more than one tag, there would be a way of finding out such as having recourse to a dictionary or some analogous inquiry, which would resolve the question as to whether the two tags denote the same thing. (1962a: 142)
-
+>
 > And to discover that we have alternative proper names for the same object we turn to a lexicon, or, in the case of a formal language, to the meaning postulates. (1963a: 132)
 
 A lexicon which does for names what meaning postulates do for constants can hardly be claimed to be the sort of biographical dictionary or encyclopedia of which Marcus speaks in later work (e.g., in 1980a: 503).
@@ -597,22 +598,18 @@ Like her metaphysical views and her extended view of rationality, Marcus’s tak
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ruth-barcan-marcus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ruth-barcan-marcus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ruth-barcan-marcus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ruth-barcan-marcus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ruth-barcan-marcus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ruth-barcan-marcus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ruth-barcan-marcus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ruth-barcan-marcus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ruth Barcan Marcus Papers (Yale)](https://archives.yale.edu/repositories/12/resources/5229)
-- [Ruth Barcan Marcus (The Shalvi/Hyman Encyclopedia of Jewish Women)](https://jwa.org/encyclopedia/article/marcus-ruth-barcan)
-- [Ruth Barcan Marcus (We Remember, Jewish Women’s Archive)](https://jwa.org/weremember/marcus-ruth)
-- [Ruth Barcan Marcus (UC Irvine)](https://www.lib.uci.edu/library/publications/philosophy/marcus.html)
+* [Ruth Barcan Marcus Papers (Yale)](https://archives.yale.edu/repositories/12/resources/5229)
+* [Ruth Barcan Marcus (The Shalvi/Hyman Encyclopedia of Jewish Women)](https://jwa.org/encyclopedia/article/marcus-ruth-barcan)
+* [Ruth Barcan Marcus (We Remember, Jewish Women’s Archive)](https://jwa.org/weremember/marcus-ruth)
+* [Ruth Barcan Marcus (UC Irvine)](https://www.lib.uci.edu/library/publications/philosophy/marcus.html)
 
 ## Related Entries
 
-belief | Carnap, Rudolf | essential vs. accidental properties | existence | identity | Lewis, Clarence Irving | logic, history of: modal logic | logic: classical | logic: deontic | logic: intensional | logic: modal | moral dilemmas | names | natural deduction systems in logic | natural kinds | nominalism: in metaphysics | possibilism-actualism debate | possible worlds | *Principia Mathematica* | quantifiers and quantification | Quine, Willard Van Orman | Russell, Bertrand
+[belief](../b/belief.md) | [Carnap, Rudolf](../c/carnap.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [existence](../e/existence.md) | [identity](../i/identity.md) | [Lewis, Clarence Irving](../l/lewis-ci.md) | [logic, history of: modal logic](../l/logic-modal-origins.md) | [logic: classical](../l/logic-classical.md) | [logic: deontic](../l/logic-deontic.md) | [logic: intensional](../l/logic-intensional.md) | [logic: modal](../l/logic-modal.md) | [moral dilemmas](../m/moral-dilemmas.md) | [names](../n/names.md) | [natural deduction systems in logic](../n/natural-deduction.md) | [natural kinds](../n/natural-kinds.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible worlds](../p/possible-worlds.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [quantifiers and quantification](../q/quantification.md) | [Quine, Willard Van Orman](../q/quine.md) | [Russell, Bertrand](../r/russell.md)
 
 ### Acknowledgments
 

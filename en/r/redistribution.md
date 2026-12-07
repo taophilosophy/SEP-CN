@@ -1,4 +1,5 @@
 # Redistribution
+
 **First published Fri Jul 2, 2004; substantive revision Wed Feb 7, 2018**
 
 *Barry, Christian*
@@ -41,7 +42,7 @@ Talk of redistribution implies a baseline, some distribution to which another di
 
 ### 2.1 Diachronic Redistribution
 
-The baseline distribution can be specified *diachronically*, in terms of some distribution that held at an earlier time. Economists, for example, often refer to policies as having redistributive effects when they engender a different pattern of holdings than obtained previously. Redistribution of wealth, in this sense, occurs whenever there is a shift in patterns of holdings over time (among some set of subjects) in response to some policy or other social mechanism. On this understanding, we can determine whether redistribution has taken place by identifying (1) a pattern of holdings at time *t*₁ that characterizes the initial distribution; (2) a pattern of holdings at time *t*₂ that characterizes the later distribution; and ^{}(3) some policy or other social mechanism that, intentionally or not, caused the change in patterns of holdings between *t*₁ and *t*₂.[^note-2] Let us call redistribution that invokes a diachronically specified baseline ‘diachronic redistribution.’ Diachronic redistribution can be brought about through many different means, including the reform of social institutions (for example, torts, rules governing competition, trade and tax policy, or the structure of markets in capital and labor), changes in the prevailing social ethos, or specific market or other interventions by governments.
+The baseline distribution can be specified *diachronically*, in terms of some distribution that held at an earlier time. Economists, for example, often refer to policies as having redistributive effects when they engender a different pattern of holdings than obtained previously. Redistribution of wealth, in this sense, occurs whenever there is a shift in patterns of holdings over time (among some set of subjects) in response to some policy or other social mechanism. On this understanding, we can determine whether redistribution has taken place by identifying (1) a pattern of holdings at time *t*₁ that characterizes the initial distribution; (2) a pattern of holdings at time *t*₂ that characterizes the later distribution; and <sup></sup>(3) some policy or other social mechanism that, intentionally or not, caused the change in patterns of holdings between *t*₁ and *t*₂.[^note-2] Let us call redistribution that invokes a diachronically specified baseline ‘diachronic redistribution.’ Diachronic redistribution can be brought about through many different means, including the reform of social institutions (for example, torts, rules governing competition, trade and tax policy, or the structure of markets in capital and labor), changes in the prevailing social ethos, or specific market or other interventions by governments.
 
 #### 2.1.1 Purposive Diachronic Redistribution
 
@@ -129,11 +130,7 @@ But couching discussions of distributive justice in terms implied by redistribut
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=redistribution). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/redistribution/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=redistribution&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/redistribution/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=redistribution" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/redistribution/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=redistribution&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/redistribution/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -141,7 +138,7 @@ But couching discussions of distributive justice in terms implied by redistribut
 
 ## Related Entries
 
-equality | justice: distributive | justice: international distributive | Rawls, John
+[equality](../e/equality.md) | [justice: distributive](../j/justice-distributive.md) | [justice: international distributive](../i/international-justice.md) | [Rawls, John](../r/rawls.md)
 
 ### Acknowledgments
 

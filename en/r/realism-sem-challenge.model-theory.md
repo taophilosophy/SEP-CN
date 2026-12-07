@@ -2,7 +2,7 @@
 
 > （《realism-sem-challenge》词条补充材料，源：plato.stanford.edu/entries/realism-sem-challenge/model-theory.html）
 
-#### Supplement to Challenges to Metaphysical Realism
+## Supplement to Challenges to Metaphysical Realism
 
 ## Model Theory: Core Ideas
 

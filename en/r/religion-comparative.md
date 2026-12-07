@@ -1,4 +1,5 @@
 # Comparative Philosophy of Religion
+
 **First published Wed Mar 19, 2025**
 
 *Burley, Mikel*
@@ -193,22 +194,18 @@ Nonetheless, those who call for an expansion or diversification of philosophy of
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religion-comparative). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/religion-comparative/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=religion-comparative&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/religion-comparative/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religion-comparative" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/religion-comparative/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=religion-comparative&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/religion-comparative/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Comparison Project](https://comparisonproject.wp.drake.edu/) (Drake University)
-- [Global Critical Philosophy of Religion](https://globalcritical.as.ua.edu/) website
-- [Philosophy of Religion Blog](https://philosophyofreligion.org/)
-- [Philosophy of Religions: Cross-Cultural, Multi-Religious Approaches](https://philosophyofreligions.leeds.ac.uk/) Conference, University of Leeds, July 3–4, 2018
+* [The Comparison Project](https://comparisonproject.wp.drake.edu/) (Drake University)
+* [Global Critical Philosophy of Religion](https://globalcritical.as.ua.edu/) website
+* [Philosophy of Religion Blog](https://philosophyofreligion.org/)
+* [Philosophy of Religions: Cross-Cultural, Multi-Religious Approaches](https://philosophyofreligions.leeds.ac.uk/) Conference, University of Leeds, July 3–4, 2018
 
 ## Related Entries
 
-Buddha | comparative philosophy: Chinese and Western | cultural heritage, ethics of | God: and other ultimates | Kierkegaard, Søren | Madhyamaka | Nishida Kitarō | religion: concept of | religion: philosophy of | religious diversity | Schopenhauer, Arthur | Zhuangzi
+[Buddha](../b/buddha.md) | [comparative philosophy: Chinese and Western](../c/comparphil-chiwes.md) | [cultural heritage, ethics of](../e/ethics-cultural-heritage.md) | [God: and other ultimates](../g/god-ultimates.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Madhyamaka](../m/madhyamaka.md) | [Nishida Kitarō](../n/nishida-kitaro.md) | [religion: concept of](../c/concept-religion.md) | [religion: philosophy of](../p/philosophy-religion.md) | [religious diversity](../r/religious-pluralism.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Zhuangzi](../z/zhuangzi.md)
 
 ## Notes（原文脚注）
 

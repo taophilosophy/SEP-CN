@@ -1,4 +1,5 @@
 # Mental Representation in Medieval Philosophy
+
 **First published Fri May 28, 2004; substantive revision Mon Dec 18, 2023**
 
 *Lagerlund, Henrik*
@@ -89,11 +90,7 @@ Buridan is defending an internalist semantics for singular terms. It is not inte
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=representation-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/representation-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=representation-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/representation-medieval/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=representation-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/representation-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=representation-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/representation-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -101,7 +98,7 @@ Buridan is defending an internalist semantics for singular terms. It is not inte
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle, General Topics: psychology | Auriol [Aureol, Aureoli], Peter | Buridan, John [Jean] | intentionality | intentionality: in ancient philosophy | intentionality: medieval theories of | mental representation | Ockham [Occam], William
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Auriol \[Aureol, Aureoli\], Peter](../a/auriol.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [intentionality](../i/intentionality.md) | [intentionality: in ancient philosophy](../i/intentionality-ancient.md) | intentionality: medieval theories of | [mental representation](../m/mental-representation.md) | [Ockham \[Occam\], William](../o/ockham.md)
 
 [^abelard-1956]: Abelard, *Dialectica*, ed. L.M. de Rijk, Assen: van Gorcum, 1956.
 

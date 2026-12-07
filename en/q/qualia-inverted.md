@@ -1,4 +1,5 @@
 # Inverted Qualia
+
 **First published Wed Nov 10, 2004; substantive revision Wed Jan 29, 2025**
 
 *Byrne, Alex*
@@ -7,7 +8,7 @@ Qualia inversion thought experiments are ubiquitous in contemporary philosophy o
 
 Section 1 explains what “qualia” are supposed to be. Section 2 describes the many different sorts of “inverted qualia” (specifically, “inverted spectrum”) thought experiments, including a close cousin that does not involve inversion. Section 3 discusses the major philosophical arguments that appeal to spectrum inversion.
 
-This article is long and goes into intricate details that some readers will wish to ignore. Those wanting a shorter introduction should read section 1 (skipping subsection 1.1), section 2 (subsections 2.1, 2.2, 2.3), and subsection 3.1. (Another shorter introduction is Ross 2020.) Those new to the topic should first read the entry on qualia.
+This article is long and goes into intricate details that some readers will wish to ignore. Those wanting a shorter introduction should read section 1 (skipping subsection 1.1), section 2 (subsections 2.1, 2.2, 2.3), and subsection 3.1. (Another shorter introduction is Ross 2020.) Those new to the topic should first read the entry on [qualia](../q/qualia.md).
 
 ## 1. Qualia
 
@@ -23,7 +24,7 @@ Thus your experience of the crimson patch has a quale (call it ‘$Q_{C}$’) th
 
 In addition to the quale $Q_{C}$, your experience of the crimson patch has quale $Q_{R}$ which it shares with your experiences of the vermilion patch, blood, fire trucks, strawberries, ripe tomatoes, and so on. Your experience of the turquoise patch (in isolation) lacks $Q_{R}$.
 
-It must be emphasized that ‘$Q_{C}$’, for example, is not *explicitly defined* using color terminology. ‘$Q_{C}$’ is not stipulated to be an abbreviation of ‘the property of being an experience of something’s looking crimson’, for instance. Rather, the role of descriptions like the latter is simply to draw attention to the salient property that ‘$Q_{C}$’ is supposed to be a name for, in much the same way that one might introduce the unfamiliar name ‘Eugene Cernan’ by saying that it refers to the last man to walk on the moon. In the jargon, the description ‘the property of being an experience of something’s looking crimson’ can be used to *fix the reference* of ‘$Q_{C}$’. (See the entry on reference.)
+It must be emphasized that ‘$Q_{C}$’, for example, is not *explicitly defined* using color terminology. ‘$Q_{C}$’ is not stipulated to be an abbreviation of ‘the property of being an experience of something’s looking crimson’, for instance. Rather, the role of descriptions like the latter is simply to draw attention to the salient property that ‘$Q_{C}$’ is supposed to be a name for, in much the same way that one might introduce the unfamiliar name ‘Eugene Cernan’ by saying that it refers to the last man to walk on the moon. In the jargon, the description ‘the property of being an experience of something’s looking crimson’ can be used to *fix the reference* of ‘$Q_{C}$’. (See the entry on [reference](../r/reference.md).)
 
 Qualia terminology can be introduced in a similar manner for other sorts of visual experiences (seeing differently shaped patches, for instance), for other perceptual modalities, for bodily sensations, and for thoughts, imagery, emotions, and so forth. It is controversial whether some of these mental events/states have qualia—in particular, episodes of conscious thought, at least some of which seem devoid of phenomenology.[^note-2]
 
@@ -39,7 +40,7 @@ The American pragmatist C. I. Lewis introduced ‘qualia’ into contemporary ph
 
 ## 2. Inverted qualia scenarios
 
-Let’s say that a *scenario* is a (more-or-less detailed) story, which may be possible or impossible. (So, for example, there is a scenario in which someone squares the circle.) Corresponding to a scenario is what we can call a *hypothesis*: that the scenario is *possible*. So, for example, the hypothesis corresponding to a circle-squaring scenario is false. There are a variety of “inverted qualia” scenarios in the literature—almost always involving color perception—whose corresponding hypotheses differ in plausibility. These hypotheses are used as premises in a number of philosophical arguments, discussed in section 3 below. Although color perception is the central example, there are inversion scenarios for other visual attributes, or attributes detectable by other sensory modalities (for audition, see the entry on auditory perception, subsection 3.2.5).
+Let’s say that a *scenario* is a (more-or-less detailed) story, which may be possible or impossible. (So, for example, there is a scenario in which someone squares the circle.) Corresponding to a scenario is what we can call a *hypothesis*: that the scenario is *possible*. So, for example, the hypothesis corresponding to a circle-squaring scenario is false. There are a variety of “inverted qualia” scenarios in the literature—almost always involving color perception—whose corresponding hypotheses differ in plausibility. These hypotheses are used as premises in a number of philosophical arguments, discussed in section 3 below. Although color perception is the central example, there are inversion scenarios for other visual attributes, or attributes detectable by other sensory modalities (for audition, see the entry on auditory perception, [subsection 3.2.5](../p/perception-auditory.md)).
 
 ### 2.1 A Simple Inverted Qualia Scenario
 
@@ -221,7 +222,7 @@ Block then tries to establish that after a suitable period of time on Inverted E
 
 (We can also add that you know that you are on Inverted Earth, and make an effort to speak the local language; see Block 1996a, 42; 2003.)
 
-This step of the argument appeals to *externalism* about mental content (Putnam 1975, Burge 1979), specifically some sort of causal covariational theory (see the entry externalism about mental content). Putting the basic idea crudely: after a while on Inverted Earth certain of your inner states that on Earth were reliably caused by the presence of red things and thereby represented redness will instead be reliably caused by the presence of green things, and thereby will come to represent greenness.
+This step of the argument appeals to *externalism* about mental content (Putnam 1975, Burge 1979), specifically some sort of causal covariational theory (see the entry [externalism about mental content](../c/content-externalism.md)). Putting the basic idea crudely: after a while on Inverted Earth certain of your inner states that on Earth were reliably caused by the presence of red things and thereby represented redness will instead be reliably caused by the presence of green things, and thereby will come to represent greenness.
 
 This gives us an apparent counterexample against the “long arm” functionalist theory. On Inverted Earth your experiences have the functional role that the functionalist theory says is necessary and sufficient for possessing $Q_{R}$: they are “caused by red things in the right circumstances, and used in thought about red things and action with respect to red things rightly”. But on Inverted Earth your experiences with this functional role have $Q_{G}$, not (or not always) $Q_{R}$.
 
@@ -349,7 +350,7 @@ Representationalists usually resist P1. But there are other options. According t
 
 What are the appearance properties $AP_{G}$ and $AP_{R}$? Since Shoemaker thinks that it is implausible that Invert is systematically misperceiving the colors, it is not surprising that he also thinks that neither Nonvert nor Invert is systematically misperceiving the appearance properties. The tomato, then, has both $AP_{G}$ and $AP_{R}$. In Shoemaker 1994b, $AP_{R}$ is said to be (where $Q_{R}$ “is the quale that characterizes [Nonvert’s] experience of red things”) the property of “currently producing [a $Q_{R}$] experience in someone related to it in a certain way, namely someone viewing it under normal lighting conditions” (254), and similarly for $AP_{G}$ (see also Shoemaker 1994a). This secures the result that the tomato has $AP_{R}$ when Nonvert is looking at it; as Shoemaker notes, it implies that the tomato lacks $AP_{R}$ when it is not being perceived. This account of appearance properties has been substantially revised and developed in Shoemaker’s later work. According to Shoemaker 2002, appearance properties include *dispositions* to produce certain experiences in certain perceivers (a suggestion that was considered but rejected in Shoemaker 1994a, b). Shoemaker 2006a and 2019 revise the account further; for discussion, see Egan 2006, Speaks 2015, ch. 22, and Block 2019.
 
-Thau (2002, Ch. 5) holds a similar view, but there are some important differences. First, Thau’s argument does not turn on the need to secure spectrum inversion without misrepresentation, and instead deploys an adaptation of Jackson’s (1982) thought experiment concerning black-and-white Mary. (See the entry on qualia: the knowledge argument.) Second, because Thau is not concerned to ensure that neither Invert nor Nonvert is misperceiving the tomato, he does not try to argue that the tomato has both $AP_{G}$ and $AP_{R}$, leaving the question unexamined. Third, Thau’s argument for appearance properties commits him to the view that they cannot be named (222–5); Shoemaker is not so committed. Finally, Thau does not think, unlike Shoemaker, that colors are visually represented (211). According to Thau, beliefs about the colors of things are based on experiences that represent objects as having appearance properties. These beliefs are justified, Thau argues, because there is a correlation between an object’s having color $C$ and its looking to have *AP$_{C}$* (235–6).
+Thau (2002, Ch. 5) holds a similar view, but there are some important differences. First, Thau’s argument does not turn on the need to secure spectrum inversion without misrepresentation, and instead deploys an adaptation of Jackson’s (1982) thought experiment concerning black-and-white Mary. (See the entry on [qualia: the knowledge argument](../q/qualia-knowledge.md).) Second, because Thau is not concerned to ensure that neither Invert nor Nonvert is misperceiving the tomato, he does not try to argue that the tomato has both $AP_{G}$ and $AP_{R}$, leaving the question unexamined. Third, Thau’s argument for appearance properties commits him to the view that they cannot be named (222–5); Shoemaker is not so committed. Finally, Thau does not think, unlike Shoemaker, that colors are visually represented (211). According to Thau, beliefs about the colors of things are based on experiences that represent objects as having appearance properties. These beliefs are justified, Thau argues, because there is a correlation between an object’s having color $C$ and its looking to have *AP$_{C}$* (235–6).
 
 ### 3.4 …For Modes of Presentation
 
@@ -493,7 +494,7 @@ No physical theory explains the fact that we have experiences with $Q_{R}$ when 
 
 Notice that Argument D does not have as a premise a spectrum inversion *hypothesis*—that a certain spectrum inversion scenario is *possible*. All the argument requires is that the spectrum inversion scenario is *imaginable*. Indeed, since Levine is a physicalist, he thinks that this scenario is *not* possible.
 
-What is the intended interpretation of ‘imagine’ in P1 and P2? (In the literature ‘conceive’ is used interchangeably.) The usual answer (Levine 2001, Ch. 2) is this: $p$ is imaginable iff not-$p$ is not *a priori*. On this interpretation, P1 amounts to this: it is *a priori* that if the explanans holds, so does the explanandum; that is, that the explanans *a priori* entails the explanandum. This can be motivated by appeal to the “deductive-nomological” model of explanation (see Hempel 1965, and the entry on 20th century theories of scientific explanation); this model is controversial, and in fact Levine rejects it, but he argues that there is a broader motivation:
+What is the intended interpretation of ‘imagine’ in P1 and P2? (In the literature ‘conceive’ is used interchangeably.) The usual answer (Levine 2001, Ch. 2) is this: $p$ is imaginable iff not-$p$ is not *a priori*. On this interpretation, P1 amounts to this: it is *a priori* that if the explanans holds, so does the explanandum; that is, that the explanans *a priori* entails the explanandum. This can be motivated by appeal to the “deductive-nomological” model of explanation (see Hempel 1965, and the entry on [20th century theories of scientific explanation](../s/scientific-explanation-20th.md)); this model is controversial, and in fact Levine rejects it, but he argues that there is a broader motivation:
 
 > From the brief survey of current theories of scientific explanation just presented, I think the following claim can be justified: in a good scientific explanation, the explanans either entails the explanandum, or it entails a probability distribution over a range of alternatives, among which the explanandum resides. (2001, 74)
 
@@ -598,7 +599,7 @@ Relatedly, McGinn (1989, 58–94) runs a “spatially Inverted Earth” argument
 ### 3.10 Summary: Required Features of Inverted Spectrum Scenarios
 
 | **Conclusion** | **Required features of scenario** |
-| --- | --- |
+| -------------- | --------------------------------- |
 | Behaviorism is false. | Behaviorally undetectable inversion. |
 | Functionalism is false. | Functionally undetectable inversion. |
 | Physicalism is false. | Physically undetectable inversion. |
@@ -614,7 +615,7 @@ Relatedly, McGinn (1989, 58–94) runs a “spatially Inverted Earth” argument
 ## References（引用注释）
 
 > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
-
+>
 > - Allen, K., 2010, “Locke and the Nature of Ideas”, *Archiv für Geschichte der Philosophie*, 92: 236–255.
 > - Averill, E. W., 1992, “The Relational Nature of Color”, *Philosophical Review*, 101: 551–88.
 > - Ayer, A. J., 1936, *Language, Truth and Logic*, London: Victor Gollancz; page reference is to the 1971 reprint, Harmondsworth, England: Pelican Books.
@@ -792,7 +793,7 @@ Relatedly, McGinn (1989, 58–94) runs a “spatially Inverted Earth” argument
 > - –––, 1995, *Ten Problems of Consciousness*, Cambridge, MA: MIT Press.
 > - –––, 2000, *Consciousness, Color, and Content*, Cambridge, MA: MIT Press.
 > - –––, 2002, “Visual Qualia and Visual Content Revisited”, in *Philosophy of Mind*, D. Chalmers (ed.), Oxford: Oxford University Press, pp. 447–456.
-> - –––, 2021, “Qualia”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/qualia/](https://plato.stanford.edu/archives/fall2021/entries/qualia/)>.
+> - –––, 2021, “Qualia”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/qualia/](../q/qualia.md)>.
 > - Westphal, J., 1991, *Colour: A Philosophical Introduction*, Oxford: Blackwell.
 > - White. S., 1994, “Color and Notional Content”, *Philosophical Topics*, 22: 471–503.
 > - Wittgenstein, L., 1958, *Philosophical Investigations*, Oxford: Blackwell.
@@ -801,29 +802,25 @@ Relatedly, McGinn (1989, 58–94) runs a “spatially Inverted Earth” argument
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qualia-inverted). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qualia-inverted/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qualia-inverted&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qualia-inverted/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qualia-inverted" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qualia-inverted/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qualia-inverted&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qualia-inverted/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Online Manuscripts
 
-- Clark, A., 1996, “[Inversions Spectral and Bright](https://web.archive.org/web/20120202150629/http://selfpace.uconn.edu/paper/CAMPTALK.HTM)”, comments on Melinda Campbell, Meetings of the Society for Philosophy & Psychology, San Francisco.
-- Nordby, K., 1996, “[Vision in a Complete Achromat: A Personal Account](http://consc.net/misc/achromat.html)”.
+* Clark, A., 1996, “[Inversions Spectral and Bright](https://web.archive.org/web/20120202150629/http://selfpace.uconn.edu/paper/CAMPTALK.HTM)”, comments on Melinda Campbell, Meetings of the Society for Philosophy & Psychology, San Francisco.
+* Nordby, K., 1996, “[Vision in a Complete Achromat: A Personal Account](http://consc.net/misc/achromat.html)”.
 
 ### Web Pages and Web Sites
 
-- [A Glossary of Color Science](https://web.archive.org/web/20230925200000/https://hilbert.people.uic.edu/Glossary.html), compiled by Alex Byrne (MIT) and David R. Hilbert (University of Illinois/Chicago).
-- Rolf Kuehni’s article on [Color Spaces](http://www.scholarpedia.org/article/Color_spaces).
-- Wikipedia entry on the [Munsell color system](https://en.wikipedia.org/wiki/Munsell_color_system).
-- Eric Schwitzgebel’s [Sound-Color Qualia Inversion Contest](http://schwitzsplinters.blogspot.com/2010/06/winner-of-sound-color-qualia-inversion.html).
+* [A Glossary of Color Science](https://web.archive.org/web/20230925200000/https://hilbert.people.uic.edu/Glossary.html), compiled by Alex Byrne (MIT) and David R. Hilbert (University of Illinois/Chicago).
+* Rolf Kuehni’s article on [Color Spaces](http://www.scholarpedia.org/article/Color_spaces).
+* Wikipedia entry on the [Munsell color system](https://en.wikipedia.org/wiki/Munsell_color_system).
+* Eric Schwitzgebel’s [Sound-Color Qualia Inversion Contest](http://schwitzsplinters.blogspot.com/2010/06/winner-of-sound-color-qualia-inversion.html).
 
 ## Related Entries
 
-behaviorism | color | consciousness: and intentionality | consciousness: representational theories of | externalism about the mind | functionalism | Locke, John | mental content | mental content: causal theories of | mental content: narrow | mental content: teleological theories of | other minds | perception: the problem of | physicalism | qualia | sense data
+[behaviorism](../b/behaviorism.md) | [color](../c/color.md) | [consciousness: and intentionality](../c/consciousness-intentionality.md) | [consciousness: representational theories of](../c/consciousness-representational.md) | [externalism about the mind](../c/content-externalism.md) | [functionalism](../f/functionalism.md) | [Locke, John](../l/locke.md) | mental content | [mental content: causal theories of](../c/content-causal.md) | [mental content: narrow](../c/content-narrow.md) | [mental content: teleological theories of](../c/content-teleological.md) | [other minds](../o/other-minds.md) | [perception: the problem of](../p/perception-problem.md) | [physicalism](../p/physicalism.md) | [qualia](../q/qualia.md) | [sense data](../s/sense-data.md)
 
 ### Acknowledgments
 
@@ -835,7 +832,7 @@ For advice and assistance I am very grateful to Jonathan Cohen, Tyler Doggett, A
 
 [^note-2]: For the view that an extensive range of states/events have qualia, see Horgan and Tienson 2002; for the view that episodes of conscious thought have qualia, see Strawson 1994, Ch. 1. A useful collection on “cognitive phenomenology” is Bayne and Montague 2011.
 
-[^note-3]: Notice that a subject $S$ may undergo an experience with $Q_{R}$ even if there is no object that looks red to $S$. For example, a visual hallucination of a ripe tomato has $Q_{R}$, as does the having of a red afterimage. (At least, this is the usual way qualia terminology like ‘$Q_{R}$’ is understood.) So, if the identification of $Q_{R}$ with the property of being an experience of something’s looking red is to be sustained, it must be possible for $S$ to undergo “an experience of something’s looking red” even though there is no object that looks red to $S$. This might be thought unproblematic, but “disjunctivism” about perception raises some complications. According to disjunctivists, a hallucination of a ripe tomato and a phenomenologically matching veridical experience of a ripe tomato are not events of a common mental kind. Hence, if “an experience of something’s looking red” is supposed to be a distinctive kind of mental event, then disjunctivists will deny that one can undergo an experience of something’s looking red when there is no object that looks red. Relatedly, disjunctivists will deny that events/states with $Q_{R}$ thereby have something mental in common, which is tantamount to saying that $Q_{R}$ is not a “natural” mental property (in the sense of Lewis 1986, 60–1). See the entry on the disjunctive theory of perception.
+[^note-3]: Notice that a subject $S$ may undergo an experience with $Q_{R}$ even if there is no object that looks red to $S$. For example, a visual hallucination of a ripe tomato has $Q_{R}$, as does the having of a red afterimage. (At least, this is the usual way qualia terminology like ‘$Q_{R}$’ is understood.) So, if the identification of $Q_{R}$ with the property of being an experience of something’s looking red is to be sustained, it must be possible for $S$ to undergo “an experience of something’s looking red” even though there is no object that looks red to $S$. This might be thought unproblematic, but “disjunctivism” about perception raises some complications. According to disjunctivists, a hallucination of a ripe tomato and a phenomenologically matching veridical experience of a ripe tomato are not events of a common mental kind. Hence, if “an experience of something’s looking red” is supposed to be a distinctive kind of mental event, then disjunctivists will deny that one can undergo an experience of something’s looking red when there is no object that looks red. Relatedly, disjunctivists will deny that events/states with $Q_{R}$ thereby have something mental in common, which is tantamount to saying that $Q_{R}$ is not a “natural” mental property (in the sense of Lewis 1986, 60–1). See the entry on [the disjunctive theory of perception](../p/perception-disjunctive.md).
 
 [^note-4]: Of course, it might be objected that the explanation of qualia terminology just given is too vague, and so fails to convey a unique meaning. For the expository purposes of this article it will be assumed (not uncontroversially) that this objection is mistaken. The explanation will be disputed on other grounds by a proponent of the “Frege-Schlick” view (see subsection 2.3.2); another complaint against the explanation is discussed in subsection 3.8.
 
@@ -891,7 +888,7 @@ Further problems are posed by contrast effects (Hardin 1993, Ch. 1), and “inte
 
 [^note-27]: One argument using an inversion scenario that is not discussed below is Donhauser’s (2017, 2024) argument for a version of color realism.
 
-[^note-28]: For the complicated disputes over the best way to understand the intrinsic/extrinsic distinction, see the entry on intrinsic vs. extrinsic properties.
+[^note-28]: For the complicated disputes over the best way to understand the intrinsic/extrinsic distinction, see the entry on [intrinsic vs. extrinsic properties](../i/intrinsic-extrinsic.md).
 
 [^note-29]: A qualification: these implications are supposed to hold if we restrict attention to creatures found in worlds with the same basic laws as ours.
 
@@ -901,7 +898,7 @@ Further problems are posed by contrast effects (Hardin 1993, Ch. 1), and “inte
 
 [^note-32]: (a) and (b) hold just as much for “conceptual” (or “analytic”) functionalists as for “psychofunctionalists” (for the distinction, see Block 1980, 1996b).
 
-[^note-33]: For attempts to remove the separation between conceptual coherence and possibility, see Chalmers 1996, 131–4, and Jackson 1998; see also Section 5 of the entry on zombies (“Does conceivability entail possibility?”).
+[^note-33]: For attempts to remove the separation between conceptual coherence and possibility, see Chalmers 1996, 131–4, and Jackson 1998; see also Section 5 of the entry on [zombies](../z/zombies.md) (“Does conceivability entail possibility?”).
 
 [^note-34]: The actual quotation has ‘the intentional content of looking red’ in place of ‘$Q_{R}$’, and expresses a thesis that Block accepts: “my brand of qualia-realism is quasi-*functional*; here is why it is *quasi*-functional: the *qualitative* content of experience [i.e., qualia like $Q_{R}$] is *not* functionally characterizable” (1990, 58). See the following subsection.
 
@@ -909,7 +906,7 @@ Further problems are posed by contrast effects (Hardin 1993, Ch. 1), and “inte
 
 [^note-36]: P1c is an instance of Peacocke’s “most extreme form of the inverted spectrum hypothesis…[that] asserts that another subject’s visual experience can be qualitatively different from your own when you are both seeing the same object, even though your relevant brain states are physically identical and so are your environmental conditions” (1988, 464). Peacocke argues, on grounds connected with the individuation of thoughts, that “the hypothesis of extreme inversion is spurious”(464). For a reply, see Johnsen 1993. Schoettle argues that “a person can be physically identical on two occasions (and in a physically identical environment) and yet the representational content of the person’s perceptions of color can be different on the two occasions” (2009, 111–2), which he takes to support the positivist view that “philosophical questions about what constitutes the identity of our experience of color are cognitively meaningless” (113).
 
-[^note-37]: The exposition of representationalism here is greatly simplified. For further discussion of the varieties of representationalism see the entry on representational theories of consciousness, Byrne 2001, and Chalmers 2004.
+[^note-37]: The exposition of representationalism here is greatly simplified. For further discussion of the varieties of representationalism see the entry on [representational theories of consciousness](../c/consciousness-representational.md), Byrne 2001, and Chalmers 2004.
 
 [^note-38]: Cf. Chalmers 1995; 1996, 256–7.
 
@@ -931,6 +928,6 @@ Further problems are posed by contrast effects (Hardin 1993, Ch. 1), and “inte
 
 [^note-47]: Tye (1994, 177–8) denies P1.
 
-[^note-48]: One reply to this objection links *understanding* ‘Q$_{R}$’ with *knowing that* ‘Q$_{R}$’ refers to $Q_{R}$, and then appeals to the skeptical argument of subsection 3.6 to argue that we have no such knowledge, and so no such understanding. For more on ineffability and the inverted spectrum, see Lewis 1929, 74–6; Gert 1965; Taylor 1966; Strawson 1989; and Block 2007. Related discussions of ineffability are in Lycan 1996, 9, 11, 101–8; Byrne 2002; Thau 2002, Ch. 5; and Hellie 2004. See also the entry on private language.
+[^note-48]: One reply to this objection links *understanding* ‘Q$_{R}$’ with *knowing that* ‘Q$_{R}$’ refers to $Q_{R}$, and then appeals to the skeptical argument of subsection 3.6 to argue that we have no such knowledge, and so no such understanding. For more on ineffability and the inverted spectrum, see Lewis 1929, 74–6; Gert 1965; Taylor 1966; Strawson 1989; and Block 2007. Related discussions of ineffability are in Lycan 1996, 9, 11, 101–8; Byrne 2002; Thau 2002, Ch. 5; and Hellie 2004. See also the entry on [private language](../p/private-language.md).
 
 [^note-49]: This conforms to the official account of “representational properties” in Chalmers 2004; for convenience in subsection 3.2 representational properties were taken to be properties of mental events/states, not subjects.

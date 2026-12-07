@@ -1,4 +1,5 @@
 # Radulphus Brito
+
 **First published Fri Mar 2, 2018; substantive revision Thu Feb 1, 2024**
 
 *Mora-Márquez, Ana María, Costa, Iacopo*
@@ -86,7 +87,7 @@ A grammatical phrase is formed when the modes of signifying of its constituent p
 
 According to Brito, as grammar, logic is a theoretical and instrumental science, which deals with the methods for the acquisition of scientific knowledge (*modi sciendi*, hereafter ‘methods of knowledge’) (*QsP*; see Ebbesen & Pinborg 1981–1982: 301)[^ebbesen-1981][^ebbesen-1981-2]. However, since the syllogism is the method of knowledge acquisition *par excellence*, and that to which all the other methods of knowledge are subordinated, it can also be considered as the subject matter of logic.
 
-For a medieval master like Brito, the science of logic is first and foremost contained in Aristotle’s *organon* (see entry on Aristotle’s logic). Hence, Brito’s account of logic as a science explains the division of the *organon* into six treatises as a reflection of a division of the syllogism into its different kinds (the demonstrative syllogism, the dialectical syllogism, etc.) and its constituent parts (simple words, assertions, etc.). Accordingly, Brito’s first division of logic proceeds as follows: the syllogism considered only with regard to its moods and figures is the subject matter of the *Prior Analytics*. The syllogism considered according to the epistemic quality of its premises is the subject matter of the *Topics* and of the *Posterior Analytics*, the former dealing with the syllogism from probable premises and the latter with the syllogism from necessary premises. The syllogism from premises that appear to be probable but under closer examination turn out not to be probable at all is, in turn, the subject matter of the *Sophistical Refutations*. Now, since the syllogism can also be analyzed with respect to its constituent parts, the *Categories* deals with its simple parts—simple words—insofar as they can be sorted into different kinds (substance, quality, quantity, etc.). Finally, the *De interpretatione* deals with the complex parts of the syllogism—assertions that become its premises and conclusion (what in other contexts is sometimes called a *propositio complexa*)—as well as with the simple parts of the assertion, i.e., the subject and predicate terms (*QsP*; see Ebbesen & Pinborg 1981–1982: 301 and 303)[^ebbesen-1981][^ebbesen-1981-2].
+For a medieval master like Brito, the science of logic is first and foremost contained in Aristotle’s *organon* (see entry on [Aristotle’s logic](../a/aristotle-logic.md)). Hence, Brito’s account of logic as a science explains the division of the *organon* into six treatises as a reflection of a division of the syllogism into its different kinds (the demonstrative syllogism, the dialectical syllogism, etc.) and its constituent parts (simple words, assertions, etc.). Accordingly, Brito’s first division of logic proceeds as follows: the syllogism considered only with regard to its moods and figures is the subject matter of the *Prior Analytics*. The syllogism considered according to the epistemic quality of its premises is the subject matter of the *Topics* and of the *Posterior Analytics*, the former dealing with the syllogism from probable premises and the latter with the syllogism from necessary premises. The syllogism from premises that appear to be probable but under closer examination turn out not to be probable at all is, in turn, the subject matter of the *Sophistical Refutations*. Now, since the syllogism can also be analyzed with respect to its constituent parts, the *Categories* deals with its simple parts—simple words—insofar as they can be sorted into different kinds (substance, quality, quantity, etc.). Finally, the *De interpretatione* deals with the complex parts of the syllogism—assertions that become its premises and conclusion (what in other contexts is sometimes called a *propositio complexa*)—as well as with the simple parts of the assertion, i.e., the subject and predicate terms (*QsP*; see Ebbesen & Pinborg 1981–1982: 301 and 303)[^ebbesen-1981][^ebbesen-1981-2].
 
 ### 4.2 The Subject Matter of Logic and Its Division: The Logic of Second Intentions
 
@@ -149,21 +150,21 @@ The essence in the image thus illuminated, but neither really separated from the
 
 Assuming that Aristotle’s *Metaphysics* (*Met.*) is a systematic account of a particular subject, Brito follows the majority of medieval commentators by beginning his inquiry with the question “What is the subject matter of metaphysics?”. In the first question of the first book he asks whether the subject matter of metaphysics is being. Traditionally, the question arises because of Aristotle’s treatment of:
 
-- (i) being in general in *Met.* Γ 1–2 and E 1;
-- (ii) being as applied primarily to first substances in *Met.* Z–Ξ; and
-- (iii) being as applied to the causes of being in *Met.*. A 1–2, E 1 and Λ.
+* (i) being in general in *Met.* Γ 1–2 and E 1;
+* (ii) being as applied primarily to first substances in *Met.* Z–Ξ; and
+* (iii) being as applied to the causes of being in *Met.*. A 1–2, E 1 and Λ.
 
 Therefore, it seems necessary to determine whether the proper subject matter of metaphysics is:
 
-- (i) being in general;
-- (ii) first substances; or
-- (iii) separate substances.
+* (i) being in general;
+* (ii) first substances; or
+* (iii) separate substances.
 
 Depending on which subject matter is posited, metaphysics would be considered
 
-- (i′) as a science about what it is to be;
-- (ii′) as a science about material things; or
-- (iii′) as a science akin to theology.
+* (i′) as a science about what it is to be;
+* (ii′) as a science about material things; or
+* (iii′) as a science akin to theology.
 
 In his solution to the question, Brito considers only positions (i) and (iii), the first of which he attributes to Avicenna and the second to Averroes. He sides with Avicenna and supports his position with both authoritative and epistemological arguments: the subject matter of metaphysics is being, not only because Aristotle says so in *Met.* Γ.1.1003a20–23, but also because, just as the science of being as being must do, *Metaphysics* deals with the parts and attributes of being in general (e.g., in its discussion of first substances, form and matter, truth and unity, etc.), as well as with its causes and principles (e.g., in its discussion of the causes of being in *Metaphysics*. A and E) (*QMet*: I.1).
 
@@ -234,20 +235,16 @@ Regarding the essence of moral virtue, Brito holds different positions in his tw
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=radulphus-brito). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/radulphus-brito/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=radulphus-brito&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/radulphus-brito/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=radulphus-brito" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/radulphus-brito/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=radulphus-brito&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/radulphus-brito/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Cahiers de l’Institut du Moyen-Âge Grec et Latin](http://cimagl.saxo.ku.dk/access/)
-- [La Logique des Modistes: Sémantique, noétique et ontologie dans (et autour de) l’oeuvre de Radulphus Brito](http://www.unige.ch/lettres/philo/recherche/research-groups/amphi/la-logique-des-modistes/)
+* [Cahiers de l’Institut du Moyen-Âge Grec et Latin](http://cimagl.saxo.ku.dk/access/)
+* [La Logique des Modistes: Sémantique, noétique et ontologie dans (et autour de) l’oeuvre de Radulphus Brito](http://www.unige.ch/lettres/philo/recherche/research-groups/amphi/la-logique-des-modistes/)
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle, General Topics: logic | Godfrey of Fontaines | Henry of Ghent | mereology: medieval | semiotics: medieval | Simon of Faversham | Thomas of Erfurt
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Godfrey of Fontaines](../g/godfrey.md) | [Henry of Ghent](../h/henry-ghent.md) | [mereology: medieval](../m/mereology-medieval.md) | [semiotics: medieval](../s/semiotics-medieval.md) | [Simon of Faversham](../s/simon-faversham.md) | [Thomas of Erfurt](../e/erfurt.md)
 
 ### Acknowledgments
 

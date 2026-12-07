@@ -1,4 +1,5 @@
 # Religion and Political Theory
+
 **First published Thu Oct 2, 2008; substantive revision Thu Jan 15, 2015**
 
 *Eberle, Chris, Cuneo, Terence*
@@ -229,7 +230,7 @@ In support of this contention, Stout appeals to the historian Christopher Hill w
 The first worry regarding the New Traditionalists' declinist narrative, then, is that it is overly intellectualized, portraying the rise of secularism as owing primarily to the influence of philosophical ideas and not to more mundane sociological facts, such as the need to cope with increasing religious pluralism. The second worry about the narrative is that the New Traditionalists misdiagnose the character of liberal democracy, attributing to its advocates commitments that they needn't accept. To better understand this worry, recall the pattern of argument that the New Traditionalists employ, which is roughly the following:
 
 > Liberalism is committed to various philosophical claims and practices that are incompatible with orthodox theism (or at least orthodox theism in its best forms, such as Thomism).
-
+>
 > So, orthodox theists should reject liberalism.
 
 What are some of the claims and practices that fit poorly with orthodox theism and to which liberalism is committed? If the New Traditionalists are correct, at least these two: first, liberalism tells us that political systems should be neutral regarding various notions of God and the good; they should not operate with an account of an overriding good for human beings in whose light subsidiary goods can be ordered. Second, liberalism is committed to the claim that moral and political discourse should be couched not primarily in terms of the virtues, but individual rights. This, say the New Traditionalists has rendered liberal democracies a breeding ground for citizens who are individualistic, self-focused, and whose views and behavior are destructive of community. According to the New Traditionalists, these two claims are connected. It is because liberal democracies do not operate with a thick notion of the good that the language of rights has supplanted that of virtue. For in order for the language of the virtues to be intelligible, it must be grounded in a thick account of the good.
@@ -264,26 +265,22 @@ Is there likely to be any sort of rapprochement between these views? It is diffi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religion-politics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/religion-politics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=religion-politics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/religion-politics/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religion-politics" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/religion-politics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=religion-politics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/religion-politics/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Boise Center for Religion and American Public Life](http://www.bc.edu/centers/boisi/), at Boston College
-- [Center for the Study of Law and Religion](http://cslr.law.emory.edu), at Emory University
-- [Commonweal Magazine](http://www.commonwealmagazine.org/), a review of religion, politics, and culture
-- [First Things](http://www.firstthings.com/), a journal of religion, culture, and public life
-- [The Immanent Frame](http://www.ssrc.org/blogs/immanent_frame/), a Social Science Research Council blog on secularism, religion, and the public sphere
-- [Pew Forum on Religion and Public Life](http://pewforum.org/), a project of the Pew Charitable Trusts
-- [Radical Orthodoxy Online](http://www.calvin.edu/~jks4/ro/), resources and information maintained by James K.A. Smith at Calvin College
-- [Religion Clause Blog](http://religionclause.blogspot.com/), maintained by Howard Friedman, University of Toledo
+* [Boise Center for Religion and American Public Life](http://www.bc.edu/centers/boisi/), at Boston College
+* [Center for the Study of Law and Religion](http://cslr.law.emory.edu), at Emory University
+* [Commonweal Magazine](http://www.commonwealmagazine.org/), a review of religion, politics, and culture
+* [First Things](http://www.firstthings.com/), a journal of religion, culture, and public life
+* [The Immanent Frame](http://www.ssrc.org/blogs/immanent_frame/), a Social Science Research Council blog on secularism, religion, and the public sphere
+* [Pew Forum on Religion and Public Life](http://pewforum.org/), a project of the Pew Charitable Trusts
+* [Radical Orthodoxy Online](http://www.calvin.edu/~jks4/ro/), resources and information maintained by James K.A. Smith at Calvin College
+* [Religion Clause Blog](http://religionclause.blogspot.com/), maintained by Howard Friedman, University of Toledo
 
 ## Related Entries
 
-authority | autonomy: in moral and political philosophy | citizenship | communitarianism | contractarianism | democracy | Habermas, Jürgen | justification, political: public | liberalism | political obligation | publicity | Rawls, John | religion: epistemology of | rights: human | sovereignty | toleration
+[authority](../a/authority.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [citizenship](../c/citizenship.md) | [communitarianism](../c/communitarianism.md) | [contractarianism](../c/contractarianism.md) | [democracy](../d/democracy.md) | [Habermas, Jürgen](../h/habermas.md) | [justification, political: public](../j/justification-public.md) | [liberalism](../l/liberalism.md) | [political obligation](../p/political-obligation.md) | [publicity](../p/publicity.md) | [Rawls, John](../r/rawls.md) | [religion: epistemology of](../r/religion-epistemology.md) | [rights: human](../r/rights-human.md) | [sovereignty](../s/sovereignty.md) | [toleration](../t/toleration.md)
 
 ### Acknowledgments
 

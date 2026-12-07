@@ -1,4 +1,5 @@
 # Reflective Equilibrium
+
 **First published Mon Nov 27, 2023**
 
 *Knight, Carl*
@@ -225,19 +226,15 @@ Given the many methods and theories at odds with reflective equilibrium, it is h
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reflective-equilibrium). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reflective-equilibrium/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reflective-equilibrium&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/reflective-equilibrium/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reflective-equilibrium" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reflective-equilibrium/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reflective-equilibrium&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reflective-equilibrium/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Daniels, Norman, “Reflective Equilibrium”, *Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/reflective-equilibrium/](https://plato.stanford.edu/archives/fall2023/entries/reflective-equilibrium/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reflective-equilibrium).]
+* Daniels, Norman, “Reflective Equilibrium”, *Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/reflective-equilibrium/](../r/reflective-equilibrium.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reflective-equilibrium).]
 
 ## Related Entries
 
-constructivism: in metaethics | justification, epistemic: coherentist theories of | justification, epistemic: foundationalist theories of | moral epistemology | moral realism | public reason | Rawls, John | relativism
+[constructivism: in metaethics](../c/constructivism-metaethics.md) | [justification, epistemic: coherentist theories of](../j/justep-coherence.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [moral epistemology](../m/moral-epistemology.md) | [moral realism](../m/moral-realism.md) | [public reason](../p/public-reason.md) | [Rawls, John](../r/rawls.md) | [relativism](../r/relativism.md)
 
 [^anderson-2015]: Anderson, Elizabeth, 2015, “Moral Bias and Corrective Practices: A Pragmatist Perspective”, *Proceedings and Addresses of the American Philosophical Association*, 89: 21–47.
 

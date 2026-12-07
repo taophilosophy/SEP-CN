@@ -1,4 +1,5 @@
 # Relations
+
 **First published Tue Feb 9, 2016; substantive revision Fri Sep 5, 2025**
 
 *MacBride, Fraser*
@@ -192,11 +193,7 @@ In conclusion, it should be emphasised that nothing written here is intended to 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=relations). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/relations/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=relations&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/relations/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=relations" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/relations/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=relations&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/relations/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -204,7 +201,7 @@ In conclusion, it should be emphasised that nothing written here is intended to 
 
 ## Related Entries
 
-Bradley, Francis Herbert | facts | intrinsic vs. extrinsic properties | Lewis, David | Lewis, David: metaphysics | logical atomism: Russell’s | mathematics, philosophy of: indispensability arguments in the | properties | relations: medieval theories of | states of affairs | supervenience | tropes | truthmakers
+[Bradley, Francis Herbert](../b/bradley.md) | [facts](../f/facts.md) | [intrinsic vs. extrinsic properties](../i/intrinsic-extrinsic.md) | [Lewis, David](../d/david-lewis.md) | [Lewis, David: metaphysics](../l/lewis-metaphysics.md) | [logical atomism: Russell’s](../l/logical-atomism.md) | [mathematics, philosophy of: indispensability arguments in the](../m/mathphil-indis.md) | [properties](../p/properties.md) | [relations: medieval theories of](../r/relations-medieval.md) | [states of affairs](../s/states-of-affairs.md) | [supervenience](../s/supervenience.md) | [tropes](../t/tropes.md) | [truthmakers](../t/truthmakers.md)
 
 ### Acknowledgments
 

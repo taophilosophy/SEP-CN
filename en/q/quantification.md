@@ -1,11 +1,12 @@
 # Quantifiers and Quantification
+
 **First published Wed Sep 3, 2014; substantive revision Sun Dec 18, 2022**
 
 *Uzquiano, Gabriel*
 
 Quantifier expressions are marks of generality. They come in many syntactic categories in English, but determiners like “all”, “each”, “some”, “many”, “most”, and “few” provide some of the most common examples of quantification.[^note-1] In English, they combine with singular or plural nouns, sometimes qualified by adjectives or relative clauses, to form explicitly restricted quantifier phrases such as “some apples”, “every material object”, or “most planets”. These quantifier phrases may in turn combine with predicates in order to form sentences such as “some apples are delicious”, “every material object is extended”, or “most planets are visible to the naked eye”. We may conceive of determiners like “every” and “some” as binary quantifiers of the form $Q(A,B)$, which may operate on two predicates, $A$ and $B$, in order to form a sentence.
 
-Binary quantifiers of this sort played an important role in what is perhaps the first formal study of quantification developed by Aristotle in the *Prior Analytics*. The details of Aristotle’s syllogistic logic are given in the entry on Aristotle’s Logic. Aristotle investigated a restricted class of inferential patterns, which he called syllogisms, in which two *categorical propositions* served as premises and a third served as a conclusion. A categorical proposition is a sentence obtained from one of four binary quantifiers “$all(A, B)$”, “$some(A, B)$”, “$no(A, B)$” and “$not \ all(A, B)$”, when suitable predicates are substituted for $A$ and $B$. In a syllogism, each categorical proposition contains two of three shared predicates. The logical relations, which, according to Aristotelian logic, obtain between them are codified by the square of opposition. Although Aristotle’s syllogistic logic dominated logic for centuries, it eventually revealed itself inadequate for the representation of mathematical argumentation. Aristotelian logic finally became displaced by the advent of modern quantificational logic, which originated with George Boole’s algebraic approach to logic and Gottlob Frege’s approach to logic and quantification (1879).
+Binary quantifiers of this sort played an important role in what is perhaps the first formal study of quantification developed by Aristotle in the *Prior Analytics*. The details of Aristotle’s syllogistic logic are given in the entry on [Aristotle’s Logic](../a/aristotle-logic.md). Aristotle investigated a restricted class of inferential patterns, which he called syllogisms, in which two *categorical propositions* served as premises and a third served as a conclusion. A categorical proposition is a sentence obtained from one of four binary quantifiers “$all(A, B)$”, “$some(A, B)$”, “$no(A, B)$” and “$not \ all(A, B)$”, when suitable predicates are substituted for $A$ and $B$. In a syllogism, each categorical proposition contains two of three shared predicates. The logical relations, which, according to Aristotelian logic, obtain between them are codified by [the square of opposition](../s/square.md). Although Aristotle’s syllogistic logic dominated logic for centuries, it eventually revealed itself inadequate for the representation of mathematical argumentation. Aristotelian logic finally became displaced by the advent of modern quantificational logic, which originated with George Boole’s algebraic approach to logic and Gottlob Frege’s approach to logic and quantification (1879).
 
 Modern quantificational logic has chosen to focus instead on formal counterparts of the unary quantifiers “everything” and “something”, which may be written $\forall x$ and $\exists x$, respectively. They are unary quantifiers because they require a single argument in order to form a sentence of the form $\forall xA$ or $\exists xA$. Frege (and Russell) devised an ingenious procedure for regimenting binary quantifiers like “every” and “some” in terms of unary quantifiers like “everything” and “something”: they formalized sentences of the form $\ulcorner$Some $A$ is $B$$\urcorner$ and $\ulcorner$Every $A$ is $B$$\urcorner$ as $\exists x(Ax \wedge Bx)$ and $\forall x(Ax \rightarrow Bx)$, respectively. They analyzed a sentence like “some apples are delicious” in terms of the sentence “something is an apple and delicious”, whereas they parsed the sentence “every material object is extended” as “everything is extended, if it is a material object”. Unfortunately, this procedure cannot be generalized to cover quantifier phrases like “many”, “most”, or “few”. It would be a mistake to regiment the sentence “most planets are visible to the naked eye” by means of “most things are planets and visible to the naked eye” or “most things are such that they are visible to the naked eye, if they are planets”. Instead, they are better analyzed as irreducibly binary quantifiers, and their study has given rise to the theory of generalized quantifiers, which has become a fruitful subject of study partly because of its applications in the semantics of natural language.
 
@@ -33,22 +34,22 @@ Frege’s *Begriffsschrift* develops a formal system, which includes axioms for 
 
 Frege’s system is an axiomatization of what has come to be known as second-order logic, which is an important extension of classical quantificational logic. Hilbert & Ackermann (1928) contains the first axiomatic treatment of quantificational logic as a subject of its own, which they called “the narrower functional calculus”. In what follows, we look at what is now a common axiomatization of pure quantificational logic. This axiom system adopts all tautologies of propositional logic as axioms and *modus ponens* as a rule of inference, and it supplements them with two more axiom schemata and a rule of universal generalization. The first two axiom schemata are:
 
-- ($\forall 1$) $\forall xA \rightarrow A(y/x)$, *provided $y$ is free for $x$ in $A$*.
-- ($\forall 2$) $\forall x(A \rightarrow B) \rightarrow (A \rightarrow \forall xB)$, *provided $x$ does not occur free in $A$*.
+* ($\forall 1$) $\forall xA \rightarrow A(y/x)$, *provided $y$ is free for $x$ in $A$*.
+* ($\forall 2$) $\forall x(A \rightarrow B) \rightarrow (A \rightarrow \forall xB)$, *provided $x$ does not occur free in $A$*.
 
 The first axiom, ($\forall 1$), is commonly known as the axiom of *universal instantiation*. To complete the axiomatization, we need to add a rule of *universal generalization*:
 
-- ($\forall 3$) from $A$, infer $\forall xA$.
+* ($\forall 3$) from $A$, infer $\forall xA$.
 
 Since $\exists xA$ abbreviates $\lnot \forall x \lnot A$, we have a principle of *existential generalization*:
 
-- $A(y/x) \rightarrow \exists xA$, *provided $y$ is free for $x$ in $A$*.
+* $A(y/x) \rightarrow \exists xA$, *provided $y$ is free for $x$ in $A$*.
 
 This principle is not without consequence. Since $Px \rightarrow Px$ is a tautology, the combination with *modus ponens* and existential generalization yields $\exists x(Px \rightarrow Px)$ as a theorem. For another example, consider the theorem $\forall xPx \rightarrow \exists xPx$, which is similarly derivable from the axioms by combining universal instantiation and existential generalization. Some have found these consequences objectionable on the grounds that the existence of an object should not be derivable from logic alone.
 
 #### 1.1.3 Interpretations for Pure Quantificational Logic
 
-The interpretation of the language of pure quantificational logic requires one to specify both a domain for the variables to range over and an extension for each non-logical predicate of the language. Alfred Tarski developed what is now known as a model theory for a wide range of formal languages. We recall some definitions from the entry on model theory. A model for the language of pure quantificational logic is an ordered pair, $\langle D, I\rangle$, where $D$ is a non-empty set, and $I$ is an interpretation function, which maps each $n$-place predicate of the language into a set of ordered $n$-tuples of objects in the set $D$. This set provides the domain of discourse for the quantifier, and $I$ provides each predicate of the language with an extension: one-place predicates are mapped into subsets of $D$, two-place predicates are mapped into sets of ordered pairs of members of $D$, and more generally, $n$-place predicates are mapped into sets of $n$-tuples of members of $D$.
+The interpretation of the language of pure quantificational logic requires one to specify both a domain for the variables to range over and an extension for each non-logical predicate of the language. Alfred Tarski developed what is now known as a model theory for a wide range of formal languages. We recall some definitions from the entry on [model theory](../m/model-theory.md). A model for the language of pure quantificational logic is an ordered pair, $\langle D, I\rangle$, where $D$ is a non-empty set, and $I$ is an interpretation function, which maps each $n$-place predicate of the language into a set of ordered $n$-tuples of objects in the set $D$. This set provides the domain of discourse for the quantifier, and $I$ provides each predicate of the language with an extension: one-place predicates are mapped into subsets of $D$, two-place predicates are mapped into sets of ordered pairs of members of $D$, and more generally, $n$-place predicates are mapped into sets of $n$-tuples of members of $D$.
 
 Truth in a model is then defined in terms of satisfaction. A variable assignment $s$ for the model $\langle D, I\rangle$ is a function from the set of variables of the language into the domain $D$. A formula $A$ is satisfied in a model $\langle D, I\rangle$ by an assignment $s$ of objects to variables. If $s$ is a variable assignment for $\langle D, I\rangle$, we write $s[x/d]$ to specify a variable assignment, which is just like $s$ except perhaps for assigning $d$ in $D$ to the variable $x$.
 
@@ -58,13 +59,13 @@ A formula $A$ is *true in a model* $\langle D, I\rangle$ if, and only if, $A$ is
 
 #### 1.1.4 Metatheory for Pure Quantificational Logic
 
-The Tarskian model theory for pure quantificational logic gives us exactly what we want. Since the axioms of pure quantificational logic are valid and the rules of inference preserve validity, all theorems of pure quantificational logic are valid. (Soundness).[^note-3] One may in addition, prove that all valid formulas are, in fact, derivable from the axioms of pure quantificational logic. (Completeness). The entry on classical logic outlines a proof.
+The Tarskian model theory for pure quantificational logic gives us exactly what we want. Since the axioms of pure quantificational logic are valid and the rules of inference preserve validity, all theorems of pure quantificational logic are valid. (Soundness).[^note-3] One may in addition, prove that all valid formulas are, in fact, derivable from the axioms of pure quantificational logic. (Completeness). The entry on [classical logic](../l/logic-classical.md) outlines a proof.
 
 Call a set of formulas *Γ* *satisfiable* if, and only if, there is a model $\langle D, I\rangle$ and a variable assignment $s$, which satisfies each formula $A$ in *Γ* in the model. A set *Γ* of formulas is satisfiable if, and only if, every *finite* subset of *Γ* is satisfiable. (Compactness). This is a simple corollary of Completeness.
 
 A simple version of the Löwenheim-Skolem theorem states that if a set of formulas *Γ* has an infinite model, then it has a denumerable model, where a *denumerable* model is one whose domain is no larger than the set of natural numbers. There is a generalized form as well. If we let the cardinality *κ* of the non-logical vocabulary be greater than $\aleph_0$, which is the cardinality of the set of natural numbers, then if *Γ* has an infinite model, then it has a model of cardinality *κ*.
 
-Model-theoretic interpretations are sets: a model is an ordered pair of a non-empty set and an interpretation function. But since modern set theory proves that there is no universal set, no model can ever interpret the quantifiers by means of a universal domain of discourse. It may seem, then, that there are interpretations of the language of pure quantificational logic to which no model corresponds. And this raises the question of whether truth in all models may fall short of truth under all interpretations of the language.
+Model-theoretic interpretations are sets: a model is an ordered pair of a non-empty set and an interpretation function. But since modern [set theory](../s/set-theory.md) proves that there is no universal set, no model can ever interpret the quantifiers by means of a universal domain of discourse. It may seem, then, that there are interpretations of the language of pure quantificational logic to which no model corresponds. And this raises the question of whether truth in all models may fall short of truth under all interpretations of the language.
 
 Fortunately, there is an elegant argument due to Georg Kreisel (1967)[^kreisel-1967], which tells us that we can safely restrict attention to models for the specification of the set of validities of pure quantificational logic: a formula $A$ of the language of quantificational logic is true under every interpretation of the language if, and only if, it is true in every model. The argument is a simple application of Completeness. If $A$ is true under every interpretation, whether it is a model or not, then $A$ will be true in every model. The challenge, however, is to argue for the converse. But if $A$ is true in every model, then, by Completeness, $A$ is a theorem of pure quantificational logic. And since every theorem is presumably true under every interpretation, not just model-theoretic ones, it follows that $A$ is true under every interpretation. Thus Kreisel’s argument suggests we can make do with models for the purpose of characterizing validity in pure quantificational logic.[^note-4]
 
@@ -78,12 +79,12 @@ Before we modify the definition of *formula* for the expanded language, we may g
 
 The axioms of classical quantificational logic with identity include axioms for quantification and axioms for identity. The axioms for quantification include a suitably modified variant of $(\forall 1)$ in addition to $(\forall 2)$ and $(\forall 3)$. The minimal adjustment in $(\forall 1)$ is meant to accommodate the presence of function symbols and individual constants. We call a term $t$ *free for* a variable $x$ if, and only if, no free occurrence of $x$ lies within the scope of a quantifier $\forall y$ or $\exists y$, where $y$ is a variable which occurs in $t$. The axiom of universal instantiation, $(\forall 1)$, now reads:
 
-- $\forall xA \rightarrow A(t/x)$, *provided $t$ is free for $x$ in $A$*.
+* $\forall xA \rightarrow A(t/x)$, *provided $t$ is free for $x$ in $A$*.
 
 The other set of axioms concerns identity. In particular, we will supplement the axioms for quantification with an axiom, (I1), and an axiom schema, (I2), designed to govern the identity predicate:
 
-- (I1) $t = t$
-- (I2) $t_1 = t_2 \rightarrow (A(t_1/x) \rightarrow A(t_2/x))$ *provided $t_1$ and $t_2$ are free for $x$ in $A$*
+* (I1) $t = t$
+* (I2) $t_1 = t_2 \rightarrow (A(t_1/x) \rightarrow A(t_2/x))$ *provided $t_1$ and $t_2$ are free for $x$ in $A$*
 
 The first axiom is sometimes known as Reflexivity, and the second is known as the Indiscernibility of Identicals. When combined, they enable one to derive the symmetry and transitivity of identity as immediate consequences.[^note-6]
 
@@ -95,7 +96,7 @@ The definition of satisfaction in a model $\langle D, I\rangle$ by an assignment
 
 The definitions of *truth in a model* and *validity* carry over from pure quantificational logic.
 
-We have Soundness and Completeness theorems for classical quantificational logic with identity as well as Compactness and Löwenheim-Skolem theorems. The entry on first-order model theory offers an in-depth examination of these and other meta-theoretic results for classical quantificational logic with identity.
+We have Soundness and Completeness theorems for classical quantificational logic with identity as well as Compactness and Löwenheim-Skolem theorems. The entry on [first-order model theory](../m/modeltheory-fo.md) offers an in-depth examination of these and other meta-theoretic results for classical quantificational logic with identity.
 
 ## 2. Departures from Classical Quantificational Logic
 
@@ -109,39 +110,39 @@ According to Quine (1954)[^quine-1954], an inclusive quantificational logic shou
 
 An axiomatization of inclusive quantificational logic should weaken the axiom of universal instantiation in order to prevent the derivation of theorems such as $(\forall xPx \rightarrow \exists x Px)$ or $\exists x(Px \rightarrow Px)$. One option independently explored by Kripke (1963)[^kripke-1963] and Lambert (1963)[^lambert-1963] is to replace ($\forall 1$) with a closed axiom schema:
 
-- ($\forall 1^{-}$) $\forall y(\forall xA \rightarrow A(y/x))$, *provided $y$ is free for $x$ in $A$*.
+* ($\forall 1^{-}$) $\forall y(\forall xA \rightarrow A(y/x))$, *provided $y$ is free for $x$ in $A$*.
 
 In the absence of identity, by itself, this change results in an inadequate axiomatization of pure quantificational logic, one which cannot yield every instance of a permutation principle discussed by Fine (1983)[^fine-1983]:
 
-- $\forall x\forall y A \rightarrow \forall y\forall xA$.
+* $\forall x\forall y A \rightarrow \forall y\forall xA$.
 
 The permutation principle, however, becomes redundant in the presence of axioms for identity.
 
 The axiomatization of classical quantification logic with identity that emerges is discussed by Lambert (1963)[^lambert-1963] with a different motivation in mind. While classical quantificational logic assumes singular terms denote members of the domain of quantification, Lambert wanted to allow for systems that remain “free” from such assumptions. Free quantificational logic makes room for empty singular terms, which fail to denote any member of the domain. That means that free logic need not prove every formula of the form:
 
-- $\exists x(x = t)$.
+* $\exists x(x = t)$.
 
 These are all theorems of quantificational logic with identity. Given Reflexivity (I1), the classical axiom of universal instantiation ($\forall 1$) is all that is required for the proof of these theorems. So, free logicians have another incentive for the retreat from ($\forall 1$) to ($\forall 1^{-}$). It is not uncommon to use an existence predicate in order to distinguish terms that denote members of the domain from those that do not. In general, $E!t$ is read to be true if $t$ denotes a member of the domain, and false if it does not. This existence predicate is sometimes taken as primitive and sometimes defined by the formula $\exists x(x =t)$. That suggests a different weakening of ($\forall 1$):
 
-- $ \forall xA \rightarrow (E!t \to A(t/x)) $, *provided $y$ is free for $x$ in $A$*.
+* $ \forall xA \rightarrow (E!t \to A(t/x)) $, *provided $y$ is free for $x$ in $A$*.
 
-What is less obvious is how to modify the model theory for the language in order to accommodate empty terms. One important choice point is the evaluation of atomic formulas in a model of free quantificational logic with identity. One approach is to declare as false an atomic formula of the form $P^n_i t_1, \dots, t_n$ or $t_i = t_j$ if any of the terms involve fail to denote anything in the domain. That would result in a *negative* model theory for the language. On the other hand, we could make allowance for true atomic formulas even if some of the relevant terms denote nothing in the domain, e.g., we might declare $t = t$ true even if nothing in the domain of quantification is a denotation for the term in question. That would result in a *positive* model theory for the language. Finally, we could declare atomic formulas not of the form $E!t$ to be neither true nor false, which would result in a *neutral* model theory for the language. The entry on free logic explores all these options in detail.
+What is less obvious is how to modify the model theory for the language in order to accommodate empty terms. One important choice point is the evaluation of atomic formulas in a model of free quantificational logic with identity. One approach is to declare as false an atomic formula of the form $P^n_i t_1, \dots, t_n$ or $t_i = t_j$ if any of the terms involve fail to denote anything in the domain. That would result in a *negative* model theory for the language. On the other hand, we could make allowance for true atomic formulas even if some of the relevant terms denote nothing in the domain, e.g., we might declare $t = t$ true even if nothing in the domain of quantification is a denotation for the term in question. That would result in a *positive* model theory for the language. Finally, we could declare atomic formulas not of the form $E!t$ to be neither true nor false, which would result in a *neutral* model theory for the language. The entry on [free logic](../l/logic-free.md) explores all these options in detail.
 
 ### 2.2 Intuitionistic Quantificational Logic
 
 Intuitionistic propositional logic is weaker than classical propositional logic. All intuitionistically valid formulas are classically valid, but classically valid formulas like $(A \vee \lnot A)$ and $(\lnot \lnot A \rightarrow A)$ are not intuitionistically valid.[^note-8] The exclusion of these formulas from the range of intuitionistic theorems can be motivated by the usual Brouwer-Heyting-Kolmogorov interpretation of the connectives:
 
-- A proof of $\lnot A$ consists of a proof that there cannot be a proof of $A$.
-- A proof of $(A \wedge B)$ consists of a proof of $A$ and a proof of $B$.
-- A proof of $(A \vee B)$ consists of a proof of $A$ or a proof of $B$.
-- A proof of $(A \rightarrow B)$ consists of a construction, which turns a proof of $A$ into a proof of $B$.
+* A proof of $\lnot A$ consists of a proof that there cannot be a proof of $A$.
+* A proof of $(A \wedge B)$ consists of a proof of $A$ and a proof of $B$.
+* A proof of $(A \vee B)$ consists of a proof of $A$ or a proof of $B$.
+* A proof of $(A \rightarrow B)$ consists of a construction, which turns a proof of $A$ into a proof of $B$.
 
-Despite the differences in interpretation, there is an important connection between intuitionistic and classical propositional logic. For we know that a formula $A$ is a theorem of classical propositional logic if, and only if, $\neg \neg A$ is a theorem of intuitionistic propositional logic. Thus while $(A \vee \neg A)$ is obviously not a theorem of intuitionistic propositional logic, $\neg \neg (A \vee \neg A)$ is in fact intuitionistically provable. This fact is at the core of a familiar translation from classical into intuitionistic propositional logic due to Kurt Gödel and Gerhard Gentzen. For a summary of this and related facts, the reader may consult the entry on intuitionistic logic.
+Despite the differences in interpretation, there is an important connection between intuitionistic and classical propositional logic. For we know that a formula $A$ is a theorem of classical propositional logic if, and only if, $\neg \neg A$ is a theorem of intuitionistic propositional logic. Thus while $(A \vee \neg A)$ is obviously not a theorem of intuitionistic propositional logic, $\neg \neg (A \vee \neg A)$ is in fact intuitionistically provable. This fact is at the core of a familiar translation from classical into intuitionistic propositional logic due to Kurt Gödel and Gerhard Gentzen. For a summary of this and related facts, the reader may consult the entry on [intuitionistic logic](../l/logic-intuitionistic.md).
 
 Now, intuitionistic quantificational logic may be motivated by the Brouwer-Heyting-Kolmogorov interpretation of the quantifiers:
 
-- A proof of $\exists xA$ is given by a specification of some $d$ and a proof that $A$ obtains for $d$.
-- A proof of $\forall xA$ is given by a construction, which given an object $d$, produces a proof that $A$ obtains for $d$.
+* A proof of $\exists xA$ is given by a specification of some $d$ and a proof that $A$ obtains for $d$.
+* A proof of $\forall xA$ is given by a construction, which given an object $d$, produces a proof that $A$ obtains for $d$.
 
 The intuitionistic interpretation doesn’t sanction the classical equivalence between $\exists x A$ and $\neg \forall x \neg A$. Indeed, the two quantifiers must remain part of the primitive vocabulary of intuitionistic quantificational logic.
 
@@ -149,41 +150,41 @@ The intuitionistic interpretation doesn’t sanction the classical equivalence b
 
 The intuitionistic axioms of quantification include counterparts of the classical axioms of universal instantiation and existential generalization:
 
-- ($\forall^{I}1$) $\forall xA \rightarrow A(y/x)$ *provided $y$ is free for $x$ in $A$*.
-- ($\exists^{I}1$) $A(y/x) \rightarrow \exists x A$ *provided $y$ is free for $x$ in $A$*.
+* ($\forall^{I}1$) $\forall xA \rightarrow A(y/x)$ *provided $y$ is free for $x$ in $A$*.
+* ($\exists^{I}1$) $A(y/x) \rightarrow \exists x A$ *provided $y$ is free for $x$ in $A$*.
 
 In addition to this, we have two more principles:
 
-- ($\forall^{I}2$) $\forall x(A \rightarrow B) \rightarrow (A \rightarrow \forall xB)$, *provided $x$ does not occur freely in $A$*.
-- ($\exists^{I}2$) $\forall x(A \rightarrow B) \rightarrow (\exists xA \rightarrow B)$, *provided $x$ does not occur freely in $B$*.
+* ($\forall^{I}2$) $\forall x(A \rightarrow B) \rightarrow (A \rightarrow \forall xB)$, *provided $x$ does not occur freely in $A$*.
+* ($\exists^{I}2$) $\forall x(A \rightarrow B) \rightarrow (\exists xA \rightarrow B)$, *provided $x$ does not occur freely in $B$*.
 
 We have a rule of universal generalization:
 
-- ($\forall^{I}3$) from $A$, infer $\forall xA$.
+* ($\forall^{I}3$) from $A$, infer $\forall xA$.
 
 It is not generally true that a formula $A$ is a theorem of pure quantificational logic if, and only if, $\neg \neg A$ is a theorem of intuitionistic quantificational logic, but there is a more sophisticated double-negation interpretation of theorems of pure quantificational logic. In particular, we have that a formula $A$ is a theorem of quantificational logic if, and only if, it is a theorem of intuitionistic quantificational logic supplemented with a double negation schema:
 
-- (DNS) $\forall x \neg \neg A \rightarrow \neg \neg \forall xA$
+* (DNS) $\forall x \neg \neg A \rightarrow \neg \neg \forall xA$
 
 Much like in the propositional case, one may exploit this fact to give a more sophisticated translation from pure quantificational logic into intuitionistic quantificational logic. Details are given in Moschovakis (2010)[^moschovakis-2010].
 
 In intuitionistic quantificational logic, we cannot move from $\neg \forall x \neg A$ to $\exists x A$, but we still have this:
 
-- $\exists x A \rightarrow \neg \forall x \neg A$
+* $\exists x A \rightarrow \neg \forall x \neg A$
 
 Moreover, since $A$ intuitionistically entails $\lnot \lnot A$, we can infer:
 
-- $\forall x A \rightarrow \lnot \lnot \forall x A$
+* $\forall x A \rightarrow \lnot \lnot \forall x A$
 
 In intuitionistic quantificational logic, $\forall x \lnot \lnot A$ is strictly weaker than $\lnot \lnot \forall x A$, since we have:
 
-- $\lnot \lnot \forall x A \rightarrow \forall x \lnot \lnot A$.
+* $\lnot \lnot \forall x A \rightarrow \forall x \lnot \lnot A$.
 
 #### 2.2.2 Kripke Models for Intuitionistic Quantificational Logic
 
 A variety of interpretations have been advanced for intuitionistic quantificational logic, but the model theory developed by Kripke (1965)[^kripke-1965] is perhaps the most similar to the model theory of classical quantificational logic. A Kripke model $\mathcal{K}$ is based on a frame $\langle S, \preceq \rangle$, which consists of a set of *stages* partially ordered by an accessibility relation $\preceq$. A Kripke model assigns an inhabited domain, $D_{s}$, to each stage $s \in S$, subject to the constraint that $D_s \subseteq D_{s'}$ when $s \preceq s'$. We may assume that suitable names for the members of each $D_s$ have been adjoined to the language. Finally, for $n>0$, a Kripke model assigns a set of $n$-tuples of members of $D_s$ for each $n$-place predicate $P^{n}$ at each stage $s$ in $S$, subject to the constraint that if $s \preceq s'$ and $P^n$ is true of $\langle d_1, \ldots, d_n \rangle$ at $s$, then $P^{n}$ is still true of $\langle d_1, \ldots, d_n \rangle$ at $s'$.
 
-The entry on intuitionistic logic provides a more formal and complete statement of Kripke’s model theory for intuitionistic quantificational logic and states Soundness and Completeness Theorems for it. Very roughly, a negation $\neg A$ is true at a stage $s$ if, and only if, $A$ is not true at any stage $s'$ such that $s \preceq s'$; an existentially quantified formula $\exists x A$ is true at a stage $s$ if, and only if, $A$ is true of some $d$ in $D_s$ at $s$; and a formula $\forall xA$ is true at a stage $s$ if, and only if, $A$ is true of every $d$ in $D_{s'}$ for every $s'$ such that $s \preceq s'$.
+The entry on [intuitionistic logic](../l/logic-intuitionistic.md) provides a more formal and complete statement of Kripke’s model theory for intuitionistic quantificational logic and states Soundness and Completeness Theorems for it. Very roughly, a negation $\neg A$ is true at a stage $s$ if, and only if, $A$ is not true at any stage $s'$ such that $s \preceq s'$; an existentially quantified formula $\exists x A$ is true at a stage $s$ if, and only if, $A$ is true of some $d$ in $D_s$ at $s$; and a formula $\forall xA$ is true at a stage $s$ if, and only if, $A$ is true of every $d$ in $D_{s'}$ for every $s'$ such that $s \preceq s'$.
 
 For a taste of what Kripke models can do, consider:
 
@@ -201,8 +202,8 @@ The model-theoretic interpretation of the language of quantificational logic rel
 
 Substitutional quantifiers $\Pi \alpha \ A$ and $\Sigma \alpha \ A$ are interpreted differently. An interpretation associates with them not a domain of quantification, but rather a substitution class, $C$, of linguistic expressions of an appropriate syntactic category in the initial language. The truth conditions for substitutionally quantified sentences of the form $\Sigma \alpha \ A$ and $\Pi \alpha \ A$ may be given in terms of the truth conditions of suitable substitution instances of $A(\epsilon / \alpha)$ in which each occurrence of the substitutional variable *α* has been replaced with a linguistic expression, *ε*, of the appropriate syntactic category in the substitution class for the quantifier:
 
-- A sentence of the form $\Sigma \alpha \ A$ is true relative to a substitution class $C$ if, and only if, some substitution of the variable *α* for an expression *ε* in the substitution class $C$ for the quantifier, $A(\epsilon / \alpha)$, is true.
-- A sentence of the form $\Pi \alpha \ A$ is true relative to a substitution class $C$ if, and only if, every substitution of the variable *α* for an expression *ε* in the substitution class $C$ for the quantifier, $A(\epsilon / \alpha)$, is true.
+* A sentence of the form $\Sigma \alpha \ A$ is true relative to a substitution class $C$ if, and only if, some substitution of the variable *α* for an expression *ε* in the substitution class $C$ for the quantifier, $A(\epsilon / \alpha)$, is true.
+* A sentence of the form $\Pi \alpha \ A$ is true relative to a substitution class $C$ if, and only if, every substitution of the variable *α* for an expression *ε* in the substitution class $C$ for the quantifier, $A(\epsilon / \alpha)$, is true.
 
 This characterization of substitutional quantification allows for substitutional variables of different syntactic categories, whether singular terms, predicates or sentences. Indeed, substitutional quantification is often used to mimic quantification into predicate and sentence position of the kinds discussed later in this entry.
 
@@ -232,30 +233,30 @@ Each departure from classical quantificational logic we have considered originat
 
 Frege originally conceived of the quantifier $\forall$ as a monadic predicate that is true of a first-level concept $F$ under which only objects fall if, and only if, all objects fall under $F$; likewise, Frege assimilated $\exists$ to a monadic predicate that is true of a first-level concept if, and only if, at least one object falls under $F$. In modern terms, we may say that the truth conditions of $\forall x A$ are given in terms of a certain condition on the extension of the formula $A$. Given a model $\langle D, I\rangle$ and a formula $A(x)$ with a single free variable $x$, it will be convenient to use $A(x)[d]$ to abbreviate: $A$ is satisfied in $\langle D, I\rangle$ by variable assignments on which $d$ is the value assigned to the variable $x$. The extension of a formula $A(x)$ with a single free variable $x$ in a model $\langle D, I\rangle$ is just $\{ d \in D: A(x)[d] \}$, which we may abbreviate $I(A)$.
 
-- $\forall x A$ is true in $\langle D, I\rangle$ if, and only if, $D \subseteq I(A)$.
+* $\forall x A$ is true in $\langle D, I\rangle$ if, and only if, $D \subseteq I(A)$.
 
-The contemporary study of generalized quantifiers begins with Mostowski (1957)[^mostowski-1957] and Lindström (1966)[^lindström-1966] (the entry on generalized quantifiers provides a survey of recent developments and applications in logic and natural language). Lindström and Mowstoski began with a generalization of Frege’s conception of a quantifier in at least two dimensions. First, they considered additional unary quantifiers $Q(A)$, which behave syntactically like $\forall$ and $\exists$ but set a different condition on the extension of $A$. Second, they considered binary quantifiers $Q(A, B)$, which set a given condition based on a relation between the extensions of $A$ and $B$.
+The contemporary study of generalized quantifiers begins with Mostowski (1957)[^mostowski-1957] and Lindström (1966)[^lindström-1966] (the entry on [generalized quantifiers](../g/generalized-quantifiers.md) provides a survey of recent developments and applications in logic and natural language). Lindström and Mowstoski began with a generalization of Frege’s conception of a quantifier in at least two dimensions. First, they considered additional unary quantifiers $Q(A)$, which behave syntactically like $\forall$ and $\exists$ but set a different condition on the extension of $A$. Second, they considered binary quantifiers $Q(A, B)$, which set a given condition based on a relation between the extensions of $A$ and $B$.
 
 #### 3.1.1 Cardinality Quantifiers
 
 Cardinality quantifiers provide a simple example of the first sort of generalization. If we write $card(S)$ to denote the cardinality of a given set $S$, we may introduce unary quantifiers of the form $Q(A)$, which set a cardinality condition on the extension of a formula $A$:
 
-- $\exists_{\geq n} x A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) \geq n$
-- $\exists !_{n} x A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) = n$
+* $\exists_{\geq n} x A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) \geq n$
+* $\exists !_{n} x A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) = n$
 
 $\exists_{\geq n}$ is read: “at least $n$ objects” and $\exists !_{n}$ is read: “exactly $n$ objects.” Both quantifiers are definable in terms of a standard quantifier against the background of classical quantificational logic.
 
 Other cardinality quantifiers, however, do increase the expressive power of classical quantifical logic. We may, for example, introduce cardinality quantifiers of the form $Q(A)$, which require the extension of $A$ to have an infinite cardinality:
 
-- $Q_0 x \ A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) \geq \aleph_0$
-- $Q_1 x \ A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) \geq \aleph_1$
+* $Q_0 x \ A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) \geq \aleph_0$
+* $Q_1 x \ A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) \geq \aleph_1$
 
 $\aleph_0$ is the cardinality of the set of natural numbers, and $\aleph_1$ is the next transfinite cardinal.[^note-9] When we supplement classical quantificational logic with $Q_0$, read: “at least $\aleph_0$ objects”, we must relinquish Compactness even if we can still retain the Löwenheim-Skolem theorem. The opposite is the case, however, when we supplement classical quantificational logic with $Q_1$, read: “at least $\aleph_1$ objects” instead.
 
 Two more cardinality quantifiers that have been studied in the literature are the Chang quantifier and the Rescher quantifier:
 
-- $Cx \ A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) = card(D)$
-- $R x \ A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) > card(D - I(A))$
+* $Cx \ A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) = card(D)$
+* $R x \ A$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) > card(D - I(A))$
 
 The Chang quantifier collapses into $\forall$ only in the finite case; if $D$ is infinite, then the extension of a formula $A$, $I(A)$, may match the cardinality of the domain, $D$, even if the two sets are different and $I(A) \neq D$.
 
@@ -263,15 +264,15 @@ The Chang quantifier collapses into $\forall$ only in the finite case; if $D$ is
 
 The second dimension of generalization concerns the number of arguments we let quantifiers take. We can, for example, introduce binary quantifiers, $Q(A, B)$, whose truth condition is given in terms of a binary relation between the extension of the formula $A$ and the extension of the formula $B$ in a model.
 
-- $All(A, B)$ is true in $\langle D, I\rangle$ if, and only if, $I(A) \subseteq I(B)$
-- $More(A, B)$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) > card(I(B))$
-- $Most(A, B)$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A) \cap I(B)) > card(I(A)-I(B))$
+* $All(A, B)$ is true in $\langle D, I\rangle$ if, and only if, $I(A) \subseteq I(B)$
+* $More(A, B)$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) > card(I(B))$
+* $Most(A, B)$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A) \cap I(B)) > card(I(A)-I(B))$
 
 As defined above, $Most(A, B)$, for example, is true if and only if more objects are both $A$ and $B$ than there are objects that are $A$ and not $B$.
 
 Of special interest in the philosophy of language is the case of Russellian definite descriptions, which can be subsumed under the category of a binary quantifier:
 
-- $The(A, B)$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) = 1$ and $I(A) \subseteq I(B)$
+* $The(A, B)$ is true in $\langle D, I\rangle$ if, and only if, $card(I(A)) = 1$ and $I(A) \subseteq I(B)$
 
 For a systematic discussion of these issues, the reader may consult Peters & Westerståhl (2006).
 
@@ -293,16 +294,16 @@ Second-order logic is an extension of classical quantificational logic in which 
 
 The axioms for second-order logic supplement the axioms of classical quantificational logic with distinctive axioms for the second-order quantifiers. Call a predicate variable $Y^n$ *free for* $X^n$ in $A$ if, and only if, no free occurrences of $X^n$ lie within the scope of a quantification on $Y^n$, $\forall Y^n$ or $\exists Y^n$:
 
-- ($\forall^{2}1$) $\forall X^{n}\,A \rightarrow A(U^{n}_{j}/X^{n})$, *provided $U^{n}_{j}$ is free for $X^{n}$ in $A$*.
-- ($\forall^{2}2$) $\forall X^{n}(A \rightarrow B) \rightarrow (A \rightarrow \forall X^{n}\,B)$, *provided $X^{n}$ does not occur freely in $A$*.
+* ($\forall^{2}1$) $\forall X^{n}\,A \rightarrow A(U^{n}_{j}/X^{n})$, *provided $U^{n}_{j}$ is free for $X^{n}$ in $A$*.
+* ($\forall^{2}2$) $\forall X^{n}(A \rightarrow B) \rightarrow (A \rightarrow \forall X^{n}\,B)$, *provided $X^{n}$ does not occur freely in $A$*.
 
 ($\forall^2 1$) is a second-order version of *universal instantiation*. The second-order version of *universal generalization* becomes:
 
-- ($\forall^{2}3$) from $A$, infer $\forall X^{n}\,A$.
+* ($\forall^{2}3$) from $A$, infer $\forall X^{n}\,A$.
 
 Observe that while $\forall X(Xx) \rightarrow Px$ is an instance of ($\forall^2 1$), the formula $\forall X(Xx) \rightarrow (Px \wedge Qx)$ is not an instance of the axiom. But whatever one takes the value of a second-order variable to be, you may think that there should be one under which an object falls if and only if it satisfies the condition stated by the formula $(Px \wedge Qx)$. To make sure, we may rely on an axiom of *second-order comprehension*:
 
-- $\exists X^{n} \forall x_1, \ldots x_n(X^{n}x_1, \ldots, x_n \leftrightarrow A(x_1, \ldots, x_n))$ *provided $X^{n}$ does not occur freely in $A(x_1, \ldots , x_n)$*.
+* $\exists X^{n} \forall x_1, \ldots x_n(X^{n}x_1, \ldots, x_n \leftrightarrow A(x_1, \ldots, x_n))$ *provided $X^{n}$ does not occur freely in $A(x_1, \ldots , x_n)$*.
 
 A formula like $\forall X(Xx) \rightarrow (Px \wedge Qx)$ now follows from the combination of second-order universal instantiation and an instance of second-order comprehension: $\exists X\forall x(Xx \leftrightarrow (Px \wedge Qx))$.[^note-10]
 
@@ -310,15 +311,15 @@ A formula like $\forall X(Xx) \rightarrow (Px \wedge Qx)$ now follows from the c
 
 To develop a model theory for a second-order language, we may still take a model $\langle D, I\rangle$ to consist of a non-empty domain and an interpretation function. We now let an assignment $s$ for $\langle D, I\rangle$ to be a function that assigns a member of $D$ to each individual variable and a set of $n$-tuples of members of $D$ to each predicate variable $X^n$. We then modify the definition of satisfaction to let a formula of the form $\forall X^n\,B $ be satisfied in $\langle D, I \rangle$ by an assignment $s$ if, and only if, $B$ is satisfied by all assignments of the form $s[X^n/R^n]$, where $R^n$ is a set of $n$-tuples of members of $D_1$. The definitions of truth in a model and validity proceed exactly as in the first-order case.
 
-The entry on second-order and higher-order logic provides more detail and gives some indication of the complexity of the set of valid second-order formulas in the standard model theory for second-order logic. No Completeness, Compactness, or Löwenheim-Skolem theorem is available for second-order logic with standard models. The entry on second-order and higher-order logic provides concrete illustrations of these facts.
+The entry on [second-order and higher-order logic](../l/logic-higher-order.md) provides more detail and gives some indication of the complexity of the set of valid second-order formulas in the standard model theory for second-order logic. No Completeness, Compactness, or Löwenheim-Skolem theorem is available for second-order logic with standard models. The entry on [second-order and higher-order logic](../l/logic-higher-order.md) provides concrete illustrations of these facts.
 
 #### 3.3.3 Henkin Models for Second-Order Logic
 
 A Henkin model lets a second-order variable $X^n$ range over some subset of the set of $n$-tuples of members of the domain $D$. Thus a Henkin model consists of a domain $D$ of individuals, a domain $D^n_2$ of sets of $n$-tuples of objects in $D$ for each $n \leq 1$, and an interpretation function $I$. To make sure that every instance of second-order comprehension is validated in the model, we require each $D^n_2$ to contain every set of $n$-tuples of members of $D$ that is definable by a formula $A$ of the language.
 
-This is what the entry on second-order and higher-order logic calls general semantics. The metatheory of second-order logic with Henkin models is very much like the metatheory of classical quantificational logic in that it is complete, compact, and subject to a Löwenheim-Skolem theorem. One reason for this is that second-order logic under the Henkin model theory is only a notational variant of a two-sorted first-order theory in which the axioms of quantificational logic are supplemented by suitable axioms of comprehension.
+This is what the entry on [second-order and higher-order logic](../l/logic-higher-order.md) calls general semantics. The metatheory of second-order logic with Henkin models is very much like the metatheory of classical quantificational logic in that it is complete, compact, and subject to a Löwenheim-Skolem theorem. One reason for this is that second-order logic under the Henkin model theory is only a notational variant of a two-sorted first-order theory in which the axioms of quantificational logic are supplemented by suitable axioms of comprehension.
 
-Which model theory is more appropriate for second-order logic? There is a trade-off between the attractive features of the metatheory of second-order logic with Henkin models, on the one hand, and the expressive power of second-order logic with standard models, on the other. Frege’s own interest in second-order quantification had much to do with its ability to express the concept of the *ancestral* of a dyadic relation $R$, which allowed him in turn to define the concept *natural number* in terms of $0$ and *successor*. For details, the reader may consult the entry on Frege’s Theorem and Foundations of Arithmetic. There are, in addition, *categorical* axiomatizations of arithmetic, where a set of sentences is *categorical* if, and only if, all of its models are isomorphic, which means that there is only one model up to isomorphism. Dedekind (1893)[^dedekind-1893] famously proved, for example, that the second-order formulation of the Peano Axioms characterized the structure of the natural number system. There is a similar result for real analysis. For second-order set theory, Zermelo (1930)[^zermelo-1930] observed that given two models of second-order Zermelo-Fraenkel set theory, one is isomorphic to a strongly inaccessible initial segment of the other. The entry on set theory describes the axioms of set theory. Other examples of the expressive resources afforded by second-order quantification with standard models are discussed in Shapiro (1991)[^shapiro-1991]. The adoption of a model theory based on Henkin models requires one to surrender all these applications.
+Which model theory is more appropriate for second-order logic? There is a trade-off between the attractive features of the metatheory of second-order logic with Henkin models, on the one hand, and the expressive power of second-order logic with standard models, on the other. Frege’s own interest in second-order quantification had much to do with its ability to express the concept of the *ancestral* of a dyadic relation $R$, which allowed him in turn to define the concept *natural number* in terms of $0$ and *successor*. For details, the reader may consult the entry on [Frege’s Theorem and Foundations of Arithmetic](../f/frege-theorem.md). There are, in addition, *categorical* axiomatizations of arithmetic, where a set of sentences is *categorical* if, and only if, all of its models are isomorphic, which means that there is only one model up to isomorphism. Dedekind (1893)[^dedekind-1893] famously proved, for example, that the second-order formulation of the Peano Axioms characterized the structure of the natural number system. There is a similar result for real analysis. For second-order set theory, Zermelo (1930)[^zermelo-1930] observed that given two models of second-order Zermelo-Fraenkel set theory, one is isomorphic to a strongly inaccessible initial segment of the other. The entry on [set theory](../s/set-theory.md) describes the axioms of set theory. Other examples of the expressive resources afforded by second-order quantification with standard models are discussed in Shapiro (1991)[^shapiro-1991]. The adoption of a model theory based on Henkin models requires one to surrender all these applications.
 
 #### 3.3.4 Models and Interpretations
 
@@ -334,25 +335,25 @@ The status of second-order quantification remains controversial. The standard mo
 
 ### 3.4 Plural Quantifiers
 
-Much of the recent interest in plural quantification in logic and philosophy began with Boolos(1984)[^boolos-1984], who provided a plural interpretation of monadic second-order quantification. Boolos wanted to defend second-order axiomatizations of set theory against the charge that second-order quantification over the domain of all sets is incoherent, since there is no set of all sets. In response, he explained how to interpret the second-order quantifier, $\forall X$, over the domain of all sets in terms of the plural quantifier “some sets”, and how to interpret atomic formulas of the form $Xx$ in terms of the plural locution “is one of”. The fact that plural locutions are systematically used and perfectly understood in natural language, Boolos thought, helped address the charge of incoherence. The Boolos translation is described in detail in the entry on plural quantification.
+Much of the recent interest in plural quantification in logic and philosophy began with Boolos(1984)[^boolos-1984], who provided a plural interpretation of monadic second-order quantification. Boolos wanted to defend second-order axiomatizations of set theory against the charge that second-order quantification over the domain of all sets is incoherent, since there is no set of all sets. In response, he explained how to interpret the second-order quantifier, $\forall X$, over the domain of all sets in terms of the plural quantifier “some sets”, and how to interpret atomic formulas of the form $Xx$ in terms of the plural locution “is one of”. The fact that plural locutions are systematically used and perfectly understood in natural language, Boolos thought, helped address the charge of incoherence. The Boolos translation is described in detail in the entry on [plural quantification](../p/plural-quant.md).
 
 Whatever the merits of the Boolos translation, plural quantification is nowadays generally distinguished from second-order quantification on the grounds that they bind expressions of different syntactic and semantic categories—while predicates are *unsaturated* in Frege’s terminology and contain argument places to be completed by expressions of an appropriate syntactic category, plural terms are often thought to be akin to *saturated* singular terms. Different variations on this theme may be found, for example, in Higginbotham 1998; Oliver & Smiley 2001; Rayo & Yablo 2001; Williamson 2003, 2013. This is a book, which includes an extensive discussion of important differences in the behavior of plural and second-order quantification in modal contexts. Plural quantification has consequently become the subject of its own study.
 
-The language of plural quantification is carefully described in the entry on plural quantification. Syntactically, it is closely related to a two-sorted first-order language in which we have an infinite number of variables $xx$, $yy$, $zz$, $xx_{1}$, …. , and a two-place predicate $\prec$, read “one of,” which will be flanked by singular and plural terms, respectively. Identity predicate can only flanked by singular terms.
+The language of plural quantification is carefully described in the entry on [plural quantification](../p/plural-quant.md). Syntactically, it is closely related to a two-sorted first-order language in which we have an infinite number of variables $xx$, $yy$, $zz$, $xx_{1}$, …. , and a two-place predicate $\prec$, read “one of,” which will be flanked by singular and plural terms, respectively. Identity predicate can only flanked by singular terms.
 
 The axioms for plural quantification extend the axioms of quantificational logic with plural counterparts of ($\forall 1$), ($\forall 2$), and ($\forall 3$). Like in the second-order case, the axioms of quantification are supplemented with an axiom schema of plural comprehension:
 
-- $\exists x A \rightarrow \exists xx \forall y(y \prec xx \leftrightarrow A)$ *provided $xx$ does not occur freely in $A$*.
+* $\exists x A \rightarrow \exists xx \forall y(y \prec xx \leftrightarrow A)$ *provided $xx$ does not occur freely in $A$*.
 
 One important difference with respect to monadic second-order logic is that instances of plural comprehension are conditionals that state that if something satisfies a certain condition, then some objects are all and only objects satisfying the condition. The antecedent of each conditional is motivated by an interpretation of the plural quantifier $\exists xx$ to mean “one or more objects”. Indeed, Linnebo (2013)[^linnebo-2013] explicitly supplements the theory of plural quantification with an axiom that states that no matter what some objects may be, there is at least one of them:
 
-- $\forall xx \ \exists y (y \prec xx)$
+* $\forall xx \ \exists y (y \prec xx)$
 
 Like in the case of second-order logic, we may provide at least two sorts of models for the theory of plural quantification. In both cases, we interpret plural quantification in terms of quantification over non-empty sets of individuals in the domain $D$. The difference is that in standard models we let plural variables range over the full power set of $D$, whereas plural variables range over a set $S$ of non-empty subsets of $D$, provided only that $S$ contains all sets definable by some formula.
 
 Both approaches take place in a singular metalanguage. Since the models are based on set theory, they require the domain of individuals to form a set. Furthermore, the definition of satisfaction explains what is for a formula $\forall xx A$ to be satisfied in a model by an assignment in terms of *singular* quantification over non-empty subsets of the domain of individuals. This may perhaps encourage the impression that plural quantification is only intelligible as singular quantification over non-empty sets of individuals. Note, however, that neither the use of set-based models nor the use of singular quantification in the definition of satisfaction for a formula of the form $\forall xx$ is compulsory. In a plural metatheory in which we have a theory of ordered pairs, one may adapt the generalized conception of an interpretation developed in Rayo & Uzquiano (1999) to provide a plural model theory in which one uses neither. This model theory is developed, for example, in Burgess 2004.
 
-The status of plural quantification remains controversial. All parties agree that plural locutions are systematically used in natural languages, but there is no consensus as to whether or not the truth conditions for plurally quantified sentences should ultimately involve covert reference to complex objects of some kind or another. The entry on plural quantification discusses some reasons generally offered in favor of the irreducibility of plural quantification to singular quantification over sets. But an influential argument against the identification of plural quantification and singular quantification over sets traces back to Boolos 1984, which claims that the following two sentences differ in truth value when we let the domain of quantification include all sets there are:
+The status of plural quantification remains controversial. All parties agree that plural locutions are systematically used in natural languages, but there is no consensus as to whether or not the truth conditions for plurally quantified sentences should ultimately involve covert reference to complex objects of some kind or another. The entry on [plural quantification](../p/plural-quant.md) discusses some reasons generally offered in favor of the irreducibility of plural quantification to singular quantification over sets. But an influential argument against the identification of plural quantification and singular quantification over sets traces back to Boolos 1984, which claims that the following two sentences differ in truth value when we let the domain of quantification include all sets there are:
 
 1. There is a set of all, and only, non-self-membered sets.
 2. Some sets are all, and only, non-self-membered sets.
@@ -375,15 +376,15 @@ The vocabulary of quantified propositional logic contains propositional letters 
 
 The axioms for propositional quantification are direct counterparts of $(\forall 1)-(\forall 3)$. Call a sentence $B$ *free for* a propositional variable $p$ in $A$ if, and only if, no free occurrences of $p$ lies within the scope of a quantification on $q$, $\forall q$ or $\exists q$, where $q$ is a propositional variable which occurs in $B$. Now:
 
-- ($\forall^{P}1$) $\forall p A \rightarrow A(B/p)$ *provided $B$ is free for $p$ in $A$*.
-- ($\forall^{P}2$) $\forall p(A \rightarrow B) \rightarrow (A \rightarrow \forall pB)$ *provided $p$ is not free in $A$*.
-- ($\forall^{P}3$) from $A$, to infer $\forall p A$
+* ($\forall^{P}1$) $\forall p A \rightarrow A(B/p)$ *provided $B$ is free for $p$ in $A$*.
+* ($\forall^{P}2$) $\forall p(A \rightarrow B) \rightarrow (A \rightarrow \forall pB)$ *provided $p$ is not free in $A$*.
+* ($\forall^{P}3$) from $A$, to infer $\forall p A$
 
 For a taste of what they can do, notice that they yield a succinct justification of a rule of Uniform Substitution, whereby a formula of the form $A(B/p)$ is a theorem whenever $A$ is a theorem, provided that $B$ is free for $p$ in $A$. So, for example, if $p\rightarrow (q \rightarrow p)$ is a theorem, then $\neg r \rightarrow (q \rightarrow \neg r)$ is likewise a theorem, since this last formula is just $p\rightarrow (q \rightarrow p)(\neg r/p)$.[^note-14]
 
 The axioms immediately deliver every instance of a propositional comprehension schema as a theorem:
 
-- $\exists p(p \leftrightarrow A)$, *provided $p$ is not free in $A$*.
+* $\exists p(p \leftrightarrow A)$, *provided $p$ is not free in $A$*.
 
 This is one important difference with respect to second-order quantification generally, since we are not automatically able derive every instance of second-order comprehension from the other quantificational axioms. On the other hand, a simple instance of existential generalization allows one to move from suitable formulas of the form $A \leftrightarrow A$ to an instance of propositional comprehension of the form $\exists p(p \leftrightarrow A)$.
 
@@ -395,7 +396,7 @@ Propositional quantification has been used in order to present a deflationary th
 
 Prior (1961)[^prior-1961] makes use of propositional quantification in order to provide an intensional version of the Liar Paradox. In particular, if $T$ is a sentential operator of the appropriate sort, then the following is a consequence of the axioms for propositional quantification:
 
-- (P) $T \forall p(Tp \rightarrow \neg p) \rightarrow (\exists p(Tp \wedge p) \wedge \exists p(Tp \wedge \neg p))$
+* (P) $T \forall p(Tp \rightarrow \neg p) \rightarrow (\exists p(Tp \wedge p) \wedge \exists p(Tp \wedge \neg p))$
 
 If we take $T$ as Prior did, to stand for the sentential operator “It is said by a Cretan that”, then we may read the theorem as the claim that if it is said by a Cretan that whatever is said by a Cretan is not the case, then there are at least two things said by a Cretan. So, quite unexpectedly, we learn that it is inconsistent to assume that the only thing said by a Cretan is that nothing a Cretan says is the case.
 
@@ -403,7 +404,7 @@ Prior’s observation makes no special appeal to special principles governing th
 
 Kaplan (1995)[^kaplan-1995] makes use of a related observation to raise a problem for the standard model theory for quantified propositional modal logic. He observed, in particular, that if $Q$ is a sentential operator of the appropriate sort, then the sentence (K) below is not satisfiable in anny possible worlds model $\langle W, \mathcal{I} \rangle$ consisting of a set of possible worlds $W$ and an interpretation function, $\mathcal{I}$ assigning a set of sets of possible worlds to the sentential operator:
 
-- (K) $\forall p \Diamond \forall q (Qq \leftrightarrow p=q)$
+* (K) $\forall p \Diamond \forall q (Qq \leftrightarrow p=q)$
 
 When we let the propositional quantifier range over sets of worlds in $W$, we find that Kaplan’s sentence can only be satisfied in such a model if there is a map from the set of sets of worlds in $W$ into $W$, which is not possible on account of Cantor’s theorem. Kaplan thought this is a problem because the model theory for quantified propositional model should not unduly constrain the space of intuitive possibilities. If we interpret $Qp$ to mean that $p$ is Queried, i.e., it is asked whether it is the case that $p$, then (K) states that for every proposition, $p$, it is possible that $p$ and only $p$ is Queried.
 
@@ -411,13 +412,13 @@ The two observations are related. Prior’s theorem provides a witness to the cl
 
 #### 3.5.5 Quantified Propositional Modal Logic
 
-Propositional quantification made an early appearance in Lewis, Langford, & Lamprecht 1932, which is commonly acknowledged to have pioneered the study of modal logic. They outlined a formal system of modal logic with propositional quantification, which they used to formulate an *Existence Postulate* designed to guarantee the existence of at least two propositions that are consistent and independent from each other. (This is postulate B9 in the entry on the modern origins of modal logic.) They used the postulate to make sure strict implication did not collapse into material implication.[^note-16]
+Propositional quantification made an early appearance in Lewis, Langford, & Lamprecht 1932, which is commonly acknowledged to have pioneered the study of modal logic. They outlined a formal system of modal logic with propositional quantification, which they used to formulate an *Existence Postulate* designed to guarantee the existence of at least two propositions that are consistent and independent from each other. (This is postulate B9 in the entry on the [modern origins of modal logic.](../l/logic-modal-origins.md)) They used the postulate to make sure strict implication did not collapse into material implication.[^note-16]
 
 Kripke (1959)[^kripke-1959], Fine (1970)[^fine-1970], and Kaplan (1970)[^kaplan-1970] went on to consider systems of propositional modal logic supplemented with propositional quantifiers governed by appropriate axioms and rules of inference. Moreover, they explained how to generalize the Kripkean model theory for propositional modal logic in order to accommodate the presence of propositional quantification. A Kripke model for the language of propositional modal logic is an ordered triple, $\langle W, R, \mathcal{I} \rangle$, in which $W$ is a non-empty set of worlds, $R$ is a binary relation on $W$, and $\mathcal{I}$ is an interpretation function, which can be taken to assign a set of possible worlds to each sentence letter in the language. This suggests we interpret propositional quantification in terms of quantification over sets of worlds in $W$. An assignment of values to the propositional variables $s$ will map each propositional variable into a set of worlds, and we define satisfaction at a world by an assignment $s$ as usual, except for an appropriate clause for the quantifier: $\forall p A$ is satisfied at a world $w$ in $W$ in $\langle W, R, \mathcal{I} \rangle$ by assignment $s$ if, and only if, $A$ is satisfied at $w$ by every assignment $s[p/S]$ in which $S$ is a subset of $W$. The definitions of truth at a world and truth in a Kripke model then proceed as usual.
 
 The axioms for propositional quantification are sound with respect to the class of extended Kripke models for quantified propositional modal logic. Unfortunately, they are not complete with respect to the same class, since they do not allow us to derive the following as a theorem:
 
-- $\exists p(p \wedge \forall q(q \rightarrow \Box (p \rightarrow q)))$
+* $\exists p(p \wedge \forall q(q \rightarrow \Box (p \rightarrow q)))$
 
 However, this formula is valid in every extended Kripke model for the simple reason that its truth at a world in a model only requires the existence of a maximally specific proposition, one which is true at exactly one world.
 
@@ -433,21 +434,21 @@ Much of contemporary ontology builds on the assumption that existence is to be u
 
 ### 4.1 Quantification, Predication, and Existence: Frege and Russell
 
-By the link between quantification and existence, we mean the claim that to exist is to be identical to something. This view can be traced back to Frege and Russell, who offered roughly the same broad analysis of quantification in terms of predication. The entry on existence provides a helpful overview and discussion of their account of existence against the background of the historical context in which they produced it. In what follows, we highlight a distinction between the Frege-Russell analysis of quantification in terms of predication, on the one hand, and the link between quantification and existence, on the other.
+By the link between quantification and existence, we mean the claim that to exist is to be identical to something. This view can be traced back to Frege and Russell, who offered roughly the same broad analysis of quantification in terms of predication. The entry on [existence](../e/existence.md) provides a helpful overview and discussion of their account of existence against the background of the historical context in which they produced it. In what follows, we highlight a distinction between the Frege-Russell analysis of quantification in terms of predication, on the one hand, and the link between quantification and existence, on the other.
 
 #### 4.1.1 Quantification and Predication
 
 Frege (1980a, 1980b)[^frege-1980a][^frege-1980b] explicitly analyzed quantification in terms of predication. For Frege, first-level predicates express concepts under which objects fall. A quantifier expresses a second-level concept under which first-level concepts fall. In particular, he proposed to take a sentence like (3) below to predicate of a first-level concept that it has instances:
 
-- (3) There is at least one square root of 4.
-- (4) The concept *square root of 4* is instantiated.
+* (3) There is at least one square root of 4.
+* (4) The concept *square root of 4* is instantiated.
 
 The existential quantifier, $\exists$, is, for Frege, a second-level predicate, which expresses a second-level concept under which a first-level concept such as *square root of 4* falls if and only if it has some instances. Likewise, the universal quantifier, $\forall$, is a second-level predicate, which expresses a second-level concept under which a first-level concept such as *self-identical* falls if and only if it has all objects as instances.
 
-Russell (1905)[^russell-1905] offered a similar account of quantification. On Russell’s analysis, the proposition expressed by (5) predicates of a certain propositional function that it maps every object whatever into a true proposition. (The entry on propositional functions provides more detail on the role of propositional functions in the early development of modern logic.)
+Russell (1905)[^russell-1905] offered a similar account of quantification. On Russell’s analysis, the proposition expressed by (5) predicates of a certain propositional function that it maps every object whatever into a true proposition. (The entry on [propositional functions](../p/propositional-function.md) provides more detail on the role of propositional functions in the early development of modern logic.)
 
-- (5)Everything is self-identical.
-- (6)The propositional function $x$ *is self-identical* is always true.
+* (5)Everything is self-identical.
+* (6)The propositional function $x$ *is self-identical* is always true.
 
 The propositional function $x$ *is self-identical* maps the Moon to the true proposition that the Moon is self-identical, it maps the Sun to the true proposition that the Sun is self-identical, etc. The thrust of (5) is the proposition that no matter what object we supply as argument, the propositional function $x$ *is self-identical* will map it into a true proposition. The only salient difference between Frege and Russell’s account of quantification lies in the choice of concepts and propositional functions, respectively, as the objects of predication; while Frege takes each quantifier to correspond broadly to a second-level concept, Russell analyzes them in terms of certain properties of propositional functions.
 
@@ -455,10 +456,10 @@ The propositional function $x$ *is self-identical* maps the Moon to the true pro
 
 Both Frege and Russell combine their account of quantification in terms of predication with the substantive thesis that existence is to be understood in terms of quantification. For Frege, existence is to be identified with the second-level concept expressed by the second-level predicate expressed by $\exists$. For Russell, existence is identified with a certain property of propositional functions, e.g., being sometimes true. This may seem overkill; if true, it might seem that only first-level concepts exist, not the objects they instantiate. For only first-level concepts are instances of the second-level concept expressed by $\exists$.[^note-17] Instead, they are mostly concerned with the thesis that statements of existence such as (7) are *not* cases in which a primitive property of existence is predicated of an object, but rather should be understood as an implicitly quantified statement such as (8), which is to be analyzed in terms of predication in (9) and (10) for Frege and Russell, respectively:
 
-- (7) 2 exists.
-- (8) Something is identical to 2.
-- (9) The concept *identical to 2* is instantiated.
-- (10) The propositional function $x$ *is identical to 2* is sometimes true.
+* (7) 2 exists.
+* (8) Something is identical to 2.
+* (9) The concept *identical to 2* is instantiated.
+* (10) The propositional function $x$ *is identical to 2* is sometimes true.
 
 This point is perfectly compatible with the existence of a first-level concept under which all and only those objects that exist fall. Take, for example, the concept *being self-identical*. Likewise for Russell. The propositional function $x$ *is self-identical* will map all objects that exist into a true proposition.
 
@@ -470,11 +471,11 @@ A view like this would be classified as a form of Meinongianism by Nelson (2012)
 
 Quine (1948)[^quine-1948] explicitly characterizes ontology as an attempt to answer the question “what is there?” As he observed, the question may seem deceptively simple, since it may be answered in a word: “everything”. The problem with this answer is that it is largely uninformative. All parties agree that everything is something, but there is still plenty of room of disagreement as to what kinds of objects are there. Are there mereologically composite objects? Are there concrete possible worlds? Are there mathematical objects? If there are such objects, then they will of course lie in the domain of the quantifier “everything”. However, philosophers are still intensely divided as to whether they do.
 
-Quine’s strategy for the regimentation and resolution of ontological disputes has informed much of contemporary ontology. He advised philosophers to look at the ontological commitments incurred by our best global theory of the word—best by ordinary scientific standards or principled extensions thereof—when appropriately regimented in the language of pure quantificational logic with identity.[^note-18] One may perhaps think of the ontological commitments of our best global theory of the world as the demands that the truth of our total theory imposes on the world. For example, we are committed to the existence of objects of kind $K$ if a proper regimentation of our best global theory includes—or entails—a sentence of the form $\exists x Fx$, where $F$ is a predicate under which only objects of kind $K$ fall. Quine’s advice comes accompanied with a criterion of ontological commitment whereby an appropriately regimented body of doctrine is ontologically committed to objects of kind $K$ just in case objects of kind $K$ *must* lie in the range of our bound variables for the sentences of our theory to be true. More details are given in section 5 of the entry on Quine.
+Quine’s strategy for the regimentation and resolution of ontological disputes has informed much of contemporary ontology. He advised philosophers to look at the ontological commitments incurred by our best global theory of the word—best by ordinary scientific standards or principled extensions thereof—when appropriately regimented in the language of pure quantificational logic with identity.[^note-18] One may perhaps think of the ontological commitments of our best global theory of the world as the demands that the truth of our total theory imposes on the world. For example, we are committed to the existence of objects of kind $K$ if a proper regimentation of our best global theory includes—or entails—a sentence of the form $\exists x Fx$, where $F$ is a predicate under which only objects of kind $K$ fall. Quine’s advice comes accompanied with a criterion of ontological commitment whereby an appropriately regimented body of doctrine is ontologically committed to objects of kind $K$ just in case objects of kind $K$ *must* lie in the range of our bound variables for the sentences of our theory to be true. More details are given in section 5 of the entry on [Quine](../q/quine.md).
 
 As Cartwright (1954)[^cartwright-1954] observed, it is far from clear how one is supposed to interpret the modality in Quine’s official formulation of the criterion. A purely extensional version of the criterion is plainly inadequate: $T$ is ontologically committed to objects of kind $K$ if, and only if, $T$ is true *only if* the variables range over objects of kind $K$. But the material conditional is much too weak for Quine’s purposes as it makes any false theory to be ontologically committed to all kinds of objects.[^note-19] Quine’s general hostility to non-extensional notions makes the problem all the more delicate for him.
 
-Under Quine’s approach to ontology, an argument for the existence of objects of kind $K$—whether mereologically complex objects, or concrete possible worlds, or mathematical objects—takes the form of an argument for the thesis that quantification over such objects is indispensable to our best global theory of the world. One of the most familiar instances of such arguments is the Quine-Putnam argument for the existence of mathematical objects. Since mathematical objects are indispensable for scientific purposes, we should expect the quantifiers of our best global theory of the world to range over them. But once we settle the question of whether the quantifiers of our best global theory of the world range over mathematical objects, we have settled the ontological question of whether such objects exist. The entry on indispensability arguments in mathematics includes extensive discussion of this and related indispensability arguments in mathematics. Similar arguments have been deployed outside mathematics to argue for the existence of possible worlds, mereologically complex objects, and the like.
+Under Quine’s approach to ontology, an argument for the existence of objects of kind $K$—whether mereologically complex objects, or concrete possible worlds, or mathematical objects—takes the form of an argument for the thesis that quantification over such objects is indispensable to our best global theory of the world. One of the most familiar instances of such arguments is the Quine-Putnam argument for the existence of mathematical objects. Since mathematical objects are indispensable for scientific purposes, we should expect the quantifiers of our best global theory of the world to range over them. But once we settle the question of whether the quantifiers of our best global theory of the world range over mathematical objects, we have settled the ontological question of whether such objects exist. The entry on [indispensability arguments in mathematics](../m/mathphil-indis.md) includes extensive discussion of this and related indispensability arguments in mathematics. Similar arguments have been deployed outside mathematics to argue for the existence of possible worlds, mereologically complex objects, and the like.
 
 This brings us to a family of applications for different styles of quantification explored above. It is not uncommon to respond to indispensability arguments for the existence of objects of a certain kind by means of a paraphrase strategy, which if successful, would show how to make do without the ontological commitment to objects of the offending kind. Oftentimes, the paraphrase will involve a different style of quantification, whether an alternative to classical quantification or an extension thereof. For example, Gottlieb (1980)[^gottlieb-1980] attempted to respond to the Quine-Putnam indispensability argument for the existence of numbers by dispensing with objectual quantification in favor of substitutional quantification in arithmetic. Burgess & Rosen (1997) provides an extensive catalogue of different expressive resources philosophers have used in order to bypass apparent commitment to mathematical objects. Or take the question, for example, whether there are composite objects of various kinds. Dorr & Rosen (2002), Hossack (2000)[^hossack-2000]; and van Inwagen (1995)[^inwagen-1995] have each argued that plural quantification can be used to paraphrase away apparent ontological commitment to composite objects—other than organisms in van Inwagen’s case: we need only replace apparent singular quantification over composite objects with plural quantification over its alleged parts, and replace apparent singular predications of a composite object with plural predications of their parts.[^note-20]
 
@@ -482,7 +483,7 @@ This brings us to a family of applications for different styles of quantificatio
 
 When Quine answers “everything” to the fundamental ontological question of what there is, he presumably intends the quantifier to range unrestrictedly over all objects at once. This observation applies to ontological inquiry more generally. When a nominalist asserts that there are no mathematical objects, she does not intend the thesis to be qualified by a restriction to a domain of concrete objects; otherwise, the thesis would be devoid of interest. But unrestricted quantification is not a very common phenomenon outside highly theoretical contexts such as logic and ontology. Take a typical use of a quantifier expression in English as exemplified in a typical utterance of the sentence:
 
-- (11) Everything is on sale.
+* (11) Everything is on sale.
 
 In a typical context, the use of the quantifier “everything” is tacitly restricted to a domain of contextually salient objects. In particular, it would be inappropriate for another participant in the conversation to point out that the Moon is not on sale. The Moon is not an exception to the statement made by my utterance of (11) because the Moon does not lie in the domain of quantification associated to my use of the quantifier.
 
@@ -502,17 +503,17 @@ The interaction of quantification and modality turns out to raise difficult phil
 
 #### 4.4.1 Quantification and Modality
 
-Quantified modal logic is the system that combines pure quantificational logic with propositional modal logic. Propositional modal logic investigates the logic of the modal operators $\Box$ and $\Diamond$ and is discussed in the entry on modal logic. The language of propositional modal logic supplements the language of propositional logic with the sentential operator $\Box$, and $\Diamond$ may then be explicitly defined as $\neg \Box \neg$. A weak propositional modal logic called K logic includes as axioms all tautologies and all instances of schema K:
+Quantified modal logic is the system that combines pure quantificational logic with propositional modal logic. Propositional modal logic investigates the logic of the modal operators $\Box$ and $\Diamond$ and is discussed in the entry on [modal logic](../l/logic-modal.md). The language of propositional modal logic supplements the language of propositional logic with the sentential operator $\Box$, and $\Diamond$ may then be explicitly defined as $\neg \Box \neg$. A weak propositional modal logic called K logic includes as axioms all tautologies and all instances of schema K:
 
-- (K)$\Box(A \rightarrow B) \rightarrow (\Box A \rightarrow \Box B)$
+* (K)$\Box(A \rightarrow B) \rightarrow (\Box A \rightarrow \Box B)$
 
 The rules of inference of the system include *modus ponens* and what is often known as a rule of necessitation:
 
-- (RN)from $A$, infer $\Box A$
+* (RN)from $A$, infer $\Box A$
 
-The combination of propositional modal logic and pure quantificational logic is often called quantified modal logic and is discussed in section 13 of the entry on modal logic and the entry on the possibilism-actualism debate. This combination immediately delivers what we may call the *necessity of being*:
+The combination of propositional modal logic and pure quantificational logic is often called quantified modal logic and is discussed in section 13 of the entry on [modal logic](../l/logic-modal.md) and the entry on the [possibilism-actualism debate](../p/possibilism-actualism.md). This combination immediately delivers what we may call the *necessity of being*:
 
-- (NB)$\forall x \Box \exists y(x=y)$
+* (NB)$\forall x \Box \exists y(x=y)$
 
 The key to this observation is that the open formula $\exists y (x = y)$ is a theorem of pure quantificational logic. Successive applications of the rule of necessitation and universal generalization are all it takes to complete the proof.
 
@@ -520,21 +521,21 @@ On the alethic interpretation of $\Box$ in terms of metaphysical necessity, this
 
 With the help of schema K, one may prove the Converse Barcan Formula:
 
-- (CBF)$\Box \forall x A \rightarrow \forall x \Box \ A$
+* (CBF)$\Box \forall x A \rightarrow \forall x \Box \ A$
 
-On the alethic interpretation of the modality, this states that if necessarily, everything is $A$, everything is necessarily $A$. The proof is given, for example, in one of the supplements to the entry on the possibilism-actualism debate. But this provides another route to the necessity of being: since necessarily, everything is something, everything is necessarily something. In the presence of a further plausible modal principle, B, we may even prove the Barcan Formula. The Brouwerian principle, B, states that whatever is the case is necessarily, possibly the case:
+On the alethic interpretation of the modality, this states that if necessarily, everything is $A$, everything is necessarily $A$. The proof is given, for example, in one of the supplements to the entry on the [possibilism-actualism debate](../p/possibilism-actualism.md). But this provides another route to the necessity of being: since necessarily, everything is something, everything is necessarily something. In the presence of a further plausible modal principle, B, we may even prove the Barcan Formula. The Brouwerian principle, B, states that whatever is the case is necessarily, possibly the case:
 
-- (B)$A \rightarrow \Box \Diamond A$
+* (B)$A \rightarrow \Box \Diamond A$
 
 The Barcan Formula states that if everything is necessarily $A$, then necessarily, everything is $A$:
 
-- (BF)$\forall x \Box A \rightarrow \Box \forall x A$
+* (BF)$\forall x \Box A \rightarrow \Box \forall x A$
 
 Or, equivalently:
 
-- $\Diamond \exists x A \rightarrow \exists x \Diamond A$
+* $\Diamond \exists x A \rightarrow \exists x \Diamond A$
 
-The entry on the possibilism-actualism debate includes a supplement with a proof of BF against the background of (B). But this formula is deemed unacceptable by many philosophers. Consider my plans to build a bookcase. Even if I never manage to build one, it is certainly possible for me to build one. So, it is possible for there to be some bookcase I have built. By the Barcan Formula, it seems to follow that something is possibly a bookcase I build. The Barcan Formula does not settle whether or not this object is in fact a concrete object, much less a bookcase one may in fact use to store one’s books. In fact, to deny this is one way to come to terms with the Barcan Formula.
+The entry on the [possibilism-actualism debate](../p/possibilism-actualism.md) includes a supplement with a proof of BF against the background of (B). But this formula is deemed unacceptable by many philosophers. Consider my plans to build a bookcase. Even if I never manage to build one, it is certainly possible for me to build one. So, it is possible for there to be some bookcase I have built. By the Barcan Formula, it seems to follow that something is possibly a bookcase I build. The Barcan Formula does not settle whether or not this object is in fact a concrete object, much less a bookcase one may in fact use to store one’s books. In fact, to deny this is one way to come to terms with the Barcan Formula.
 
 #### 4.4.2 Quantification and Tense
 
@@ -542,35 +543,35 @@ What is true of the combination of pure quantificational logic with propositiona
 
 Propositional tense logic investigates the logic of tense operators like $H$, read: “it has always been the case that”, $P$, read: “it was the case that”, $G$, read: “it will always be the case that”, and $F$, read: “it will be the case that”. In place of K, we have distribution axioms:
 
-- $H(A \rightarrow B) \rightarrow (HA \rightarrow HB)$
-- $G(A \rightarrow B) \rightarrow (GA \rightarrow GB)$
+* $H(A \rightarrow B) \rightarrow (HA \rightarrow HB)$
+* $G(A \rightarrow B) \rightarrow (GA \rightarrow GB)$
 
 And in place of the rule of necessitation, we have rules of temporal generalization:
 
-- from $A$, infer $HA$
-- from $A$, infer $GA$
+* from $A$, infer $HA$
+* from $A$, infer $GA$
 
-More details are provided in the entry on temporal logic.
+More details are provided in the entry on [temporal logic](../l/logic-temporal.md).
 
 The combination of propositional tense logic and pure quantificational logic immediately delivers the eternality of being:
 
-- (EB)$\forall x (G\exists y(x = y) \wedge \exists y(x = y) \ \wedge F\exists y(x = y))$,
+* (EB)$\forall x (G\exists y(x = y) \wedge \exists y(x = y) \ \wedge F\exists y(x = y))$,
 
 which states that everything has has always been, is, and will always be, something. The Griffith Observatory was something even before it was built in 1935—and will always be something—even billions of years from now. And what is true of the Griffith Observatory is true of us: each of us has always been, is, and will be something—even before our birth and long after our death.
 
 Quantified tense logic proves temporal versions of CBF:
 
-- $H \forall xA \rightarrow \forall x H A$
-- $G\forall x A \rightarrow \forall x G A$
+* $H \forall xA \rightarrow \forall x H A$
+* $G\forall x A \rightarrow \forall x G A$
 
 And, finally, we have two temporal versions of BF:
 
-- $\forall x H A \rightarrow H \forall x A$
-- $\forall x G A \rightarrow G \forall x A$
+* $\forall x H A \rightarrow H \forall x A$
+* $\forall x G A \rightarrow G \forall x A$
 
 In order to appreciate the difficulty, we may take the contrapositive of the temporal version of BF for $H$, where $P$ is defined as usual, as: $\neg H \neg$:
 
-- $P \exists x A \rightarrow \exists x P A$
+* $P \exists x A \rightarrow \exists x P A$
 
 We infer, for example, that there were dinosaurs only if there are past dinosaurs. If to exist is to be something, then past dinosaurs exist. But whether this commits us to flesh-and-blood dinosaurs is of course a different matter, since being a past dinosaur need not require being a dinosaur.
 
@@ -578,9 +579,9 @@ We infer, for example, that there were dinosaurs only if there are past dinosaur
 
 The interaction between pure quantificational logic and tense and modality suggests the domain of ontology is immutable and necessary. But we can only draw these conclusions by making use of some auxiliary assumptions, some of which are far from obvious. The highly counterintuitive character of the conclusions has consequently led many philosophers to place some of the auxiliary assumptions under close scrutiny. Other philosophers have followed argument where it leads, and they have sought to reconcile the eternal and necessary character of the domain of ontology with the apparent temporary and contingent character of existence. In fact, Williamson 2013 set out to provide a separate battery of arguments for the necessity and immutability of ontology.
 
-One auxiliary assumption one may question is the traditional link between quantification and existence. Even if there is no change in the domain of quantification, you may nevertheless think that existence is only temporary. Socrates did not exist either before 490 BCE or after 399 BCE, and the mere fact that he is, has and will always be something is not reason to attribute existence to him. One variant of this move is a direct descendant of Meinong’s view on existence as a mere species of being. But to the extent to which Meinongianism may be accompanied with the implausible thesis that no matter what condition we substitute for $F$ in “the $F$ is $F$” gives rise to a true sentence, it would seem to entail that “the round square is a round square” is true, which seems hopeless. But the Meinongian thesis is not compulsory for more plausible developments of the view that not everything exists, even though everything is something.[^note-26] What is not negotiable, though, is the thesis that existence should not be taken to be expressed by a quantificational expression, but rather by a predicate which may or not apply to objects in the domain. The moral of the temporal versions of BF and CBF is only that unrestricted quantification ranges over an immutable and necessary domain of objects, whether or not they enjoy temporary and contingent existence. The difficult question remains of how to answer Quine’s question “what is there?” once one abandons the thesis that no matter what condition $F$ may be, there are objects that satisfy the condition. For more on different variants of Meinongianism, the reader may consult the entry on existence.
+One auxiliary assumption one may question is the traditional link between quantification and existence. Even if there is no change in the domain of quantification, you may nevertheless think that existence is only temporary. Socrates did not exist either before 490 BCE or after 399 BCE, and the mere fact that he is, has and will always be something is not reason to attribute existence to him. One variant of this move is a direct descendant of Meinong’s view on existence as a mere species of being. But to the extent to which Meinongianism may be accompanied with the implausible thesis that no matter what condition we substitute for $F$ in “the $F$ is $F$” gives rise to a true sentence, it would seem to entail that “the round square is a round square” is true, which seems hopeless. But the Meinongian thesis is not compulsory for more plausible developments of the view that not everything exists, even though everything is something.[^note-26] What is not negotiable, though, is the thesis that existence should not be taken to be expressed by a quantificational expression, but rather by a predicate which may or not apply to objects in the domain. The moral of the temporal versions of BF and CBF is only that unrestricted quantification ranges over an immutable and necessary domain of objects, whether or not they enjoy temporary and contingent existence. The difficult question remains of how to answer Quine’s question “what is there?” once one abandons the thesis that no matter what condition $F$ may be, there are objects that satisfy the condition. For more on different variants of Meinongianism, the reader may consult the entry on [existence](../e/existence.md).
 
-There is, in the second place, the assumption that the axioms of pure quantificational logic remain true when we expand the language to include other sentential operators, whether temporal, modal or otherwise.[^note-27] What is perhaps the most common response to our predicament is to recoil from pure quantificational logic into a suitably weakened variant of it. This is, for example, the path taken in Kripke (1963)[^kripke-1963], where Kripke proposes to weaken the axiom of universal instantiation in line with the first version of inclusive quantificational logic discussed earlier. Since $\exists y(x = y)$ is not a theorem of inclusive quantificational logic, we are not in a position to necessitate, which blocks the derivation of the necessity of being.[^note-28] Kripke’s quantified modal logic is discussed in the entry on the possibilism-actualism debate. Others have fallen back into alternative forms of free logic, but there appears to be no consensus as to which one is the best alternative to pure quantificational logic. It may be helpful to note, however, that some of the relevant free logics merely restrict the axiom of universal instantiation by means of an existence predicate and do nothing to block the derivation of other allegedly problematic principles such as the necessity of identity, which is the thesis that everything is necessarily self-identical. Since, presumably, an object can only be necessarily self-identical if it exists necessarily, opponents of CBF will also want to have some resources to block the necessity of identity.
+There is, in the second place, the assumption that the axioms of pure quantificational logic remain true when we expand the language to include other sentential operators, whether temporal, modal or otherwise.[^note-27] What is perhaps the most common response to our predicament is to recoil from pure quantificational logic into a suitably weakened variant of it. This is, for example, the path taken in Kripke (1963)[^kripke-1963], where Kripke proposes to weaken the axiom of universal instantiation in line with the first version of inclusive quantificational logic discussed earlier. Since $\exists y(x = y)$ is not a theorem of inclusive quantificational logic, we are not in a position to necessitate, which blocks the derivation of the necessity of being.[^note-28] Kripke’s quantified modal logic is discussed in the entry on the [possibilism-actualism debate](../p/possibilism-actualism.md). Others have fallen back into alternative forms of free logic, but there appears to be no consensus as to which one is the best alternative to pure quantificational logic. It may be helpful to note, however, that some of the relevant free logics merely restrict the axiom of universal instantiation by means of an existence predicate and do nothing to block the derivation of other allegedly problematic principles such as the necessity of identity, which is the thesis that everything is necessarily self-identical. Since, presumably, an object can only be necessarily self-identical if it exists necessarily, opponents of CBF will also want to have some resources to block the necessity of identity.
 
 The derivability of the necessity of identity from the axioms of identity and the rule of necessitation may perhaps invite one to consider another option. Maybe the culprit is not pure quantificational logic, but rather the indiscriminate use of the rule of necessitation. The rationale for necessitation is that every provable sentence should be necessarily true, but it is not clear how this thought is supposed to generalize to open formulas, which, strictly speaking, are not true or false. Open formulas are merely true or false under an assignment of values to their free variables. But the fact that $x = x$, for example, is true under an assignment $s$ on which $x$ is assigned a table is no reason to think that $x = x$ is necessarily true under such an assignment if you think that the table could have not been there.[^note-29] One problem for this strategy is that it is of little help when we allow closed terms such as constant symbols into the language of quantified modal logic. In the presence of constant symbols, classical quantificational logic allows us to derive the sentence $\exists x (a = x)$ as a theorem, whence, by necessitation for complete sentences, we infer $\Box \exists x(a = x)$, which seems objectionable if $a$ is suppose to regiment a name for an object that exists only contingently. One could avoid the problems by barring closed terms from the language, but such a radical exclusion seems *ad hoc* and artificial. So, if one chooses to restrict necessitation, one must provide a different rationale for it. Deutsch (1990)[^deutsch-1990] provides an example of this strategy.
 
@@ -592,19 +593,15 @@ The fourth and final option to consider is to take the derivability of CBF in te
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=quantification). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/quantification/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=quantification&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/quantification/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=quantification" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/quantification/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=quantification&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/quantification/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [PhilPapers on Quantifiers](http://philpapers.org/browse/quantifiers/)
+* [PhilPapers on Quantifiers](http://philpapers.org/browse/quantifiers/)
 
 ## Related Entries
 
-Aristotle, General Topics: logic | existence | generalized quantifiers | logic: and ontology | logic: classical | logic: free | logic: intuitionistic | logic: modal | logic: second-order and higher-order | model theory | ontological commitment | plural quantification | possibilism-actualism debate | square of opposition
+[Aristotle, General Topics: logic](../a/aristotle-logic.md) | [existence](../e/existence.md) | [generalized quantifiers](../g/generalized-quantifiers.md) | [logic: and ontology](../l/logic-ontology.md) | [logic: classical](../l/logic-classical.md) | [logic: free](../l/logic-free.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: modal](../l/logic-modal.md) | [logic: second-order and higher-order](../l/logic-higher-order.md) | [model theory](../m/model-theory.md) | [ontological commitment](../o/ontological-commitment.md) | [plural quantification](../p/plural-quant.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [square of opposition](../s/square.md)
 
 ## Notes（原文脚注）
 
@@ -785,7 +782,7 @@ This sentence tells us that for each proposition $p$ it is possible to Query onl
 
 [^lindström-1966]: Lindström, P., 1966, “First Order Predicate Logic with Generalized Quantifiers”, *Theoria*, 32: 186–195.
 
-[^linnebo-2013]: Linnebo, Ø., 2013, “Plural quantification”, *The Stanford Encyclopedia of Philosophy* (Spring 2013), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/plural-quant/](https://plato.stanford.edu/archives/spr2013/entries/plural-quant/)>.
+[^linnebo-2013]: Linnebo, Ø., 2013, “Plural quantification”, *The Stanford Encyclopedia of Philosophy* (Spring 2013), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/plural-quant/](../p/plural-quant.md)>.
 
 [^linsky-1994]: Linsky, B. & E.N. Zalta, 1994, “In Defense of the Simplest Quantified Modal Logic”, *Philosophical Perspectives*, 8: 431–458.
 
@@ -795,11 +792,11 @@ This sentence tells us that for each proposition $p$ it is possible to Query onl
 
 [^montague-1966]: Montague, R., 1966, “Fraenkel’s Addition to the Axioms of Zermelo”, in A. A. Fraenkel & Y. Bar-Hillel (eds.), *Essays on the foundations of mathematics*, Jerusalem: Magnes Press Hebrew University.
 
-[^moschovakis-2010]: Moschovakis, J., 2010, “Intuitionistic logic”, in *The Stanford Encyclopedia of Philosophy* (Summer 2010) E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/logic-intuitionistic/](https://plato.stanford.edu/archives/sum2010/entries/logic-intuitionistic/)>.
+[^moschovakis-2010]: Moschovakis, J., 2010, “Intuitionistic logic”, in *The Stanford Encyclopedia of Philosophy* (Summer 2010) E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/logic-intuitionistic/](../l/logic-intuitionistic.md)>.
 
 [^mostowski-1957]: Mostowski, A., 1957, “On a Generalization of Quantifiers”, *Fundamenta Mathematicae*, 44: 12–36.
 
-[^nelson-2012]: Nelson, M., 2012, “Existence”, *The Stanford Encyclopedia of Philosophy* (Winter 2012), E. N. Zalta (ed.), URL= <[http://plato. stanford.edu/archives/win2012/entries/existence/](https://plato.stanford.edu/archives/win2012/entries/existence/)>.
+[^nelson-2012]: Nelson, M., 2012, “Existence”, *The Stanford Encyclopedia of Philosophy* (Winter 2012), E. N. Zalta (ed.), URL= <[http://plato. stanford.edu/archives/win2012/entries/existence/](../e/existence.md)>.
 
 [^oliver-2001]: Oliver, A. & T. Smiley, 2001, “Strategies for a Logic of Plurals”, *Philosophical Quarterly*, 51: 289–306.
 

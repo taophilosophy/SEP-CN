@@ -1,4 +1,5 @@
 # Group Rights
+
 **First published Mon Sep 22, 2008; substantive revision Sat Aug 20, 2022**
 
 *Jones, Peter*
@@ -171,21 +172,17 @@ What then of fears that ascribing human rights to groups will be to the detrimen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rights-group). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rights-group/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rights-group&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rights-group/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rights-group" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rights-group/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rights-group&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rights-group/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [International Covenant of Civil and Political Rights](http://www.hrweb.org/legal/cpr.html), United Nations, 1966.
-- [International Covenant on Economic, Social and Cultural Rights](http://www.hrweb.org/legal/escr.html), United Nations, 1966.
-- [Declaration on the Rights of Indigenous Peoples](http://www.un.org/esa/socdev/unpfii/documents/DRIPS_en.pdf), United Nations, 2007.
+* [International Covenant of Civil and Political Rights](http://www.hrweb.org/legal/cpr.html), United Nations, 1966.
+* [International Covenant on Economic, Social and Cultural Rights](http://www.hrweb.org/legal/escr.html), United Nations, 1966.
+* [Declaration on the Rights of Indigenous Peoples](http://www.un.org/esa/socdev/unpfii/documents/DRIPS_en.pdf), United Nations, 2007.
 
 ## Related Entries
 
-agency: shared | civil rights | collective-self-determination | intentionality: collective | legal rights | nationalism | responsibility: collective | rights | rights: human | social ontology
+[agency: shared](../s/shared-agency.md) | [civil rights](../c/civil-rights.md) | collective-self-determination | [intentionality: collective](../c/collective-intentionality.md) | [legal rights](../l/legal-rights.md) | [nationalism](../n/nationalism.md) | [responsibility: collective](../c/collective-responsibility.md) | [rights](../r/rights.md) | [rights: human](../r/rights-human.md) | [social ontology](../s/social-ontology.md)
 
 [^beitz-2009]: Beitz, Charles, 2009, *The Idea of Human Rights*, Oxford: Oxford University Press.
 

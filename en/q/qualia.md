@@ -1,4 +1,5 @@
 # Qualia
+
 **First published Wed Aug 20, 1997; substantive revision Fri Sep 19, 2025**
 
 *Tye, Michael*
@@ -173,7 +174,7 @@ Sometimes relationists try to motivate their view by arguing that since the seen
 
 One problem facing Martin’s relational account of hallucinatory phenomenal character is that of cognitively unsophisticated perceivers. Dogs can hallucinate but they lack the cognitive wherewithal to judge that their hallucinatory experiences of bones are the same or different from their veridical experiences of squirrels. In at least one clear sense of ‘indiscriminable’, then, their hallucinatory experiences of bones are indiscriminable to them from their veridical experiences of squirrels. But the phenomenal character of these experiences is certainly different. (For a discussion of this problem and a response to it, see Martin 2004. For criticisms, see Siegel 2008.)[^martin-2004][^siegel-2008]
 
-Another problem for the relational view is that it cannot easily handle cases of normal misperception, for example, the Muller-Lyer illusion. Campbell tells us that idiosyncrasies of the perceiver may affect phenomenal character, but he has no account to offer of cases in which something looks other than it is even to normal observers in normal circumstances. Here the scene before the eyes fails to capture the phenomenology. Brewer says that illusions are to be accounted for in terms of visually relevant similarities to paradigms of a kind of which the perceived object is not an instance. In the case of the Muller-Lyer, the paradigm is a pair of lines one longer and more distant than its plane, the other shorter and less distant. This proposal encounters various potential difficulties (Pautz 2010)[^pautz-2010]. For example, in the waterfall illusion, the water appears to be moving and not moving at the same time. Here there are no suitable paradigms in the real world. (See the entry on the disjunctive theory of perception.)
+Another problem for the relational view is that it cannot easily handle cases of normal misperception, for example, the Muller-Lyer illusion. Campbell tells us that idiosyncrasies of the perceiver may affect phenomenal character, but he has no account to offer of cases in which something looks other than it is even to normal observers in normal circumstances. Here the scene before the eyes fails to capture the phenomenology. Brewer says that illusions are to be accounted for in terms of visually relevant similarities to paradigms of a kind of which the perceived object is not an instance. In the case of the Muller-Lyer, the paradigm is a pair of lines one longer and more distant than its plane, the other shorter and less distant. This proposal encounters various potential difficulties (Pautz 2010)[^pautz-2010]. For example, in the waterfall illusion, the water appears to be moving and not moving at the same time. Here there are no suitable paradigms in the real world. (See the entry on [the disjunctive theory of perception](../p/perception-disjunctive.md).)
 
 ## 10. Illusionism about Qualia
 
@@ -221,20 +222,16 @@ What about actual machines? One extreme view is that some Large Language Models 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qualia). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qualia/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qualia&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qualia/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qualia" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qualia/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qualia&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qualia/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography on Qualia](http://philpapers.org/browse/qualia/), curated by Andrew Bailey (University of Guelph), at PhilPapers.org.
-- Keeling, G., Street, W., Stachaczyk, M., Zakharova, D., Comsa, I., Sakovych, A., Logothetis, I., Zhang, Z., Agüera y Arcas, B., and Birch, J., 2024, “Can LLMs Make Trade-offs Involving Stipulated Pain and Pleasure States?” URL https://arxiv.org/abs/2411.02432.
+* [Bibliography on Qualia](http://philpapers.org/browse/qualia/), curated by Andrew Bailey (University of Guelph), at PhilPapers.org.
+* Keeling, G., Street, W., Stachaczyk, M., Zakharova, D., Comsa, I., Sakovych, A., Logothetis, I., Zhang, Z., Agüera y Arcas, B., and Birch, J., 2024, “Can LLMs Make Trade-offs Involving Stipulated Pain and Pleasure States?” URL https://arxiv.org/abs/2411.02432.
 
 ## Related Entries
 
-consciousness | consciousness: representational theories of | externalism about the mind | perception: the contents of | perception: the problem of | qualia: inverted | qualia: knowledge argument
+[consciousness](../c/consciousness.md) | [consciousness: representational theories of](../c/consciousness-representational.md) | [externalism about the mind](../c/content-externalism.md) | [perception: the contents of](../p/perception-contents.md) | [perception: the problem of](../p/perception-problem.md) | [qualia: inverted](../q/qualia-inverted.md) | [qualia: knowledge argument](../q/qualia-knowledge.md)
 
 ### Acknowledgments
 

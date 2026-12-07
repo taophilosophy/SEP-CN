@@ -1,4 +1,5 @@
 # Richard Rorty
+
 **First published Sat Feb 3, 2001; substantive revision Thu Jun 22, 2023**
 
 *Ramberg, Bjørn, Dieleman, Susan*
@@ -203,20 +204,16 @@ In the years since Rorty’s death, the publication of monographs and anthologie
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rorty). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rorty/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rorty&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rorty/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rorty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rorty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rorty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rorty/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Richard Rorty’s Home Page](https://web.archive.org/web/20210418025810/https://web.stanford.edu/~mvr2j/rr/)
-- [Richard Rorty Society](https://richardrortysociety.org/)
+* [Richard Rorty’s Home Page](https://web.archive.org/web/20210418025810/https://web.stanford.edu/~mvr2j/rr/)
+* [Richard Rorty Society](https://richardrortysociety.org/)
 
 ## Related Entries
 
-Davidson, Donald | Dewey, John | liberalism | naturalism | postmodernism | pragmatism | relativism | Sellars, Wilfrid | truth: pragmatic theory of
+[Davidson, Donald](../d/davidson.md) | [Dewey, John](../d/dewey.md) | [liberalism](../l/liberalism.md) | [naturalism](../n/naturalism.md) | [postmodernism](../p/postmodernism.md) | [pragmatism](../p/pragmatism.md) | [relativism](../r/relativism.md) | [Sellars, Wilfrid](../s/sellars.md) | [truth: pragmatic theory of](../t/truth-pragmatic.md)
 
 [^rorty-1979]: 1979, *Philosophy and the Mirror of Nature*, Princeton: Princeton University Press.
 

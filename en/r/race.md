@@ -1,4 +1,5 @@
 # Race
+
 **First published Wed May 28, 2008; substantive revision Sun Feb 2, 2025**
 
 *James, Michael, Burgos, Adam*
@@ -11,7 +12,7 @@ Both in the past and today, determining the boundaries of discrete races has pro
 
 The ambiguities and confusion associated with determining the boundaries of racial categories have led to the widespread position that discrete or essentialist races are socially constructed, not biologically real. However, significant scholarly debate persists regarding whether reproductive isolation, either during human evolution or through modern practices barring interracial relations, may have generated sufficient genetic isolation as to justify using the term race to signify the existence of non-discrete human groups that share not only physical phenotypes but also clusters of genetic material. In addition, scholarly debate exists concerning the formation and character of socially constructed, discrete racial categories. For instance, some scholars suggest that race is inconceivable without racialized social hierarchies, while others argue that egalitarian race relations are possible. Finally, substantial controversy surrounds the moral status of racial identity and solidarity and the justice and legitimacy of policies or institutions aimed at undermining racial inequality.
 
-This entry focuses primarily on contemporary scholarship regarding the conceptual, ontological, epistemological, and normative questions pertaining to race, with an introductory section on the history of the concept of race in the West and in Western philosophy. Aside from some discussion in Section 5, it does not focus in depth on authors such as Frederick Douglass, W.E.B. Du Bois, or Frantz Fanon, or concepts, such as négritude, critical philosophy of race, or philosophy of liberation. Interested readers should consult these relevant entries for insight into these and other topics important to the study of race in philosophy.
+This entry focuses primarily on contemporary scholarship regarding the conceptual, ontological, epistemological, and normative questions pertaining to race, with an introductory section on the history of the concept of race in the West and in Western philosophy. Aside from some discussion in Section 5, it does not focus in depth on authors such as [Frederick Douglass](../f/frederick-douglass.md), [W.E.B. Du Bois](../d/dubois.md), or [Frantz Fanon](../f/frantz-fanon.md), or concepts, such as [négritude](../n/negritude.md), [critical philosophy of race](../c/critical-phil-race.md), or [philosophy of liberation](../l/liberation.md). Interested readers should consult these relevant entries for insight into these and other topics important to the study of race in philosophy.
 
 In Section 1, we trace the historical origins and development of the concept of race. Section 2 covers contemporary philosophical debates over whether races actually exist. Thereafter, in Section 3 we examine the differences between race and ethnicity. Section 4 surveys debates among moral, political and legal philosophers over the validity of racial identity, racial solidarity, and race-specific policies such as affirmative action and race-based representation. Section 5 outlines engagement with the concept of race within Continental philosophy.
 
@@ -285,22 +286,18 @@ Lastly, there has been additional recent work engaging race through major figure
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=race). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/race/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=race&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/race/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=race" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/race/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=race&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/race/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Race: Are we so different?](https://www.understandingrace.org/), educational website project of the American Anthropological Association
-- [Race: The Power of an Illusion](http://www.pbs.org/race/000_General/000_00-Home.htm), PBS website associated with the California Newsreel documentary
-- [Facts about Race/Color Discrimination](http://www.eeoc.gov/facts/fs-race.html), from the United States Equal Employment Opportunity Commission
-- [Race, Racism, and the Law](https://racism.org), edited by Vernellia Randall at the University of Dayton Law School
+* [Race: Are we so different?](https://www.understandingrace.org/), educational website project of the American Anthropological Association
+* [Race: The Power of an Illusion](http://www.pbs.org/race/000_General/000_00-Home.htm), PBS website associated with the California Newsreel documentary
+* [Facts about Race/Color Discrimination](http://www.eeoc.gov/facts/fs-race.html), from the United States Equal Employment Opportunity Commission
+* [Race, Racism, and the Law](https://racism.org), edited by Vernellia Randall at the University of Dayton Law School
 
 ## Related Entries
 
-affirmative action | critical philosophy of race | Douglass, Frederick | Du Bois, W.E.B. | Fanon, Frantz | feminist philosophy, approaches: Black feminist philosophy | feminist philosophy, interventions: metaphysics | heritability | identity politics | Kant, Immanuel: social and political philosophy | liberation, philosophy of | Négritude race: and Black identity
+[affirmative action](../a/affirmative-action.md) | [critical philosophy of race](../c/critical-phil-race.md) | [Douglass, Frederick](../f/frederick-douglass.md) | [Du Bois, W.E.B.](../d/dubois.md) | [Fanon, Frantz](../f/frantz-fanon.md) | feminist philosophy, approaches: Black feminist philosophy | [feminist philosophy, interventions: metaphysics](../f/feminism-metaphysics.md) | [heritability](../h/heritability.md) | [identity politics](../i/identity-politics.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [liberation, philosophy of](../l/liberation.md) | [Négritude](../n/negritude.md) race: and Black identity
 
 [^abel-1997]: Abel, Elizabeth, Barbara Christian, and Helene Moglen (eds.), 1997, *Female Subjects in Black and White: Race, Psychoanalysis, Feminism*, Berkeley: University of California Press.
 

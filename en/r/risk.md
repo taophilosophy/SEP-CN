@@ -1,4 +1,5 @@
 # Risk
+
 **First published Tue Mar 13, 2007; substantive revision Thu Dec 8, 2022**
 
 *Hansson, Sven Ove*
@@ -221,11 +222,7 @@ Risk-benefit analysis gives rise to several other philosophical problems of cons
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=risk). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/risk/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=risk&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/risk/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=risk" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/risk/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=risk&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/risk/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -233,7 +230,7 @@ Risk-benefit analysis gives rise to several other philosophical problems of cons
 
 ## Related Entries
 
-causation: in the law | causation: probabilistic | consequentialism | contractarianism | economics: philosophy of | game theory | luck: justice and bad luck | scientific knowledge: social dimensions of | technology, philosophy of
+[causation: in the law](../c/causation-law.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [consequentialism](../c/consequentialism.md) | [contractarianism](../c/contractarianism.md) | [economics: philosophy of](../e/economics.md) | [game theory](../g/game-theory.md) | [luck: justice and bad luck](../j/justice-bad-luck.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md) | [technology, philosophy of](../t/technology.md)
 
 [^allais-1953]: Allais, M., 1953, “Le comportement de l’homme rationnel devant le risque: critique des postulats et axiomes de l’école Américaine”, *Econometrica*, 21: 503–546.
 

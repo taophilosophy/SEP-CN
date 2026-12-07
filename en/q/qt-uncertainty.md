@@ -1,4 +1,5 @@
 # The Uncertainty Principle
+
 **First published Mon Oct 8, 2001; substantive revision Tue Jul 12, 2016**
 
 *Hilgevoord, Jan, Uffink, Jos*
@@ -297,7 +298,7 @@ In quantum mechanics a system is supposed to be described by its wave function, 
 
 The uncertainty relations discussed above can be considered as statements about the spreads of the probability distributions of the several physical quantities arising from the same state. For example, the uncertainty relation between the position and momentum of a system may be understood as the statement that the position and momentum distributions cannot both be arbitrarily narrow—in some sense of the word “narrow”—in any quantum state. Inequality (9) is an example of such a relation in which the standard deviation is employed as a measure of spread. From this characterization of uncertainty relations follows that a more detailed interpretation of the quantum state than the one given in the previous paragraph is not required to study uncertainty relations as such. In particular, a further ontological or linguistic interpretation of the notion of uncertainty, as limits on the applicability of our concepts given by Heisenberg or Bohr, need not be supposed.
 
-Of course, this minimal interpretation leaves the question open whether it makes sense to attribute precise values of position and momentum to an individual system. Some interpretations of quantum mechanics, e.g., those of Heisenberg and Bohr, deny this; while others, e.g., the interpretation of de Broglie and Bohm insist that each individual system has a definite position and momentum (see the entry on Bohmian mechanics). The only requirement is that, as an empirical fact, it is not possible to prepare pure ensembles in which all systems have the same values for these quantities, or ensembles in which the spreads are smaller than allowed by quantum theory. Although interpretations of quantum mechanics, in which each system has a definite value for its position and momentum are still viable, this is not to say that they are without strange features of their own; they do not imply a return to classical physics.
+Of course, this minimal interpretation leaves the question open whether it makes sense to attribute precise values of position and momentum to an individual system. Some interpretations of quantum mechanics, e.g., those of Heisenberg and Bohr, deny this; while others, e.g., the interpretation of de Broglie and Bohm insist that each individual system has a definite position and momentum (see the entry on [Bohmian mechanics](../q/qm-bohm.md)). The only requirement is that, as an empirical fact, it is not possible to prepare pure ensembles in which all systems have the same values for these quantities, or ensembles in which the spreads are smaller than allowed by quantum theory. Although interpretations of quantum mechanics, in which each system has a definite value for its position and momentum are still viable, this is not to say that they are without strange features of their own; they do not imply a return to classical physics.
 
 We end with a few remarks on this minimal interpretation. First, it may be noted that the minimal interpretation of the uncertainty relations is little more than filling in the empirical meaning of inequality (9). As such, this view shares many of the limitations we have noted above about this inequality. Indeed, it is not straightforward to relate the spread in a statistical distribution of measurement results with the *inaccuracy* of this measurement, such as, e.g., the resolving power of a microscope, or of a *disturbance* of the system by the measurement. Moreover, the minimal interpretation does not address the question whether one can make *simultaneous* accurate measurements of position and momentum.
 
@@ -467,22 +468,18 @@ Summing up, we emphasize that there is no contradiction between the BLW analysis
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qt-uncertainty). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qt-uncertainty/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qt-uncertainty&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/qt-uncertainty/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qt-uncertainty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qt-uncertainty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qt-uncertainty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/qt-uncertainty/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Busch, P., P. Lahti, and R. Werner, 2014, “[Measurement uncertainty: Reply to critics](https://arxiv.org/pdf/1402.3102v1),” February 13, arXiv:1402.3102 [quant-ph].
-- Ozawa, M., 2013, “[Disproving Heisenberg’s error-disturbance relation](https://arxiv.org/pdf/1308.3540v1),” August 16, arXiv:1308.3540 [quant-ph].
-- [Exhibit on Heisenberg and the uncertainty principle](https://history.aip.org/exhibits/heisenberg/), from the American Institute of Physics
-- [The Nobel prize site](http://nobelprize.org/physics/laureates/1932/heisenberg-bio.html), containing a short biography of Heisenberg and his 1932 Nobel presentation speech
+* Busch, P., P. Lahti, and R. Werner, 2014, “[Measurement uncertainty: Reply to critics](https://arxiv.org/pdf/1402.3102v1),” February 13, arXiv:1402.3102 [quant-ph].
+* Ozawa, M., 2013, “[Disproving Heisenberg’s error-disturbance relation](https://arxiv.org/pdf/1308.3540v1),” August 16, arXiv:1308.3540 [quant-ph].
+* [Exhibit on Heisenberg and the uncertainty principle](https://history.aip.org/exhibits/heisenberg/), from the American Institute of Physics
+* [The Nobel prize site](http://nobelprize.org/physics/laureates/1932/heisenberg-bio.html), containing a short biography of Heisenberg and his 1932 Nobel presentation speech
 
 ## Related Entries
 
-quantum mechanics | quantum mechanics: Bohmian mechanics | quantum mechanics: Copenhagen interpretation of
+[quantum mechanics](../q/qm.md) | [quantum mechanics: Bohmian mechanics](../q/qm-bohm.md) | [quantum mechanics: Copenhagen interpretation of](../q/qm-copenhagen.md)
 
 ## Notes（原文脚注）
 

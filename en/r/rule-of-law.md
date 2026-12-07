@@ -1,4 +1,5 @@
 # The Rule of Law
+
 **First published Wed Jun 22, 2016; substantive revision Wed Jun 17, 2026**
 
 *Rundle, Kristen, Waldron, Jeremy*
@@ -334,23 +335,19 @@ In view of the remarkable level of attention directed to it in the first quarter
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rule-of-law). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rule-of-law/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rule-of-law&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rule-of-law/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rule-of-law" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rule-of-law/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rule-of-law&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rule-of-law/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [American Bar Association Division for Public Education: The Rule of Law](https://www.americanbar.org/groups/public_education/resources/rule-of-law/)
-- [The United Nations Rule of Law Indicators](http://www.un.org/en/events/peacekeepersday/2011/publications/un_rule_of_law_indicators.pdf)
-- [World Justice Project Rule of Law Index](https://worldjusticeproject.org/rule-of-law-index/global)
-- [The Bingham Centre on the Rule of Law](https://binghamcentre.biicl.org/)
-- [French President Emmanuel Macron’s speech](https://www.youtube.com/watch?v=vqqwyL0Br2k) at the World Economic Forum in January 2026
+* [American Bar Association Division for Public Education: The Rule of Law](https://www.americanbar.org/groups/public_education/resources/rule-of-law/)
+* [The United Nations Rule of Law Indicators](http://www.un.org/en/events/peacekeepersday/2011/publications/un_rule_of_law_indicators.pdf)
+* [World Justice Project Rule of Law Index](https://worldjusticeproject.org/rule-of-law-index/global)
+* [The Bingham Centre on the Rule of Law](https://binghamcentre.biicl.org/)
+* [French President Emmanuel Macron’s speech](https://www.youtube.com/watch?v=vqqwyL0Br2k) at the World Economic Forum in January 2026
 
 ## Related Entries
 
-Bentham, Jeremy | constitutionalism | Hayek, Friedrich | law: and ideology | liberalism | limits of law | nature of law | nature of law: legal positivism
+[Bentham, Jeremy](../b/bentham.md) | [constitutionalism](../c/constitutionalism.md) | [Hayek, Friedrich](../f/friedrich-hayek.md) | [law: and ideology](../l/law-ideology.md) | [liberalism](../l/liberalism.md) | [limits of law](../l/law-limits.md) | [nature of law](../l/lawphil-nature.md) | [nature of law: legal positivism](../l/legal-positivism.md)
 
 ### Acknowledgments
 

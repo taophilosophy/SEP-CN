@@ -2,7 +2,7 @@
 
 > （《ryle》词条补充材料，源：plato.stanford.edu/entries/ryle/imagination.html）
 
-#### Supplement to Gilbert Ryle
+## Supplement to Gilbert Ryle
 
 ## Ryle on Imagination
 

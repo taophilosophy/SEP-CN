@@ -1,4 +1,5 @@
 # Instrumental Rationality
+
 **First published Wed Feb 13, 2013; substantive revision Sun Feb 5, 2023**
 
 *Kolodny, Niko, Brunero, John*
@@ -273,9 +274,9 @@ A fourth approach to explaining the Violation and Satisfaction Claims argues tha
 
 Here are some candidates for the first component:
 
-- Strong: If one intends to *E*, then one believes that one will *E*.
-- Medium: If one intends to *E*, then one believes that it is possible that one will *E*.
-- Weak: If one intends to *E*, then one does not believe that one will not *E*.
+* Strong: If one intends to *E*, then one believes that one will *E*.
+* Medium: If one intends to *E*, then one believes that it is possible that one will *E*.
+* Weak: If one intends to *E*, then one does not believe that one will not *E*.
 
 (Cognitivist accounts developed with Strong, or a variant of it, are found in Harman 1976, 1986; Velleman 1989, 2007; Setiya 2007; Broome 2009; and Archer 2018. Earlier defenses of Strong can be found in Hampshire and Hart 1958 and Grice 1971. Wallace 2006 develops a cognitivist account with Medium, and Binkley 1965 does so with Weak.)
 
@@ -523,11 +524,7 @@ But this argument doesn’t provide a reason to conform to the instrumental prin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-instrumental). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rationality-instrumental/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rationality-instrumental&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rationality-instrumental/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-instrumental" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rationality-instrumental/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rationality-instrumental&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rationality-instrumental/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -535,7 +532,7 @@ But this argument doesn’t provide a reason to conform to the instrumental prin
 
 ## Related Entries
 
-action | Aristotle, General Topics: ethics | decision theory: causal | desire | Hume, David: moral philosophy | intention | Kant, Immanuel: account of reason | metaethics | moral motivation | practical reason | practical reason: and the structure of actions | reasons for action: internal vs. external | reasons for action: justification, motivation, explanation | weakness of will
+[action](../a/action.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [decision theory: causal](../d/decision-causal.md) | [desire](../d/desire.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [intention](../i/intention.md) | [Kant, Immanuel: account of reason](../k/kant-reason.md) | [metaethics](../m/metaethics.md) | [moral motivation](../m/moral-motivation.md) | [practical reason](../p/practical-reason.md) | [practical reason: and the structure of actions](../p/practical-reason-action.md) | [reasons for action: internal vs. external](../r/reasons-internal-external.md) | [reasons for action: justification, motivation, explanation](../r/reasons-just-vs-expl.md) | [weakness of will](../w/weakness-will.md)
 
 ### Acknowledgments
 
@@ -781,7 +778,7 @@ The authors thank Justin Vlasits for help in preparing this entry.
 
 [^schwartz-2008]: Schwartz, J., 2008, “Do Hypothetical Imperatives Require Categorical Imperatives?,” *European Journal of Philosophy*, 18: 84–107.
 
-[^schwitzgebel-2010]: Schwitzgebel, E., 2010, “Introspection,” in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), [[Schwitzgebel 2010 available online](https://plato.stanford.edu/archives/fall2010/entries/introspection/)].
+[^schwitzgebel-2010]: Schwitzgebel, E., 2010, “Introspection,” in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), [[Schwitzgebel 2010 available online](../i/introspection.md)].
 
 [^searle-2001]: Searle, J., 2001, *Rationality in Action*, Cambridge, MA: MIT Press.
 

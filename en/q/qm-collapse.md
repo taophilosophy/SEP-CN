@@ -1,4 +1,5 @@
 # Collapse Theories
+
 **First published Thu Mar 7, 2002; substantive revision Tue Sep 30, 2025**
 
 *Ghirardi, Giancarlo, Bassi, Angelo*
@@ -19,9 +20,9 @@ A very natural question, which all scientists who are concerned about the meanin
 
 These two formal features have embarrassing consequences, since they imply
 
-- objective indefiniteness of physical properties both at the micro and macro level, unless the state collapses;
-- objective chance in natural processes, i.e., the nonepistemic nature of quantum probabilities; and
-- objective entanglement between spatially separated and non-interacting constituents of a composite system, entailing a sort of holism and a precise kind of nonlocality.
+* objective indefiniteness of physical properties both at the micro and macro level, unless the state collapses;
+* objective chance in natural processes, i.e., the nonepistemic nature of quantum probabilities; and
+* objective entanglement between spatially separated and non-interacting constituents of a composite system, entailing a sort of holism and a precise kind of nonlocality.
 
 For the sake of generality, we shall first of all present a very concise sketch of ‘the rules of the quantum game’.
 
@@ -58,8 +59,8 @@ $$\begin{align} \tag{2} (\textit{initial state}){:}\ & (a\ket{b_k} + b\ket{b_j})
 
 Some remarks about this are in order:
 
-- Clearly, the above scheme is highly idealized, both because it takes for granted that one can prepare the apparatus in a precise state, which is impossible since we cannot have control over all its degrees of freedom, and because it assumes that the apparatus registers the outcome without altering the state of the measured system. However, as we shall discuss below, these assumptions are by no means essential to derive the embarrassing conclusion we have to face, i.e., that the final state is a linear superposition of two states corresponding to two macroscopically different states of the apparatus. Since we know that the + representing linear superpositions cannot be replaced by the logical alternative *either … or*, the measurement problem arises: what meaning can one attach to a state of affairs in which two macroscopically and perceptively different states occur simultaneously?
-- As already mentioned, the standard solution to this problem is given by the WPR postulate: in a measurement process reduction occurs: the final state is not the one appearing in the second line of equation (2) but, since macro-objectification takes place, it is
+* Clearly, the above scheme is highly idealized, both because it takes for granted that one can prepare the apparatus in a precise state, which is impossible since we cannot have control over all its degrees of freedom, and because it assumes that the apparatus registers the outcome without altering the state of the measured system. However, as we shall discuss below, these assumptions are by no means essential to derive the embarrassing conclusion we have to face, i.e., that the final state is a linear superposition of two states corresponding to two macroscopically different states of the apparatus. Since we know that the + representing linear superpositions cannot be replaced by the logical alternative *either … or*, the measurement problem arises: what meaning can one attach to a state of affairs in which two macroscopically and perceptively different states occur simultaneously?
+* As already mentioned, the standard solution to this problem is given by the WPR postulate: in a measurement process reduction occurs: the final state is not the one appearing in the second line of equation (2) but, since macro-objectification takes place, it is
 
 $$ \begin{align} \tag{3} \text{either } &\ket{b_k} \ket{A_k} \text{ with probability } \lvert a\rvert^2 \\ \text{or } &\ket{b_j} \ket{A_j} \text{ with probability } \lvert b\rvert^2. \end{align} $$
 
@@ -81,11 +82,11 @@ The debate on the macro-objectification problem continued for many years after t
 
 Important investigations during the 1970s can be considered as preliminary steps for the subsequent developments. In the years 1970 the school of L. Fonda in Italy concerned with quantum decay processes and in particular with the possibility of deriving, within a quantum context, the exponential decay law (Fonda, Ghirardi, and Rimini 1978)[^fonda-1978]. Some features of this approach turned out to be relevant for the subsequent development of Collapse Theories:
 
-- The focus is on individual physical systems, not ensembles;
-- The statevector is supposed to undergo random processes at random times, inducing sudden changes, which drive it either within the linear manifold of the unstable state or within that of the decay products;
-- To make the treatment quite general (the apparatus is insensitive of which kind of unstable system it is testing) one is led to identify the random processes with localization processes of the relative coordinates of the decay fragments. Such an assumption, combined with the peculiar resonant dynamics characterizing an unstable system, yields, completely in general, the desired result. The ‘relative position basis’ is the preferred basis of this theory;
-- Analogous ideas have been applied to measurement processes;
-- The final equation for the evolution at the ensemble level is of the quantum dynamical semigroup type and has a structure extremely similar to the final equation of the GRW theory.
+* The focus is on individual physical systems, not ensembles;
+* The statevector is supposed to undergo random processes at random times, inducing sudden changes, which drive it either within the linear manifold of the unstable state or within that of the decay products;
+* To make the treatment quite general (the apparatus is insensitive of which kind of unstable system it is testing) one is led to identify the random processes with localization processes of the relative coordinates of the decay fragments. Such an assumption, combined with the peculiar resonant dynamics characterizing an unstable system, yields, completely in general, the desired result. The ‘relative position basis’ is the preferred basis of this theory;
+* Analogous ideas have been applied to measurement processes;
+* The final equation for the evolution at the ensemble level is of the quantum dynamical semigroup type and has a structure extremely similar to the final equation of the GRW theory.
 
 Obviously, in these papers the considered reduction processes were not assumed to be ‘spontaneous and fundamental’ natural processes, but due to system- environment interactions. Accordingly, these attempts did not represent original proposals for solving the macro-objectification problem, yet they have paved the way for the elaboration of the GRW theory.
 
@@ -205,7 +206,7 @@ Actually, he had already investigated this point by studying the effect on the t
 
 What Bell had actually proved by resorting to a two-times formulation of the Schrödinger equation is that the model violates locality by violating outcome independence and not, as deterministic hidden variable theories do, parameter independence.
 
-Indeed, with reference to this point we recall that, as extensively discussed in the literature (Suppes & Zanotti 1976; van Fraassen 1982; Jarrett 1984; Shimony 1984; see also the entry on Bell’s Theorem)[^jarrett-1984][^shimony-1984][^suppes-1976], Bell’s locality assumption is equivalent to the conjunction of two other assumptions, viz., in Shimony’s terminology, parameter independence and outcome independence. In view of the experimental violation of Bell’s inequality, one has to give up either one or both these assumptions. The above splitting of the locality requirement into two logically independent conditions is particularly useful in discussing the different status of CSL and deterministic hidden variable theories with respect to relativistic requirements. Actually, as proved by Jarrett himself, when parameter independence is violated, if one had access to the variables which specify completely the state of individual physical systems, one could send faster-than-light signals from one wing of the apparatus to the other. Moreover, in Ghirardi and Grassi (1996) it has been proved that it is impossible to build a *genuinely* relativistically invariant theory which, in its nonrelativistic limit, exhibits parameter dependence. Here we use the term *genuinely invariant* to denote a theory for which there is no (hidden) preferred reference frame. On the other hand, if locality is violated only by the occurrence of outcome dependence then faster-than-light signaling cannot be achieved (Eberhard 1978; Ghirardi, Rimini, & Weber 1980)[^eberhard-1978][^ghirardi-1980]. Few years after the just mentioned proof by Bell, it has been shown in complete generality (Ghirardi, Grassi, Butterfield, & Fleming 1993)[^ghirardi-1993] that the GRW and CSL theories, just as standard quantum mechanics, exhibit only outcome dependence. This is to some extent encouraging and shows that there are no reasons of principle making unviable the project of building a relativistically invariant DRM.
+Indeed, with reference to this point we recall that, as extensively discussed in the literature (Suppes & Zanotti 1976; van Fraassen 1982; Jarrett 1984; Shimony 1984; see also the entry on [Bell’s Theorem](../b/bell-theorem.md)), Bell’s locality assumption is equivalent to the conjunction of two other assumptions, viz., in Shimony’s terminology, parameter independence and outcome independence. In view of the experimental violation of Bell’s inequality, one has to give up either one or both these assumptions. The above splitting of the locality requirement into two logically independent conditions is particularly useful in discussing the different status of CSL and deterministic hidden variable theories with respect to relativistic requirements. Actually, as proved by Jarrett himself, when parameter independence is violated, if one had access to the variables which specify completely the state of individual physical systems, one could send faster-than-light signals from one wing of the apparatus to the other. Moreover, in Ghirardi and Grassi (1996) it has been proved that it is impossible to build a *genuinely* relativistically invariant theory which, in its nonrelativistic limit, exhibits parameter dependence. Here we use the term *genuinely invariant* to denote a theory for which there is no (hidden) preferred reference frame. On the other hand, if locality is violated only by the occurrence of outcome dependence then faster-than-light signaling cannot be achieved (Eberhard 1978; Ghirardi, Rimini, & Weber 1980)[^eberhard-1978][^ghirardi-1980]. Few years after the just mentioned proof by Bell, it has been shown in complete generality (Ghirardi, Grassi, Butterfield, & Fleming 1993)[^ghirardi-1993] that the GRW and CSL theories, just as standard quantum mechanics, exhibit only outcome dependence. This is to some extent encouraging and shows that there are no reasons of principle making unviable the project of building a relativistically invariant DRM.
 
 Let us be more specific about this crucial problem. P. Pearle was the first to propose (Pearle 1990)[^pearle-1990] a relativistic generalization of CSL to a quantum field theory describing a fermion field coupled to a meson scalar field enriched with the introduction of stochastic and nonlinear terms. A quite detailed discussion of this proposal was presented in (Ghirardi, Grassi & Pearle 1990)[^ghirardi-1990][^ghirardi-1990-2][^ghirardi-1990-3][^pearle-1990] where it was shown that the theory enjoys of all properties which are necessary in order to meet the relativistic constraints. Pearle’s approach requires the precise formulation of the idea of stochastic Lorentz invariance.
 
@@ -337,23 +338,19 @@ We presented a comprehensive picture of the ideas, the implications, the achieve
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-collapse). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qm-collapse/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qm-collapse&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qm-collapse/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-collapse" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm-collapse/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm-collapse&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm-collapse/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Adler, Stephen L., 2006, “[Notes on the Conway-Kochen Twin Argument](https://arxiv.org/abs/quant-ph/0604122)”, arXiv:quant-phys/0604122.
-- Conway, John H. and Simon Kochen, 2006b, “[On Adler’s Conway Kochen Twin Argument](https://arxiv.org/abs/quant-ph/0610147)”, arXiv:quant-ph/0610147
-- Dove, Chris and Euan J. Squires, 1996, “[A local model of explicit wavefunction collapse](http://arxiv.org/abs/quant-ph/9605047)”, arXiv:quant-ph/9605047.
-- Pearle, Philip, 2006, “[How Stands Collapse II](https://arxiv.org/abs/quant-ph/0611212)”, arXiv:quant-ph/0611212.
-- Pontin, A., N.P. Bullier, M. Toroš, and P.F. Barker, 2019, “[An ultra-narrow line width levitated nano-oscillator for testing dissipative wavefunction collapse](https://arxiv.org/abs/1907.06046)”, arXiv:1907.06046.
+* Adler, Stephen L., 2006, “[Notes on the Conway-Kochen Twin Argument](https://arxiv.org/abs/quant-ph/0604122)”, arXiv:quant-phys/0604122.
+* Conway, John H. and Simon Kochen, 2006b, “[On Adler’s Conway Kochen Twin Argument](https://arxiv.org/abs/quant-ph/0610147)”, arXiv:quant-ph/0610147
+* Dove, Chris and Euan J. Squires, 1996, “[A local model of explicit wavefunction collapse](http://arxiv.org/abs/quant-ph/9605047)”, arXiv:quant-ph/9605047.
+* Pearle, Philip, 2006, “[How Stands Collapse II](https://arxiv.org/abs/quant-ph/0611212)”, arXiv:quant-ph/0611212.
+* Pontin, A., N.P. Bullier, M. Toroš, and P.F. Barker, 2019, “[An ultra-narrow line width levitated nano-oscillator for testing dissipative wavefunction collapse](https://arxiv.org/abs/1907.06046)”, arXiv:1907.06046.
 
 ## Related Entries
 
-Bell’s Theorem | quantum mechanics | quantum mechanics: Bohmian mechanics
+[Bell’s Theorem](../b/bell-theorem.md) | [quantum mechanics](../q/qm.md) | [quantum mechanics: Bohmian mechanics](../q/qm-bohm.md)
 
 [^adler-2003]: Adler, Stephen L., 2003, “Why Decoherence Has Not Solved the Measurement Problem: A Response to P.W. Anderson”, *Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of Modern Physics*, 34(1): 135–142. doi:10.1016/S1355-2198(02)00086-2
 

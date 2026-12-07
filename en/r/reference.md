@@ -1,4 +1,5 @@
 # Reference
+
 **First published Mon Jan 20, 2003; substantive revision Mon Feb 12, 2024**
 
 *Michaelson, Eliot*
@@ -19,7 +20,7 @@ This article will focus on five closely related questions regarding reference: (
 
 Our goal here will be to map out how answers to these various questions cluster together to generate several distinct pictures of the nature and function of reference. To get there, we’ll start in Section 2 by looking at two of the main approaches to proper names. Then, in Section 3, we will turn to indexicals and demonstratives, which put pressure on the thought that these two approaches represent an exhaustive set of options. Section 4 will focus on definite descriptions, which will serve to highlight some potential deficiencies in the models of linguistic reference introduced in Sections 2 and 3. Section 5 will step back to outline the main clusters of positions we will have developed by that point. Finally, Section 6 wraps up by canvassing some more radical positions, like nihilism and pluralism about reference.
 
-For the sake of both clarity and brevity, this entry will refrain from venturing too deeply into the detailed debates regarding the meaning, syntactic form, and function of the various terms we will be looking at. Rather, we will focus instead on what, if anything, can be said about the nature of linguistic reference *in general*. For a more detailed look at the idiosyncrasies of these various terms, please see the entries on names, descriptions, and indexicals. See also the related entry on natural kinds.
+For the sake of both clarity and brevity, this entry will refrain from venturing too deeply into the detailed debates regarding the meaning, syntactic form, and function of the various terms we will be looking at. Rather, we will focus instead on what, if anything, can be said about the nature of linguistic reference *in general*. For a more detailed look at the idiosyncrasies of these various terms, please see the entries on [names](../n/names.md), [descriptions](../d/descriptions.md), and [indexicals](../i/indexicals.md). See also the related entry on [natural kinds](../n/natural-kinds.md).
 
 ## 2. Proper Names
 
@@ -97,7 +98,7 @@ To answer this question, and ultimately to introduce a third distinct model of l
 
 ### 3.1 Pure Indexicals
 
-What are pure indexicals? Roughly, these are expressions the reference of which appears to co-vary with certain very regular aspects of the contexts in which they are used. Here, ‘context’ should be understood as including, *inter alia*, a speaker, hearer, time, and place. In contrast, the reference of ‘impure’ indexicals is supposed to be more difficult to characterize in terms of picking out some distinct, repeatable feature of a context. Both the existence and the significance of this distinction are controversial (see the entry on indexicals for further discussion). That said, assuming that there is such a distinction, it is widely held that ‘I’, ‘here’, ‘now’ are pure indexicals, whereas ‘this’, ‘that’, ‘he’, ‘she’, and ‘it’ are impure. ‘You’ is perhaps the most active locus of dispute (see Radulescu (2018)[^radulescu-2018]).
+What are pure indexicals? Roughly, these are expressions the reference of which appears to co-vary with certain very regular aspects of the contexts in which they are used. Here, ‘context’ should be understood as including, *inter alia*, a speaker, hearer, time, and place. In contrast, the reference of ‘impure’ indexicals is supposed to be more difficult to characterize in terms of picking out some distinct, repeatable feature of a context. Both the existence and the significance of this distinction are controversial (see the entry on [indexicals](../i/indexicals.md) for further discussion). That said, assuming that there is such a distinction, it is widely held that ‘I’, ‘here’, ‘now’ are pure indexicals, whereas ‘this’, ‘that’, ‘he’, ‘she’, and ‘it’ are impure. ‘You’ is perhaps the most active locus of dispute (see Radulescu (2018)[^radulescu-2018]).
 
 The traditional approach to indexicals, dating back once more to Frege and Russell, has it that the reference of such expressions is fixed by some sort of descriptive content associated by the speaker with the expression. This reference-fixing description is the meaning of a given utterance of the expression. The motivation for such a view is largely intuitive. Indexicals must mean something, and their meanings presumably have something to do with how these expressions refer. So it is not too much of a stretch to think that ‘I’ might mean something like *the speaker of this utterance* and refer to that individual. Similarly, ‘now’ might mean *the time of this utterance* and refer to that time. And so on.
 
@@ -248,11 +249,7 @@ At this point, it is natural to wonder whether the same sorts of considerations 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reference). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reference/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reference&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/reference/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reference" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reference/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reference&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reference/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -260,7 +257,7 @@ At this point, it is natural to wonder whether the same sorts of considerations 
 
 ## Related Entries
 
-descriptions | externalism about the mind | Goodman, Nelson: aesthetics | indexicals | many, problem of | mental content: causal theories of | mental content: teleological theories of | mental representation | names | natural kinds | nonexistent objects | rigid designators | skepticism: and content externalism
+[descriptions](../d/descriptions.md) | [externalism about the mind](../c/content-externalism.md) | [Goodman, Nelson: aesthetics](../g/goodman-aesthetics.md) | [indexicals](../i/indexicals.md) | [many, problem of](../p/problem-of-many.md) | [mental content: causal theories of](../c/content-causal.md) | [mental content: teleological theories of](../c/content-teleological.md) | [mental representation](../m/mental-representation.md) | [names](../n/names.md) | [natural kinds](../n/natural-kinds.md) | [nonexistent objects](../n/nonexistent-objects.md) | [rigid designators](../r/rigid-designators.md) | [skepticism: and content externalism](../s/skepticism-content-externalism.md)
 
 ### Acknowledgments
 
@@ -268,11 +265,11 @@ Editor’s note: In 2014, Eliot Michaelson took over responsibility for updating
 
 ## Notes（原文脚注）
 
-[^note-1]: For more on the reference of mental states, see the entries on mental representation, causal theories of mental content, externalism about mental content, and teleological theories of mental content. For more on the reference of pictures, see the entry on Goodman’s aesthetics.
+[^note-1]: For more on the reference of mental states, see the entries on [mental representation](../m/mental-representation.md), [causal theories of mental content](../c/content-causal.md), [externalism about mental content](../c/content-externalism.md), and [teleological theories of mental content](../c/content-teleological.md). For more on the reference of pictures, see the entry on [Goodman’s aesthetics](../g/goodman-aesthetics.md).
 
 [^note-2]: Searle (1983)[^searle-1983] claims that to construe reference-determining content as in all cases specifiable linguistically, is to misconstrue the nature of such content. Some such content may (for instance) be perceptually based, but not linguistically specifiable. See also Frege (1892)[^frege-1892].
 
-[^note-3]: For criticisms, see Soames (2002)[^soames-2002]. And for a defense, see Nelson (2002)[^nelson-2002]. See also the entry on rigid designators.
+[^note-3]: For criticisms, see Soames (2002)[^soames-2002]. And for a defense, see Nelson (2002)[^nelson-2002]. See also the entry on [rigid designators](../r/rigid-designators.md).
 
 [^note-4]: For a formal proof of the necessity of identity in quantified modal logic, see Marcus (1947)[^marcus-1947].
 
@@ -280,9 +277,9 @@ Editor’s note: In 2014, Eliot Michaelson took over responsibility for updating
 
 [^note-6]: For arguments that this consequence is less counterintuitive than we might initially be inclined to take it to be, see Michaelson (forthcoming).
 
-[^note-7]: See Rami (2014)[^rami-2014] for helpful discussion on these issues and an alternative formulation of the indexical view designed to deal with many of them. There are also some prominent ways of trying to deal with cases like these but which have it that names aren’t themselves referential. Rather, they denote properties. On such ‘predicativist’ views of names, as developed by Burge (1973)[^burge-1973] and Graff Fara (2015)[^fara-2015], singular reference only emerges once a determiner like ‘that’ or ‘the’ is appended to the name. In languages like English, these determiners are silent or ‘covert’. For more, see the entry on names.
+[^note-7]: See Rami (2014)[^rami-2014] for helpful discussion on these issues and an alternative formulation of the indexical view designed to deal with many of them. There are also some prominent ways of trying to deal with cases like these but which have it that names aren’t themselves referential. Rather, they denote properties. On such ‘predicativist’ views of names, as developed by Burge (1973)[^burge-1973] and Graff Fara (2015)[^fara-2015], singular reference only emerges once a determiner like ‘that’ or ‘the’ is appended to the name. In languages like English, these determiners are silent or ‘covert’. For more, see the entry on [names](../n/names.md).
 
-[^note-8]: A significant literature has sprouted up regarding this claim, centered on what has been called ‘the answering machine paradox’. See Cohen and Michaelson (2013) and the entry on indexicals for further discussion and references.
+[^note-8]: A significant literature has sprouted up regarding this claim, centered on what has been called ‘the answering machine paradox’. See Cohen and Michaelson (2013) and the entry on [indexicals](../i/indexicals.md) for further discussion and references.
 
 [^note-9]: See, however, Gray (2014, 2015)[^gray-2014][^gray-2015] and Jeshion (2015)[^jeshion-2015] for complications regarding this notion of name-bearing.
 
@@ -296,15 +293,15 @@ Editor’s note: In 2014, Eliot Michaelson took over responsibility for updating
 
 [^note-14]: A different sort of constraint on demonstrative reference has been developed in Neale (2004)[^neale-2004], Stokke (2010)[^stokke-2010], and King (2014)[^king-2014]. Prescinding from various differences between these accounts, each of holds that referential success requires the referent either be recoverable or actually recovered by the listener (or an idealized version thereof). For arguments against this range of views, see Nowak and Michaelson (2021).
 
-[^note-15]: Another challenge that the Russellian looks set to avoid has to do with descriptions that, intuitively, refer to nonexistent objects. Descriptions like ‘the sun god’ or ‘the protagonist of *The Broken Earth* trilogy’ don’t seem to refer to real objects, yet they are hardly meaningless. The Russellian can easily accommodate this by making use of her translation procedure, whereas the referentialist will have to offer some additional story regarding how these count as meaningful. Note that an analogous problem, the problem of empty names, also arises for Millians. For more on these issues, see the entry on nonexistent objects.
+[^note-15]: Another challenge that the Russellian looks set to avoid has to do with descriptions that, intuitively, refer to nonexistent objects. Descriptions like ‘the sun god’ or ‘the protagonist of *The Broken Earth* trilogy’ don’t seem to refer to real objects, yet they are hardly meaningless. The Russellian can easily accommodate this by making use of her translation procedure, whereas the referentialist will have to offer some additional story regarding how these count as meaningful. Note that an analogous problem, the problem of empty names, also arises for Millians. For more on these issues, see the entry on [nonexistent objects](../n/nonexistent-objects.md).
 
 [^note-16]: See Devitt (1997)[^devitt-1997] and Reimer (1998) for an application of these ideas to the present context. For criticism, see Schoubye (2011)[^schoubye-2011].
 
-[^note-17]: See Abbott (2008)[^abbott-2008] and the entry on descriptions for further discussion.
+[^note-17]: See Abbott (2008)[^abbott-2008] and the entry on [descriptions](../d/descriptions.md) for further discussion.
 
 [^note-18]: See Devitt (2022)[^devitt-2022] for an extension of the causal theory along these lines.
 
-[^note-19]: For more on these issues, see the entry on the problem of the many.
+[^note-19]: For more on these issues, see the entry on [the problem of the many](../p/problem-of-many.md).
 
 [^note-20]: Granted, if Heck really is denying that there is any such thing as linguistic reference, then following them in that would obviate the need to address the problem of the many for linguistic reference. Still, Heck clearly thinks that there are important explanatory roles for the speaker and listener’s respective construals of referential terms. And each of those construals will face a version of this problem.
 

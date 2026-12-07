@@ -1,4 +1,5 @@
 # Relational Quantum Mechanics
+
 **First published Mon Feb 4, 2002; substantive revision Tue Feb 4, 2025**
 
 *Rovelli, Carlo*
@@ -73,8 +74,8 @@ That is, the state of the cat with respect to the external world does not collap
 
 The early presentations of RQM were formulated in the language of information theory. They were at the roots of the later development of the use of information theory to make sense of quantum theory (Calosi and Riedel 2024)[^calosi-2024][^riedel-2024]. The quantum state is a way of coding the information that an observing system $S'$ may have about a quantum system $S$, relevant for predicting future ways $S$ can affect $S'$. This information is determined by the ways $S$ has affected $S'$ in the past. Furthermore, the hope was presented in (Rovelli 1996)[^rovelli-1996] that a full reconstruction of the quantum formalism on the basis of simple informational postulates was possible. Two main postulates were proposed:
 
-- (i) relevant information is finite for a system with compact phase space,
-- (ii) new information can always be acquired.
+* (i) relevant information is finite for a system with compact phase space,
+* (ii) new information can always be acquired.
 
 The two postulates are not in contradiction with each other because when new information is gathered some previously relevant information becomes irrelevant. “Relevant” here means that it affects future probabilities. A moment of reflection shows that first postulate implies the characteristic discreteness of quantum theory, while the second is implied by Heisenberg’s uncertainties. Similar ideas were independently considered by Zeilinger and Bruckner (Zeilinger 1999; Brukner & Zeilinger 2003)[^brukner-2003][^zeilinger-1999].
 
@@ -118,11 +119,11 @@ There are interpretations of quantum mechanics that are close to the relational 
 
 The issue of the interpretation of quantum mechanics is related to the issue of the possibility of offering a *representation* in the sense of an intuitive account of what happens in the world. It can be useful to give a simple-minded pictorial representation of the intuition sustaining different interpretations. Imagine at time $t_1$ a radioactive atom is surrounded by Geiger counters and at time $t_2$ one of the counters clicks, having detected a product of the decay. What has happened during the $t_1$-$t_2$ interval?
 
-- According to *textbook quantum theory*, the wave function of a particle classically trapped in the nucleus leaks out of the nucleus symmetrically, filling the space surrounding the nucleus. At the moment of the detection this wave function magically disappears everywhere except at the particular detector that clicks.
-- According to the *Many Worlds* interpretation, all detectors click. In fact, each detector clicks at every moment of time, but the wave function of the universe branches continuously into innumerable branches: we, ourselves, happen to be in one particular branch in which one particular detector clicks at one particular time.
-- According to the *Bohmiam interpretation*, the wave function equally leaks uniformly in space, but in the meanwhile the associated particle, guided by this wave function, zigzags around, until hitting a particular detector.
-- According to *Physical Collapse* interpretations, the wave function also leaks out uniformly, but when its effect on the heavy Geiger detectors begins to displace too much matter, the wave function collapses as in the textbook interpretation, but driven by a hypothetical dynamical process which has not yet been explicitly observed (Ghirardi 2018)[^ghirardi-2018].
-- What about *RQM*? In the spirit of Heisenberg, there is no actual wave function out there in nature, nor there is any fact of the matter about *the position of the particle respect to the Geiger counter* at any moment between $t_1$and $t_2$. The lack of determination of variables in quantun theory, in particular in RQM, has been discussed in (Calosi and Mariani 2020)[^calosi-2020]. However, there may be other facts of the matter. For instance, *the position of the particle respect to some air molecule along the way*. These, on the other hand, *have no bearing* on the position of the particle with respect to the Geiger counter, which actualises at time $t_2$. The probabilistic distribution of this position does not depend on the position of the particle with respect to the air molecules.
+* According to *textbook quantum theory*, the wave function of a particle classically trapped in the nucleus leaks out of the nucleus symmetrically, filling the space surrounding the nucleus. At the moment of the detection this wave function magically disappears everywhere except at the particular detector that clicks.
+* According to the *Many Worlds* interpretation, all detectors click. In fact, each detector clicks at every moment of time, but the wave function of the universe branches continuously into innumerable branches: we, ourselves, happen to be in one particular branch in which one particular detector clicks at one particular time.
+* According to the *Bohmiam interpretation*, the wave function equally leaks uniformly in space, but in the meanwhile the associated particle, guided by this wave function, zigzags around, until hitting a particular detector.
+* According to *Physical Collapse* interpretations, the wave function also leaks out uniformly, but when its effect on the heavy Geiger detectors begins to displace too much matter, the wave function collapses as in the textbook interpretation, but driven by a hypothetical dynamical process which has not yet been explicitly observed (Ghirardi 2018)[^ghirardi-2018].
+* What about *RQM*? In the spirit of Heisenberg, there is no actual wave function out there in nature, nor there is any fact of the matter about *the position of the particle respect to the Geiger counter* at any moment between $t_1$and $t_2$. The lack of determination of variables in quantun theory, in particular in RQM, has been discussed in (Calosi and Mariani 2020)[^calosi-2020]. However, there may be other facts of the matter. For instance, *the position of the particle respect to some air molecule along the way*. These, on the other hand, *have no bearing* on the position of the particle with respect to the Geiger counter, which actualises at time $t_2$. The probabilistic distribution of this position does not depend on the position of the particle with respect to the air molecules.
 
 ### 2.5 Frauchiger-Renner experiment and locality
 
@@ -190,29 +191,25 @@ Interpreted weakly, the postulate is sufficient to guarantee the intersubjectivi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-relational). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qm-relational/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qm-relational&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qm-relational/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-relational" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm-relational/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm-relational&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm-relational/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bitbol, M., 2007, “[Physical Relations or Functional Relations? A non-metaphysical construal of Rovelli’s Relational Quantum Mechanics](http://philsci-archive.pitt.edu/3506/)”, manuscript at the PhilSci Archive.
-- Cavalcanti, Eric G., 2008, “[The view from a Wigner bubble](https://arxiv.org/abs/2008.05100)”, manuscript at arXiv.org.
-- DeBrota, J.B., Stacey, B.C., 2018, “[FAQBism](https://arxiv.org/abs/1810.13401)”, manuscript at arXiv.org.
-- Fano, Vincenzo, 2024, “[Application of Relational Quantum Mechanics to Simple Physical Situations](https://philsci-archive.pitt.edu/23375/)”, manuscript at PhilSci Archive.
-- Fuchs, Christopher A., 2002, “[Quantum Mechanics as Quantum Information (and Only a Little More)](http://arxiv.org/abs/quant-ph/0205039)”, manuscript at arXiv.org.
-- Relational Quantum Mechanics: Perspectives and Developments, Claudio Calosi guest editor, Special Issue of *Foundation of Physics* [[special issue available online](https://link.springer.com/collections/jbfadjdbae)].
-- Rovelli, Carlo, 2021b, “[A response to the Mucino-Okon-Sudarsky’s Assessment of Relational Quantum Mechanics”, manuscript at arXiv.org.](https://arxiv.org/abs/2106.03205)
-- Rovelli, Carlo, 2024, “[Can Alice do science and have friends, in a relational quantum world? Solipsism and Relational Quantum Mechanics](https://arxiv.org/abs/2410.20012)”, manuscript at arXiv.org.
-- –––, 2022, “[The De-Relationalizing of Relational Quantum Mechanics](https://arxiv.org/abs/2211.03230)”, manuscript at arXiv.org.
-- Waaijer, Marijn and Jan van Neerven, 2019, “[Relational Analysis of the Frauchiger—Renner Paradox and Existence of Records from the Past](http://arxiv.org/abs/1902.07139)”, manuscript at arXiv.org.
-- Wood, Daniel, 2010, “[Everything is Relative: Has Rovelli Found the Way Out of the Woods?](http://dwolf.eu/uploads/2/7/1/3/27138059/rqm_essay_dwood.pdf)”, unpublished manuscript.
+* Bitbol, M., 2007, “[Physical Relations or Functional Relations? A non-metaphysical construal of Rovelli’s Relational Quantum Mechanics](http://philsci-archive.pitt.edu/3506/)”, manuscript at the PhilSci Archive.
+* Cavalcanti, Eric G., 2008, “[The view from a Wigner bubble](https://arxiv.org/abs/2008.05100)”, manuscript at arXiv.org.
+* DeBrota, J.B., Stacey, B.C., 2018, “[FAQBism](https://arxiv.org/abs/1810.13401)”, manuscript at arXiv.org.
+* Fano, Vincenzo, 2024, “[Application of Relational Quantum Mechanics to Simple Physical Situations](https://philsci-archive.pitt.edu/23375/)”, manuscript at PhilSci Archive.
+* Fuchs, Christopher A., 2002, “[Quantum Mechanics as Quantum Information (and Only a Little More)](http://arxiv.org/abs/quant-ph/0205039)”, manuscript at arXiv.org.
+* Relational Quantum Mechanics: Perspectives and Developments, Claudio Calosi guest editor, Special Issue of *Foundation of Physics* [[special issue available online](https://link.springer.com/collections/jbfadjdbae)].
+* Rovelli, Carlo, 2021b, “[A response to the Mucino-Okon-Sudarsky’s Assessment of Relational Quantum Mechanics”, manuscript at arXiv.org.](https://arxiv.org/abs/2106.03205)
+* Rovelli, Carlo, 2024, “[Can Alice do science and have friends, in a relational quantum world? Solipsism and Relational Quantum Mechanics](https://arxiv.org/abs/2410.20012)”, manuscript at arXiv.org.
+* –––, 2022, “[The De-Relationalizing of Relational Quantum Mechanics](https://arxiv.org/abs/2211.03230)”, manuscript at arXiv.org.
+* Waaijer, Marijn and Jan van Neerven, 2019, “[Relational Analysis of the Frauchiger—Renner Paradox and Existence of Records from the Past](http://arxiv.org/abs/1902.07139)”, manuscript at arXiv.org.
+* Wood, Daniel, 2010, “[Everything is Relative: Has Rovelli Found the Way Out of the Woods?](http://dwolf.eu/uploads/2/7/1/3/27138059/rqm_essay_dwood.pdf)”, unpublished manuscript.
 
 ## Related Entries
 
-Nāgārjuna | properties | quantum mechanics | quantum mechanics: collapse theories | quantum mechanics: Everettian | quantum mechanics: modal interpretations of | quantum theory: philosophical issues in | quantum theory: quantum entanglement and information | quantum theory: quantum logic and probability theory
+[Nāgārjuna](../n/nagarjuna.md) | [properties](../p/properties.md) | [quantum mechanics](../q/qm.md) | [quantum mechanics: collapse theories](../q/qm-collapse.md) | [quantum mechanics: Everettian](../q/qm-everett.md) | [quantum mechanics: modal interpretations of](../q/qm-modal.md) | [quantum theory: philosophical issues in](../q/qt-issues.md) | [quantum theory: quantum entanglement and information](../q/qt-entangle.md) | [quantum theory: quantum logic and probability theory](../q/qt-quantlog.md)
 
 [^adlam-2022]: Adlam, Emily, 2022, “Does science need intersubjectivity? The problem of confirmation in orthodox interpretations of quantum mechanics”, *Synthese*, 200: 522.
 
@@ -290,7 +287,7 @@ Nāgārjuna | properties | quantum mechanics | quantum mechanics: collapse theor
 
 [^fuchs-2014]: Fuchs, Christopher A., N. David Mermin, and Rüdiger Schack, 2014, “An Introduction to QBism with an Application to the Locality of Quantum Mechanics”, *American Journal of Physics*, 82(8): 749–754. doi:10.1119/1.4874855
 
-[^ghirardi-2018]: Ghirardi, Giancarlo, 2018, “Collapse Theories”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), [[Ghirardi 2018 available online](https://plato.stanford.edu/archives/fall2018/entries/qm-collapse)].
+[^ghirardi-2018]: Ghirardi, Giancarlo, 2018, “Collapse Theories”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), [[Ghirardi 2018 available online](../q/qm-collapse.md)].
 
 [^ghirardi-1986]: Ghirardi, G. C., A. Rimini, and T. Weber, 1986, “Unified Dynamics for Microscopic and Macroscopic Systems”, *Physical Review D*, 34(2): 470–491. doi:10.1103/PhysRevD.34.470
 
@@ -318,7 +315,7 @@ Nāgārjuna | properties | quantum mechanics | quantum mechanics: collapse theor
 
 [^lahti-2023]: Lahti, P., and Pelonpää. J.-P., 2023, “An Attempt to Understand Relational Quantum Mechanics”, *International Journal of Theoretical Physics*, 62(170). doi:10.1007/s10773-023-05416-7
 
-[^ladyman-2019]: Ladyman, James, 2019, “Structural Realism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2019 edition), Edward N. Zalta (ed.), [[Layman 2007 available online](https://plato.stanford.edu/archives/fall2019/entries/structural-realism/)].
+[^ladyman-2019]: Ladyman, James, 2019, “Structural Realism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2019 edition), Edward N. Zalta (ed.), [[Layman 2007 available online](../s/structural-realism.md)].
 
 [^ladyman-2007]: Ladyman, James and Don Ross, 2007, *Every Thing Must Go: Metaphysics Naturalized*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199276196.001.0001
 
@@ -384,7 +381,7 @@ Nāgārjuna | properties | quantum mechanics | quantum mechanics: collapse theor
 
 [^strawson-1959]: Strawson, P. F., 1959, *Individuals: An Essay in Descriptive Metaphysics*, London: Methuen.
 
-[^vaidman-2018]: Vaidman, Lev, 2018, “Many-Worlds Interpretation of Quantum Mechanics”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[Vaidman 2018 available online](https://plato.stanford.edu/archives/fall2018/entries/qm-manyworlds/)>.
+[^vaidman-2018]: Vaidman, Lev, 2018, “Many-Worlds Interpretation of Quantum Mechanics”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[Vaidman 2018 available online](../q/qm-manyworlds.md)>.
 
 [^fraassen-2009]: van Fraassen, Bas C., 2009, “Rovelli’s World”, *Foundations of Physics*, 40(4): 390–417. doi:10.1007/s10701-009-9326-5 [[van Fraassen 2009 preprint available online](https://www.princeton.edu/~fraassen/articles/pdfs/Rovelli%20publ.pdf)].
 

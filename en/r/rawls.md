@@ -1,4 +1,5 @@
 # John Rawls
+
 **First published Tue Mar 25, 2008; substantive revision Wed Sep 3, 2025**
 
 *Wenar, Leif*
@@ -155,11 +156,11 @@ Rawls’s doctrine of public reason can be summarized as follows:
 
 Each of the highlighted terms in this doctrine can be further elucidated as follows:
 
-- The **public values** that citizens must be able to appeal to are the values of a political conception of justice: those related to the freedom and equality of citizens, and society as a fair system of cooperation over time. Among such public values are the freedom of religious practice, the political equality of women and of racial minorities, the efficiency of the economy, the preservation of a healthy environment, and the stability of the family (which helps the orderly reproduction of society from one generation to the next). Nonpublic values include values internal to associations like churches (e.g., that women may not hold the highest offices) or private clubs (e.g., that racial minorities can be excluded) which cannot be squared with public values such as these.
-- Similarly, citizens should be able to justify their political decisions by **public standards** of inquiry. Public standards are principles of reasoning and rules of evidence that all citizens can reasonably endorse. So citizens should not justify their political decisions by appeal to divination, or to complex and disputed economic or psychological theories. Rather, publicly acceptable standards are those that rely on common sense, on facts generally known, and on the conclusions of science that are well established and not controversial.
-- The duty to abide by public reason applies when the most **fundamental political issues** are at stake: issues such as who has the right to vote, which religions are to be tolerated, who will be eligible to own property, and what are suspect classifications for discrimination in hiring decisions. These are what Rawls calls *constitutional essentials and matters of basic justice*. Public reason applies more weakly, if at all, to less momentous political questions, for example to most laws that set rates of taxation, or that put aside public money to maintain national parks.
-- Citizens have a duty to constrain their decisions by public reason only when they engage in **certain political activities**, usually when exercising powers of public office. So judges are bound by public reason when they issue their rulings, legislators should abide by public reason when speaking and voting in the legislature, and the executive and candidates for high office should respect public reason in their public pronouncements. Significantly, Rawls says that voters should also heed public reason when they vote. All of these activities are or support exercises of political power, so (by the liberal principle of legitimacy) all must be justifiable in terms that all citizens might reasonably endorse. However, citizens are not bound by any duties of public reason when they engage in other activities, for example when they worship in church, perform on stage, pursue scientific research, send letters to the editor, or talk politics around the dinner table.
-- The duty to be able to justify one’s political decisions with public reasons is a moral duty, not a legal duty: it is a **duty of civility**. All citizens always have their full legal rights to free expression, and overstepping the bounds of public reason is never in itself a crime. Rather, citizens have a moral duty of mutual respect and civic friendship not to justify their political decisions on fundamental issues by appeal to partisan values or controversial standards of reasoning that cannot be publicly redeemed.
+* The **public values** that citizens must be able to appeal to are the values of a political conception of justice: those related to the freedom and equality of citizens, and society as a fair system of cooperation over time. Among such public values are the freedom of religious practice, the political equality of women and of racial minorities, the efficiency of the economy, the preservation of a healthy environment, and the stability of the family (which helps the orderly reproduction of society from one generation to the next). Nonpublic values include values internal to associations like churches (e.g., that women may not hold the highest offices) or private clubs (e.g., that racial minorities can be excluded) which cannot be squared with public values such as these.
+* Similarly, citizens should be able to justify their political decisions by **public standards** of inquiry. Public standards are principles of reasoning and rules of evidence that all citizens can reasonably endorse. So citizens should not justify their political decisions by appeal to divination, or to complex and disputed economic or psychological theories. Rather, publicly acceptable standards are those that rely on common sense, on facts generally known, and on the conclusions of science that are well established and not controversial.
+* The duty to abide by public reason applies when the most **fundamental political issues** are at stake: issues such as who has the right to vote, which religions are to be tolerated, who will be eligible to own property, and what are suspect classifications for discrimination in hiring decisions. These are what Rawls calls *constitutional essentials and matters of basic justice*. Public reason applies more weakly, if at all, to less momentous political questions, for example to most laws that set rates of taxation, or that put aside public money to maintain national parks.
+* Citizens have a duty to constrain their decisions by public reason only when they engage in **certain political activities**, usually when exercising powers of public office. So judges are bound by public reason when they issue their rulings, legislators should abide by public reason when speaking and voting in the legislature, and the executive and candidates for high office should respect public reason in their public pronouncements. Significantly, Rawls says that voters should also heed public reason when they vote. All of these activities are or support exercises of political power, so (by the liberal principle of legitimacy) all must be justifiable in terms that all citizens might reasonably endorse. However, citizens are not bound by any duties of public reason when they engage in other activities, for example when they worship in church, perform on stage, pursue scientific research, send letters to the editor, or talk politics around the dinner table.
+* The duty to be able to justify one’s political decisions with public reasons is a moral duty, not a legal duty: it is a **duty of civility**. All citizens always have their full legal rights to free expression, and overstepping the bounds of public reason is never in itself a crime. Rather, citizens have a moral duty of mutual respect and civic friendship not to justify their political decisions on fundamental issues by appeal to partisan values or controversial standards of reasoning that cannot be publicly redeemed.
 
 In an important proviso, Rawls adds that citizens may speak the language of their controversial comprehensive doctrines—even as public officials, and even on the most fundamental issues—so long as it can be shown that these assertions appeal to public values. So President Lincoln, for instance, could legitimately use Biblical imagery to condemn the evil of slavery, since his condemnations appealed to the public values of freedom and equality. Thus even within its limited range of application, Rawls’s doctrine of public reason is rather permissive concerning what citizens may say and do within the bounds of civility.
 
@@ -217,7 +218,7 @@ The second part of the second principle is the difference principle, which regul
 To illustrate, consider four hypothetical economic structures A–D, and the lifetime-average levels of income that these different economic structures would yield for representative members of three groups:
 
 | *Economy* | *Least-Advantaged Group* | *Middle Group* | *Most-Advantaged Group* |
-| --- | --- | --- | --- |
+| --------- | ------------------------ | -------------- | ----------------------- |
 | A | 10,000 | 10,000 | 10,000 |
 | B | 12,000 | 30,000 | 80,000 |
 | C | 30,000 | 90,000 | 150,000 |
@@ -241,11 +242,11 @@ Rawlsian citizens are not only free and equal, they are also reasonable and rati
 
 Like every theory of justice (for example those of Locke, Rousseau, and Mill), justice as fairness requires an account of citizens’ fundamental interests: what citizens need *qua* citizens. Rawls derives his account of *primary goods* from the conception of the citizen as free and equal, reasonable and rational. Primary goods are essential for developing and exercising the two moral powers, and are useful for pursuing a wide range of specific conceptions of the good life. Primary goods are these:
 
-- The basic rights and liberties;
-- Freedom of movement, and free choice among a wide range of occupations;
-- The powers of offices and positions of responsibility;
-- Income and wealth;
-- The social bases of self-respect: the recognition by social institutions that gives citizens a sense of self-worth and the confidence to carry out their plans (*JF*, 58–59).
+* The basic rights and liberties;
+* Freedom of movement, and free choice among a wide range of occupations;
+* The powers of offices and positions of responsibility;
+* Income and wealth;
+* The social bases of self-respect: the recognition by social institutions that gives citizens a sense of self-worth and the confidence to carry out their plans (*JF*, 58–59).
 
 All citizens are assumed to have fundamental interests in getting more of these primary goods, and political institutions are to evaluate how well citizens are doing according to what primary goods they have. It is equalities and inequalities of these primary goods that, Rawls claims, are of the greatest political significance.
 
@@ -271,13 +272,13 @@ The most striking feature of the original position is the *veil of ignorance*, w
 
 Behind the veil of ignorance, the informational situation of the parties that represent real citizens is as follows:
 
-- Parties do not know
-- The race, ethnicity, gender, age, income, wealth, natural endowments, comprehensive doctrine, etc. of any of the citizens in society, or to which generation in the history of the society these citizens belong;
-- The political system of the society, its class structure, economic system, or level of economic development.
-- Parties do know
-- That citizens in the society have different comprehensive doctrines and plans of life; that all citizens have interests in more primary goods;
-- That the society is under conditions of moderate scarcity: there is enough to go around, but not enough for everyone to get what they want;
-- General facts and common sense about human social life; general conclusions of science (including economics and psychology) that are uncontroversial.
+* Parties do not know
+* The race, ethnicity, gender, age, income, wealth, natural endowments, comprehensive doctrine, etc. of any of the citizens in society, or to which generation in the history of the society these citizens belong;
+* The political system of the society, its class structure, economic system, or level of economic development.
+* Parties do know
+* That citizens in the society have different comprehensive doctrines and plans of life; that all citizens have interests in more primary goods;
+* That the society is under conditions of moderate scarcity: there is enough to go around, but not enough for everyone to get what they want;
+* General facts and common sense about human social life; general conclusions of science (including economics and psychology) that are uncontroversial.
 
 The veil of ignorance situates the representatives of free and equal citizens fairly with respect to one another. No party can press for agreement on principles that will arbitrarily favor the particular citizen they represent, because no party knows the specific attributes of the citizen they represent. The situation of the parties thus embodies reasonable conditions, within which the parties can make a rational agreement. Each party tries to agree to principles that will be best for the citizen they represent (i.e., that will maximize that citizen’s share of primary goods). Since the parties are fairly situated, the agreement they reach will be fair to all actual citizens.
 
@@ -384,9 +385,9 @@ Rawls’s conception of peoples within the law of peoples parallels his concepti
 
 Rawls describes the fundamental interests of a people as follows:
 
-- Protecting its political independence, its territory, and the security of its citizens;
-- Maintaining its political and social institutions and its civic culture;
-- Securing its proper self-respect as a people, which rests on its citizens’ awareness of its history and cultural accomplishments.
+* Protecting its political independence, its territory, and the security of its citizens;
+* Maintaining its political and social institutions and its civic culture;
+* Securing its proper self-respect as a people, which rests on its citizens’ awareness of its history and cultural accomplishments.
 
 Rawls contrasts peoples with *states*. A state, Rawls says, is moved by the desires to enlarge its territory, or to convert other societies to its religion, or to enjoy the power of ruling over others, or to increase its relative economic strength. Peoples are not states, and as we will see peoples may treat societies that act like states as international outlaws.
 
@@ -473,7 +474,7 @@ Rawls’s work continues to inspire reflections on issues of contemporary intere
 ### Works by Rawls Cited in this Entry
 
 | 1971 | *A Theory of Justice* [*TJ*], Cambridge, MA: Harvard University Press. Revised edition, 1999. The page citations in this entry are to the 1971 edition. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1993 | *Political Liberalism* [*PL*], New York: Columbia University Press. Paperback edition, 1996; Second edition, 2005. |
 | 1999 | *The Law of Peoples* [*LP*], Cambridge, MA: Harvard University Press. |
 | 1999 | *Collected Papers* [*CP*], S. Freeman (ed.), Cambridge, MA: Harvard University Press. |
@@ -486,21 +487,17 @@ Rawls’s work continues to inspire reflections on issues of contemporary intere
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rawls). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rawls/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rawls&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rawls/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rawls" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rawls/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rawls&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rawls/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- H. Richardson, [“John Rawls,”](http://www.iep.utm.edu/rawls/) *Internet Encyclopedia of Philosophy*.
-- M. Nussbaum, [“The Enduring Significance of John Rawls,”](http://chronicle.com/article/The-Enduring-Significance-of/7360/) *Chronicle of Higher Education*, July 20, 2001.
-- [“Rawls at 100,”](https://www.cambridge.org/core/journals/modern-intellectual-history/forums/the-historical-rawls) *Boston Review*, Feb. 20, 2021. Essays on Rawls’s work and current affairs, and a letter from Rawls on baseball.
+* H. Richardson, [“John Rawls,”](http://www.iep.utm.edu/rawls/) *Internet Encyclopedia of Philosophy*.
+* M. Nussbaum, [“The Enduring Significance of John Rawls,”](http://chronicle.com/article/The-Enduring-Significance-of/7360/) *Chronicle of Higher Education*, July 20, 2001.
+* [“Rawls at 100,”](https://www.cambridge.org/core/journals/modern-intellectual-history/forums/the-historical-rawls) *Boston Review*, Feb. 20, 2021. Essays on Rawls’s work and current affairs, and a letter from Rawls on baseball.
 
 ## Related Entries
 
-authority | autonomy: in moral and political philosophy | character, moral | childhood, the philosophy of | civil disobedience | civil rights | communitarianism | consequentialism | constructivism: in metaethics | contractarianism | contractualism | cosmopolitanism | democracy | desert | economics [normative] and economic justice | egalitarianism | envy | equality | equality: of opportunity | ethics: deontological | feminist philosophy, interventions: liberal feminism | game theory | game theory: and ethics | impartiality | justice: as a virtue | justice: distributive | justice: intergenerational | justice: international distributive | justification, epistemic: foundationalist theories of | justification, political: public | legal obligation and authority | legitimacy, political | liberalism | liberty: positive and negative | limits of law | luck: justice and bad luck | luck: moral | moral epistemology | moral psychology: empirical approaches | nationalism | original position | pacifism | political obligation | publicity | public reason | punishment, legal | reasoning: moral | redistribution | reflective equilibrium | religion: and morality in western philosophy | religion: and political theory | rights: human | rights: of children | risk | social contract: contemporary approaches to | social institutions | social minimum [basic income] | toleration | war | world government
+[authority](../a/authority.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [character, moral](../m/moral-character.md) | [childhood, the philosophy of](../c/childhood.md) | [civil disobedience](../c/civil-disobedience.md) | [civil rights](../c/civil-rights.md) | [communitarianism](../c/communitarianism.md) | [consequentialism](../c/consequentialism.md) | [constructivism: in metaethics](../c/constructivism-metaethics.md) | [contractarianism](../c/contractarianism.md) | [contractualism](../c/contractualism.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [democracy](../d/democracy.md) | [desert](../d/desert.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [egalitarianism](../e/egalitarianism.md) | [envy](../e/envy.md) | [equality](../e/equality.md) | [equality: of opportunity](../e/equal-opportunity.md) | [ethics: deontological](../e/ethics-deontological.md) | [feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [game theory](../g/game-theory.md) | [game theory: and ethics](../g/game-ethics.md) | [impartiality](../i/impartiality.md) | [justice: as a virtue](../j/justice-virtue.md) | [justice: distributive](../j/justice-distributive.md) | [justice: intergenerational](../j/justice-intergenerational.md) | [justice: international distributive](../i/international-justice.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [justification, political: public](../j/justification-public.md) | [legal obligation and authority](../l/legal-obligation.md) | [legitimacy, political](../l/legitimacy.md) | [liberalism](../l/liberalism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [limits of law](../l/law-limits.md) | [luck: justice and bad luck](../j/justice-bad-luck.md) | [luck: moral](../m/moral-luck.md) | [moral epistemology](../m/moral-epistemology.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [nationalism](../n/nationalism.md) | [original position](../o/original-position.md) | [pacifism](../p/pacifism.md) | [political obligation](../p/political-obligation.md) | [publicity](../p/publicity.md) | [public reason](../p/public-reason.md) | [punishment, legal](../l/legal-punishment.md) | [reasoning: moral](../r/reasoning-moral.md) | [redistribution](../r/redistribution.md) | [reflective equilibrium](../r/reflective-equilibrium.md) | [religion: and morality in western philosophy](../r/religion-morality.md) | [religion: and political theory](../r/religion-politics.md) | [rights: human](../r/rights-human.md) | [rights: of children](../r/rights-children.md) | [risk](../r/risk.md) | [social contract: contemporary approaches to](../c/contractarianism-contemporary.md) | [social institutions](../s/social-institutions.md) | [social minimum \[basic income\]](../s/social-minimum.md) | [toleration](../t/toleration.md) | [war](../w/war.md) | [world government](../w/world-government.md)
 
 [^abbey-2013]: Abbey, R. (ed.), 2013, *Feminist Interpretations of John Rawls*, University Park, PA: Penn State University Press.
 

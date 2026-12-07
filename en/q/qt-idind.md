@@ -1,4 +1,5 @@
 # Identity and Individuality in Quantum Theory
+
 **First published Tue Feb 15, 2000; substantive revision Thu Feb 29, 2024**
 
 *French, Steven, Bigaj, Tomasz*
@@ -145,11 +146,7 @@ This takes us to a further possible response to the above metaphysical underdete
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qt-idind). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qt-idind/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qt-idind&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qt-idind/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qt-idind" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qt-idind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qt-idind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qt-idind/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -157,7 +154,7 @@ This takes us to a further possible response to the above metaphysical underdete
 
 ## Related Entries
 
-identity: of indiscernibles | identity: relative | physics: holism and nonseparability | quantum mechanics | structural realism
+[identity: of indiscernibles](../i/identity-indiscernible.md) | [identity: relative](../i/identity-relative.md) | [physics: holism and nonseparability](../p/physics-holism.md) | [quantum mechanics](../q/qm.md) | [structural realism](../s/structural-realism.md)
 
 ### Acknowledgments
 

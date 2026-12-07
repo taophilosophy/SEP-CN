@@ -1,4 +1,5 @@
 # Quotation
+
 **First published Sat Jul 16, 2005; substantive revision Wed Apr 19, 2023**
 
 *Cappelen, Herman, Lepore, Ernest, McKeever, Matthew*
@@ -25,12 +26,12 @@ Consider the following sentences:[^note-1]
 
 Quotation interests philosophers and linguists for various reasons, including these:
 
-- When language is used to attribute properties to language or otherwise theorize about it, a linguistic device is needed that ‘turns language on itself’. Quotation is one such device. It is our primary meta-linguistic tool and if you don’t understand quotation, then you can’t understand sentences like (1)–(4). Those who are in the business of theorizing about language are particularly interested in understanding the mechanisms that render (1)–(4) intelligible.
-- Theories of quotation address questions not just about *how* quotations refer, but also about *what* they refer to. In this regard, theories of quotation tell us what we are talking about in (1)–(4).
-- Quotation is a paradigmatic opaque context, i.e. a context in which substitution of synonymous or co-referential expressions can fail to preserve truth-value. To understand the nature of opacity you must understand how quotation functions.
-- Quotation is a device for talking about language, but it does so in a particularly tricky way: somehow quotation manages to use its referent to do (or at least to participate in) the referring. Putting quotation marks around a word creates a device that refers to that very word: ‘‘Aristotle’’ refers to ‘Aristotle’. As such, quotation is a particularly interesting referential device.
-- As with all issues in the philosophy of language, theories of quotation harbor assumptions about how best to draw the distinction between semantics and pragmatics, and they do so in a particularly illuminating way.
-- Accounting for quotation presents some interesting technical challenges in formal semantics, attempting to resolve which can shed light on our understanding of such fundamental notions as indexicality, monstrosity, and compositionality.
+* When language is used to attribute properties to language or otherwise theorize about it, a linguistic device is needed that ‘turns language on itself’. Quotation is one such device. It is our primary meta-linguistic tool and if you don’t understand quotation, then you can’t understand sentences like (1)–(4). Those who are in the business of theorizing about language are particularly interested in understanding the mechanisms that render (1)–(4) intelligible.
+* Theories of quotation address questions not just about *how* quotations refer, but also about *what* they refer to. In this regard, theories of quotation tell us what we are talking about in (1)–(4).
+* Quotation is a paradigmatic opaque context, i.e. a context in which substitution of synonymous or co-referential expressions can fail to preserve truth-value. To understand the nature of opacity you must understand how quotation functions.
+* Quotation is a device for talking about language, but it does so in a particularly tricky way: somehow quotation manages to use its referent to do (or at least to participate in) the referring. Putting quotation marks around a word creates a device that refers to that very word: ‘‘Aristotle’’ refers to ‘Aristotle’. As such, quotation is a particularly interesting referential device.
+* As with all issues in the philosophy of language, theories of quotation harbor assumptions about how best to draw the distinction between semantics and pragmatics, and they do so in a particularly illuminating way.
+* Accounting for quotation presents some interesting technical challenges in formal semantics, attempting to resolve which can shed light on our understanding of such fundamental notions as indexicality, monstrosity, and compositionality.
 
 The entry is structured as follows:
 
@@ -62,8 +63,8 @@ My name is Donald.
 
 We can see there are two problems with the syntactic characterization:
 
-- In spoken language, no obvious correlates of quotation marks exist. Spoken utterances of (6) seem often to be *un*accompanied by lexical items corresponding to ‘quote/unquote’.
-- Even if attention is restricted to written language, quotation is not invariably indicated by the use of quotation marks. Sometimes, for example, italicization is used instead, as in (7).
+* In spoken language, no obvious correlates of quotation marks exist. Spoken utterances of (6) seem often to be *un*accompanied by lexical items corresponding to ‘quote/unquote’.
+* Even if attention is restricted to written language, quotation is not invariably indicated by the use of quotation marks. Sometimes, for example, italicization is used instead, as in (7).
 
 Other devices employed as substitutes for quotation marks include bold face, indentation, and line indentation (cf. Quine 1940, pp. 23–24; Geach 1957, p. 82)[^geach-1957][^quine-1940]. There’s no clear limit on the range of distinct written options, other than that they are used as quotation marks, but this renders the syntactic characterization incomplete, and thus, unsatisfactory.
 
@@ -71,8 +72,8 @@ Other devices employed as substitutes for quotation marks include bold face, ind
 
 Another tempting strategy is to say that an expression is quoted if it is *mentioned*. There are two problems with this characterization.
 
-- Several theorists want to distinguish between mention and quotation (see Section 3.5). This definition would rule their theories out by stipulation.
-- This characterization is no clearer than the intuitive distinction between use and mention, and matters become even more complicated as soon as we do try to characterize ‘mention’ and ‘use’. Isn’t ‘bachelor’ in (4) in some sense used to refer to itself? If the response is that it is used, but not with its normal semantic value, then we are left with the challenge of defining ‘normal’ and ‘abnormal’ semantic values. That, again, leads immediately to controversy.
+* Several theorists want to distinguish between mention and quotation (see Section 3.5). This definition would rule their theories out by stipulation.
+* This characterization is no clearer than the intuitive distinction between use and mention, and matters become even more complicated as soon as we do try to characterize ‘mention’ and ‘use’. Isn’t ‘bachelor’ in (4) in some sense used to refer to itself? If the response is that it is used, but not with its normal semantic value, then we are left with the challenge of defining ‘normal’ and ‘abnormal’ semantic values. That, again, leads immediately to controversy.
 
 In order to remain as neutral as possible, we will stick with a simple identification-through-examples strategy, and emphasize that it is an open question as to how to identify the sort of linguistic devices to which the subject in (4) belongs.
 
@@ -166,9 +167,9 @@ BQ1–BQ6 play an important role because theories of quotation are attempts to a
 
 Q1. In a quotation, *what* does the referring? There are three options:
 
-- The quotation marks
-- The expression between the quotation marks
-- A complex of the expression and the quotation marks
+* The quotation marks
+* The expression between the quotation marks
+* A complex of the expression and the quotation marks
 
 Alternatively, one might hold that quotations fail to refer at all, but rather that speakers refer contingent upon the intentions with which they use an expression—with or without quotation marks.
 
@@ -320,10 +321,10 @@ That is to say, if Geach’s theory were true, the appropriate representation of
 
 In one respect the Description Theory is an immense improvement over the Proper Name Theory: it deals with no more than a finite set of basic names, thus, potentially accommodating (BQ5). In other respects, however, the theory is, by a wide consensus, not much of an improvement over the Proper Name Theory. At the basic level, the theory still treats quotations as names. So, at that level, it inherits many of the problems confronting the simpler Proper Name Theory. Some of the more obvious objections are these (again we mention only some of the most obvious ones here since the theory is not central to contemporary discussions):
 
-- At the basic level (i.e., the level of words or letters), there’s no rule for determining how to interpret and generate novel quotations (BQ3). This is so because there is no *a priori* reason to believe there are finitely many basic expressions (cf., Lepore 1999)[^lepore-1999].
-- At the basic level, it doesn’t explain the special relationship between the expression and the quotation of that expression (BQ4). It’s obvious to us that “Sam” and “Alice” do not refer to the same expression, but how can Geach explain this triviality if both are just proper names; ditto for Quine with respect to “a” and “b” (cf., Davidson 1979, p. 87)[^davidson-1979].
-- At the basic level, it fails to account for dual use and mention (BQ6). This is particularly a problem for Geach’s version. Any account, including the Proper Name Theory, according to which the semantic function of word-tokens inside quotation marks is just to refer to word-types (or some other type of linguistic entity) fails to assign correct truth-conditions to (12). In essence, it predicts that (12) is syntactically equivalent to something like ‘Quine said that quotation the phrase’, which is ungrammatical as containing a definite description where a verb phrase should be.
-- According to Davidson (1979, pp. 86–87), the Description Theory can’t explain why we can’t quantify into quotation (i.e. it fails to account for BQ2). Roughly, the thought seems to be that we can existentially generalize from (4) to ‘some word has eight letters’. But by a similar sort of reasoning, we should be able to move from (18) to ‘some letter is that such that ‘B’-‘a’-‘c’-‘h’-‘e’-‘l’-it-‘r’ has eight letters’. But clearly no such move can be made.
+* At the basic level (i.e., the level of words or letters), there’s no rule for determining how to interpret and generate novel quotations (BQ3). This is so because there is no *a priori* reason to believe there are finitely many basic expressions (cf., Lepore 1999)[^lepore-1999].
+* At the basic level, it doesn’t explain the special relationship between the expression and the quotation of that expression (BQ4). It’s obvious to us that “Sam” and “Alice” do not refer to the same expression, but how can Geach explain this triviality if both are just proper names; ditto for Quine with respect to “a” and “b” (cf., Davidson 1979, p. 87)[^davidson-1979].
+* At the basic level, it fails to account for dual use and mention (BQ6). This is particularly a problem for Geach’s version. Any account, including the Proper Name Theory, according to which the semantic function of word-tokens inside quotation marks is just to refer to word-types (or some other type of linguistic entity) fails to assign correct truth-conditions to (12). In essence, it predicts that (12) is syntactically equivalent to something like ‘Quine said that quotation the phrase’, which is ungrammatical as containing a definite description where a verb phrase should be.
+* According to Davidson (1979, pp. 86–87), the Description Theory can’t explain why we can’t quantify into quotation (i.e. it fails to account for BQ2). Roughly, the thought seems to be that we can existentially generalize from (4) to ‘some word has eight letters’. But by a similar sort of reasoning, we should be able to move from (18) to ‘some letter is that such that ‘B’-‘a’-‘c’-‘h’-‘e’-‘l’-it-‘r’ has eight letters’. But clearly no such move can be made.
 
 ### 3.3 The Demonstrative Theory of Quotation
 
@@ -587,11 +588,11 @@ Washington’s presentation of the Identity Theory is somewhat compressed—the 
 
 > The quotation as a whole is analyzed into the marks that signify quotational use of the quoted expression and the quoted expression itself used to mention an object. All expressions, even those whose standard uses are not as mentioning expressions, become mentioning expressions in quotation…a quoted expression is related to its value by identity: a quoted expression mentions itself. (Washington 1992, p. 557)[^washington-1992]
 
-There are three important components of this view:[^note-12]^{,} [^note-13]
+There are three important components of this view:[^note-12]<sup>,</sup> [^note-13]
 
-- The use of quotation marks (as in (4)) is a *derivative* phenomenon. The basic phenomenon is what Washington calls *quotational use* (Washington 1992, p. 557)[^washington-1992].
-- The primary function of quotation marks is to indicate that words are used quotationally (or mentioned) and not (merely) used with their regular extensions.
-- Quotation marks do *not* refer according to Washington; that which is doing the referring in the quotation is the expression itself, so in (2), for example, it is ‘Aristotle’, not “Aristotle” that refers to ‘Aristotle’, i.e., ‘Aristotle’ refers to itself. It refers to itself because it is being used quotationally (not with its regular extension.)
+* The use of quotation marks (as in (4)) is a *derivative* phenomenon. The basic phenomenon is what Washington calls *quotational use* (Washington 1992, p. 557)[^washington-1992].
+* The primary function of quotation marks is to indicate that words are used quotationally (or mentioned) and not (merely) used with their regular extensions.
+* Quotation marks do *not* refer according to Washington; that which is doing the referring in the quotation is the expression itself, so in (2), for example, it is ‘Aristotle’, not “Aristotle” that refers to ‘Aristotle’, i.e., ‘Aristotle’ refers to itself. It refers to itself because it is being used quotationally (not with its regular extension.)
 
 One way to get a handle on this kind of view is to consider a spoken utterance of (6)
 
@@ -615,7 +616,7 @@ First, Saka (1998, 1999, 2003)[^saka-1998][^saka-1999][^saka-2003] has developed
 
 Cats is a noun.
 
-Even though Saka agrees with Washington that quotation marks ‘announce ‘I am not (merely) using expression X; I am also mentioning it’’ (Saka 1998, p. 127)[^saka-1998], he differs from Washington in that he assigns them a genuine syntactic and semantic function (Saka, 1998, p. 128)[^saka-1998]. In this respect he incorporates components of what we above called the Disquotational Theory.[^note-14]^{,} [^note-15]
+Even though Saka agrees with Washington that quotation marks ‘announce ‘I am not (merely) using expression X; I am also mentioning it’’ (Saka 1998, p. 127)[^saka-1998], he differs from Washington in that he assigns them a genuine syntactic and semantic function (Saka, 1998, p. 128)[^saka-1998]. In this respect he incorporates components of what we above called the Disquotational Theory.[^note-14]<sup>,</sup> [^note-15]
 
 Saka’s account also differs from Washington’s in that he emphasizes that quotations are ambiguous (or indeterminate) and that what they refer to depends on the speaker’s intentions (see Saka 1998, pp. 123–4)[^saka-1998]. For further discussion of this point, see Section 5 below.
 
@@ -637,9 +638,9 @@ There’s a great deal of specific data that these theories claim to be able to 
 
 The following are additional claims made on behalf of the Use/Identity Theory (we take it to be an open question at this point whether these points are sustainable):
 
-- Whatever can be mentioned can be quoted. If new symbols and signs can be mentioned, then they can also be quoted; hence, (BQ3) is satisfied.
-- There is, on this view, often a particularly close relationship between the quoted material and the referent; sometimes it is identity, sometimes it is instantiation, etc, so in various ways we might say that (BQ4) is satisfied.
-- If our capacity for mentioning is limitless, then we have an account of how quotation can be too (i.e., we have at least the beginning of an account of (BQ1)).
+* Whatever can be mentioned can be quoted. If new symbols and signs can be mentioned, then they can also be quoted; hence, (BQ3) is satisfied.
+* There is, on this view, often a particularly close relationship between the quoted material and the referent; sometimes it is identity, sometimes it is instantiation, etc, so in various ways we might say that (BQ4) is satisfied.
+* If our capacity for mentioning is limitless, then we have an account of how quotation can be too (i.e., we have at least the beginning of an account of (BQ1)).
 
 #### 3.5.3 Weaknesses of the Use/Identity Theory
 
@@ -647,8 +648,8 @@ Discussion of the Use/Identity Theories is not yet as extensive as discussion of
 
 *Question about the Relevance of Quotational Use/Mention:* Use/Identity Theories put a great deal of weight on the idea that the semantics for quotation cannot be developed without an account of *quotational usage* (*mention* in Saka’s terminology.) There are several reasons for doubting this, two of which are these:
 
-- It is not obvious that the alleged phenomenon of mention without quotation marks is genuine. It might very well be, as mentioned in connection with Objection 3 to the Demonstrative Theory, that it is not possible to mention without using quotation marks. The cases appealed to might all turn out to be cases in which a conversational or conventional implicature is generated and where that implicature contains quotation marks. Alternatively, the quotation marks might actually be in the logical form of the sentence through some form of ellipsis. (See Garcia-Carpintero 1994 and Cappelen and Lepore 1999)[^garcia-carpintero-1994][^lepore-1999].
-- Even if we suppose that the phenomenon of mentioning without quotation marks is genuine, it is not clear why we should consider it relevant to the semantics for quotation. Suppose that you’re in the business of trying to develop a semantic theory of sentences with quotation marks. Suppose it also turns out that it is possible to talk about language by mentioning without the use of quotation marks. This might just be a different way of talking about language. An interesting phenomenon, no doubt, but not one that needs to have anything to do with the semantics for sentences containing quotation marks. It does not follow from there being a variety of ways in which language can be used to talk about language, that all of these ways are relevant to the semantics of quotation.
+* It is not obvious that the alleged phenomenon of mention without quotation marks is genuine. It might very well be, as mentioned in connection with Objection 3 to the Demonstrative Theory, that it is not possible to mention without using quotation marks. The cases appealed to might all turn out to be cases in which a conversational or conventional implicature is generated and where that implicature contains quotation marks. Alternatively, the quotation marks might actually be in the logical form of the sentence through some form of ellipsis. (See Garcia-Carpintero 1994 and Cappelen and Lepore 1999)[^garcia-carpintero-1994][^lepore-1999].
+* Even if we suppose that the phenomenon of mentioning without quotation marks is genuine, it is not clear why we should consider it relevant to the semantics for quotation. Suppose that you’re in the business of trying to develop a semantic theory of sentences with quotation marks. Suppose it also turns out that it is possible to talk about language by mentioning without the use of quotation marks. This might just be a different way of talking about language. An interesting phenomenon, no doubt, but not one that needs to have anything to do with the semantics for sentences containing quotation marks. It does not follow from there being a variety of ways in which language can be used to talk about language, that all of these ways are relevant to the semantics of quotation.
 
 *Question about the Semantics-Pragmatics Divide*: On the Use/Identity Theory, a lot of work is done by pragmatic mechanisms. The appeal to speaker intentions plays a central role on all levels of analysis. On Saka’s view, for example, what a quoted expression refers to is largely up to the speaker’s intentions (and, maybe, what’s salient in the context of utterance). A consequence of this view is that there is no guarantee, for example, that an utterance of (35) or (36) will be true:
 
@@ -700,8 +701,8 @@ Quine said that quotation ‘has a certain anomalous feature’.
 
 It is mostly agreed that this sentence puts forward the following claim: Quine said (expressed the proposition or content) that quotation has an anomalous feature, and did so by uttering the expression ‘has an anomalous feature’. This suggests two initial requirements:
 
-- An adequate theory of mixed quotation must account for the fact that the quoted material is used by the reporter to characterise the proposition that the reportee expressed.
-- It must also account for the fact that the quoted material was uttered by the reportee.
+* An adequate theory of mixed quotation must account for the fact that the quoted material is used by the reporter to characterise the proposition that the reportee expressed.
+* It must also account for the fact that the quoted material was uttered by the reportee.
 
 Let’s call these the **use requirement** and the **mention requirement**, respectively.
 
@@ -785,11 +786,11 @@ This isn’t even an exhaustive characterization. Thus it’s important to atten
 
 Running parallel to the debate about *how* quotations refer (how they manage to hook up with their semantic values) is a debate about *what* quotations refer to. One view that is widespread is that quotations are ambiguous or indeterminate. That is, one and the same quotation, e.g. “lobster” can, on this view, refer to different objects on different occasions of use, all depending on the context of utterance. Garcia-Carpintero (1994, p. 261) illustrates this kind of view and the kind of argument typically given for it. He says that “gone” can refer to any of the following:
 
-- The expression (‘ ‘gone’ is dissyllabic’);
-- Different types instantiated by the tokens (‘ ‘*gone*’ is cursive’);
-- Different types somehow related to the token (say, the graphic version of the uttered quoted material, or the spoken version of the inscribed quoted material, as in ‘ ‘gone’ sounds nice’);
-- Different tokens somehow related to the quoted token (‘What was the part of the title of the movie which, by falling down, caused the killing?—‘gone’ was’);
-- The quoted token itself (‘At least one of these words is heavier than ‘gone’ which you should imagine written in big wooden letters’);
+* The expression (‘ ‘gone’ is dissyllabic’);
+* Different types instantiated by the tokens (‘ ‘*gone*’ is cursive’);
+* Different types somehow related to the token (say, the graphic version of the uttered quoted material, or the spoken version of the inscribed quoted material, as in ‘ ‘gone’ sounds nice’);
+* Different tokens somehow related to the quoted token (‘What was the part of the title of the movie which, by falling down, caused the killing?—‘gone’ was’);
+* The quoted token itself (‘At least one of these words is heavier than ‘gone’ which you should imagine written in big wooden letters’);
 
 Others think quotation can pick out contents or concepts. Goldstein says:
 
@@ -841,7 +842,7 @@ designates only the specific expression therein depicted, containing a specific 
 
 ### 6.3 Dot Quotes
 
-Someone who uses the word ‘red’ in speaking or thinking would generally be held to be employing the same concept as a French person who uses ‘rouge’. Assuming that ‘rouge’ is a good translation of ‘red’, Sellars (1963)[^sellars-1963] thought it convenient to have a general term by which to classify words that are functional counterparts in this way. Such a term is provided by Sellars’ dot quotes. Dot-quotes form a common noun true of items in any language that play the role performed in our language by the tokens exhibited between them, so any expression that is a functional counterpart to ‘red’ can be described as a _{·}red_{·}. In Sellars’ terminology, the concept *red* is something that is common and peculiar to _{·}red_{·}s.
+Someone who uses the word ‘red’ in speaking or thinking would generally be held to be employing the same concept as a French person who uses ‘rouge’. Assuming that ‘rouge’ is a good translation of ‘red’, Sellars (1963)[^sellars-1963] thought it convenient to have a general term by which to classify words that are functional counterparts in this way. Such a term is provided by Sellars’ dot quotes. Dot-quotes form a common noun true of items in any language that play the role performed in our language by the tokens exhibited between them, so any expression that is a functional counterpart to ‘red’ can be described as a <sub>·</sub>red<sub>·</sub>. In Sellars’ terminology, the concept *red* is something that is common and peculiar to <sub>·</sub>red<sub>·</sub>s.
 
 ### 6.4 Unambiguous Quotes
 
@@ -863,11 +864,7 @@ Carnap introduced in *Logical Syntax of Language* (1937) a distinction between f
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=quotation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/quotation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=quotation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/quotation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=quotation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/quotation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=quotation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/quotation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -875,7 +872,7 @@ Carnap introduced in *Logical Syntax of Language* (1937) a distinction between f
 
 ## Related Entries
 
-Davidson, Donald | descriptions | Quine, Willard Van Orman | reference | Tarski, Alfred
+[Davidson, Donald](../d/davidson.md) | [descriptions](../d/descriptions.md) | [Quine, Willard Van Orman](../q/quine.md) | [reference](../r/reference.md) | [Tarski, Alfred](../t/tarski.md)
 
 ### Acknowledgments
 

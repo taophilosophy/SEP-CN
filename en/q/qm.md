@@ -1,4 +1,5 @@
 # Quantum Mechanics
+
 **First published Wed Nov 29, 2000; substantive revision Sat Jan 18, 2025**
 
 *Ismael, Jenann*
@@ -154,8 +155,8 @@ Four basic principles of quantum mechanics are:
 
 There are two important points to note about these two kinds of contexts:
 
-- The distinction between contexts of type 1 and 2 remains to be made out in quantum mechanical terms; nobody has managed to say in a completely satisfactory way, in the terms provided by the theory, which contexts are measurement contexts, and
-- Even if the distinction is made out, it is an open interpretive question whether there *are* contexts of type 2; i.e., it is an open interpretive question whether there are any contexts in which systems are governed by a dynamical rule *other* than Schrödinger’s equation.
+* The distinction between contexts of type 1 and 2 remains to be made out in quantum mechanical terms; nobody has managed to say in a completely satisfactory way, in the terms provided by the theory, which contexts are measurement contexts, and
+* Even if the distinction is made out, it is an open interpretive question whether there *are* contexts of type 2; i.e., it is an open interpretive question whether there are any contexts in which systems are governed by a dynamical rule *other* than Schrödinger’s equation.
 
 ## 4. Structures on Hilbert Space
 
@@ -265,19 +266,15 @@ The last three decades have been a golden age for studying foundations of quantu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qm/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qm&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qm/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Preskill, J., 1998, [Quantum Computation](http://www.theory.caltech.edu/people/preskill/ph229/index.html#lecture) (Lecture Notes for Physics 219, California Institute of Technology)
+* Preskill, J., 1998, [Quantum Computation](http://www.theory.caltech.edu/people/preskill/ph229/index.html#lecture) (Lecture Notes for Physics 219, California Institute of Technology)
 
 ## Related Entries
 
-quantum mechanics: Bohmian mechanics | quantum mechanics: collapse theories | quantum mechanics: Copenhagen interpretation of | quantum mechanics: Everettian | quantum mechanics: Kochen-Specker theorem | quantum mechanics: many-worlds interpretation of | quantum mechanics: modal interpretations of | quantum mechanics: relational | quantum mechanics: the role of decoherence in
+[quantum mechanics: Bohmian mechanics](../q/qm-bohm.md) | [quantum mechanics: collapse theories](../q/qm-collapse.md) | [quantum mechanics: Copenhagen interpretation of](../q/qm-copenhagen.md) | [quantum mechanics: Everettian](../q/qm-everett.md) | [quantum mechanics: Kochen-Specker theorem](../k/kochen-specker.md) | [quantum mechanics: many-worlds interpretation of](../q/qm-manyworlds.md) | [quantum mechanics: modal interpretations of](../q/qm-modal.md) | [quantum mechanics: relational](../q/qm-relational.md) | [quantum mechanics: the role of decoherence in](../q/qm-decoherence.md)
 
 ## Notes（原文脚注）
 

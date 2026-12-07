@@ -1,4 +1,5 @@
 # Children’s Rights
+
 **First published Wed Oct 16, 2002; substantive revision Tue Jan 24, 2023**
 
 *Archard, David William*
@@ -9,13 +10,13 @@ One very obvious way in which this issue of what distinguishes children from adu
 
 However, it is normal to distinguish between ‘positive’ rights, those that are recognised in law, and ‘moral’ rights, those that are recognised by some moral theory. That children have ‘positive’ rights does not then settle the question of whether they do or should have moral rights. Nevertheless, there are at least good political reasons why one might think that the UNCRC provides an exemplary statement—in the language of positive rights—of how children should be treated and regarded. The idea of children as rights holders has been subject to different kinds of philosophical criticism. There has also been philosophical consideration of what kinds of rights children have if they do have any rights at all. The various debates shed invaluable light on both the nature and value of rights, and on the moral status of children.
 
-The question of how the putative rights of children stand in relation to the rights of those adults who, arguably, have rights over children broaches the issues of parental rights and responsibilities which is not discussed here. (See the entry on procreation and parenthood.)
+The question of how the putative rights of children stand in relation to the rights of those adults who, arguably, have rights over children broaches the issues of parental rights and responsibilities which is not discussed here. (See the entry on [procreation and parenthood](../p/parenthood.md).)
 
 ## 1. Children and Rights
 
 In the background of any consideration of children and rights are two matters: what counts as a child, and what is to be understood as capacity. The latter arises inasmuch as the question of whether children have rights and, if so, which ones normally turns on whether they have the relevant capacity.
 
-What counts as a child and how we should understand ‘childhood’ are interesting philosophical questions. They are considered at length in Part I of Archard (2015)[^archard-2015][^archard-2015-2]. (See also the entry on childhood.) We may usefully distinguish a concept from a conception of the child as follows: ‘to have a concept of “childhood” is to recognise that children differ interestingly from adults; to have a conception of childhood is to have a view of what those interesting differences are’ (Archard 2015, 32)[^archard-2015][^archard-2015-2]. Having made this distinction we should recognise that conceptions of childhood vary across time and cultures. Moreover, conceptions of childhood may beg normative questions of why children have a different moral status to adults. In what follows a child is understood simply as a human being at a certain chronological stage of development. For instance, Article 1 of the United Nations Convention defines a child as any human being below the age of eighteen years ‘unless,’ it adds, ‘under the law applicable to the child, majority is attained earlier’ (United Nations 1989; Archard and Tobin 2019)[^united-1989].
+What counts as a child and how we should understand ‘childhood’ are interesting philosophical questions. They are considered at length in Part I of Archard (2015)[^archard-2015][^archard-2015-2]. (See also the entry on [childhood](../c/childhood.md).) We may usefully distinguish a concept from a conception of the child as follows: ‘to have a concept of “childhood” is to recognise that children differ interestingly from adults; to have a conception of childhood is to have a view of what those interesting differences are’ (Archard 2015, 32)[^archard-2015][^archard-2015-2]. Having made this distinction we should recognise that conceptions of childhood vary across time and cultures. Moreover, conceptions of childhood may beg normative questions of why children have a different moral status to adults. In what follows a child is understood simply as a human being at a certain chronological stage of development. For instance, Article 1 of the United Nations Convention defines a child as any human being below the age of eighteen years ‘unless,’ it adds, ‘under the law applicable to the child, majority is attained earlier’ (United Nations 1989; Archard and Tobin 2019)[^united-1989].
 
 The concept of capacity is relevant to questions both of which theory of rights is correct as well as to which rights children might have. Other terms such as ‘competence’ and ‘ability’ are often used as if they were equivalent to ‘capacity’. However, it is important to be clear how ‘capacity’ is used (Cowden 2012)[^cowden-2012]. Here it is used as a dispositional concept. Someone has the capacity to do X if they could do X given the opportunity and in the appropriate circumstances. It is to be distinguished from an occurrent ability or competence to do X. Thus, a mature rational adult has the capacity to make autonomous choices, but may be temporarily unable to choose autonomously because, for instance, on this occasion their mind is disturbed, or their will is overborne. The notion of a child’s capacity should not be understood as meaning that they have it inasmuch as they would be able as an adult to do certain things. Nevertheless, the distinct claim – that allowing a child at some age to exercise a given right would encourage the acquisition of the qualifying capacity that is otherwise lacked – should be acknowledged and given due weight.
 
@@ -259,21 +260,17 @@ The best-interest principle with all its problems of interpretation sits oddly a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rights-children). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rights-children/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rights-children&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rights-children/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rights-children" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rights-children/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rights-children&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rights-children/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Children’s Rights](http://www.hrw.org/en/children), at Human Rights Watch.
-- [Children’s Rights](http://topics.law.cornell.edu/wex/Childrens_rights), maintained by the Legal Information Institute (Cornell Law School)
-- [Convention on the Rights of the Child](http://www.unicef.org/crc/), at the UNICEF web site.
+* [Children’s Rights](http://www.hrw.org/en/children), at Human Rights Watch.
+* [Children’s Rights](http://topics.law.cornell.edu/wex/Childrens_rights), maintained by the Legal Information Institute (Cornell Law School)
+* [Convention on the Rights of the Child](http://www.unicef.org/crc/), at the UNICEF web site.
 
 ## Related Entries
 
-advance directives | autonomy: in moral and political philosophy | childhood, the philosophy of | feminist philosophy, topics: perspectives on reproduction and the family | parenthood and procreation | rights
+[advance directives](../a/advance-directives.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [childhood, the philosophy of](../c/childhood.md) | [feminist philosophy, topics: perspectives on reproduction and the family](../f/feminism-family.md) | [parenthood and procreation](../p/parenthood.md) | [rights](../r/rights.md)
 
 [^alston-1994]: Alston, P. (ed.), 1994, *The Best Interests of the Child: Reconciling Culture and Human Rights*, Oxford: Clarendon Press.
 

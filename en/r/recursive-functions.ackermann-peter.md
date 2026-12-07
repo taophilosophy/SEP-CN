@@ -2,7 +2,7 @@
 
 > （《recursive-functions》词条补充材料，源：plato.stanford.edu/entries/recursive-functions/ackermann-peter.html）
 
-#### Supplement to Recursive Functions
+## Supplement to Recursive Functions
 
 ## History of the Ackermann and Péter functions
 
@@ -71,7 +71,6 @@ Nested recursion was introduced by Péter (1935) and is considered in relation t
 $$\begin{align} f(0,y) & = g(y) \\ \nonumber f(x + 1, 0) & = j(x, f(x,k)) \\ \nonumber f(x+1, y + 1) & = h(x,y,f(x+1,y), f(x,j(x,y,f(x +1,y))))\\ \end{align} $$
 
 for a fixed but arbitrary $k$. But again this scheme on its own does not necessarily lead out of the class of primitive recursive functions. In fact Péter (1956) shows that if $g$, $h$ and $j$ are primitive recursive, and $f(x,u) \leq r(x,u)$ where $r$ is also primitive recursive and $u$ is calculated by means of $j(x,y,f(x +1,y)$), then $f$ is also primitive recursive (see also 1967: 10).
-
 
 ## Notes（原文脚注，引自主文）
 

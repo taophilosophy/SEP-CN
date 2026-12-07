@@ -2,7 +2,7 @@
 
 > （《ryle》词条补充材料，源：plato.stanford.edu/entries/ryle/knowing-how.html）
 
-#### Supplement to Gilbert Ryle
+## Supplement to Gilbert Ryle
 
 ## Some Problems in Contemporary Work on Knowing-How and Knowing-That
 
@@ -22,7 +22,6 @@ In sum, Ryle does indeed deny that intelligence requires the apprehension of tru
 
 But these, like most natural language expressions, are not names: they do not pick out or refer to anything. They are more akin to tools, employed for various purposes, with different situation-dependent inflections of meaning and, indeed, interchangeable in many contexts. My puppy, Rasteau, has learned, within a few days, to sit and stay when commanded. Does he know that he should sit down when commanded? But is that not what I just said—in other words? Does he know how to sit down when commanded? Yes; did I not say so—using a slightly different expression? Should I attribute to him two kinds of knowledge? The dog?? Yet this ordinary, unremarkable interchangeability of expressions is taken by philosophers to show that ‘factual’ knowledge—understood as the grasp of true propositions—accompanies, or is prior to, abilities acquired by training and drill. Nobody would think, however, to attribute to Rasteau the apprehension of a ‘proposition’ or ‘truth’. Why should this be different for my husband, John? How would the apprehension of a truth, or the grasp of a proposition add to, explain, or elucidate my claim that John knows, for example, how to clean up after the dog? Or that it is his turn? John, unlike Rasteau, has the ability to learn by following diagrams, symbols, propositions written down in books or the instructions I give, and later to teach, and to justify, if needed, the moves he makes in his cleaning-up-after-the-dog practice. Rasteau can follow—through training, drill, reward, and correction—simple commands. Eventually, it is to be hoped, the dog (perhaps even the husband) will engage in these respective behaviors automatically. In Ryle’s technical sense, Rasteau will know how to behave properly. But no one should doubt that Rasteau knows both how to sit and that he should sit when I so command. In natural language, in this context, these say the same thing. Thus, when Ryle contrasts ‘knowledge-that’ and ‘knowledge-how’ he employs the expressions in a technical sense: specially tailored for the particular view he wishes to rebut: viz., that intelligence requires the apprehension of truths, or effects of operations upon them. Attempting to chart the way the expressions figure in ordinary discourse, without acknowledging Ryle’s introduction of a special, technical context when he employs them will get us nowhere.[^note-19] No wonder there is no agreement as to which is logically prior: unless a special use is introduced, they are often ways of saying the same thing.
 
-
 ## Notes（原文脚注，引自主文）
 
 [^note-15]: 15\. For a recent statement of the doctrine that (it is argued here) Ryle dismisses, consider the opening words of Stanley (2011a, 207): “Propositional knowledge is the knowledge attributed by sentences of the form ‘x knows that p’.”
@@ -36,7 +35,7 @@ But these, like most natural language expressions, are not names: they do not pi
 [^note-18]: 18\. For the contrasting view, consider the interpretation of Bengson and Moffett (*ibid*., 7) of Ryle’s view of Intellectualism as follows:
 
 > As suggested by [the] quotation from Ryle [“there are many activities which directly display qualities of mind which are neither intellectual operations nor yet effects of intellectual operations”], intellectualism can be understood as the conjunction of two theses, the first of which concerns the aforementioned states of Intelligence and the second of which concerns the relation between these states and action (the exercise of Intelligence):
-
+>
 > [I_{MIND}] A state σ is a state of Intelligence if and only if σ is or involves[…] a certain type of internal state of engaging propositional content.
 >
 > [I_{ACTION}] An individual x exercises a state of Intelligence in performing an action φ (i.e., x φ-s Intelligently) if and only if x φ-s and x has some state σ such that (i) σ is or involves a certain type of internal state of engaging propositional content and (ii) σ is appropriately causally (or otherwise explanatorily[…]) related to the production of φ.

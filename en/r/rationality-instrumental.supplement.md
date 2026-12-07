@@ -2,7 +2,7 @@
 
 > （《rationality-instrumental》词条补充材料，源：plato.stanford.edu/entries/rationality-instrumental/supplement.html）
 
-#### Supplement to Instrumental Rationality
+## Supplement to Instrumental Rationality
 
 ## Problems for Wide-Scoping
 

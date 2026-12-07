@@ -1,4 +1,5 @@
 # The Epistemology of Religion
+
 **First published Wed Apr 23, 1997; substantive revision Sun Oct 26, 2025**
 
 *Forrest, Peter*
@@ -121,21 +122,17 @@ Recent epistemology of religion may be interpreted as the rejection of the hegem
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religion-epistemology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/religion-epistemology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=religion-epistemology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/religion-epistemology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religion-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/religion-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=religion-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/religion-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Religious Disagreement](http://www.iep.utm.edu/r/relig-disa.htm), entry by John Pittard in the *Internet Encyclopedia of Philosophy*.
+* [Religious Disagreement](http://www.iep.utm.edu/r/relig-disa.htm), entry by John Pittard in the *Internet Encyclopedia of Philosophy*.
 
-- [Religious Epistemology](http://www.iep.utm.edu/r/relig-ep.htm), entry by Kelly James Clark in the *Internet Encyclopedia of Philosophy*.
+* [Religious Epistemology](http://www.iep.utm.edu/r/relig-ep.htm), entry by Kelly James Clark in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-atheism and agnosticism | fideism | miracles | Pascal’s wager | probability, interpretations of | religion: and science | religion: phenomenology of | religion: philosophy of | religious commitment and reason | religious diversity | Wittgenstein, Ludwig
+[atheism and agnosticism](../a/atheism-agnosticism.md) | [fideism](../f/fideism.md) | [miracles](../m/miracles.md) | [Pascal’s wager](../p/pascal-wager.md) | [probability, interpretations of](../p/probability-interpret.md) | [religion: and science](../r/religion-science.md) | [religion: phenomenology of](../p/phenomenology-religion.md) | [religion: philosophy of](../p/philosophy-religion.md) | [religious commitment and reason](../r/religious-commitment-reason.md) | [religious diversity](../r/religious-pluralism.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 [^alston-1991]: Alston, William P., 1991, *Perceiving God: The Epistemology of Religious Experience*, Ithaca: Cornell University Press.
 

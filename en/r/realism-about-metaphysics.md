@@ -1,4 +1,5 @@
 # Realism and Anti-Realism about Metaphysics
+
 **First published Mon Feb 10, 2025**
 
 *Balaguer, Mark*
@@ -141,7 +142,7 @@ We *could* proceed in this way—defining ‘merely verbal debate’ in terms of
 
 #### 2.2.2 Mere-Verbalism About Metaphysical Questions
 
-In this section, we’ll articulate a kind of mere-verbalism that one can endorse of a metaphysical question. We’ll focus on *the temporal-ontology question*—i.e., the question of whether past and future objects exist—and to make things easy, we’ll assume that either (a) past and future objects *both* exist or (b) *neither* of them exist.[^note-9] Given this simplifying assumption, the temporal-ontology question is equivalent to the question of whether *presentism* or *eternalism* is true—where, roughly speaking, *presentism* is the view that only present objects exist, and *eternalism* is the view that past, present, and future objects all exist.[^note-10] (For more precise definitions of presentism and eternalism, see the entries on time and presentism.)
+In this section, we’ll articulate a kind of mere-verbalism that one can endorse of a metaphysical question. We’ll focus on *the temporal-ontology question*—i.e., the question of whether past and future objects exist—and to make things easy, we’ll assume that either (a) past and future objects *both* exist or (b) *neither* of them exist.[^note-9] Given this simplifying assumption, the temporal-ontology question is equivalent to the question of whether *presentism* or *eternalism* is true—where, roughly speaking, *presentism* is the view that only present objects exist, and *eternalism* is the view that past, present, and future objects all exist.[^note-10] (For more precise definitions of presentism and eternalism, see the entries on [time](../t/time.md) and [presentism](../p/presentism.md).)
 
 We can think of the temporal-ontology question as being about the truth values of sentences like the following:
 
@@ -163,9 +164,9 @@ Now, of course, you might doubt that this view is true; in particular, you might
 
 But while View *V* isn’t an anti-realist view, it’s easy to define a kind of mere-verbalism that *is* a kind of anti-realism. To get at this kind of view, we need to define three more kinds of debates, in addition to merely verbal debates:
 
-- A *debate about meaning* is a debate about the truth value of a sentence of the form ‘Word *W* means *X* in language *L*’ (or ‘In *L*, the sentence *S* is true if and only if *p*’, or something along these lines). (So, e.g., if we got into a debate about what the word ‘martini’ means in folk English, we would be having a debate about meaning.)
-- A *conceptual-engineering debate* (or an *ameliorative* debate) is a debate about the truth value of a sentence of the form ‘We *should* use word *W* to mean *X*’ (or ‘We should employ a language in which the sentence *S* is true iff *p*’, or something along these lines). (So, e.g., if we got into a debate about how we *should* use ‘martini’ in our language, we would be having a conceptual-engineering debate (or an ameliorative debate).)[^note-11]
-- A *non-verbal debate* is a debate that’s neither merely verbal nor about meaning nor a conceptual-engineering debate.
+* A *debate about meaning* is a debate about the truth value of a sentence of the form ‘Word *W* means *X* in language *L*’ (or ‘In *L*, the sentence *S* is true if and only if *p*’, or something along these lines). (So, e.g., if we got into a debate about what the word ‘martini’ means in folk English, we would be having a debate about meaning.)
+* A *conceptual-engineering debate* (or an *ameliorative* debate) is a debate about the truth value of a sentence of the form ‘We *should* use word *W* to mean *X*’ (or ‘We should employ a language in which the sentence *S* is true iff *p*’, or something along these lines). (So, e.g., if we got into a debate about how we *should* use ‘martini’ in our language, we would be having a conceptual-engineering debate (or an ameliorative debate).)[^note-11]
+* A *non-verbal debate* is a debate that’s neither merely verbal nor about meaning nor a conceptual-engineering debate.
 
 Given these definitions, we can define mere-verbalism as follows:
 
@@ -175,8 +176,8 @@ Unlike View *V*, mere-verbalism about MQ involves a *critique* of MQ—it entail
 
 But you might wonder how a mere-verbalist view could be true; you might wonder how it could be the case that there’s no non-verbal debate to be had about a metaphysical question. To see how this could be the case, let’s start with the following two definitions:
 
-- Let’s say that a language *L* is *initially relevant* to a metaphysical question MQ just in case it’s at least initially plausible that *L* is a language that matters vis-à-vis MQ.
-- And let’s say that *L* *matters vis-à-vis MQ* just in case it’s the language (or one of the languages) that the relevant people do speak or should speak in trying to answer MQ.[^note-14] (The language that these people *do* speak might be the relevant *public* language (e.g., *English*); or it might be a special language (which we might call *“Ontologese”*) that’s spoken by the philosophers who are actually debating MQ in print.)
+* Let’s say that a language *L* is *initially relevant* to a metaphysical question MQ just in case it’s at least initially plausible that *L* is a language that matters vis-à-vis MQ.
+* And let’s say that *L* *matters vis-à-vis MQ* just in case it’s the language (or one of the languages) that the relevant people do speak or should speak in trying to answer MQ.[^note-14] (The language that these people *do* speak might be the relevant *public* language (e.g., *English*); or it might be a special language (which we might call *“Ontologese”*) that’s spoken by the philosophers who are actually debating MQ in print.)
 
 Given these definitions, we can define the following kind of view:
 
@@ -358,7 +359,7 @@ Intuitively, it seems that pairs of theories—or, more importantly, pairs of *u
 
 This entry has been focused on *local* kinds of anti-realism—i.e., on anti-realist views of *specific* metaphysical questions, like the abstract-object question and the composite-object question. But it’s important to note that there are also some more global anti-realist views in the literature. As was pointed out at the start of the entry, Wittgenstein (1921, 1953)[^wittgenstein-1921][^wittgenstein-1953] and the logical positivists (e.g., the early Carnap 1928, 1934)[^carnap-1928][^carnap-1934] offered very general critiques of metaphysics. But those critiques are largely believed to have failed for a variety of reasons. Perhaps the most important reason is that these views are thought to be *self-refuting*; in other words, the arguments that these philosophers gave against metaphysics seemed to refute their own anti-metaphysical views.
 
-We won’t consider the critiques of Wittgenstein and the logical positivists—for more on their views, see the entries on Ludwig Wittgenstein and logical empiricism[^note-26]—but in this section, we will briefly consider some critiques of metaphysics that have been put forward recently that are more general than the local sorts of critiques considered in section 2.
+We won’t consider the critiques of Wittgenstein and the logical positivists—for more on their views, see the entries on [Ludwig Wittgenstein](../w/wittgenstein.md) and [logical empiricism](../l/logical-empiricism.md)[^note-26]—but in this section, we will briefly consider some critiques of metaphysics that have been put forward recently that are more general than the local sorts of critiques considered in section 2.
 
 One sort of view here might be called *global anti-metaphysical scientism*. Views of this kind say that we can get all the metaphysics that we need from science, or that we shouldn’t endorse any metaphysical claims that go beyond what the sciences say, or something along these lines. (Views in this general vicinity have been endorsed by van Fraassen (2002)[^fraassen-2002], Maudlin (2007)[^maudlin-2007], and Ismael (2013)[^ismael-2013]. Ladyman and Ross (2007) endorse a similar view; they argue that the only legitimate kind of metaphysics is aimed at explaining how multiple scientific theories can be *unified*.)
 
@@ -384,19 +385,15 @@ It’s less obvious, however, that advocates of global anti-metaphysical scienti
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-about-metaphysics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/realism-about-metaphysics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=realism-about-metaphysics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/realism-about-metaphysics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-about-metaphysics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/realism-about-metaphysics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=realism-about-metaphysics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/realism-about-metaphysics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Metametaphysics](https://www.oxfordbibliographies.com/display/document/obo-9780195396577/obo-9780195396577-0217.xml), Oxford Bibliographies
+* [Metametaphysics](https://www.oxfordbibliographies.com/display/document/obo-9780195396577/obo-9780195396577-0217.xml), Oxford Bibliographies
 
 ## Related Entries
 
-abstract objects | empiricism: logical | Platonism: in metaphysics | presentism | time | Wittgenstein, Ludwig
+[abstract objects](../a/abstract-objects.md) | [empiricism: logical](../l/logical-empiricism.md) | [Platonism: in metaphysics](../p/platonism.md) | [presentism](../p/presentism.md) | [time](../t/time.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ## Notes（原文脚注）
 
@@ -410,7 +407,7 @@ abstract objects | empiricism: logical | Platonism: in metaphysics | presentism 
 
 [^note-5]: Views of this general kind have been endorsed by Kelly (2008)[^kelly-2008] and Fine (2009)[^fine-2009]. And for nearby views, see Markosian (1998)[^markosian-1998] and Korman (2015)[^korman-2015].
 
-[^note-6]: There are various ways to define ‘abstract object’. E.g., in contrast with the definition given in the text, one might claim that abstract objects must be *non-causal*. None of the claims in this entry will depend in any important way on how exactly we define ‘abstract object’. For more on this, see the entries on abstract objects and Platonism in metaphysics.
+[^note-6]: There are various ways to define ‘abstract object’. E.g., in contrast with the definition given in the text, one might claim that abstract objects must be *non-causal*. None of the claims in this entry will depend in any important way on how exactly we define ‘abstract object’. For more on this, see the entries on [abstract objects](../a/abstract-objects.md) and [Platonism in metaphysics](../p/platonism.md).
 
 [^note-7]: For an argument for this sort of semantic externalism, see Burge 1979.
 

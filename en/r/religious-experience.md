@@ -1,4 +1,5 @@
 # Religious Experience
+
 **First published Tue Nov 8, 2011; substantive revision Fri Aug 26, 2022**
 
 *Webb, Mark*
@@ -69,19 +70,15 @@ All of the same epistemological problems that arise for theism will also arise f
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religious-experience). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/religious-experience/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=religious-experience&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/religious-experience/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religious-experience" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/religious-experience/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=religious-experience&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/religious-experience/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Religious Experience Resources](http://people.bu.edu/wwildman/relexp/), by Wesley Wildman, Boston University.
+* [Religious Experience Resources](http://people.bu.edu/wwildman/relexp/), by Wesley Wildman, Boston University.
 
 ## Related Entries
 
-empiricism: logical | hiddenness of God | James, William | mysticism | perception: epistemological problems of | religion: epistemology of | religious diversity | testimony: epistemological problems of
+[empiricism: logical](../l/logical-empiricism.md) | [hiddenness of God](../d/divine-hiddenness.md) | [James, William](../j/james.md) | [mysticism](../m/mysticism.md) | [perception: epistemological problems of](../p/perception-episprob.md) | [religion: epistemology of](../r/religion-epistemology.md) | [religious diversity](../r/religious-pluralism.md) | [testimony: epistemological problems of](../t/testimony-episprob.md)
 
 [^alston-1991]: Alston, William P., 1991. *Perceiving God*, Ithaca: Cornell University Press.
 

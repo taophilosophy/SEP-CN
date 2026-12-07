@@ -1,4 +1,5 @@
 # Jean Jacques Rousseau
+
 **First published Mon Sep 27, 2010; substantive revision Fri Apr 21, 2023**
 
 *Bertram, Christopher*
@@ -135,20 +136,16 @@ Accessible English translations of major works include:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rousseau). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rousseau/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rousseau&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rousseau/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rousseau" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rousseau/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rousseau&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rousseau/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Rousseau Association](http://www.rousseauassociation.org/).
-- [Société Jean-Jacques Rousseau](http://www.sjjr.ch/).
+* [Rousseau Association](http://www.rousseauassociation.org/).
+* [Société Jean-Jacques Rousseau](http://www.sjjr.ch/).
 
 ## Related Entries
 
-civic education | democracy | education, philosophy of | emotion: 17th and 18th century theories of | Hobbes, Thomas: moral and political philosophy | Kant, Immanuel: social and political philosophy | legitimacy, political | Rawls, John | toleration
+[civic education](../c/civic-education.md) | [democracy](../d/democracy.md) | [education, philosophy of](../e/education-philosophy.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [legitimacy, political](../l/legitimacy.md) | [Rawls, John](../r/rawls.md) | [toleration](../t/toleration.md)
 
 ### Acknowledgments
 

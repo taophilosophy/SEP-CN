@@ -1,4 +1,5 @@
 # Rationalism vs. Empiricism
+
 **First published Thu Aug 19, 2004; substantive revision Thu Sep 2, 2021**
 
 *Markie, Peter, Folescu, M.*
@@ -211,11 +212,7 @@ Like philosophical debates generally, the rationalist/empiricist debate ultimate
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationalism-empiricism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rationalism-empiricism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rationalism-empiricism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rationalism-empiricism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationalism-empiricism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rationalism-empiricism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rationalism-empiricism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rationalism-empiricism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -223,7 +220,7 @@ Like philosophical debates generally, the rationalist/empiricist debate ultimate
 
 ## Related Entries
 
-analytic/synthetic distinction | *a priori* justification and knowledge | Ayer, Alfred Jules | Berkeley, George | concepts | Descartes, René | Descartes, René: theory of ideas | epistemology | Hume, David | innate/acquired distinction | innateness: and language | innateness: historical controversies | justification, epistemic: foundationalist theories of | Kant, Immanuel | knowledge: analysis of | Leibniz, Gottfried Wilhelm | Locke, John | Plato | Quine, Willard Van Orman | reliabilist epistemology | skepticism | Spinoza, Baruch
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [*a priori* justification and knowledge](../a/apriori.md) | [Ayer, Alfred Jules](../a/ayer.md) | [Berkeley, George](../b/berkeley.md) | [concepts](../c/concepts.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: theory of ideas](../d/descartes-ideas.md) | [epistemology](../e/epistemology.md) | [Hume, David](../h/hume.md) | [innate/acquired distinction](../i/innate-acquired.md) | [innateness: and language](../i/innateness-language.md) | [innateness: historical controversies](../i/innateness-history.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [Kant, Immanuel](../k/kant.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Locke, John](../l/locke.md) | [Plato](../p/plato.md) | [Quine, Willard Van Orman](../q/quine.md) | [reliabilist epistemology](../r/reliabilism.md) | [skepticism](../s/skepticism.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^adams-1975]: Adams, R., 1975, “Where Do Our Ideas Come From? Descartes vs Locke”, reprinted in Stitch S. (ed.) *Innate Ideas*, Berkeley, CA: California University Press.
 

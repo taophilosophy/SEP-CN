@@ -1,4 +1,5 @@
 # The Consistent Histories Approach to Quantum Mechanics
+
 **First published Thu Aug 7, 2014; substantive revision Wed Jun 19, 2024**
 
 *Griffiths, Robert B.*
@@ -105,10 +106,10 @@ The concept of a framework and the single framework extends to quantum histories
 
 It is convenient to summarize the single framework rule as a set of four basic principles:
 
-- R1. Liberty. The physicist is free to employ as many frameworks as desired when constructing descriptions of a particular quantum system, provided the principle R3 below is strictly observed.
-- R2. Equality. No framework is more fundamental than any other; in particular, there is no “true” framework, no framework that is “singled out by nature”.
-- R3. Incompatibility. Incompatible frameworks are *never* to be combined into a single quantum description. A (perhaps probabilistic) reasoning process starting from assumptions (or data) and leading to conclusions must be carried out using a *single* framework.
-- R4. Utility. Some frameworks are more useful than others for answering particular questions about a quantum system.
+* R1. Liberty. The physicist is free to employ as many frameworks as desired when constructing descriptions of a particular quantum system, provided the principle R3 below is strictly observed.
+* R2. Equality. No framework is more fundamental than any other; in particular, there is no “true” framework, no framework that is “singled out by nature”.
+* R3. Incompatibility. Incompatible frameworks are *never* to be combined into a single quantum description. A (perhaps probabilistic) reasoning process starting from assumptions (or data) and leading to conclusions must be carried out using a *single* framework.
+* R4. Utility. Some frameworks are more useful than others for answering particular questions about a quantum system.
 
 A typical quantum reasoning process employing these principles contains the following steps. It begins with some *initial data*, which may reflect some knowledge of the system under discussion or may be purely hypothetical. Here “initial” refers to the beginning of a logical argument, not necessarily to the initial state of a quantum system, though the latter is often included in the initial data. These data must then be expressed in appropriate quantum terms as some sort of property or properties, subspaces of an appropriate Hilbert space, all belonging to a *single* framework, principle R3. Then as the argument proceeds this initial framework or PDI can be refined in various ways, some of which may be incompatible with others. The physicist (or anyone) carrying out this reasoning process is free to use (R1 and R2) any refinement in order to draw conclusions, but conclusions drawn from different incompatible frameworks cannot be combined, R3, as this leads to paradoxes. It is utility, R4, which guides the choice of a framework; from a fundamental point of view all frameworks are equally good.
 
@@ -222,8 +223,8 @@ Further advances in relating classical to quantum physics will likely depend upo
 
 The principles discussed above provide a resolution of the *measurement problem* of quantum foundations: that is, how to analyze the measurement process itself in fully quantum mechanical terms. A measurement of the sort considered here consists of an *amplification* of some microscopic quantum property so that the result—traditionally referred to as the position of a pointer—is visible to the naked eye, or at least is in a form which can be recorded in a (classical) computer memory: thus something quasiclassical, §5. Understanding measurements in this way gives rise to two somewhat distinct problems:
 
-- MP1: How can the *macroscopic outcome* of the measurement (the pointer position) be described in quantum terms?
-- MP2: How is this outcome related to the earlier *microscopic property* the apparatus was designed to measure? In particular, does knowing the outcome make it possible for the experimenter to infer its earlier microscopic quantum cause?
+* MP1: How can the *macroscopic outcome* of the measurement (the pointer position) be described in quantum terms?
+* MP2: How is this outcome related to the earlier *microscopic property* the apparatus was designed to measure? In particular, does knowing the outcome make it possible for the experimenter to infer its earlier microscopic quantum cause?
 
 ### 6.2 Measurement Model
 
@@ -511,19 +512,15 @@ Abandoning unicity is certainly a radical proposal, which can only be justified 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-consistent-histories). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qm-consistent-histories/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qm-consistent-histories&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qm-consistent-histories/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-consistent-histories" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm-consistent-histories/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm-consistent-histories&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm-consistent-histories/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Consistent Histories Home Page](http://quantum.phys.cmu.edu/CHS/histories.html), maintained by Vlad Gheorghiu, Carnegie Mellon.
+* [Consistent Histories Home Page](http://quantum.phys.cmu.edu/CHS/histories.html), maintained by Vlad Gheorghiu, Carnegie Mellon.
 
 ## Related Entries
 
-Bell’s Theorem | quantum mechanics: the role of decoherence in | quantum theory: philosophical issues in | quantum theory: quantum logic and probability theory | quantum theory: the Einstein-Podolsky-Rosen argument in
+[Bell’s Theorem](../b/bell-theorem.md) | [quantum mechanics: the role of decoherence in](../q/qm-decoherence.md) | [quantum theory: philosophical issues in](../q/qt-issues.md) | [quantum theory: quantum logic and probability theory](../q/qt-quantlog.md) | [quantum theory: the Einstein-Podolsky-Rosen argument in](../q/qt-epr.md)
 
 [^adler-2003]: Adler, Stephen L., 2003, “Why Decoherence Has Not Solved the Measurement Problem: A Response to P.W. Anderson”, *Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of Modern Physics*, 34(1): 135–142. doi:10.1016/S1355-2198(02)00086-2
 

@@ -1,4 +1,5 @@
 # Revolution
+
 **First published Mon Aug 21, 2017; substantive revision Fri Jan 20, 2023**
 
 *Buchanan, Allen, Motchoulski, Alexander*
@@ -45,7 +46,7 @@ By way of summary and as a broad generalization, it is fair to say that at least
 
 ## 3. Revolutionary *Jus ad Bellum*
 
-Contemporary just war theory provides a sophisticated framework for assessing the morality of political revolution (see the entry on war). Just war theory is relevant because revolutions typically involve the large-scale use of force, both by revolutionaries and by the regime that attempts to thwart their efforts. Locke’s argument in support of revolution has already illustrated this connection between revolution and just war because he conceives of revolution as an act of *collective* self-defense against usurpers of legitimate political power.
+Contemporary just war theory provides a sophisticated framework for assessing the morality of political revolution (see the entry on [war](../w/war.md)). Just war theory is relevant because revolutions typically involve the large-scale use of force, both by revolutionaries and by the regime that attempts to thwart their efforts. Locke’s argument in support of revolution has already illustrated this connection between revolution and just war because he conceives of revolution as an act of *collective* self-defense against usurpers of legitimate political power.
 
 In this section, then, we will examine how the satisfaction of typical *jus ad bellum* standards faces complications in the case of revolutionary war. Before turning to this analysis, we must introduce a key distinction concerning the social context of revolutions. The social context that a revolution takes place in can lead to variation with respect to how violent a given revolution is, a crucial parameter for assessing whether the conditions of *jus ad bellum* obtain.
 
@@ -105,7 +106,7 @@ Whereas civilian camouflage and civilian disguise are tactics that only indirect
 
 It is important to note that critics of such irregular tactics do not generally claim that as a matter of principle irregular tactics can never be justified. In the face of a “supreme emergency,” where failure to displace the prevailing regime would be a moral catastrophe, such theorists often grant that irregular tactics that would facilitate resolving the emergency may in fact be justified as a lesser evil. The problem lies in allowing persons waging war to judge for themselves whether they occupy an exceptional, supreme emergency situation. The worry is that if participants in war know that such exceptions are in principle available to them, then there is a serious risk that their fallible judgments (perhaps shaped by various biases or motivated reasoning) lead them to make a wrongful exception and employ tactics that are not in fact justified and which come at a disproportionate harm to innocents and bystanders (Nathanson 2010, pp. 201–8; Nagel 1972; Coady 2002; Coady 2004)[^coady-2002][^coady-2004][^nagel-1972][^nathanson-2010]. Relatedly, one might worry that once one belligerent has violated the principle of non-combatant immunity, opposing sides might respond by no longer complying with the norm in turn, leading to total breakdown of the rules of war (Waldron 2010: pp. 88–90).
 
-Whether the tactics in question are at risk of being abused will naturally depend on the specific way in which they are employed, so it will be helpful to distinguish the different kinds of non-combatant targeting. First, and most extreme, is terrorism, by which we mean deliberate targeting of non-combatants (for a more detailed and extensive discussion of terrorism, see the entry on terrorism). An example is the targeting of public places where combat is not occurring. The aims of such acts can include those of instilling terror in the populace, weakening support for the regime, or sending a message to the regime or international actors.
+Whether the tactics in question are at risk of being abused will naturally depend on the specific way in which they are employed, so it will be helpful to distinguish the different kinds of non-combatant targeting. First, and most extreme, is terrorism, by which we mean deliberate targeting of non-combatants (for a more detailed and extensive discussion of terrorism, see the entry on [terrorism](../t/terrorism.md)). An example is the targeting of public places where combat is not occurring. The aims of such acts can include those of instilling terror in the populace, weakening support for the regime, or sending a message to the regime or international actors.
 
 Revolutionaries can employ tactics that target non-combatants which need not be indiscriminate. Rather, they can employ a second sort of irregular tactic which we will call *expansive discriminate targeting*. This tactic involves the deliberate targeting of non-combatants who are taken to be morally liable to suffer harms from revolutionary war. We will discuss the grounds of such liability shortly when we survey arguments given in defensive of irregular targeting.
 
@@ -155,20 +156,16 @@ Another way to put this fundamental point is that theorizing the morality of rev
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=revolution). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/revolution/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=revolution&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/revolution/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=revolution" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/revolution/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=revolution&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/revolution/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Correlates of War Project](http://www.correlatesofwar.org/)
-- [Geneva Conventions of 1949 and their Additional Protocols (1977, 2005)](https://www.icrc.org/eng/war-and-law/treaties-customary-law/geneva-conventions/overview-geneva-conventions.htm)
+* [Correlates of War Project](http://www.correlatesofwar.org/)
+* [Geneva Conventions of 1949 and their Additional Protocols (1977, 2005)](https://www.icrc.org/eng/war-and-law/treaties-customary-law/geneva-conventions/overview-geneva-conventions.htm)
 
 ## Related Entries
 
-Aquinas, Thomas | Augustine of Hippo | Hobbes, Thomas | Kant, Immanuel | Locke, John | socialism | Suárez, Francisco | war
+[Aquinas, Thomas](../a/aquinas.md) | [Augustine of Hippo](../a/augustine.md) | [Hobbes, Thomas](../h/hobbes.md) | [Kant, Immanuel](../k/kant.md) | [Locke, John](../l/locke.md) | [socialism](../s/socialism.md) | [Suárez, Francisco](../s/suarez.md) | [war](../w/war.md)
 
 [^mer-1978]: The citations to **MER** refer to *The Marx-Engels Reader*, Robert Tucker (ed.), New York: W.V. Norton, 2ⁿᵈ edition, 1978.
 

@@ -254,19 +254,15 @@ Royce’s unpublished writings are indexed and described in the following two wo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=royce). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/royce/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=royce&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/royce/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=royce" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/royce/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=royce&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/royce/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Josiah Royce Society](http://www.roycesociety.org)
+* [The Josiah Royce Society](http://www.roycesociety.org)
 
 ## Related Entries
 
-Bradley, Francis Herbert | Dewey, John | Emerson, Ralph Waldo | evil: problem of | existentialism | Hegel, Georg Wilhelm Friedrich | idealism | James, William | Kant, Immanuel | Nietzsche, Friedrich | Peirce, Charles Sanders | pragmatism | process philosophy | rationalism vs. empiricism | realism | Russell, Bertrand | Sartre, Jean-Paul | Whitehead, Alfred North
+[Bradley, Francis Herbert](../b/bradley.md) | [Dewey, John](../d/dewey.md) | [Emerson, Ralph Waldo](../e/emerson.md) | [evil: problem of](../e/evil.md) | [existentialism](../e/existentialism.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [idealism](../i/idealism.md) | [James, William](../j/james.md) | [Kant, Immanuel](../k/kant.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Peirce, Charles Sanders](../p/peirce.md) | [pragmatism](../p/pragmatism.md) | [process philosophy](../p/process-philosophy.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [realism](../r/realism.md) | [Russell, Bertrand](../r/russell.md) | [Sartre, Jean-Paul](../s/sartre.md) | [Whitehead, Alfred North](../w/whitehead.md)
 
 ### Acknowledgments
 

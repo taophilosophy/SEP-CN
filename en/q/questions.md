@@ -1,4 +1,5 @@
 # Questions
+
 **First published Tue Feb 11, 2014; substantive revision Tue May 26, 2026**
 
 *Cross, Charles, Roelofsen, Floris*
@@ -501,7 +502,7 @@ Aside from the formal, pragmatic, and metaphysical approaches, the topic of why-
 
 ## 4. Embedded (or indirect) questions
 
-Interrogative expressions can serve as the argument of certain clause-embedding predicates, as when someone is said to know, tell, care, or wonder who, what, whether, how, or why. Where the attitude predicate is knowledge, these sorts of examples are called cases of *knowledge-wh*. Knowledge-how in the sense of skill-possession, as in ‘Smith knows how to ride a bicycle’, has generated a literature of its own and is treated elsewhere (see the entry on knowledge how).
+Interrogative expressions can serve as the argument of certain clause-embedding predicates, as when someone is said to know, tell, care, or wonder who, what, whether, how, or why. Where the attitude predicate is knowledge, these sorts of examples are called cases of *knowledge-wh*. Knowledge-how in the sense of skill-possession, as in ‘Smith knows how to ride a bicycle’, has generated a literature of its own and is treated elsewhere (see the entry on [knowledge how](../k/knowledge-how.md)).
 
 The discussion of knowledge-wh has focused mostly on whether-, what-, which-, and who-complements, as in these examples:
 
@@ -739,11 +740,7 @@ For a detailed critique of the recent literature on knowledge-wh, see Chapter 2 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=questions). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/questions/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=questions&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/questions/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=questions" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/questions/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=questions&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/questions/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -751,7 +748,7 @@ For a detailed critique of the recent literature on knowledge-wh, see Chapter 2 
 
 ## Related Entries
 
-knowledge: analysis of | meaning, theories of | propositions | semantics: dynamic
+[knowledge: analysis of](../k/knowledge-analysis.md) | [meaning, theories of](../m/meaning.md) | [propositions](../p/propositions.md) | [semantics: dynamic](../d/dynamic-semantics.md)
 
 ### Acknowledgments
 

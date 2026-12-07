@@ -1,11 +1,12 @@
 # Analogy and Analogical Reasoning
+
 **First published Tue Jun 25, 2013; substantive revision Fri Jan 25, 2019**
 
 *Bartha, Paul*
 
 An *analogy* is a comparison between two objects, or systems of objects, that highlights respects in which they are thought to be similar. *Analogical reasoning* is any type of thinking that relies upon an analogy. An *analogical* *argument* is an explicit representation of a form of analogical reasoning that cites accepted similarities between two systems to support the conclusion that some further similarity exists. In general (but not always), such arguments belong in the category of ampliative reasoning, since their conclusions do not follow with certainty but are only supported with varying degrees of strength. However, the proper characterization of analogical arguments is subject to debate (see §2.2).
 
-Analogical reasoning is fundamental to human thought and, arguably, to some nonhuman animals as well. Historically, analogical reasoning has played an important, but sometimes mysterious, role in a wide range of problem-solving contexts. The explicit use of analogical arguments, since antiquity, has been a distinctive feature of scientific, philosophical and legal reasoning. This article focuses primarily on the nature, evaluation and justification of analogical arguments. Related topics include metaphor, models in science, and precedent and analogy in legal reasoning.
+Analogical reasoning is fundamental to human thought and, arguably, to some nonhuman animals as well. Historically, analogical reasoning has played an important, but sometimes mysterious, role in a wide range of problem-solving contexts. The explicit use of analogical arguments, since antiquity, has been a distinctive feature of scientific, philosophical and legal reasoning. This article focuses primarily on the nature, evaluation and justification of analogical arguments. Related topics include [metaphor](../m/metaphor.md), [models in science](../m/models-science.md), and [precedent and analogy in legal reasoning](../l/legal-reas-prec.md).
 
 ## 1. Introduction: the many roles of analogy
 
@@ -95,15 +96,7 @@ Formally, an *analogy* between $S$ and $T$ is a one-to-one mapping between objec
 
 We can improve on this preliminary characterization of the argument from analogy by introducing the *tabular representation* found in Hesse (1966)[^hesse-1966]. We place corresponding objects, properties, relations and propositions side-by-side in a table of two columns, one for each domain. For instance, Reid’s argument (*Example 2*) can be represented as follows (using $\Rightarrow$ for the analogical inference):
 
-|   | Earth $(S)$ |   | Mars $(T)$ |
-| --- | --- | --- | --- |
-| **$\leftarrow$vertical$ \rightarrow$** | Known similarities: |   |   |
-| orbits the sun | $\leftarrow$horizontal$ \rightarrow$ | orbits the sun |   |
-| has a moon | has moons |   |   |
-| revolves on axis | revolves on axis |   |   |
-| subject to gravity | subject to gravity |   |   |
-| Inferred similarity: |   |   |   |
-|   | supports life | $\Rightarrow$ | *may* support life |
+<table> <tbody> <tr> <td>&nbsp;</td> <th scope="col">Earth $(S)$</th> <td>&nbsp;</td> <th scope="col">Mars $(T)$</th> </tr> <tr> <th scope="row" class="rotate" rowspan="6"><strong>$\leftarrow$vertical$ \rightarrow$</strong></th> <th scope="col" colspan="3" style="text-align: center;">Known similarities:</th> </tr> <tr> <td>orbits the sun</td> <th scope="row" rowspan="4" style="vertical-align: center">$\leftarrow$horizontal$ \rightarrow$</th> <td>orbits the sun</td> </tr> <tr> <td>has a moon</td> <td>has moons</td> </tr> <tr> <td>revolves on axis</td> <td>revolves on axis</td> </tr> <tr> <td>subject to gravity</td> <td>subject to gravity</td> </tr> <tr> <th scope="col" colspan="3" style="text-align: center;">Inferred similarity:</th> </tr> <tr> <th>&nbsp;</th> <td>supports life</td> <td style="text-align:center">$\Rightarrow$</td> <td><em>may</em> support life</td> </tr> </tbody> </table>
 
 *Figure 1.*
 
@@ -173,7 +166,7 @@ Of course, it is difficult to show that no successful analogical inference rule 
 
 Suppose $S$ and $T$ are the source and target domains. Suppose $P_1 , \ldots ,P_n$ (with $n \ge 1)$ represents the positive analogy, $A_1 , \ldots ,A_r$ and ${\sim}B_1 , \ldots ,{\sim}B_s$ represent the (possibly vacuous) negative analogy, and $Q$ represents the hypothetical analogy. In the absence of reasons for thinking otherwise, infer that $Q^*$ holds in the target domain with degree of support $p \gt 0$, where $p$ is an increasing function of $n$ and a decreasing function of $r$ and $s$.
 
-Rule (5) is modeled on the straight rule for enumerative induction and inspired by Mill’s view of analogical inference, as described in §2.3. We use the generic phrase ‘degree of support’ in place of probability, since other factors besides the analogical argument may influence our probability assignment for $Q^*$.
+Rule (5) is modeled on the [straight rule for enumerative induction](../i/induction-problem.md) and inspired by Mill’s view of analogical inference, as described in §2.3. We use the generic phrase ‘degree of support’ in place of probability, since other factors besides the analogical argument may influence our probability assignment for $Q^*$.
 
 It is pretty clear that (5) is a non-starter. The main problem is that the rule justifies too much. The only substantive requirement introduced by (5) is that there be a nonempty positive analogy. Plainly, there are analogical arguments that satisfy this condition but establish no *prima facie* plausibility and no measure of support for their conclusions.
 
@@ -239,7 +232,7 @@ There is a further problem that relates to the distinction just made (in §2.3) 
 
 Aristotle sets the stage for all later theories of analogical reasoning. In his theoretical reflections on analogy and in his most judicious examples, we find a sober account that lays the foundation both for the commonsense guidelines noted above and for more sophisticated analyses.
 
-Although Aristotle employs the term analogy (*analogia*) and discusses analogical predication, he never talks about analogical reasoning or analogical arguments *per se*. He does, however, identify two argument forms, the *argument from example* (*paradeigma*) and the *argument from likeness* (*homoiotes*), both closely related to what would we now recognize as an analogical argument.
+Although Aristotle employs the term analogy (*analogia*) and discusses [analogical predication](../a/analogy-medieval.md), he never talks about analogical reasoning or analogical arguments *per se*. He does, however, identify two argument forms, the *argument from example* (*paradeigma*) and the *argument from likeness* (*homoiotes*), both closely related to what would we now recognize as an analogical argument.
 
 The *argument from example* (*paradeigma*) is described in the *Rhetoric* and the *Prior Analytics*:
 
@@ -271,10 +264,10 @@ From this method of justification, we might conjecture that Aristotle believes t
 
 Summarizing, Aristotle’s theory provides us with four important and influential criteria for the evaluation of analogical arguments:
 
-- *The strength of an analogy depends upon the number of similarities.*
-- *Similarity reduces to identical properties and relations.*
-- *Good analogies derive from underlying common causes or general laws.*
-- *A good analogical argument need not pre-suppose acquaintance with the underlying universal (generalization).*
+* *The strength of an analogy depends upon the number of similarities.*
+* *Similarity reduces to identical properties and relations.*
+* *Good analogies derive from underlying common causes or general laws.*
+* *A good analogical argument need not pre-suppose acquaintance with the underlying universal (generalization).*
 
 These four principles form the core of a *common-sense model* for evaluating analogical arguments (which is not to say that they are correct; indeed, the first three will shortly be called into question). The first, as we have seen, appears regularly in textbook discussions of analogy. The second is largely taken for granted, with important exceptions in computational models of analogy (§3.4). Versions of the third are found in most sophisticated theories. The final point, which distinguishes the argument from likeness and the argument from example, is endorsed in many discussions of analogy (e.g., Quine and Ullian 1970)[^quine-1970].
 
@@ -334,7 +327,7 @@ Despite these weaknesses, Hesse’s ‘material’ criteria constitute a signifi
 
 ### 3.4 Formal criteria: the structure-mapping theory
 
-Many people take the concept of model-theoretic isomorphism to set the standard for thinking about similarity and its role in analogical reasoning. They propose *formal criteria* for evaluating analogies, based on overall structural or syntactical similarity. Let us refer to theories oriented around such criteria as *structuralist*.
+Many people take the concept of [model-theoretic isomorphism](../m/modeltheory-fo.md) to set the standard for thinking about similarity and its role in analogical reasoning. They propose *formal criteria* for evaluating analogies, based on overall structural or syntactical similarity. Let us refer to theories oriented around such criteria as *structuralist*.
 
 A number of leading computational models of analogy are structuralist. They are implemented in computer programs that begin with (or sometimes build) representations of the source and target domains, and then construct possible analogy mappings. Analogical inferences emerge as a consequence of identifying the ‘best mapping.’ In terms of criteria for analogical reasoning, there are two main ideas. First, the goodness of an *analogical argument* is based on the goodness of the associated *analogy mapping*. Second, the goodness of the analogy mapping is given by a metric that indicates how closely it approximates isomorphism.
 
@@ -370,7 +363,7 @@ During the past thirty-five years, cognitive scientists have conducted extensive
 
 One predominant objective of this research has been to model the cognitive processes involved in using analogies. Early models tended to be oriented towards “understanding the basic constraints that govern human analogical thinking” (Hummel and Holyoak 1997: 458)[^hummel-1997]. Recent connectionist models have been directed towards uncovering the psychological mechanisms that come into play when we use analogies: *retrieval* of a relevant source domain, *analogical mapping* across domains, and *transfer* of information and *learning* of new categories or schemas.
 
-In some cases, such as the structure-mapping theory (§3.4), this research overlaps directly with the normative questions that are the focus of this entry; indeed, Gentner’s *Systematicity Principle* may be interpreted normatively. In other cases, we might view the projects as *displacing* those traditional normative questions with up-to-date, computational forms of naturalized epistemology. Two approaches are singled out here because both raise important challenges to the very idea of finding sharp answers to those questions, and both suggest that connectionist models offer a more fruitful approach to understanding analogical reasoning.
+In some cases, such as the structure-mapping theory (§3.4), this research overlaps directly with the normative questions that are the focus of this entry; indeed, Gentner’s *Systematicity Principle* may be interpreted normatively. In other cases, we might view the projects as *displacing* those traditional normative questions with up-to-date, computational forms of [naturalized epistemology](../e/epistemology-naturalized.md). Two approaches are singled out here because both raise important challenges to the very idea of finding sharp answers to those questions, and both suggest that connectionist models offer a more fruitful approach to understanding analogical reasoning.
 
 The first is the ***constraint-satisfaction model*** (also known as the ***multiconstraint theory***), developed by Holyoak and Thagard (1989, 1995)[^thagard-1989]. Like Gentner, Holyoak and Thagard regard the heart of analogical reasoning as *analogy mapping*, and they stress the importance of systematicity, which they refer to as a *structural* constraint. Unlike Gentner, they acknowledge two additional types of constraints. *Pragmatic* constraints take into account the goals and purposes of the agent, recognizing that “the purpose will guide selection” of relevant similarities. *Semantic* constraints represent estimates of the degree to which people regard source and target items as being alike, rather like Hesse’s “pre-theoretic” similarities.
 
@@ -508,7 +501,7 @@ The argument is vulnerable to two sorts of concerns. First, there are questions 
 
 ### 4.4 Pragmatic justification
 
-Arguably, the most promising available defense of analogical reasoning may be found in its application to case law (see Precedent and Analogy in Legal Reasoning). Judicial decisions are based on the verdicts and reasoning that have governed relevantly similar cases, according to the doctrine of *stare decisis* (Levi 1949; Llewellyn 1960; Cross and Harris 1991; Sunstein 1993)[^cross-1991][^levi-1949][^llewellyn-1960][^sunstein-1993]. Individual decisions by a court are *binding* on that court and lower courts; judges are obligated to decide future cases ‘in the same way.’ That is, the reasoning applied in an individual decision, referred to as the *ratio decidendi*, must be applied to similar future cases (see *Example 10*). In practice, of course, the situation is extremely complex. No two cases are identical. The *ratio* must be understood in the context of the facts of the original case, and there is considerable room for debate about its generality and its applicability to future cases. If a consensus emerges that a past case was wrongly decided, later judgments will *distinguish* it from new cases, effectively restricting the scope of the *ratio* to the original case.
+Arguably, the most promising available defense of analogical reasoning may be found in its application to case law (see [Precedent and Analogy in Legal Reasoning](../l/legal-reas-prec.md)). Judicial decisions are based on the verdicts and reasoning that have governed relevantly similar cases, according to the doctrine of *stare decisis* (Levi 1949; Llewellyn 1960; Cross and Harris 1991; Sunstein 1993)[^cross-1991][^levi-1949][^llewellyn-1960][^sunstein-1993]. Individual decisions by a court are *binding* on that court and lower courts; judges are obligated to decide future cases ‘in the same way.’ That is, the reasoning applied in an individual decision, referred to as the *ratio decidendi*, must be applied to similar future cases (see *Example 10*). In practice, of course, the situation is extremely complex. No two cases are identical. The *ratio* must be understood in the context of the facts of the original case, and there is considerable room for debate about its generality and its applicability to future cases. If a consensus emerges that a past case was wrongly decided, later judgments will *distinguish* it from new cases, effectively restricting the scope of the *ratio* to the original case.
 
 The practice of following precedent can be justified by two main practical considerations. First, and above all, the practice is *conservative*: it provides a relatively stable basis for replicable decisions. People need to be able to predict the actions of the courts and formulate plans accordingly. *Stare decisis* serves as a check against arbitrary judicial decisions. Second, the practice is still reasonably *progressive*: it allows for the gradual evolution of the law. Careful judges distinguish bad decisions; new values and a new consensus can emerge in a series of decisions over time.
 
@@ -520,7 +513,7 @@ Bartha (2010)[^bartha-2010] offers a preliminary attempt to provide such a justi
 
 As emphasized earlier, *analogical reasoning* takes in a great deal more than analogical arguments. In this section, we examine two broad contexts in which analogical reasoning is important.
 
-The first, still closely linked to analogical arguments, is the confirmation of scientific hypotheses. Confirmation is the process by which a scientific hypothesis receives inductive support on the basis of evidence (see evidence, confirmation, and Bayes’ Theorem). Confirmation may also signify the *logical relationship* of inductive support that obtains between a hypothesis $H$ and a proposition $E$ that expresses the relevant evidence. Can analogical arguments play a role, either in the process or in the logical relationship? Arguably yes (to both), but this role has to be delineated carefully, and several obstacles remain in the way of a clear account.
+The first, still closely linked to analogical arguments, is the confirmation of scientific hypotheses. Confirmation is the process by which a scientific hypothesis receives inductive support on the basis of evidence (see [evidence](../e/evidence.md), [confirmation](../c/confirmation.md), and [Bayes’ Theorem](../b/bayes-theorem.md)). Confirmation may also signify the *logical relationship* of inductive support that obtains between a hypothesis $H$ and a proposition $E$ that expresses the relevant evidence. Can analogical arguments play a role, either in the process or in the logical relationship? Arguably yes (to both), but this role has to be delineated carefully, and several obstacles remain in the way of a clear account.
 
 The second context is *conceptual and theoretical development* in cutting-edge scientific research. Analogies are used to suggest possible extensions of theoretical concepts and ideas. The reasoning is linked to considerations of plausibility, but there is no straightforward analysis in terms of analogical arguments.
 
@@ -542,9 +535,9 @@ $E$ represents a proposition about accepted evidence, $H$ stands for a hypothesi
 
 $$\tag{12} Pr(H \mid E \cdot K) = \frac{Pr(H \mid K) Pr(E \mid H \cdot K)}{Pr(E \mid K)} $$
 
-For Bayesians, here is the logical difficulty: it seems that an analogical argument cannot provide confirmation. In the first place, it is not clear that we can encapsulate the information contained in an analogical argument in a single proposition, $E$. Second, even if we can formulate a proposition $E$ that expresses that information, it is typically not appropriate to treat it as evidence because the information contained in $E$ is *already* part of the background, $K$. This means that $E \cdot K$ is equivalent to $K$, and hence $Pr(H \mid E \cdot K) = Pr(H \mid K)$. According to the Bayesian definition, we don’t have confirmation. (This is a version of the problem of old evidence; see confirmation.) Third, and perhaps most important, analogical arguments are often applied to novel hypotheses $H$ for which the prior probability $Pr(H \mid K)$ is not even defined. Again, the definition of confirmation in terms of Bayesian conditionalization seems inapplicable.
+For Bayesians, here is the logical difficulty: it seems that an analogical argument cannot provide confirmation. In the first place, it is not clear that we can encapsulate the information contained in an analogical argument in a single proposition, $E$. Second, even if we can formulate a proposition $E$ that expresses that information, it is typically not appropriate to treat it as evidence because the information contained in $E$ is *already* part of the background, $K$. This means that $E \cdot K$ is equivalent to $K$, and hence $Pr(H \mid E \cdot K) = Pr(H \mid K)$. According to the Bayesian definition, we don’t have confirmation. (This is a version of the problem of old evidence; see [confirmation](../c/confirmation.md).) Third, and perhaps most important, analogical arguments are often applied to novel hypotheses $H$ for which the prior probability $Pr(H \mid K)$ is not even defined. Again, the definition of confirmation in terms of Bayesian conditionalization seems inapplicable.
 
-If analogies don’t provide inductive support via ordinary conditionalization, is there an alternative? Here we face a second difficulty, once again most easily stated within a Bayesian framework. Van Fraassen (1989) has a well-known objection to any belief-updating rule other than conditionalization. This objection applies to any rule that allows us to boost credences when there is no new evidence. The criticism, made vivid by the tale of Bayesian Peter, is that these ‘ampliative’ rules are vulnerable to a Dutch Book. Adopting any such rule would lead us to acknowledge as fair a system of bets that foreseeably leads to certain loss. Any rule of this type for analogical reasoning appears to be vulnerable to van Fraassen’s objection.
+If analogies don’t provide inductive support via ordinary conditionalization, is there an alternative? Here we face a second difficulty, once again most easily stated within a Bayesian framework. Van Fraassen (1989) has a well-known objection to any belief-updating rule other than conditionalization. This objection applies to any rule that allows us to boost credences when there is no new evidence. The criticism, made vivid by the tale of Bayesian Peter, is that these ‘ampliative’ rules are vulnerable to a [Dutch Book](../d/dutch-book.md). Adopting any such rule would lead us to acknowledge as fair a system of bets that foreseeably leads to certain loss. Any rule of this type for analogical reasoning appears to be vulnerable to van Fraassen’s objection.
 
 There appear to be at least three routes to avoiding these difficulties and finding a role for analogical arguments within Bayesian epistemology. First, there is what we might call *minimal Bayesianism*. Within the Bayesian framework, some writers (Jeffreys 1973; Salmon 1967, 1990; Shimony 1970)[^jeffreys-1973][^salmon-1967][^salmon-1990][^shimony-1970] have argued that a ‘seriously proposed’ hypothesis must have a sufficiently high prior probability to allow it to become preferred as the result of observation. Salmon has suggested that analogical reasoning is one of the most important means of showing that a hypothesis is ‘serious’ in this sense. If analogical reasoning is directed primarily towards *prior* probability assignments, it can provide inductive support while remaining formally distinct from confirmation, avoiding the logical difficulties noted above. This approach is minimally Bayesian because it provides nothing more than an entry point into the Bayesian apparatus, and it only applies to novel hypotheses. An orthodox Bayesian, such as de Finetti (de Finetti and Savage 1972, de Finetti 1974), might have no problem in allowing that analogies play this role.
 
@@ -584,29 +577,25 @@ Accordingly, Linneman and Visser formulate explicit analogical arguments for eac
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-analogy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reasoning-analogy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reasoning-analogy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/reasoning-analogy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-analogy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reasoning-analogy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reasoning-analogy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reasoning-analogy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Online Manuscript
 
-- Crowther, K., N. Linnemann, and C. Wüthrich, 2018, “[What we cannot learn from analogue experiments](https://arxiv.org/abs/1811.03859),” online at arXiv.org.
-- Dardashti, R., S. Hartmann, K. Thébault, and E. Winsberg, 2018, “[Hawking Radiation and Analogue Experiments: A Bayesian Analysis](http://philsci-archive.pitt.edu/14819/),” online at PhilSci Archive.
-- Norton, J., 2018. “[Analogy](https://www.pitt.edu/~jdnorton/homepage/cv.html#manuscripts)”, unpublished draft, University of Pittsburgh.
+* Crowther, K., N. Linnemann, and C. Wüthrich, 2018, “[What we cannot learn from analogue experiments](https://arxiv.org/abs/1811.03859),” online at arXiv.org.
+* Dardashti, R., S. Hartmann, K. Thébault, and E. Winsberg, 2018, “[Hawking Radiation and Analogue Experiments: A Bayesian Analysis](http://philsci-archive.pitt.edu/14819/),” online at PhilSci Archive.
+* Norton, J., 2018. “[Analogy](https://www.pitt.edu/~jdnorton/homepage/cv.html#manuscripts)”, unpublished draft, University of Pittsburgh.
 
 ### Websites
 
-- [Resources for Research on Analogy: a Multi-Disciplinary Guide](https://scholar.uwindsor.ca/philosophypub/18/) (University of Windsor)
-- [UCLA Reasoning Lab](https://reasoninglab.psych.ucla.edu/) (UCLA)
-- [Dedre Gentner’s publications](http://groups.psych.northwestern.edu/gentner/publications2.htm) (Northwestern University)
+* [Resources for Research on Analogy: a Multi-Disciplinary Guide](https://scholar.uwindsor.ca/philosophypub/18/) (University of Windsor)
+* [UCLA Reasoning Lab](https://reasoninglab.psych.ucla.edu/) (UCLA)
+* [Dedre Gentner’s publications](http://groups.psych.northwestern.edu/gentner/publications2.htm) (Northwestern University)
 
 ## Related Entries
 
-abduction | analogy: medieval theories of | argument and argumentation | Bayes’ Theorem | confirmation | epistemology: Bayesian | evidence | legal reasoning: precedent and analogy in | logic: inductive | metaphor | models in science | probability, interpretations of | scientific discovery
+[abduction](../a/abduction.md) | [analogy: medieval theories of](../a/analogy-medieval.md) | [argument and argumentation](../a/argument.md) | [Bayes’ Theorem](../b/bayes-theorem.md) | [confirmation](../c/confirmation.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [evidence](../e/evidence.md) | [legal reasoning: precedent and analogy in](../l/legal-reas-prec.md) | [logic: inductive](../l/logic-inductive.md) | [metaphor](../m/metaphor.md) | [models in science](../m/models-science.md) | [probability, interpretations of](../p/probability-interpret.md) | [scientific discovery](../s/scientific-discovery.md)
 
 [^achinstein-1964]: Achinstein, P., 1964, “Models, Analogies and Theories,” *Philosophy of Science*, 31: 328–349.
 
@@ -714,7 +703,7 @@ abduction | analogy: medieval theories of | argument and argumentation | Bayes�
 
 [^harrod-1956]: Harrod, R.F., 1956, *Foundations of Inductive Logic*, London: Macmillan.
 
-[^hawthorne-2012]: Hawthorne, J., 2012, “Inductive Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/win2012/entries/logic-inductive/](https://plato.stanford.edu/archives/win2012/entries/logic-inductive/)>.
+[^hawthorne-2012]: Hawthorne, J., 2012, “Inductive Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/win2012/entries/logic-inductive/](../l/logic-inductive.md)>.
 
 [^helman-1988]: Helman, D.H. (ed.), 1988, *Analogical Reasoning: perspectives of artificial intelligence, cognitive science, and philosophy*, Dordrecht: Kluwer Academic Publishers.
 

@@ -1,4 +1,5 @@
 # Locke on Real Essence
+
 **First published Wed Dec 19, 2012; substantive revision Tue Sep 1, 2026**
 
 *Jones, Jan-Erik*
@@ -45,10 +46,7 @@ In this way, then, the substantial form of any object in the Scholastic theory p
 
 By contrast, however, Locke does not think of the essence of a physical object as an immaterial substantial form, nor does he think that a single entity can play both roles of determining the species or genus membership of a substance *and* be the unobservable underlying cause of the qualities of the substance. Instead, Locke divides up the concept of essence into two different concepts playing two distinct roles. First, he defines the real essence of physical objects as the internal constitution of the substance that is the cause of the observable qualities of the object. He then argues that this internal constitution is not what answers the ‘what is it?’ question because the species membership of physical beings is only determined by their outward appearance, i.e., by their nominal essences. Second, he defines the nominal essence as that collection of observable qualities that are included in the definition of the species or genus. This process has three stages; we create an abstract idea based on similarities among objects, we then give a name to that abstract idea, and finally we classify objects that fit our abstract idea into the same species or genus. So, for Locke, the real essence plays role (b), that is, the causal and explanatory role of being the physical cause of the properties and qualities of each substance; but only the nominal essence plays role (a), that is, the nominal essence alone determines its species or genus membership. The chart below illustrates this division of labor:
 
-|   | (a) *Determines Species/Genus Membership* | (b) *Causes/Explains Observable Qualities* |
-| --- | --- | --- |
-| *Scholastics* | Substantial Form | Substantial Form |
-| *Locke* | Nominal Essence | Real Essence |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>(a) <em>Determines Species/Genus <br /> Membership</em></td> <td>(b) <em>Causes/Explains Observable <br /> Qualities</em></td> </tr> <tr> <td><em>Scholastics</em></td> <td>Substantial Form</td> <td>Substantial Form</td> </tr> <tr> <td><em>Locke</em></td> <td>Nominal Essence</td> <td>Real Essence</td> </tr> </tbody> </table>
 
 One of Locke’s main purposes in making this distinction is to deploy it in his criticisms of the Scholastic account of (a), the species of natural substances. However, when criticizing the Scholastic account of (b), the explanation of the qualities of bodies, Locke typically refrains from invoking the concept of ‘real essence’ and instead talks about the primary, secondary and tertiary qualities of bodies (see, for example II.viii.10–26). So, at a minimum, it seems that Locke invoked this distinction between real and nominal essences in order to prove a negative point: real essences are not relevant to role (a).
 
@@ -106,11 +104,7 @@ If we have no knowledge of real essences, then there is no way to use real essen
 
 The differences between Locke and the natural kind realists from among the ranks of the corpuscularians can be illustrated by the following chart:
 
-|   | (a) *Determines Species/Genus Membership* | (b) *Causes/Explains Observable Qualities* |
-| --- | --- | --- |
-| *Scholastics* | Substantial Form | Substantial Form |
-| *Corpuscular Realists* | Corpuscular Form | Corpuscular Form |
-| *Locke* | Nominal Essence | Real Essence |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>(a) <em>Determines Species/Genus <br /> Membership</em></td> <td>(b) <em>Causes/Explains Observable <br /> Qualities</em></td> </tr> <tr> <td><em>Scholastics</em></td> <td>Substantial Form</td> <td>Substantial Form</td> </tr> <tr> <td><em>Corpuscular Realists</em></td> <td>Corpuscular Form</td> <td>Corpuscular Form</td> </tr> <tr> <td><em>Locke</em></td> <td>Nominal Essence</td> <td>Real Essence</td> </tr> </tbody> </table>
 
 There are Locke scholars who (though this is controversial) argue that Locke uses this distinction between real and nominal essences to criticize the taxonomical theories of both the Scholastics and those mechanistic natural philosophers who invoke corpuscular species forms (see Jones 2010, pp. 147–172)[^jones-2010][^jones-2010-2].
 
@@ -276,22 +270,18 @@ In a similar vein, since many mixed modes, which include all moral concepts, are
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=real-essence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/real-essence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=real-essence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/real-essence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=real-essence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/real-essence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=real-essence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/real-essence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [John Locke](http://www.iep.utm.edu/locke/), entry in the *Internet Encyclopedia of Philosophy*.
-- [John Locke](http://oll.libertyfund.org/?option=com_staticxt&staticfile=show.php%3Fperson=131&Itemid=28), article in the *Online Library of Liberty*.
-- [Leibniz and Locke on Natural Kinds](https://philpapers.org/rec/LOOLAL)>
-- [Some Texts from Early Modern Philosophy](http://www.earlymoderntexts.com/), includes Locke’s *Essay Concerning Human Understanding*.
+* [John Locke](http://www.iep.utm.edu/locke/), entry in the *Internet Encyclopedia of Philosophy*.
+* [John Locke](http://oll.libertyfund.org/?option=com_staticxt&staticfile=show.php%3Fperson=131&Itemid=28), article in the *Online Library of Liberty*.
+* [Leibniz and Locke on Natural Kinds](https://philpapers.org/rec/LOOLAL)>
+* [Some Texts from Early Modern Philosophy](http://www.earlymoderntexts.com/), includes Locke’s *Essay Concerning Human Understanding*.
 
 ## Related Entries
 
-essential vs. accidental properties | Locke, John | Locke, John: moral philosophy | Locke, John: philosophy of science
+[essential vs. accidental properties](../e/essential-accidental.md) | [Locke, John](../l/locke.md) | [Locke, John: moral philosophy](../l/locke-moral.md) | [Locke, John: philosophy of science](../l/locke-philosophy-science.md)
 
 ## Notes（原文脚注）
 

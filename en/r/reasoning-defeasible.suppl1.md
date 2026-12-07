@@ -2,7 +2,7 @@
 
 > （《reasoning-defeasible》词条补充材料，源：plato.stanford.edu/entries/reasoning-defeasible/suppl1.html）
 
-#### Supplement to Defeasible Reasoning
+## Supplement to Defeasible Reasoning
 
 ## John Pollock’s System
 
@@ -16,7 +16,7 @@ An assignment *σ* is a partial status assignment iff:
 
 An assignment *σ* is a *status assignment* iff *σ* is a *maximal* partial status assignment. A node is *defeated outright* iff no status assignment assigns “undefeated” to it. If some status assignments assign “defeated” to it, and some assign “undefeated” to it, then it is *provisionally defeated*. A node is warranted if it is neither defeated outright nor provisionally defeated; that is, if every status assignment assigns “undefeated” to it. Here are some of the consequences of Pollock’s definitions:
 
-- A node *α* is undefeated iff all its immediate ancestors are undefeated and all nodes defeating *α* are defeated.
-- If some immediate ancestor of *α* is defeated outright, then *α* is defeated outright.
-- If some node defeating *α* is undefeated, then *α* is defeated outright.
-- If *α* is self-defeating, then *α* is defeated outright.
+* A node *α* is undefeated iff all its immediate ancestors are undefeated and all nodes defeating *α* are defeated.
+* If some immediate ancestor of *α* is defeated outright, then *α* is defeated outright.
+* If some node defeating *α* is undefeated, then *α* is defeated outright.
+* If *α* is self-defeating, then *α* is defeated outright.

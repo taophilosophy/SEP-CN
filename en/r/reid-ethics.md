@@ -1,4 +1,5 @@
 # Reid’s Ethics
+
 **First published Tue Jan 4, 2011; substantive revision Tue May 12, 2026**
 
 *Cuneo, Terence*
@@ -291,21 +292,17 @@ Rather few contemporary philosophers could accept all of Reid’s central commit
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reid-ethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/reid-ethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=reid-ethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/reid-ethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reid-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reid-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reid-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reid-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Center for the Study of Scottish Philosophy](https://www.fordham.edu/academics/departments/philosophy/department-life/center-for-the-study-of-scottish-philosophy/), Fordham University
-- [Institute for the Study of Scottish Philosophy](http://www.scottishphilosophy.org/about/), Edinburgh University Press and the Institute for the Study of Scottish Philosophy at the University of Sioux Falls, South Dakota.
-- [The Papers of Thomas Reid](http://www.abdn.ac.uk/diss/historic/Thomas_Reid/), University of Aberdeen
+* [Center for the Study of Scottish Philosophy](https://www.fordham.edu/academics/departments/philosophy/department-life/center-for-the-study-of-scottish-philosophy/), Fordham University
+* [Institute for the Study of Scottish Philosophy](http://www.scottishphilosophy.org/about/), Edinburgh University Press and the Institute for the Study of Scottish Philosophy at the University of Sioux Falls, South Dakota.
+* [The Papers of Thomas Reid](http://www.abdn.ac.uk/diss/historic/Thomas_Reid/), University of Aberdeen
 
 ## Related Entries
 
-Moore, George Edward | Moore, George Edward: moral philosophy | moral non-naturalism | Newton, Isaac | occasionalism | Reid, Thomas | Reid, Thomas: on memory and personal identity | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of] | Sidgwick, Henry
+[Moore, George Edward](../m/moore.md) | [Moore, George Edward: moral philosophy](../m/moore-moral.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [Newton, Isaac](../n/newton.md) | [occasionalism](../o/occasionalism.md) | [Reid, Thomas](../r/reid.md) | [Reid, Thomas: on memory and personal identity](../r/reid-memory-identity.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md) | [Sidgwick, Henry](../s/sidgwick.md)
 
 ### Acknowledgments
 

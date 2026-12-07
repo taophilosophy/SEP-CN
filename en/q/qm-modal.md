@@ -1,4 +1,5 @@
 # Modal Interpretations of Quantum Mechanics
+
 **First published Tue Nov 12, 2002; substantive revision Mon Oct 20, 2025**
 
 *Lombardi, Olimpia, Dieks, Dennis*
@@ -7,12 +8,12 @@ The original “modal interpretation” of non-relativistic quantum theory was b
 
 ## 1. The origin of the modal approach
 
-In traditional approaches to quantum measurement theory a central role is played by the projection postulate, which asserts that upon measurement the state of a physical system undergoes a discontinuous change: it is projected (“collapses”) onto an eigenstate corresponding to the measurement result. This postulate leads to many difficulties: When exactly does a collapse takes place? What defines a “measurement” as opposed to an ordinary physical interaction? The postulate is especially worrying when applied to entangled compound systems whose components are well-separated in space. For example, in the Einstein-Podolsky-Rosen (EPR) experiment there are strict correlations between two systems that have interacted in the past, in spite of the fact that the correlated quantities are not sharply defined in the individual systems. The projection postulate in this case implies that the collapse resulting from a measurement on one of the systems instantaneously defines a sharp property in the distant other system. (See the discussion of the collapse or projection postulate in the entry on philosophical issues in quantum theory.)
+In traditional approaches to quantum measurement theory a central role is played by the projection postulate, which asserts that upon measurement the state of a physical system undergoes a discontinuous change: it is projected (“collapses”) onto an eigenstate corresponding to the measurement result. This postulate leads to many difficulties: When exactly does a collapse takes place? What defines a “measurement” as opposed to an ordinary physical interaction? The postulate is especially worrying when applied to entangled compound systems whose components are well-separated in space. For example, in the Einstein-Podolsky-Rosen (EPR) experiment there are strict correlations between two systems that have interacted in the past, in spite of the fact that the correlated quantities are not sharply defined in the individual systems. The projection postulate in this case implies that the collapse resulting from a measurement on one of the systems instantaneously defines a sharp property in the distant other system. (See the discussion of the collapse or projection postulate in the entry on [philosophical issues in quantum theory](../q/qt-issues.md).)
 
 A possible way out of these problems was noticed by van Fraassen (1972, 1974, 1991)[^fraassen-1972][^fraassen-1974][^fraassen-1991], who proposed to eliminate the projection postulate from the theory and to give a probabilistic interpretation to the remaining formalism of unitary quantum mechanics. Van Fraassen’s interpretation relied on the distinction between the “dynamical state” and the “value state” of a system at any instant:
 
-- The *dynamical state* determines what *may be* the case: which physical properties the system may possess, and what probabilities are attached to these possibilities.
-- The *value state* represents what *actually is* the case, that is, all the system’s physical properties that are sharply defined at the instant in question.
+* The *dynamical state* determines what *may be* the case: which physical properties the system may possess, and what probabilities are attached to these possibilities.
+* The *value state* represents what *actually is* the case, that is, all the system’s physical properties that are sharply defined at the instant in question.
 
 The dynamical state is the ordinary quantum state that occurs in the Schrödinger equation (in non-relativistic quantum mechanics), i. e. a vector or density matrix in Hilbert space, with the proviso that it always evolves unitarily, so never collapses.
 
@@ -28,13 +29,13 @@ It is easy to see how these ideas could motivate a program for providing a more 
 
 In the 1980s several authors presented realist interpretations which can be regarded as variations on the just-mentioned modal themes (for an overview and references, see Dieks and Vermaas 1998)[^dieks-1998][^dieks-1998-2][^vermaas-1998]. There are differences between these modal interpretations, but all agree on the following points:
 
-- The interpretation should be based on the standard formalism of quantum mechanics without the projection postulate: a modal interpretation is a “non-collapse interpretation”, that is, an interpretation of unitary quantum mechanics.
-- The interpretation should be “realist” in the sense that it assumes that quantum systems always possess a number of definite properties, which may change with time.
-- Quantum mechanics is taken to be universal: it applies both to microscopic and to macroscopic systems.
-- The unitarily evolving state of the system contains information about the possible physical properties of the system and the corresponding probabilities. So, there is a probabilistic relation between the dynamical state and physical possibilities (represented by possible value states).
-- A quantum measurement is an ordinary physical interaction, during which the dynamical state always evolves unitarily.
+* The interpretation should be based on the standard formalism of quantum mechanics without the projection postulate: a modal interpretation is a “non-collapse interpretation”, that is, an interpretation of unitary quantum mechanics.
+* The interpretation should be “realist” in the sense that it assumes that quantum systems always possess a number of definite properties, which may change with time.
+* Quantum mechanics is taken to be universal: it applies both to microscopic and to macroscopic systems.
+* The unitarily evolving state of the system contains information about the possible physical properties of the system and the corresponding probabilities. So, there is a probabilistic relation between the dynamical state and physical possibilities (represented by possible value states).
+* A quantum measurement is an ordinary physical interaction, during which the dynamical state always evolves unitarily.
 
-The Kochen-Specker theorem (1967) is an obstacle to any traditional realist interpretation of quantum mechanics, since it proves the impossibility of ascribing precise values to *all* physical quantities (observables) of a quantum system simultaneously, while preserving the functional relations between commuting observables. (See the entry on the Kochen-Specker theorem.) Therefore, realist non-collapse interpretations are committed to selecting a (Boolean) subset of definite-valued observables out of all observables. Each modal interpretation thus supplies a “rule of definite-value ascription” or “actualization rule”, which picks out, from the set of all the observables of a quantum system, the subset of definite-valued properties, which may change in time.
+The Kochen-Specker theorem (1967) is an obstacle to any traditional realist interpretation of quantum mechanics, since it proves the impossibility of ascribing precise values to *all* physical quantities (observables) of a quantum system simultaneously, while preserving the functional relations between commuting observables. (See the entry on [the Kochen-Specker theorem](../k/kochen-specker.md).) Therefore, realist non-collapse interpretations are committed to selecting a (Boolean) subset of definite-valued observables out of all observables. Each modal interpretation thus supplies a “rule of definite-value ascription” or “actualization rule”, which picks out, from the set of all the observables of a quantum system, the subset of definite-valued properties, which may change in time.
 
 What should this actualization rule look like? In the mid-1990s a series of authors confronted this question (Clifton 1995a, 1995b, Dickson 1995a, 1995b)[^clifton-1995a][^clifton-1995b][^dickson-1995a][^dickson-1995b]. These authors proposed conditions to be satisfied by an actualization rule that defines a set of possibilities purely from the dynamical state, and concluded that the possible value states of the components of a two-part composite system should be given by the states occurring in the Schmidt (bi-orthogonal) decomposition of the dynamical state, or, equivalently, by the projectors occurring in the spectral decomposition of the density matrices representing partial systems (obtained by partial tracing) —see Section 4 for details.
 
@@ -152,7 +153,7 @@ PMI agrees with Bohr’s statement that the definition of physical reality in th
 
 Berkovitz and Hemmo (2006) suggest that a relational approach is needed to generalize modal interpretations to the relativistic case. Dieks (2021) provides a detailed scheme with the help of which PMI can be made relativistically covariant (borrowing ideas from the many-worlds interpretation).
 
-Rovelli and coworkers have also proposed a relational interpretation of quantum mechanics in which there is the possibility of different perspective-dependent descriptions of a physical system (Rovelli 1996, Rovelli and Smerlak 2007, Laudisa and Rovelli 2021, see also van Fraassen 2010 and the entry relational quantum mechanics.)[^laudisa-2021][^rovelli-1996][^rovelli-2007][^fraassen-2010] There are many similarities between PMI and Rovelli’s relational interpretation, but also some differences. In Rovelli’s proposal, discrete interaction events (some of which correspond to measurements) are fundamental and are assumed to produce definite values of relational quantities. By contrast, in PMI relative states define perspectival quantities at all times.
+Rovelli and coworkers have also proposed a relational interpretation of quantum mechanics in which there is the possibility of different perspective-dependent descriptions of a physical system (Rovelli 1996, Rovelli and Smerlak 2007, Laudisa and Rovelli 2021, see also van Fraassen 2010 and the entry [relational quantum mechanics](../q/qm-relational.md).) There are many similarities between PMI and Rovelli’s relational interpretation, but also some differences. In Rovelli’s proposal, discrete interaction events (some of which correspond to measurements) are fundamental and are assumed to produce definite values of relational quantities. By contrast, in PMI relative states define perspectival quantities at all times.
 
 ## 8. Modal-Hamiltonian interpretation
 
@@ -184,8 +185,8 @@ In more recent years, MHI has extended its applications to further situations, s
 
 Above we suggested that BDMI and SDMI immediately solve the measurement problem. This is right in the case of ideal von Neumann measurements, in which the eigenstates $\ket{a_i}$ of the measured observable $A$ of the object system $S$ become perfectly correlated with the eigenstates $\ket{p_i}$ of the pointer $P$ of the measuring apparatus $M$. However, ideal measurements can never be achieved in practice: the interaction between $S$ and $M$ never produces a completely perfect correlation between $A$ and $P$. Two kinds of non-ideal measurements are usually distinguished in the literature:
 
-- *Imperfect measurement* (*first kind*) $\sum_i c_i \ket{a_i} \otimes \ket{p_0} \rightarrow \sum_{ij} d_{ij} \ket{a_i} \otimes \ket{p_j}$ (in general, $d_{ij} \ne 0$ with $i \ne j)$
-- *Disturbing measurement* (*second kind*) $\sum_i c_i \ket{a_i} \otimes \ket{p_0} \rightarrow \sum_i c_i \ket{a_i^d} \otimes \ket{p_i}$ (in general, $\braket{a_i^d}{a_j^d} \ne \delta_{ij}$)
+* *Imperfect measurement* (*first kind*) $\sum_i c_i \ket{a_i} \otimes \ket{p_0} \rightarrow \sum_{ij} d_{ij} \ket{a_i} \otimes \ket{p_j}$ (in general, $d_{ij} \ne 0$ with $i \ne j)$
+* *Disturbing measurement* (*second kind*) $\sum_i c_i \ket{a_i} \otimes \ket{p_0} \rightarrow \sum_i c_i \ket{a_i^d} \otimes \ket{p_i}$ (in general, $\braket{a_i^d}{a_j^d} \ne \delta_{ij}$)
 
 Note, however, that disturbing measurement can be rewritten as imperfect measurements (and vice versa).
 
@@ -205,7 +206,7 @@ As we have seen, in BDMI and SDMI, the biorthogonal and spectral decompositions 
 
 In either case, interaction with the environment solves the problem of non-ideal measurements in BDMI and SDMI for the case of finite-dimensional macroscopic apparatuses. However, the case of *infinitely* many distinct states for the apparatus is more troublesome. Bacciagaluppi (2000)[^bacciagaluppi-2000] has analyzed this situation, using a continuous model of the apparatus’ interaction with the environment. He concludes that in this case the spectral decomposition of the reduced state of the apparatus generally does not pick out properties that are close enough to empirically required ones. This result seems to apply generally to cases where a macroscopic system with infinitely many degrees of freedom experiences decoherence due to interaction with its environment (see Donald 1998)[^donald-1998]. However, model calculations by Hollowood (2013, 2014)[^hollowood-2014] indicate that the problem may be less severe in realistic circumstances than originally supposed, and the issue needs further investigation.
 
-Modal interpretations with an a priori fixed preferred observable (MHI, and Bohm’s interpretation) are immune to the above objections: decoherence by the environment need not be invoked in order to account for the definiteness of the apparatus’ pointer position (neither in ideal nor in non-ideal measurements). However, in MHI there still is a relation with the decoherence program. In fact, the measuring apparatus is always a macroscopic system with a huge number of degrees of freedom, and the pointer must therefore be a “collective” and empirically accessible observable; as a consequence, the many degrees of freedom —and the corresponding degeneracies— of the pointer play the role of a decohering “internal environment” (for details, see Lombardi et al. 2011)[^lombardi-2011]. The role of decoherence in the MHI becomes clearer when the phenomenon of decoherence is understood from a closed-system perspective (Castagnino, Fortin, and Lombardi 2010)[^castagnino-2010][^lombardi-2010]. (See the entry on the role of decoherence in quantum mechanics.)
+Modal interpretations with an a priori fixed preferred observable (MHI, and Bohm’s interpretation) are immune to the above objections: decoherence by the environment need not be invoked in order to account for the definiteness of the apparatus’ pointer position (neither in ideal nor in non-ideal measurements). However, in MHI there still is a relation with the decoherence program. In fact, the measuring apparatus is always a macroscopic system with a huge number of degrees of freedom, and the pointer must therefore be a “collective” and empirically accessible observable; as a consequence, the many degrees of freedom —and the corresponding degeneracies— of the pointer play the role of a decohering “internal environment” (for details, see Lombardi et al. 2011)[^lombardi-2011]. The role of decoherence in the MHI becomes clearer when the phenomenon of decoherence is understood from a closed-system perspective (Castagnino, Fortin, and Lombardi 2010)[^castagnino-2010][^lombardi-2010]. (See the entry on [the role of decoherence in quantum mechanics](../q/qm-decoherence.md).)
 
 ## 11. The measurement problem revisited: completeness and hidden variables
 
@@ -263,24 +264,20 @@ These various proposals and developments have arisen in the context of detailed 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-modal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/qm-modal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=qm-modal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/qm-modal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-modal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm-modal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm-modal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm-modal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- French, S., 2020, “[What is this thing called structure? (Rummaging in the toolbox of metaphysics for an answer)](http://philsci-archive.pitt.edu/id/eprint/16921),” unpublished manuscript, PhiSci Archives.
-- Terekhovich, V., 2019, “[Modal approaches in metaphysics and quantum mechanics](https://arxiv.org/abs/1909.10046v1),” manuscript at arXiv.org. Published in Russian in *Metaphysics*, 2015, 1(15): 129–152.
+* French, S., 2020, “[What is this thing called structure? (Rummaging in the toolbox of metaphysics for an answer)](http://philsci-archive.pitt.edu/id/eprint/16921),” unpublished manuscript, PhiSci Archives.
+* Terekhovich, V., 2019, “[Modal approaches in metaphysics and quantum mechanics](https://arxiv.org/abs/1909.10046v1),” manuscript at arXiv.org. Published in Russian in *Metaphysics*, 2015, 1(15): 129–152.
 
 ## Related Entries
 
-quantum mechanics | quantum mechanics: Bohmian mechanics | quantum mechanics: Everettian | quantum mechanics: Kochen-Specker theorem | quantum mechanics: many-worlds interpretation of | quantum mechanics: relational | quantum mechanics: the role of decoherence in | quantum theory: philosophical issues in | quantum theory: the Einstein-Podolsky-Rosen argument in
+[quantum mechanics](../q/qm.md) | [quantum mechanics: Bohmian mechanics](../q/qm-bohm.md) | [quantum mechanics: Everettian](../q/qm-everett.md) | [quantum mechanics: Kochen-Specker theorem](../k/kochen-specker.md) | [quantum mechanics: many-worlds interpretation of](../q/qm-manyworlds.md) | [quantum mechanics: relational](../q/qm-relational.md) | [quantum mechanics: the role of decoherence in](../q/qm-decoherence.md) | [quantum theory: philosophical issues in](../q/qt-issues.md) | [quantum theory: the Einstein-Podolsky-Rosen argument in](../q/qt-epr.md)
 
 ### Acknowledgments
 
-As of the December 2012 update, the credited authors for this entry are Olimpia Lombardi and Dennis Dieks. The [original version of this entry](https://plato.stanford.edu/archives/fall2007/entries/qm-modal/) (published in 2002, last archived in Fall 2007) was authored solely by Michael Dickson and we acknowledge that some sentences of that first version are still part of the current entry.
+As of the December 2012 update, the credited authors for this entry are Olimpia Lombardi and Dennis Dieks. The [original version of this entry](../q/qm-modal.md) (published in 2002, last archived in Fall 2007) was authored solely by Michael Dickson and we acknowledge that some sentences of that first version are still part of the current entry.
 
 [^albert-1990]: Albert, D. and B. Loewer, 1990, “Wanted dead or alive: two attempts to solve Schrödinger’s paradox,” in *Proceedings of the PSA 1990* (Volume 1), A. Fine, M. Forbes, and L. Wessels (eds.), East Lansing, Michigan: Philosophy of Science Association, pp. 277–285.
 
@@ -432,7 +429,7 @@ As of the December 2012 update, the credited authors for this entry are Olimpia 
 
 [^ladyman-1998]: Ladyman, J., 1998, “What is structural realism?,” *Studies in History and Philosophy of Science*, 29: 409–424.
 
-[^laudisa-2021]: Laudisa, F. and C. Rovelli, 2021, “Relational quantum mechanics,” in *The Stanford Encyclopedia of Philosophy*, Spring 2021 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/qm-relational/](https://plato.stanford.edu/archives/spr2021/entries/qm-relational/)>.
+[^laudisa-2021]: Laudisa, F. and C. Rovelli, 2021, “Relational quantum mechanics,” in *The Stanford Encyclopedia of Philosophy*, Spring 2021 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/qm-relational/](../q/qm-relational.md)>.
 
 [^lombardi-2025]: Lombardi, O., 2025, *The Modal-Hamiltonian Interpretation of Quantum Mechanics*, Oxford: Oxford University Press.
 
@@ -446,11 +443,11 @@ As of the December 2012 update, the credited authors for this entry are Olimpia 
 
 [^maudlin-1995]: Maudlin, T., 1995, “Three measurement problems,” *Topoi*, 14: 7–15.
 
-[^menzel-2018]: Menzel, C., 2018, “Actualism,” in *The Stanford Encyclopedia of Philosophy*, Summer 2018 Edition, Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/sum2018/entries/actualism/](https://plato.stanford.edu/archives/sum2018/entries/actualism/)>).
+[^menzel-2018]: Menzel, C., 2018, “Actualism,” in *The Stanford Encyclopedia of Philosophy*, Summer 2018 Edition, Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/sum2018/entries/actualism/](../a/actualism.md)>).
 
 [^myrvold-2002]: Myrvold, W., 2002, “Modal interpretations and relativity,” *Foundations of Physics*, 32: 1773–1784.
 
-[^myrvold-2018]: –––, 2018, “Philosophical issues in quantum theory,” in *The Stanford Encyclopedia of Philosophy*, Fall 2018 Edition, Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2018/entries/qt-issues/](https://plato.stanford.edu/archives/fall2018/entries/qt-issues/)>).
+[^myrvold-2018]: –––, 2018, “Philosophical issues in quantum theory,” in *The Stanford Encyclopedia of Philosophy*, Fall 2018 Edition, Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2018/entries/qt-issues/](../q/qt-issues.md)>).
 
 [^nakayama-2008a]: Nakayama, K., 2008a, “Reformulation of a modal interpretation of quantum mechanics in the topos M-set,” *Ryokoku Journal of Humanities and Sciences*, 29: 159–168.
 

@@ -1,4 +1,5 @@
 # Religion and Morality in Western Philosophy
+
 **First published Wed Sep 27, 2006; substantive revision Wed Sep 25, 2024**
 
 *Hare, John, Herdt, Jennifer*
@@ -143,11 +144,7 @@ As these recent developments indicate, while much contemporary ethical reflectio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religion-morality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/religion-morality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=religion-morality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/religion-morality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religion-morality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/religion-morality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=religion-morality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/religion-morality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -155,7 +152,7 @@ As these recent developments indicate, while much contemporary ethical reflectio
 
 ## Related Entries
 
-Aquinas, Thomas: moral, political, and legal philosophy | Aristotle, General Topics: ethics | Duns Scotus, John | ethics: natural law tradition | Holbach, Paul-Henri Thiry (Baron) d’ | Kant, Immanuel: and Hume on morality | Moore, George Edward: moral philosophy | morality, definition of | Nietzsche, Friedrich: moral and political philosophy | Plato: ethics | voluntarism, theological
+[Aquinas, Thomas: moral, political, and legal philosophy](../a/aquinas-moral-political.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Duns Scotus, John](../d/duns-scotus.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [Holbach, Paul-Henri Thiry (Baron) d’](../h/holbach.md) | [Kant, Immanuel: and Hume on morality](../k/kant-hume-morality.md) | [Moore, George Edward: moral philosophy](../m/moore-moral.md) | [morality, definition of](../m/morality-definition.md) | [Nietzsche, Friedrich: moral and political philosophy](../n/nietzsche-moral-political.md) | [Plato: ethics](../p/plato-ethics.md) | [voluntarism, theological](../v/voluntarism-theological.md)
 
 [^anselm-1968]: Anselm, *Anselmi Cantuariensis Archiepiscopi Opera Omnia*, Franciscus Salesius (ed.), Stuttgart-Bad Cannstatt: Friedrich Fromann Verlag, 1968.
 

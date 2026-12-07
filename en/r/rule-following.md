@@ -1,4 +1,5 @@
 # Rule-Following and Intentionality
+
 **First published Tue Apr 12, 2022; substantive revision Mon Nov 23, 2026**
 
 *Miller, Alexander, Sultanescu, Olivia*
@@ -31,14 +32,14 @@ Before considering the arguments themselves, we’ll pause to reflect on views a
 
 In his influential 1989 survey, Paul Boghossian distinguishes between two broad types of view:
 
-- *The Sellarsian View:* the notion of linguistic meaning is explanatorily prior to the notion of mental content (Sellars 1956)[^sellars-1956].
-- *The Gricean View:* the notion of mental content is explanatorily prior to the notion of linguistic meaning (Grice 1989)[^grice-1989].
+* *The Sellarsian View:* the notion of linguistic meaning is explanatorily prior to the notion of mental content (Sellars 1956)[^sellars-1956].
+* *The Gricean View:* the notion of mental content is explanatorily prior to the notion of linguistic meaning (Grice 1989)[^grice-1989].
 
 Boghossian suggests that, irrespective of which of these views is adopted, it will not be possible to develop a sceptical argument that exclusively targets linguistic meaning. On the Sellarsian View, the conclusion that there are no facts about linguistic meaning will ensure that there are no facts about mental content, since on that view it is from the former sort of fact that the latter sort of fact would have to be derived. On the Gricean view, raising a sceptical doubt about linguistic meaning cannot be done without raising a sceptical doubt about mental content.
 
 We would add a third possible view:
 
-- *The Davidsonian View:* the notions of mental content and linguistic meaning are explanatorily interdependent; neither takes explanatory priority over the other (Davidson 1984, 2001)[^davidson-1984][^davidson-2001].
+* *The Davidsonian View:* the notions of mental content and linguistic meaning are explanatorily interdependent; neither takes explanatory priority over the other (Davidson 1984, 2001)[^davidson-1984][^davidson-2001].
 
 Clearly, on the Davidsonian view, one cannot pose a sceptical threat to the existence of facts about the meanings of linguistic expressions without also threatening the existence of facts about mental content, and vice versa. And we can add Boghossian’s further observation:
 
@@ -86,9 +87,9 @@ We’ll consider whether dispositionalism can muster resources to deal plausibly
 
 According to a prominent line of thought, the notion of correctness involved in the seemingly platitudinous claim that meaningful expressions have conditions of correct application is *intrinsically normative*. On this reading, meaning facts are normative facts—they not only sort the applications of expressions into correct or incorrect, but also prescribe how expressions ought to be applied. They issue semantic categorical obligations that bind speakers in determinate ways; the justified applications are precisely those that fulfil these semantic obligations. (The kind of normativity at stake is meaning engendered, rather than meaning determining; it is grounded in meaning, rather than grounding meaning. See Glüer and Wikforss 2009 for this helpful distinction.)[^glüer-2009]
 
-To illustrate how the second condition, thus construed, constrains accounts of meaning, let us again consider Kripke’s discussion of dispositionalism. He thinks that the dispositionalist offers “a descriptive account” of the relation between what one means by an expression and one’s uses of that expression, but that “this is not the proper account of the relation, which is *normative*, not descriptive” (1982: 37). More generally, Kripke says, “the relation of meaning and intention to future action is *normative*, not *descriptive*” (1982: 37). Among the commentators who read the second condition in this way are Wikforss 2001, Glüer and Wikforss 2009, Hattiangadi 2006 and 2007, and Miller 2011, 2012. Thus construed, the sceptical argument can be compared to arguments in metaethics that purport to establish, by drawing on J. L. Mackie’s (1977)[^mackie-1977] argument from queerness concerning the seemingly problematic metaphysical and epistemological status of moral properties, an error-theory of moral judgment (Miller 2010a, 2020)[^miller-2010a][^miller-2020]. (See the entry on moral anti-realism.)[^note-4]
+To illustrate how the second condition, thus construed, constrains accounts of meaning, let us again consider Kripke’s discussion of dispositionalism. He thinks that the dispositionalist offers “a descriptive account” of the relation between what one means by an expression and one’s uses of that expression, but that “this is not the proper account of the relation, which is *normative*, not descriptive” (1982: 37). More generally, Kripke says, “the relation of meaning and intention to future action is *normative*, not *descriptive*” (1982: 37). Among the commentators who read the second condition in this way are Wikforss 2001, Glüer and Wikforss 2009, Hattiangadi 2006 and 2007, and Miller 2011, 2012. Thus construed, the sceptical argument can be compared to arguments in metaethics that purport to establish, by drawing on J. L. Mackie’s (1977)[^mackie-1977] argument from queerness concerning the seemingly problematic metaphysical and epistemological status of moral properties, an error-theory of moral judgment (Miller 2010a, 2020)[^miller-2010a][^miller-2020]. (See the entry on [moral anti-realism](../m/moral-anti-realism.md).)[^note-4]
 
-Kripke’s discussion has resulted in a vigorous debate about whether meaning really is normative, as well as about how the normativity of meaning is best understood. For a defence of the claim that meaning is normative, see Whiting 2007, 2009, 2016 (note that Whiting focuses on the idea that meaning facts engender permissions to apply words correctly and obligations not to apply them incorrectly, though both the permissions and the obligations are defeasible). For further discussion of how the claim that meaning is normative should be understood, see Whiting 2024. For criticism of the view that meaning is normative, see Fodor 1990, Glüer and Pagin 1998, Glüer 1999, Wikforss 2001, Boghossian 2005, Miller 2006, Hattiangadi 2006, 2007, and Glüer and Wikforss 2009. (See also the entry on the normativity of meaning.) Some philosophers seek to carve a middle ground between the normativist and the anti-normativist positions—for instance, by claiming that meaning facts are essentially justificatory (Gampel 1997)[^gampel-1997], or that they have hypothetical implications that are essential to them, thus being fundamentally unlike natural facts, which may be hypothetically normative only accidentally (Verheggen 2011; Chapter 2 of Myers and Verheggen 2016; Verheggen 2025)[^myers-2016][^verheggen-2011][^verheggen-2025]. Hannah Ginsborg proposes a novel conception of normativity as more basic than rules (Ginsborg 2011b, 2012, 2022a, b)[^ginsborg-2011b][^ginsborg-2012][^ginsborg-2022a], which we shall briefly discuss in the last section.
+Kripke’s discussion has resulted in a vigorous debate about whether meaning really is normative, as well as about how the normativity of meaning is best understood. For a defence of the claim that meaning is normative, see Whiting 2007, 2009, 2016 (note that Whiting focuses on the idea that meaning facts engender permissions to apply words correctly and obligations not to apply them incorrectly, though both the permissions and the obligations are defeasible). For further discussion of how the claim that meaning is normative should be understood, see Whiting 2024. For criticism of the view that meaning is normative, see Fodor 1990, Glüer and Pagin 1998, Glüer 1999, Wikforss 2001, Boghossian 2005, Miller 2006, Hattiangadi 2006, 2007, and Glüer and Wikforss 2009. (See also the entry on the [normativity of meaning](../m/meaning-normativity.md).) Some philosophers seek to carve a middle ground between the normativist and the anti-normativist positions—for instance, by claiming that meaning facts are essentially justificatory (Gampel 1997)[^gampel-1997], or that they have hypothetical implications that are essential to them, thus being fundamentally unlike natural facts, which may be hypothetically normative only accidentally (Verheggen 2011; Chapter 2 of Myers and Verheggen 2016; Verheggen 2025)[^myers-2016][^verheggen-2011][^verheggen-2025]. Hannah Ginsborg proposes a novel conception of normativity as more basic than rules (Ginsborg 2011b, 2012, 2022a, b)[^ginsborg-2011b][^ginsborg-2012][^ginsborg-2022a], which we shall briefly discuss in the last section.
 
 Some commentators take the normativity condition to amount to an agential requirement, one that primarily concerns the *applications* or *uses* of expressions. The thought is that meaningful uses of expressions are not arbitrary—they are not unjustified leaps in the dark. An adequate conception of meaning must be able to account for this. This view of the normativity condition claims to shed light on Kripke’s numerous appeals to the metaphor of blindness (1982: 10, 15, 17, 23, 87). Kusch thinks that the requirement of non-blindness is best understood as falling under the purview of semantic normativity (which, contra the normativist interpreters, he does not take to involve categorical obligations), and that it is best understood as indicating that the speaker’s “meaning-constituting mental state guides and instructs” her on how to apply the expression, that the speaker “can refer to this mental state in order to justify her use” of the expression, and that this state
 
@@ -210,7 +211,7 @@ A reductionist position that has been somewhat neglected in the rule-following l
 
 Take a predicate like ‘green’. The totality of facts about our previous use and dispositions to use ‘green’ are *consistent* with it referring to the property *green* but also with it referring to the property *grue*. So, what might ground the claim that the property *green* is somehow privileged as the referent of ‘green’? Lewis can be taken to advocate a form of “interpretationism” according to which semantic facts are constitutively determined by the best theory of the data (J. R. G. Williams 2007)[^williams-2007]. Among the a priori constitutive constraints governing what counts as the best theory is a principle requiring that the referents assigned to expressions be the most natural of those consistent with the data. Since *green* is more natural than *grue*, it is more “eligible” than grue to be assigned to ‘green’ as its referent. Likewise for adding and quadding. In this way, the indeterminacy left open by facts about use is fended off, Lewis thinks.
 
-Lewis’s proposal is not *ad hoc*, as the notion of a natural property that it utilises is required, for example, by his account of laws of nature (see the entry on David Lewis, section 4.6, and also the entry on natural-properties). However, its application to the rule-following problem faces a number of challenges. First, it is not obvious how it extends to the mathematical examples that are the focus of Kripke’s Wittgenstein. Boghossian writes,
+Lewis’s proposal is not *ad hoc*, as the notion of a natural property that it utilises is required, for example, by his account of laws of nature (see the entry on [David Lewis](../d/david-lewis.md), section 4.6, and also the entry on [natural-properties](../n/natural-properties.md)). However, its application to the rule-following problem faces a number of challenges. First, it is not obvious how it extends to the mathematical examples that are the focus of Kripke’s Wittgenstein. Boghossian writes,
 
 > I see no obvious notion of naturalness that will cover both the notion of a natural property, as it might figure in an account of similarity or lawlikeness, and that of a natural function. (2015: 355)
 
@@ -312,19 +313,15 @@ A comprehensive commentary on Kripke’s Wittgenstein that was published as this
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rule-following). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rule-following/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rule-following&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rule-following/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rule-following" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rule-following/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rule-following&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rule-following/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Rule-Following](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0106.xml), online bibliography by Martin Kusch, University of Vienna, Oxford Bibliographies.
+* [Rule-Following](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0106.xml), online bibliography by Martin Kusch, University of Vienna, Oxford Bibliographies.
 
 ## Related Entries
 
-Lewis, David | meaning: normativity of | moral anti-realism | properties: natural
+[Lewis, David](../d/david-lewis.md) | [meaning: normativity of](../m/meaning-normativity.md) | [moral anti-realism](../m/moral-anti-realism.md) | [properties: natural](../n/natural-properties.md)
 
 ### Acknowledgements
 
@@ -480,7 +477,7 @@ However, it seems to us that the criticism misses the dialectical force of the a
 
 [^glüer-2009]: Glüer, Kathrin and Åsa Wikforss, 2009, “Against Content Normativity”, *Mind*, 118(469): 31–70. doi:10.1093/mind/fzn154
 
-[^glüer-2018]: –––, 2018 [2020], “The Normativity of Meaning and Content”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/meaning-normativity/](https://plato.stanford.edu/archives/fall2020/entries/meaning-normativity/)>.
+[^glüer-2018]: –––, 2018 [2020], “The Normativity of Meaning and Content”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/meaning-normativity/](../m/meaning-normativity.md)>.
 
 [^goldfarb-1985]: Goldfarb, Warren, 1985, “Kripke on Wittgenstein on Rules”, *Journal of Philosophy*, 82(9): 471–488; reprinted in Miller and Wright 2002: 92–107 (ch. 6). doi:10.2307/2026277
 
@@ -672,7 +669,7 @@ However, it seems to us that the criticism misses the dialectical force of the a
 
 [^warren-2020]: Warren, Jared, 2020, “Killing Kripkenstein’s Monster”, *Noûs*, 54(2): 257–289. doi:10.1111/nous.12242
 
-[^weatherson-2009]: Weatherson, Brian, 2009 [2021], “David Lewis”, in *The Stanford Encyclopedia of Philosophy* (Winter2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/david-lewis/](https://plato.stanford.edu/archives/win2021/entries/david-lewis/)
+[^weatherson-2009]: Weatherson, Brian, 2009 [2021], “David Lewis”, in *The Stanford Encyclopedia of Philosophy* (Winter2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/david-lewis/](../d/david-lewis.md)
 
 [^whiting-2006]: Whiting, Daniel, 2006, “Between Primitivism and Naturalism: Brandom’s Theory of Meaning”, *Acta Analytica*, 21(3): 3–22. doi:10.1007/s12136-006-1007-9
 

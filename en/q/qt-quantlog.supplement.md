@@ -2,17 +2,17 @@
 
 > （《qt-quantlog》词条补充材料，源：plato.stanford.edu/entries/qt-quantlog/supplement.html）
 
-#### Supplement to Quantum Logic and Probability Theory
+## Supplement to Quantum Logic and Probability Theory
 
 ## The Basic Theory of Ordering Relations
 
 What follows is the briefest possible summary of the order-theoretic notions used in the main text. For a good introduction to this material, see Davey & Priestley (1990). More advanced treatments can be found in Grätzer (1998) and Birkhoff (1967).
 
-- 1. Ordered Sets
-- 2. Lattices
-- 3. Ortholattices
-- 4. Orthomodularity
-- 5. Closure Operators, Interior Operators and Adjunctions
+* 1\. Ordered Sets
+* 2\. Lattices
+* 3\. Ortholattices
+* 4\. Orthomodularity
+* 5\. Closure Operators, Interior Operators and Adjunctions
 
 ### 1. Ordered Sets
 
@@ -98,13 +98,13 @@ Let $P$ and $Q$ be posets. A mapping $f : P \rightarrow Q$ is *order preserving*
 
 A *closure* *operator* on a poset $P$ is an order-preserving map $\mathbf{cl} : P \rightarrow P$ such that for all $p \in P$,
 
-- $\mathbf{cl}(\mathbf{cl}(p)) = \mathbf{cl}(p)$
-- $p \unlhd \mathbf{cl}(p)$.
+* $\mathbf{cl}(\mathbf{cl}(p)) = \mathbf{cl}(p)$
+* $p \unlhd \mathbf{cl}(p)$.
 
 Dually, an *interior operator* on $P$ is an order-preserving mapping $\mathbf{int} : P \rightarrow P$ on $P$ such that for all $p \in P$,
 
-- $\mathbf{int}(\mathbf{int}(p)) = \mathbf{int}(p)$
-- $\mathbf{int}(p) \unlhd p$
+* $\mathbf{int}(\mathbf{int}(p)) = \mathbf{int}(p)$
+* $\mathbf{int}(p) \unlhd p$
 
 Elements in the range of $\mathbf{cl}$ are said to be *closed*; those in the range of $\mathbf{int}$ are said to be *open*. If $P$ is a (complete) lattice, then the set of closed, respectively open, subsets of $P$ under a closure or interior mapping is again a (complete) lattice.
 

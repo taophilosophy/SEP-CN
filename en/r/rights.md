@@ -1,4 +1,5 @@
 # Rights
+
 **First published Mon Dec 19, 2005; substantive revision Sat Jun 7, 2025**
 
 *Wenar, Leif, Cruft, Rowan*
@@ -25,7 +26,7 @@ We encounter assertions of rights as we encounter sounds: persistently and in gr
 
 Many of these categories have sub-categories. For instance, natural rights are the sub-class of moral rights that humans have because of their nature. Or again, the rights of political speech are a subclass of the rights of free expression.
 
-The study of particular rights is primarily an investigation into how such categories and sub-categories overlap. There has been much discussion, for example, of whether human rights are natural rights, whether the right to privacy is a legal right, and whether the legal right to life is a forfeitable right. (For the central jurisprudential debate over the relation between legal and moral rights, see entries on legal positivism, natural law theories, and the nature of law.) Sometimes theorists will also do analytical work on a single subcategory: for example, Steiner (2013)[^steiner-2013] questions whether inalienable or unwaivable rights are logically possible, and Andersson (2013)[^andersson-2013] discusses who moral right-holders are, and M. Gilbert (2018)[^gilbert-2018] focuses on justifying what she calls “demand-rights”, which give the right-holder standing to demand its object.
+The study of particular rights is primarily an investigation into how such categories and sub-categories overlap. There has been much discussion, for example, of whether human rights are natural rights, whether the right to privacy is a legal right, and whether the legal right to life is a forfeitable right. (For the central jurisprudential debate over the relation between legal and moral rights, see entries on [legal positivism](../l/legal-positivism.md), [natural law theories](../n/natural-law-theories.md), and [the nature of law](../l/lawphil-nature.md).) Sometimes theorists will also do analytical work on a single subcategory: for example, Steiner (2013)[^steiner-2013] questions whether inalienable or unwaivable rights are logically possible, and Andersson (2013)[^andersson-2013] discusses who moral right-holders are, and M. Gilbert (2018)[^gilbert-2018] focuses on justifying what she calls “demand-rights”, which give the right-holder standing to demand its object.
 
 ## 2. The Analysis of Rights
 
@@ -83,19 +84,9 @@ The United States Congress lacks the ability within the Constitution to impose u
 
 Hohfeld arranged the four incidents in tables of “opposites” and “correlatives” so as to display the logical structure of his system. In order to fill out the tables he added some further terminology. For instance, if a person *A* has a claim, then *A* lacks a “no-claim” (a no-claim is the opposite of a claim). And if a person *A* has a power, then some person *B* has a “liability” (a liability is the correlative of a power).
 
-| **Opposites** |   |   |   |
-| --- | --- | --- | --- |
-| If *A* has | a Claim, | then *A* lacks | a No-claim. |
-| … | a Privilege, | … | a Duty. |
-| … | a Power, | … | a Disability. |
-| … | an Immunity, | … | a Liability. |
+<table> <tbody> <tr> <td colspan="2"><strong>Opposites</strong></td> </tr> <tr> <td>If <em>A</em> has</td> <td>a Claim,</td> <td>then <em>A</em> lacks</td> <td>a No-claim.</td> </tr> <tr> <td class="center">&hellip;</td> <td>a Privilege,</td> <td class="center">&hellip;</td> <td>a Duty.</td> </tr> <tr> <td class="center">&hellip;</td> <td>a Power,</td> <td class="center">&hellip;</td> <td>a Disability.</td> </tr> <tr> <td class="center">&hellip;</td> <td>an Immunity,</td> <td class="center">&hellip;</td> <td>a Liability.</td> </tr> </tbody> </table>
 
-| **Correlatives** |   |   |   |
-| --- | --- | --- | --- |
-| If *A* has | a Claim, | then some person *B* has | a Duty. |
-| … | a Privilege, | … | a No-claim. |
-| … | a Power, | … | a Liability. |
-| … | an Immunity, | … | a Disability. |
+<table> <tbody> <tr> <td colspan="2"><strong>Correlatives</strong></td> </tr> <tr> <td>If <em>A</em> has</td> <td>a Claim,</td> <td>then some person <em>B</em> has</td> <td>a Duty.</td> </tr> <tr> <td class="center">&hellip;</td> <td>a Privilege,</td> <td class="center">&hellip;</td> <td>a No-claim.</td> </tr> <tr> <td class="center">&hellip;</td> <td>a Power,</td> <td class="center">&hellip;</td> <td>a Liability.</td> </tr> <tr> <td class="center">&hellip;</td> <td>an Immunity,</td> <td class="center">&hellip;</td> <td>a Disability.</td> </tr> </tbody> </table>
 
 #### 2.1.6 Molecular Rights
 
@@ -139,19 +130,19 @@ All rights can be represented by Hohfeldian diagrams, like the diagram of the pr
 
 The question of the distinctive function of rights is the question of what rights do for those who hold them. Before discussing the two major positions on this issue, we can survey some statements that theorists have made that may appear to be describing which Hohfeldian incidents are rights:
 
-- “In the strictest sense” all rights are claims. (Hohfeld 1919: 36)[^hohfeld-1919]
-- To have a right is to have a “valid claim”. (Feinberg 1970: 257)[^feinberg-1970]
-- “Rights are built around the claims of patients on an agent”. (Walen 2019: 58)[^walen-2019]
-- “A right, in the most important sense, is the conjunction of a [privilege] and a claim-right”. (Mackie 1979: 169)[^mackie-1979]
-- “Rights are permissions rather than requirements. Rights tell us what the bearer is at liberty to do”. (Louden 1983: 95)[^louden-1983]
-- “No one ever has a right to do something; he only has a right that some one else shall do (or refrain from doing) something”. (Williams 1956: 1145 [1968: 125])[^williams-1956]
-- “A person who says to another ‘I have a right to do it’ is not saying that … it is not wrong to do it. He is claiming that the other has a duty not to interfere”. (Raz 1994: 275)[^raz-1994]
-- “A right is an established way of acting”. (R. Martin 1993: 1)[^martin-1993]
-- “It is hard to think of rights except as capable of *exercise*”. (Hart 1982: 185)[^hart-1982]
-- “A right is a *power* which a creature ought to possess”. (Plamenatz 1938: 82)[^plamenatz-1938]
-- “All rights are essentially property rights”. (Steiner 1994: 93)[^steiner-1994]
-- “Rights are themselves *property*, things we own”. (Feinberg 1973: 75)[^feinberg-1973]
-- “Rights are generally understood to be valuable possessions”. (M. Gilbert 2018: 6)[^gilbert-2018]
+* “In the strictest sense” all rights are claims. (Hohfeld 1919: 36)[^hohfeld-1919]
+* To have a right is to have a “valid claim”. (Feinberg 1970: 257)[^feinberg-1970]
+* “Rights are built around the claims of patients on an agent”. (Walen 2019: 58)[^walen-2019]
+* “A right, in the most important sense, is the conjunction of a [privilege] and a claim-right”. (Mackie 1979: 169)[^mackie-1979]
+* “Rights are permissions rather than requirements. Rights tell us what the bearer is at liberty to do”. (Louden 1983: 95)[^louden-1983]
+* “No one ever has a right to do something; he only has a right that some one else shall do (or refrain from doing) something”. (Williams 1956: 1145 [1968: 125])[^williams-1956]
+* “A person who says to another ‘I have a right to do it’ is not saying that … it is not wrong to do it. He is claiming that the other has a duty not to interfere”. (Raz 1994: 275)[^raz-1994]
+* “A right is an established way of acting”. (R. Martin 1993: 1)[^martin-1993]
+* “It is hard to think of rights except as capable of *exercise*”. (Hart 1982: 185)[^hart-1982]
+* “A right is a *power* which a creature ought to possess”. (Plamenatz 1938: 82)[^plamenatz-1938]
+* “All rights are essentially property rights”. (Steiner 1994: 93)[^steiner-1994]
+* “Rights are themselves *property*, things we own”. (Feinberg 1973: 75)[^feinberg-1973]
+* “Rights are generally understood to be valuable possessions”. (M. Gilbert 2018: 6)[^gilbert-2018]
 
 At first, this survey might remind one the proverb of the blind men, each of whom is feeling a different part of an elephant. However, we should distinguish between two different aims that a theorist might have when they make a statement of the form “All rights are *x*”. A theorist may be *attempting to analyze* the meaning of our ordinary concept of rights, or they may be *stipulating a definition* of “rights” within her own ethical, political or legal theory.
 
@@ -339,7 +330,7 @@ Alongside limits driven by accounts of rights’ distinctive function, further l
 
 Kramer also holds that “ultimate value is the hallmark of the beings who are included in the category of potential holders of claim-rights” (2024: 317). Kramer argues that living humans, dead and future people, certain groups and corporations, and many but not all non-human animals are included in the class of potential legal right-holders, and many of these are also holders of pre-legal moral rights. At the same time, he argues that plants, ecological entities such as rivers or rock formations, fictional entities and artworks are excluded because they lack “self-reflective attunedness that is characteristic of conscious engagement with oneself and with the world”, despite the fact that the furtherance of the interests of many such entities is intrinsically valuable (Kramer 2024: 318)[^kramer-2024].
 
-There is much work on the possibility of dead people holding rights, including Baier 1981, Belliotti 1979, Brecher 2002, Bowen 2022, Fabre 2008, Stemplowska 2020. There is also much work on the idea of future people’s rights, including Fabre 2009, Woods 2016, Kramer 2024—see also entries on the non-identity problem and broader work on intergenerational justice. There is an equally extensive literature on animal rights and rights of ecosystems. Some legal systems have made ground-breaking claims to accord legal rights to rivers and mountains; such claims are scrutinized in Kramer 2024 and J. Gilbert 2024. Group rights and rights of corporations are discussed in their own entry, and emerging topics include the possibility of rights against the self (Muñoz & Baron-Schmitt 2024; Schaab 2021)[^muñoz-2024][^schaab-2021], and the possibility of rights held by AI systems and robots (Basl & Bowen 2020; Schwitzgebel & Garza 2015)[^basl-2020][^bowen-2020][^schwitzgebel-2015].
+There is much work on the possibility of dead people holding rights, including Baier 1981, Belliotti 1979, Brecher 2002, Bowen 2022, Fabre 2008, Stemplowska 2020. There is also much work on the idea of future people’s rights, including Fabre 2009, Woods 2016, Kramer 2024—see also entries on [the non-identity problem](../n/nonidentity-problem.md) and broader work on [intergenerational justice](../j/justice-intergenerational.md). There is an equally extensive literature on [animal rights and rights of ecosystems](../m/moral-animal.md). Some legal systems have made ground-breaking claims to accord legal rights to rivers and mountains; such claims are scrutinized in Kramer 2024 and J. Gilbert 2024. [Group rights and rights of corporations](../r/rights-group.md) are discussed in their own entry, and emerging topics include the possibility of rights against the self (Muñoz & Baron-Schmitt 2024; Schaab 2021)[^muñoz-2024][^schaab-2021], and the possibility of rights held by AI systems and robots (Basl & Bowen 2020; Schwitzgebel & Garza 2015)[^basl-2020][^bowen-2020][^schwitzgebel-2015].
 
 ## 6. Three Approaches to the Justification of Rights
 
@@ -445,20 +436,16 @@ Many African communitarians offer positions less opposed to rights: positions th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rights). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rights/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rights&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rights/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rights" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rights/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rights&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rights/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Altschul, Jon, 2010, “[Epistemic Entitlement](https://www.iep.utm.edu/ep-en/)”, entry in the *Internet Encyclopedia of Philosophy*.
-- Myhrvold-Hanssen, Thomas L., 2003, “[Democracy, News Media, and Famine Prevention: Amartya Sen and the Bihar Famine of 1966–67 (Word doc)](http://www.disasterdiplomacy.org/docs/MyhrvoldHanssenBiharFamine.doc)”, published at [Disaster Diplomacy](https://disasterdiplomacy.org/).
+* Altschul, Jon, 2010, “[Epistemic Entitlement](https://www.iep.utm.edu/ep-en/)”, entry in the *Internet Encyclopedia of Philosophy*.
+* Myhrvold-Hanssen, Thomas L., 2003, “[Democracy, News Media, and Famine Prevention: Amartya Sen and the Bihar Famine of 1966–67 (Word doc)](http://www.disasterdiplomacy.org/docs/MyhrvoldHanssenBiharFamine.doc)”, published at [Disaster Diplomacy](https://disasterdiplomacy.org/).
 
 ## Related Entries
 
-animals: moral status of | communitarianism | consequentialism | justice: intergenerational | legal rights | liberalism | libertarianism | Locke, John | nature of law | nature of law: legal positivism | nature of law: natural law theories | nonidentity problem | property and ownership | reasons for action: agent-neutral vs. agent-relative | rights: group | rights: human
+[animals: moral status of](../m/moral-animal.md) | [communitarianism](../c/communitarianism.md) | [consequentialism](../c/consequentialism.md) | [justice: intergenerational](../j/justice-intergenerational.md) | [legal rights](../l/legal-rights.md) | [liberalism](../l/liberalism.md) | [libertarianism](../l/libertarianism.md) | [Locke, John](../l/locke.md) | [nature of law](../l/lawphil-nature.md) | [nature of law: legal positivism](../l/legal-positivism.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [nonidentity problem](../n/nonidentity-problem.md) | [property and ownership](../p/property.md) | [reasons for action: agent-neutral vs. agent-relative](../r/reasons-agent.md) | [rights: group](../r/rights-group.md) | [rights: human](../r/rights-human.md)
 
 [^ackerly-2013]: Ackerly, Brooke, 2013, “Feminist and Activist Approaches to Human Rights”, in *Human Rights: Politics and Practice*, second edition, Michael Goodhart (ed.), Oxford: Oxford University Press, 27–41 (ch. 2).
 

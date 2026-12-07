@@ -1,4 +1,5 @@
 # Religious Diversity (Pluralism)
+
 **First published Tue May 25, 2004; substantive revision Fri Feb 21, 2025**
 
 *Basinger, David*
@@ -243,21 +244,17 @@ As we have seen, discussions of religious diversity do not lend themselves to ea
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religious-pluralism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/religious-pluralism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=religious-pluralism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/religious-pluralism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=religious-pluralism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/religious-pluralism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=religious-pluralism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/religious-pluralism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Pluralism Project, Harvard University.](https://pluralism.org/)
-- [Religious Pluralism, The Dialogue Institute.](https://dialogueinstitute.org/)
-- [The Global Centre for Pluralism, Ottawa.](https://www.pluralism.ca/)
+* [The Pluralism Project, Harvard University.](https://pluralism.org/)
+* [Religious Pluralism, The Dialogue Institute.](https://dialogueinstitute.org/)
+* [The Global Centre for Pluralism, Ottawa.](https://www.pluralism.ca/)
 
 ## Related Entries
 
-disagreement | fideism | religion: epistemology of | religious commitment and reason | religious experience | toleration
+[disagreement](../d/disagreement.md) | [fideism](../f/fideism.md) | [religion: epistemology of](../r/religion-epistemology.md) | [religious commitment and reason](../r/religious-commitment-reason.md) | [religious experience](../r/religious-experience.md) | [toleration](../t/toleration.md)
 
 ## Notes（原文脚注）
 

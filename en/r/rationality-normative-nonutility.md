@@ -1,13 +1,14 @@
 # Normative Theories of Rational Choice: Rivals to Expected Utility
+
 **First published Mon May 16, 2022**
 
 *Buchak, Lara*
 
 *Expected utility theory*, which holds that a decision-maker ought to maximize expected utility, is the prevailing theory of instrumental rationality. Nonetheless, four major challenges have arisen to the claim that the theory characterizes all rational preferences. These challenges are the phenomena of infinite or unbounded value, incommensurable goods, imprecise probabilities, and risk-aversion. The challenges have been accompanied by alternative theories that attempt to do better.
 
-Expected utility theory consists of three components. The first is a utility function that assigns real numbers to consequences. The second is a probability function that assigns real numbers between 0 and 1 to every possible event. The final component is an “aggregation norm” that holds that the value of an act is its expected utility value relative to these two functions, and that rational preferences track expected utility value (see the entry on expected utility theory). Each challenge to EU theory can be thought of as a rejection of one or more of the three components as normative, and alternatives generally replace or extend the relevant component.
+Expected utility theory consists of three components. The first is a utility function that assigns real numbers to consequences. The second is a probability function that assigns real numbers between 0 and 1 to every possible event. The final component is an “aggregation norm” that holds that the value of an act is its expected utility value relative to these two functions, and that rational preferences track expected utility value (see the entry on [expected utility theory](../r/rationality-normative-utility.md)). Each challenge to EU theory can be thought of as a rejection of one or more of the three components as normative, and alternatives generally replace or extend the relevant component.
 
-It has long been observed that typical individuals do not in fact conform to expected utility theory, and in response, a number of descriptive alternatives have arisen, particularly in the field of economics (see Starmer 2000, Sugden 2004, Schmidt 2004 for surveys; see also the entry on descriptive decision theory)[^schmidt-2004][^starmer-2000][^sugden-2004]. This article will primarily discuss views that have been put forth as normative.
+It has long been observed that typical individuals do not in fact conform to expected utility theory, and in response, a number of descriptive alternatives have arisen, particularly in the field of economics (see Starmer 2000, Sugden 2004, Schmidt 2004 for surveys; see also the entry on [descriptive decision theory](../d/decision-theory-descriptive.md)). This article will primarily discuss views that have been put forth as normative.
 
 ## 1. Expected Utility Theory
 
@@ -33,35 +34,35 @@ Expected utility theory holds that an individual’s preferences order gambles a
 
 We can take utility and probability to be basic, and the norm to tell us what to prefer; alternatively, we can take preferences to be basic, and the utility and probability functions to be derived from them. Say that a utility (and probability) function *represents* a preference relation $\succcurlyeq$ *under EU- maximization* just in case:
 
-- $u$ represents $\succcurlyeq$ under EU-maximization (objective probabilities): for all lotteries $L_1$ and $L_2,$ $$L_1 \succcurlyeq L_2 \text{ iff } \EU(L_1) \ge \EU(L_2),$$ where EU is calculated relative to $u.$
-- $u$ and $p$ represent $\succcurlyeq$ under EU-maximization (subjective probabilities): for all acts $f$ and $g,$ $$f \succcurlyeq g \text{ iff } \EU(f) \ge \EU(g), $$ where EU is calculated relative to $u$ and $p.$
+* $u$ represents $\succcurlyeq$ under EU-maximization (objective probabilities): for all lotteries $L_1$ and $L_2,$ $$L_1 \succcurlyeq L_2 \text{ iff } \EU(L_1) \ge \EU(L_2),$$ where EU is calculated relative to $u.$
+* $u$ and $p$ represent $\succcurlyeq$ under EU-maximization (subjective probabilities): for all acts $f$ and $g,$ $$f \succcurlyeq g \text{ iff } \EU(f) \ge \EU(g), $$ where EU is calculated relative to $u$ and $p.$
 
 A *representation theorem* exhibits a set of axioms (call it [axioms]) such that the following relationship holds:
 
-- Representation Theorem (objective probabilities): If a preference relation over lotteries satisfies [axioms], then there is a utility function $u,$ unique up to positive affine transformation, that represents the preference relation under EU-maximization.
-- Representation Theorem (subjective probabilities): If a preference relation over lotteries satisfies [axioms], then there is a utility function $u,$ unique up to positive affine transformation, and a unique probability function $p$ that represent the preference relation under EU-maximization.
+* Representation Theorem (objective probabilities): If a preference relation over lotteries satisfies [axioms], then there is a utility function $u,$ unique up to positive affine transformation, that represents the preference relation under EU-maximization.
+* Representation Theorem (subjective probabilities): If a preference relation over lotteries satisfies [axioms], then there is a utility function $u,$ unique up to positive affine transformation, and a unique probability function $p$ that represent the preference relation under EU-maximization.
 
 “Unique up to positive affine transformation” means that any utility function $u'$ that also represents the preference relation can be transformed into $u$ by multiplying by a constant and adding a constant (to borrow an example from a different domain: temperature scales are unique up to positive affine transformation, because although temperature can be represented by Celsius or Fahrenheit, Celsius can be transformed into Fahrenheit by multiplying by 9/5 and adding 32).
 
 The first and most historically important axiomatization of the objective probabilities version of expected utility theory is that of von Neumann and Morgenstern (1944). The axioms are as follows (slightly different versions appear in the original):
 
-- Completeness: For all lotteries $L_1$ and $L_2 : L_1 \succcurlyeq L_2$ or $L_2 \succcurlyeq L_1.$
-- Transitivity: For all lotteries $L_1, L_2,$ and $L_3$: If $L_1 \succcurlyeq L_2$ and $L_2 \succcurlyeq L_3,$ then $L_1 \succcurlyeq L_3.$
-- Continuity: For all lotteries $L_1, L_2,$ and $L_3$: If $L_1 \succcurlyeq L_2$ and $L_2 \succcurlyeq L_3,$ then there is some real number $p\in [0, 1]$ such that $L_2 \sim\{L_1, p$; $L_3, 1 - p\}$
-- Independence: For all lotteries $L_1,$ $L_2,$ $L_3$ and all $0 \lt p \le 1$: $$ L_1 \succcurlyeq L_2 \Leftrightarrow \{L_1, p; L_3, 1 - p\} \succcurlyeq \{L_2, p; L_3, 1 - p\} $$
+* Completeness: For all lotteries $L_1$ and $L_2 : L_1 \succcurlyeq L_2$ or $L_2 \succcurlyeq L_1.$
+* Transitivity: For all lotteries $L_1, L_2,$ and $L_3$: If $L_1 \succcurlyeq L_2$ and $L_2 \succcurlyeq L_3,$ then $L_1 \succcurlyeq L_3.$
+* Continuity: For all lotteries $L_1, L_2,$ and $L_3$: If $L_1 \succcurlyeq L_2$ and $L_2 \succcurlyeq L_3,$ then there is some real number $p\in [0, 1]$ such that $L_2 \sim\{L_1, p$; $L_3, 1 - p\}$
+* Independence: For all lotteries $L_1,$ $L_2,$ $L_3$ and all $0 \lt p \le 1$: $$ L_1 \succcurlyeq L_2 \Leftrightarrow \{L_1, p; L_3, 1 - p\} \succcurlyeq \{L_2, p; L_3, 1 - p\} $$
 
 The most historically important axiomatization of the subjective probabilities version of expected utility theory is that of Savage (1954)[^savage-1954], though other prominent versions include Ramsey (1926)[^ramsey-1926], Jeffrey (1965)[^jeffrey-1965], Armendt (1986, 1988)[^armendt-1986][^armendt-1988], and Joyce (1999)[^joyce-1999]. These generally include axioms that are analogues of the von Neumann-Morgenstern axioms, plus some additional axioms that will not be our focus.
 
 The first two of the axioms that will be our focus are (as above) *completeness* and *transitivity*:
 
-- Completeness: For all acts $f$ and $g$: $f \succcurlyeq g$ or $f \succcurlyeq g.$
-- Transitivity: For all acts $f,$ $g,$ and $h$: If $f \succcurlyeq g$ and $g \succcurlyeq h,$ then $f \succcurlyeq h.$
+* Completeness: For all acts $f$ and $g$: $f \succcurlyeq g$ or $f \succcurlyeq g.$
+* Transitivity: For all acts $f,$ $g,$ and $h$: If $f \succcurlyeq g$ and $g \succcurlyeq h,$ then $f \succcurlyeq h.$
 
 The third is some version of continuity, sometimes called an *Archimedean Axiom*.
 
 The final axiom is a *separability* axiom. Savage’s version of this axiom is known as the sure-thing principle. Where $f_E h$ is an act that agrees with *f* on event *E* and agrees with *h* elsewhere:
 
-- Sure-thing Principle: For all acts $f_E h,$ $g_E h,$ $f_E j,$ and $g_E j$: $$f_E h \succcurlyeq g_E h \Leftrightarrow f_E j \succcurlyeq g_E j$$
+* Sure-thing Principle: For all acts $f_E h,$ $g_E h,$ $f_E j,$ and $g_E j$: $$f_E h \succcurlyeq g_E h \Leftrightarrow f_E j \succcurlyeq g_E j$$
 
 In other words, if two acts agree on what happens on not-*E*, then one’s preference between them should be determined only by what happens on E. Other separability axioms include Jeffrey’s Averaging (1965) and Köbberling and Wakker’s Tradeoff Consistency (2003).
 
@@ -115,8 +116,8 @@ Several proposals retain the basic EU norm, but reject the idea that the utility
 
 A different kind of response is to subsume EU maximization under a more general norm that also applies when utility is infinite. Bartha (2007, 2016)[^bartha-2007][^bartha-2016] defines *relative utility*, which is a three-place relation that compares two outcomes or lotteries relative to a third “base point” that is worse than both. The relative utility of $A$ to $B$ with base-point $Z$ (written $(A, B; Z)$) will be:
 
-- If $A,$ $B$ and $Z$ are finitely valued gambles: $$\frac{u(A) - u(Z)}{u(B) - u(Z)},$$ as in standard EU maximization
-- If $A$ is infinitely valued and $B$ and $Z$ are not: $\infty$
+* If $A,$ $B$ and $Z$ are finitely valued gambles: $$\frac{u(A) - u(Z)}{u(B) - u(Z)},$$ as in standard EU maximization
+* If $A$ is infinitely valued and $B$ and $Z$ are not: $\infty$
 
 Relative utility ranges over the extended real numbers $\{\cR \cup \infty\}.$ “Finite” and “infinite” values can be determined from preferences. Furthermore, relative utility is expectational
 
@@ -164,10 +165,10 @@ If there is no incommensurability, then there will be a single (expectational) u
 
 Chang (2002a,b) proposes a similar strategy, but she takes value facts to be basic, and defines the betterness relation—plus a new “parity” relation we will denote “$\parallel$”—from them, instead of the reverse. In addition, she defines these relations in terms of the *evaluative differences* between $A$ and $B,$ i.e., $(A - B)$ is the set of all licensed differences in value between $A$ and $B.$ If $(A - B) = \varnothing,$ then $A$ and $B$ are *incomparable*; however, if $(A - B) \ne \varnothing,$ the relevant relations are:
 
-- $A \succ B$ iff $(A - B)$ contains only positive numbers
-- $B \succ A$ iff $(A - B)$ contains only negative numbers
-- $A \sim B$ iff $(A - B)$ contains only 0
-- $A \parallel B$ otherwise
+* $A \succ B$ iff $(A - B)$ contains only positive numbers
+* $B \succ A$ iff $(A - B)$ contains only negative numbers
+* $A \sim B$ iff $(A - B)$ contains only 0
+* $A \parallel B$ otherwise
 
 $(A - B)$ might be generated by a set of utility functions, each of which represents a possible substantive completion of the underlying value that utility represents (discussed in Chang 2002b)[^chang-2002b]; alternatively, it might be that there is parity “all the way down” (discussed in Chang 2016, where she also replaces the definition in terms of explicit numerical differences with one in terms of bias)[^chang-2016].
 
@@ -177,10 +178,10 @@ $$ \begin{align} x \succ y & \text{ iff } (\forall R\in K)(x \succ_R y)\\ x \sim
 
 (He defines $\succcurlyeq$ as the union of several “atomic” possibilities for $K.$) Letting $x\relT y$ hold iff $x \succ y$ or $y \succ x$ or $x \sim y,$ he then defines:
 
-- $x$ and $y$ are fully comparable iff $(\forall R \in K)(xT_R y)$
-- $x$ and $y$ are fully on a par iff they are fully comparable and $x\parallel y$
-- $x$ and $y$ are incomparable iff $(\forall R\in K)(\text{not-}(xT _Ry))$
-- $x$ and $y$ are weakly incomparable iff $(\exists R\in K)(\text{not-}(xT_Ry)$
+* $x$ and $y$ are fully comparable iff $(\forall R \in K)(xT_R y)$
+* $x$ and $y$ are fully on a par iff they are fully comparable and $x\parallel y$
+* $x$ and $y$ are incomparable iff $(\forall R\in K)(\text{not-}(xT _Ry))$
+* $x$ and $y$ are weakly incomparable iff $(\exists R\in K)(\text{not-}(xT_Ry)$
 
 Class $K$ won’t necessarily give rise to a utility function.
 
@@ -216,10 +217,10 @@ A third challenge to expected utility maximization holds that subjective probabi
 
 The first is that decision makers treat subjective (or unknown) probabilities differently from objective probabilities in their decision-making behavior. The classic example of this is the Ellsberg Paradox (Ellsberg 1961, 2001)[^ellsberg-1961][^ellsberg-2001]. Imagine you face an urn filled with 90 balls that are red, black, and yellow, from which a single ball will be drawn. You know that 30 of the balls are red, but you know nothing about the proportion of black and yellow balls. Do you prefer $f_1$ or $f_2$; and do you prefer $f_3$ or $f_4$?
 
-- $f_1$: \$100 if the ball is red; \$0 if the ball is black or yellow.
-- $f_2$: \$100 if the ball is black; \$0 if the ball is red or yellow.
-- $f_3$: \$100 if the ball is red or yellow; \$0 if the ball is black.
-- $f_4$: \$100 if the ball is black or yellow; \$0 if the ball is red.
+* $f_1$: \$100 if the ball is red; \$0 if the ball is black or yellow.
+* $f_2$: \$100 if the ball is black; \$0 if the ball is red or yellow.
+* $f_3$: \$100 if the ball is red or yellow; \$0 if the ball is black.
+* $f_4$: \$100 if the ball is black or yellow; \$0 if the ball is red.
 
 Most people appear to (strictly) prefer $f_1$ to $f_2$ and (strictly) prefer $f_4$ to $f_3.$ They would rather bet on the known or objective probability than the unknown or subjective one—in the first pair, red has an objective probability of $\lfrac{1}{3}$, whereas black has a possible objective probability ranging from 0 to $\lfrac{2}{3}$; in the second pair, black or yellow has an objective probability of $\lfrac{2}{3}$ whereas red or yellow has a possible objective probability ranging from $\lfrac{1}{3}$ to 1. These preferences violate the Sure-thing Principle. (To see this, notice that the only difference between the two pairs of acts is that the first pair yields \$0 on yellow and the second pair yields \$100 on yellow.)
 
@@ -349,13 +350,13 @@ A related worry displays a troubling implication of EU maximization’s equating
 
 Finally, the *Allais Paradox* identifies a set of preferences that are intuitive but cannot be captured by any expectational utility function (Allais 1953)[^allais-1953]. Consider the choice between the following two lotteries:
 
-- $L_1 : \{\$5,000,000, 0.1; \$0, 0.9\}$
-- $L_2 : \{\$1,000,000, 0.11; \$0, 0.89\}$
+* $L_1 : \{\$5,000,000, 0.1; \$0, 0.9\}$
+* $L_2 : \{\$1,000,000, 0.11; \$0, 0.89\}$
 
 Separately, consider the choice between the following two lotteries:
 
-- $L_3 : \{\$1,000,000, 0.89; \$5,000,000, 0.1; \$0, 0.01\}$
-- $L_4 : \{\$1,000,000, 1\}$
+* $L_3 : \{\$1,000,000, 0.89; \$5,000,000, 0.1; \$0, 0.01\}$
+* $L_4 : \{\$1,000,000, 1\}$
 
 Most people (strictly) prefer $L_1$ to $L_2,$ and (strictly) prefer $L_4$ to $L_3,$ but there are no values $u(\$0),$ $u(\$1\rM),$ and $u(\$5\rM)$ such that $\EU(L_1) \gt \EU(L_2)$ and $\EU(L_4) \gt \EU(L_3).$ The Allais preferences violate the Independence Axiom; when the lotteries are suitably reframed as acts (e.g., defined over events such as the drawing of a 100-ticket lottery), they violate the Sure-thing Principle or related separability principles.
 
@@ -405,19 +406,15 @@ For theories that reject the Sure-thing Principle or the Independence Axiom, sev
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-normative-nonutility). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/rationality-normative-nonutility/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=rationality-normative-nonutility&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/rationality-normative-nonutility/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-normative-nonutility" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rationality-normative-nonutility/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rationality-normative-nonutility&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rationality-normative-nonutility/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Konek, Jason, manuscript, “[Epistemic Conservativity and Imprecise Credence](https://dl.dropboxusercontent.com/s/6yl8sx0rkko0cey/ecic.pdf)”
+* Konek, Jason, manuscript, “[Epistemic Conservativity and Imprecise Credence](https://dl.dropboxusercontent.com/s/6yl8sx0rkko0cey/ecic.pdf)”
 
 ## Related Entries
 
-consequentialism | decision theory | decision theory: descriptive | infinity | Pascal’s wager | probabilities, imprecise | rational choice, normative: expected utility | risk | St. Petersburg paradox
+[consequentialism](../c/consequentialism.md) | [decision theory](../d/decision-theory.md) | [decision theory: descriptive](../d/decision-theory-descriptive.md) | [infinity](../i/infinity.md) | [Pascal’s wager](../p/pascal-wager.md) | [probabilities, imprecise](../i/imprecise-probabilities.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md) | [risk](../r/risk.md) | [St. Petersburg paradox](../p/paradox-stpetersburg.md)
 
 [^ahmed-2019]: Ahmed, Arif and Bernhard Salow, 2019, “Don’t Look Now”, *The British Journal for the Philosophy of Science*, 70(2): 327–350. doi:10.1093/bjps/axx047
 
