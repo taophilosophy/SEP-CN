@@ -577,7 +577,7 @@
 * [非自利契约论 Contractualism (Elizabeth Ashford、Tim Mulgan)](c/contractualism.md)
 * [矛盾 Contradiction (Laurence R. Horn)](c/contradiction.md)
 * [约定 Convention (Michael Rescorla)](c/convention.md)
-  * \*道德与约定区分——见道德/习俗区分 The Moral/Conventional Distinction (Edouard Machery、Stephen Stich)
+  * \*道德与约定区分——见道德/习俗区分 The Moral/Conventional Distinction — see moral/conventional distinction
 * [安妮·康威 Lady Anne Conway (Sarah Hutton)](c/conway.md)
 * [安娜·朱莉娅·库珀 Anna Julia Cooper (Kathryn Sophia Belle)](a/anna-julia-cooper.md)
 * [尼古拉·哥白尼 Nicolaus Copernicus (Sheila Rabin)](c/copernicus.md)
@@ -727,7 +727,7 @@
   * \*宗教——见宗教多样性 religious — see Religious Diversity (Pluralism)
 * \*神 divine
   * \*命令论——见神学意志主义 command theory — see Theological Voluntarism
-  * \*预知与自由意志——见自由意志：预知与自由意志 Foreknowledge and Free Will (David Hunt、Linda Zagzebski)
+  * \*预知与自由意志——见自由意志：预知与自由意志 Foreknowledge and Free Will — see free will: divine foreknowledge and
   * \*自由——见自由：神的自由 freedom — see Divine Freedom
   * \*隐藏——见神的隐藏 hiddenness — see hiddenness of God
   * [神圣光照论 Divine Illumination (Robert Pasnau)](i/illumination.md)
@@ -1451,7 +1451,7 @@
   * [法律与语言 Law and Language (Timothy Endicott)](l/law-language.md)
   * \*限制——见法律的界限 The Limits of Law — see limits of law
   * \*自然——见自然法：自然法理论 Natural Law Theories — see nature of law: natural law theories
-  * \*规则——见法治与程序正义 The Rule of Law (Kristen Rundle、Jeremy Waldron)
+  * \*规则——见法治与程序正义 The Rule of Law — see rule of law and procedural fairness
 * [自然法则 Laws of Nature (John W. Carroll)](l/laws-of-nature.md)
   * [其他条件不变律 Ceteris Paribus Laws (Alexander Reutlinger、Gerhard Schurz、Andreas Hüttemann、Siegfried Jaag)](c/ceteris-paribus.md)
 * \*道德学习——见道德学习 learning, moral — see moral learning

@@ -560,7 +560,7 @@
 * [Contractualism (Elizabeth Ashford, Tim Mulgan)](c/contractualism.md)
 * [Contradiction (Laurence R. Horn)](c/contradiction.md)
 * [Convention (Michael Rescorla)](c/convention.md)
-  * The Moral/Conventional Distinction (Edouard Machery, Stephen Stich)
+  * The Moral/Conventional Distinction — see moral/conventional distinction
 * [Lady Anne Conway (Sarah Hutton)](c/conway.md)
 * [Anna Julia Cooper (Kathryn Sophia Belle)](a/anna-julia-cooper.md)
 * [Nicolaus Copernicus (Sheila Rabin)](c/copernicus.md)
@@ -709,7 +709,7 @@
   * religious — see Religious Diversity (Pluralism)
 * divine
   * command theory — see Theological Voluntarism
-  * Foreknowledge and Free Will (David Hunt, Linda Zagzebski)
+  * Foreknowledge and Free Will — see free will: divine foreknowledge and
   * freedom — see Divine Freedom
   * hiddenness — see hiddenness of God
   * [Divine Illumination (Robert Pasnau)](i/illumination.md)
@@ -1425,7 +1425,7 @@
   * [Law and Language (Timothy Endicott)](l/law-language.md)
   * The Limits of Law — see limits of law
   * Natural Law Theories — see nature of law: natural law theories
-  * The Rule of Law (Kristen Rundle, Jeremy Waldron)
+  * The Rule of Law — see rule of law and procedural fairness
 * [Laws of Nature (John W. Carroll)](l/laws-of-nature.md)
   * [Ceteris Paribus Laws (Alexander Reutlinger, Gerhard Schurz, Andreas Hüttemann, Siegfried Jaag)](c/ceteris-paribus.md)
 * learning, moral — see moral learning
