@@ -54,13 +54,11 @@ accepted | 2026-12-07（用户 2026-12-07 裁定）
 | HTTP 200 但 `Document Not Found` | 3 | 软 404 |
 | 实际可补抓的已发布词条 | **0** | 无 |
 
-因此“先补抓”实际不可行；只剩“旧 slug → 本地现行词条”的别名映射。按 Related Entries 链接文字与本地标题精确匹配：**9 个唯一候选、4 个歧义、119 个无本地对应**。唯一候选也须人工复核（如 `confucianism` 精确匹配到 `korean-confucianism` 属语义错配，不得自动采用）。清单：
+因此“先补抓”实际不可行。按用户 2026-12-07 复核口径：**以旧链接 URL 的实际标题判断**——57 个 HTTP 200 中 **54 个 “Not Yet Available”、3 个 “Document Not Found”**，75 个 404；**没有任何可确认的别名**。此前 17 个安全别名／8 个语义近似全部撤回，不建别名表；**132 个目标（262 处链接）全部保持本地死链**，作为已知缺口登记，不回退外链、不降级纯文本、不删链。清单：
 
 * `specs/070-full-rust-migration/results/en-related-links-upstream-2026-12-07.tsv`
 * `specs/070-full-rust-migration/results/en-related-links-canonical-2026-12-07.tsv`
-* `specs/070-full-rust-migration/results/en-related-links-alias-candidates-2026-12-07.tsv`
-
-在用户裁定 262 处缺口的处置前，全量重转暂停。
+* `specs/070-full-rust-migration/results/en-related-links-resolution-2026-12-07.tsv`
 
 ## 落点
 

@@ -1,133 +1,133 @@
-target_slug	decision	chosen_local	candidates	link_texts	upstream	canonical_title	rationale	sources
-Darwin	dead			darwin	gone		上游 404，旧 slug 无本地现行对应	wright
-abu-lbarakat	dead			abū l barakāt	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	al-din-al-razi
-aesthetics-adorno-frankfurt	dead			aesthetics adorno frankfurt	gone		上游 404，旧 slug 无本地现行对应	aesthetic-experience
-aesthetics-art	dead			aesthetics and the philosophy of art	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	aesthetic-experience;art-ethical-value;plato-aesthetics
-africa-ethnophilosophy	dead			african philosophy ethnophilosophy	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	african-sage
-africana-philosophy	alias	africana	africana[manual];jaina-philosophy[slug_sim]	africana philosophy	gone		链接文字 africana philosophy = 本地标题	alexander-crummell
-afro-caribbean	dead			afro caribbean philosophy	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	africana-contemporary;frantz-fanon
-aging-and-end-of-life	dead			end of life aging and	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	life
-al-haytham	dead			ibn al haytham	gone		上游 404，旧 slug 无本地现行对应	arabic-islamic-phil-math;nicole-oresme;roger-bacon
-al-razi	dead			al razi	gone		上游 404，旧 slug 无本地现行对应	arabic-islamic-language;arabic-islamic-mind
-anaximander	dead			anaximander	gone		上游 404，旧 slug 无本地现行对应	alcmaeon;presocratics;xenophanes
-anaximenes	dead			anaximenes	gone		上游 404，旧 slug 无本地现行对应	alcmaeon;presocratics;xenophanes
-ancient-cosmology	dead			cosmology ancient	gone		上游 404，旧 slug 无本地现行对应	plato-timaeus
-antirealism	dead			anti realism	gone		上游 404，旧 slug 无本地现行对应	constructivism-metaethics
-arabic-islamic-epistemology	dead			arabic and islamic philosophy disciplines in epistemology and philosophy of science	gone		上游 404，旧 slug 无本地现行对应	ibn-bajja
-arabic-islamic-eternity	dead			arabic and islamic philosophy special topics in eternity and time	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	arabic-islamic-influence
-arabic-islamic-intentions	dead			arabic and islamic philosophy special topics in intentions and intentionality	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	arabic-islamic-influence
-arabic-islamic-kalam	dead		arabic-islamic-liar[slug_sim]	arabic islamic kalam	gone		上游 404，旧 slug 无本地现行对应	arabic-islamic-language;ibn-ezra
-asanga	dead			asa ga	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	mind-indian-buddhism
-autocracy	dead			autocracy	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	croce
-averroes	alias	ibn-rushd	ibn-rushd[manual]	averroes	gone		别名 averroes → ibn-rushd	maimonides-islamic
-avicenna	alias	ibn-sina	ibn-sina[manual]	avicenna	gone		别名 avicenna → ibn-sina	arabic-islamic-influence;maimonides-islamic
-bahya-paquda	dead			ibn paquda bahya	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	tibbon
-bhartrhari	dead			bhart hari	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	epistemology-india;language-india
-biocomplexity	dead			biocomplexity	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	scientific-unity
-book-causes	dead			book of causes liber de causis	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	arabic-islamic-influence
-bradwardine	dead			bradwardine thomas	gone		上游 404，旧 slug 无本地现行对应	albert-saxony;gregory-rimini;heytesbury;kilvington;nicole-oresme
-cantor	dead			cantor georg	gone		上游 404，旧 slug 无本地现行对应	brouwer;nicole-oresme
-categories-ancient	dead			categories ancient	gone		上游 404，旧 slug 无本地现行对应	arabic-islamic-language
-chinese-han-confucianism	dead			chinese han confucianism	gone		上游 404，旧 slug 无本地现行对应	chinese-phil-science
-chrysippus	dead			chrysippus	gone		上游 404，旧 slug 无本地现行对应	aristotle-logic;cosmopolitanism;episteme-techne;logic-ancient
-church-logic	dead			church alonzo logic contributions to	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	computability
-collective-self-determination	dead			collective self determination	gone		上游 404，旧 slug 无本地现行对应	rights-group
-conceptualism	dead		kant-conceptualism[slug_sim]	conceptualism	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	byzantine-philosophy
-confucianism	dead		korean-confucianism[title]	confucianism	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	chinese-phil-science;confucianism-modern;japanese-confucian
-consensus	dead			consensus	gone		上游 404，旧 slug 无本地现行对应	comte
-content-mental	dead			mental content	gone		上游 404，旧 slug 无本地现行对应	qualia-inverted
-contextualism-epistemic	alias	contextualism-epistemology	contextualism-epistemology[manual]	contextualism epistemic	gone		链接文字 contextualism epistemic = 本地标题	scientific-knowledge-social
-cratylus	alias	plato-cratylus	plato-cratylus[manual]	cratylus	gone		链接文字 Cratylus = 本地柏拉图 Cratylus 条	diodorus-cronus
-critical theory	alias	critical-theory	critical-theory[manual]	critical theory	gone		链接文字 critical theory = 本地标题	feminist-power
-croce-aesthetics	alias	croce	croce[manual]	croce benedetto aesthetics	upstream	Document Not Found	旧 slug → croce（Benedetto Croce 条含美学）	aesthetic-concept;aesthetic-experience;art-ontology-history;beauty;benjamin;collingwood-aesthetics;dewey-aesthetics;gasset;gramsci;postmodernism
-cynics-ancient	dead			cynics in ancient greek philosophy	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	cosmopolitanism;timon-phlius
-damascius	dead			damascius	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	ammonius;neoplatonism
-deconstruction	manual		derrida	deconstruction	gone		候选 derrida；需确认是否接受语义近似	lyotard;postmodernism
-deism	dead		fideism[slug_sim]	deism	gone		上游 404，旧 slug 无本地现行对应	paine;shaftesbury
-demorgan	dead			de morgan augustus	gone		上游 404，旧 slug 无本地现行对应	william-jevons
-diogenes-apollonia	dead			diogenes of apollonia	gone		上游 404，旧 slug 无本地现行对应	presocratics
-diogenes-sinope	dead			diogenes of sinope	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	cosmopolitanism
-einstein-bohr	dead			einstein albert einstein bohr debates	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	incommensurability;physics-holism
-epicureanism	alias	epicurus	epicurus[manual]	epicureanism	gone		旧 slug → epicurus	diodorus-cronus;doxography-ancient;episteme-techne;strauss-leo;umar-khayyam
-epistemology-spacetime-geometry	manual		epistemology-geometry	space and time epistemology of spacetime geometry	upstream	Not Yet Available	候选 epistemology-geometry；需确认是否接受语义近似	poincare
-eudoxus	dead			eudoxus	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	speusippus
-evidence-scientific	manual		evidence	evidence scientific	gone		候选 evidence；需确认是否接受语义近似	atomism-modern
-fairness	dead			fairness	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	algorithmic-fairness;tort-theories
-feminism-black	dead		feminism-law[slug_sim]	feminist philosophy approaches black feminist philosophy	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	africana-contemporary;race
-feminist-history-of-philosophy	dead			feminist history of philosophy	gone		上游 404，旧 slug 无本地现行对应	emily-elizabeth-constance-jones
-finitism	dead			finitism	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	epsilon-calculus
-frankfurt-school	alias	critical-theory	critical-theory[manual]	frankfurt school	gone		旧名 Frankfurt school → critical-theory	marcuse
-freud	dead			freud sigmund	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	feminism-psychoanalysis;horkheimer;humor;lacan;lyotard;marcuse;postmodernism;pseudo-science;psychotherapy
-function	dead			function	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	evolutionary-psychology
-game-semantics-pragmatics	dead			game theoretic semantics and pragmatics	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	logic-dependence
-gorgias	dead			gorgias	gone		上游 404，旧 slug 无本地现行对应	intentionality-ancient;presocratics
-hanfeizi	manual		chinese-legalism	hanfeizi	gone		候选 chinese-legalism；需确认是否接受语义近似	chinese-legalism
-health	alias	health-disease	health-disease[manual]	health	gone		health → health-disease（概念条）	psychiatry
-hegel-aesethetics	alias	hegel-aesthetics	hegel-aesthetics[slug_sim]	hegel aesethetics	gone		拼写变体 aesethetics → aesthetics	heidegger-aesthetics
-hermeneutics-tibetan	dead			tibetan hermeneutics	gone		上游 404，旧 slug 无本地现行对应	tsongkhapa
-hermetism	dead			hermetism	gone		上游 404，旧 slug 无本地现行对应	agrippa-nettesheim
-hermitism	dead			hermitism	gone		上游 404，旧 slug 无本地现行对应	lefevre-etaples
-hilbert	alias	hilbert-program	hilbert-program[manual]	hilbert david	gone		旧 slug → hilbert-program（David Hilbert 条）	brouwer;epsilon-calculus;frege-hilbert;geometry-19th;hilbert-program;intuitionism;intuitionistic-logic-development
-hoelderlin	dead			hölderlin johann christian friedrich	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	hegel
-humanism-renaissance	dead			humanism in the renaissance	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	abrabanel;agrippa-nettesheim;erasmus;montaigne;vives
-ibn-khaldun	dead			ibn khaldun	gone		上游 404，旧 slug 无本地现行对应	arabic-islamic-language
-ibn-matta	dead			ibn matta	gone		上游 404，旧 slug 无本地现行对应	arabic-islamic-language
-idealism-british	dead			idealism british	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	bosanquet;descartes-epistemology
-ideas	dead			ideas	gone		上游 404，旧 slug 无本地现行对应	burke;descartes-epistemology
-individuals	dead			individuals and individuation	gone		上游 404，旧 slug 无本地现行对应	darwinism;epistemology-india;plato-metaphysics;rigid-designators;roger-bacon;umar-khayyam
-intentionality-medieval	dead			intentionality medieval theories of	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	arabic-islamic-mind;duns-scotus;intentionality-ancient;representation-medieval
-justice-international	alias	international-justice	justice-intergenerational[slug_sim];justice-transitional[slug_sim]	justice international	gone		词序变体 justice international → international-justice	immigration
-justice-scarceresources	manual		justice-healthcareaccess	ethics biomedical justice and allocation of scarce resources	gone		候选 justice-healthcareaccess；需确认是否接受语义近似	justice-healthcareaccess
-laplace	dead			laplace pierre simon	gone		上游 404，旧 slug 无本地现行对应	probability-interpret
-latin-averroism	dead			latin averroism	gone		上游 404，旧 slug 无本地现行对应	arabic-islamic-influence;ibn-arabi;maimonides-islamic;modality-medieval;zabarella
-legal-phil	dead			legal philosophy	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	civil-disobedience;feminism-rape;legal-econanalysis
-legal-realism	dead			nature of law legal realism	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	law-ideology;law-interpretivist
-legalpunishment	alias	legal-punishment	legal-punishment[slug_norm]	legalpunishment	gone		slug 连写变体 → legal-punishment	reid
-logical-positivism	alias	logical-empiricism	logical-empiricism[manual];legal-positivism[slug_sim]	logical positivism	upstream	Not Yet Available	旧 slug → logical-empiricism	berlin;lewis-ci;metaphysics;operationalism;pseudo-science;schlick;scientific-unity;stebbing
-ludwig-boltzmann	dead			boltzmann ludwig	gone		上游 404，旧 slug 无本地现行对应	realism-theory-change;statphys-Boltzmann
-mackie-jl	dead			mackie john leslie	gone		上游 404，旧 slug 无本地现行对应	miracles;moral-arguments-god
-marxism	dead			marxism	gone		上游 404，旧 slug 无本地现行对应	exploitation
-marxism-after-marx	dead			marxism after marx	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	engels
-medieval-freechoice	dead			free choice medieval theories of liberum arbitrium	gone		上游 404，旧 slug 无本地现行对应	philip-chancellor
-medieval-nominalism	dead			nominalism medieval versions of	gone		上游 404，旧 slug 无本地现行对应	byzantine-philosophy;roger-bacon;school-salamanca
-medieval-virtue	dead			virtue medieval theories of	gone		上游 404，旧 slug 无本地现行对应	conscience-medieval
-megaric-school	dead			megaric school	gone		上游 404，旧 slug 无本地现行对应	aristotle-logic;dialectical-school;diodorus-cronus;timon-phlius
-melissus	dead			melissus	gone		上游 404，旧 slug 无本地现行对应	democritus;leucippus;presocratics
-mind-consciousness-india	dead			indian philosophy classical mental causation and consciousness	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	language-india;personhood-india
-motivation	dead			motivation	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	rationality-structural
-muhammad-iqbal	dead			muhammad iqbal	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	personalism
-narboni	dead			narboni moses	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	polqar
-neoplatonism-renaissance	dead			neoplatonism in the renaissance	gone		上游 404，旧 slug 无本地现行对应	agrippa-nettesheim;neoplatonism;zabarella
-normative-concepts	dead			concepts normative	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	normativity-metaethics
-ontology	dead		ontology-is[slug_sim]	ontology	gone		上游 404，旧 slug 无本地现行对应	idealism;ontological-commitment;transcendentals-medieval
-ordinary-language	dead			ordinary language	gone		上游 404，旧 slug 无本地现行对应	berlin;reid
-pan-africanism	dead			pan africanism	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	negritude
-peano	dead			peano	gone		上游 404，旧 slug 无本地现行对应	proof-theory-development
-perception-olfactory	dead			perception olfactory	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	qualities-prim-sec
-philosophy-literature	dead			literature philosophy and	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	fiction
-plato-academy	dead			academy plato s	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	antiochus-ascalon;arcesilaus;carneades;speusippus;timon-phlius;xenocrates
-pluralism	dead		value-pluralism[title]	pluralism	gone		上游 404，旧 slug 无本地现行对应	democracy;james;multiculturalism;william-david-ross
-predication	dead			predication	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	epistemology-india;goodman-aesthetics
-proudhon	dead			proudhon pierre	gone		上游 404，旧 slug 无本地现行对应	federalism
-race-black-identity	dead			race black identity | race and black identity	gone		上游 404，旧 slug 无本地现行对应	black-reparations;double-consciousness;dubois;frantz-fanon;race
-rationality	dead			rationality	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	adorno;decision-capacity;kant-judgment;mental-disorder;rationality-structural
-reduction	manual		scientific-reduction	reduction	gone		候选 scientific-reduction；需确认是否接受语义近似	vienna-circle
-rhetoric	dead		aristotle-rhetoric[title]	rhetoric	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	postmodernism
-richard-hooker	dead			hooker richard	gone		上游 404，旧 slug 无本地现行对应	natural-law-ethics
-rudolf-agricola	dead			agricola rudolf	gone		上游 404，旧 slug 无本地现行对应	probability-medieval-renaissance
-scientific discovery	alias	scientific-discovery	scientific-discovery[manual]	scientific discovery	gone		链接文字 scientific discovery = 本地标题	scientific-progress
-scientific-explanation	manual		scientific-explanation-20th	scientific explanation	upstream	Document Not Found	候选 scientific-explanation-20th；需确认是否接受语义近似	epistemology-ai
-self-knowledge-india	dead		self-knowledge[slug_sim]	indian philosophy classical self knowledge	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	early-modern-india;kumaarila;language-india
-siger-brabant	dead			siger of brabant	gone		上游 404，旧 slug 无本地现行对应	arabic-islamic-influence;boethius-dacia;condemnation;henry-more
-social-democracy	dead			social democracy	gone		上游 404，旧 slug 无本地现行对应	luxemburg
-social-epistemology	alias	epistemology-social	epistemology-social[manual];feminist-social-epistemology[title];moral-epistemology[slug_sim];formal-epistemology[slug_sim]	social epistemology	gone		链接文字 social epistemology = 本地标题	murdoch
-socratic-dialogues	dead			socratic dialogues	gone		上游 404，旧 slug 无本地现行对应	arcesilaus
-spatial-perception	dead			spatial perception	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	mental-imagery
-thales	dead			thales	gone		上游 404，旧 slug 无本地现行对应	presocratics;xenophanes
-themistius	dead			themistius	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	xenocrates
-thucydides	dead			thucydides	gone		上游 404，旧 slug 无本地现行对应	strauss-leo
-utopia	dead			utopia utopianism	gone		上游 404，旧 slug 无本地现行对应	nozick-political
-wisdom	manual		wisdom-analytic	wisdom	upstream	Document Not Found	候选 wisdom-analytic；需确认是否接受语义近似	aristotle-ethics;modesty-humility;plato-ethics-shorter;thoreau
-xenophon	dead			xenophon	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	episteme-techne;strauss-leo
-yoruba-ethics-aesthetics	dead			yoruba philosophy ethics and aesthetics	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	aesthetic-experience
-zeno-citium	dead			zeno of citium	upstream	Not Yet Available	上游 200 但页面为 Not Yet Available，无本地现行对应	arcesilaus;diodorus-cronus;episteme-techne
+target_slug	decision	chosen_local	candidates	link_texts	upstream	url_title	rationale	sources
+Darwin	dead			darwin	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	wright
+abu-lbarakat	dead			abū l barakāt	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	al-din-al-razi
+aesthetics-adorno-frankfurt	dead			aesthetics adorno frankfurt	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	aesthetic-experience
+aesthetics-art	dead			aesthetics and the philosophy of art	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	aesthetic-experience;art-ethical-value;plato-aesthetics
+africa-ethnophilosophy	dead			african philosophy ethnophilosophy	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	african-sage
+africana-philosophy	dead			africana philosophy	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	alexander-crummell
+afro-caribbean	dead			afro caribbean philosophy	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	africana-contemporary;frantz-fanon
+aging-and-end-of-life	dead			end of life aging and	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	life
+al-haytham	dead			ibn al haytham	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-phil-math;nicole-oresme;roger-bacon
+al-razi	dead			al razi	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-language;arabic-islamic-mind
+anaximander	dead			anaximander	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	alcmaeon;presocratics;xenophanes
+anaximenes	dead			anaximenes	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	alcmaeon;presocratics;xenophanes
+ancient-cosmology	dead			cosmology ancient	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	plato-timaeus
+antirealism	dead			anti realism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	constructivism-metaethics
+arabic-islamic-epistemology	dead			arabic and islamic philosophy disciplines in epistemology and philosophy of science	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	ibn-bajja
+arabic-islamic-eternity	dead			arabic and islamic philosophy special topics in eternity and time	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-influence
+arabic-islamic-intentions	dead			arabic and islamic philosophy special topics in intentions and intentionality	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-influence
+arabic-islamic-kalam	dead			arabic islamic kalam	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-language;ibn-ezra
+asanga	dead			asa ga	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	mind-indian-buddhism
+autocracy	dead			autocracy	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	croce
+averroes	dead			averroes	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	maimonides-islamic
+avicenna	dead			avicenna	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-influence;maimonides-islamic
+bahya-paquda	dead			ibn paquda bahya	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	tibbon
+bhartrhari	dead			bhart hari	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	epistemology-india;language-india
+biocomplexity	dead			biocomplexity	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	scientific-unity
+book-causes	dead			book of causes liber de causis	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-influence
+bradwardine	dead			bradwardine thomas	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	albert-saxony;gregory-rimini;heytesbury;kilvington;nicole-oresme
+cantor	dead			cantor georg	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	brouwer;nicole-oresme
+categories-ancient	dead			categories ancient	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-language
+chinese-han-confucianism	dead			chinese han confucianism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	chinese-phil-science
+chrysippus	dead			chrysippus	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	aristotle-logic;cosmopolitanism;episteme-techne;logic-ancient
+church-logic	dead			church alonzo logic contributions to	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	computability
+collective-self-determination	dead			collective self determination	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	rights-group
+conceptualism	dead			conceptualism	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	byzantine-philosophy
+confucianism	dead			confucianism	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	chinese-phil-science;confucianism-modern;japanese-confucian
+consensus	dead			consensus	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	comte
+content-mental	dead			mental content	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	qualia-inverted
+contextualism-epistemic	dead			contextualism epistemic	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	scientific-knowledge-social
+cratylus	dead			cratylus	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	diodorus-cronus
+critical theory	dead			critical theory	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	feminist-power
+croce-aesthetics	dead			croce benedetto aesthetics	upstream	Document Not Found	旧 URL 实际标题：Document Not Found；按用户 2026-12-07 裁定不设别名，保持本地死链	aesthetic-concept;aesthetic-experience;art-ontology-history;beauty;benjamin;collingwood-aesthetics;dewey-aesthetics;gasset;gramsci;postmodernism
+cynics-ancient	dead			cynics in ancient greek philosophy	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	cosmopolitanism;timon-phlius
+damascius	dead			damascius	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	ammonius;neoplatonism
+deconstruction	dead			deconstruction	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	lyotard;postmodernism
+deism	dead			deism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	paine;shaftesbury
+demorgan	dead			de morgan augustus	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	william-jevons
+diogenes-apollonia	dead			diogenes of apollonia	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	presocratics
+diogenes-sinope	dead			diogenes of sinope	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	cosmopolitanism
+einstein-bohr	dead			einstein albert einstein bohr debates	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	incommensurability;physics-holism
+epicureanism	dead			epicureanism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	diodorus-cronus;doxography-ancient;episteme-techne;strauss-leo;umar-khayyam
+epistemology-spacetime-geometry	dead			space and time epistemology of spacetime geometry	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	poincare
+eudoxus	dead			eudoxus	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	speusippus
+evidence-scientific	dead			evidence scientific	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	atomism-modern
+fairness	dead			fairness	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	algorithmic-fairness;tort-theories
+feminism-black	dead			feminist philosophy approaches black feminist philosophy	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	africana-contemporary;race
+feminist-history-of-philosophy	dead			feminist history of philosophy	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	emily-elizabeth-constance-jones
+finitism	dead			finitism	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	epsilon-calculus
+frankfurt-school	dead			frankfurt school	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	marcuse
+freud	dead			freud sigmund	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	feminism-psychoanalysis;horkheimer;humor;lacan;lyotard;marcuse;postmodernism;pseudo-science;psychotherapy
+function	dead			function	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	evolutionary-psychology
+game-semantics-pragmatics	dead			game theoretic semantics and pragmatics	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	logic-dependence
+gorgias	dead			gorgias	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	intentionality-ancient;presocratics
+hanfeizi	dead			hanfeizi	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	chinese-legalism
+health	dead			health	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	psychiatry
+hegel-aesethetics	dead			hegel aesethetics	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	heidegger-aesthetics
+hermeneutics-tibetan	dead			tibetan hermeneutics	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	tsongkhapa
+hermetism	dead			hermetism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	agrippa-nettesheim
+hermitism	dead			hermitism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	lefevre-etaples
+hilbert	dead			hilbert david	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	brouwer;epsilon-calculus;frege-hilbert;geometry-19th;hilbert-program;intuitionism;intuitionistic-logic-development
+hoelderlin	dead			hölderlin johann christian friedrich	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	hegel
+humanism-renaissance	dead			humanism in the renaissance	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	abrabanel;agrippa-nettesheim;erasmus;montaigne;vives
+ibn-khaldun	dead			ibn khaldun	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-language
+ibn-matta	dead			ibn matta	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-language
+idealism-british	dead			idealism british	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	bosanquet;descartes-epistemology
+ideas	dead			ideas	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	burke;descartes-epistemology
+individuals	dead			individuals and individuation	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	darwinism;epistemology-india;plato-metaphysics;rigid-designators;roger-bacon;umar-khayyam
+intentionality-medieval	dead			intentionality medieval theories of	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-mind;duns-scotus;intentionality-ancient;representation-medieval
+justice-international	dead			justice international	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	immigration
+justice-scarceresources	dead			ethics biomedical justice and allocation of scarce resources	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	justice-healthcareaccess
+laplace	dead			laplace pierre simon	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	probability-interpret
+latin-averroism	dead			latin averroism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-influence;ibn-arabi;maimonides-islamic;modality-medieval;zabarella
+legal-phil	dead			legal philosophy	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	civil-disobedience;feminism-rape;legal-econanalysis
+legal-realism	dead			nature of law legal realism	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	law-ideology;law-interpretivist
+legalpunishment	dead			legalpunishment	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	reid
+logical-positivism	dead			logical positivism	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	berlin;lewis-ci;metaphysics;operationalism;pseudo-science;schlick;scientific-unity;stebbing
+ludwig-boltzmann	dead			boltzmann ludwig	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	realism-theory-change;statphys-Boltzmann
+mackie-jl	dead			mackie john leslie	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	miracles;moral-arguments-god
+marxism	dead			marxism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	exploitation
+marxism-after-marx	dead			marxism after marx	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	engels
+medieval-freechoice	dead			free choice medieval theories of liberum arbitrium	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	philip-chancellor
+medieval-nominalism	dead			nominalism medieval versions of	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	byzantine-philosophy;roger-bacon;school-salamanca
+medieval-virtue	dead			virtue medieval theories of	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	conscience-medieval
+megaric-school	dead			megaric school	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	aristotle-logic;dialectical-school;diodorus-cronus;timon-phlius
+melissus	dead			melissus	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	democritus;leucippus;presocratics
+mind-consciousness-india	dead			indian philosophy classical mental causation and consciousness	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	language-india;personhood-india
+motivation	dead			motivation	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	rationality-structural
+muhammad-iqbal	dead			muhammad iqbal	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	personalism
+narboni	dead			narboni moses	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	polqar
+neoplatonism-renaissance	dead			neoplatonism in the renaissance	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	agrippa-nettesheim;neoplatonism;zabarella
+normative-concepts	dead			concepts normative	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	normativity-metaethics
+ontology	dead			ontology	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	idealism;ontological-commitment;transcendentals-medieval
+ordinary-language	dead			ordinary language	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	berlin;reid
+pan-africanism	dead			pan africanism	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	negritude
+peano	dead			peano	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	proof-theory-development
+perception-olfactory	dead			perception olfactory	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	qualities-prim-sec
+philosophy-literature	dead			literature philosophy and	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	fiction
+plato-academy	dead			academy plato s	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	antiochus-ascalon;arcesilaus;carneades;speusippus;timon-phlius;xenocrates
+pluralism	dead			pluralism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	democracy;james;multiculturalism;william-david-ross
+predication	dead			predication	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	epistemology-india;goodman-aesthetics
+proudhon	dead			proudhon pierre	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	federalism
+race-black-identity	dead			race black identity | race and black identity	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	black-reparations;double-consciousness;dubois;frantz-fanon;race
+rationality	dead			rationality	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	adorno;decision-capacity;kant-judgment;mental-disorder;rationality-structural
+reduction	dead			reduction	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	vienna-circle
+rhetoric	dead			rhetoric	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	postmodernism
+richard-hooker	dead			hooker richard	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	natural-law-ethics
+rudolf-agricola	dead			agricola rudolf	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	probability-medieval-renaissance
+scientific discovery	dead			scientific discovery	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	scientific-progress
+scientific-explanation	dead			scientific explanation	upstream	Document Not Found	旧 URL 实际标题：Document Not Found；按用户 2026-12-07 裁定不设别名，保持本地死链	epistemology-ai
+self-knowledge-india	dead			indian philosophy classical self knowledge	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	early-modern-india;kumaarila;language-india
+siger-brabant	dead			siger of brabant	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arabic-islamic-influence;boethius-dacia;condemnation;henry-more
+social-democracy	dead			social democracy	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	luxemburg
+social-epistemology	dead			social epistemology	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	murdoch
+socratic-dialogues	dead			socratic dialogues	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	arcesilaus
+spatial-perception	dead			spatial perception	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	mental-imagery
+thales	dead			thales	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	presocratics;xenophanes
+themistius	dead			themistius	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	xenocrates
+thucydides	dead			thucydides	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	strauss-leo
+utopia	dead			utopia utopianism	gone	404	旧 URL 实际标题：404；按用户 2026-12-07 裁定不设别名，保持本地死链	nozick-political
+wisdom	dead			wisdom	upstream	Document Not Found	旧 URL 实际标题：Document Not Found；按用户 2026-12-07 裁定不设别名，保持本地死链	aristotle-ethics;modesty-humility;plato-ethics-shorter;thoreau
+xenophon	dead			xenophon	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	episteme-techne;strauss-leo
+yoruba-ethics-aesthetics	dead			yoruba philosophy ethics and aesthetics	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	aesthetic-experience
+zeno-citium	dead			zeno of citium	upstream	Not Yet Available	旧 URL 实际标题：Not Yet Available；按用户 2026-12-07 裁定不设别名，保持本地死链	arcesilaus;diodorus-cronus;episteme-techne
