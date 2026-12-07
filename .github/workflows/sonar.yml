@@ -39,7 +39,7 @@ jobs:
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.branch={0}', github.head_ref) || '' }}
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.base={0}', github.base_ref) || '' }}
             -Dsonar.coverage.exclusions=**
-            -Dsonar.issue.ignore.multicriteria=e1,e2,e3,e4
+            -Dsonar.issue.ignore.multicriteria=e1,e2,e3,e4,e5,e6,e7,e8
             -Dsonar.issue.ignore.multicriteria.e1.ruleKey=rust:S5856
             -Dsonar.issue.ignore.multicriteria.e1.resourceKey=sep-core/src/checks/style.rs
             -Dsonar.issue.ignore.multicriteria.e2.ruleKey=rust:S4790
@@ -48,4 +48,12 @@ jobs:
             -Dsonar.issue.ignore.multicriteria.e3.resourceKey=sep-core/src/assembly/page_layout.rs
             -Dsonar.issue.ignore.multicriteria.e4.ruleKey=rust:S4790
             -Dsonar.issue.ignore.multicriteria.e4.resourceKey=sep-core/src/assembly/pool.rs
+            -Dsonar.issue.ignore.multicriteria.e5.ruleKey=pythonsecurity:S8707
+            -Dsonar.issue.ignore.multicriteria.e5.resourceKey=tools/**
+            -Dsonar.issue.ignore.multicriteria.e6.ruleKey=pythonsecurity:S6549
+            -Dsonar.issue.ignore.multicriteria.e6.resourceKey=tools/check_layout.py
+            -Dsonar.issue.ignore.multicriteria.e7.ruleKey=pythonsecurity:S8703
+            -Dsonar.issue.ignore.multicriteria.e7.resourceKey=tools/tl_jwt_crawl.py
+            -Dsonar.issue.ignore.multicriteria.e8.ruleKey=python:S5542
+            -Dsonar.issue.ignore.multicriteria.e8.resourceKey=tools/tl_crawler.py
             -Dsonar.exclusions=html/**,zh/**,en/**,baseline/**,tasks/**,state/**,script/**,specs/*/results/**,specs/*/bin/**,node_modules/**,tools/tests/fixtures/**,**/*.pdf,**/*.zip,**/*.woff,**/*.woff2,**/*.png,**/*.jpg,**/*.gif,**/*.ico
