@@ -448,6 +448,9 @@ pub enum ConvertCommand {
         /// 启用 ADR-0121 格式归一
         #[arg(long)]
         normalize: bool,
+        /// 从该 slug 起续跑（含）
+        #[arg(long)]
+        from: Option<String>,
     },
     /// 全库重放：逐件与 en/ 现有镜像比对
     CheckAll,
@@ -1339,7 +1342,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Entry { slug, write, normalize } => {
                 yuanwen::entry_slug(root, &slug, write, normalize)
             }
-            ConvertCommand::All { write, normalize } => yuanwen::convert_all(root, write, normalize),
+            ConvertCommand::All { write, normalize, from } => {
+                yuanwen::convert_all(root, write, normalize, from.as_deref())
+            }
             ConvertCommand::CheckAll => yuanwen::check_all(root),
             ConvertCommand::Summary { write } => yuanwen::write_summary(root, write),
         },

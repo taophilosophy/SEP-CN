@@ -139,37 +139,37 @@ fn cell(cell_html: &str, slug: Option<&str>) -> String {
 
 /// 特殊表格：colspan/rowspan、嵌套表、首行空单元格——Markdown pipe 表无法表达，
 /// 归一模式下保留 HTML（MD033 关闭，允许特殊表格）。
-fn first_row_has_empty_cell(inner: &str) -> bool {
+fn empty_header_count(inner: &str) -> usize {
     let Some(rm) = TR_RE.captures(inner) else {
-        return false;
+        return 0;
     };
     let Some(row) = rm.get(1) else {
-        return false;
+        return 0;
     };
     let row = row.as_str();
     let opens: Vec<_> = TD_OPEN_RE.find_iter(row).collect();
-    if opens.is_empty() {
-        return false;
-    }
+    let mut empty = 0usize;
     for (k, om) in opens.iter().enumerate() {
         let end = opens.get(k + 1).map_or(row.len(), |x| x.start());
         let chunk = &row[om.end()..end];
         let cleaned = CELL_CLOSE_TAIL_RE.replace(chunk, "");
         let text = CELL_TAG_RE.replace_all(cleaned.as_ref(), "");
         if crate::html_entities::unescape(text.as_ref()).trim().is_empty() {
-            return true;
+            empty += 1;
         }
     }
-    false
+    empty
 }
 
 fn special_table_html(inner: &str, slug: Option<&str>) -> Option<String> {
     let low = inner.to_ascii_lowercase();
     let nested = low.matches("<table").count() > 1;
+    // 空表头（Academic Tools 图标列、矩阵交叉表）无法满足 aligned_delimiter
+    // 的“表头宽度 0 与至少一个 dash”约束，属特殊表格；保留 HTML。
     let special = low.contains("rowspan=")
         || low.contains("colspan=")
         || nested
-        || first_row_has_empty_cell(inner);
+        || empty_header_count(inner) > 0;
     if !special {
         return None;
     }
@@ -265,7 +265,10 @@ mod tests {
     #[test]
     fn empty_header_table_stays_html() {
         set_special_tables_html(true);
-        let out = table_to_md("<table><tr><td></td><td>B</td></tr><tr><td>1</td><td>2</td></tr></table>", None);
+        let out = table_to_md(
+            "<table><tr><td></td><td>B</td></tr><tr><td>1</td><td>2</td></tr></table>",
+            None,
+        );
         set_special_tables_html(false);
         assert!(out.starts_with("<table"), "{out}");
     }

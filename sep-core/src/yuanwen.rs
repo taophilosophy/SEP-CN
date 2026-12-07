@@ -851,7 +851,12 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
 
 /// 全库转换：单进程串行，保证 baseline/entries.json 单写者；
 /// 默认 dry-run，`write=true` 才写 en/ 与 baseline。
-pub fn convert_all(root: &std::path::Path, write: bool, normalize: bool) -> crate::Envelope {
+pub fn convert_all(
+    root: &std::path::Path,
+    write: bool,
+    normalize: bool,
+    from: Option<&str>,
+) -> crate::Envelope {
     let path = root.join("baseline").join("entries.json");
     let text = match std::fs::read_to_string(&path) {
         Ok(t) => t,
@@ -876,27 +881,43 @@ pub fn convert_all(root: &std::path::Path, write: bool, normalize: bool) -> crat
                 .collect()
         })
         .unwrap_or_default();
-    let total = slugs.len();
+    let start = match from {
+        Some(slug) => match slugs.iter().position(|s| s == slug) {
+            Some(i) => i,
+            None => {
+                return crate::Envelope::new("convert.all", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                    crate::Diagnostic::error("E_ALL", format!("baseline 无起始 slug: {slug}")),
+                ]);
+            }
+        },
+        None => 0,
+    };
+    let total = slugs.len().saturating_sub(start);
     let mut ok = 0usize;
     let mut failed: Vec<Value> = Vec::new();
-    for (i, slug) in slugs.iter().enumerate() {
+    for (done, slug) in slugs.iter().enumerate().skip(start).map(|(i, s)| (i + 1 - start, s)) {
         let env = entry_slug(root, slug, write, normalize);
         if env.is_ok() {
             ok += 1;
         } else {
+            eprintln!(
+                "convert.all FAIL {} exit={} errors={:?}",
+                slug, env.exit_code, env.errors
+            );
             failed.push(json!({
                 "slug": slug,
                 "exit_code": env.exit_code,
                 "errors": env.errors,
             }));
         }
-        if (i + 1) % 50 == 0 || i + 1 == total {
-            eprintln!("convert.all {}/{} ok={} failed={}", i + 1, total, ok, failed.len());
+        if done % 50 == 0 || done == total {
+            eprintln!("convert.all {}/{} ok={} failed={}", done, total, ok, failed.len());
         }
     }
     let code = if failed.is_empty() { crate::EXIT_OK } else { crate::EXIT_VIOLATION };
     crate::Envelope::new("convert.all", code).with_data(json!({
         "total": total,
+        "start": start,
         "ok": ok,
         "failed": failed,
         "write": write,
