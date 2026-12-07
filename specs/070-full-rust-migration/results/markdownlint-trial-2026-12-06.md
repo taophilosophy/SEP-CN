@@ -28,6 +28,18 @@
 - 检查：3 件 dry-run 输出在根 `.markdownlint-cli2.jsonc` 下均为 **0 issue**；`cargo test --locked` 全绿、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 绿。
 - 文本核验：`southwest arrow` 等 alt、`α/β/ω`、`<sub>` 内容仍在原始输出中；pandoc plain 的词差来自下标/alt 提取方式，不是文本丢失。正式 I3 以写盘后的转换链复核为准。
 
+## 2.1 扩大到所有已译条目（2026-12-07）
+
+范围：11 个已译主条目＋10 个补充材料，共 **21 个 en 输出**（对应 zh 已译 17 件及其 en 点号文件）。仍为 dry-run，未写 `en/`。
+
+| 轮次 | 结果 |
+| ---- | ---- |
+| 首轮 | 54 issues／11 files：MD004 20、MD001 10、MD012 10、MD029 9、MD060 3、MD040 1、MD028 1 |
+| 补充分节归一后 | 10 issues／10 files，全部 MD012（测试脚本对已带末换行的补充分节又加了一个换行） |
+| 修正测试写盘后 | **0 issues／0 files** |
+
+新增归一能力：补充分节同样过 `normalize_markdown`；标题层级按“不得跳级”clamp；`- 1.` 这类文本序号转义为 `- 1\.`（保留可见文字，避免被当成嵌套有序列表）；无语言围栏补 `text`。
+
 ## 3 关键事实
 
 1. **MD060 宽度算法**：官方 `lib/md060.mjs` 用 `string-width` 对**原始行前缀**计量，不是剥离 Markdown 后的渲染宽度；强调标记（`*`）、数学 `$`、反斜杠都计入。对齐分隔行时须按原始单元格宽度算 dash 数；正文行只需 compact（单元格两侧恰一个空格，空单元格 `| |`）。

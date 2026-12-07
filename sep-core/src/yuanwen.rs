@@ -684,6 +684,10 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
                     sp.push_str(&extra.join("\n\n"));
                 }
             }
+            if normalize_md {
+                sp = normalize::normalize_markdown(&sp);
+                sp.push('\n');
+            }
             if write {
                 let dir = root.join("en").join(&letter);
                 if let Err(err) = std::fs::create_dir_all(&dir) {

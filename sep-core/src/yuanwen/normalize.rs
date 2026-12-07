@@ -10,7 +10,11 @@ use regex::Regex;
 use std::sync::LazyLock;
 
 static FENCE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*(```+|~~~+)").unwrap());
+static FENCE_OPEN_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^(\s*)(```+|~~~+)(.*)$").unwrap());
 static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^#{1,6}\s").unwrap());
+static ORDERED_TEXT_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^(\s*[*+-]\s+)(\d+)\.(\s+)").unwrap());
 static HTML_TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r"(?i)<\s*/?\s*(?:table|thead|tbody|tfoot|tr|td|th|caption|div)\b").unwrap()
 });
@@ -98,6 +102,65 @@ fn collapse_blank_lines(lines: Vec<String>, fences: &[bool]) -> Vec<String> {
         out.push(line.clone());
     }
     out
+}
+
+fn normalize_heading_levels(lines: &mut [String], fences: &[bool]) {
+    let mut last = 0usize;
+    for (i, line) in lines.iter_mut().enumerate() {
+        if fences[i] || !HEADING_RE.is_match(line) {
+            continue;
+        }
+        let level = line.chars().take_while(|c| *c == '#').count();
+        if last > 0 && level > last + 1 {
+            let text = line[level..].trim_start();
+            *line = format!("{} {}", "#".repeat(last + 1), text);
+            last += 1;
+        } else {
+            last = level;
+        }
+    }
+}
+
+fn escape_ordered_text(lines: &mut [String], fences: &[bool]) {
+    for (i, line) in lines.iter_mut().enumerate() {
+        if fences[i] {
+            continue;
+        }
+        if let Some(c) = ORDERED_TEXT_RE.captures(line) {
+            let whole = c.get(0).unwrap().as_str();
+            let new = format!(
+                "{}{}\\.{}",
+                c.get(1).map_or("", |m| m.as_str()),
+                c.get(2).map_or("", |m| m.as_str()),
+                c.get(3).map_or("", |m| m.as_str())
+            );
+            *line = line.replacen(whole, &new, 1);
+        }
+    }
+}
+
+fn fenced_code_language(lines: &mut [String]) {
+    let mut fence = false;
+    let mut marker = String::new();
+    for line in lines.iter_mut() {
+        let Some(c) = FENCE_OPEN_RE.captures(line) else {
+            continue;
+        };
+        let ch = c.get(2).map_or("", |m| m.as_str()).chars().next().unwrap_or('`');
+        let m = ch.to_string();
+        if !fence {
+            if c.get(3).map_or("", |x| x.as_str()).trim().is_empty() {
+                let prefix = c.get(1).map_or("", |x| x.as_str());
+                let marks = c.get(2).map_or("", |x| x.as_str());
+                *line = format!("{prefix}{marks}text");
+            }
+            fence = true;
+            marker = m;
+        } else if marker == m {
+            fence = false;
+            marker.clear();
+        }
+    }
 }
 
 fn normalize_blockquote_blanks(lines: &mut [String], fences: &[bool]) {
@@ -274,6 +337,9 @@ pub fn normalize_markdown(input: &str) -> String {
     let fences = fence_flags(&lines);
     strip_trailing_spaces(&mut lines, &fences);
     normalize_list_markers(&mut lines, &fences);
+    normalize_heading_levels(&mut lines, &fences);
+    escape_ordered_text(&mut lines, &fences);
+    fenced_code_language(&mut lines);
     let fences = fence_flags(&lines);
     lines = normalize_headings(lines, &fences);
     let fences = fence_flags(&lines);
@@ -364,6 +430,21 @@ mod tests {
         let fences = fence_flags(&lines);
         normalize_tables(&mut lines, &fences);
         assert_eq!(lines[3], "> | ---- | - | - |");
+    }
+
+    #[test]
+    fn heading_levels_clamped() {
+        assert_eq!(normalize_markdown("# T\n\n#### Sub"), "# T\n\n## Sub");
+    }
+
+    #[test]
+    fn ordered_text_escaped() {
+        assert_eq!(normalize_markdown("- 1. a"), "* 1\\. a");
+    }
+
+    #[test]
+    fn fence_language_added() {
+        assert_eq!(normalize_markdown("```\nx\n```"), "```text\nx\n```");
     }
 
     #[test]
