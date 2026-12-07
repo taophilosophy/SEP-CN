@@ -1,4 +1,4 @@
-* [斯坦福哲学百科全书简体中文版](../README.md)
+* [斯坦福哲学百科全书](../README.md)
 * [分类目录](../zh/mu-lu-s.md)
 * [版权说明](../zh/qian-yan/ban-quan-shuo-ming.md)
 * [日志与编辑规划](../zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua.md)
