@@ -1,4 +1,5 @@
 # Impartiality
+
 **First published Mon Mar 25, 2002; substantive revision Thu Sep 17, 2026**
 
 *Jollimore, Troy*
@@ -267,22 +268,18 @@ As always, the issue is complicated by the effects of context. Whether they are 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=impartiality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/impartiality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=impartiality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/impartiality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=impartiality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/impartiality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=impartiality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/impartiality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [William Godwin: Enquiry Concerning Political Justice (Liberty Fund)](http://files.libertyfund.org/files/90/0164-01_Bk.pdf)
-- [Impartiality (Routledge Encyclopedia of Philosophy) ](https://www.rep.routledge.com/articles/thematic/impartiality/)
-- [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html)
-- [Utilitarianism.com: John Stuart Mill](http://www.utilitarianism.com/jsmill.htm)
+* [William Godwin: Enquiry Concerning Political Justice (Liberty Fund)](http://files.libertyfund.org/files/90/0164-01_Bk.pdf)
+* [Impartiality (Routledge Encyclopedia of Philosophy) ](https://www.rep.routledge.com/articles/thematic/impartiality/)
+* [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html)
+* [Utilitarianism.com: John Stuart Mill](http://www.utilitarianism.com/jsmill.htm)
 
 ## Related Entries
 
-animals: moral status of | bias, implicit | Chinese Philosophy: ethics | Chinese Philosophy: Mohism | consequentialism | critical philosophy of race | egalitarianism | equality | ethics: deontological | friendship | Godwin, William | justice: global | justice: international distributive | justification, political: public | Kant, Immanuel: moral philosophy | loyalty | Mill, John Stuart | obligations: special | original position race |
+[animals: moral status of](../m/moral-animal.md) | [bias, implicit](../i/implicit-bias.md) | [Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: Mohism](../m/mohism.md) | [consequentialism](../c/consequentialism.md) | [critical philosophy of race](../c/critical-phil-race.md) | [egalitarianism](../e/egalitarianism.md) | [equality](../e/equality.md) | [ethics: deontological](../e/ethics-deontological.md) | [friendship](../f/friendship.md) | [Godwin, William](../g/godwin.md) | [justice: global](../j/justice-global.md) | [justice: international distributive](../i/international-justice.md) | [justification, political: public](../j/justification-public.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [loyalty](../l/loyalty.md) | [Mill, John Stuart](../m/mill.md) | [obligations: special](../s/special-obligations.md) | [original position](../o/original-position.md) [race](../r/race.md) |
 
 [^archard-1995]: Archard, David, 1995, “Moral Partiality”, *Midwest Studies in Philosophy*, XX: 129–141.
 

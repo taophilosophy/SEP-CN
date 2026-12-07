@@ -1,4 +1,5 @@
 # Heraclitus
+
 **First published Thu Feb 8, 2007; substantive revision Fri Dec 8, 2023**
 
 *Graham, Daniel W.*
@@ -209,23 +210,19 @@ Heraclitus’ influence on culture seems undiminished, appearing prominently in 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heraclitus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/heraclitus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=heraclitus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/heraclitus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heraclitus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/heraclitus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=heraclitus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/heraclitus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Heraclitus Resources at the Philoctetes website:
-- [Heraclitus Fragments](http://philoctetes.free.fr/heraclite.pdf) (in Greek, French, and English).
-- [Original pages of Hermann Diels’ 1912 edition of the Greek](http://philoctetes.free.fr/HeracliteDiels.pdf).
-- [The Fragments of Heraclitus](https://web.archive.org/web/20131121102557/http://www.classicpersuasion.org/pw/heraclitus/herpate.htm), translated by G.T.W. Patrick (1889).
-- [The Fragments of Heraclitus](http://www.heraclitusfragments.com/), with translation and notes, maintained by Randy Hoyt.
+* Heraclitus Resources at the Philoctetes website:
+* [Heraclitus Fragments](http://philoctetes.free.fr/heraclite.pdf) (in Greek, French, and English).
+* [Original pages of Hermann Diels’ 1912 edition of the Greek](http://philoctetes.free.fr/HeracliteDiels.pdf).
+* [The Fragments of Heraclitus](https://web.archive.org/web/20131121102557/http://www.classicpersuasion.org/pw/heraclitus/herpate.htm), translated by G.T.W. Patrick (1889).
+* [The Fragments of Heraclitus](http://www.heraclitusfragments.com/), with translation and notes, maintained by Randy Hoyt.
 
 ## Related Entries
 
-contradiction | Parmenides | Presocratic Philosophy | process philosophy | Pythagoras | soul, ancient theories of | Xenophanes
+[contradiction](../c/contradiction.md) | [Parmenides](../p/parmenides.md) | [Presocratic Philosophy](../p/presocratics.md) | [process philosophy](../p/process-philosophy.md) | [Pythagoras](../p/pythagoras.md) | [soul, ancient theories of](../a/ancient-soul.md) | [Xenophanes](../x/xenophanes.md)
 
 ## Notes（原文脚注）
 

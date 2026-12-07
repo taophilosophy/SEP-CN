@@ -1,4 +1,5 @@
 # Philosophy of Humor
+
 **First published Tue Nov 20, 2012; substantive revision Thu Sep 19, 2024**
 
 *Morreall, John*
@@ -284,10 +285,10 @@ One 20th-century philosopher attuned to the affinity between comedy and philosop
 
 Often writing for popular audiences, Russell had many quips that would fit nicely into a comedy routine:
 
-- The fundamental cause of trouble is that in the modern world the stupid are cocksure while the intelligent are full of doubt“ (1998, 28).
-- Most people would die sooner than think—in fact they do so” (1925a, 166).
-- Man is a rational animal—so at least I have been told. Throughout a long life, I have looked diligently for evidence in favor of this statement, but so far I have not had the good fortune to come across it, though I have searched in many countries spread over three continents“ (1950, 71).
-- Mathematics may be defined as the subject in which we never know what we are talking about, nor whether what we are saying is true” (1925b, 75).
+* The fundamental cause of trouble is that in the modern world the stupid are cocksure while the intelligent are full of doubt“ (1998, 28).
+* Most people would die sooner than think—in fact they do so” (1925a, 166).
+* Man is a rational animal—so at least I have been told. Throughout a long life, I have looked diligently for evidence in favor of this statement, but so far I have not had the good fortune to come across it, though I have searched in many countries spread over three continents“ (1950, 71).
+* Mathematics may be defined as the subject in which we never know what we are talking about, nor whether what we are saying is true” (1925b, 75).
 
 More recent philosophers known for their comic gifts include Arthur Danto and Daniel Dennett. Noël Carroll (2015)[^carroll-2015] examines Danto’s humor in his article “Danto’s Comic Vision: Philosophical Method and Literary Style.” Dennett’s *Philosophical Lexicon* (1987) plays with the names of over 200 philosophers. Archie Bahm was a philosopher known for distributing copies of his publications to everyone who would take them. So the *Philosophical Lexicon* has this verb: *bahm*, v. To devastate with reprints. “He bahmed the country with his latest piece.” Antony Flew was famous for arguing that theological statements are unfalsifiable and so meaningless as assertions. So Dennett created this entry: “*flew,* n. An old-fashioned device for blowing smoke into churches.”
 
@@ -301,22 +302,18 @@ In philosophy of mind, Matthew Hurley, Daniel Dennett, and Reginald Adams (2011)
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=humor). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/humor/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=humor&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/humor/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=humor" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/humor/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=humor&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/humor/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Humor](http://www.iep.utm.edu/humor/), article in the *Internet Encyclopedia of Philosophy*.
-- [Noël Carroll on humor](http://philosophybites.com/2011/04/no%C3%ABl-carroll-on-humour.html), in *Philosophy Bites*.
-- [Philosophical Humour](http://philosophynow.org/links/Philosophical_Humour), links on Philosophy Now website.
-- [The Philosophy of Laughter and Smiling](http://humorinamerica.wordpress.com/2012/06/04/in-the-archives-the-philosophy-of-laughter-and-smiling-by-george-vasey-1875/), by George Vasey, 1875; a Victorian attack on laughter. (There are also links to William Hazlitt’s “On Wit and Humour” (1818) and Benjamin Franklin’s Fart Proudly (1781).).
+* [Humor](http://www.iep.utm.edu/humor/), article in the *Internet Encyclopedia of Philosophy*.
+* [Noël Carroll on humor](http://philosophybites.com/2011/04/no%C3%ABl-carroll-on-humour.html), in *Philosophy Bites*.
+* [Philosophical Humour](http://philosophynow.org/links/Philosophical_Humour), links on Philosophy Now website.
+* [The Philosophy of Laughter and Smiling](http://humorinamerica.wordpress.com/2012/06/04/in-the-archives-the-philosophy-of-laughter-and-smiling-by-george-vasey-1875/), by George Vasey, 1875; a Victorian attack on laughter. (There are also links to William Hazlitt’s “On Wit and Humour” (1818) and Benjamin Franklin’s Fart Proudly (1781).).
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle | Descartes, René | Freud, Sigmund | Grice, Paul | Hobbes, Thomas | Kant, Immanuel | Kierkegaard, Søren | Plato | Santayana, George | Schopenhauer, Arthur | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of] | Spencer, Herbert
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Descartes, René](../d/descartes.md) | Freud, Sigmund | [Grice, Paul](../g/grice.md) | [Hobbes, Thomas](../h/hobbes.md) | [Kant, Immanuel](../k/kant.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Plato](../p/plato.md) | [Santayana, George](../s/santayana.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md) | [Spencer, Herbert](../s/spencer.md)
 
 [^abrahams-2021]: Abrahams, D., 2021, “The Social Account of Humor,” *Canadian Journal of Philosophy*, 51 (2): 81–93.
 

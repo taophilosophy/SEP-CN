@@ -1,4 +1,5 @@
 # Martin Heidegger
+
 **First published Fri Jan 31, 2025**
 
 *Wrathall, Mark*
@@ -842,19 +843,15 @@ All volumes of Heidegger’s collected works or *Gesamtausgabe* (abbreviated *GA
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heidegger). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/heidegger/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=heidegger&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/heidegger/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heidegger" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/heidegger/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=heidegger&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/heidegger/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Wheeler, Michael, “Martin Heidegger”, *Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/heidegger/](https://plato.stanford.edu/archives/win2024/entries/heidegger/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heidegger).]
+* Wheeler, Michael, “Martin Heidegger”, *Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/heidegger/](../h/heidegger.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heidegger).]
 
 ## Related Entries
 
-Arendt, Hannah | artificial intelligence | authenticity | death: definition of | Dilthey, Wilhelm | existence | existentialism | Gadamer, Hans-Georg | Heidegger, Martin: aesthetics | hermeneutics | Husserl, Edmund | phenomenology | time
+[Arendt, Hannah](../a/arendt.md) | [artificial intelligence](../a/artificial-intelligence.md) | [authenticity](../a/authenticity.md) | [death: definition of ](../d/death-definition.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [existence](../e/existence.md) | [existentialism](../e/existentialism.md) | [Gadamer, Hans-Georg](../g/gadamer.md) | [Heidegger, Martin: aesthetics](../h/heidegger-aesthetics.md) | [hermeneutics](../h/hermeneutics.md) | [Husserl, Edmund](../h/husserl.md) | [phenomenology](../p/phenomenology.md) | [time](../t/time.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Implicature
+
 **First published Fri May 6, 2005; substantive revision Wed Jan 10, 2024**
 
 *Davis, Wayne*
@@ -147,15 +148,15 @@ Implicature is important even in truth-conditional semantics. For example, logic
 
 Implicature continues to be invoked in this way to defend controversial semantic claims:
 
-- *Knowledge*. The standard of justification necessary to claim knowledge varies from context to context depending on what is at stake and salient. On contextualist theories, sentences of the form “*S* knows *p*” are indexical, with different truth conditions in different contexts (S. Cohen 1986, Lewis 1996, DeRose 2009)[^cohen-1986][^derose-2009][^lewis-1996]. An alternative theory is that “*S* knows *p*” has a strict invariant semantics, but is used loosely to implicate that *S* is close enough to knowing for the purposes of the context (W. Davis 2007b)[^davis-2007b]. Another is that “*S* knows *p*” has a weak invariant semantics but its negation is used to implicate that contextually relevant alternatives cannot be ruled out (Rysiew 2001; Brown 2006; Hazlett 2007)[^brown-2006][^hazlett-2007][^rysiew-2001]. Others argue that implicatures cannot account for the data (Blome-Tillman 2013b; Dinges 2018; 2021)[^dinges-2018].[^note-26]
-- *Names*. The Millian theory that the meaning of a name is its referent entails that coreferential names are synonymous, and that names without a referent are meaningless. This seems untenable in light of names like “Superman” and “Clark Kent”. Millians have proposed that the source of these linguistic intuitions is a difference in implicature (Salmon 1986; Soames 1989)[^salmon-1986][^soames-1989]. One hypothesis invokes metalinguistic implicature, noting that “Clark Kent can fly” implicates that a man called “Clark Kent” can fly (McKay 1981; Berg 1988, 2012)[^berg-1988][^berg-2012][^mckay-1981]. One problem is its implication that the Chinese translation of “Lois Lane believes Superman can fly” should seem as false as “Lois Lane believes Clark Kent can fly”.
-- *Negation*. On the regular interpretation of (9) below, “some” is equivalent to “any”, and the whole sentence is contradictory:
+* *Knowledge*. The standard of justification necessary to claim knowledge varies from context to context depending on what is at stake and salient. On contextualist theories, sentences of the form “*S* knows *p*” are indexical, with different truth conditions in different contexts (S. Cohen 1986, Lewis 1996, DeRose 2009)[^cohen-1986][^derose-2009][^lewis-1996]. An alternative theory is that “*S* knows *p*” has a strict invariant semantics, but is used loosely to implicate that *S* is close enough to knowing for the purposes of the context (W. Davis 2007b)[^davis-2007b]. Another is that “*S* knows *p*” has a weak invariant semantics but its negation is used to implicate that contextually relevant alternatives cannot be ruled out (Rysiew 2001; Brown 2006; Hazlett 2007)[^brown-2006][^hazlett-2007][^rysiew-2001]. Others argue that implicatures cannot account for the data (Blome-Tillman 2013b; Dinges 2018; 2021)[^dinges-2018].[^note-26]
+* *Names*. The Millian theory that the meaning of a name is its referent entails that coreferential names are synonymous, and that names without a referent are meaningless. This seems untenable in light of names like “Superman” and “Clark Kent”. Millians have proposed that the source of these linguistic intuitions is a difference in implicature (Salmon 1986; Soames 1989)[^salmon-1986][^soames-1989]. One hypothesis invokes metalinguistic implicature, noting that “Clark Kent can fly” implicates that a man called “Clark Kent” can fly (McKay 1981; Berg 1988, 2012)[^berg-1988][^berg-2012][^mckay-1981]. One problem is its implication that the Chinese translation of “Lois Lane believes Superman can fly” should seem as false as “Lois Lane believes Clark Kent can fly”.
+* *Negation*. On the regular interpretation of (9) below, “some” is equivalent to “any”, and the whole sentence is contradictory:
 
 **(9)**
 
 The boy did not eat some of the cookies, he ate all the cookies.
 
-- But there is another interpretation, marked by intonation[^note-27] and other features, on which the negation in (9) denies the “not all” implicature of “The boy ate some of the cookies”, and is thus consistent. The question is how to account for the two different interpretations of negations given that the word “not” seems unambiguous (Geurts 1998)[^geurts-1998]. Horn (1989: 362–4; 370–5) and Burton-Roberts (1989)[^burton-roberts-1989] propose that the marked interpretation of (9) is an implicature. W. Davis (2016: Ch. 6) argues that it is an idiom that plausibly evolved from a generalized conversational implicature. Soria-Ruiz (2023) proposes a neo-Stalnakerian account.
+* But there is another interpretation, marked by intonation[^note-27] and other features, on which the negation in (9) denies the “not all” implicature of “The boy ate some of the cookies”, and is thus consistent. The question is how to account for the two different interpretations of negations given that the word “not” seems unambiguous (Geurts 1998)[^geurts-1998]. Horn (1989: 362–4; 370–5) and Burton-Roberts (1989)[^burton-roberts-1989] propose that the marked interpretation of (9) is an implicature. W. Davis (2016: Ch. 6) argues that it is an idiom that plausibly evolved from a generalized conversational implicature. Soria-Ruiz (2023) proposes a neo-Stalnakerian account.
 
 Implicature plays a well-attested diachronic role in grammaticalization and the origin of new meanings and idioms.[^note-28] For example, metaphors have a typical life cycle: beginning as something a speaker means on a particular occasion; being picked up by others; catching on, which means becoming self-perpetuating and spreading through the population; and finally, dying and becoming a new lexical meaning or idiom. When dead, what used to be indirectly expressed is directly expressed. The term *virus* as applied to computers went through this evolution in the last few decades, originally denoting a biological organism that spreads from host to host, now having another meaning on which it denotes computer programs that spread from computer to computer in a similar fashion. When a dead metaphor has syntactic structure like *go viral*, it is an *idiom*. When metaphors become widespread and self-perpetuating, but are not yet idioms, they generate generalized conversational implicatures.[^note-29]
 
@@ -163,11 +164,11 @@ Implicature plays a well-attested diachronic role in grammaticalization and the 
 
 In addition to identifying the phenomenon of implicature, and classifying its types, Grice developed a theory designed to explain and predict conversational implicatures and to describe how they are understood. Grice (1975: 26–30)[^grice-1975] postulated a general *Cooperative Principle* and four *maxims* specifying how to be cooperative. It is common knowledge, he asserted, that people generally follow these rules for efficient communication.
 
-- **Cooperative Principle.** Contribute what is required by the accepted purpose of the conversation.
-- *Maxim of Quality.* Make your contribution true; so do not convey what you believe false or unjustified.[^note-30]
-- *Maxim of Quantity.* Be as informative as required.
-- *Maxim of Relation.* Be relevant.
-- *Maxim of Manner.* Be perspicuous; so avoid obscurity and ambiguity, and strive for brevity and order.
+* **Cooperative Principle.** Contribute what is required by the accepted purpose of the conversation.
+* *Maxim of Quality.* Make your contribution true; so do not convey what you believe false or unjustified.[^note-30]
+* *Maxim of Quantity.* Be as informative as required.
+* *Maxim of Relation.* Be relevant.
+* *Maxim of Manner.* Be perspicuous; so avoid obscurity and ambiguity, and strive for brevity and order.
 
 Grice viewed these not as arbitrary conventions, but as instances of general rules governing rational, cooperative behavior. For example, if Jane is helping Kelly build a house, she will hand Kelly a hammer rather than a tennis racket (relevance), more than one nail when several are needed (quantity), and straight nails rather than bent ones (quality); she will do all this quickly and efficiently (manner).
 
@@ -494,20 +495,16 @@ The literature on implicature is enormous and still growing. This entry, regrett
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=implicature). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/implicature/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=implicature&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/implicature/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=implicature" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/implicature/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=implicature&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/implicature/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Sedivy, Julie C., 2007, “[Implicature During Real Time Conversation: A View from Language Processing Research](http://semantics.uchicago.edu/kennedy/classes/s09/experimentalsemantics/sedivy07.pdf)”, in *Philosophy Compass*, 2(3): 475–496. doi:10.1111/j.1747-9991.2007.00082.x
-- [Conventional Implicature-Bibliography](https://philpapers.org/browse/conventional-implicature), at PhilPapers.org.
+* Sedivy, Julie C., 2007, “[Implicature During Real Time Conversation: A View from Language Processing Research](http://semantics.uchicago.edu/kennedy/classes/s09/experimentalsemantics/sedivy07.pdf)”, in *Philosophy Compass*, 2(3): 475–496. doi:10.1111/j.1747-9991.2007.00082.x
+* [Conventional Implicature-Bibliography](https://philpapers.org/browse/conventional-implicature), at PhilPapers.org.
 
 ## Related Entries
 
-assertion | convention | descriptions | disjunction | implicature: optimality theoretic and game theoretic approaches | intention | meaning, theories of | metaphor | negation | pragmatics | presupposition | speech acts
+[assertion](../a/assertion.md) | [convention](../c/convention.md) | [descriptions](../d/descriptions.md) | [disjunction](../d/disjunction.md) | [implicature: optimality theoretic and game theoretic approaches](../i/implicature-optimality-games.md) | [intention](../i/intention.md) | [meaning, theories of](../m/meaning.md) | [metaphor](../m/metaphor.md) | [negation](../n/negation.md) | [pragmatics](../p/pragmatics.md) | [presupposition](../p/presupposition.md) | [speech acts](../s/speech-acts.md)
 
 ## Notes（原文脚注）
 
@@ -713,7 +710,7 @@ assertion | convention | descriptions | disjunction | implicature: optimality th
 
 [^bates-1976]: Bates, Elizabeth, 1976, *Language and Context: The Acquisition of Pragmatics*, New York: Academic Press.
 
-[^beaver-2011]: Beaver, David I., Bart Geurts, and Denlinger, Kristie 2011 [2021], “Presupposition”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/presupposition/](https://plato.stanford.edu/archives/win2014/entries/presupposition/)>
+[^beaver-2011]: Beaver, David I., Bart Geurts, and Denlinger, Kristie 2011 [2021], “Presupposition”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/presupposition/](../p/presupposition.md)>
 
 [^berg-1988]: Berg, Jonathan, 1988, “The Pragmatics of Substitutivity”, *Linguistics and Philosophy*, 11(3): 355–370. doi:10.1007/BF00632908
 
@@ -1019,7 +1016,7 @@ assertion | convention | descriptions | disjunction | implicature: optimality th
 
 [^recanati-2003]: –––, 2003, “Embedded Implicatures”, *Philosophical Perspectives*, 17: 299–332. doi:10.1111/j.1520-8583.2003.00012.x
 
-[^rescorla-2007]: Rescorla, Michael, 2007 [2019], “Convention”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/convention/](https://plato.stanford.edu/archives/sum2019/entries/convention/)>
+[^rescorla-2007]: Rescorla, Michael, 2007 [2019], “Convention”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/convention/](../c/convention.md)>
 
 [^roberts-2006]: Roberts, Craige, 2006, “Pragmatics, Formal”, in *Encyclopedia of Cognitive Science*, Lynn Nadel (ed.), Chichester: John Wiley & Sons, Ltd, s00230. doi:10.1002/0470018860.s00230
 

@@ -1,4 +1,5 @@
 # Hegel’s Social and Political Philosophy
+
 **First published Thu Jun 3, 2021; substantive revision Mon Mar 31, 2025**
 
 *Brooks, Thom*
@@ -205,20 +206,16 @@ English Translations of Key Texts
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hegel-social-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hegel-social-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hegel-social-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hegel-social-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hegel-social-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hegel-social-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hegel-social-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hegel-social-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Hegel Society of America homepage](http://www.hegel.org/index.html)
-- [Hegel Society of Great Britain homepage](https://hegel-society.org.uk/)
+* [Hegel Society of America homepage](http://www.hegel.org/index.html)
+* [Hegel Society of Great Britain homepage](https://hegel-society.org.uk/)
 
 ## Related Entries
 
-Hegel, Georg Wilhelm Friedrich | Hegel, Georg Wilhelm Friedrich: dialectics | Kant, Immanuel
+[Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [Kant, Immanuel](../k/kant.md)
 
 [^encyclopaedia-1991]: [EL], *The Encyclopaedia Logic: Part 1 of the Encyclopaedia of Philosophical Sciences with the Zusätze*, translated by T. F. Geraets, W. A. Suchting and H. S. Harris. Indianapolis: Hackett, 1991.
 

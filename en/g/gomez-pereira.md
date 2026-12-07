@@ -1,4 +1,5 @@
 # Gómez Pereira
+
 **First published Tue Apr 19, 2022; substantive revision Mon Jun 8, 2026**
 
 *García Valverde, José Manuel*
@@ -157,20 +158,16 @@ Another relevant vision of the Castilian doctor, contemporary with that of Mené
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gomez-pereira). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/gomez-pereira/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=gomez-pereira&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/gomez-pereira/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gomez-pereira" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/gomez-pereira/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=gomez-pereira&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/gomez-pereira/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Filosofía en español](https://www.filosofia.org/)
-- [Gustavo Bueno Foundation](https://fgbueno.es/), for the cultivation of philosophy, understood as second-order knowledge (e.g., the analysis of scientific, political, technological and cultural knowledge).
+* [Filosofía en español](https://www.filosofia.org/)
+* [Gustavo Bueno Foundation](https://fgbueno.es/), for the cultivation of philosophy, understood as second-order knowledge (e.g., the analysis of scientific, political, technological and cultural knowledge).
 
 ## Related Entries
 
-Aristotle | Aristotle, General Topics: metaphysics | Aristotle, General Topics: psychology | Descartes, René | School of Salamanca
+[Aristotle](../a/aristotle.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Descartes, René](../d/descartes.md) | [School of Salamanca](../s/school-salamanca.md)
 
 [^antoniana-2019]: 1554, *Antoniana Margarita, Opus nempe physicis, medicis, ac theologis non minus utile, quam necessarium, per Gometium Pereiram, medicum Methinae Duelli, quae Hispanorum lingua Medina de el Campo appellatur, nunc primum in lucem aeditum*. Translated to English in the 2019 edition [AM].
 

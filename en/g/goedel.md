@@ -1,4 +1,5 @@
 # Kurt Gödel
+
 **First published Tue Feb 13, 2007; substantive revision Wed Sep 10, 2025**
 
 *Kennedy, Juliette*
@@ -65,10 +66,10 @@ Gödel defines a book-keeping device, a well-ordering of all tuples of variables
 
 Let us consider an example of how a particular formula would be found to be either satisfiable or its negation provable, following Gödel’s method: Consider $\phi = \forall x_0\exists x_1\psi(x_0, x_1)$, where $\psi(x_0, x_1)$ is quantifier-free. We show that this is either refutable or satisfiable. We make the following definitions:
 
-- $\phi_0$ is the expression $\psi(x_0, x_1)$.
-- $\phi_1$ is the expression $\psi(x_0, x_1) \wedge \psi(x_1, x_2)$.
-- $\qquad\vdots$
-- $\phi_n$ is the expression $\psi(x_0, x_1) \wedge \ldots \wedge \psi(x_n, x_{n+1})$.
+* $\phi_0$ is the expression $\psi(x_0, x_1)$.
+* $\phi_1$ is the expression $\psi(x_0, x_1) \wedge \psi(x_1, x_2)$.
+* $\qquad\vdots$
+* $\phi_n$ is the expression $\psi(x_0, x_1) \wedge \ldots \wedge \psi(x_n, x_{n+1})$.
 
 The crucial lemma, referred to above, shows that from *φ* we can derive for each $n, \exists x_0 \ldots \exists x_{n+1}\phi_{n}$.
 
@@ -218,7 +219,7 @@ With regard to the Second Incompleteness Theorem, the argument relies in part on
 
 [Did the Incompleteness Theorems Refute Hilbert’s Program?](goedel.incompleteness-hilbert.md)
 
-For more detailed discussion, see the entry on Gödel’s incompleteness theorems.
+For more detailed discussion, see the entry on [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md).
 
 ### 2.3 Speed-up Theorems
 
@@ -270,7 +271,7 @@ $$V = \bigcup_{\alpha\in\textrm{Ord}} V_{\alpha}$$
 
 where *Ord* denotes the class of all ordinals.
 
-The constructible hierarchy $L$ is likewise defined by recursion on ordinals. But whereas the full power set operation is iterated to obtain the cumulative hierarchy, the levels of the constructible hierarchy are defined strictly predicatively, that is by including at the next level only those sets which are first order definable using parameters from the previous level. More exactly, let $\textit{Def}(A)$ denote the set of all subsets of $A$ definable in the structure $\langle A, \in \rangle$ by first order formulas with parameters in $A$. (For more on definability see the entry on model theory in this encyclopedia.)
+The constructible hierarchy $L$ is likewise defined by recursion on ordinals. But whereas the full power set operation is iterated to obtain the cumulative hierarchy, the levels of the constructible hierarchy are defined strictly predicatively, that is by including at the next level only those sets which are first order definable using parameters from the previous level. More exactly, let $\textit{Def}(A)$ denote the set of all subsets of $A$ definable in the structure $\langle A, \in \rangle$ by first order formulas with parameters in $A$. (For more on definability see the entry on [model theory](../m/model-theory.md) in this encyclopedia.)
 
 With this notation the constructible hierarchy is defined by induction over the ordinals as follows:
 
@@ -356,7 +357,7 @@ $$ F_n =\bigvee_{1 \le i \lt j \le n} p_i \equiv p_{j}$$
 
 He observed that in an $n$-valued logic the sentences $F_m$, for $m \gt n$, should be derivable. However, Gödel showed, $F_n$ is not derivable from Heyting’s axioms for any $n$.
 
-Subsequently Jaśkowski (Jaśkowski 1936)[^jaśkowski-1936] showed that intuitionistic propositional logic can be given a many-valued semantics in terms of infinitely many truth-values. For further discussion of many-valued logics, see for example the entry on many-valued logic in this encyclopedia as well as van Stigt’s article on intuitionistic logic in Mancosu 1998.
+Subsequently Jaśkowski (Jaśkowski 1936)[^jaśkowski-1936] showed that intuitionistic propositional logic can be given a many-valued semantics in terms of infinitely many truth-values. For further discussion of many-valued logics, see for example the entry on [many-valued logic](../l/logic-manyvalued.md) in this encyclopedia as well as van Stigt’s article on intuitionistic logic in Mancosu 1998.
 
 #### 2.5.2 Classical Arithmetic is Interpretable in Heyting Arithmetic
 
@@ -394,7 +395,7 @@ Gödel had already noted this difference in the introduction to his 1929 thesis.
 
 > … what is affirmed (by the law of excluded middle) is the solvability not at all through specified means but only through all means that are *in any way imaginable* … [^note-20]
 
-Gödel considers intuitionistic propositional logic (henceforth IPL); he also considers a second system, classical propositional logic enriched by an operator “B”, where the intended meaning of “B” is “provable.” The axiom system now known as $\mathbf{S4}$ (for a list of these axioms see for example the entry on modal logic in this encyclopedia) is added to the standard axioms for classical propositional logic together with a new rule of proof: from $A$, B$A$ may be inferred. Let us call this second system $\mathbf{G}$. Gödel’s theorem states that *IPL* is interpretable in $\mathbf{G}$ via the following translation:
+Gödel considers intuitionistic propositional logic (henceforth IPL); he also considers a second system, classical propositional logic enriched by an operator “B”, where the intended meaning of “B” is “provable.” The axiom system now known as $\mathbf{S4}$ (for a list of these axioms see for example the entry on [modal logic](../l/logic-modal.md) in this encyclopedia) is added to the standard axioms for classical propositional logic together with a new rule of proof: from $A$, B$A$ may be inferred. Let us call this second system $\mathbf{G}$. Gödel’s theorem states that *IPL* is interpretable in $\mathbf{G}$ via the following translation:
 
 $$\begin{align} \neg p & \equiv {\sim}\textrm{B} p\\ p\supset q &\equiv \textrm{B}p \rightarrow \textrm{B}q\\ p\vee q & \equiv \textrm{B}p\vee\textrm{B} q\\ p\wedge q & \equiv \textrm{B}p\wedge\textrm{B}Q \end{align}$$
 
@@ -554,7 +555,7 @@ The Gödel Nachlass is located at Firestone Library of Princeton University with
 #### Selected Works of Kurt Gödel
 
 | [1929] | “I”, *Dissertation, University of Vienna*. Reprinted in Gödel 1986, pp. 60–101. |
-| --- | --- |
+| ------ | ------------------------------------------------------------------------------- |
 | [1930] | “Die Vollständigkeit der Axiome des logischen Funktionenkalküls”, *Monatshefte für Mathematik und Physik*, 37: 349–360. Reprinted in Gödel 1986, pp. 102–123. |
 | [1931] | “Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme, I”, *Monatshefte für Mathematik und Physik*, 38: 173–198. Reprinted in Gödel 1986, pp. 144–195. |
 | [1932] | “Zum intuitionistischen Aussagenkalkül”, *Anzeiger der Akademie der Wissenschaften in Wien*, 69: 65–66. Reprinted in Gödel 1986, pp. 222–225. |
@@ -587,28 +588,24 @@ The Gödel Nachlass is located at Firestone Library of Princeton University with
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=goedel). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/goedel/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=goedel&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/goedel/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=goedel" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/goedel/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=goedel&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/goedel/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Avigad, Jeremy, “[Gödel and the metamathematical tradition](http://www.andrew.cmu.edu/user/avigad/Papers/goedel.pdf)”, manuscript in PDF.
-- Koellner, Peter, “[Truth in Mathematics: The question of Pluralism](http://logic.harvard.edu/koellner/TM.pdf)”, manuscript in PDF.
-- [The Bernays Project](http://www.phil.cmu.edu/projects/bernays/).
-- Mark van Atten, Paola Cantu, Gabriella Crocco, Robin Rollinger (eds.), Kurt Gödel Maxims and Philosophical Remarks, HAL open science.
-- [Volume IX](https://hal.science/hal-02892852)
-- [Volume X](https://shs.hal.science/hal-01459188/)
-- [Volume XI](https://hal.science/hal-02968031)
-- [Volume XII](https://hal.science/hal-03142656)
-- [Volume XIV](https://hal.science/halshs-04533954)
-- [Volume XV](https://hal.science/hal-04705119)
+* Avigad, Jeremy, “[Gödel and the metamathematical tradition](http://www.andrew.cmu.edu/user/avigad/Papers/goedel.pdf)”, manuscript in PDF.
+* Koellner, Peter, “[Truth in Mathematics: The question of Pluralism](http://logic.harvard.edu/koellner/TM.pdf)”, manuscript in PDF.
+* [The Bernays Project](http://www.phil.cmu.edu/projects/bernays/).
+* Mark van Atten, Paola Cantu, Gabriella Crocco, Robin Rollinger (eds.), Kurt Gödel Maxims and Philosophical Remarks, HAL open science.
+* [Volume IX](https://hal.science/hal-02892852)
+* [Volume X](https://shs.hal.science/hal-01459188/)
+* [Volume XI](https://hal.science/hal-02968031)
+* [Volume XII](https://hal.science/hal-03142656)
+* [Volume XIV](https://hal.science/halshs-04533954)
+* [Volume XV](https://hal.science/hal-04705119)
 
 ## Related Entries
 
-Gödel, Kurt: incompleteness theorems | Hilbert, David: program in the foundations of mathematics | Husserl, Edmund | Leibniz, Gottfried Wilhelm | mathematics, philosophy of: intuitionism | mathematics, philosophy of: Platonism | model theory | model theory: first-order | phenomenology | realism | set theory | set theory: continuum hypothesis | set theory: large cardinals and determinacy
+[Gödel, Kurt: incompleteness theorems](../g/goedel-incompleteness.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [Husserl, Edmund](../h/husserl.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics, philosophy of: Platonism](../p/platonism-mathematics.md) | [model theory](../m/model-theory.md) | [model theory: first-order](../m/modeltheory-fo.md) | [phenomenology](../p/phenomenology.md) | [realism](../r/realism.md) | [set theory](../s/set-theory.md) | [set theory: continuum hypothesis](../c/continuum-hypothesis.md) | [set theory: large cardinals and determinacy](../l/large-cardinals-determinacy.md)
 
 ### Acknowledgments
 
@@ -780,11 +777,11 @@ More recently, Curtis Franks takes up the issue of the second incompleteness the
 
 [^gaifman-2000]: Gaifman, H., 2000, “What Godel’s Incompleteness Result Does and Does Not Show”, *Journal of Philosophy*, 97(8): 462–471.
 
-[^garson-2003]: Garson, James, 2003, “Modal Logic”, in *The Stanford Encyclopedia of Philosophy*, Fall 2003 Edition, Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/fall2003/entries/logic-modal/](https://plato.stanford.edu/archives/fall2003/entries/logic-modal/)$\gt$.
+[^garson-2003]: Garson, James, 2003, “Modal Logic”, in *The Stanford Encyclopedia of Philosophy*, Fall 2003 Edition, Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/fall2003/entries/logic-modal/](../l/logic-modal.md)$\gt$.
 
 [^glivenko-1929]: Glivenko, V., 1929, “Sur quelques points de la logique de m. Brouwer”, *Académie Royale de Belgique, Bulletin de la Classe des Sciences*, 15: 183–188.
 
-[^gottwald-2004]: Gottwald, Siegfried, 2004, “Many-valued Logic”, in *The Stanford Encyclopedia of Philosophy*, Winter 2004 Edition, Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/win2004/entries/logic-manyvalued/](https://plato.stanford.edu/archives/win2004/entries/logic-manyvalued/)$\gt$.
+[^gottwald-2004]: Gottwald, Siegfried, 2004, “Many-valued Logic”, in *The Stanford Encyclopedia of Philosophy*, Winter 2004 Edition, Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/win2004/entries/logic-manyvalued/](../l/logic-manyvalued.md)$\gt$.
 
 [^gödel-1983]: Gödel, Rudolf, 1983, “History of the Gödel Family”, Susan Simonsin (trans.), in Weingartner and Schmetterer 1987, pp. 11–27.
 
@@ -802,7 +799,7 @@ More recently, Curtis Franks takes up the issue of the second incompleteness the
 
 [^hilbert-1939]: –––, 1939, *Grundlagen der Mathematik* (Volume II), Berlin: Springer-Verlag.
 
-[^hodges-2005]: Hodges, Wilfrid, 2005, “Model Theory”, in *The Stanford Encyclopedia of Philosophy*, Fall 2005 Edition, Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/fall2005/entries/model-theory/](https://plato.stanford.edu/archives/fall2005/entries/model-theory/)$\gt$.
+[^hodges-2005]: Hodges, Wilfrid, 2005, “Model Theory”, in *The Stanford Encyclopedia of Philosophy*, Fall 2005 Edition, Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/fall2005/entries/model-theory/](../m/model-theory.md)$\gt$.
 
 [^husserl-1911]: Husserl, Edmund, 1911, “Philosophie als strenge Wissenschaft”, *Logos*, 1: 289–341.
 
@@ -840,7 +837,7 @@ More recently, Curtis Franks takes up the issue of the second incompleteness the
 
 [^kleene-1987]: Kleene, S. C., 1987, “Gödel’s Impression on Students of Logic in the 1930s”, in Weingartner and Schmetterer 1987, pp. 49–64.
 
-[^koellner-2014]: Koellner, Peter, 2014, “Large Cardinals and Determinacy”, *The Stanford Encyclopedia of Philosophy* (Spring Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/spr2014/entries/large-cardinals-determinacy/](https://plato.stanford.edu/archives/spr2014/entries/large-cardinals-determinacy/)$\gt$.
+[^koellner-2014]: Koellner, Peter, 2014, “Large Cardinals and Determinacy”, *The Stanford Encyclopedia of Philosophy* (Spring Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/spr2014/entries/large-cardinals-determinacy/](../l/large-cardinals-determinacy.md)$\gt$.
 
 [^kreisel-1980]: Kreisel, Georg, 1980, “Kurt Gödel, 28 April 1906 – 14 January 1978”, *Biographical Memoirs of Fellows of the Royal Society*, 26: 148–224. Corrigenda, 27 (1981): 697; further corrigenda, 28 (1982): 697.
 
@@ -930,7 +927,7 @@ More recently, Curtis Franks takes up the issue of the second incompleteness the
 
 [^skolem-1970]: –––, 1970, *Selected Works in Logic*, Jens Erik Fenstad (ed.), Oslo: Universitetsforlaget.
 
-[^smith-2005]: Smith, David Woodruff, 2005, “Phenomenology”, in *The Stanford Encyclopedia of Philosophy* (Winter 2005 Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/win2005/entries/phenomenology/](https://plato.stanford.edu/archives/win2005/entries/phenomenology/)$\gt$.
+[^smith-2005]: Smith, David Woodruff, 2005, “Phenomenology”, in *The Stanford Encyclopedia of Philosophy* (Winter 2005 Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/win2005/entries/phenomenology/](../p/phenomenology.md)$\gt$.
 
 [^solovay-1990]: Solovay, Robert, 1990, “Introductory Note to 1938, 1939, 1939a, 1940”, in Gödel 1990, pp. 1–25.
 
@@ -1020,4 +1017,4 @@ More recently, Curtis Franks takes up the issue of the second incompleteness the
 
 [^zach-1999]: Zach, Richard, 1999, “Completeness Before Post: Bernays, Hilbert, and the Development of Propositional Logic”, *Bulletin of Symbolic Logic*, 5(3): 331–366.
 
-[^zach-2003]: –––, 2003, “Hilbert’s Program”, in *The Stanford Encyclopedia of Philosophy* (Fall Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/fall2003/entries/hilbert-program/](https://plato.stanford.edu/archives/fall2003/entries/hilbert-program/)$\gt$.
+[^zach-2003]: –––, 2003, “Hilbert’s Program”, in *The Stanford Encyclopedia of Philosophy* (Fall Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/fall2003/entries/hilbert-program/](../h/hilbert-program.md)$\gt$.

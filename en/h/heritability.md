@@ -1,9 +1,10 @@
 # Heritability
+
 **First published Tue Feb 27, 2024**
 
 *Downes, Stephen M., Matthews, Lucas*
 
-[*Editor's Note: The following entry replaces and is based on the former entry titled [Heritability](https://plato.stanford.edu/archives/win2023/entries/heredity/).*]
+[*Editor's Note: The following entry replaces and is based on the former entry titled [Heritability](../h/heredity.md).*]
 
 A heritable trait is most simply an offspring’s trait that resembles the parents’ corresponding trait more than it resembles the same trait in a random individual in the population. Inheritance or heredity was a focus of systematic research before its inclusion as a key concept within evolutionary theory. The systematic study of heredity in the 20ᵗʰ century focused on the gene as the unit of heredity. (There is a vast amount of helpful work on the history of heredity including Keller (2002)[^keller-2002], Griesemer (1994)[^griesemer-1994], Morange (1998), Moss (2003)[^moss-2003], Sapp (2003), Sarkar (1998)[^sarkar-1998], Wade (1992)[^wade-1992], Winther (2000; 2001)[^winther-2000][^winther-2001] and contributors to Buerton et al. (eds.) (2000).) Two traditions now dominate the study of heredity: population genetics and molecular biology. The notion of a quantitative measure of the heritability of any given trait comes from population genetics and heritability measures are commonly used in behavioral genetics (Plomin et al. 1990 and Plomin et al. 1997 and see Panofsky 2014, Tabery 2014, Taylor 2014 and Turkheimer 2000 for critical reflection on behavioral genetics and heritability analysis)[^panofsky-2014][^plomin-1990][^plomin-1997][^tabery-2014][^taylor-2014][^turkheimer-2000]. The idea that what is inherited is a stock of DNA, or the information contained in the DNA sequence, comes from molecular biology.
 
@@ -32,7 +33,7 @@ A scenario like 2 is the most likely outcome. Of course we can’t clone humans 
 Heritability can be estimated in humans by comparing resemblance in the phenotypic traits of twins (See Section 4. For a more detailed discussion of twin studies.) or other pairings of genetically related individuals (e.g. siblings, parents, cousins, etc.). Twin studies make the following assumptions: Monozygotic, (identical), twins share all their genes and their environment but dizygotic, (fraternal), twins share half their genes and their environment. For any given trait, say height, we get the following results:
 
 > a) If heritability is high and variation is due mostly to genes, then monozygotic twins will be closer in height than fraternal twins.
-
+>
 > b) If heritability is low and variation in height is due mostly to the environment, then monozygotic twins will be as different in height from one another as dizygotic twins.
 
 Finally, we can get a sense of the heritability of a trait by finding the slope of the regression line on the plots of offspring value for a trait graphed with parental value. If the slope is 1, the trait is entirely genetic and if the slope is 0, then the trait is not genetic at all. If the variation among individuals is due to variation in their genes, then offspring ought to resemble their parents. Heritability is always a value between 1 and 0. In the graph below (Figure 2.) values for mid-parent height and mid-offspring height are plotted for a small sample population (mid-parent height is the average of the height of both parents). The slope of the regression line is .75, which indicates high heritability. (It should be stressed that this is a very informal presentation of this kind of estimation of heritability and for this approach to provide any useful results important constraints on the nature of the population and the relevant environment would have to be satisfied.)
@@ -137,7 +138,7 @@ Given the disappointing proportions of variance accounted for by individual SNP 
 
 $$PGS_j = ∑_i^Nβ_i$$
 
-In an effort to increase the amount of phenotypic variance accounted for by GWAS results, Yang et al. (2015) developed genome complex trait analysis (GCTA), now referred to as ‘SNP-based heritability’ or ‘SNP-heritability’ presented as h²_{SNP} (Mills et al. 2020)[^mills-2020]. SNP-heritability typically refers to the proportion of phenotypic variance accounted for by available SNPs (Mills et al. 2020)[^mills-2020]. While traditional heritability is estimated from coarse-grained genetic similarity of related individuals, SNP-heritability is estimated from fine-grained genetic similarity of unrelated individuals. SNP-heritability is assessed by using a family of highly sophisticated statistical techniques that seek to maximize proportions of phenotypic variance attributable to observed or imputed SNP variants (See Mills et al. 2020 for an introduction to some of these techniques)[^mills-2020].
+In an effort to increase the amount of phenotypic variance accounted for by GWAS results, Yang et al. (2015) developed genome complex trait analysis (GCTA), now referred to as ‘SNP-based heritability’ or ‘SNP-heritability’ presented as h²<sub>SNP</sub> (Mills et al. 2020)[^mills-2020]. SNP-heritability typically refers to the proportion of phenotypic variance accounted for by available SNPs (Mills et al. 2020)[^mills-2020]. While traditional heritability is estimated from coarse-grained genetic similarity of related individuals, SNP-heritability is estimated from fine-grained genetic similarity of unrelated individuals. SNP-heritability is assessed by using a family of highly sophisticated statistical techniques that seek to maximize proportions of phenotypic variance attributable to observed or imputed SNP variants (See Mills et al. 2020 for an introduction to some of these techniques)[^mills-2020].
 
 SNP-heritability exhibits a few features worth attention. First, instead of limiting analysis to SNPs that meet the strict p-value GWAS significance threshold, SNP-heritability is derived by analyzing the complete set of SNPs for each participant sample, even those that are not associated with the trait of interest. To this end, SNP-heritability is biologically non-obvious. Second, SNP-heritability assumes linear additivity of SNP effects. Third, SNP-heritability represents the current limit on the total variance that could be explained by SNPs, for any given phenotype. So, for example, if a polygenic score were maximally predictive, it would be equivalent to SNP-heritability. Fourth, SNP-heritability is consistently lower than twin heritability, for any behavioral trait. This gap between twin heritability and SNP-heritability is sometimes referred to as the missing heritability problem, which we discuss below.
 
@@ -203,20 +204,16 @@ Finally, heritability is unequivocally tethered to bioethics. To the extent that
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heritability). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/heritability/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=heritability&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/heritability/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heritability" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/heritability/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=heritability&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/heritability/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [History of Recent Science and Technology](http://hrst.mit.edu/), includes a Bioinformatics site and a Molecular Evolution site.
-- [Online Mendelian Inheritance in Man](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=OMIM).
+* [History of Recent Science and Technology](http://hrst.mit.edu/), includes a Bioinformatics site and a Molecular Evolution site.
+* [Online Mendelian Inheritance in Man](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=OMIM).
 
 ## Related Entries
 
-adaptationism | altruism: biological | Aristotle, General Topics: biology | biology: experiment in | biology: philosophy of | Darwinism | eugenics | evolution | gene | genetics: genotype/phenotype distinction | genetics: molecular | genetics: population | human genome project | information: biological | inheritance systems | innate/acquired distinction | molecular biology | natural selection | parenthood and procreation
+[adaptationism](../a/adaptationism.md) | [altruism: biological](../a/altruism-biological.md) | [Aristotle, General Topics: biology](../a/aristotle-biology.md) | [biology: experiment in](../b/biology-experiment.md) | [biology: philosophy of](../b/biology-philosophy.md) | [Darwinism](../d/darwinism.md) | [eugenics](../e/eugenics.md) | [evolution](../e/evolution.md) | [gene](../g/gene.md) | [genetics: genotype/phenotype distinction](../g/genotype-phenotype.md) | [genetics: molecular](../m/molecular-genetics.md) | [genetics: population](../p/population-genetics.md) | [human genome project](../h/human-genome.md) | [information: biological](../i/information-biological.md) | [inheritance systems](../i/inheritance-systems.md) | [innate/acquired distinction](../i/innate-acquired.md) | [molecular biology](../m/molecular-biology.md) | [natural selection](../n/natural-selection.md) | [parenthood and procreation](../p/parenthood.md)
 
 ### Acknowledgments
 

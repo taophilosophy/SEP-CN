@@ -1,4 +1,5 @@
 # William Godwin
+
 **First published Sun Jan 16, 2000; substantive revision Mon Mar 24, 2025**
 
 *Philp, Mark*
@@ -125,23 +126,19 @@ A complete bibliography of Godwin’s work published in his lifetime is given in
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=godwin). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/godwin/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=godwin&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/godwin/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=godwin" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/godwin/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=godwin&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/godwin/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- The interactive Digital edition of Godwin’s Diary is currently undergoing reconstruction. A temporary version of the site has been hosted at the [University of Warwick](https://godwindiary-test.warwick.ac.uk). Work on the Diary will be conducted over the summer of 2025. For the MS Diary see [Abinger Papers](https://digital.bodleian.ox.ac.uk/collections/abinger/).
-- Pforzheimer Library, New York. Contains the manuscript of Fleetwood and miscellaneous correspondence and material relating to St Leon. [Pforzheimer collection catalogue ](http://archives.nypl.org/search/results?utf8=%E2%9C%93&q;=Godwin)is now on-line.
-- Somerset Record Office, Somerset, UK. Contains correspondence and papers relating to Mary Jane Vial (Latter Mrs Clairmont, Godwin’s second wife. See the transcription at [available online](https://sites.google.com/site/maryjanesdaughter/the-dodson-and-pulman-papers).
-- Anarchist Archives [Godwin Home Page](http://dwardmac.pitzer.edu/anarchist_archives/godwin/Godwinarchive.html)
-- Portraits of Godwin at the [National Portrait Gallery](http://www.npg.org.uk/live/search/person.asp?search=ss&sText=godwin&LinkID=mp01808) (London).
+* The interactive Digital edition of Godwin’s Diary is currently undergoing reconstruction. A temporary version of the site has been hosted at the [University of Warwick](https://godwindiary-test.warwick.ac.uk). Work on the Diary will be conducted over the summer of 2025. For the MS Diary see [Abinger Papers](https://digital.bodleian.ox.ac.uk/collections/abinger/).
+* Pforzheimer Library, New York. Contains the manuscript of Fleetwood and miscellaneous correspondence and material relating to St Leon. [Pforzheimer collection catalogue ](http://archives.nypl.org/search/results?utf8=%E2%9C%93&q;=Godwin)is now on-line.
+* Somerset Record Office, Somerset, UK. Contains correspondence and papers relating to Mary Jane Vial (Latter Mrs Clairmont, Godwin’s second wife. See the transcription at [available online](https://sites.google.com/site/maryjanesdaughter/the-dodson-and-pulman-papers).
+* Anarchist Archives [Godwin Home Page](http://dwardmac.pitzer.edu/anarchist_archives/godwin/Godwinarchive.html)
+* Portraits of Godwin at the [National Portrait Gallery](http://www.npg.org.uk/live/search/person.asp?search=ss&sText=godwin&LinkID=mp01808) (London).
 
 ## Related Entries
 
-anarchism | consequentialism | impartiality | Wollstonecraft, Mary
+[anarchism](../a/anarchism.md) | [consequentialism](../c/consequentialism.md) | [impartiality](../i/impartiality.md) | [Wollstonecraft, Mary](../w/wollstonecraft.md)
 
 [^history-1783]: *History of the Life of William Pitt, Earl of Chatham* printed for the Author and sold by G. Kearsley, published anonymously, London, 1783. (See *PPW* I)
 

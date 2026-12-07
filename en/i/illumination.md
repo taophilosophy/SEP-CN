@@ -1,4 +1,5 @@
 # Divine Illumination
+
 **First published Tue Nov 2, 1999; substantive revision Wed May 22, 2024**
 
 *Pasnau, Robert*
@@ -165,10 +166,10 @@ If one part of a system is fallible, then that fallibility infects the process o
 
 Scotus’s own view is that the human mind is capable of such knowledge on its own. If by “certain and pure truth” Ghent means “infallible truth, without doubt and deception,” then Scotus thinks he has established that human beings “can achieve this, by purely natural means” (*Ord*. I.3.1.4 n. 258). How *can* such a thing be established? How can the skeptic be refuted, without appealing to divine illumination? Scotus distinguishes four kinds of knowledge:
 
-- self-evident (*principia per se nota*)
-- inductive (*cognita per experientiam*)
-- introspective (*cognoscibilia de actibus nostris*)
-- sensory (*ea quae subsunt actibus sensus*)
+* self-evident (*principia per se nota*)
+* inductive (*cognita per experientiam*)
+* introspective (*cognoscibilia de actibus nostris*)
+* sensory (*ea quae subsunt actibus sensus*)
 
 The general strategy is to show that sensory knowledge rests on inductive knowledge, that inductive knowledge rests on self-evident knowledge, and that introspective knowledge can be defended as analogous to self-evident knowledge. Scotus’s implicit aim is to shift as much weight as possible onto the broad shoulders of self-evident knowledge.
 
@@ -198,21 +199,17 @@ Still, Scotus’s impact should not be overstated. Although divine illumination,
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=illumination). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/illumination/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=illumination&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/illumination/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=illumination" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/illumination/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=illumination&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/illumination/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Corpus Thomisticum](http://www.corpusthomisticum.org/). The best place to go for scholarly information about Thomas Aquinas.
-- [Provisionalia](https://www.colorado.edu/project/provisionalia/). An attempt at an exhaustive survey of medieval scholastic authors and their works, including information on editions and translations.
-- [Medieval Philosophy Digital Resources](https://siepm-digitalresources.bc.edu/). A collection of much useful information on Internet resources for medieval philosophy.
+* [Corpus Thomisticum](http://www.corpusthomisticum.org/). The best place to go for scholarly information about Thomas Aquinas.
+* [Provisionalia](https://www.colorado.edu/project/provisionalia/). An attempt at an exhaustive survey of medieval scholastic authors and their works, including information on editions and translations.
+* [Medieval Philosophy Digital Resources](https://siepm-digitalresources.bc.edu/). A collection of much useful information on Internet resources for medieval philosophy.
 
 ## Related Entries
 
-Aquinas, Thomas | Arabic and Islamic Philosophy, special topics in: mysticism | Augustine of Hippo | Duns Scotus, John | Mulla Sadra | Olivi, Peter John | Suhrawardi
+[Aquinas, Thomas](../a/aquinas.md) | [Arabic and Islamic Philosophy, special topics in: mysticism](../a/arabic-islamic-mysticism.md) | [Augustine of Hippo](../a/augustine.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Mulla Sadra](../m/mulla-sadra.md) | [Olivi, Peter John](../o/olivi.md) | [Suhrawardi](../s/suhrawardi.md)
 
 ### Acknowledgments
 
@@ -276,7 +273,7 @@ This entry has benefited greatly from suggestions by Marilyn Adams, Jenny Ashwor
 
 [^destrée-2005]: Destrée, Pierre and Nicholas D. Smith (eds.), 2005. *Socrates’ Divine Sign: Religion, Practice and Value in Socratic Philosophy*, Kelowna, BC: Academic Printing and Publishing.
 
-[^faucher-2019]: Faucher, Nicholas, 2019. *La volonté de croire au Moyen Âge: les théories de la foi dans la pensée scolastique du XIII^{ème }siècle*, Turnhout: Brepols.
+[^faucher-2019]: Faucher, Nicholas, 2019. *La volonté de croire au Moyen Âge: les théories de la foi dans la pensée scolastique du XIII<sup>ème </sup>siècle*, Turnhout: Brepols.
 
 [^gilson-1926]: Gilson, Étienne, 1926–27. “Pourquoi Saint Thomas a critiqué Saint Augustin,” *Archives D’Histoire Doctrinale et Littéraire du Moyen Age*, 1: 5–127.
 

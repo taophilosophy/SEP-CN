@@ -1,4 +1,5 @@
 # The Historical Controversies Surrounding Innateness
+
 **First published Thu Jun 19, 2008; substantive revision Wed Mar 27, 2019**
 
 *Samet, Jerry*
@@ -105,11 +106,7 @@ The factors that drove Locke’s rejection of Nativism ultimately led, in no sma
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-history). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/innateness-history/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=innateness-history&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/innateness-history/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-history" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/innateness-history/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=innateness-history&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/innateness-history/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -117,7 +114,7 @@ The factors that drove Locke’s rejection of Nativism ultimately led, in no sma
 
 ## Related Entries
 
-concepts | Descartes, René | Descartes, René: epistemology | Descartes, René: theory of ideas | Hume, David | innateness: and contemporary theories of cognition | innateness: and language | Leibniz, Gottfried Wilhelm | Locke, John | Plato: middle period metaphysics and epistemology | rationalism vs. empiricism
+[concepts](../c/concepts.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: theory of ideas](../d/descartes-ideas.md) | [Hume, David](../h/hume.md) | [innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [innateness: and language](../i/innateness-language.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Locke, John](../l/locke.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md)
 
 ## Notes（原文脚注）
 

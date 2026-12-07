@@ -1,4 +1,5 @@
 # Charles Hartshorne
+
 **First published Mon Jul 23, 2001; substantive revision Sun Mar 3, 2024**
 
 *Dombrowski, Dan*
@@ -116,7 +117,7 @@ Alston thinks that Hartshorne presents neoclassical theism and classical theism 
 A consideration of ten contrasting attributes will best facilitate an initial understanding of Hartshorne’s view of God. Consider the first group of attributes treated by Alston.
 
 | CLASSICAL ATTRIBUTES | NEOCLASSICAL ATTRIBUTES |
-| --- | --- |
+| -------------------- | ----------------------- |
 | 1. absoluteness (absence of internal relatedness) | 1. relativity (God is internally related to creatures by way of knowledge of them and actions toward them) |
 | 2. pure actuality (there is no potentiality in God) | 2. potentiality (not everything is actualized that is possible for God) |
 | 3. total necessity (every truth about God is necessarily true) | 3. necessity and contingency (God exists necessarily, but various things are true of God contingently, e.g., God’s knowledge of what is contingent) |
@@ -149,7 +150,7 @@ In sum, Alston and Hartshorne agree on contrasts 1–4, except for the fact that
 Regarding a second group of attributes, however, Alston and many other theists who are analytic philosophers diverge from Hartshorne rather significantly:
 
 | CLASSICAL ATTRIBUTES | NEOCLASSICAL ATTRIBUTES |
-| --- | --- |
+| -------------------- | ----------------------- |
 | 5. creation *ex nihilo* by a free act of will; God could have refrained from creating anything | 5. both God and the world of creatures exist necessarily, although the details are contingent |
 | 6. omnipotence (God has the power to do anything God wills to do that is logically consistent) | 6. God has all the power one agent could have given metaphysical, in addition to logical, limitations |
 | 7. incorporeality | 7. corporeality (the world is the body of God) |
@@ -195,24 +196,20 @@ From Hartshorne’s point of view the linkage of attributes *within* the first g
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hartshorne). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hartshorne/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hartshorne&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hartshorne/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hartshorne" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hartshorne/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hartshorne&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hartshorne/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Center for Process Studies](https://www.ctr4process.org/).
-- Entries on Hartshorne by George Shields and Donald Viney in the *Internet Encyclopedia of Philosophy*:
-- [Charles Hartshorne: Biography and Psychology of Sensation](http://www.iep.utm.edu/hart-sen/)
-- [Charles Hartshorne: Dipolar Theism](http://www.iep.utm.edu/hart-d-t/)
-- [Charles Hartshorne: Neoclassical Metaphysics](http://www.iep.utm.edu/harts-n-m/)
-- [Charles Hartshorne: Theistic and Anti-Theistic Arguments](http://www.iep.utm.edu/hart-t-a/)
+* [The Center for Process Studies](https://www.ctr4process.org/).
+* Entries on Hartshorne by George Shields and Donald Viney in the *Internet Encyclopedia of Philosophy*:
+* [Charles Hartshorne: Biography and Psychology of Sensation](http://www.iep.utm.edu/hart-sen/)
+* [Charles Hartshorne: Dipolar Theism](http://www.iep.utm.edu/hart-d-t/)
+* [Charles Hartshorne: Neoclassical Metaphysics](http://www.iep.utm.edu/harts-n-m/)
+* [Charles Hartshorne: Theistic and Anti-Theistic Arguments](http://www.iep.utm.edu/hart-t-a/)
 
 ## Related Entries
 
-Anselm of Canterbury [Anselm of Bec] | cosmology: and theology | immutability | ontological arguments | panpsychism | Peirce, Charles Sanders | process philosophy | process theism | religion: epistemology of | time | Whitehead, Alfred North
+[Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [cosmology: and theology](../c/cosmology-theology.md) | [immutability](../i/immutability.md) | [ontological arguments](../o/ontological-arguments.md) | [panpsychism](../p/panpsychism.md) | [Peirce, Charles Sanders](../p/peirce.md) | [process philosophy](../p/process-philosophy.md) | [process theism](../p/process-theism.md) | [religion: epistemology of](../r/religion-epistemology.md) | [time](../t/time.md) | [Whitehead, Alfred North](../w/whitehead.md)
 
 [^hartshorne-1923]: (1923) “An Outline and Defense of the Argument for the Unity of Being in the Absolute or Divine Good,” Ph.D. Dissertation, Harvard University.
 

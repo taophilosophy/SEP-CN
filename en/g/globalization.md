@@ -1,4 +1,5 @@
 # Globalization
+
 **First published Fri Jun 21, 2002; substantive revision Mon Jan 9, 2023**
 
 *Scheuerman, William*
@@ -55,19 +56,15 @@ Ongoing political developments suggest that such debates are of more than narrow
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=globalization). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/globalization/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=globalization&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/globalization/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=globalization" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/globalization/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=globalization&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/globalization/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Global Transformations: Politics, Economics and Culture](https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=10913&itemId=074561499X&chapterId=126169), by Held, McGrew, Goldblatt, and Perraton. This is the Student Companion Site at wiley.com
+* [Global Transformations: Politics, Economics and Culture](https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=10913&itemId=074561499X&chapterId=126169), by Held, McGrew, Goldblatt, and Perraton. This is the Student Companion Site at wiley.com
 
 ## Related Entries
 
-communitarianism | cosmopolitanism | democracy | democracy: global | feminist philosophy, topics: perspectives on globalization | justice: climate | justice: global | nationalism | political realism: in international relations | world government
+[communitarianism](../c/communitarianism.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [democracy](../d/democracy.md) | [democracy: global](../g/global-democracy.md) | [feminist philosophy, topics: perspectives on globalization](../f/feminism-globalization.md) | [justice: climate](../j/justice-climate.md) | [justice: global](../j/justice-global.md) | [nationalism](../n/nationalism.md) | [political realism: in international relations](../r/realism-intl-relations.md) | [world government](../w/world-government.md)
 
 [^adams-1931]: Adams, Henry, 1931, *The Education of Henry Adams*, New York: Modern Library.
 

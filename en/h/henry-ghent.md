@@ -1,4 +1,5 @@
 # Henry of Ghent
+
 **First published Wed Dec 19, 2007; substantive revision Mon Aug 25, 2014**
 
 *Porro, Pasquale*
@@ -141,17 +142,17 @@ Henry can thus undoubtedly be considered a voluntarist (Müller 2007)[^müller-2
 
 Here, we can briefly refer to other characteristic elements of Henry's metaphysical and theological system:
 
-- The theory of human dimorphism: man alone has two substantial forms, one of which is the rational soul; see *Quodl*. II, q. 2, after the hesitations of *Quodl*. I, q. 4 and the subsequent threats by Tempier and Simon of Brion, recounted in detail by Henry in a passage later suppressed in the final redaction of *Quodl*. X, q. 5 (ed. Macken, pp. 127-128, *app.*).
-- The essential identity between grace and glory (*Quodl.* IX, q. 13; cf. Arezzo 2005)[^arezzo-2005].
-- The vehement defence of the role of human merit in the doctrine of divine grace, at least in terms of congruity (*Quodl.* VIII, q. 5).
-- The superiority of the active over the contemplative life, under given conditions, in the present life (*Quodl.* XII, q. 28; cf. Macken 1994; Leone 2011 and 2014)[^macken-1994][^leone-2011][^leone-2014][^macken-1994-2].
-- The relative superiority of personal over common good in the hierarchy of spiritual goods (*Quodl.* IX, q. 19; cf. Kempshall 1999)[^kempshall-1999].
-- The formulation of a basic vocabulary of human rights; see especially *Quodl.* IX, q. 26 — “whether someone condemned to death can legitimately escape” — in which, according to Brian Tierney, the idea of a natural right to survival seems to emerge for the first time in Western thought (Tierney 1992)[^tierney-1992].
-- The duplication of prudence, that is, the distinction between prudence as the ‘reasoning’ about particular things and actions (*prudentia experimentalis*) and prudence as the comprehension of universal principles of agency (*prudentia universalis*), which assumes (in a way that is unique within the Aristotelian tradition) the role of determining the moral ends (*Quodl.* V, q. 17, ed. Paris 1520, I, ff. 188rL-193rX; Porro 2013)[^porro-2013].
-- The elaboration of an authoritative doctrine of time, based on a reworking of Averroes’ theory, according to which time coincides, in its material aspect, with the continuity of motion, and in its formal aspect, with the division (*discretio*) applied to this motion by the numbering activity of the soul (see *Quodl.* III, q. 11, in clear opposition to Augustine's doctrine of time).
-- The admission of a distinction between *potentia ordinata* and *potentia absoluta* in the case of the pope, and the refutation of this distinction in the case of God. For Henry *potentia absoluta* always indicates the possibility of acting in a disorderly way, which the pope, who is capable of sinning, possesses, but God does not (see *Tractatus super facto praelatorum et fratrum*, ratio decima pro fratribus, ed. Hödl / Haverals, pp. 253-259; cf. Porro 2003)[^porro-2003][^porro-2003-2].
-- The severe criticism of Thomas Aquinas’ and Giles of Rome’ doctrine of the subalternation of theological science to the science of God and the Blessed (*Summa*, art. 7, q. 4 and q. 5; Porro 2002a and 2009)[^porro-2002a][^porro-2009].
-- The doctrine of *lumen supernaturale* (“supernatural light”), which is the prerogative of theologians only, and which makes their scientific habit superior to that of other intellectuals (*Quodl.* XII, q. 2; Trottmann 1999; Arezzo 2014)[^arezzo-2014][^trottmann-1999].
+* The theory of human dimorphism: man alone has two substantial forms, one of which is the rational soul; see *Quodl*. II, q. 2, after the hesitations of *Quodl*. I, q. 4 and the subsequent threats by Tempier and Simon of Brion, recounted in detail by Henry in a passage later suppressed in the final redaction of *Quodl*. X, q. 5 (ed. Macken, pp. 127-128, *app.*).
+* The essential identity between grace and glory (*Quodl.* IX, q. 13; cf. Arezzo 2005)[^arezzo-2005].
+* The vehement defence of the role of human merit in the doctrine of divine grace, at least in terms of congruity (*Quodl.* VIII, q. 5).
+* The superiority of the active over the contemplative life, under given conditions, in the present life (*Quodl.* XII, q. 28; cf. Macken 1994; Leone 2011 and 2014)[^macken-1994][^leone-2011][^leone-2014][^macken-1994-2].
+* The relative superiority of personal over common good in the hierarchy of spiritual goods (*Quodl.* IX, q. 19; cf. Kempshall 1999)[^kempshall-1999].
+* The formulation of a basic vocabulary of human rights; see especially *Quodl.* IX, q. 26 — “whether someone condemned to death can legitimately escape” — in which, according to Brian Tierney, the idea of a natural right to survival seems to emerge for the first time in Western thought (Tierney 1992)[^tierney-1992].
+* The duplication of prudence, that is, the distinction between prudence as the ‘reasoning’ about particular things and actions (*prudentia experimentalis*) and prudence as the comprehension of universal principles of agency (*prudentia universalis*), which assumes (in a way that is unique within the Aristotelian tradition) the role of determining the moral ends (*Quodl.* V, q. 17, ed. Paris 1520, I, ff. 188rL-193rX; Porro 2013)[^porro-2013].
+* The elaboration of an authoritative doctrine of time, based on a reworking of Averroes’ theory, according to which time coincides, in its material aspect, with the continuity of motion, and in its formal aspect, with the division (*discretio*) applied to this motion by the numbering activity of the soul (see *Quodl.* III, q. 11, in clear opposition to Augustine's doctrine of time).
+* The admission of a distinction between *potentia ordinata* and *potentia absoluta* in the case of the pope, and the refutation of this distinction in the case of God. For Henry *potentia absoluta* always indicates the possibility of acting in a disorderly way, which the pope, who is capable of sinning, possesses, but God does not (see *Tractatus super facto praelatorum et fratrum*, ratio decima pro fratribus, ed. Hödl / Haverals, pp. 253-259; cf. Porro 2003)[^porro-2003][^porro-2003-2].
+* The severe criticism of Thomas Aquinas’ and Giles of Rome’ doctrine of the subalternation of theological science to the science of God and the Blessed (*Summa*, art. 7, q. 4 and q. 5; Porro 2002a and 2009)[^porro-2002a][^porro-2009].
+* The doctrine of *lumen supernaturale* (“supernatural light”), which is the prerogative of theologians only, and which makes their scientific habit superior to that of other intellectuals (*Quodl.* XII, q. 2; Trottmann 1999; Arezzo 2014)[^arezzo-2014][^trottmann-1999].
 
 Indeed, one of the central concerns throughout Henry's career was the vindication of the absolutely scientific nature of theology. Moreover, it is the Master of Theology's duty to give, on request, his authoritative opinion on any topic; hence the numerous questions of a pastoral, social, political and even economic kind that make Henry's *Quodlibeta* one of the richest and liveliest theological works of the entire Scholastic production (Porro 2006; Marmursztejn 2007; König-Pralong 2011)[^könig-pralong-2011][^marmursztejn-2007][^porro-2006].
 
@@ -173,19 +174,15 @@ Indeed, one of the central concerns throughout Henry's career was the vindicatio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=henry-ghent). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/henry-ghent/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=henry-ghent&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/henry-ghent/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=henry-ghent" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/henry-ghent/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=henry-ghent&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/henry-ghent/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography of Henry of Ghent](https://philosophy.unca.edu/wp-content/uploads/sites/40/2020/12/Henry-of-Ghent-Bibliography-v.2-Compiled-by-S.M.-Williams-Updated-Winter-2020-1.pdf), maintained by Scott M. Williams (University of North Carolina/Asheville), last updated Winter 2020.
+* [Bibliography of Henry of Ghent](https://philosophy.unca.edu/wp-content/uploads/sites/40/2020/12/Henry-of-Ghent-Bibliography-v.2-Compiled-by-S.M.-Williams-Updated-Winter-2020-1.pdf), maintained by Scott M. Williams (University of North Carolina/Asheville), last updated Winter 2020.
 
 ## Related Entries
 
-condemnation of 1277 | divine: illumination | Giles of Rome | Godfrey of Fontaines
+[condemnation of 1277](../c/condemnation.md) | [divine: illumination](../i/illumination.md) | [Giles of Rome](../g/giles.md) | [Godfrey of Fontaines](../g/godfrey.md)
 
 ### Acknowledgments
 

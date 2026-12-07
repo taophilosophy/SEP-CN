@@ -1,4 +1,5 @@
 # Games, Full Abstraction and Full Completeness
+
 **First published Thu Jan 12, 2017; substantive revision Tue Feb 2, 2021**
 
 *Cardone, Felice*
@@ -84,20 +85,20 @@ PCF is a language based on simply typed *λ*-calculus extended with arithmetic a
 
 **Definition 2.1** (PCF types). The set Types of types of PCF is defined inductively as follows
 
-- the *ground types* num (for terms representing natural numbers), bool (for terms representing boolean values) are types,
-- if $\sigma, \tau$ are types, also $(\sigma \to \tau)$ is a type.
+* the *ground types* num (for terms representing natural numbers), bool (for terms representing boolean values) are types,
+* if $\sigma, \tau$ are types, also $(\sigma \to \tau)$ is a type.
 
 Parentheses will be omitted whenever possible, with the convention that they associate to the right, so that a type $\sigma_1 \to \cdots \sigma_n \to \tau$ is equivalent to $(\sigma_1 \to (\sigma_2 \to (\cdots (\sigma_n \to \tau)\cdots)))$
 
 PCF terms are the terms of simply typed *λ*-calculus extended with the following arithmetic constants, of the indicated type:
 
-- a constant ${0}$ of type $\texttt{num}$, representing the natural number 0;
-- a constant $\texttt{succ}$ of type $\texttt{num}\to \texttt{num}$ representing the successor function over natural numbers;
-- a constant $\texttt{pred}$ of type $\texttt{num}\to \texttt{num}$ representing the predecessor function over natural numbers;
-- constants $\texttt{tt}$ and $\texttt{ff}$ of type $\texttt{bool}$;
-- constants of type $\texttt{bool}\to \texttt{num}\to \texttt{num}\to \texttt{num}$ and $\texttt{bool}\to \texttt{bool}\to \texttt{bool}\to \texttt{bool}$ for conditionals of type num and of type bool, respectively: these are both written as ${\texttt{if }\cdot\texttt{ then }\cdot\texttt{ else }\cdot}$, and we let context make clear what is the intended type of the result;
-- a constant $\texttt{zero?}$ for the test for zero of type $\texttt{num}\to \texttt{bool}$;
-- a unary function symbol ${\mathtt{Y}(\cdot)}$ for the fixed point combinator, where ${\mathtt{Y}(e)}:\sigma$ for any $e:\sigma \to \sigma$.
+* a constant ${0}$ of type $\texttt{num}$, representing the natural number 0;
+* a constant $\texttt{succ}$ of type $\texttt{num}\to \texttt{num}$ representing the successor function over natural numbers;
+* a constant $\texttt{pred}$ of type $\texttt{num}\to \texttt{num}$ representing the predecessor function over natural numbers;
+* constants $\texttt{tt}$ and $\texttt{ff}$ of type $\texttt{bool}$;
+* constants of type $\texttt{bool}\to \texttt{num}\to \texttt{num}\to \texttt{num}$ and $\texttt{bool}\to \texttt{bool}\to \texttt{bool}\to \texttt{bool}$ for conditionals of type num and of type bool, respectively: these are both written as ${\texttt{if }\cdot\texttt{ then }\cdot\texttt{ else }\cdot}$, and we let context make clear what is the intended type of the result;
+* a constant $\texttt{zero?}$ for the test for zero of type $\texttt{num}\to \texttt{bool}$;
+* a unary function symbol ${\mathtt{Y}(\cdot)}$ for the fixed point combinator, where ${\mathtt{Y}(e)}:\sigma$ for any $e:\sigma \to \sigma$.
 
 Terms are built inductively according to rules that allow to infer *judgements* of the form $B \vdash e : \sigma$, stating that term $e$ is of type *σ* under the assumption that the variables occurring free in $e$ are given unique types in a *basis* $B$ of the form $${\{ x_1:\sigma_1,\ldots,x_k:\sigma_k \}}.$$ The rule for building PCF-terms are therefore inference rules for such judgements. In particular there are rules for typed constants, for example in any basis $B$ there is a judgement $B \vdash \texttt{zero?} : \texttt{num}\to \texttt{bool}$, and we have rules for typed *λ*-abstractions $$\frac{B,x:\sigma \vdash e:\tau}{B \vdash {\lambda x:\sigma{\, . \,}e}:\sigma \to \tau}$$ and applications $$\frac{B \vdash e_1 : \sigma \to \tau \qquad B \vdash e_2 : \sigma}{B \vdash e_1 e_2 : \tau}$$ and a rule for the fixed-point operator: $$\frac{B \vdash e:\sigma \to \sigma} {B \vdash {\mathtt{Y}(e)}:\sigma}.$$
 
@@ -304,10 +305,10 @@ The relevant notion of interaction has been isolated as the result of contributi
 
 Consider a module $S$ with four channels labeled $a_\textrm{in},a_\textrm{out},r_\textrm{in},r_\textrm{out}$. The module is intended to return on channel $a_\textrm{out}$ the successor of the number $n$ incoming through channel $a_\textrm{in}$, therefore its behavior can be specified as follows:
 
-- $S$ receives an input signal $\mathbf{?}_\textrm{in}$ on channel $r_\textrm{in}$, then
-- emits a signal $\mathbf{?}_\textrm{out}$ on channel $r_\textrm{out}$, and
-- waits for a value $n$ on channel $a_\textrm{in}$ and then, after receiving it,
-- emits a value $n+1$ on channel $a_\textrm{out}$.
+* $S$ receives an input signal $\mathbf{?}_\textrm{in}$ on channel $r_\textrm{in}$, then
+* emits a signal $\mathbf{?}_\textrm{out}$ on channel $r_\textrm{out}$, and
+* waits for a value $n$ on channel $a_\textrm{in}$ and then, after receiving it,
+* emits a value $n+1$ on channel $a_\textrm{out}$.
 
 (This pattern of interaction is formally identical to the *handshake protocol* which is used in hardware design to synchronize components in order to avoid hazards caused by interference of signals.) This behavior can be mapped on the channels as follows:
 
@@ -339,8 +340,8 @@ We only give the definitions needed to understand the basic constructions on gam
 
 As an example, consider a game associated with the data-type of Boolean values, $G_\texttt{bool}$. There are three possible moves,
 
-- an $O$-move $?_\texttt{bool}$ and
-- two $P$-moves $\textit{tt}, \textit{ff}$
+* an $O$-move $?_\texttt{bool}$ and
+* two $P$-moves $\textit{tt}, \textit{ff}$
 
 (i.e., $\ell_\texttt{bool}(?_\texttt{bool}) = O, \ell_\texttt{bool}({\textit{tt}}) = \ell_\texttt{bool}({\textit{ff}}) = P$). The positions in this game are $$?_{\texttt{bool}}, ?_{\texttt{bool}} \texttt{tt}, ?_{\texttt{bool}} \texttt{ff}:$$ think of $?_\texttt{bool}$ as a cell (as in a concrete data structure) which can be filled by one of the two values ${\textit{tt}}$ and ${\textit{ff}}$, or as a question by the Opponent that admits as answers by the Proponent either ${\textit{tt}}$ or ${\textit{ff}}$. Similarly we can describe a game $G_\texttt{num}$ with an $O$-move $?_\texttt{num}$ and $P$-moves $n \in {\mathbb{N}}$.
 
@@ -370,18 +371,18 @@ The game formalism just introduced is not detailed enough to characterize the ki
 
 The moves of the refined game notion will be either *questions* or *answers* played by Proponent or by the Opponent. We have then four classes of moves each represented by a kind of (round or square) bracket: Proponent’s questions ‘(’; Opponent’s answers ‘)’; Opponent’s questions ‘[’; and Proponent’s answer ‘]’. This labeling of the moves subsumes under the usual well-formedness criterion for bracket sequences, at one time: the alternation between Proponent and Opponent, the fact that Opponent is the first to move and that each answer of a player answers a unique question of the partner. This is not enough, however: a further *justification* structure on questions and answers is needed to discipline the nesting of (sub)dialogues in the evaluation of higher-order functions, allowing to characterize the *well-bracketed* strategies. Consider now the strategy in $(G^{11}_\texttt{bool}\to G^{12}_\texttt{bool}\to G^1_\texttt{bool}) \to G_\texttt{bool}$, described informally using a labeling of the copies of $G_\texttt{bool}$ as shown:
 
-- (1)Opponent asks question $?$ in $G_\texttt{bool}$;
-- (2)Proponent asks question $?_1$ in $G^1_\texttt{bool}$, justified by $?$, in order to know about the output of the input value $f$;
-- (3.1) if Opponent asks question $?_{11}$, Proponent answers ${\textit{tt}}$ in $G_\texttt{bool}$: the computation examines first the first argument of $f$;
-- (3.2) if Opponent asks question $?_{12}$, Proponent answers ${\textit{ff}}$ in $G_\texttt{bool}$: the computation examines first the second argument of $f$;
+* (1)Opponent asks question $?$ in $G_\texttt{bool}$;
+* (2)Proponent asks question $?_1$ in $G^1_\texttt{bool}$, justified by $?$, in order to know about the output of the input value $f$;
+* (3.1) if Opponent asks question $?_{11}$, Proponent answers ${\textit{tt}}$ in $G_\texttt{bool}$: the computation examines first the first argument of $f$;
+* (3.2) if Opponent asks question $?_{12}$, Proponent answers ${\textit{ff}}$ in $G_\texttt{bool}$: the computation examines first the second argument of $f$;
 
 Here, the Proponent’s moves at steps (3.$i$) answer the question asked by Opponent at step (1), not the questions asked by the Opponent at steps (3.1), (3.2) that are still pending. This violates a “no dangling question mark” condition on dialogues introduced under this name by Robin Gandy in his unpublished work on higher-type computability (and well-known in the tradition of game semantics for intuitionistic logic initiated by Lorenzen (1961)[^lorenzen-1961]). Strategies such as these interpret control operators that do not exist in the fully abstract game model of PCF, but do exist, for example, in the model based on sequential algorithms (Curien 1986: sec. 3.2.7, 3.2.8)[^curien-1986]. A different phenomenon occurs in a variation of the previous example:
 
-- (1)Opponent asks question $?$ in $G_\texttt{bool}$;
-- (2)Proponent asks question $?_1$ in $G^1_\texttt{bool}$;
-- (3.1)  if Opponent asks question $?_{11}$, Proponent answers ${\textit{tt}}$ in $G^{11}_\texttt{bool}$;
-- (3.1.1)   if Opponent answers ${\textit{tt}}$ in $G^1_\texttt{bool}$, Proponent answers ${\textit{tt}}$ in $G_\texttt{bool}$;
-- (3.2)  if Opponent answers ${\textit{tt}}$ in $G^1_\texttt{bool}$, Proponent answers ${\textit{ff}}$ in $G_\texttt{bool}$
+* (1)Opponent asks question $?$ in $G_\texttt{bool}$;
+* (2)Proponent asks question $?_1$ in $G^1_\texttt{bool}$;
+* (3.1)  if Opponent asks question $?_{11}$, Proponent answers ${\textit{tt}}$ in $G^{11}_\texttt{bool}$;
+* (3.1.1)   if Opponent answers ${\textit{tt}}$ in $G^1_\texttt{bool}$, Proponent answers ${\textit{tt}}$ in $G_\texttt{bool}$;
+* (3.2)  if Opponent answers ${\textit{tt}}$ in $G^1_\texttt{bool}$, Proponent answers ${\textit{ff}}$ in $G_\texttt{bool}$
 
 Here the strategy prescribes a response to the moves by Opponent depending on the internal detail of the latter’s behavior. The response prescribed to Proponent by the strategy to the initial question should not depend on what happens between the Proponent’s question $?_1$ and the Opponent’s answer ${\textit{tt}}$. This is the property of *innocence*, that limits the amount of detail that a strategy for $P$ can access. For this reason, failure of innocence allows strategies to model storage phenomena.
 
@@ -409,22 +410,18 @@ Finally, among the introductions to game semantics for PCF and other languages, 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=games-abstraction). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/games-abstraction/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=games-abstraction&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/games-abstraction/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=games-abstraction" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/games-abstraction/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=games-abstraction&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/games-abstraction/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Curien, Pierre-Louis, 2006, “[Notes on Game Semantics](https://pdfs.semanticscholar.org/2137/e2c21e577eac2bf2b4e22b43b8108636d2a4.pdf)”, course notes
-- Lamarche, François, 1992, “[Sequentiality, Games and Linear Logic](http://pll.cpsc.ucalgary.ca/charity1/spoonerd/ftp/LinGamSeq.ps.Z)”, from a lecture to the CLiCS Symposium Aarhus University, March 23–27, 1992.
-- Plotkin, Gordon, 1978, “The Category of Complete Partial Orders: a Tool for Making Meanings”, Lectures, summer school, Dipartimento di Informatica, Università di Pisa, Italy. Reprinted in [*Domains* (1983)](http://homepages.inf.ed.ac.uk/gdp/publications/Domains_a4.ps)
-- Translation of Joyal, André (1977) “[Remarks on the Theory of Two-Player Games](https://bosker.files.wordpress.com/2010/12/joyal-games.pdf),” translated by Robin Houston, see the [posted note](https://bosker.wordpress.com/2009/11/16/the-category-of-conway-games/) about this translation.
+* Curien, Pierre-Louis, 2006, “[Notes on Game Semantics](https://pdfs.semanticscholar.org/2137/e2c21e577eac2bf2b4e22b43b8108636d2a4.pdf)”, course notes
+* Lamarche, François, 1992, “[Sequentiality, Games and Linear Logic](http://pll.cpsc.ucalgary.ca/charity1/spoonerd/ftp/LinGamSeq.ps.Z)”, from a lecture to the CLiCS Symposium Aarhus University, March 23–27, 1992.
+* Plotkin, Gordon, 1978, “The Category of Complete Partial Orders: a Tool for Making Meanings”, Lectures, summer school, Dipartimento di Informatica, Università di Pisa, Italy. Reprinted in [*Domains* (1983)](http://homepages.inf.ed.ac.uk/gdp/publications/Domains_a4.ps)
+* Translation of Joyal, André (1977) “[Remarks on the Theory of Two-Player Games](https://bosker.files.wordpress.com/2010/12/joyal-games.pdf),” translated by Robin Houston, see the [posted note](https://bosker.wordpress.com/2009/11/16/the-category-of-conway-games/) about this translation.
 
 ## Related Entries
 
-compositionality | computer science, philosophy of | logic: and games | logic: dialogical | logic: linear | type theory: intuitionistic
+[compositionality](../c/compositionality.md) | [computer science, philosophy of](../c/computer-science.md) | [logic: and games](../l/logic-games.md) | [logic: dialogical](../l/logic-dialogical.md) | [logic: linear](../l/logic-linear.md) | [type theory: intuitionistic](../t/type-theory-intuitionistic.md)
 
 ### Acknowledgments
 
@@ -568,9 +565,9 @@ I am grateful to Ray Turner for advice and encouragement, and to Luca Paolini fo
 
 [^streicher-2006]: Streicher, Thomas, 2006, *Domain-Theoretic Foundations of Functional Programming*, Singapore: World Scientific.
 
-[^szabó-2013]: Szabó, Zoltán Gendler, 2013, “Compositionality”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2013.). URL = <[https://plato.stanford.edu/archives/fall2013/entries/compositionality/](https://plato.stanford.edu/archives/fall2013/entries/compositionality/)>
+[^szabó-2013]: Szabó, Zoltán Gendler, 2013, “Compositionality”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2013.). URL = <[https://plato.stanford.edu/archives/fall2013/entries/compositionality/](../c/compositionality.md)>
 
-[^turner-2016]: Turner, Raymond, 2016, “The Philosophy of Computer Science”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2016.). URL = <[https://plato.stanford.edu/archives/spr2016/entries/computer-science/](https://plato.stanford.edu/archives/spr2016/entries/computer-science/)>
+[^turner-2016]: Turner, Raymond, 2016, “The Philosophy of Computer Science”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2016.). URL = <[https://plato.stanford.edu/archives/spr2016/entries/computer-science/](../c/computer-science.md)>
 
 [^vuillemin-1974]: Vuillemin, Jean, 1974, “Correct and Optimal Implementations of Recursion in a Simple Programming Language”, *Journal of Computer and System Science*, 9(3): 332–354. doi:10.1016/S0022-0000(74)80048-6
 

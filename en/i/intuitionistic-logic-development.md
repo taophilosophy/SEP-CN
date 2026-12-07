@@ -1,4 +1,5 @@
 # The Development of Intuitionistic Logic
+
 **First published Thu Jul 10, 2008; substantive revision Wed May 4, 2022**
 
 *van Atten, Mark*
@@ -17,18 +18,18 @@ In this article, the principal concern is with the development of the Proof Inte
 
 The standard explanation of intuitionistic logic today is the BHK-Interpretation (for “Brouwer, Heyting, Kolmogorov”) or Proof Interpretation as given by Troelstra and van Dalen in *Constructivism in Mathematics* (Troelstra & van Dalen 1988: 9)[^troelstra-1988]:
 
-- (H1)A proof of $A \wedge B$ is given by presenting a proof of $A$ and a proof of $B$.
-- (H2)A proof of $A \vee B$ is given by presenting either a proof of $A$ or a proof of $B$ (plus the stipulation that we want to regard the proof presented as evidence for $A \vee B$).
-- (H3)A proof of $A \rightarrow B$ is a construction which permits us to transform any proof of $A$ into a proof of $B$.
-- (H4)Absurdity $\bot$ (contradiction) has no proof; a proof of $\neg A$ is a construction which transforms any hypothetical proof of $A$ into a proof of a contradiction.
-- (H5)A proof of $\forall xA(x)$ is a construction which transforms a proof of $d \in D$ ($D$ the intended range of the variable $x)$ into a proof of $A(d)$.
-- (H6)A proof of $\exists xA(x)$ is given by providing $d \in D$, and a proof of $A(d)$.
+* (H1)A proof of $A \wedge B$ is given by presenting a proof of $A$ and a proof of $B$.
+* (H2)A proof of $A \vee B$ is given by presenting either a proof of $A$ or a proof of $B$ (plus the stipulation that we want to regard the proof presented as evidence for $A \vee B$).
+* (H3)A proof of $A \rightarrow B$ is a construction which permits us to transform any proof of $A$ into a proof of $B$.
+* (H4)Absurdity $\bot$ (contradiction) has no proof; a proof of $\neg A$ is a construction which transforms any hypothetical proof of $A$ into a proof of a contradiction.
+* (H5)A proof of $\forall xA(x)$ is a construction which transforms a proof of $d \in D$ ($D$ the intended range of the variable $x)$ into a proof of $A(d)$.
+* (H6)A proof of $\exists xA(x)$ is given by providing $d \in D$, and a proof of $A(d)$.
 
 Notions such as “construction”, “presenting” and “transformation” can be understood in different ways, and indeed they have been. Similarly, there have been different ideas as to how one may justify that concrete instances of clauses H3 and H4 indeed work for any (possibly hypothetical) proof of the antecedent. Logical principles that are valid on one understanding of these notions may not be valid on another. As Troelstra and van Dalen indicate, it is even possible to understand these clauses in such a way that they validate the principles of classical logic (Troelstra & van Dalen 1988: 9, 32–33; see also Sundholm 2004 and Sato 1997)[^sato-1997][^sundholm-2004][^troelstra-1988]. In the context of the foundational programs of intuitionism and constructivism, all notions are of course understood to be effective; but even then there is room for differences of understanding. Such differences can have mathematical consequences. On some understandings, intuitionistic logic turns out formally to be a subsystem of classical logic (namely, classical logic without the Principle of the Excluded Middle). But that is not the understanding of intuitionistic mathematicians, who, in analysis, have constructed intuitionistically valid instances of the schema $\neg \forall x(Px \vee \neg Px)$, while classically there can be none (see the section on Strong counterexamples and the Creating Subject (3.3), below).
 
 Troelstra and van Dalen specify that the clauses H1–H6 go back to Heyting’s explanation from 1934 (hence “H”). Heyting’s aim had been to clarify the conception of logic in Brouwer’s foundational program in mathematics, which would motivate adding the following clause:
 
-- (H0) A proof of an atomic proposition $A$ is given by presenting a mathematical construction in Brouwer’s sense that makes $A$ true.
+* (H0) A proof of an atomic proposition $A$ is given by presenting a mathematical construction in Brouwer’s sense that makes $A$ true.
 
 Indeed, as we will see, a version of the Proof Interpretation is implicit already in Brouwer’s early writings from 1907 and 1908, and was notably used by him in his proofs of the bar theorem from 1924 and 1927, which predate Heyting’s papers on logic. We will therefore begin our account of the historical development of intuitionistic logic with Brouwer’s ideas, and then show how, via Heyting and others, the modern Proof Interpretation was arrived at.
 
@@ -92,13 +93,13 @@ However, Brouwer argues, this is not what really happens. His general interpreta
 
 Different readings of this concise passage have been proposed. According to one, Brouwer’s passage bears on $A \rightarrow B$ in the following way:
 
-- $(\alpha)$ Brouwer points out in the above lines that if the conditions and specifications for $A$ are given, then we try to add more information in such a way that, after a certain amount of constructional activity, we can really carry out a construction of $A$ which respects the specifications. Once this is accomplished, we can turn to the “implication” construction for $B$, which yields the construction for $B$ and to the required embedding of the structure for $A$ into the structure for $B$. (van Dalen 2004: 250–251)[^dalen-2004]
+* $(\alpha)$ Brouwer points out in the above lines that if the conditions and specifications for $A$ are given, then we try to add more information in such a way that, after a certain amount of constructional activity, we can really carry out a construction of $A$ which respects the specifications. Once this is accomplished, we can turn to the “implication” construction for $B$, which yields the construction for $B$ and to the required embedding of the structure for $A$ into the structure for $B$. (van Dalen 2004: 250–251)[^dalen-2004]
 
 According to interpretation *α*, $A \rightarrow B$ just means $A \wedge B$ with the extra information that the construction for $B$ was obtained from that for $A$. On this reading $A \rightarrow B$ can be asserted only after a construction for $A$ has been found. The idea is clear: namely, to avoid hypothetical constructions, and the use of logic they require, by insisting that a construction be supplied that proves the antecedent. (As will be explained in Section 2.1 of the supplementary document Objections to the Proof Interpretation, Freudenthal (1937b)[^freudenthal-1937b] too has suggested this strategy, albeit with a different motivation than this passage in Brouwer’s dissertation.) But, as van Dalen also notices, it is also in effect a rejection of the hypothetical judgement in the general case where one does not know whether there is a construction for $A$.
 
 An alternative reading is *β*:
 
-- $(\beta)$ In order to establish $A \rightarrow B$, one has to conceive of $A$ and $B$ as conditions on constructions, and to show that from the conditions specified by $A$ one obtains the conditions specified by $B$, according to transformations whose composition preserves mathematical constructibility: if, by hypothesis, a construction for $A$ has been made, then we can make a construction for $B$ (van Atten 2009: 128)[^atten-2009].
+* $(\beta)$ In order to establish $A \rightarrow B$, one has to conceive of $A$ and $B$ as conditions on constructions, and to show that from the conditions specified by $A$ one obtains the conditions specified by $B$, according to transformations whose composition preserves mathematical constructibility: if, by hypothesis, a construction for $A$ has been made, then we can make a construction for $B$ (van Atten 2009: 128)[^atten-2009].
 
 On this reading, Brouwer’s explanation of the hypothetical judgement avoids hypothetical constructions and the concomitant use of logic by considering conditions on constructions instead of constructions themselves. Instead of a “chain of hypothetical judgements” that one seems to make, one is really making a chain of transformations in which from required relations (i.e., given conditions) further relations are derived. It is, of course, a requirement that these transformations preserve mathematical constructibility, and that this preservation is itself intuitively known. The role of conditions is explicit in a statement Brouwer made at the other end of his publishing career:
 
@@ -498,9 +499,9 @@ Neither of these two papers by Heyting contained an argument for the validity of
 
 A number of influences (or possible influences) on Heyting’s arriving at the Proof Interpretation can be suggested. The following are publications Heyting had all seen by 1927, for he refers to them in his dissertation (1925: 93–94):
 
-- Brouwer 1907 (Ch. 3) and Brouwer 1908C, which forcefully made the point that intuitionistic logic is concerned with the preservation of constructibility. (See section 2.1 above.)
-- Brouwer’s proof of the bar theorem from 1924, handed in on March 29, 1924 (Brouwer 1924D1: 189 [Mancosu 1998: 36])[^mancosu-1998], and perhaps also the later version from 1927, of which the manuscript was handed in on April 28, 1926 (Brouwer 1927B: 75 [van Heijenoort 1967: 446])[^heijenoort-1967]; both show how to operate mathematically on demonstrations as objects. (See section 3.1.2 above.)
-- Weyl 1921, where universal and existential theorems are considered to be not genuine judgements at all, but “*Urteilsanweisungen*” (judgement instructions) and “*Urteilsabstrakte*” (judgement abstracts), thus emphasizing that such theorems for their justification need to be backed up by a construction method. Brouwer, in a note on Weyl’s paper, agreed, saying “This is only a matter of name and certainly does not reflect any lacking insight on my part” (Mancosu 1998: 122)[^mancosu-1998].
+* Brouwer 1907 (Ch. 3) and Brouwer 1908C, which forcefully made the point that intuitionistic logic is concerned with the preservation of constructibility. (See section 2.1 above.)
+* Brouwer’s proof of the bar theorem from 1924, handed in on March 29, 1924 (Brouwer 1924D1: 189 [Mancosu 1998: 36])[^mancosu-1998], and perhaps also the later version from 1927, of which the manuscript was handed in on April 28, 1926 (Brouwer 1927B: 75 [van Heijenoort 1967: 446])[^heijenoort-1967]; both show how to operate mathematically on demonstrations as objects. (See section 3.1.2 above.)
+* Weyl 1921, where universal and existential theorems are considered to be not genuine judgements at all, but “*Urteilsanweisungen*” (judgement instructions) and “*Urteilsabstrakte*” (judgement abstracts), thus emphasizing that such theorems for their justification need to be backed up by a construction method. Brouwer, in a note on Weyl’s paper, agreed, saying “This is only a matter of name and certainly does not reflect any lacking insight on my part” (Mancosu 1998: 122)[^mancosu-1998].
 
 A further likely influence is Brouwer’s unpublished elucidation of the virtual ordering axioms (see section 3.1.3 above). Dirk van Dalen (personal communication) suspects that, although Heyting was probably not present at this lecture course, he heard Brouwer make a similar comment on another occasion (for example during the years 1922–1925, when Heyting was working on his dissertation under Brouwer, for that work also considers intuitionistic orderings).
 
@@ -583,20 +584,16 @@ Finally, this entry has not, as yet, discussed precursors to Brouwer, more intri
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionistic-logic-development). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/intuitionistic-logic-development/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=intuitionistic-logic-development&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/intuitionistic-logic-development/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionistic-logic-development" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intuitionistic-logic-development/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intuitionistic-logic-development&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intuitionistic-logic-development/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Review of Hesseling’s *Gnomes in the Fog* in the *Bulletin of Symbolic Logic*](http://www.math.ucla.edu/%7Easl/bsl/1003/1003-005.ps) (Postscript).
-- [Dirk van Dalen’s Brouwer bibliography](https://dspace.library.uu.nl/bitstream/handle/1874/26868/preprint175.pdf).
+* [Review of Hesseling’s *Gnomes in the Fog* in the *Bulletin of Symbolic Logic*](http://www.math.ucla.edu/%7Easl/bsl/1003/1003-005.ps) (Postscript).
+* [Dirk van Dalen’s Brouwer bibliography](https://dspace.library.uu.nl/bitstream/handle/1874/26868/preprint175.pdf).
 
 ## Related Entries
 
-Brouwer, Luitzen Egbertus Jan | Gödel, Kurt | Hilbert, David | Hilbert, David: program in the foundations of mathematics | logic: classical | logic: intuitionistic | logic: provability | logic: relevance | mathematics, philosophy of: formalism | mathematics, philosophy of: intuitionism | mathematics: constructive | *Principia Mathematica* | proof theory | proof theory: development of | set theory: constructive and intuitionistic ZF | Wittgenstein, Ludwig: philosophy of mathematics
+[Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [Gödel, Kurt](../g/goedel.md) | Hilbert, David | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [logic: classical](../l/logic-classical.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: provability](../l/logic-provability.md) | [logic: relevance](../l/logic-relevance.md) | [mathematics, philosophy of: formalism](../f/formalism-mathematics.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [proof theory](../p/proof-theory.md) | [proof theory: development of](../p/proof-theory-development.md) | [set theory: constructive and intuitionistic ZF](../s/set-theory-constructive.md) | [Wittgenstein, Ludwig: philosophy of mathematics](../w/wittgenstein-mathematics.md)
 
 ### Acknowledgments
 
@@ -1036,7 +1033,7 @@ Note that Gödel did not take this earlier opportunity to announce his translati
 
 [^joosten-2004]: Joosten, Joost Johannes, 2004, *Interpretability Formalized*, Ph.D. thesis, Utrecht University. Quaestiones Infinitae vol. XLIX, [[Joosten 2004 available from Universiteit Utrecht/Universiteitsbibliotheek](http://www.joostjjoosten.nl/papers/setup.pdf)].
 
-[^kennedy-2007]: Kennedy, Juliette, 2007, “Kurt Gödel”, in *The Stanford Encyclopedia of Philosophy*, Winter 2007 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2007/entries/goedel/](https://plato.stanford.edu/archives/win2007/entries/goedel/)>.
+[^kennedy-2007]: Kennedy, Juliette, 2007, “Kurt Gödel”, in *The Stanford Encyclopedia of Philosophy*, Winter 2007 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2007/entries/goedel/](../g/goedel.md)>.
 
 [^kleene-1945]: Kleene, Stephen Cole, 1945, “On the Interpretation of Intuitionistic Number Theory”, *Journal of Symbolic Logic*, 10(4): 109–124. doi:10.2307/2269016
 
@@ -1084,7 +1081,7 @@ Note that Gödel did not take this earlier opportunity to announce his translati
 
 [^molen-2016]: van der Molen, Tim, 2016, “The Johansson/Heyting letters and the birth of minimal logic”, *ILLC Publications, Technical Notes Series*, X-2016-04 [[van der Molen 2016 available online from ILLC](https://www.illc.uva.nl/Research/Publications/Reports/X-2016-04.text.pdf)].
 
-[^moschovakis-2007]: Moschovakis, Joan, 2007, “Intuitionistic Logic”, in *The Stanford Encyclopedia of Philosophy*, Spring 2007 Edition, Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2007/entries/logic-intuitionistic/](https://plato.stanford.edu/archives/spr2007/entries/logic-intuitionistic/)>.
+[^moschovakis-2007]: Moschovakis, Joan, 2007, “Intuitionistic Logic”, in *The Stanford Encyclopedia of Philosophy*, Spring 2007 Edition, Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2007/entries/logic-intuitionistic/](../l/logic-intuitionistic.md)>.
 
 [^myhill-1966]: Myhill, John, 1966, “Notes Towards An Axiomatization of Intuitionistic Analysis”, *Logique et Analyse*, 9(35–36): 280–297. [[Myhill 1966 available online](http://virthost.vub.ac.be/lnaweb/ojs/index.php/LogiqueEtAnalyse/article/view/316)]
 

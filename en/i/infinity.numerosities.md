@@ -2,7 +2,7 @@
 
 > （《infinity》词条补充材料，源：plato.stanford.edu/entries/infinity/numerosities.html）
 
-#### Supplement to Infinity
+## Supplement to Infinity
 
 ## Theories of Numerosities
 

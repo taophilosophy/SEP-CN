@@ -1,4 +1,5 @@
 # Hope
+
 **First published Wed Mar 8, 2017; substantive revision Mon Mar 21, 2022**
 
 *Bloeser, Claudia, Stahl, Titus*
@@ -243,11 +244,7 @@ The works of Thomas Aquinas are cited according to the Corpus Thomisticum ([avai
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hope). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hope/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hope&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/hope/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hope" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hope/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hope&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/hope/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -255,7 +252,7 @@ The works of Thomas Aquinas are cited according to the Corpus Thomisticum ([avai
 
 ## Related Entries
 
-Aquinas, Thomas | consciousness: seventeenth-century theories of | faith | Kant, Immanuel: philosophy of religion | Kierkegaard, Søren | Marcel, Gabriel (-Honoré) | Nietzsche, Friedrich | Rorty, Richard | Schopenhauer, Arthur
+[Aquinas, Thomas](../a/aquinas.md) | [consciousness: seventeenth-century theories of](../c/consciousness-17th.md) | [faith](../f/faith.md) | [Kant, Immanuel: philosophy of religion](../k/kant-religion.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Marcel, Gabriel (-Honoré)](../m/marcel.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Rorty, Richard](../r/rorty.md) | [Schopenhauer, Arthur](../s/schopenhauer.md)
 
 ### Acknowledgments
 
@@ -267,7 +264,7 @@ Work on an earlier version of this entry was supported by the Hope and Optimism 
 
 [^aspinwall-2002]: Aspinwall, Lisa G. and Samantha L. Leaf, 2002, “In Search of the Unique Aspects of Hope: Pinning Our Hopes on Positive Emotions, Future-Oriented Thinking, Hard Times, and Other People”, *Psychological Inquiry*, 13 (4): 276–288.
 
-[^aronson-2012]: Aronson, Ronald, 2012, “Albert Camus”, *The Stanford Encyclopedia of Philosophy* (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/camus/](https://plato.stanford.edu/archives/spr2012/entries/camus/)>.
+[^aronson-2012]: Aronson, Ronald, 2012, “Albert Camus”, *The Stanford Encyclopedia of Philosophy* (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/camus/](../c/camus.md)>.
 
 [^augustine-1955]: Augustine of Hippo, *Enchiridion: On Faith, Hope, and Love*, A. Outler (transl.), Grand Rapids, MI: Freebooks, 1955.
 
@@ -569,7 +566,7 @@ Work on an earlier version of this entry was supported by the Hope and Optimism 
 
 [^thucydides-2009]: Thucydides, [c. 410BCE] 2009, *The Peloponnesian War*, M. Hammond (transl.), Oxford: Oxford University Press, 2009.
 
-[^treanor-2016]: Treanor, Brian and Brendan Sweetman, 2016, “Gabriel (-Honoré) Marcel”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/marcel/](https://plato.stanford.edu/archives/win2016/entries/marcel/)>.
+[^treanor-2016]: Treanor, Brian and Brendan Sweetman, 2016, “Gabriel (-Honoré) Marcel”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/marcel/](../m/marcel.md)>.
 
 [^verdenius-1985]: Verdenius, William Jacob, 1985, *A Commentary on Hesiod, Works and Days*, Leiden: Brill.
 

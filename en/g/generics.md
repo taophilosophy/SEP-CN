@@ -1,4 +1,5 @@
 # Generic Generalizations
+
 **First published Sun Apr 24, 2016; substantive revision Thu Aug 4, 2022**
 
 *Leslie, Sarah-Jane, Lerner, Adam*
@@ -469,19 +470,15 @@ Reflection on generics has also influenced debates about philosophical methodolo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=generics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/generics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=generics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/generics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=generics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/generics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=generics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/generics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Generics Bibliography](http://philpapers.org/browse/generics/), at PhilPapers
+* [Generics Bibliography](http://philpapers.org/browse/generics/), at PhilPapers
 
 ## Related Entries
 
-concepts | dispositions | generalized quantifiers | laws of nature: *ceteris paribus* | logical form | mass expressions: metaphysics of | situations: in natural language semantics
+[concepts](../c/concepts.md) | [dispositions](../d/dispositions.md) | [generalized quantifiers](../g/generalized-quantifiers.md) | [laws of nature: *ceteris paribus*](../c/ceteris-paribus.md) | [logical form](../l/logical-form.md) | [mass expressions: metaphysics of](../m/metaphysics-massexpress.md) | [situations: in natural language semantics](../s/situations-semantics.md)
 
 [^almotahari-2022]: Almotahari, M., 2022, “Kalām and Cognition”. In Muhammad Saleh Zarepour, ed., Islamic Philosophy of Religion: Analytic Perspectives Routledge: Taylor and Francis Group.
 

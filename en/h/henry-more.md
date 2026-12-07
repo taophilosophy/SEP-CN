@@ -1,4 +1,5 @@
 # Henry More
+
 **First published Fri Aug 24, 2007; substantive revision Mon Feb 10, 2025**
 
 *Henry, John*
@@ -283,21 +284,17 @@ More has been seen also as a significant influence upon Isaac Newton, particular
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=henry-more). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/henry-more/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=henry-more&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/henry-more/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=henry-more" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/henry-more/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=henry-more&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/henry-more/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [More’s *Collection of Severall Philosophical Writings* (1662)](http://archive.org/details/collectionofseve00more/)
-- [G. W. Leibniz’s notes on More’s *Enchiridion ethicum* (1667)](http://www.leibniz-translations.com/more1.htm) and [*Immortality of the Soul* (1659)](http://www.leibniz-translations.com/more2.htm)
-- [The Cambridge Platonist Sourcebook](https://www.cambridge-platonism.divinity.cam.ac.uk/view/texts/normalised/Hengstermann1679C)
+* [More’s *Collection of Severall Philosophical Writings* (1662)](http://archive.org/details/collectionofseve00more/)
+* [G. W. Leibniz’s notes on More’s *Enchiridion ethicum* (1667)](http://www.leibniz-translations.com/more1.htm) and [*Immortality of the Soul* (1659)](http://www.leibniz-translations.com/more2.htm)
+* [The Cambridge Platonist Sourcebook](https://www.cambridge-platonism.divinity.cam.ac.uk/view/texts/normalised/Hengstermann1679C)
 
 ## Related Entries
 
-atomism: ancient | Boyle, Robert | Cambridge Platonists | Conway, Lady Anne | Cudworth, Ralph | Descartes, René | Hobbes, Thomas | Ibn Rushd [Averroes] | Leibniz, Gottfried Wilhelm | Newton, Isaac | Newton, Isaac: views on space, time, and motion | Origen | Pomponazzi, Pietro | Siger of Brabant | Spinoza, Baruch: modal metaphysics | Voltaire | voluntarism, theological
+[atomism: ancient](../a/atomism-ancient.md) | [Boyle, Robert](../b/boyle.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [Conway, Lady Anne](../c/conway.md) | [Cudworth, Ralph](../c/cudworth.md) | [Descartes, René](../d/descartes.md) | [Hobbes, Thomas](../h/hobbes.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Newton, Isaac](../n/newton.md) | [Newton, Isaac: views on space, time, and motion](../n/newton-stm.md) | [Origen](../o/origen.md) | [Pomponazzi, Pietro](../p/pomponazzi.md) | Siger of Brabant | [Spinoza, Baruch: modal metaphysics](../s/spinoza-modal.md) | [Voltaire](../v/voltaire.md) | [voluntarism, theological](../v/voluntarism-theological.md)
 
 [^psychodia-1642]: *Psychodia Platonica; or, a Platonicall Song of the Soul, consisting of foure severall poems* (Cambridge, 1642).
 

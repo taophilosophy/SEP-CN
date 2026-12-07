@@ -2,7 +2,7 @@
 
 > （《ibn-bajja》词条补充材料，源：plato.stanford.edu/entries/ibn-bajja/ibn-bajja-biography.html）
 
-#### Supplement to Ibn Bâjja [Avempace]
+## Supplement to Ibn Bâjja [Avempace]
 
 ## Annex 1: Sources for His Biography
 
@@ -19,7 +19,6 @@ Later biographies are based on these two authors. ‛Imad ad-Din Katib al-Isfaha
 Ibn Abu ‛Usaybi’a (d. 1269–70) remarks that Avempace died “young” and includes a list of his works; his biography is in very positive tones (1886: 62–64; 2001: 3: 271–277). Ibn Khallikan (1211–1282) gives the month of his death as Ramadan 533/ May 1139 and adds that “it is said that he died in 535 poisoned with an eggplant in Fez” (1998: nº 670, pp. 222–225). Ibn Khallikan mentions also that “*Bâjja* in the language of the Francs of the West means silver”, and the meaning can be related to *Sa’igh*, “silversmith” as his Arabic surname was “son of the silversmith”. There is however the Latin term *pacta* “bride”, in Arabic *‛arus*, with a similar sound because *ct* becomes *ch* in Romance, and *Ibn al-‛Arus* was a frequent surname, or *nisba*.
 
 Adh-Dhahabi (d. 1348) mentions Ibn al-Imam, Ibn Bâjja’s disciple, Alyasa‛ Ibn ‛Isà Ibn Hazm—the historian born in Valencia and deceased in Alexandria or Damascus in 1179, and Ibn Khallikan as his sources (Dhahabi 1995: 36: 331–332 § 163). Lisan ad-Din Ibn al-Khatib (d. 1374) referenced Avempace in his entry on the Almoravid emir Abu Bakr as-Sahrawi Ibn Tifilwit (1958: 412–417), the protector of Avempace. Ahmad al-Maqqari (d. 1631), drew on Ibn Khaqan as well as on Lisan ad-Din Ibn al-Khatib for his extensive entry on Avempace reproducing many of his poems, not yet translated (1968: 7: 17–25 and 27–30).
-
 
 ## Notes（原文脚注，引自主文）
 

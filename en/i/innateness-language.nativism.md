@@ -2,7 +2,7 @@
 
 > （《innateness-language》词条补充材料，源：plato.stanford.edu/entries/innateness-language/nativism.html）
 
-#### Supplement to Innateness and Language
+## Supplement to Innateness and Language
 
 ## B. Suggestive, But Inconclusive, Lines of Research into Nativism
 
@@ -10,12 +10,12 @@ I have focused on PoS arguments in spelling out the case for linguistic nativism
 
 However, there are also a number of other phenomena which are often appealed to in these debates. For each of these, there are plausible evidential connections between the purported facts and linguistic nativism, but they are more tenuous and sketchy. While these occasionally generate flurries of interest, they have each tended to dissolve upon closer inspection. The uncertainty and unclarity around these issues has generally led to theorists on either side of the nativism/empiricism debate adopting whichever, underdetermined, analysis of the phenomena comports with their own preferred view. I list them here, however, as a full understanding of the shape of these debates will involve knowing how the arguments worked, and why they proved inconclusive, but also in the spirit of methodological omnivorism: for difficult theoretical questions, we should be open to help from data from surprising sources (Antony 2003; Currie 2018; Jerry Fodor 1991). There are causal connections between innateness and these phenomena, and the fact that prior research has not decisively identified them to everyone’s satisfaction should not discourage future researchers from trying to do so.
 
-- B.1 Speed and Ease
-- B.2 Double Dissociation
-- B.3 Neurolinguistics
-- B.4 Genetics/FoxP2
-- B.5 Language Universals
-- B.6 Critical/Sensitive Periods
+* B.1 Speed and Ease
+* B.2 Double Dissociation
+* B.3 Neurolinguistics
+* B.4 Genetics/FoxP2
+* B.5 Language Universals
+* B.6 Critical/Sensitive Periods
 
 ## B.1 Speed and Ease
 

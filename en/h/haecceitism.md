@@ -1,4 +1,5 @@
 # Haecceitism
+
 **First published Thu Oct 15, 2015; substantive revision Sat Dec 31, 2022**
 
 *Cowling, Sam*
@@ -147,12 +148,12 @@ Now, if we allow incremental possible changes to the ways that Adam and Noah cou
 
 We can clarify Chisholm’s Paradox as a particular schema of modal inference. This schema involves a two-place predicate that relates an individual and either their actual qualitative properties (represented as $p_{1})$ or their possible qualitative properties (represented as successors up to $p_{n})$, where differences between $p_{X}$ and $p_{X+1}$ are small increments of qualitative properties. In this way, Chisholm’s Paradox purports to establish that a particular individual might have had different qualitative properties and, through iteration and the transitivity of identity, that it might have had precisely the qualitative properties some other individual actually has. Following Salmon (1986)[^salmon-1986] and Forbes (1984)[^forbes-1984], we can present Chisholm’s Paradox as follows:
 
-- (P1) $M(a, p_{1})$
-- (P2) $\Box(M(a, p_{1}) \rightarrow \Diamond M(a, p_{2}))$
-- (P3) $\Box(M(a, p_{2}) \rightarrow \Diamond M(a, p_{3}))$
-- …
-- (P$n$) $\Box(M(a, p_{n-1}) \rightarrow \Diamond M(a, p_{n}))$
-- (C1) $\Diamond M(a, p_{n})$
+* (P1) $M(a, p_{1})$
+* (P2) $\Box(M(a, p_{1}) \rightarrow \Diamond M(a, p_{2}))$
+* (P3) $\Box(M(a, p_{2}) \rightarrow \Diamond M(a, p_{3}))$
+* …
+* (P$n$) $\Box(M(a, p_{n-1}) \rightarrow \Diamond M(a, p_{n}))$
+* (C1) $\Diamond M(a, p_{n})$
 
 In the version presented in Chisholm (1967)[^chisholm-1967], $M$ is the relation *instantiates each member of*; $a$ is the individual Adam; $p_{1}$ is the set of Adam’s actual qualitative properties; $p_{n}$ is the set of Noah’s actual qualitative properties. Chisholm’s Paradox therefore involves
 
@@ -256,11 +257,7 @@ Some appeals to haecceities in the philosophy of language are more limited and n
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=haecceitism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/haecceitism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=haecceitism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/haecceitism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=haecceitism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/haecceitism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=haecceitism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/haecceitism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -268,7 +265,7 @@ Some appeals to haecceities in the philosophy of language are more limited and n
 
 ## Related Entries
 
-essential vs. accidental properties | haecceity: medieval theories of | identity | identity: of indiscernibles | identity: transworld | Lewis, David: metaphysics | modality: epistemology of | possibilism-actualism debate | possible objects | possible worlds | properties | space and time: the hole argument | supervenience
+[essential vs. accidental properties](../e/essential-accidental.md) | [haecceity: medieval theories of](../m/medieval-haecceity.md) | [identity](../i/identity.md) | [identity: of indiscernibles](../i/identity-indiscernible.md) | [identity: transworld](../i/identity-transworld.md) | [Lewis, David: metaphysics](../l/lewis-metaphysics.md) | [modality: epistemology of](../m/modality-epistemology.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible objects](../p/possible-objects.md) | [possible worlds](../p/possible-worlds.md) | [properties](../p/properties.md) | [space and time: the hole argument](../s/spacetime-holearg.md) | [supervenience](../s/supervenience.md)
 
 ### Acknowledgments
 

@@ -2,16 +2,16 @@
 
 > （《intrinsic-extrinsic》词条补充材料，源：plato.stanford.edu/entries/intrinsic-extrinsic/non-disjunctive.html）
 
-#### Supplement to Intrinsic vs. Extrinsic Properties
+## Supplement to Intrinsic vs. Extrinsic Properties
 
 ## More on Non-Disjunctive Theories
 
 An attempt to design a theory of intrinsicality in terms of non-disjunctivity that avoids the objections to Langton and Lewis’s account discussed in the main document is that of Brian Weatherson (2001). In his theory, combinatorial principles of possibility are not used to derive characteristics of individual intrinsic properties, as Langton and Lewis do, but characteristics of the whole set of intrinsic properties. He argues that this set, call it $SI$, will have the following properties:
 
-- If $F \in SI$and $G \in SI$, then $F$ *and* $G \in SI$ and $F$ *or* $G \in SI$ and *not* $F \in SI$
-- If $F \in SI$ then *Having* $n$ *parts that are* $F \in SI$ and *Being entirely composed of exactly* $n$ *things that are* $F \in SI$
-- If $F \in SI$ and $G \in SI$ and there is a possible world with $n+1$ pairwise distinct things, and something in some world is $F$ and something in some world is $G$, then there is a world with exactly $n+1$ pairwise distinct things such that one is $F$ and the other $n$ are $G$.
-- If $F \in SI$ and $G \in SI$ and it is possible that regions with shapes $d_1$ and $d_2$ stand in relation $A$, and it is possible that an $F$ wholly occupy a region with shape $d_1$ and a $G$ wholly occupy a region with shape $d_2$, then there is a world where regions with shapes $d_1$ and $d_2$ stand in $A$, and an $F$ wholly occupies the region with shape $d_1$ and a $G$ wholly occupies the region with shape $d_2$.
+* If $F \in SI$and $G \in SI$, then $F$ *and* $G \in SI$ and $F$ *or* $G \in SI$ and *not* $F \in SI$
+* If $F \in SI$ then *Having* $n$ *parts that are* $F \in SI$ and *Being entirely composed of exactly* $n$ *things that are* $F \in SI$
+* If $F \in SI$ and $G \in SI$ and there is a possible world with $n+1$ pairwise distinct things, and something in some world is $F$ and something in some world is $G$, then there is a world with exactly $n+1$ pairwise distinct things such that one is $F$ and the other $n$ are $G$.
+* If $F \in SI$ and $G \in SI$ and it is possible that regions with shapes $d_1$ and $d_2$ stand in relation $A$, and it is possible that an $F$ wholly occupy a region with shape $d_1$ and a $G$ wholly occupy a region with shape $d_2$, then there is a world where regions with shapes $d_1$ and $d_2$ stand in $A$, and an $F$ wholly occupies the region with shape $d_1$ and a $G$ wholly occupies the region with shape $d_2$.
 
 The first two principles are closure principles on the set. The third principle says that any two intrinsic properties that can be instantiated can be instantiated together any number of times. And the fourth says that if objects having two intrinsic properties can be in two regions, and those two regions can be in a particular spatial relation, then the regions can be in that relation while filled by objects having those properties. The third principle suffices to show that *being such that a cube exists* could not be in $SI$, and the fourth to show that *being a rock* could not be.
 

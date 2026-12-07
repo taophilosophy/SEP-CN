@@ -1,4 +1,5 @@
 # Hermann von Helmholtz
+
 **First published Mon Feb 18, 2008; substantive revision Sat May 27, 2023**
 
 *Patton, Lydia*
@@ -12,7 +13,7 @@ The definitive biography of Hermann von Helmholtz (1821–1894) is by his friend
 Selective Timeline
 
 | 1845 | Joins Berlin Physical Society |
-| --- | --- |
+| ---- | ----------------------------- |
 | 1847 | “On the Conservation of Force,” pamphlet |
 | 1849–1855 | Professor of Physiology at Königsberg |
 | 1850 | *Description of an Opthalmoscope for the Investigation of the Retina in the Living Eye*, Berlin: Verlag von A. Förster |
@@ -50,7 +51,7 @@ While Helmholtz did not contradict Müller by name in his writings on physiology
 
 In his sign theory of perception as expressed in his early career (1848–1868), Helmholtz argues that the mind makes a series of mental adjustments, “unconscious inferences,” to construct a coherent picture of its experiences. Helmholtz argues that spatial position, often used as a criterion to individuate objects, is an interpretation of our sensations, and not their immediate result. Again, stereoscopic vision shows that what may appear, to us, as a single image is in fact two images resolved into one. Perspective can distort size, as when one puts a finger in front of the moon. Helmholtz believes that we learn how to interpret spatial concepts through experience, which means that he has what he calls an empirical theory of spatial perception. This theory coexists, in Helmholtz’s epistemology, with his above commitment to the sign theory, according to which spatial properties are only properties of representations. Helmholtz’s invention of the ophthalmoscope in 1850–1851 contributed to his understanding of the physiology of perception (Schett 1999; for images of the original Helmholtz ophthalmoscope see De Schweinitz and Randall 1899, 172ff)[^schett-1999]. Philosophically, Helmholtz’s epistemology commits him to the view that representations arise in a physical process, but are signs and not copies of their objects.
 
-Helmholtz was inspired by the theory of Hermann Lotze (1817–1881) in his explanation of these phenomena. For Lotze, Helmholtz observes, “to the sensations from spatially distinct nerve endings correspond various determinate *Localzeichen* [literally: place signs], whose spatial meaning is learned” (Helmholtz 1968 [1869], 57). My various sensations of my finger are originally unrelated, but I can relate them to each other by means of the concept “my finger,” which serves as a mental *Localzeichen* that contains the data of all the sensations. The space of perception is a general *Localzeichen* that relates all possible sensations to each other. The usefulness of Lotze’s theory is that all psychological sensations are mapped directly onto mental concepts, and even space becomes a tool for constructing an interpretation of sense-data, akin to a language.
+Helmholtz was inspired by the theory of [Hermann Lotze](../h/hermann-lotze.md) (1817–1881) in his explanation of these phenomena. For Lotze, Helmholtz observes, “to the sensations from spatially distinct nerve endings correspond various determinate *Localzeichen* [literally: place signs], whose spatial meaning is learned” (Helmholtz 1968 [1869], 57). My various sensations of my finger are originally unrelated, but I can relate them to each other by means of the concept “my finger,” which serves as a mental *Localzeichen* that contains the data of all the sensations. The space of perception is a general *Localzeichen* that relates all possible sensations to each other. The usefulness of Lotze’s theory is that all psychological sensations are mapped directly onto mental concepts, and even space becomes a tool for constructing an interpretation of sense-data, akin to a language.
 
 According to Helmholtz’s explanations of the physiology of perception, the qualities of sensations “belong only to our nervous system,” and we acquire our knowledge of spatial ordering through perceiving an unchanging sequence of sense impressions of the same object:
 
@@ -118,7 +119,7 @@ Marco Giovanelli (2017)[^giovanelli-2017] argues that the mathematical core of t
 
 Biagioli (2023 and 2016), Darrigol (2003)[^darrigol-2003], Paula Cantù (2018)[^cantù-2018], and Matthias Neuber (Neuber 2018a, Neuber 2018b)[^neuber-2018a][^neuber-2018b] delve into Helmholtz’s work on the theory of measurement, including his essay “Über Zählen und Messen,” as a precursor of more recent treatments of the topic. Cantù focuses on the question of the applicability of mathematics in general, a question also found in Frege, Hale, Wright, and Batitsky, while Neuber and Biagioli (2016)[^biagioli-2016] focus on Helmholtz’s account of the a priori and empirical conditions for measurement in physics and mathematics. Biagioli (2023)[^biagioli-2023] focuses on Helmholtz’s contributions to the psychophysical problem of the measurement of sensation.
 
-For more detailed explanations of the notions in this section, see the entry on 19ᵗʰ century geometry.
+For more detailed explanations of the notions in this section, see the entry on [19ᵗʰ century geometry](../g/geometry-19th.md).
 
 See Section 7 of this entry for references to work on the philosophical implications of Helmholtz’s theory of geometry.
 
@@ -276,24 +277,20 @@ Helmholtz concludes that once natural scientists, physiologists of perception su
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hermann-helmholtz). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hermann-helmholtz/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hermann-helmholtz&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hermann-helmholtz/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hermann-helmholtz" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hermann-helmholtz/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hermann-helmholtz&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hermann-helmholtz/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Method, Science, and Mathematics: Neo-Kantianism and Analytic Philosophy*](https://jhaponline.org/jhap/issue/view/345), a special volume of the *Journal for the History of Analytical Philosophy*.
-- [Why You Hear What You Hear.](http://www.whyyouhearwhatyouhear.com/) History and science of acoustics, including applets; supplementary material to the textbook Heller 2012.
-- [MacTutor History of Mathematics Biography](https://mathshistory.st-andrews.ac.uk/Biographies/Helmholtz/) (University of St. Andrews).
-- [Diagram of pseudosphere](https://mathshistory.st-andrews.ac.uk/Diagrams/Pseudosphere.gif), from MacTutor History site.
-- [Helmholtz’s *Popular Lectures on Scientific Subjects*](http://books.google.com/books?id=ZCAAAAAAQAAJ) on Google Books.
-- [Leo Königsberger’s biography of Helmholtz](http://books.google.com/books?id=u-0HAAAAIAAJ) on GoogleBooks.
+* [*Method, Science, and Mathematics: Neo-Kantianism and Analytic Philosophy*](https://jhaponline.org/jhap/issue/view/345), a special volume of the *Journal for the History of Analytical Philosophy*.
+* [Why You Hear What You Hear.](http://www.whyyouhearwhatyouhear.com/) History and science of acoustics, including applets; supplementary material to the textbook Heller 2012.
+* [MacTutor History of Mathematics Biography](https://mathshistory.st-andrews.ac.uk/Biographies/Helmholtz/) (University of St. Andrews).
+* [Diagram of pseudosphere](https://mathshistory.st-andrews.ac.uk/Diagrams/Pseudosphere.gif), from MacTutor History site.
+* [Helmholtz’s *Popular Lectures on Scientific Subjects*](http://books.google.com/books?id=ZCAAAAAAQAAJ) on Google Books.
+* [Leo Königsberger’s biography of Helmholtz](http://books.google.com/books?id=u-0HAAAAIAAJ) on GoogleBooks.
 
 ## Related Entries
 
-action-based theories of perception | Cohen, Hermann | color | Duhem, Pierre | geometry: in the 19th century | Herbart, Johann Friedrich | Lange, Friedrich Albert | Lotze, Hermann | measurement: in science | Molyneux’s problem | neo-Kantianism | physics: experiment in | quantum theory: philosophical issues in | Schlick, Moritz | Stumpf, Carl | Wundt, Wilhelm Maximilian
+[action-based theories of perception](../a/action-perception.md) | [Cohen, Hermann](../c/cohen.md) | [color](../c/color.md) | [Duhem, Pierre](../d/duhem.md) | [geometry: in the 19th century](../g/geometry-19th.md) | [Herbart, Johann Friedrich](../j/johann-herbart.md) | [Lange, Friedrich Albert](../f/friedrich-lange.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [measurement: in science](../m/measurement-science.md) | [Molyneux’s problem](../m/molyneux-problem.md) | [neo-Kantianism](../n/neo-kantianism.md) | [physics: experiment in](../p/physics-experiment.md) | [quantum theory: philosophical issues in](../q/qt-issues.md) | [Schlick, Moritz](../s/schlick.md) | [Stumpf, Carl](../s/stumpf.md) | [Wundt, Wilhelm Maximilian](../w/wilhelm-wundt.md)
 
 ### Acknowledgments
 

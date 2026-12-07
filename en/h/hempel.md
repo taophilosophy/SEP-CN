@@ -1,4 +1,5 @@
 # Carl Hempel
+
 **First published Fri Sep 10, 2010; substantive revision Mon Mar 16, 2026**
 
 *Fetzer, James*
@@ -25,10 +26,7 @@ According to the first principle, sentences are *analytic* relative to a languag
 
 Logical positivism affirmed that, given a language $\mathbf{L}$, all *a priori* knowledge is analytic and all synthetic knowledge is *a posteriori*, thus denying the existence of knowledge that is both synthetic and *a priori*. Indeed, the denial of the existence of synthetic *a priori* knowledge is commonly assumed to define the position known as “Empiricism”, while the affirmation of its existence defines “Rationalism”. Figure 1 thus reflects the intersection of kinds of sentences and kinds of knowledge on the Empiricist approach:
 
-|   | *A Priori* Knowledge | *A Posteriori* Knowledge |
-| --- | --- | --- |
-| Synthetic Sentences | No | Yes |
-| Analytic Sentences | Yes | ? |
+<table> <tbody> <tr> <td>&nbsp;</td> <td><em>A Priori</em> Knowledge</td> <td><em>A Posteriori</em> Knowledge</td> </tr> <tr> <td>Synthetic Sentences</td> <td>No</td> <td>Yes</td> </tr> <tr> <td>Analytic Sentences</td> <td>Yes</td> <td>?</td> </tr> </tbody> </table>
 
 *Figure 1.* The Empiricist Position
 
@@ -156,10 +154,7 @@ Hempel’s most important contributions to the theory of science have been a ser
 
 Hempel implemented the conception of subsumption by presuming that explanations explain the occurrence of singular events by deriving their descriptions from premises that include at least one lawlike sentence, which thereby displays (what he called) their *nomic expectability*. In the simplest cases, explanations assume the following form:
 
-| Premises: | $L_1, L_2,\ldots L_k$ |
-| --- | --- |
-| $C_1, C_2,\ldots C_r$ |   |
-| Conclusion: | $E$ |
+<table> <tbody> <tr> <td rowspan="2">Premises:</td> <td style="text-align:center">$L_1, L_2,\ldots L_k$</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">$C_1, C_2,\ldots C_r$</td> </tr> <tr> <td style="padding-right:2em">Conclusion:</td> <td style="text-align:center">$E$</td> </tr> </tbody> </table>
 
 *Figure 2.* An Explanation Schema
 
@@ -171,10 +166,7 @@ Richard Jeffrey (1969)[^jeffrey-1969] noted that Hempel’s conception harmonize
 
 A potentially even more illuminating comparison emerges from the perspective of Aristotle’s theory of the four causes, where the laws are the material cause, the antecedent conditions the efficient cause, the logical relation between the explanans and the explanandum the formal cause and the explanandum the final cause (Fetzer 2000a: 113–114)[^fetzer-2000a]. There were important differences in their conceptions of law. Aristotle’s general premises were definitional, necessarily, whereas Hempel’s were not. The following figure shows the parallel.
 
-| *The Material Cause:* | The Covering Law(s) |   |
-| --- | --- | --- |
-| *The Efficient Cause:* | The Initial Conditions | *The Formal Cause* |
-| *The Final Cause:* | The Explanandum |   |
+<table> <tbody> <tr> <td><em>The Material Cause:</em></td> <td>The Covering Law(s)</td> <td>&nbsp;</td> </tr> <tr> <td><em>The Efficient Cause:</em></td> <td style="border-bottom:1px dotted black;">The Initial Conditions</td> <td rowspan="2"><em>The Formal Cause</em></td></tr> <tr> <td><em>The Final Cause:</em></td> <td>The Explanandum</td> </tr> </tbody> </table>
 
 *Figure 3.* Hempelian Explanation in Aristotelian Perspective
 
@@ -248,10 +240,7 @@ Students of Hempel have found it very difficult to avoid the impression that Hem
 
 > Scientific explanations, predictions, and postdictions all have the same logical character: they show that the fact under consideration can be inferred from certain other facts by means of specified general laws. In the simplest case, the type of argument may be schematized as a deductive inference of the following form [here substituting the “simplest case” for the abstract schemata presented in the original]:
 >
-> | $(x)(Rx \supset Bx)$ | Explanans |
-> | --- | --- |
-> | $Rc$ |   |
-> | $Bc$ | Explanandum |
+> <table> <tbody> <tr> <td style="text-align:center">$(x)(Rx \supset Bx)$</td> <td rowspan="2" style="padding-left:2em">Explanans</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">$Rc$</td> </tr> <tr> <td style="text-align:center">$Bc$</td> <td style="padding-left:2em">Explanandum</td> </tr> </tbody> </table>
 >
 > *Figure 4.* A Covering-Law Explanation
 >
@@ -321,10 +310,7 @@ Thus, Hempel observed, (e1) and (e2) are logically compatible and could all be p
 
 Hempel referred to statistical explanations as “inductive-statistical” in contrast with his prior discussion of “deductive-nomological” explanations (Hempel 1958). Because generalizations of both kinds are supposed to be lawlike, however, more appropriate names for them might have been “universal-deductive” and “statistical-inductive” (or, perhaps, “statistical-probabilistic”, respectively (Fetzer 1974)[^fetzer-1974]. In formalizing these arguments, Hempel symbolized statistical premises attributing a certain probability to outcome $G$, under conditions $F$, by “$P(G, F) = r$”, where these explanations then assume this form:
 
-| $P(G,F) = r$ |   |
-| --- | --- |
-| $Fc$ | $[r]$ |
-| $Gc$ |   |
+<table> <tbody> <tr> <td>$P(G,F) = r$</td> </tr> <tr> <td style="border-bottom:3px double black; padding:0px">$Fc$</td> <td rowspan="2">$[r]$</td> </tr> <tr> <td>$Gc$</td> </tr> </tbody> </table>
 
 *Figure 7.* An I-S Explanation Schema
 
@@ -444,22 +430,18 @@ A recent trend presumes that the philosophy of science has been misconceived and
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hempel). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hempel/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hempel&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hempel/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hempel" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hempel/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hempel&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hempel/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Burkhart, Ford, “[Carl G. Hempel Dies at 92; Applied Science to Philosophy](http://www.nytimes.com/1997/11/23/us/carl-g-hempel-dies-at-92-applied-science-to-philosophy.html)”, *The New York Times* (November 23, 1997).
-- “[Carl Gustav Hempel Papers](http://digital.library.pitt.edu/cgi-bin/f/findaid/findaid-idx?c=ascead&rgn=main&view=text&didno=US-PPiU-asp199901)”, *University of Pittsburgh, University Library System*.
-- “[Hempel, Carl Gustav](http://www.newworldencyclopedia.org/entry/Carl_Hempel)”, *New World Encyclopedia*.
-- Murzi, Mauro, “[Carl Gustav Hempel (1905–1997)](http://www.iep.utm.edu/hempel/)”, *Internet Encyclopedia of Philosophy*
+* Burkhart, Ford, “[Carl G. Hempel Dies at 92; Applied Science to Philosophy](http://www.nytimes.com/1997/11/23/us/carl-g-hempel-dies-at-92-applied-science-to-philosophy.html)”, *The New York Times* (November 23, 1997).
+* “[Carl Gustav Hempel Papers](http://digital.library.pitt.edu/cgi-bin/f/findaid/findaid-idx?c=ascead&rgn=main&view=text&didno=US-PPiU-asp199901)”, *University of Pittsburgh, University Library System*.
+* “[Hempel, Carl Gustav](http://www.newworldencyclopedia.org/entry/Carl_Hempel)”, *New World Encyclopedia*.
+* Murzi, Mauro, “[Carl Gustav Hempel (1905–1997)](http://www.iep.utm.edu/hempel/)”, *Internet Encyclopedia of Philosophy*
 
 ## Related Entries
 
-abduction | Carnap, Rudolf | conditionals | confirmation | creationism | dispositions | essential vs. accidental properties | Goodman, Nelson | Kuhn, Thomas | laws of nature | Popper, Karl | probability, interpretations of | Quine, Willard Van Orman | Reichenbach, Hans | science: theory and observation in | scientific explanation: 20th century theories
+[abduction](../a/abduction.md) | [Carnap, Rudolf](../c/carnap.md) | [conditionals](../c/conditionals.md) | [confirmation](../c/confirmation.md) | [creationism](../c/creationism.md) | [dispositions](../d/dispositions.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [Goodman, Nelson](../g/goodman.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [laws of nature](../l/laws-of-nature.md) | [Popper, Karl](../p/popper.md) | [probability, interpretations of](../p/probability-interpret.md) | [Quine, Willard Van Orman](../q/quine.md) | [Reichenbach, Hans](../r/reichenbach.md) | [science: theory and observation in](../s/science-theory-observation.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md)
 
 [^hempel-1942]: 1942, “The Function of General Laws in History”, *Journal of Philosophy*, 39(2): 35–48. doi:10.2307/2017635
 
@@ -535,7 +517,7 @@ abduction | Carnap, Rudolf | conditionals | confirmation | creationism | disposi
 
 [^carnap-1963]: –––, 1963, “Replies and Systematic Expositions”, in *The Philosophy of Rudolf Carnap*, P. A. Schilpp (ed.), La Salle, IL: Open Court, 859–1013.
 
-[^carroll-2020]: Carroll, John, 2020, “Laws of Nature”, *Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2020/entries/laws-of-nature/](https://plato.stanford.edu/archives/win2020/entries/laws-of-nature/)>
+[^carroll-2020]: Carroll, John, 2020, “Laws of Nature”, *Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2020/entries/laws-of-nature/](../l/laws-of-nature.md)>
 
 [^cartwright-1983]: Cartwright, Nancy, 1983, *How the Laws of Physics Lie*, Oxford: The Clarendon Press. doi:10.1093/0198247044.001.0001
 
@@ -595,7 +577,7 @@ abduction | Carnap, Rudolf | conditionals | confirmation | creationism | disposi
 
 [^hacking-1967]: Hacking, Ian, 1967, “Slightly More Realistic Personal Probability”, *Philosophy of Science*, 34(4): 311–325. doi:10.1086/288169
 
-[^hajek-2002]: Hajek, A., 2002, “Interpretations of Probability Probability”, *The Stanford Encyclopedia of Philosophy* (Winter 2002 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/probability-interpret/](https://plato.stanford.edu/archives/win2002/entries/probability-interpret/)>.
+[^hajek-2002]: Hajek, A., 2002, “Interpretations of Probability Probability”, *The Stanford Encyclopedia of Philosophy* (Winter 2002 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/probability-interpret/](../p/probability-interpret.md)>.
 
 [^hempel-2009]: –– 2009, “Fifteen Arguments Against Hypothetical Frequentism”, *Erkenntnis*, 70: 211–235.
 
@@ -671,6 +653,6 @@ abduction | Carnap, Rudolf | conditionals | confirmation | creationism | disposi
 
 [^fraassen-1989]: van Fraassen, Bas, 1989, *Laws and Symmetry*, Oxford: Oxford University Press.
 
-[^woodward-1999]: Woodward, James, 1999, “Scientific Explanation”, *Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/scientific-explanation/](https://plato.stanford.edu/archives/win2019/entries/scientific-explanation/)>
+[^woodward-1999]: Woodward, James, 1999, “Scientific Explanation”, *Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/scientific-explanation/](../s/scientific-explanation.md)>
 
-[^woodward-2025]: Woodward, James, and Lauren Ross, 2025, “20th Century Theories of Scientific Explanation”, *Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/scientific-explanation-20th/](https://plato.stanford.edu/archives/win2025/entries/scientific-explanation-20th/)>
+[^woodward-2025]: Woodward, James, and Lauren Ross, 2025, “20th Century Theories of Scientific Explanation”, *Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/scientific-explanation-20th/](../s/scientific-explanation-20th.md)>

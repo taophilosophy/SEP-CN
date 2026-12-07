@@ -1,4 +1,5 @@
 # Goodman’s Aesthetics
+
 **First published Sat May 7, 2005; substantive revision Wed Aug 9, 2017**
 
 *Giovannelli, Alessandro*
@@ -171,25 +172,21 @@ For such metaphysical and epistemological approach to include the arts amongst t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=goodman-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/goodman-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=goodman-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/goodman-aesthetics/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=goodman-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/goodman-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=goodman-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/goodman-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [An International Bibliography of Works by and Selected Works about Nelson Goodman](http://www.hcrc.ed.ac.uk/%7Ejohn/GoodmanBib.html), maintained by John Lee (University of Edinburgh).
+* [An International Bibliography of Works by and Selected Works about Nelson Goodman](http://www.hcrc.ed.ac.uk/%7Ejohn/GoodmanBib.html), maintained by John Lee (University of Edinburgh).
 
 Also, there are 3 supplementary documents in the Summer 2015 archived version of the SEP entry on relativism that are relevant:
 
-- [Projectibility](https://plato.stanford.edu/archives/sum2015/entries/relativism/supplement4.html)
-- [The Cognitive Construction of Reality](https://plato.stanford.edu/archives/sum2015/entries/relativism/supplement6.html)
-- [Relativism and the Constructive Aspects of Perception](https://plato.stanford.edu/archives/sum2015/entries/relativism/supplement1.html)
+* [Projectibility](https://plato.stanford.edu/archives/sum2015/entries/relativism/supplement4.html)
+* [The Cognitive Construction of Reality](https://plato.stanford.edu/archives/sum2015/entries/relativism/supplement6.html)
+* [Relativism and the Constructive Aspects of Perception](https://plato.stanford.edu/archives/sum2015/entries/relativism/supplement1.html)
 
 ## Related Entries
 
-convention | diagrams: and diagrammatical reasoning | induction: problem of | logic: inductive | metaphor | nominalism: in metaphysics | predication | reference | relativism
+[convention](../c/convention.md) | [diagrams: and diagrammatical reasoning](../d/diagrams.md) | [induction: problem of](../i/induction-problem.md) | [logic: inductive](../l/logic-inductive.md) | [metaphor](../m/metaphor.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | predication | [reference](../r/reference.md) | [relativism](../r/relativism.md)
 
 [^goodman-aesthetics-1968a]: 1968a, *Languages of Art: An Approach to a Theory of Symbols*, Indianapolis: The Bobbs-Merrill Company.
 

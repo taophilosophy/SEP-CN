@@ -1,4 +1,5 @@
 # Hans-Georg Gadamer
+
 **First published Mon Mar 3, 2003; substantive revision Tue Nov 17, 2026**
 
 *Malpas, Jeff, Keane, Niall*
@@ -129,22 +130,18 @@ Other works not included in the *Gesammelte Werke* or *Kleine Schriften*:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gadamer). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/gadamer/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=gadamer&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/gadamer/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gadamer" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/gadamer/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=gadamer&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/gadamer/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Gadamer Home Page in German](https://www.rs.tus.ac.jp/makita/gdmhp/gdmhp_d.html) maintained by Etsuro Makita
-- [Gadamer Home Page in Japanese](https://www.rs.tus.ac.jp/makita/gdmhp/gdmhp_j.html) maintained by Etsuro Makita
-- [Gadamer, Hans-Georg](https://www.iep.utm.edu/gadamer/), entry by Lauren Swayne Barthold, in the *Internet Encyclopedia of Philosophy*, J. Fieser and Bradley Dowden (eds.), U. Tennessee/Martin.
-- [Hans-Georg Gadamer](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0281.xml), by Robert Dostal, *Oxford Bibliographies*.
+* [Gadamer Home Page in German](https://www.rs.tus.ac.jp/makita/gdmhp/gdmhp_d.html) maintained by Etsuro Makita
+* [Gadamer Home Page in Japanese](https://www.rs.tus.ac.jp/makita/gdmhp/gdmhp_j.html) maintained by Etsuro Makita
+* [Gadamer, Hans-Georg](https://www.iep.utm.edu/gadamer/), entry by Lauren Swayne Barthold, in the *Internet Encyclopedia of Philosophy*, J. Fieser and Bradley Dowden (eds.), U. Tennessee/Martin.
+* [Hans-Georg Gadamer](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0281.xml), by Robert Dostal, *Oxford Bibliographies*.
 
 ## Related Entries
 
-Gadamer, Hans-Georg: aesthetics | Hartmann, Nicolai | Heidegger, Martin | hermeneutics | Natorp, Paul | phenomenology | understanding
+[Gadamer, Hans-Georg: aesthetics](../g/gadamer-aesthetics.md) | [Hartmann, Nicolai](../n/nicolai-hartmann.md) | [Heidegger, Martin](../h/heidegger.md) | [hermeneutics](../h/hermeneutics.md) | [Natorp, Paul](../n/natorp.md) | [phenomenology](../p/phenomenology.md) | [understanding](../u/understanding.md)
 
 [^an-1997]: An extensive bibliography of Gadamer’s work, compiled by Richard E. Palmer, can be found in Hahn 1997, 555–602; see also Makita 1995.
 

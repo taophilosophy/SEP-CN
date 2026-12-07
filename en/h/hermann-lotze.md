@@ -1,4 +1,5 @@
 # Hermann Lotze
+
 **First published Wed Jan 12, 2005; substantive revision Tue Nov 12, 2024**
 
 *Sullivan, David*
@@ -7,27 +8,27 @@ Rudolph *Hermann* Lotze (1817–1881) mediated the transition from the exuberanc
 
 ## 1. Brief Chronology
 
-- 1817, born 21 May at Bautzen, in Saxony
-- 1819, family moves to Zittau, near Bohemia. While attending the humanistic *Gymnasium* [secondary school] there, Lotze pens a youthful Romantic novel, *Die Deutschen* [*The Germans*]
-- 1834, begins university studies in medicine and philosophy at Leipzig and, while enrolled, makes the acquaintance of Fechner
-- 1837, Lotze’s philosophy teacher, C. H. Weiße (1801–1866) gives an academic address calling for greater attention to be paid to the philosophy of Kant
-- 1838, achieves dual degrees in medicine and philosophy from Leipzig
-- 1839, first practices, then teaches medicine at Leipzig
-- 1840, Lotze’s *Habilitationsschrift* [second dissertation], *De summis continuorum* (on infinite series), accepted at Leipzig, and publication of his *Gedichte* [*Poetry*]
-- 1841, the first or “lesser” *Metaphysics* published
-- 1843, the first or “lesser” *Logic* published
-- 1844, becomes the successor to Herbart at Göttingen
-- 1852, *Medical Psychology* published
-- 1854, *Materialismusstreit* [“the materialism controversy”] at Göttingen
-- 1857, *Polemical Writings* published, including his reply to the younger Fichte, and Lotze translates Sophocles’ *Antigone* into Latin
-- 1868, *History of Aesthetics in Germany* published
-- 1874, the second or “greater” *Logic* published
-- 1876, made Privy Counselor under Bismarck’s *Reich*
-- 1879, the second or “greater” *Metaphysics* published
-- 1880, accepts offer, conveyed by Zeller, to move to university at Berlin
-- 1881, dies 1 July in Berlin and, later, buried beside his wife in Göttingen
-- 1882ff, *dictata* of his lectures on various subjects published (the so-called “*Grundzüge*”)
-- 1885–91, an edition, in four volumes, of his *Kleine Schriften* [*Lesser Writings*] appears
+* 1817, born 21 May at Bautzen, in Saxony
+* 1819, family moves to Zittau, near Bohemia. While attending the humanistic *Gymnasium* [secondary school] there, Lotze pens a youthful Romantic novel, *Die Deutschen* [*The Germans*]
+* 1834, begins university studies in medicine and philosophy at Leipzig and, while enrolled, makes the acquaintance of Fechner
+* 1837, Lotze’s philosophy teacher, C. H. Weiße (1801–1866) gives an academic address calling for greater attention to be paid to the philosophy of Kant
+* 1838, achieves dual degrees in medicine and philosophy from Leipzig
+* 1839, first practices, then teaches medicine at Leipzig
+* 1840, Lotze’s *Habilitationsschrift* [second dissertation], *De summis continuorum* (on infinite series), accepted at Leipzig, and publication of his *Gedichte* [*Poetry*]
+* 1841, the first or “lesser” *Metaphysics* published
+* 1843, the first or “lesser” *Logic* published
+* 1844, becomes the successor to Herbart at Göttingen
+* 1852, *Medical Psychology* published
+* 1854, *Materialismusstreit* [“the materialism controversy”] at Göttingen
+* 1857, *Polemical Writings* published, including his reply to the younger Fichte, and Lotze translates Sophocles’ *Antigone* into Latin
+* 1868, *History of Aesthetics in Germany* published
+* 1874, the second or “greater” *Logic* published
+* 1876, made Privy Counselor under Bismarck’s *Reich*
+* 1879, the second or “greater” *Metaphysics* published
+* 1880, accepts offer, conveyed by Zeller, to move to university at Berlin
+* 1881, dies 1 July in Berlin and, later, buried beside his wife in Göttingen
+* 1882ff, *dictata* of his lectures on various subjects published (the so-called “*Grundzüge*”)
+* 1885–91, an edition, in four volumes, of his *Kleine Schriften* [*Lesser Writings*] appears
 
 ## 2. Preface
 
@@ -94,13 +95,13 @@ Panpsychism is widely taken to provide a possible answer to the mind-body proble
 First of all, almost all of the quotations typically drawn from the *Mikrokosmus* in support of panpsychism are actually phrased in the form of *questions* (and not assertions), *viz.*
 
 > If we cannot account for the appearance of a mental state [*geistigen Zustandes*] by those properties in virtue of which we call matter matter, what hinders us from supposing that besides those properties there is a store of inner life which usually escapes our attention, and finds no other opportunity of manifestation than in what we call mental life [*geistiges Lebens*]? (*Micro*, I, p. 150)
-
+>
 > Why, in opposition to matter as an ever dead substance, should all mental activity [*geistiges Regsamkeit*] be condensed into the special nature of a soul [*Seele*], destitute on its side of the properties by means of which the physical elements make themselves of account in Nature? (ibid.)
-
+>
 > Might not the visible substance have directly a double life, appearing outwardly as matter, and as such manifesting no property other than those mechanical ones with which we are familiar, – internally on the other hand moved mentally [*geistig bewegt*], aware of the changes in its states, and accompanying with efforts the activity, whose general subjection to law it is certainly not in its power arbitrarily to alter? (ibid.)
-
+>
 > Have things by their motions, while themselves destitute of enjoyment, only to minister to souls [*Seelen*] as mere stimuli to this mental life [*innerlichen Leben*]? (*Micro*, I, p. 353)
-
+>
 > Has the one half of creation, that which we comprise under the name of the material world, no function whatever save that of serving the other half, the realm of mind [*des Reiches des Geister*], and are we justified in longing to find the lustre of sense [*Sinnlichkeit*] in that also whence we seem always to derive it? (ibid.)
 
 In the *Mikrokosmus*, Lotze emphasizes that panpsychism is strongly motivated from the impetus to counter, in some fashion, the excesses of materialism. But this very “justification,” he comments, is simultaneously “the source of the barrenness of this view” (*Micro*, I, p. 151): we don’t like materialism, so we appeal to panpsychism, adopting the counter-hypothesis that simply “ascribes to matter a secret mental life” (ibid.). But why in the world ought we do that?
@@ -310,7 +311,7 @@ Likewise, Lotze’s contributions to the topic of polygenesism, with its obvious
 Du Bois practices modernist collage, invariably beginning each chapter of his work with an excerpt of lyric, drama or poetry, combined with bars of musical notation from what he dubs “the Sorrow Songs.” Through this simple act of ostension, Du Bois directly posits the cultural parity of European American and African American culture, even as he is at pains to voice his revolutionary assertion:
 
 > We the darker ones come even now not altogether empty-handed:… here is no true American music but the wild sweet melodies of the Negro slave; the American fairy tales and folk-lore are Indian and African;… Will America be poorer if she replace… her vulgar music with the soul of the Sorrow Songs? (Du Bois, 1903, pp. 11–12)[^du-1903].
-
+>
 > Little of beauty has America given the world save the rude grandeur God himself stamped on her bosom; the human spirit in this new world has expressed itself in vigor and ingenuity rather than in beauty. And so by fateful chance the Negro folk-song—the rhythmic cry of the slave—stands to-day not simply as the sole American music, but as the most beautiful expression of human experience born this side the seas. It has been neglected, it has been, and is, half despised, and above all it has been persistently mistaken and misunderstood; but notwithstanding, it still remains as the singular spiritual heritage of the nation and the greatest gift of the Negro people (Ibid., p. 251).
 
 African Americans had contributed mightily in the realm of art but little, to date, in thought or politics, for the obvious reasons. But Lotze provided a metaphysical basis for equalizing and explaining such contributions to human culture: as noted above, for Lotze, the human soul (or human consciousness) is equally cognition, emotion, and volition. Descartes was wrong: we are not just thinking things, but also feeling and willing things.
@@ -380,7 +381,7 @@ If this entry has verged, at times, on the merely doxagraphic, then, with the as
 ### Primary Literature in English
 
 | *Log* | *Logic, in three books: of Thought, of Investigation, and of Knowledge* (1874), ed. and trans. B. Bosanquet, Oxford: Clarendon Press, 1884; 2nd edition, 1887. |
-| --- | --- |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | *Met* | *Metaphysics, in three books: Ontology, Cosmology, and Psychology* (1879), ed. and trans. B. Bosanquet, Oxford: Clarendon Press, 1884; 2nd edition, 1887. |
 | *Micro* | *Microcosmus: An Essay Concerning Man and His Relation to the World* (1856–58, 1858–64), trans. E. Hamilton and E. E. C. Jones, Edinburgh: T. & T. Clark, 1885; 4th edition, 1899. |
 | *OutLog* | *Outlines of Logic and of Encyclopedia of Philosophy*, ed. and trans. G. T. Ladd, Boston, MA: Ginn & Co., 1887. |
@@ -394,20 +395,16 @@ If this entry has verged, at times, on the merely doxagraphic, then, with the as
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hermann-lotze). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hermann-lotze/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hermann-lotze&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hermann-lotze/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hermann-lotze" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hermann-lotze/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hermann-lotze&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hermann-lotze/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Wikipedia entry on Lotze](http://en.wikipedia.org/wiki/Rudolf_Hermann_Lotze) [incorporating material from the 1911 *Encyclopedia Britænnica* entry]
-- [Martin Luther King’s final examination answers for DeWolf’s course on *Personalism*](https://okra.stanford.edu/transcription/document_images/Vol02Scans/110_Jan-1952_Final%20Exam%20Answers,%20Personalism.pdf) [PDF]
+* [Wikipedia entry on Lotze](http://en.wikipedia.org/wiki/Rudolf_Hermann_Lotze) [incorporating material from the 1911 *Encyclopedia Britænnica* entry]
+* [Martin Luther King’s final examination answers for DeWolf’s course on *Personalism*](https://okra.stanford.edu/transcription/document_images/Vol02Scans/110_Jan-1952_Final%20Exam%20Answers,%20Personalism.pdf) [PDF]
 
 ## Related Entries
 
-action-based theories of perception | analysis | Bosanquet, Bernard | Bradley, Francis Herbert | Cassirer, Ernst | Fechner, Gustav Theodor | Frege, Gottlob | geometry: in the 19th century | Green, Thomas Hill | Heidegger, Martin | Helmholtz, Hermann von | Husserl, Edmund | James, William | Jones, Emily Elizabeth Constance | Kant, Immanuel: aesthetics and teleology | Lange, Friedrich Albert | neo-Kantianism | Nietzsche, Friedrich | panpsychism | personalism | physicalism | Royce, Josiah | Santayana, George | skepticism | Stumpf, Carl | value theory | Ward, James | Windelband, Wilhelm
+[action-based theories of perception](../a/action-perception.md) | [analysis](../a/analysis.md) | [Bosanquet, Bernard](../b/bosanquet.md) | [Bradley, Francis Herbert](../b/bradley.md) | [Cassirer, Ernst](../c/cassirer.md) | [Fechner, Gustav Theodor](../f/fechner.md) | [Frege, Gottlob](../f/frege.md) | [geometry: in the 19th century](../g/geometry-19th.md) | [Green, Thomas Hill](../g/green.md) | [Heidegger, Martin](../h/heidegger.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Husserl, Edmund](../h/husserl.md) | [James, William](../j/james.md) | [Jones, Emily Elizabeth Constance](../e/emily-elizabeth-constance-jones.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Lange, Friedrich Albert](../f/friedrich-lange.md) | [neo-Kantianism](../n/neo-kantianism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [panpsychism](../p/panpsychism.md) | [personalism](../p/personalism.md) | [physicalism](../p/physicalism.md) | [Royce, Josiah](../r/royce.md) | [Santayana, George](../s/santayana.md) | [skepticism](../s/skepticism.md) | [Stumpf, Carl](../s/stumpf.md) | [value theory](../v/value-theory.md) | [Ward, James](../j/james-ward.md) | [Windelband, Wilhelm](../w/wilhelm-windelband.md)
 
 [^allard-2005]: Allard, J. W., 2005, *The Logical Foundations of Bradley’s Metaphysics*, Cambridge: Cambridge University Press.
 

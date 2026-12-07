@@ -1,4 +1,5 @@
 # Solomon Ibn Gabirol [Avicebron]
+
 **First published Thu Sep 23, 2010**
 
 *Pessin, Sarah*
@@ -104,10 +105,10 @@ In addition to identifying Will with Wisdom, Ibn Gabirol also identifies Will wi
 Here, we may speak of a revised Neoplatonic cosmos in which principles of form, matter and Will (if we are to think of that as something separate from God's Essence) emerge “between” God and the principle of Intellect (the principle which follows directly upon God in standard chartings of the Neoplatonic cosmos):
 
 | Standard Neoplatonic talk of the “first reality” after God | Gabirolean Neoplatonic talk of the “first realities” after God |
-| --- | --- |
+| ---------------------------------------------------------- | -------------------------------------------------------------- |
 | 1. One/God | 1. God |
 | 2. Intellect | 2–4. Pure Matter, Pure Form, Will/Wisdom/Word [leaving undecided the relationship between all of these and the relationship between all of these and God] |
-|   | 5. Intellect |
+| | 5. Intellect |
 
 In Ibn Gabirol's cosmology, Intellect is highlighted as the first created being, as the Divine Glory (*Kavod*),[^note-25] and as the first occurrence of “form in matter” composition (see *Fons Vitae* 5.10, p. 274, line 19; 5.11, p. 277, line 4; for the related idea that God creates *esse* in a composite way out of matter and form, cf. *Fons Vitae* 5.40, p. 329, line 4). At times, Ibn Gabirol emphasizes that this matter is pre-existent (that it does not have existence on its own without form), and at times, he can be taken, on the contrary, as emphasizing the “*per se existens*” nature of matter (as for example in his very definition of matter at *Fons Vitae* 1.10, p. 13, lines 15–17 and 5.22, p. 298, lines 13–7). While the precise meaning of Ibn Gabirol's idea is open for interpretation, Schlanger suggests that matter *per se* exists for Ibn Gabirol only as an idea in the mind of God, and not as an actual reality prior to Intellect (see Schlanger 1968, p. 294)[^schlanger-1968]. In this vein, we may note Ibn Gairol's claim that the existence (*esse*) of matter is in the wisdom of God (*Fons Vitae* 5.10, p. 275).
 
@@ -223,23 +224,19 @@ Aside from Ibn Gabirol's technical prowess as a poet, it is worth noting that Ib
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-gabirol). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ibn-gabirol/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ibn-gabirol&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/ibn-gabirol/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-gabirol" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-gabirol/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-gabirol&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/ibn-gabirol/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ibn Gabirol](http://www.jewishencyclopedia.com/view.jsp?artid=17&letter=I), *Jewish Encyclopedia* entry.
-- [Selected Religious Poems of Solomon ibn Gabirol](http://www.sacred-texts.com/jud/sig/index.htm), translated by Israel Zangwill.
-- [Excerpt from *The Kingly Crown*, Section One](http://www.jewishvirtuallibrary.org/jsource/biography/Gabirol.html), in English translation.
-- [Google Timeline](http://www.google.com/search?q=ibn+gabirol&ie=utf-8&oe=utf-8&aq=t&rls=org.mozilla:en-US:official&client=firefox-a#q=ibn+gabirol&hl=en&client=firefox-a&hs=Jgj&rls=org.mozilla:en-US:official&prmd=ivb&tbs=tl:1&tbo=u&ei=Y1GWTKEoiPqwA9bevcAK&sa=X&oi=timeline_result&ct=title&resnum=11&ved=0CFcQ5wIwCg&fp=7b3e9e0669ddb0a1).
-- [Shelomo Ibn Gabirol](http://www.pen.org/nonfiction/shelomo-ibn-gabirol-102122-c-105758), short literary biography at pen.org.
+* [Ibn Gabirol](http://www.jewishencyclopedia.com/view.jsp?artid=17&letter=I), *Jewish Encyclopedia* entry.
+* [Selected Religious Poems of Solomon ibn Gabirol](http://www.sacred-texts.com/jud/sig/index.htm), translated by Israel Zangwill.
+* [Excerpt from *The Kingly Crown*, Section One](http://www.jewishvirtuallibrary.org/jsource/biography/Gabirol.html), in English translation.
+* [Google Timeline](http://www.google.com/search?q=ibn+gabirol&ie=utf-8&oe=utf-8&aq=t&rls=org.mozilla:en-US:official&client=firefox-a#q=ibn+gabirol&hl=en&client=firefox-a&hs=Jgj&rls=org.mozilla:en-US:official&prmd=ivb&tbs=tl:1&tbo=u&ei=Y1GWTKEoiPqwA9bevcAK&sa=X&oi=timeline_result&ct=title&resnum=11&ved=0CFcQ5wIwCg&fp=7b3e9e0669ddb0a1).
+* [Shelomo Ibn Gabirol](http://www.pen.org/nonfiction/shelomo-ibn-gabirol-102122-c-105758), short literary biography at pen.org.
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought | Aristotle | *binarium famosissimum* [= most famous pair] | Maimonides: the influence of Islamic thought on | Plotinus | Theology of Aristotle
+[Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought](../a/arabic-islamic-judaic.md) | [Aristotle](../a/aristotle.md) | [*binarium famosissimum* \[= most famous pair\]](../b/binarium.md) | [Maimonides: the influence of Islamic thought on](../m/maimonides-islamic.md) | [Plotinus](../p/plotinus.md) | [Theology of Aristotle](../t/theology-aristotle.md)
 
 ## Notes（原文脚注）
 
@@ -419,7 +416,7 @@ Arabic and Islamic Philosophy, historical and methodological topics in: Greek so
 
 [^gluck-2003]: Gluck, Andrew. 2003. *The Kingly Crown, Keter Malkhut*, translation and notes by Bernard Lewis. Indiana: University of Notre Dame.
 
-[^gracia-2010]: Gracia and Newton. 2010. “Medieval Theories of the Categories,” *The Stanford Encyclopedia of Philosophy* (Summer 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/medieval-categories/](https://plato.stanford.edu/archives/sum2010/entries/medieval-categories/)>.
+[^gracia-2010]: Gracia and Newton. 2010. “Medieval Theories of the Categories,” *The Stanford Encyclopedia of Philosophy* (Summer 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/medieval-categories/](../m/medieval-categories.md)>.
 
 [^guttmann-1973]: Guttmann, Julius. 1973. *Philosophies of Judaism: A History of Jewish Philosophy from Biblical Times to Franz Rosenzweig*. New York: Schocken Books.
 
@@ -459,7 +456,7 @@ Arabic and Islamic Philosophy, historical and methodological topics in: Greek so
 
 [^pessin-2005a]: –––. 2005a. “The Manifest Image: Revealing the Hidden in Halevi, Saadya and Gabirol,” in *History of Platonism: Plato Redivivus*, edited by John Finamore and Robert Berchman, pp. 253–270. New Orleans: University Press of the South.
 
-[^pessin-2005b]: –––. 2005b. “The Influence of Islamic Thought on Maimonides,” *The Stanford Encyclopedia of Philosophy* (Fall 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2005/entries/maimonides-islamic/](https://plato.stanford.edu/archives/fall2005/entries/maimonides-islamic/)>.
+[^pessin-2005b]: –––. 2005b. “The Influence of Islamic Thought on Maimonides,” *The Stanford Encyclopedia of Philosophy* (Fall 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2005/entries/maimonides-islamic/](../m/maimonides-islamic.md)>.
 
 [^pessin-2009]: –––. 2009. “Matter, Form and the Corporeal World,” in *The Cambridge History of Jewish Philosophy: From Antiquity to the Seventeenth Century*, edited by Tamar Rudavsky and Steven Nadler, pp. 269–301. Cambridge: Cambridge University Press.
 

@@ -1,4 +1,5 @@
 # Hugo Grotius
+
 **First published Fri Dec 16, 2005; substantive revision Fri Jan 8, 2021**
 
 *Miller, Jon*
@@ -199,19 +200,15 @@ N.B.: In addition to the following (which emphasizes English-language literature
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grotius). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/grotius/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=grotius&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/grotius/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grotius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/grotius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=grotius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/grotius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Briefwisseling van Hugo Grotius](https://www.historici.nl/Onderzoek/Projecten/BrievenVanHugoDeGroot1594-1645) (in Dutch). A very useful website on Grotius’ correspondence—including a searchable index of all the names in it, maintained at the Instituut voor Nederlandse Geschiedenis.
+* [Briefwisseling van Hugo Grotius](https://www.historici.nl/Onderzoek/Projecten/BrievenVanHugoDeGroot1594-1645) (in Dutch). A very useful website on Grotius’ correspondence—including a searchable index of all the names in it, maintained at the Instituut voor Nederlandse Geschiedenis.
 
 ## Related Entries
 
-Aquinas, Thomas | ethics: natural law tradition | Leibniz, Gottfried Wilhelm: ethics | lying and deception: definition of | political philosophy: medieval | Pufendorf, Samuel Freiherr von | territorial rights and justice | war
+[Aquinas, Thomas](../a/aquinas.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [Leibniz, Gottfried Wilhelm: ethics](../l/leibniz-ethics.md) | [lying and deception: definition of](../l/lying-definition.md) | [political philosophy: medieval](../m/medieval-political.md) | [Pufendorf, Samuel Freiherr von](../p/pufendorf.md) | [territorial rights and justice](../t/territorial-rights.md) | [war](../w/war.md)
 
 [^this-1950]: N.B.: This is but a small selection of Grotius’ more important works. For a more complete catalogue, see ter Meulen and Diermanse (1950).
 

@@ -1,4 +1,5 @@
 # Heinrich Rickert
+
 **First published Wed Jul 24, 2013; substantive revision Fri May 29, 2026**
 
 *Staiti, Andrea, Oliva, Luca*
@@ -102,7 +103,7 @@ While Rickert does not believe that significant progress in the historical scien
 Rickert’s first attempt to articulate a timelessly valid system of values can be found in his paper *On the System of Values* (Rickert 1913). The position developed here was eventually recast and schematized visually in the first (and only) volume of his *System of Philosophy* (Rickert 1921b). Rickert begins his inquiry by describing different kinds of *goods*, that is, concrete objects related to values. His intent is to read off the objectively valid values from concrete classes of goods. The human creation of goods related to values follows a general impulse towards “completion” (*Vollendung*), which can be best described as the attainment of a certain goal. Moreover, each realization of values in a good can be understood as the work on a certain ‘content’, which receives a value-related form. Such content can be interpreted as a *whole* consisting of *parts*. Starting from these abstract distinctions, Rickert identifies three domains of goods, that of the “uncompletable (*unendlich*) totality”, that of “fully completed (*voll-endlich*) particularity” and that which synthesizes the two in a “fully completed totality” (Rickert 1913, 302). To each of these domains of goods Rickert assigns a temporal dimension, such that the goods of un-ending totality are goods of the future, those of fully completed particularity are goods of the present and those of fully completed totality are goods of eternity. A further overarching distinction, however, cuts across these three domains of goods, thus giving as a result *six domains*: the distinction between *contemplation and activity*, whose parallel categories of objects are “thing” and “person”. After fleshing out this general scheme Rickert fills in the six domains with actual values and the corresponding cultural activities according to the following schema (Rickert 1921b, annex):
 
 > | *Goods*: asocial matters (*Sachen*) *Subjective Comportment*: monistic contemplation *Form*: encompassing | Stages of completeness | *Goods*: social persons *Subjective Comportment*: pluralistic activity *Form*: pervading |
-> | --- | --- | --- |
+> | --------------------------------------------------------------------------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------------- |
 > | Domain of Logic (1) *Value*: truth *Good*: science *Subjective Comportment*: judgment *Worldview*: intellectualism | FIRST STAGE Un-completable totality Goods of the future | Domain of Ethics (4) *Value*: morality (*Sittlichkeit*) *Good*: community of free people *Subjective Comportment*: autonomous action *Worldview*: moralism (*Moralismus*) |
 > | Domain of Aesthetics (2) *Value*: beauty *Good*: art *Subjective Comportment*: intuition (*anschauen*) *Worldview*: aestheticism | SECOND STAGE Fully completed particularity Goods of the present | Domain of Erotics (5) *Value*: happiness (*Glück*) *Good*: loving community *Subjective Comportment*: inclination—devotion (*Hingabe*) *Worldview*: eudaemonism |
 > | System of Philosophy (8) Comprehensive theory of worldviews | INTERMEDIATE STAGE Immanent syntheses | Love between man and woman (7) *Worldview*: eroticism |
@@ -160,11 +161,7 @@ Rickert’s ontology contemplates four “kinds of being (*Seinsarten*) of the w
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heinrich-rickert). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/heinrich-rickert/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=heinrich-rickert&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/heinrich-rickert/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heinrich-rickert" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/heinrich-rickert/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=heinrich-rickert&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/heinrich-rickert/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -172,7 +169,7 @@ Rickert’s ontology contemplates four “kinds of being (*Seinsarten*) of the w
 
 ## Related Entries
 
-*a priori* justification and knowledge | Cohen, Hermann | Dilthey, Wilhelm | Husserl, Edmund | Kant, Immanuel | Natorp, Paul | neo-Kantianism | transcendental arguments | value theory
+[*a priori* justification and knowledge](../a/apriori.md) | [Cohen, Hermann](../c/cohen.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [Husserl, Edmund](../h/husserl.md) | [Kant, Immanuel](../k/kant.md) | [Natorp, Paul](../n/natorp.md) | [neo-Kantianism](../n/neo-kantianism.md) | [transcendental arguments](../t/transcendental-arguments.md) | [value theory](../v/value-theory.md)
 
 ### Acknowledgments
 

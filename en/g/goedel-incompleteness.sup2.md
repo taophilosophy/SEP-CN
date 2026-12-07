@@ -2,7 +2,7 @@
 
 > （《goedel-incompleteness》词条补充材料，源：plato.stanford.edu/entries/goedel-incompleteness/sup2.html）
 
-#### Supplement to Gödel’s Incompleteness Theorems
+## Supplement to Gödel’s Incompleteness Theorems
 
 ## Supplement: The Diagonalization Lemma
 

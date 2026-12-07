@@ -2,7 +2,7 @@
 
 > （《hare》词条补充材料，源：plato.stanford.edu/entries/hare/supplement.html）
 
-#### Supplement to Richard Mervyn Hare
+## Supplement to Richard Mervyn Hare
 
 ## Hare’s “An Essay in Monism”
 

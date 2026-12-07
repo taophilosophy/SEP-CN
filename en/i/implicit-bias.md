@@ -1,4 +1,5 @@
 # Implicit Bias
+
 **First published Thu Feb 26, 2015; substantive revision Wed Jul 31, 2019**
 
 *Brownstein, Michael*
@@ -283,28 +284,24 @@ As with all of the above, questions in theoretical ethics about moral responsibi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=implicit-bias). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/implicit-bias/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=implicit-bias&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/implicit-bias/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=implicit-bias" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/implicit-bias/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=implicit-bias&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/implicit-bias/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hermanson, S., 2018, “Rethinking Implicit Bias: I want my money back,” [[available online](https://leiterreports.typepad.com/blog/2018/04/sean-hermanson-rethinking-implicit-bias-i-want-my-money-back.html)].
-- Jussim, L., 2018, “Comment on Hermanson, S., 2018, Rethinking Implicit Bias: I want my money back,” [[available online](https://leiterreports.typepad.com/blog/2018/04/sean-hermanson-rethinking-implicit-bias-i-want-my-money-back.html#comment-6a00d8341c2e6353ef01b8d2e82e04970c)].
-- [Project Implicit](http://projectimplicit.net/) (homepage of the IAT)
-- [Climate for Women and Underrepresented Groups at Rutgers](http://philosophy.rutgers.edu/climate/)
-- [MAP](http://www.mapforthegap.com/) (Minorities and Philosophy)
-- [Active Bystander Strategies](http://web.mit.edu/bystanders/strategies/)
-- [Tutorials for Change—Gender Schemas and Science](http://www.hunter.cuny.edu/gendertutorial/)
-- [The Gender Equity Project](http://www.hunter.cuny.edu/genderequity/)
-- [Philosophy of Brains Roundtable on the IAT](http://philosophyofbrains.com/2017/01/17/how-can-we-measure-implicit-bias-a-brains-blog-roundtable.aspx)
-- [Peanut Butter, Jelly and Racism](https://www.nytimes.com/video/us/100000004818663/peanut-butter-jelly-and-racism.html?src=vidm), New York Times video article on implicit bias, Saleem Reshamwala, December 16, 2016.
+* Hermanson, S., 2018, “Rethinking Implicit Bias: I want my money back,” [[available online](https://leiterreports.typepad.com/blog/2018/04/sean-hermanson-rethinking-implicit-bias-i-want-my-money-back.html)].
+* Jussim, L., 2018, “Comment on Hermanson, S., 2018, Rethinking Implicit Bias: I want my money back,” [[available online](https://leiterreports.typepad.com/blog/2018/04/sean-hermanson-rethinking-implicit-bias-i-want-my-money-back.html#comment-6a00d8341c2e6353ef01b8d2e82e04970c)].
+* [Project Implicit](http://projectimplicit.net/) (homepage of the IAT)
+* [Climate for Women and Underrepresented Groups at Rutgers](http://philosophy.rutgers.edu/climate/)
+* [MAP](http://www.mapforthegap.com/) (Minorities and Philosophy)
+* [Active Bystander Strategies](http://web.mit.edu/bystanders/strategies/)
+* [Tutorials for Change—Gender Schemas and Science](http://www.hunter.cuny.edu/gendertutorial/)
+* [The Gender Equity Project](http://www.hunter.cuny.edu/genderequity/)
+* [Philosophy of Brains Roundtable on the IAT](http://philosophyofbrains.com/2017/01/17/how-can-we-measure-implicit-bias-a-brains-blog-roundtable.aspx)
+* [Peanut Butter, Jelly and Racism](https://www.nytimes.com/video/us/100000004818663/peanut-butter-jelly-and-racism.html?src=vidm), New York Times video article on implicit bias, Saleem Reshamwala, December 16, 2016.
 
 ## Related Entries
 
-belief | cognitive science | feminist philosophy, interventions: moral psychology | feminist philosophy, interventions: social epistemology | moral responsibility | race | self-knowledge
+[belief](../b/belief.md) | [cognitive science](../c/cognitive-science.md) | [feminist philosophy, interventions: moral psychology](../f/feminism-moralpsych.md) | [feminist philosophy, interventions: social epistemology](../f/feminist-social-epistemology.md) | [moral responsibility](../m/moral-responsibility.md) | [race](../r/race.md) | [self-knowledge](../s/self-knowledge.md)
 
 ### Acknowledgments
 
@@ -616,7 +613,7 @@ Many thanks to Yarrow Dunham, Jules Holroyd, Bryce Huebner, Daniel Kelly, Calvin
 
 [^gollwitzer-2006]: Gollwitzer, P. & P. Sheeran, 2006, “Implementation intentions and goal achievement: A meta-analysis of effects and processes”, in *Advances in experimental social psychology*, M. Zanna (ed.), Academic Press, pp. 69–119.
 
-[^grasswick-2013]: Grasswick, H., 2013, “Feminist Social Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Spring 2013 edition), E. Zalta (ed.), <[https://plato.stanford.edu/archives/spr2013/entries/feminist-social-epistemology/](https://plato.stanford.edu/archives/spr2013/entries/feminist-social-epistemology/)>.
+[^grasswick-2013]: Grasswick, H., 2013, “Feminist Social Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Spring 2013 edition), E. Zalta (ed.), <[https://plato.stanford.edu/archives/spr2013/entries/feminist-social-epistemology/](../f/feminist-social-epistemology.md)>.
 
 [^green-2007]: Green, A., D. Carney, D. Pallin, L. Ngo, K. Raymond, L. Lezzoni, & M. Banaji, 2007, “Implicit bias among physicians and its prediction of thrombolysis decisions for black and white patients”, *Journal of General Internal Medicine*, 22: 1231–1238.
 
@@ -918,7 +915,7 @@ Many thanks to Yarrow Dunham, Jules Holroyd, Bryce Huebner, Daniel Kelly, Calvin
 
 [^schwitzgebel-2002]: Schwitzgebel, E., 2002, “A Phenomenal, Dispositional Account of Belief”, *Nous*, 36: 249–275.
 
-[^schwitzgebel-2006]: –––, 2006/2010, “Belief”, *The Stanford Encyclopedia of Philosophy*, (Winter 2010 edition), E. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/belief/](https://plato.stanford.edu/archives/win2010/entries/belief/)>
+[^schwitzgebel-2006]: –––, 2006/2010, “Belief”, *The Stanford Encyclopedia of Philosophy*, (Winter 2010 edition), E. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/belief/](../b/belief.md)>
 
 [^schwitzgebel-2010]: –––, 2010, “Acting contrary to our professed beliefs, or the gulf between occurrent judgment and dispositional belief”, *Pacific Philosophical Quarterly*, 91: 531–553.
 

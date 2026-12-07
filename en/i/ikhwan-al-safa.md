@@ -1,4 +1,5 @@
 # Ikhwān al-Safā’
+
 **First published Tue Apr 22, 2008; substantive revision Fri Aug 29, 2025**
 
 *Baffioni, Carmela*
@@ -179,22 +180,18 @@ De Vaulx d’Arcy also approached the encyclopedia from a radically new perspect
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ikhwan-al-safa). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ikhwan-al-safa/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ikhwan-al-safa&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ikhwan-al-safa/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ikhwan-al-safa" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ikhwan-al-safa/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ikhwan-al-safa&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ikhwan-al-safa/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Islamic Philosophy Online](http://www.muslimphilosophy.com/)
-- [Ikhwān al-Safā’](http://www.muslimphilosophy.com/ip/rep/H051), entry by Ian R. Netton, in *Routledge Encyclopedia of Philosophy*.
-- [Ikhwān al-Safā’](http://www.iep.utm.edu/i/ikhwan.htm), entry by Diana Steigerwald in the *Internet Encyclopedia of Philosophy*
-- [The Rasail Ikhwan as-Safa](http://www.ismaili.net/histoire/history04/history428.html), at Ismaili.NET
+* [Islamic Philosophy Online](http://www.muslimphilosophy.com/)
+* [Ikhwān al-Safā’](http://www.muslimphilosophy.com/ip/rep/H051), entry by Ian R. Netton, in *Routledge Encyclopedia of Philosophy*.
+* [Ikhwān al-Safā’](http://www.iep.utm.edu/i/ikhwan.htm), entry by Diana Steigerwald in the *Internet Encyclopedia of Philosophy*
+* [The Rasail Ikhwan as-Safa](http://www.ismaili.net/histoire/history04/history428.html), at Ismaili.NET
 
 ## Related Entries
 
-al-Farabi | al-Kindi | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Arabic and Islamic Philosophy, disciplines in: philosophy of mathematics | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Arabic and Islamic Philosophy, special topics in: mysticism | creation and conservation | Neoplatonism | Pythagoreanism | soul, ancient theories of
+[al-Farabi](../a/al-farabi.md) | [al-Kindi](../a/al-kindi.md) | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Arabic and Islamic Philosophy, disciplines in: philosophy of mathematics](../a/arabic-islamic-phil-math.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Arabic and Islamic Philosophy, special topics in: mysticism](../a/arabic-islamic-mysticism.md) | [creation and conservation](../c/creation-conservation.md) | [Neoplatonism](../n/neoplatonism.md) | [Pythagoreanism](../p/pythagoreanism.md) | [soul, ancient theories of](../a/ancient-soul.md)
 
 [^kitāb-2011]: *Kitāb al-Maqālīd al-Malakūtiyya (The Book of the Keys to the Kingdom) by Abū Yaʿqūb Isḥāq b. Ahmad al-Sijistānī (d. after 361/971)*, 2011/1432 H., Ismail K. Poonawala (ed.), Tunis: Dār al-Ġarb al-Islāmī.
 

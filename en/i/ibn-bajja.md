@@ -1,4 +1,5 @@
 # Ibn Bâjja [Avempace]
+
 **First published Fri Sep 28, 2007; substantive revision Mon Oct 26, 2026**
 
 *Montada, Josep Puig*
@@ -39,13 +40,13 @@ Ibn al-Imam and Avempace were friends for years; we have several letters that Av
 
 Avempace’s works are mainly preserved in following manuscripts:
 
-- Oxford Bodleian, Pococke 206,
-- Berlin, Ahlwardt 5060 WE87 (now Kraków, Biblioteka Jagiellonska),
-- Tashkent, 2385/92,
-- Escorial, Derenbourg 612,
-- Cairo, Dar al-kutub, Akhlaq 290,
-- Istanbul, Carullah 1279,
-- Ankara, Library of the Faculty of History and Geography, Ismail Saib I 1696 (Taylor 1982)[^taylor-1982].
+* Oxford Bodleian, Pococke 206,
+* Berlin, Ahlwardt 5060 WE87 (now Kraków, Biblioteka Jagiellonska),
+* Tashkent, 2385/92,
+* Escorial, Derenbourg 612,
+* Cairo, Dar al-kutub, Akhlaq 290,
+* Istanbul, Carullah 1279,
+* Ankara, Library of the Faculty of History and Geography, Ismail Saib I 1696 (Taylor 1982)[^taylor-1982].
 
 The copyist of manuscript Pococke 206 wrote on folio 120a that he copied his text from an original that included the handwriting of Ibn al-Imam. “The vizier finished the reading of this section under him [Avempace] on the 15ᵗʰ of Ramadan 530” (June 17, 1136) and the place was Seville (*I*B-coll-alawi: 87). Ibn al-Imam was governor (*‛amil*) of the town and in charge of the poll-tax, the copyist added.
 
@@ -487,20 +488,16 @@ For more information on Aristotle’s on the Soul in the Arabic tradition see th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-bajja). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ibn-bajja/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ibn-bajja&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ibn-bajja/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-bajja" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-bajja/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-bajja&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ibn-bajja/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Averroes Database](http://www.thomasinstitut.uni-koeln.de/averroes-database.html), at the Thomas-Institut, Cologne
-- [Islamic Philosophy Online](http://www.muslimphilosophy.com/)
+* [Averroes Database](http://www.thomasinstitut.uni-koeln.de/averroes-database.html), at the Thomas-Institut, Cologne
+* [Islamic Philosophy Online](http://www.muslimphilosophy.com/)
 
 ## Related Entries
 
-al-Farabi | Arabic and Islamic Philosophy, disciplines in: epistemology and philosophy of science | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Aristotle | Ibn Rushd [Averroes] | soul, ancient theories of
+[al-Farabi](../a/al-farabi.md) | Arabic and Islamic Philosophy, disciplines in: epistemology and philosophy of science | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Aristotle](../a/aristotle.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [soul, ancient theories of](../a/ancient-soul.md)
 
 ## Notes（原文脚注）
 

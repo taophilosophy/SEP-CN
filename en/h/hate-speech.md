@@ -1,4 +1,5 @@
 # Hate Speech
+
 **First published Tue Jan 25, 2022**
 
 *Anderson, Luvell, Barnes, Michael*
@@ -13,15 +14,15 @@ The term ‘hate speech’ is more than a descriptive concept used to identify a
 
 Bhikhu Parekh (2012)[^parekh-2012] lists the following instances as examples different countries have either punished or sought to punish as hate speech:
 
-- Shouting “[N-words] go home,” making monkey noises, and chanting racist slogans at soccer matches.
-- “Islam out of Britain. Protect the British people.”
-- “Arabs out of France.”
-- “Serve your country, burn down a mosque.”
-- “Blacks are inherently inferior, lecherous, predisposed to criminal activities, and should not be allowed to move into respectable areas.”
-- “Jews are conspiratorial, devious, treacherous, sadistic, child killers, and subversive; want to take over the country; and should be carefully watched.”
-- Distribution by a political party of leaflets addressed to “white fellow citizens” saying that, if it came to power, it would remove all Surinamese, Turks, and other “undesired aliens” from the Netherlands.
-- A poster of a woman in a *burka* with text that reads: “Who knows what they have under their sinister and ugly looking clothes: stolen goods, guns, bombs even?”
-- Speech that either denies or trivializes the holocaust or other crimes against humanity.
+* Shouting “[N-words] go home,” making monkey noises, and chanting racist slogans at soccer matches.
+* “Islam out of Britain. Protect the British people.”
+* “Arabs out of France.”
+* “Serve your country, burn down a mosque.”
+* “Blacks are inherently inferior, lecherous, predisposed to criminal activities, and should not be allowed to move into respectable areas.”
+* “Jews are conspiratorial, devious, treacherous, sadistic, child killers, and subversive; want to take over the country; and should be carefully watched.”
+* Distribution by a political party of leaflets addressed to “white fellow citizens” saying that, if it came to power, it would remove all Surinamese, Turks, and other “undesired aliens” from the Netherlands.
+* A poster of a woman in a *burka* with text that reads: “Who knows what they have under their sinister and ugly looking clothes: stolen goods, guns, bombs even?”
+* Speech that either denies or trivializes the holocaust or other crimes against humanity.
 
 Robert Post’s four bases for defining hate speech might help us organize the features of Parekh’s list:
 
@@ -411,26 +412,22 @@ In each case, the aim of supported counterspeech is to empower the targets of ha
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hate-speech). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hate-speech/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hate-speech&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hate-speech/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hate-speech" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hate-speech/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hate-speech&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hate-speech/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Swanson, Eric, 2015, “[Slurs and Ideology](http://www-personal.umich.edu/~ericsw/research/Swanson,%20Slurs%20and%20Ideologies%20November%202015.pdf),” unpublished manuscript
-- American Library Association, “[Hate Speech and Hate Crime](https://www.ala.org/advocacy/intfreedom/hate)”
-- [European Commission against Hate Speech and Violence](https://www.coe.int/en/web/european-commission-against-racism-and-intolerance/hate-speech-and-violence)
-- [UN Strategy and Plan of Action on Hate Speech](https://www.un.org/en/genocideprevention/documents/UN%20Strategy%20and%20Plan%20of%20Action%20on%20Hate%20Speech%2018%20June%20SYNOPSIS.pdf)
-- UNESCO, “[Countering Online Hate Speech](https://unesdoc.unesco.org/ark:/48223/pf0000233231)”
-- Rights for Peace, “[Hate Speech](https://www.rightsforpeace.org/hate-speech)”
-- Anti-Defamation Leage, “[Resources for Responding to Hate Speech in the Community](https://dc.adl.org/resources-for-responding-to-hate-in-the-community/)”
-- Library of Parliament Research Publication, “[Hate Speech and Freedom of Expression: Legal Boundaries in Canada](https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/201825E)”
+* Swanson, Eric, 2015, “[Slurs and Ideology](http://www-personal.umich.edu/~ericsw/research/Swanson,%20Slurs%20and%20Ideologies%20November%202015.pdf),” unpublished manuscript
+* American Library Association, “[Hate Speech and Hate Crime](https://www.ala.org/advocacy/intfreedom/hate)”
+* [European Commission against Hate Speech and Violence](https://www.coe.int/en/web/european-commission-against-racism-and-intolerance/hate-speech-and-violence)
+* [UN Strategy and Plan of Action on Hate Speech](https://www.un.org/en/genocideprevention/documents/UN%20Strategy%20and%20Plan%20of%20Action%20on%20Hate%20Speech%2018%20June%20SYNOPSIS.pdf)
+* UNESCO, “[Countering Online Hate Speech](https://unesdoc.unesco.org/ark:/48223/pf0000233231)”
+* Rights for Peace, “[Hate Speech](https://www.rightsforpeace.org/hate-speech)”
+* Anti-Defamation Leage, “[Resources for Responding to Hate Speech in the Community](https://dc.adl.org/resources-for-responding-to-hate-in-the-community/)”
+* Library of Parliament Research Publication, “[Hate Speech and Freedom of Expression: Legal Boundaries in Canada](https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/201825E)”
 
 ## Related Entries
 
-cognitivism vs. non-cognitivism, moral | freedom: of speech | pornography: and censorship | respect | semantics: proof-theoretic | speech acts
+[cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [freedom: of speech](../f/freedom-speech.md) | [pornography: and censorship](../p/pornography-censorship.md) | [respect](../r/respect.md) | [semantics: proof-theoretic](../p/proof-theoretic-semantics.md) | [speech acts](../s/speech-acts.md)
 
 [^anderson-2000]: Anderson, Elizabeth, and Richard Pildes, 2000, “Expressive Theories of Law: A General Restatement,” *University of Pennsylvania Law Review*, 148: 1503–1575.
 

@@ -1,17 +1,18 @@
 # Gadamer’s Aesthetics
+
 **First published Wed Jun 13, 2007; substantive revision Wed Sep 6, 2023**
 
 *Davey, Nicholas, Nielsen, Cynthia*
 
 Hans-Georg Gadamer (1900–2002) does not provide an account of the aesthetic in any customary sense. His approach to art runs, in many ways, against conventional philosophical expectations. Aesthetic qualities are not debated in the manner of the analytic tradition of modern philosophy, nor does he concern himself overtly with the problems of aesthetic pleasure. Gadamer’s approach to aesthetic experience stands squarely in the phenomenological tradition. He is primarily concerned with the place of art in our experience of the world. Furthermore, his approach to aesthetic theory is one of those rare intellectual achievements which is simultaneously deconstructive and constructive. He dismantles elements of the grand tradition of Platonic, Kantian, and Hegelian aesthetics and yet offers a hermeneutical and phenomenological reconstruction of many of the central insights of that tradition to demonstrate its continuing relevance to our contemporary experience of art. Gadamer is primarily concerned with the cognitive dimension of such experience, with what artworks address and what they put at issue. This makes for a flexible philosophical approach capable of ranging freely over a number of art forms and styles, discussing both the singularity of works and their broader significance. The approach is clearly hermeneutical in that it endeavors to reacquaint us with those received meanings and preoccupations which underlie our experience of art. Openly influenced by Martin Heidegger, the later essays on language and poetry in particular, Gadamer’s aesthetics is far from traditional. His key claims are:
 
-- Aesthetics is not the study of specific types of subjective pleasures derived from art. It is a study of what objectively informs our subjective awareness of art.
-- Hermeneutical aesthetics seeks to break through the pleasurable distractions of aesthetic consciousness in order to disclose the cultural and linguistic realities that manifest themselves within it.
-- Hermeneutical aesthetics presupposes phenomenological involvement with the subject matters of art rather than disinterested detachment.
-- Hermeneutical aesthetics regards aesthetic appearance not as a distraction from the real but as the vehicle through which real subject matters reveal themselves. It overturns the notion that artworks are at one remove from reality.
-- Hermeneutical aesthetics is dialogical in character. It recognises that practitioner and theoretician share in bringing a subject matter to light and plays down any theory/practice division in the arts. Interpretation is a means to a work’s realization.
-- Hermeneutical aesthetics is not a theory of art *per se*, more a set of practical contemplative notes for enhancing one’s encounter with art. The end of hermeneutical aesthetics is not to arrive at a concept of art but to deepen our experience of art. In hermeneutical aesthetics, theory is deployed to deepen contemplation of artworks rather than to categorize their nature.
-- Gadamer’s aesthetics is deeply respectful of art’s ability to disrupt and challenge customary expectations. It attributes an ethical significance to art as being able to reveal the limitations of fixed cultural expectancy and to open the spectator towards the other and the different.
+* Aesthetics is not the study of specific types of subjective pleasures derived from art. It is a study of what objectively informs our subjective awareness of art.
+* Hermeneutical aesthetics seeks to break through the pleasurable distractions of aesthetic consciousness in order to disclose the cultural and linguistic realities that manifest themselves within it.
+* Hermeneutical aesthetics presupposes phenomenological involvement with the subject matters of art rather than disinterested detachment.
+* Hermeneutical aesthetics regards aesthetic appearance not as a distraction from the real but as the vehicle through which real subject matters reveal themselves. It overturns the notion that artworks are at one remove from reality.
+* Hermeneutical aesthetics is dialogical in character. It recognises that practitioner and theoretician share in bringing a subject matter to light and plays down any theory/practice division in the arts. Interpretation is a means to a work’s realization.
+* Hermeneutical aesthetics is not a theory of art *per se*, more a set of practical contemplative notes for enhancing one’s encounter with art. The end of hermeneutical aesthetics is not to arrive at a concept of art but to deepen our experience of art. In hermeneutical aesthetics, theory is deployed to deepen contemplation of artworks rather than to categorize their nature.
+* Gadamer’s aesthetics is deeply respectful of art’s ability to disrupt and challenge customary expectations. It attributes an ethical significance to art as being able to reveal the limitations of fixed cultural expectancy and to open the spectator towards the other and the different.
 
 In this entry, we discuss the leading arguments which inform these contentions.
 
@@ -145,11 +146,7 @@ The tension in Gadamer’s position arises from (1) asserting art’s autonomy a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gadamer-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/gadamer-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=gadamer-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/gadamer-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gadamer-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/gadamer-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=gadamer-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/gadamer-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -157,7 +154,7 @@ The tension in Gadamer’s position arises from (1) asserting art’s autonomy a
 
 ## Related Entries
 
-Gadamer, Hans-Georg | Heidegger, Martin | hermeneutics | phenomenology
+[Gadamer, Hans-Georg](../g/gadamer.md) | [Heidegger, Martin](../h/heidegger.md) | [hermeneutics](../h/hermeneutics.md) | [phenomenology](../p/phenomenology.md)
 
 [^two-1993]: Two Gadamer bibliographies are worthy of note. Lewis Edwin Hahn’s *The Philosophy of Hans-Georg Gadamer*, Chicago, Open Court, 1993 has a “Selected Gadamer Bibliography” with five sections. The second bibliography is a recently extended edition of Etsuro Makita’s excellent *Gadamer Bibliographie*, Frankfurt, Lang, 1995. See also the bibliography of Gadamer’s Works and Translations on the Hermeneutical Movements blog: https://hermeneuticalmovements.com/gadamer-translations/.
 

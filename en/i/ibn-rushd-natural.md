@@ -1,4 +1,5 @@
 # Ibn Rushd’s Natural Philosophy
+
 **First published Fri Aug 17, 2018; substantive revision Tue Jan 24, 2023**
 
 *Montada, Josep Puig*
@@ -310,9 +311,9 @@ When it comes to the Middle Commentary, and to the words of Aristotle describing
 Therefore, Averroes will use “hot and cold” and “dry and moist” only as intellectually apprehended concepts, namely, primary contrarieties and consider them “the specific differences (*fuṣūl*) of the elements” (Averroes, MC GC Ar 2005, 92: 9). Averroes does not deny the primary contrarieties to be powers, but in the Middle Commentary, he underlines the genus/species classification. The Short Commentary follows the line of the primary contrarieties and produces following syllogism:
 
 > [Minor premise] These four bodies are those bodies in which the primary contrarieties exist and their number is equal to the number of the possible compositions of the primary contrarieties.
-
+>
 > [Major premise] The bodies in which are existing those primary contrarieties and whose number is equal to the number of the contrarieties are the elements.
-
+>
 > [Conclusion] Therefore, the elements are those bodies and their number is equal to the number of those bodies (Averroes, SC GC Ar, 35) (SC GC En, 127).
 
 The Middle Commentary does not make recourse to the syllogism but both commentaries agree on the conclusion “that all bodies are composed out of all of the four bodies which are called elements” (Averroes, MC GC En, 96). Quantities of fire, air, water, and earth – even minimal parts-- are the ultimate components of tissues and limbs, or organs.
@@ -469,33 +470,33 @@ The main conflict with the Islamic theological tradition concerns the eternity o
 
 **Long commentary:** Latin translation by Michael Scott
 
-- [LC] *Aristotelis opera cum Averrois commentariis*: Quartum volumen, Venice: Apud Junctas, 1562–1574, R Frankfurt am Main: Minerva, 1962, ff. 1–433vº. Citations consist first of an number and a letter, for instance 36A. The number indicates the folio and the letter, its division, from A to M; the second part of the citation, for instance TC60, refers to the commented paragraph.
-- [LC Schmieja7] *Commentarium Magnum in Aristotelis Physicorum Librum Septimum (Vindobonensis, lat. 2334)*, (Averrois Opera, Series B), edited by Horst Schmieja, Paderborn: Schöningh, 2007.
-- [LC Schmieja8] *Commentarium Magnum in Aristotelis Physicorum Librum Octavum.* In der lateinischen Übersetzung des Michael Scotus, mit einer Einleitung herausgegeben von Horst Schmieja, Frankfurt am Main: Institute for the History of Arabic-Islamic Science, 2020.
+* [LC] *Aristotelis opera cum Averrois commentariis*: Quartum volumen, Venice: Apud Junctas, 1562–1574, R Frankfurt am Main: Minerva, 1962, ff. 1–433vº. Citations consist first of an number and a letter, for instance 36A. The number indicates the folio and the letter, its division, from A to M; the second part of the citation, for instance TC60, refers to the commented paragraph.
+* [LC Schmieja7] *Commentarium Magnum in Aristotelis Physicorum Librum Septimum (Vindobonensis, lat. 2334)*, (Averrois Opera, Series B), edited by Horst Schmieja, Paderborn: Schöningh, 2007.
+* [LC Schmieja8] *Commentarium Magnum in Aristotelis Physicorum Librum Octavum.* In der lateinischen Übersetzung des Michael Scotus, mit einer Einleitung herausgegeben von Horst Schmieja, Frankfurt am Main: Institute for the History of Arabic-Islamic Science, 2020.
 
 **Middle Commentary:** In Arabic only the summary
 
 Hebrew, 2 translators, only in manuscript form: Zeraḥya ben Yiṣḥaq ben She’altiel, (Rome 1284) and Kalonymos ben Kalonymos, (Arles 1317). Kalonymos’s version is used with the abbreviations:
 
-- [MC Kalonymos L] Be᾿ur emṣa῾i ῾al Sefer ha-shema῾ ha-ṭev῾i shel Arisṭo. The intermediate commentary on the Physics of Aristotle (by Averroees, and 1 other text). British Library, Add MS 25879, copied 5241/1481.
-- [MC Kalonymos O] Be᾿ur ha-shema῾ le-Aben Roshd, Oxford, Bodleian Library, Neubauer 1380, ff. 1–99rº (Huntington 79; Uri 393), copied 5177/1417.
+* [MC Kalonymos L] Be᾿ur emṣa῾i ῾al Sefer ha-shema῾ ha-ṭev῾i shel Arisṭo. The intermediate commentary on the Physics of Aristotle (by Averroees, and 1 other text). British Library, Add MS 25879, copied 5241/1481.
+* [MC Kalonymos O] Be᾿ur ha-shema῾ le-Aben Roshd, Oxford, Bodleian Library, Neubauer 1380, ff. 1–99rº (Huntington 79; Uri 393), copied 5177/1417.
 
 Latin, 3 translations, but all from Hebrew:
 
-- [MC] Jacob Mantino, only the first three books: *Aristotelis opera cum Averrois commentariis*: Quartum volumen, Venice: Apud Junctas, 1562–1574, R Frankfurt am Main: Minerva, 1962, ff. 434rº–464rº.
-- [MC Balmes] Abraham de Balmes. Vatican City, Bibliotheca Apostolica, Vat. Lat. 4548.
-- [MC Dactylomelos] Vitalis Dactylomelos, Paris, Bibliothèque Nationale de France, lat. 6507.
+* [MC] Jacob Mantino, only the first three books: *Aristotelis opera cum Averrois commentariis*: Quartum volumen, Venice: Apud Junctas, 1562–1574, R Frankfurt am Main: Minerva, 1962, ff. 434rº–464rº.
+* [MC Balmes] Abraham de Balmes. Vatican City, Bibliotheca Apostolica, Vat. Lat. 4548.
+* [MC Dactylomelos] Vitalis Dactylomelos, Paris, Bibliothèque Nationale de France, lat. 6507.
 
 English translation, fragments:
 
-- [MC Glasner], Ruth Glasner, *Averroes’ “Physics” A Turning Point in Medieval Natural Philosophy*, Oxford University Press, 2009. doi:10.1093/acprof:oso/9780199567737.001.0001
-- [MC Wolfson], Harry Austryn Wolfson, *Crescas’ Critique of Aristotle; Problems of Aristotle’s “Physics” in Jewish and Arabic Philosophy*, (Harvard Semitic series, 6), Cambridge, MA: Harvard University Press, 1929.
+* [MC Glasner], Ruth Glasner, *Averroes’ “Physics” A Turning Point in Medieval Natural Philosophy*, Oxford University Press, 2009. doi:10.1093/acprof:oso/9780199567737.001.0001
+* [MC Wolfson], Harry Austryn Wolfson, *Crescas’ Critique of Aristotle; Problems of Aristotle’s “Physics” in Jewish and Arabic Philosophy*, (Harvard Semitic series, 6), Cambridge, MA: Harvard University Press, 1929.
 
 **Short Commentary:**
 
 Arabic
 
-- [SC] Averrois: *Epitome in Physicorum libros*. Madrid: I.H.A.C.-C.S.I.C. *Corpus Commentariorum Averrois in Aristotelem*, A XX. Citations take the form ‘page: line’.
+* [SC] Averrois: *Epitome in Physicorum libros*. Madrid: I.H.A.C.-C.S.I.C. *Corpus Commentariorum Averrois in Aristotelem*, A XX. Citations take the form ‘page: line’.
 
 ### Coming-to-be and Passing-away
 
@@ -503,21 +504,21 @@ Arabic
 
 English
 
-- [MC GC En] 1958, *On Aristotle’s De Generatione et Corruptione. Middle Commentary and Epitome*, (Averroes’ Aristotle, Corpus Philosophorum Medii Aevi, Corpus Commentariorum Averrois in Aristotelem series), translated by Samuel Kurland, Cambridge MA: The Mediaeval Academy of America. [[Averroes [MC GC] available online](https://cdn.ymaws.com/www.medievalacademy.org/resource/resmgr/maa_books_online/kurland_0066_bkmrkdpdf.pdf)].
+* [MC GC En] 1958, *On Aristotle’s De Generatione et Corruptione. Middle Commentary and Epitome*, (Averroes’ Aristotle, Corpus Philosophorum Medii Aevi, Corpus Commentariorum Averrois in Aristotelem series), translated by Samuel Kurland, Cambridge MA: The Mediaeval Academy of America. [[Averroes [MC GC] available online](https://cdn.ymaws.com/www.medievalacademy.org/resource/resmgr/maa_books_online/kurland_0066_bkmrkdpdf.pdf)].
 
 Arabic
 
-- [MC GC Ar] 2005, *Mittlerer Kommentar zu Aristoteles’ De generatione et corruptione mit einer einleitenden Studie versehen [...].* Edited by Gudrun Eichner. Paderborn; München; Wien; Zürich: F. Schöningh.
+* [MC GC Ar] 2005, *Mittlerer Kommentar zu Aristoteles’ De generatione et corruptione mit einer einleitenden Studie versehen [...].* Edited by Gudrun Eichner. Paderborn; München; Wien; Zürich: F. Schöningh.
 
 **Short Commentary:**
 
 English
 
-- [SC GC En] 1958, *On Aristotle’s De generatione et corrvptione Middle Commentary and Epitome.* Translated by Samuel Kurland. Cambridge, MA: The Medieval Academy of America.
+* [SC GC En] 1958, *On Aristotle’s De generatione et corrvptione Middle Commentary and Epitome.* Translated by Samuel Kurland. Cambridge, MA: The Medieval Academy of America.
 
 Arabic
 
-- [SC GC Ar] 1992, *Epítome del Libro sobre la Generación y la Corrupción*, 1, edited and translated by Josep Puig Montada, Madrid: CSIC.
+* [SC GC Ar] 1992, *Epítome del Libro sobre la Generación y la Corrupción*, 1, edited and translated by Josep Puig Montada, Madrid: CSIC.
 
 ## References（引用注释）
 
@@ -525,22 +526,18 @@ Arabic
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-rushd-natural). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ibn-rushd-natural/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ibn-rushd-natural&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ibn-rushd-natural/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-rushd-natural" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-rushd-natural/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-rushd-natural&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ibn-rushd-natural/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Digital Averroes Research Environment](http://dare.uni-koeln.de/), (Sources, Works, Bibliography), maintained at the University of Cologne.
-- [Aristotle: Motion and Its Place in Nature](https://www.iep.utm.edu/aris-mot/), entry by Joe Sachs in the *Internet Encyclopedia of Philosophy.*
-- Belo, Caterina, 2015, [The concept of ‘Nature’ in Aristotle, Avicenna, and Averroes](http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-512X2015000100045), paper in *Kriterion: Revista de Filosofia*, 56(131) (January/June 2015).
-- Ramón Guerrero, Rafael, 2008, [Averroes: Explicación aristotélica del universo](http://revistas.unisinos.br/index.php/filosofia/article/view/5337/2582) paper in *Filosofia Unisinos*, 9(1): 25–42.
+* [Digital Averroes Research Environment](http://dare.uni-koeln.de/), (Sources, Works, Bibliography), maintained at the University of Cologne.
+* [Aristotle: Motion and Its Place in Nature](https://www.iep.utm.edu/aris-mot/), entry by Joe Sachs in the *Internet Encyclopedia of Philosophy.*
+* Belo, Caterina, 2015, [The concept of ‘Nature’ in Aristotle, Avicenna, and Averroes](http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-512X2015000100045), paper in *Kriterion: Revista de Filosofia*, 56(131) (January/June 2015).
+* Ramón Guerrero, Rafael, 2008, [Averroes: Explicación aristotélica del universo](http://revistas.unisinos.br/index.php/filosofia/article/view/5337/2582) paper in *Filosofia Unisinos*, 9(1): 25–42.
 
 ## Related Entries
 
-Ibn Bâjja [Avempace] | Ibn Sina [Avicenna]
+[Ibn Bâjja \[Avempace\]](../i/ibn-bajja.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md)
 
 ### Acknowledgments
 

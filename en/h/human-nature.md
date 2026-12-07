@@ -1,4 +1,5 @@
 # Human Nature
+
 **First published Mon Mar 15, 2021**
 
 *Roughley, Neil*
@@ -38,7 +39,7 @@ A *fifth and last* component of the package that has traditionally been taken to
 This, then, is the traditional package:
 
 | *Component* | *Variant of human nature* |
-| --- | --- |
+| ----------- | ------------------------- |
 | TP1 | contrastive |
 | TP2 | blueprint explanatory |
 | TP3 | explanatorily teleological |
@@ -68,7 +69,7 @@ A *fifth* and final form of essentialism is even more clearly Aristotelian. Here
 We can summarise the variants of essentialism and their relationship to the components of the traditional package as follows:
 
 | Type of essentialism | Relationship to the traditional package |
-| --- | --- |
+| -------------------- | --------------------------------------- |
 | purely classificatory | equivalent to TP5 |
 | purely explanatory | unspecific version of TP2 |
 | explanatory-classificatory | combines TP5 with an unspecific version of TP2 |
@@ -277,11 +278,7 @@ Such an account demonstrates with admirable clarity that there is no necessary c
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=human-nature). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/human-nature/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=human-nature&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/human-nature/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=human-nature" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/human-nature/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=human-nature&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/human-nature/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -289,7 +286,7 @@ Such an account demonstrates with admirable clarity that there is no necessary c
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle, General Topics: biology | Aristotle, General Topics: ethics | ethics: virtue | evolution | Kant, Immanuel | Locke, John: on real essence | naturalism: moral | natural kinds | psychology: evolutionary | species
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle, General Topics: biology](../a/aristotle-biology.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [ethics: virtue](../e/ethics-virtue.md) | [evolution](../e/evolution.md) | [Kant, Immanuel](../k/kant.md) | [Locke, John: on real essence](../r/real-essence.md) | [naturalism: moral](../n/naturalism-moral.md) | [natural kinds](../n/natural-kinds.md) | [psychology: evolutionary](../e/evolutionary-psychology.md) | [species](../s/species.md)
 
 ### Acknowledgments
 

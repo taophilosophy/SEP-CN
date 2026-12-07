@@ -1,4 +1,5 @@
 # Global Democracy
+
 **First published Mon Feb 23, 2015; substantive revision Fri Dec 5, 2025**
 
 *Kuyper, Jonathan*
@@ -191,20 +192,16 @@ This presents two intertwined challenges and opportunities for global democrats 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=global-democracy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/global-democracy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=global-democracy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/global-democracy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=global-democracy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/global-democracy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=global-democracy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/global-democracy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Nord, Marina, David Altman, Fabio Angiolillo, Tiago Fernandes, Ana Good God, and Staffan I. Lindberg, 2025, [*Democracy Report 2025: 25 Years of Autocratization — Democracy Trumped?*](https://www.v-dem.net/documents/60/V-dem-dr__2025_lowres.pdf), University of Gothenburg: V-Dem Institute. [PDF]
-- [Global Democracy](https://www.globaldemocracy.com/), a website/platform aiming to “provide all people with a voice and a vote on global issues affecting the world”.
+* Nord, Marina, David Altman, Fabio Angiolillo, Tiago Fernandes, Ana Good God, and Staffan I. Lindberg, 2025, [*Democracy Report 2025: 25 Years of Autocratization — Democracy Trumped?*](https://www.v-dem.net/documents/60/V-dem-dr__2025_lowres.pdf), University of Gothenburg: V-Dem Institute. [PDF]
+* [Global Democracy](https://www.globaldemocracy.com/), a website/platform aiming to “provide all people with a voice and a vote on global issues affecting the world”.
 
 ## Related Entries
 
-cosmopolitanism | democracy | economics [normative] and economic justice | globalization | justice: global | justice: international distributive | legitimacy, political | nationalism | political realism: in international relations | rights: human | sovereignty | world government
+[cosmopolitanism](../c/cosmopolitanism.md) | [democracy](../d/democracy.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [globalization](../g/globalization.md) | [justice: global](../j/justice-global.md) | [justice: international distributive](../i/international-justice.md) | [legitimacy, political](../l/legitimacy.md) | [nationalism](../n/nationalism.md) | [political realism: in international relations](../r/realism-intl-relations.md) | [rights: human](../r/rights-human.md) | [sovereignty](../s/sovereignty.md) | [world government](../w/world-government.md)
 
 [^afnan-2025]: Afnan, Maximillian, 2025, “Whither global democracy?” European Journal of Political Theory, DOI: 14748851251337324.
 

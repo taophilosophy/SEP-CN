@@ -1,4 +1,5 @@
 # Immigration
+
 **First published Mon May 10, 2010; substantive revision Wed Oct 23, 2024**
 
 *Wellman, Christopher Heath*
@@ -165,11 +166,7 @@ As the preceding analysis makes plain, there is room for reasonable people to di
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=immigration). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/immigration/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=immigration&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/immigration/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=immigration" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/immigration/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=immigration&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/immigration/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -177,7 +174,7 @@ As the preceding analysis makes plain, there is room for reasonable people to di
 
 ## Related Entries
 
-citizenship | justice-international | justice: distributive | nationalism
+[citizenship](../c/citizenship.md) | justice-international | [justice: distributive](../j/justice-distributive.md) | [nationalism](../n/nationalism.md)
 
 [^abizadeh-2008]: Abizadeh, A., 2008, “Democratic Theory and Border Coercion: No Right to Unilaterally Control Your Own Borders,” *Political Theory*, 36: 37–65.
 

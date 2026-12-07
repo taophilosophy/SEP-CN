@@ -1,4 +1,5 @@
 # Civic Humanism
+
 **First published Tue Mar 19, 2019; substantive revision Tue Jan 2, 2024**
 
 *Nederman, Cary*
@@ -95,19 +96,15 @@ Why was Baron inattentive to pre-Renaissance European republicanism? The answer 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=humanism-civic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/humanism-civic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=humanism-civic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/humanism-civic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=humanism-civic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/humanism-civic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=humanism-civic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/humanism-civic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Moulakis, Athanasios, “Civic Humanism”, *Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/humanism-civic/](https://plato.stanford.edu/archives/win2018/entries/humanism-civic/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=humanism-civic).]
+* Moulakis, Athanasios, “Civic Humanism”, *Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/humanism-civic/](../h/humanism-civic.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=humanism-civic).]
 
 ## Related Entries
 
-Aristotle, General Topics: political theory | citizenship | communitarianism | liberalism | Machiavelli, Niccolò | political philosophy: ancient | republicanism
+[Aristotle, General Topics: political theory](../a/aristotle-politics.md) | [citizenship](../c/citizenship.md) | [communitarianism](../c/communitarianism.md) | [liberalism](../l/liberalism.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [political philosophy: ancient](../a/ancient-political.md) | [republicanism](../r/republicanism.md)
 
 ### Acknowledgments
 

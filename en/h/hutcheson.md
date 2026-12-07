@@ -1,4 +1,5 @@
 # Francis Hutcheson
+
 **First published Tue Apr 20, 2021**
 
 *Dorsey, Dale*
@@ -325,21 +326,17 @@ On a quantitative reading of Hutcheson’s hedonism, rather than being an axiolo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hutcheson). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hutcheson/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hutcheson&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hutcheson/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hutcheson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hutcheson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hutcheson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hutcheson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Francis Hutcheson](https://iep.utm.edu/hutcheso/), entry in the *Internet Encyclopedia of Philosophy*.
-- [Francis Hutcheson page](https://oll.libertyfund.org/person/francis-hutcheson), at the Online Library of Liberty.
-- [Francis Hutcheson](http://www.scottishphilosophy.org/philosophers/francis-hutcheson/), short entry at the Institute for the Study of Scottish Philosophy (University of Sioux Falls) website.
+* [Francis Hutcheson](https://iep.utm.edu/hutcheso/), entry in the *Internet Encyclopedia of Philosophy*.
+* [Francis Hutcheson page](https://oll.libertyfund.org/person/francis-hutcheson), at the Online Library of Liberty.
+* [Francis Hutcheson](http://www.scottishphilosophy.org/philosophers/francis-hutcheson/), short entry at the Institute for the Study of Scottish Philosophy (University of Sioux Falls) website.
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetics: British, in the 18th century | Clarke, Samuel | emotion: 17th and 18th century theories of | Enlightenment | moral sentimentalism | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of] | utilitarianism: history of
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [Clarke, Samuel](../c/clarke.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Enlightenment](../e/enlightenment.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md) | [utilitarianism: history of](../u/utilitarianism-history.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Metaphysical Grounding
+
 **First published Tue Nov 25, 2014; substantive revision Mon Dec 6, 2021**
 
 *Bliss, Ricki, Trogdon, Kelly*
@@ -15,11 +16,11 @@ In this section we address five preliminary issues: the distinction between dete
 
 ### 1.1 Determination and explanation
 
-An important initial choice point in theorizing about grounding concerns the theses of *unionism* and *separatism* (Raven 2015: 326)[^raven-2015]. Proponents of unionism work with an explanation-based conception of grounding, stipulating that grounding is a form of explanation, what we will call *explanation_{G}* (Dasgupta 2017; Fine 2012a; Litland 2015; Rosen 2010)[^dasgupta-2017][^fine-2012a][^litland-2015][^rosen-2010]. For unionists, to say that the bowl’s brittleness is grounded in the ionic bonds of its constituent atoms is, in the first instance, to say that the bowl is brittle because these bonds are ionic, that it’s brittle in virtue of the ionic bonding, or that the brittleness is accounted for by the bonding.
+An important initial choice point in theorizing about grounding concerns the theses of *unionism* and *separatism* (Raven 2015: 326)[^raven-2015]. Proponents of unionism work with an explanation-based conception of grounding, stipulating that grounding is a form of explanation, what we will call *explanation<sub>G</sub>* (Dasgupta 2017; Fine 2012a; Litland 2015; Rosen 2010)[^dasgupta-2017][^fine-2012a][^litland-2015][^rosen-2010]. For unionists, to say that the bowl’s brittleness is grounded in the ionic bonds of its constituent atoms is, in the first instance, to say that the bowl is brittle because these bonds are ionic, that it’s brittle in virtue of the ionic bonding, or that the brittleness is accounted for by the bonding.
 
-Separatists, on the other hand, work with a determination-based conception of grounding. The guiding idea here is an analogy between causation and grounding. Causation, while itself a form of determination rather than explanation, nevertheless backs explanations. So too separatists claim with grounding: grounding, rather than being a form of explanation, is a form of determination—what we will call *determination_{G}*—that backs explanations (Audi 2012a; Schaffer 2009, 2012, 2016a; Trogdon 2013a)[^audi-2012a][^schaffer-2009][^schaffer-2012][^schaffer-2016a][^trogdon-2013a]. For separatists, to say that the bowl’s brittleness is grounded in the ionic bonds of its constituent atoms is, in the first instance, to say that these bonds non-causally generate, produce, or bring about the bowl’s brittleness. Just what the intuitive notion of backing ultimately comes to in the context of causation and grounding isn’t an entirely settled matter—some understand backing in terms of representation (Trogdon 2018a)[^trogdon-2018a], while others suggest that backing itself is to be given a grounding-theoretic treatment (Kovacs 2020; Wirling 2020)[^kovacs-2020][^wirling-2020]. (The “explanation_{*G*}” and “determination_{*G*}” terminology is borrowed from Skiles and Trogdon (2021)[^trogdon-2021]).
+Separatists, on the other hand, work with a determination-based conception of grounding. The guiding idea here is an analogy between causation and grounding. Causation, while itself a form of determination rather than explanation, nevertheless backs explanations. So too separatists claim with grounding: grounding, rather than being a form of explanation, is a form of determination—what we will call *determination<sub>G</sub>*—that backs explanations (Audi 2012a; Schaffer 2009, 2012, 2016a; Trogdon 2013a)[^audi-2012a][^schaffer-2009][^schaffer-2012][^schaffer-2016a][^trogdon-2013a]. For separatists, to say that the bowl’s brittleness is grounded in the ionic bonds of its constituent atoms is, in the first instance, to say that these bonds non-causally generate, produce, or bring about the bowl’s brittleness. Just what the intuitive notion of backing ultimately comes to in the context of causation and grounding isn’t an entirely settled matter—some understand backing in terms of representation (Trogdon 2018a)[^trogdon-2018a], while others suggest that backing itself is to be given a grounding-theoretic treatment (Kovacs 2020; Wirling 2020)[^kovacs-2020][^wirling-2020]. (The “explanation<sub>*G*</sub>” and “determination<sub>*G*</sub>” terminology is borrowed from Skiles and Trogdon (2021)[^trogdon-2021]).
 
-Unionists, as we understand them, are committed to there being instances of a certain form of explanation and to providing an account of what it’s like; they don’t have a corresponding commitment regarding any form of determination. For separatists, the reverse is the case. Hence, unionism and separatism are importantly different theses (cf. Dasgupta 2017: fn. 8; Kovacs 2020)[^dasgupta-2017][^kovacs-2020]. And note that, even if we agree that there is both explanation_{*G*} and determination_{*G*}, there still may be substantive reasons to go with one view rather than the other. For example, if, say, explanation_{*G*} is conceptually prior to determination_{*G*}, then perhaps we should, all other things being equal, interpret grounding claims as targeting in the first instance the former rather than the latter. Compare: Strevens (2008: Ch. 6) claims that we ought to interpret causal claims (e.g., “The stone striking the glass caused the window to shatter”) as targeting in the first instance causal explanation rather than causation understood as a form of determination, as the former is conceptually prior to the latter.
+Unionists, as we understand them, are committed to there being instances of a certain form of explanation and to providing an account of what it’s like; they don’t have a corresponding commitment regarding any form of determination. For separatists, the reverse is the case. Hence, unionism and separatism are importantly different theses (cf. Dasgupta 2017: fn. 8; Kovacs 2020)[^dasgupta-2017][^kovacs-2020]. And note that, even if we agree that there is both explanation<sub>*G*</sub> and determination<sub>*G*</sub>, there still may be substantive reasons to go with one view rather than the other. For example, if, say, explanation<sub>*G*</sub> is conceptually prior to determination<sub>*G*</sub>, then perhaps we should, all other things being equal, interpret grounding claims as targeting in the first instance the former rather than the latter. Compare: Strevens (2008: Ch. 6) claims that we ought to interpret causal claims (e.g., “The stone striking the glass caused the window to shatter”) as targeting in the first instance causal explanation rather than causation understood as a form of determination, as the former is conceptually prior to the latter.
 
 ### 1.2 Regimentation
 
@@ -31,7 +32,7 @@ Some claim that a potentially relevant consideration here concerns ontological c
 
 While we will introduce some symbols for expressing facts below, we won’t adopt any particular formal language for expressing grounding relationships, so we needn’t adopt either predicationism or connectivism. For ease of presentation, however, we will formulate grounding claims with the predicate *grounds* and speak as if this predicate expresses a relation—the grounding relation—such that collections of one or more facts ground particular facts. (See, however, Dasgupta 2014b and Litland 2018a for bicollective conceptions of grounding according to which collections of facts can be non-distributivity grounded.)[^dasgupta-2014b][^litland-2018a] Where *P* is an English sentence, let $[P]$ be a function from *P* to the fact it corresponds to. So [Gomer is a good dog] is the fact that Gomer is a good dog. (We will also indicate propositions in the same manner using angle rather than square brackets.) We assume that grounding is factive in the following sense: $[P],$ $[P'],$ … grounds $[Q]$ only if $[P],$ $[P'],$ … and $[Q]$ obtain. Much of what we go on to say can be captured without recourse to relations and facts, but we won’t attempt to provide such translations.
 
-Before proceeding, we should note that some formulate grounding claims in such a way that all manner of things potentially ground one another, not just facts (Cameron 2008; Schaffer 2009; Wilhelm 2020)[^cameron-2008][^schaffer-2009][^wilhelm-2020]. The theses of separatism and unionism are relevant here (see §1.1). Given unionism (grounding is explanation_{*G*}), the restriction to facts seems quite reasonable. While it makes sense to say, for example, that [The truck exists] explains something, it’s unclear what it might mean to say that the truck itself does so (Raven 2015; Trogdon 2013a)[^raven-2015][^trogdon-2013a]. But, given separatism (grounding is determination_{*G*}), the alternative view is a genuine option. We can coherently maintain that the truck determines its particular redness (a mode), and this, in turn, backs an explanation of the existence of the mode in terms of the existence of the truck.
+Before proceeding, we should note that some formulate grounding claims in such a way that all manner of things potentially ground one another, not just facts (Cameron 2008; Schaffer 2009; Wilhelm 2020)[^cameron-2008][^schaffer-2009][^wilhelm-2020]. The theses of separatism and unionism are relevant here (see §1.1). Given unionism (grounding is explanation<sub>*G*</sub>), the restriction to facts seems quite reasonable. While it makes sense to say, for example, that [The truck exists] explains something, it’s unclear what it might mean to say that the truck itself does so (Raven 2015; Trogdon 2013a)[^raven-2015][^trogdon-2013a]. But, given separatism (grounding is determination<sub>*G*</sub>), the alternative view is a genuine option. We can coherently maintain that the truck determines its particular redness (a mode), and this, in turn, backs an explanation of the existence of the mode in terms of the existence of the truck.
 
 Moreover, some treat grounding as a quaternary rather than binary relation. One such view is that the grounding relation includes two slots for facts and two slots for modes of presentation of those facts (Jenkins 2011)[^jenkins-2011]. Another such view is that grounding is contrastive in nature, so it includes two slots for facts and two slots for contrasts of those facts (Schaffer 2012)[^schaffer-2012]. Consider, again, the claim that [The truckers are picketing] grounds [The truckers are striking]. Depending on the context, we might read the claim as follows: [The truckers are picketing] rather than [They’re working as normal] grounds [The truckers are striking] rather than [It’s not the case that they’re striking]. Schaffer argues that his version of the quaternary view is preferable to the binary view insofar as we can reasonably maintain that grounding is transitive given the former but not the latter (see §2.3 for further discussion of transitivity). Schaffer also suggests that the contrastive treatment of grounding is plausible insofar as it casts grounding in an apt form to back explanation, which is itself contrastive in nature.
 
@@ -47,34 +48,34 @@ According to the standard definition of partial grounding, $[P],$ $[P'],$ … pa
 
 So far, we have considered four grounding claims, namely:
 
-- [The truckers are picketing] grounds [The truckers are striking].
-- [The truck exists] grounds [Thus-and-so particular redness exists].
-- [The bowl’s constituent atoms are bonded in thus-and-so way] grounds [The bowl is brittle].
-- [The bowl is brittle], [The truckers are striking] grounds [The bowl is brittle and the truckers are striking].
+* [The truckers are picketing] grounds [The truckers are striking].
+* [The truck exists] grounds [Thus-and-so particular redness exists].
+* [The bowl’s constituent atoms are bonded in thus-and-so way] grounds [The bowl is brittle].
+* [The bowl is brittle], [The truckers are striking] grounds [The bowl is brittle and the truckers are striking].
 
 Now, you might think there is something to grounding, yet at the same time, think that these claims aren’t true. As for the second and fourth examples above, perhaps there are no modes or conjunctive facts. But these are illustrative cases—these claims, whether true or not, help communicate the relevant notion of grounding and thus contribute to fixing the topic of discussion. Let’s try to get a better sense of what the range of illustrative cases looks like.
 
 While there are perhaps different ways of usefully typing illustrative cases, here we focus on three categories. Importantly, this taxonomy isn’t intended to be exhaustive, and it may be that these categories aren’t exclusive either. First, there are *metaphysical* cases, cases in which entities that $[P],$ $[P'],$ … concern are metaphysically linked with entities $[Q]$ concerns. Our initial example of the truckers picketing is such a case. In this case, [The truckers are picketing] concerns the property of picketing, and [The truckers are striking] concerns the property of striking. Plausibly, the property of striking is a functional property (a property whose nature is exhausted by its causal role), one functionally realized by the property of picketing on this occasion (as opposed to, say, the property of engaging in a work slowdown). The brittleness and mode examples look like metaphysical cases as well, where mereological realization and mode determination yoke the relevant entities in these cases, respectively. For other cases of this type, consider the following sentences, where "{Beijing}" refers to the set whose sole member is Beijing, and <The truck is red> refers to the proposition that the truck is red:
 
-- [Beijing exists] grounds [{Beijing} exists].
-- [The grains of sand exist] grounds [The heap of sand exists].
-- [The truck is red] grounds [<The truck is red> is true].
+* [Beijing exists] grounds [{Beijing} exists].
+* [The grains of sand exist] grounds [The heap of sand exists].
+* [The truck is red] grounds [<The truck is red> is true].
 
 Plausibly, Beijing stands in the set formation relation to {Beijing}, the grains of sand compose the heap, and the truck is a truthmaker for <The truck is red> (i.e., the former makes the latter true).
 
 Second, there are *logical* cases, grounding claims that correspond to certain logical inference rules, particularly introduction rules (cf. McSweeney 2020 and Merlo 2020)[^mcsweeney-2020][^merlo-2020]. Just which introduction rules are relevant here will depend, in part, upon whether grounding is worldly in nature (see §2.1 for discussion). The conjunctive case concerning the bowl being brittle and the truckers striking above is such a case, which of course corresponds to conjunction introduction. For other examples, consider the following two cases, which correspond to disjunction and existential introduction, respectively:
 
-- [The truck is red] grounds [The truck is red or the bowl is brittle].
-- [The truck is red] grounds [Something is red].
+* [The truck is red] grounds [The truck is red or the bowl is brittle].
+* [The truck is red] grounds [Something is red].
 
 Third, there are *conceptual* cases, grounding claims that correspond to certain conceptually necessary conditionals (cf. Smithson 2020)[^smithson-2020]. For example, you might think that it’s conceptually necessary that if the truck is burgundy then the truck is red. The corresponding grounding claim:
 
-- [The truck is burgundy] grounds [The truck is red].
+* [The truck is burgundy] grounds [The truck is red].
 
 For further examples of this type, consider:
 
-- [Trucks are essentially artifacts] grounds [It’s necessary that any truck is an artifact].
-- [The figure is a rectangle with sides of equal length] grounds [The figure is a square].
+* [Trucks are essentially artifacts] grounds [It’s necessary that any truck is an artifact].
+* [The figure is a rectangle with sides of equal length] grounds [The figure is a square].
 
 The thought is that it’s conceptually necessary that if trucks are essentially artifacts, then it’s necessary that any truck is an artifact; and it’s conceptually necessary that if the figure is a rectangle with sides of equal length, then the figure is a square.
 
@@ -82,11 +83,11 @@ As mentioned above, these categories are aren’t intended to be exclusive or ex
 
 So far, we’ve focused on specific grounding claims (i.e., claims to the effect that this collection of facts grounds that fact), but various generic grounding claims are illustrative cases as well. There are illustrative generic grounding claims corresponding to the specific grounding claims discussed above, such as:
 
-- Facts concerning the instantiation of determinate properties ground facts concerning the instantiation of determinable properties.
+* Facts concerning the instantiation of determinate properties ground facts concerning the instantiation of determinable properties.
 
 Here’s another example, one not connected to any specific grounding claim we have discussed so far:
 
-- Chemical facts ground biological facts.
+* Chemical facts ground biological facts.
 
 This last example speaks to the idea that grounding relations between different kinds of facts are that in virtue of which the world has a layered structure (see §3.2 for related discussion).
 
@@ -108,7 +109,7 @@ There are a variety of issues to address related to the nature of grounding. In 
 
 What are the central features of grounding? Grounding theorists routinely claim that grounding is fully objective. But, given that objectivity and related notions are used in a variety of ways in philosophy, it comes as no surprise that there are different ways of understanding precisely what is being claimed here. On one approach, the issue chiefly concerns the regimentation of grounding discourse. If grounding claims are to be formulated with a parameter for facts concerning human mental activity, then grounding isn’t fully objective (Dasgupta 2017)[^dasgupta-2017]. On a more “metaphysical” approach, the issue instead chiefly concerns the essence or nature of grounding, specifically whether grounding is essentially connected to subjects. Suppose, for example, that part of what it is to be grounding is that $[P],$ $[P'],$ … grounds $[Q]$ only if certain epistemic conditions obtain (e.g., actual subjects are in a position to understand certain propositions concerning $[P],$ $[P'],$ … and $[Q]$). In this case, grounding isn’t objective.
 
-What might speak in favor of objectivism about grounding? Perhaps our considered views about causation should guide our theorizing about grounding (cf. Bernstein 2015). Schaffer (2016a)[^schaffer-2016a] conceives of grounding as being broadly analogous to causation and proposes to extend the familiar structural equation models for causation to grounding. And A. Wilson (2018)[^wilson-2018][^wilson-2018-2] argues that grounding is indeed a type of causation, proposing an interventionist account of grounding. So, provided that it’s a bad idea to outfit causal claims with a parameter for facts concerning human mental activity, this is probably a bad idea for grounding claims as well (cf. Bernstein 2018)[^bernstein-2018]. Subjectivism (the claim that, while some facts ground other facts, grounding isn’t fully objective), however, isn’t beyond the pale. One potential route to subjectivism is this: endorse unionism (grounding is explanation_{*G*}) and argue that explanation_{*G*} is by its nature subject involving (Maurin 2019; Thompson 2018)[^maurin-2019][^thompson-2018].
+What might speak in favor of objectivism about grounding? Perhaps our considered views about causation should guide our theorizing about grounding (cf. Bernstein 2015). Schaffer (2016a)[^schaffer-2016a] conceives of grounding as being broadly analogous to causation and proposes to extend the familiar structural equation models for causation to grounding. And A. Wilson (2018)[^wilson-2018][^wilson-2018-2] argues that grounding is indeed a type of causation, proposing an interventionist account of grounding. So, provided that it’s a bad idea to outfit causal claims with a parameter for facts concerning human mental activity, this is probably a bad idea for grounding claims as well (cf. Bernstein 2018)[^bernstein-2018]. Subjectivism (the claim that, while some facts ground other facts, grounding isn’t fully objective), however, isn’t beyond the pale. One potential route to subjectivism is this: endorse unionism (grounding is explanation<sub>*G*</sub>) and argue that explanation<sub>*G*</sub> is by its nature subject involving (Maurin 2019; Thompson 2018)[^maurin-2019][^thompson-2018].
 
 Roughly speaking, the *representational* approach to grounding has it that grounding is intimately tied to representation (Fine 2012a; Rosen 2010)[^fine-2012a][^rosen-2010], while the *worldly* approach denies this (Audi 2012b; Schaffer 2012)[^audi-2012b][^schaffer-2012]. While the representational/worldly distinction is somewhat hazy, we understand it to be orthogonal to the objective/subjective distinction. One way to sharpen the distinction between the representational and worldly approaches is as follows: on the former, the relata of grounding have concepts among their constituents; on the latter, this isn’t the case (Krämer & Roski 2015; Correia 2017)[^correia-2017][^krämer-2015]. So understood, the representational approach comes in two varieties: either facts are composed entirely of concepts or they’re a mixture of concepts and non-representational items like objects and properties. On the former view, facts are akin to Fregean propositions; on the latter view, they’re instead akin to ordered sets of concepts and non-representational items. (See Correia 2010 for a discussion of the distinction between the representational and worldly approaches where it isn’t assumed that grounding is a relation.)[^correia-2010]
 
@@ -120,29 +121,29 @@ You might also think that if grounding is worldly then unionism is false. The id
 
 Grounding theorists also routinely claim that grounding is hyperintensional (Bader 2013; Leuenberger 2014; Schaffer 2009)[^bader-2013][^leuenberger-2014][^schaffer-2009]. This issue concerns what linguistic distinctions grounding is sensitive to. It will be helpful to begin by considering the hyperintensionality of belief. Consider the following belief attribution:
 
-- Amy believes that Mark Twain was a humorist.
+* Amy believes that Mark Twain was a humorist.
 
 Note that, were we to replace
 
-- Mark Twain was a humorist
+* Mark Twain was a humorist
 
 as it appears in this belief attribution with a necessarily co-extensional expression such as
 
-- Samuel Clemens was a humorist
+* Samuel Clemens was a humorist
 
 the resulting belief attribution may have a different truth-value than the original one. This is the sense in which belief is thought to be hyperintensional.
 
 We can understand the claim that grounding is hyperintensional in a similar way. Consider again the following grounding claim:
 
-- [Beijing exists] grounds [{Beijing} exists].
+* [Beijing exists] grounds [{Beijing} exists].
 
 Were we to replace
 
-- [Beijing exists]
+* [Beijing exists]
 
 as it appears in this grounding claim with a necessarily co-extensional expression such as
 
-- [{Beijing} exists]
+* [{Beijing} exists]
 
 the resulting grounding claim may have a different truth-value than the original one. In this case, it seems that the two grounding claims do in fact differ in truth-value—while the original grounding claim is true, the resulting one is presumably false. (See Duncan, Miller, & Norton 2017 for discussion of the relationship between grounding and various senses of hyperintensionality.)[^duncan-2017][^miller-2017]
 
@@ -150,7 +151,7 @@ Grounding theorists also normally claim that grounding is non-monotonic (Audi 20
 
 ### 2.3 Strict ordering
 
-Some claim that grounding is a strict order—it’s transitive, irreflexive, and asymmetric (Correia 2010; Fine 2012a; Raven 2013)[^correia-2010][^fine-2012a][^raven-2013]. One way to argue that grounding has some or all of these features is to embrace separatism (grounding is determination_{*G*}) and argue that determination_{*G*} or determination in general has some or all of them (Audi 2012a)[^audi-2012a]. Another option is to embrace unionism (grounding is explanation_{*G*}), focusing on the features of explanation_{*G*} or explanation in general (Raven 2015)[^raven-2015]. Another way, still, is to argue that, given either separatism or unionism, grounding plays the theoretical roles normally assigned to it only if it has some or all of these features (Kovacs 2018)[^kovacs-2018]. These strategies can be used to argue that grounding has further properties as well. For example, Litland (2013)[^litland-2013] and Raven (2015)[^raven-2015] claim that explanation in general is non-monotonic, so, given unionism, grounding is as well; and Audi (2012a)[^audi-2012a] claims that determination in general is non-monotonic, so, given separatism, grounding is as well.
+Some claim that grounding is a strict order—it’s transitive, irreflexive, and asymmetric (Correia 2010; Fine 2012a; Raven 2013)[^correia-2010][^fine-2012a][^raven-2013]. One way to argue that grounding has some or all of these features is to embrace separatism (grounding is determination<sub>*G*</sub>) and argue that determination<sub>*G*</sub> or determination in general has some or all of them (Audi 2012a)[^audi-2012a]. Another option is to embrace unionism (grounding is explanation<sub>*G*</sub>), focusing on the features of explanation<sub>*G*</sub> or explanation in general (Raven 2015)[^raven-2015]. Another way, still, is to argue that, given either separatism or unionism, grounding plays the theoretical roles normally assigned to it only if it has some or all of these features (Kovacs 2018)[^kovacs-2018]. These strategies can be used to argue that grounding has further properties as well. For example, Litland (2013)[^litland-2013] and Raven (2015)[^raven-2015] claim that explanation in general is non-monotonic, so, given unionism, grounding is as well; and Audi (2012a)[^audi-2012a] claims that determination in general is non-monotonic, so, given separatism, grounding is as well.
 
 While the view that grounding is a strict-order is the prevailing view, what reasons might there be to think otherwise? (As Bliss & Priest [2018b] note, there are various possible combinations of formal properties that we may wish to ultimately consider.) Let’s begin with transitivity. Consider the following case, adapted from one that Schaffer (2012)[^schaffer-2012] proposes. Suppose that the following claims are true, where *g* is a metal globe:
 
@@ -206,7 +207,7 @@ That grounding figures in ordinary and philosophical thinking (and perhaps other
 
 The *unity argument* says that grounding is a justified posit because of its unifying role (Audi 2012a; Rosen 2010; Schaffer 2009)[^audi-2012a][^rosen-2010][^schaffer-2009]. On one way of casting the argument, it has three premises. First, there is substantial unity among the metaphysical relations (relations familiar from metaphysics such as functional realization and set formation that resist analysis in purely modal terms). Second, where there is substantial unity, plausibly there is a unifier, something that explains why the relations in question resemble one another in the manner they do. Third, if there is a unifier for the metaphysical relations, the best candidate is grounding.
 
-The *explanation argument* says that grounding is a justified posit because of its explanatory role (Audi 2012a; Dasgupta 2014a; Fine 2012a; Litland 2017; Schaffer 2016a)[^audi-2012a][^dasgupta-2014a][^fine-2012a][^litland-2017][^schaffer-2016a]. Recalling the distinction between unionism and separatism (see §1.1), the argument proceeds differently depending on which view is in play (Kovacs 2017)[^kovacs-2017]. Given separatism (grounding is determination_{*G*}), one way to cast the explanation argument is as follows: there is a form of explanation—what we can call *ontic* explanation—such that explanations of this form are backed by worldly relations; and, among the ontic explanations are ones such that the best candidate for the relation that plays the backing role is determination_{*G*}. Given unionism (grounding is explanation_{*G*}), one way to cast the argument is as follows: there is a form of explanation, what we can call *metaphysical explanation*, such that the connections in metaphysical explanations are best expressed in terms of explanation_{*G*}.
+The *explanation argument* says that grounding is a justified posit because of its explanatory role (Audi 2012a; Dasgupta 2014a; Fine 2012a; Litland 2017; Schaffer 2016a)[^audi-2012a][^dasgupta-2014a][^fine-2012a][^litland-2017][^schaffer-2016a]. Recalling the distinction between unionism and separatism (see §1.1), the argument proceeds differently depending on which view is in play (Kovacs 2017)[^kovacs-2017]. Given separatism (grounding is determination<sub>*G*</sub>), one way to cast the explanation argument is as follows: there is a form of explanation—what we can call *ontic* explanation—such that explanations of this form are backed by worldly relations; and, among the ontic explanations are ones such that the best candidate for the relation that plays the backing role is determination<sub>*G*</sub>. Given unionism (grounding is explanation<sub>*G*</sub>), one way to cast the argument is as follows: there is a form of explanation, what we can call *metaphysical explanation*, such that the connections in metaphysical explanations are best expressed in terms of explanation<sub>*G*</sub>.
 
 The *priority argument* says that grounding is a justified posit because of its direction-fixing role—it fixes the direction of priority between facts, where one fact is prior to another only if the former is more fundamental than the latter. (See §4.3 for further discussion of fundamentality; J. Wilson (2014)[^wilson-2014] initially proposes the priority argument but rejects it—more on this below.) Let a *priority case* be one in which some fact is prior to another and entities these facts concern are yoked by metaphysical relations. One way to cast the priority argument is as follows: there are priority cases in which the direction of metaphysical relations doesn’t determine which fact is prior to the other; and the best candidate for that which fixes the direction of priority in such cases is grounding.
 
@@ -214,23 +215,23 @@ We can cast arguments for grounding in terms of theoretical roles in addition to
 
 As for further potential theoretical applications, some have proposed grounding-theoretic accounts of:
 
-- the nature of properties (Audi 2016; Carmichael 2016)[^audi-2016][^carmichael-2016];
-- the distinction between *intrinsic* and *extrinsic* properties—roughly, properties that something has just in virtue of how that thing is (e.g., being made of tin) vs. properties something has because of how it's related to wholly distinct things (e.g., being next to a tin cup) (Rosen 2010; Witmer et al 2005)[^rosen-2010][^witmer-2005];
-- what it is for an object (e.g., Socrates) in contrast to a word (e.g., ‘Socrates’) to have a definition (Rosen 2015)[^rosen-2015];
-- what it is for one claim to reduce to another (Fine 2001)[^fine-2001]
-- what it is for the world to be stratified into levels (Rabin 2018; Schaffer 2012)[^rabin-2018][^schaffer-2012];
-- how moral facts (e.g., facts about what we’re morally obligated to do) are related to natural facts (e.g., facts concerning what maximizes utility) (Rosen 2017)[^rosen-2017];
-- the special explanatory gap between the experiential and physical truths (Rabin 2019; Trogdon forthcoming)[^rabin-2019];
-- what it is for the existence of certain entities to depend on the existence of others (Schnieder 2020)[^schnieder-2020];
-- what it is for truths to be such that things in the world make them true (Correia 2014; Rodriguez-Pereyra 2005; Schnieder 2006)[^correia-2014][^rodriguez-pereyra-2005][^schnieder-2006];
-- what it is for one theory to be more parsimonious than another (Schaffer 2013);
-- the nature of free will and moral responsibility (Sartorio 2013)[^sartorio-2013];
-- what it is for something (e.g., gender) to be a social construction (Griffith 2018; Schaffer 2017a)[^griffith-2018][^schaffer-2017a];
-- the historically important view that everything has an explanation (Amijee 2020a; Dasgupta 2016; K. McDaniel 2019; Schnieder & Steinberg 2015)[^dasgupta-2016][^mcdaniel-2019][^mcdaniel-2019-2];
-- how multiple objects can exist at the same place and time (Saenz 2015)[^saenz-2015];
-- the view that only present things exist (Baron 2014);
-- the relation between being *F* (e.g., being blue) and having the property *F*-ness (e.g., having blueness) (Dixon 2018)[^dixon-2018];
-- how mental events (e.g., pain) can cause physical events (e.g., wincing) given that such physical events have physical causes (e.g., C-fiber firing) (Clark & Wildman 2018; Kroedel & Schulz 2016)[^clark-2018][^kroedel-2016]; Stenwall 2021; Tiehen 2015).
+* the nature of properties (Audi 2016; Carmichael 2016)[^audi-2016][^carmichael-2016];
+* the distinction between *intrinsic* and *extrinsic* properties—roughly, properties that something has just in virtue of how that thing is (e.g., being made of tin) vs. properties something has because of how it's related to wholly distinct things (e.g., being next to a tin cup) (Rosen 2010; Witmer et al 2005)[^rosen-2010][^witmer-2005];
+* what it is for an object (e.g., Socrates) in contrast to a word (e.g., ‘Socrates’) to have a definition (Rosen 2015)[^rosen-2015];
+* what it is for one claim to reduce to another (Fine 2001)[^fine-2001]
+* what it is for the world to be stratified into levels (Rabin 2018; Schaffer 2012)[^rabin-2018][^schaffer-2012];
+* how moral facts (e.g., facts about what we’re morally obligated to do) are related to natural facts (e.g., facts concerning what maximizes utility) (Rosen 2017)[^rosen-2017];
+* the special explanatory gap between the experiential and physical truths (Rabin 2019; Trogdon forthcoming)[^rabin-2019];
+* what it is for the existence of certain entities to depend on the existence of others (Schnieder 2020)[^schnieder-2020];
+* what it is for truths to be such that things in the world make them true (Correia 2014; Rodriguez-Pereyra 2005; Schnieder 2006)[^correia-2014][^rodriguez-pereyra-2005][^schnieder-2006];
+* what it is for one theory to be more parsimonious than another (Schaffer 2013);
+* the nature of free will and moral responsibility (Sartorio 2013)[^sartorio-2013];
+* what it is for something (e.g., gender) to be a social construction (Griffith 2018; Schaffer 2017a)[^griffith-2018][^schaffer-2017a];
+* the historically important view that everything has an explanation (Amijee 2020a; Dasgupta 2016; K. McDaniel 2019; Schnieder & Steinberg 2015)[^dasgupta-2016][^mcdaniel-2019][^mcdaniel-2019-2];
+* how multiple objects can exist at the same place and time (Saenz 2015)[^saenz-2015];
+* the view that only present things exist (Baron 2014);
+* the relation between being *F* (e.g., being blue) and having the property *F*-ness (e.g., having blueness) (Dixon 2018)[^dixon-2018];
+* how mental events (e.g., pain) can cause physical events (e.g., wincing) given that such physical events have physical causes (e.g., C-fiber firing) (Clark & Wildman 2018; Kroedel & Schulz 2016)[^clark-2018][^kroedel-2016]; Stenwall 2021; Tiehen 2015).
 
 This is by no means an exhaustive list—there is something of a cottage industry of developing grounding-theoretic accounts of items of philosophical interest.
 
@@ -242,7 +243,7 @@ With respect to the unity argument, Koslicki (2015)[^koslicki-2015] and J. Wilso
 
 Roughly speaking, *monists* claim that there is ultimately just one core type of grounding, while *pluralists* claim that there are different types and no core type. It’s important to note that being a pluralist about grounding doesn’t necessarily make you a grounding skeptic, at least given how we understand the usage of the terms. It’s true that some pluralists, as we’ve just seen, are skeptics. But not all of them are. For example, Fine (2012a)[^fine-2012a], a proponent of grounding if anyone is, stresses the differences between various forms of grounding, rejecting the idea that they are unified in a way that might motivate positing a genetic form of grounding. Just what might make it fitting to call one pluralist view a version of skepticism about grounding and another pluralist view non-skeptical instead is perhaps worth further thought. (For further discussion of monism and pluralism about grounding, see Berker 2018, Cohen 2020, Griffith 2014, Litland 2018b, Rettler 2017, and Richardson 2020 and 2021.)[^berker-2018][^cohen-2020][^griffith-2014][^litland-2017][^litland-2018b][^litland-2020][^rettler-2017][^richardson-2020][^richardson-2021]
 
-As for the explanation argument, Kovacs (2017)[^kovacs-2017] objects to both the separatist and unionist versions set out above. For example, Kovacs argues that, with respect to the former version of the argument, worldly relations such as necessitation taken together with facts about their relata, rather than determination_{*G*}, back ontic explanations. Relatedly, Miller and Norton (2017) propose an explanation of why you might judge, say, that {Beijing} exists because Beijing exists that doesn’t appeal to grounding. And Norton and Miller (2019) propose an account of the truth conditions for statements of such explanations that doesn’t appeal to grounding.
+As for the explanation argument, Kovacs (2017)[^kovacs-2017] objects to both the separatist and unionist versions set out above. For example, Kovacs argues that, with respect to the former version of the argument, worldly relations such as necessitation taken together with facts about their relata, rather than determination<sub>*G*</sub>, back ontic explanations. Relatedly, Miller and Norton (2017) propose an explanation of why you might judge, say, that {Beijing} exists because Beijing exists that doesn’t appeal to grounding. And Norton and Miller (2019) propose an account of the truth conditions for statements of such explanations that doesn’t appeal to grounding.
 
 Returning to the priority argument, there are two types of priority cases to consider: cases in which the prior fact is fundamental, and cases in which neither the prior nor posterior facts are fundamental. J. Wilson (2014, 2016a)[^wilson-2014][^wilson-2016a] develops a proposal according to which a primitive notion of fundamentality plays the direction-fixing role in priority cases of the first type. And this primitive notion and other grounding-free considerations (e.g., modal considerations) play the direction-fixing role in cases of the second type. (For non-skeptical rejoinders, see Cameron 2016 and Raven 2017.)[^cameron-2016][^raven-2017]
 
@@ -345,11 +346,7 @@ We might wish to add further conditions ensuring that *F* is *minimal* (there is
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grounding). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/grounding/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=grounding&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/grounding/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grounding" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/grounding/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=grounding&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/grounding/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -357,7 +354,7 @@ We might wish to add further conditions ensuring that *F* is *minimal* (there is
 
 ## Related Entries
 
-causation: the metaphysics of | cosmological argument | dependence, ontological | essential vs. accidental properties | facts | infinite regress arguments | metaphysics | monism | physicalism | principle of sufficient reason | propositions | states of affairs | substance | supervenience | truthmakers
+[causation: the metaphysics of](../c/causation-metaphysics.md) | [cosmological argument](../c/cosmological-argument.md) | [dependence, ontological](../d/dependence-ontological.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [facts](../f/facts.md) | [infinite regress arguments](../i/infinite-regress.md) | [metaphysics](../m/metaphysics.md) | [monism](../m/monism.md) | [physicalism](../p/physicalism.md) | [principle of sufficient reason](../s/sufficient-reason.md) | [propositions](../p/propositions.md) | [states of affairs](../s/states-of-affairs.md) | [substance](../s/substance.md) | [supervenience](../s/supervenience.md) | [truthmakers](../t/truthmakers.md)
 
 ### Acknowledgments
 

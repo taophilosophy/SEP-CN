@@ -1,4 +1,5 @@
 # Thomas Hill Green
+
 **First published Wed Dec 29, 2021; substantive revision Wed Oct 28, 2026**
 
 *Brink, David*
@@ -285,21 +286,17 @@ This is a list of Green’s principal published and unpublished philosophical wr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=green). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/green/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=green&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/green/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=green" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/green/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=green&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/green/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Tyler, Colin, “Thomas Hill Green,” *Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/green/](https://plato.stanford.edu/archives/win2021/entries/green/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=green).]
-- [Centre for Idealism and the New Liberalism](https://www.hull.ac.uk/work-with-us/research/groups/centre-for-idealism-and-the-new-liberalism), University of Hull.
-- [Green’s Grave and Memorial Information at St. Sepulchre’s Cemetery](https://www.stsepulchres.org.uk/burials/green_thomas.html), Oxford.
+* Tyler, Colin, “Thomas Hill Green,” *Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/green/](../g/green.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=green).]
+* [Centre for Idealism and the New Liberalism](https://www.hull.ac.uk/work-with-us/research/groups/centre-for-idealism-and-the-new-liberalism), University of Hull.
+* [Green’s Grave and Memorial Information at St. Sepulchre’s Cemetery](https://www.stsepulchres.org.uk/burials/green_thomas.html), Oxford.
 
 ## Related Entries
 
-Bradley, Francis Herbert | common good | Hegel, Georg Wilhelm Friedrich | idealism | Kant, Immanuel | liberalism | Mill, John Stuart: moral and political philosophy | perfectionism, in moral and political philosophy | Sidgwick, Henry
+[Bradley, Francis Herbert](../b/bradley.md) | [common good](../c/common-good.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [idealism](../i/idealism.md) | [Kant, Immanuel](../k/kant.md) | [liberalism](../l/liberalism.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [Sidgwick, Henry](../s/sidgwick.md)
 
 ## Notes（原文脚注）
 

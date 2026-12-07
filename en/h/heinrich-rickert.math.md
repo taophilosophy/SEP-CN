@@ -2,7 +2,7 @@
 
 > （《heinrich-rickert》词条补充材料，源：plato.stanford.edu/entries/heinrich-rickert/math.html）
 
-#### Supplement to Heinrich Rickert
+## Supplement to Heinrich Rickert
 
 ## Rickert’s Philosophy of Mathematics
 
@@ -10,19 +10,19 @@ Rickert’s philosophy of mathematics consists of a short book, *Das Eine, die E
 
 Here, Rickert elaborates his critical response to logicism, mainly Natorp’s but also Frege’s (see Dewalque 2007; Catarzi 2016), to the extent that he develops an “implicit comparison” (Heidegger 1987: 179) with Natorp’s *Logische Grundlagen* (1910). Roughly put, Rickert opposes the reducibility of numbers to logical constructions and defends the separation of logic and arithmetic (see EEE: 1–8, 75–93). For this purpose, he adopts a semantic strategy that reduces logic to the *subject-predicate relation* (see EEE: 3–27; Friedman 2000: 30) and consistently shows that *logical identity* and *mathematical equality* differ (see EEE: 27–53, 72–75). On these premises, Rickert argues for a notion of number characterized by specific *alogical properties* (see EEE: 58–72).
 
-- 1. Beyond Logicism and Empiricism
-- 2. The Logical Object
-- D1 ‘Something in general’
-- D2 ‘The connection of form and content’
-- D3 ‘The unity of the One & the Other’
-- D4 ‘The subject-predicate relation’
-- 3. The Numerical Object
-- P1 ‘Homogeneous medium’
-- P2 ‘Order’
-- P3 ‘Quantity’
-- P4 ‘Series’
-- 4. The Historical Relevance
-- Bibliography
+* 1\. Beyond Logicism and Empiricism
+* 2\. The Logical Object
+* D1 ‘Something in general’
+* D2 ‘The connection of form and content’
+* D3 ‘The unity of the One & the Other’
+* D4 ‘The subject-predicate relation’
+* 3\. The Numerical Object
+* P1 ‘Homogeneous medium’
+* P2 ‘Order’
+* P3 ‘Quantity’
+* P4 ‘Series’
+* 4\. The Historical Relevance
+* Bibliography
 
 ## 1. Beyond Logicism and Empiricism
 

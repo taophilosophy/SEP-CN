@@ -1,9 +1,10 @@
 # Gorampa [go rams pa]
+
 **First published Mon Nov 23, 2026**
 
 *Conlon, Ryan*
 
-[*Editor’s Note: The following new entry by Ryan Conlon replaces the [former entry](https://plato.stanford.edu/archives/fall2026/entries/gorampa/) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by Ryan Conlon replaces the [former entry](../g/gorampa.md) on this topic by the previous author.*]
 
 Gorampa Sönam Sengé (Go rams pa bSod nams seng ge, 1429–1489) is one of the most widely studied philosophers of Tibetan Buddhism. Both a polemicist and a systematizer, he is known especially for his fierce critique of Tsongkhapa and subsequent Geluk thinkers, and for formalizing the philosophical orthodoxy of the subsequent Sakya tradition. While Gorampa’s works faced suppression for centuries as the Geluk dominated Tibetan politics and access to printing resources, they were nevertheless widely contested by other polemicists, taken up as textbooks by Sakya monastic colleges, and influential on non-Sakya Tibetan intellectuals, such as the Nyingma scholar Ju Mipham (’Ju Mi pham rnam rgyal rgya mtsho, 1846–1912).
 
@@ -156,19 +157,15 @@ In Tsongkhapa’s system, the Buddha sees conventional reality directly and flaw
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gorampa). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/gorampa/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=gorampa&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/gorampa/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gorampa" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/gorampa/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=gorampa&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/gorampa/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Kassor, Constance, “Gorampa [go rams pa]”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/gorampa/](https://plato.stanford.edu/archives/fall2026/entries/gorampa/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gorampa).]
+* Kassor, Constance, “Gorampa [go rams pa]”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/gorampa/](../g/gorampa.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gorampa).]
 
 ## Related Entries
 
-Gelukpa [dge lugs pa] | Madhyamaka | Nāgārjuna | Sakya Paṇḍita [sa skya paṇ ḍi ta] | Tsongkhapa | two truths in Tibet, theory of
+[Gelukpa \[dge lugs pa\]](../g/gelukpa.md) | [Madhyamaka](../m/madhyamaka.md) | [Nāgārjuna](../n/nagarjuna.md) | [Sakya Paṇḍita \[sa skya paṇ ḍi ta\]](../s/sakya-pandita.md) | [Tsongkhapa](../t/tsongkhapa.md) | [two truths in Tibet, theory of](../t/twotruths-tibet.md)
 
 [^jñānasārasamuccaya-2000]: Āryadeva (attributed), Jñānasārasamuccaya, in Katsumi Mimaki (ed.), 2000, “Jñānasārasamuccaya kk°20–28: Mise au point with a Sanskrit Manuscript”, in J. A. Silk (ed.), *Wisdom, Compassion, and the Searching for Understanding*, Honolulu: University of Hawaiʻi Press, pp. 233–244.
 

@@ -1,4 +1,5 @@
 # Heidegger’s Aesthetics
+
 **First published Thu Feb 4, 2010; substantive revision Wed Apr 3, 2024**
 
 *Thomson, Iain*
@@ -404,7 +405,7 @@ In the end, then, Schapiro’s objection that the shoes belonged not to a farmer
 Abbreviations Used for Works by Heidegger (translations often modified)
 
 | BT | *Being and Time*. J. Macquarrie and E. Robinson, trans. New York: Harper & Row, 1962. |
-| --- | --- |
+| -- | ------------------------------------------------------------------------------------- |
 | CP | *Contributions to Philosophy (From Enowning)*. P. Emad and K. Maly, trans. Bloomington, IN: Indiana University Press, 1999. |
 | EP | *The End of Philosophy*. J. Stambaugh, trans. New York: Harper & Row, 1973. |
 | DT | *Discourse on Thinking*. J. Anderson and E. Freund, trans. New York: Harper & Row, 1966. |
@@ -440,20 +441,16 @@ Abbreviations Used for Works by Heidegger (translations often modified)
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heidegger-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/heidegger-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=heidegger-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/heidegger-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heidegger-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/heidegger-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=heidegger-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/heidegger-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ereignis—Martin Heidegger in English](http://www.beyng.com/)
-- [*A Pair of Shoes*](http://www.vangoghmuseum.nl/vgm/index.jsp?page=1576), 1886, Vincent van Gogh, at the Van Gogh Museum
+* [Ereignis—Martin Heidegger in English](http://www.beyng.com/)
+* [*A Pair of Shoes*](http://www.vangoghmuseum.nl/vgm/index.jsp?page=1576), 1886, Vincent van Gogh, at the Van Gogh Museum
 
 ## Related Entries
 
-hegel-aesethetics | Heidegger, Martin | hermeneutics | information technology: phenomenological approaches to ethics and | Nietzsche, Friedrich | phenomenology | postmodernism
+hegel-aesethetics | [Heidegger, Martin](../h/heidegger.md) | [hermeneutics](../h/hermeneutics.md) | [information technology: phenomenological approaches to ethics and](../e/ethics-it-phenomenology.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [phenomenology](../p/phenomenology.md) | [postmodernism](../p/postmodernism.md)
 
 ### Acknowledgments
 

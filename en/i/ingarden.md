@@ -1,4 +1,5 @@
 # Roman Ingarden
+
 **First published Thu Jun 12, 2003; substantive revision Thu Jun 11, 2026**
 
 *Thomasson, Amie*
@@ -126,22 +127,18 @@ Ingarden was also a significant influence on the life and work of Pope John Paul
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ingarden). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ingarden/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ingarden&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ingarden/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ingarden" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ingarden/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ingarden&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ingarden/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Roman Ingarden Digital Archive](https://ingarden.archive.uj.edu.pl/en/home/), Jagiellonian University, Poland.
-- [Roman Ingarden and the Realism/Idealism Debate](https://www.ontology.co/ingardenr.htm), (maintained by Raul Corazzon)
-- [Roman Ingarden](http://www.newworldencyclopedia.org/entry/Roman_Ingarden), in *New World Encyclopedia*.
-- [Roman Witold Ingarden](https://www.porta-polonica.de/en/atlas-of-remembrance-places/roman-witold-ingarden), in *Porta Polonica*.
+* [The Roman Ingarden Digital Archive](https://ingarden.archive.uj.edu.pl/en/home/), Jagiellonian University, Poland.
+* [Roman Ingarden and the Realism/Idealism Debate](https://www.ontology.co/ingardenr.htm), (maintained by Raul Corazzon)
+* [Roman Ingarden](http://www.newworldencyclopedia.org/entry/Roman_Ingarden), in *New World Encyclopedia*.
+* [Roman Witold Ingarden](https://www.porta-polonica.de/en/atlas-of-remembrance-places/roman-witold-ingarden), in *Porta Polonica*.
 
 ## Related Entries
 
-categories | facts | Husserl, Edmund | music: philosophy of | ontological commitment | phenomenology | realism
+[categories](../c/categories.md) | [facts](../f/facts.md) | [Husserl, Edmund](../h/husserl.md) | [music: philosophy of](../m/music.md) | [ontological commitment](../o/ontological-commitment.md) | [phenomenology](../p/phenomenology.md) | [realism](../r/realism.md)
 
 ### Acknowledgments
 

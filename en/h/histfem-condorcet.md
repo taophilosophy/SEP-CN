@@ -1,4 +1,5 @@
 # The History of Feminism: Marie-Jean-Antoine-Nicolas de Caritat, Marquis de Condorcet
+
 **First published Tue Mar 10, 2009; substantive revision Tue Jan 11, 2022**
 
 *Landes, Joan*
@@ -203,46 +204,42 @@ Had he lived longer, he would have seen many disappointments, watching as so man
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=histfem-condorcet). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/histfem-condorcet/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=histfem-condorcet&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/histfem-condorcet/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=histfem-condorcet" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/histfem-condorcet/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=histfem-condorcet&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/histfem-condorcet/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Works by Condorcet Online
 
-- Condorcet, 1791, [*Cinq mémoires sur l’instruction publique*](https://classiques.uqam.ca/classiques/condorcet/cinq_memoires_instruction/cinq_memoires.html), hosted at Les classiques des sciences sociales (Université du Québec)
-- Condorcet, Year 6 (1798), URL: [*Esquisse d’un tableau historique des progrès de l’esprit humain*](http://socserv.mcmaster.ca/~econ/ugcm/3ll3/condorcet/cindex1.htm), 4ᵗʰ edition, Paris: Agasse (hosted at U. McMaster).
-- Condorcet, 1789, [*Idées sur le despotisme, à l’usage de ceux qui prononcent ce mot sans l’entendre*](https://gallica.bnf.fr/ark:/12148/bpt6k41724z), extract from *Oeuvres de Condorcet*, vol. 9, A. Condorcet O’Connor and M.F. Arago (eds.), Paris: Didot, 1847.
-- Marie-Jean-Antoine-Nicolas Caritat, Marquis de Condorcet, (1796), [1795], [*Outlines of an historical view of the progress of the human mind*](http://oll.libertyfund.org/index.php?option=com_staticxt&staticfile=show.php%3Ftitle=1669&Itemid=28), a posthumous work of the late M. de Condorcet. (Translated from the French), in The Online Library of Liberty.
-- Condorcet, 1781, [*Reflexions sur l’esclavage des nègres*](https://gallica.bnf.fr/ark:/12148/bpt6k823018), by M. Schwartz, pastor at Bienne.
-- Condorcet, 1790, [Sur l’admission des femmes au droit au cité](http://oll.libertyfund.org/index.php?option=com_staticxt&staticfile=show.php%3Ftitle=1014&Itemid=99999999), Journal de la Société de 1789, 3 juillet 1790, no. V.
+* Condorcet, 1791, [*Cinq mémoires sur l’instruction publique*](https://classiques.uqam.ca/classiques/condorcet/cinq_memoires_instruction/cinq_memoires.html), hosted at Les classiques des sciences sociales (Université du Québec)
+* Condorcet, Year 6 (1798), URL: [*Esquisse d’un tableau historique des progrès de l’esprit humain*](http://socserv.mcmaster.ca/~econ/ugcm/3ll3/condorcet/cindex1.htm), 4ᵗʰ edition, Paris: Agasse (hosted at U. McMaster).
+* Condorcet, 1789, [*Idées sur le despotisme, à l’usage de ceux qui prononcent ce mot sans l’entendre*](https://gallica.bnf.fr/ark:/12148/bpt6k41724z), extract from *Oeuvres de Condorcet*, vol. 9, A. Condorcet O’Connor and M.F. Arago (eds.), Paris: Didot, 1847.
+* Marie-Jean-Antoine-Nicolas Caritat, Marquis de Condorcet, (1796), [1795], [*Outlines of an historical view of the progress of the human mind*](http://oll.libertyfund.org/index.php?option=com_staticxt&staticfile=show.php%3Ftitle=1669&Itemid=28), a posthumous work of the late M. de Condorcet. (Translated from the French), in The Online Library of Liberty.
+* Condorcet, 1781, [*Reflexions sur l’esclavage des nègres*](https://gallica.bnf.fr/ark:/12148/bpt6k823018), by M. Schwartz, pastor at Bienne.
+* Condorcet, 1790, [Sur l’admission des femmes au droit au cité](http://oll.libertyfund.org/index.php?option=com_staticxt&staticfile=show.php%3Ftitle=1014&Itemid=99999999), Journal de la Société de 1789, 3 juillet 1790, no. V.
 
 ### Web Resources on Condorcet
 
-- [Marie Jean Antoine Nicolas Caritat, marquis de Condorcet](http://agora.qc.ca/mot.nsf/Dossiers/Marie_Jean_Antoine_Nicolas_Caritat_marquis_de_Condorcet), Encyclopedia entry, in French (L’Encyclopédie de L’Agora).
-- [Condorcet, l’instruction et la cité](http://www.mezetulle.net/article-1560495.html), blog entry by Catherine Kintzler, 3 parts and references.
-- [Condorcet: le fondateur des systèmes scolaires modernes](https://classiques.uqam.ca/contemporains/massot_alain/condorcet/condorcet.html), text by Alain Massot, presented to the 70e Congrès de l’Acfas, Histoire, Université Laval, QUÉBEC, 16 May 2002.
-- [Condorcet, un mathématicien engagé](http://pagesperso-orange.fr/fabien.besnard/condorcet.htm), by Fabien Besnard, EPF école d’ingénieurs, Sceaux.
-- [*De Condorcet à Gramsci: un élan à rénouveler*](https://classiques.uqam.ca/contemporains/fossaert_robert/de_condorcet_a_gramsci/de_Condorcet.html), text by Robert Fossaert, Paris, 1996.
+* [Marie Jean Antoine Nicolas Caritat, marquis de Condorcet](http://agora.qc.ca/mot.nsf/Dossiers/Marie_Jean_Antoine_Nicolas_Caritat_marquis_de_Condorcet), Encyclopedia entry, in French (L’Encyclopédie de L’Agora).
+* [Condorcet, l’instruction et la cité](http://www.mezetulle.net/article-1560495.html), blog entry by Catherine Kintzler, 3 parts and references.
+* [Condorcet: le fondateur des systèmes scolaires modernes](https://classiques.uqam.ca/contemporains/massot_alain/condorcet/condorcet.html), text by Alain Massot, presented to the 70e Congrès de l’Acfas, Histoire, Université Laval, QUÉBEC, 16 May 2002.
+* [Condorcet, un mathématicien engagé](http://pagesperso-orange.fr/fabien.besnard/condorcet.htm), by Fabien Besnard, EPF école d’ingénieurs, Sceaux.
+* [*De Condorcet à Gramsci: un élan à rénouveler*](https://classiques.uqam.ca/contemporains/fossaert_robert/de_condorcet_a_gramsci/de_Condorcet.html), text by Robert Fossaert, Paris, 1996.
 
 ### Related Web Resources
 
-- Diderot, Denis, 1772, “[Sur les Femmes](https://fr.wikisource.org/wiki/Sur_les_femmes)”, in *Oeuvres complètes de Diderot*, vol. ii: 251–262, edited by J. Assézat and M. Tourneux, Garnier.
-- Dupont-Chatelain, M., 1911, *[Les encyclopédistes et les femme: Diderot–D’Alembert–Grimm–Helvetius–D’Holbach–Rousseau–Voltaire](https://archive.org/details/lesencyclopdis00dupo)*, Paris: H. Daragon.
-- Fauré, C., 2008, “[A nom de l’égalité entre femmes et hommes-dix-huitième siècle](https://halshs.archives-ouvertes.fr/halshs-00274877/document)”.
-- [International Society for Eighteenth Century Studies](http://www.c18.org/).
-- [*Declaration of the Rights of Woman*](https://revolution.chnm.org/d/293/), by Olympe De Gouges, 1791.
-- [The Partisan of Political Equality between Individuals](http://chnm.gmu.edu/revolution/d/597/), Excerpt of a pamphlet by Pierre Guyomar (written in April 1793), from *The French Revolution and Human Rights: A Brief Documentary History*, translated, edited, and with an introduction by Lynn Hunt (Bedford/St. Martin’s: Boston/New York), 1996, 133–135; reproduced at Center for History and New Media, George Mason University.
-- [*Les Femmes de la Révolution*](http://www.gutenberg.org/etext/18738), by Jules Michelet (1798–1874), ebook at Project Gutenberg.
-- Paine, Thomas, 1775, “[An occasional letter on the female sex](https://teachingamericanhistory.org/document/an-occasional-letter-on-the-female-sex/)”.
-- [*A Vindication of the Rights of Woman, with Strictures on Political and Moral Subjects*](http://www.bartleby.com/144/), by Mary Wollstonecraft (Boston: Peter Edes, 1792), hosted at Great Books Online Series at bartleby.com.
+* Diderot, Denis, 1772, “[Sur les Femmes](https://fr.wikisource.org/wiki/Sur_les_femmes)”, in *Oeuvres complètes de Diderot*, vol. ii: 251–262, edited by J. Assézat and M. Tourneux, Garnier.
+* Dupont-Chatelain, M., 1911, *[Les encyclopédistes et les femme: Diderot–D’Alembert–Grimm–Helvetius–D’Holbach–Rousseau–Voltaire](https://archive.org/details/lesencyclopdis00dupo)*, Paris: H. Daragon.
+* Fauré, C., 2008, “[A nom de l’égalité entre femmes et hommes-dix-huitième siècle](https://halshs.archives-ouvertes.fr/halshs-00274877/document)”.
+* [International Society for Eighteenth Century Studies](http://www.c18.org/).
+* [*Declaration of the Rights of Woman*](https://revolution.chnm.org/d/293/), by Olympe De Gouges, 1791.
+* [The Partisan of Political Equality between Individuals](http://chnm.gmu.edu/revolution/d/597/), Excerpt of a pamphlet by Pierre Guyomar (written in April 1793), from *The French Revolution and Human Rights: A Brief Documentary History*, translated, edited, and with an introduction by Lynn Hunt (Bedford/St. Martin’s: Boston/New York), 1996, 133–135; reproduced at Center for History and New Media, George Mason University.
+* [*Les Femmes de la Révolution*](http://www.gutenberg.org/etext/18738), by Jules Michelet (1798–1874), ebook at Project Gutenberg.
+* Paine, Thomas, 1775, “[An occasional letter on the female sex](https://teachingamericanhistory.org/document/an-occasional-letter-on-the-female-sex/)”.
+* [*A Vindication of the Rights of Woman, with Strictures on Political and Moral Subjects*](http://www.bartleby.com/144/), by Mary Wollstonecraft (Boston: Peter Edes, 1792), hosted at Great Books Online Series at bartleby.com.
 
 ## Related Entries
 
-Diderot, Denis | feminist philosophy | feminist philosophy, interventions: liberal feminism | feminist philosophy, interventions: political philosophy | liberalism | Montesquieu, Charles-Louis de Secondat, Baron de | republicanism | rights: human | Rousseau, Jean Jacques | Voltaire | Wollstonecraft, Mary
+[Diderot, Denis](../d/diderot.md) | [feminist philosophy](../f/feminist-philosophy.md) | [feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [feminist philosophy, interventions: political philosophy](../f/feminism-political.md) | [liberalism](../l/liberalism.md) | [Montesquieu, Charles-Louis de Secondat, Baron de](../m/montesquieu.md) | [republicanism](../r/republicanism.md) | [rights: human](../r/rights-human.md) | [Rousseau, Jean Jacques](../r/rousseau.md) | [Voltaire](../v/voltaire.md) | [Wollstonecraft, Mary](../w/wollstonecraft.md)
 
 ## Notes（原文脚注）
 

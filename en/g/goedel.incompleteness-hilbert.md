@@ -2,7 +2,7 @@
 
 > （《goedel》词条补充材料，源：plato.stanford.edu/entries/goedel/incompleteness-hilbert.html）
 
-#### Supplement to Kurt Gödel
+## Supplement to Kurt Gödel
 
 ## Did the Incompleteness Theorems Refute Hilbert’s Program?
 
@@ -26,8 +26,7 @@ Intensional adequacy aside, from other perspectives it would appear that the Hil
 
 We end this consideration of the Second Incompleteness Theorem by noting that there are semantic proofs of consistency of course. In this connection a simple semantic proof of the Second Incompleteness Theorem, which Kripke attributes to Kuratowski, might be worth mentioning. The Kuratowski argument is the following: Set theory cannot prove that set theory is consistent in the strong sense that some $V_{\alpha}$ is a model of set theory. For suppose it does. Then there is *α* such that $V_{\alpha}$ is a model of set theory. Hence there is also in $V_{\alpha}$ some $\beta \lt \alpha$ such that $V_{\beta}$ is a model of set theory. Continuing in this way we get an infinite descending sequence of ordinals, a contradiction. See Kripke 2009.
 
-For further discussion, see the entry on Hilbert’s Program.
-
+For further discussion, see the entry on [Hilbert’s Program](../h/hilbert-program.md).
 
 ## Notes（原文脚注，引自主文）
 

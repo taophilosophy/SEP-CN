@@ -1,4 +1,5 @@
 # Paul-Henri Thiry (Baron) d’Holbach
+
 **First published Fri Sep 6, 2002; substantive revision Tue Oct 1, 2024**
 
 *LeBuffe, Michael*
@@ -107,20 +108,16 @@ Perhaps because of the less cautious advocacy of right to revolution among other
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=holbach). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/holbach/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=holbach&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/holbach/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=holbach" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/holbach/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=holbach&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/holbach/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [English translations of a number of Holbach’s works](https://www.gutenberg.org/browse/authors/h#a2420), from Project Gutenberg.
-- [Digital d’Holbach, an excellent and rapidly developing collection of resources](https://www.voltaire.ox.ac.uk/digital-enlightenment/digital-dholbach), from the Voltaire Foundation.
+* [English translations of a number of Holbach’s works](https://www.gutenberg.org/browse/authors/h#a2420), from Project Gutenberg.
+* [Digital d’Holbach, an excellent and rapidly developing collection of resources](https://www.voltaire.ox.ac.uk/digital-enlightenment/digital-dholbach), from the Voltaire Foundation.
 
 ## Related Entries
 
-Locke, John | Spinoza, Baruch
+[Locke, John](../l/locke.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^le-1761]: *Le Christianisme dévoilé*, Nancy, 1761.
 

@@ -1,4 +1,5 @@
 # Game Theory
+
 **First published Sat Jan 25, 1997; substantive revision Sun Sep 3, 2023**
 
 *Ross, Don*
@@ -91,12 +92,7 @@ The point of representing games using trees can best be grasped by visualizing t
 
 Trees are used to represent *sequential* games, because they show the order in which actions are taken by the players. However, games are sometimes represented on *matrices* rather than trees. This is the second type of mathematical object used to represent games. Matrices, unlike trees, simply show the outcomes, represented in terms of the players’ utility functions, for every possible combination of strategies the players might use. For example, it makes sense to display the river-crossing game from Section 1 on a matrix, since in that game both the fugitive and the hunter have just one move each, and each chooses their move in ignorance of what the other has decided to do. Here, then, is *part of* the matrix:
 
-|   | Hunter |   |   |   |
-| --- | --- | --- | --- | --- |
-| *Safe Bridge* | *Rocky Bridge* | *Cobra Bridge* |   |   |
-| Fugitive | *Safe Bridge* | 0,1 | 1,0 | 1,0 |
-| *Rocky Bridge* | ? | 0,1 | ? |   |
-| *Cobra Bridge* | ? | ? | 0,1 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="3">Hunter</th></tr> <tr> <th><i>Safe Bridge</i></th> <th><i>Rocky Bridge</i></th> <th><i>Cobra Bridge</i></th></tr> <tr> <th rowspan="3">Fugitive</th> <th><i>Safe Bridge</i></th> <td>0,1</td> <td>1,0</td> <td>1,0</td></tr> <tr> <th><i>Rocky Bridge</i></th> <td>?</td> <td>0,1</td> <td>?</td></tr> <tr> <th><i>Cobra Bridge</i></th> <td>?</td> <td>?</td> <td>0,1</td></tr> </table>
 
 *Figure 2*
 
@@ -118,11 +114,7 @@ $$\begin{align} \text{Go free } &\gg 4 \\ 2 \text{ years } &\gg 3 \\ 5 \text{ ye
 
 The numbers in the function above are now used to express each player’s *payoffs* in the various outcomes possible in the situation. We can represent the problem faced by both of them on a single matrix that captures the way in which their separate choices interact; this is the strategic form of their game:
 
-|   | Player II |   |   |
-| --- | --- | --- | --- |
-| *Confess* | *Refuse* |   |   |
-| Player I | *Confess* | 2,2 | 4,0 |
-| *Refuse* | 0,4 | 3,3 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="2">Player II</th></tr> <tr> <th><i>Confess</i></th> <th><i>Refuse</i></th></tr> <tr> <th rowspan="2">Player I</th> <th><i>Confess</i></th> <td>2,2</td> <td>4,0</td></tr> <tr> <th><i>Refuse</i></th> <td>0,4</td> <td>3,3</td> </tr> </table>
 
 *Figure 3*
 
@@ -192,11 +184,7 @@ However, most games do not have this property. It won’t be possible, in this o
 
 First, there is the problem that in most non-zero-sum games, there is more than one NE, but not all NE look equally plausible as the solutions upon which strategically alert players would hit. Consider the strategic-form game below (taken from (Kreps 1990, p. 403)[^kreps-1990] (and which we’ll encounter again later under the name ‘Hi-lo’):
 
-|   | II |   |   |
-| --- | --- | --- | --- |
-| $t_1$ | $t_2$ |   |   |
-| I | $s_1$ | 10,10 | 0,0 |
-| $s_2$ | 0,0 | 1,1 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="2">II</th></tr> <tr> <th class="minwid03">$t_1$</th> <th class="minwid03">$t_2$</th></tr> <tr> <th rowspan="2">I</th> <th>$s_1$</th> <td>10,10</td> <td>0,0</td></tr> <tr> <th>$s_2$</th> <td>0,0</td> <td>1,1</td> </tr> </table>
 
 *Figure 6*
 
@@ -204,21 +192,13 @@ This game has two NE: $s_1$-$t_1$ and $s_2$-$t_2$. (Note that no rows or columns
 
 This illustrates the fact that NE is a relatively (logically) *weak* solution concept, often failing to predict intuitively sensible solutions because, if applied alone, it refuses to allow players to use principles of equilibrium selection that, if not *demanded* by economic rationality—or a more ambitious philosopher’s concept of rationality—at least seem both sensible and computationally accessible. Consider another example from Kreps (1990)[^kreps-1990], p. 397:
 
-|   | II |   |   |
-| --- | --- | --- | --- |
-| $t_1$ | $t_2$ |   |   |
-| I | $s_1$ | 10,0 | 5,2 |
-| $s_2$ | 10,1 | 2,0 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="2">II</th></tr> <tr> <th class="minwid03">$t_1$</th> <th class="minwid03">$t_2$</th></tr> <tr> <th rowspan="2">I</th> <th>$s_1$</th> <td>10,0</td> <td>5,2</td></tr> <tr> <th>$s_2$</th> <td>10,1</td> <td>2,0</td> </tr> </table>
 
 *Figure 7*
 
 Here, no strategy strictly dominates another. However, Player I’s top row, $s_1,$ *weakly* dominates $s_2,$ since I does *at least as well* using $s_1$ as $s_2$ for any reply by Player II, and on one reply by II ($t_2$), I does better. So should not the players (and the analyst) delete the weakly dominated row $s_2$? When they do so, column $t_1$ is then strictly dominated, and the NE $s_1$-$t_2$ is selected as the unique solution. However, as Kreps goes on to show using this example, the idea that weakly dominated strategies should be deleted just like strict ones has odd consequences. Suppose we change the payoffs of the game just a bit, as follows:
 
-|   | II |   |   |
-| --- | --- | --- | --- |
-| $t_1$ | $t_2$ |   |   |
-| I | $s_1$ | 10,10 | 5,2 |
-| $s_2$ | 10,11 | 2,0 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="2">II</th></tr> <tr> <th class="minwid03">$t_1$</th> <th class="minwid03">$t_2$</th></tr> <tr> <th rowspan="2">I</th> <th>$s_1$</th> <td>10,10</td> <td>5,2</td></tr> <tr> <th>$s_2$</th> <td>10,11</td> <td>2,0</td> </tr> </table>
 
 *Figure 8*
 
@@ -250,13 +230,7 @@ This game is not intended to fit any preconceived situation; it is simply a math
 
 Now consider the strategic form of this game:
 
-|   | II |   |   |   |   |
-| --- | --- | --- | --- | --- | --- |
-| LL | LR | RL | RR |   |   |
-|   | LL | 3,3 | 3,3 | 0,5 | 0,5 |
-| LR | 3,3 | 3,3 | 0,5 | 0,5 |   |
-| RL | −1,0 | 4,5 | −1,0 | 4,5 |   |
-| RR | −1,0 | 5,−1 | −1,0 | 5,−1 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="4">II</th></tr> <tr> <th class="minwid03">LL</th> <th class="minwid03">LR</th> <th class="minwid03">RL</th> <th class="minwid03">RR</th></tr> <tr> <th rowspan="4"></th> <th>LL</th> <td>3,3</td> <td>3,3</td> <td>0,5</td> <td>0,5</td></tr> <tr> <th>LR</th> <td>3,3</td> <td>3,3</td> <td>0,5</td> <td>0,5</td></tr> <tr> <th>RL</th> <td>&minus;1,0</td> <td>4,5</td> <td>&minus;1,0</td> <td>4,5</td></tr> <tr> <th>RR</th> <td>&minus;1,0</td> <td>5,&minus;1</td> <td>&minus;1,0</td> <td>5,&minus;1</td></tr> </table>
 
 *Figure 10*
 
@@ -378,12 +352,7 @@ What exactly have we done here? We’ve given our agent choices over lotteries, 
 
 We can now fill in the rest of the matrix for the bridge-crossing game that we started to draw in Section 2. If both players are risk-neutral and their revealed preferences respect ROCL, then we have enough information to be able to assign expected utilities, expressed by multiplying the original payoffs by the relevant probabilities, as outcomes in the matrix. Suppose that the hunter waits at the cobra bridge with probability $x$ and at the rocky bridge with probability $y$. Since her probabilities across the three bridges must sum to 1, this implies that she must wait at the safe bridge with probability $1 - (x + y)$. Then, continuing to assign the fugitive a payoff of 0 if he dies and 1 if he escapes, and the hunter the reverse payoffs, our complete matrix is as follows:
 
-|   | Hunter |   |   |   |
-| --- | --- | --- | --- | --- |
-| *Safe Bridge* | *Rocky Bridge* | *Cobra Bridge* |   |   |
-| Fugitive | *Safe Bridge* | 0,1 | 1,0 | 1,0 |
-| *Rocky Bridge* | 0.9,0.1 | 0,1 | 0.9,0.1 |   |
-| *Cobra Bridge* | 0.8,0.2 | 0.8,0.2 | 0,1 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="3">Hunter</th></tr> <tr> <th><i>Safe Bridge</i></th> <th><i>Rocky Bridge</i></th> <th><i>Cobra Bridge</i></th></tr> <tr> <th rowspan="3">Fugitive</th> <th><i>Safe Bridge</i></th> <td>0,1</td> <td>1,0</td> <td>1,0</td></tr> <tr> <th><i>Rocky Bridge</i></th> <td>0.9,0.1</td> <td>0,1</td> <td>0.9,0.1</td></tr> <tr> <th><i>Cobra Bridge</i></th> <td>0.8,0.2</td> <td>0.8,0.2</td> <td>0,1</td></tr> </table>
 
 *Figure 12*
 
@@ -510,21 +479,13 @@ Following Lewis’s (1969)[^lewis-1969] introduction of coordination games into 
 
 Consider again the one-shot Prisoner’s Dilemma as discussed in Section 2.4 and produced, with an inverted matrix for ease of subsequent discussion, as follows:
 
-|   | II |   |   |
-| --- | --- | --- | --- |
-| $C$ | $D$ |   |   |
-| I | $C$ | 2,2 | 0,3 |
-| $D$ | 3,0 | 1,1 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="2">II</th></tr> <tr> <th class="minwid03">$C$</th> <th class="minwid03">$D$</th></tr> <tr> <th rowspan="2">I</th> <th>$C$</th> <td>2,2</td> <td>0,3</td></tr> <tr> <th>$D$</th> <td>3,0</td> <td>1,1</td> </tr> </table>
 
 (C denotes the strategy of cooperating with one’s opponent (i.e., refusing to confess) and D denotes the strategy of defecting on a deal with one’s opponent (i.e., confessing).) Many people find it incredible when a game theorist tells them that players designated with the honorific ‘rational’ must choose in this game in such a way as to produce the outcome (D,D). The explanation seems to require appeal to very strong forms of both descriptive and normative individualism. After all, if the players attached higher value to the social good (for their 2-person society of thieves) than to their individual welfare, they could then do better individually too; obstinate individualism, it is objected, yields behavior that is perverse from the individually optimizing point of view, and so seems incoherent. The players undermine their own welfare, one might argue, because they obstinately refuse to pay any attention to the social context of their choices. Sugden (1993)[^sugden-1993] seems to have been the first to suggest that even non-altruistic players in the one-shot PD might jointly see that they could reason *as a team*, that is, arrive at their choices of strategies by asking ‘What is best for *us*?’ instead of ’What is best for *me*?’.
 
 Binmore (1994)[^binmore-1994] forcefully argues that this line of criticism confuses game theory as mathematics with questions about which game theoretic models are most typically applicable to situations in which people find themselves. If players value the utility of a team they’re part of over and above their more narrowly individualistic interests, then this should be represented in the payoffs associated with a game theoretic model of their choices. In the situation modeled as a PD above, if the two players’ concern for ‘the team’ were strong enough to induce a switch in strategies from D to C, then the payoffs in the (cardinally interpreted) upper left cell would have to be raised to at least 3. (*At* 3, players would be indifferent between cooperating and defecting.) Then we get the following transformation of the game:
 
-|   | II |   |   |
-| --- | --- | --- | --- |
-| $C$ | $D$ |   |   |
-| I | $C$ | 4,4 | 0,3 |
-| $D$ | 3,0 | 1,1 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="2">II</th></tr> <tr> <th class="minwid03">$C$</th> <th class="minwid03">$D$</th></tr> <tr> <th rowspan="2">I</th> <th>$C$</th> <td>4,4</td> <td>0,3</td></tr> <tr> <th>$D$</th> <td>3,0</td> <td>1,1</td> </tr> </table>
 
 This is no longer a PD; it is an *Assurance game*, which has two NE at (C,C) and (D,D), with the former being Pareto superior to the latter. Thus if the players find this equilibrium, we should not say that they have played non-NE strategies in a PD. Rather, we should say that the PD was the wrong model of their situation.
 
@@ -532,19 +493,11 @@ The critic of individualism can acknowledge Binmore’s logical point but accomm
 
 Now consider the following Pure Coordination game:
 
-|   | II |   |   |
-| --- | --- | --- | --- |
-| $C$ | $D$ |   |   |
-| I | $C$ | 1,1 | 0,0 |
-| $D$ | 0,0 | 1,1 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="2">II</th></tr> <tr> <th class="minwid03">$C$</th> <th class="minwid03">$D$</th></tr> <tr> <th rowspan="2">I</th> <th>$C$</th> <td>1,1</td> <td>0,0</td></tr> <tr> <th>$D$</th> <td>0,0</td> <td>1,1</td> </tr> </table>
 
 We can interpret this as representing a situation in which players are narrowly individualistic, and thus each indifferent between the two NE of (U, L) and (D, R), or are team reasoners but haven’t recognized that their team is better off if they stabilize around one of the NE rather than the other. If they do come to such recognition, perhaps by finding a focal point, then the Pure Coordination game is transformed into the following game known as *Hi-Lo*:
 
-|   | II |   |   |
-| --- | --- | --- | --- |
-| $t_1$ | $t_2$ |   |   |
-| I | $s_1$ | 10,10 | 0,0 |
-| $s_2$ | 0,0 | 1,1 |   |
+<table> <tr> <th colspan="2" rowspan="2"></th> <th colspan="2">II</th></tr> <tr> <th class="minwid03">$t_1$</th> <th class="minwid03">$t_2$</th></tr> <tr> <th rowspan="2">I</th> <th>$s_1$</th> <td>10,10</td> <td>0,0</td></tr> <tr> <th>$s_2$</th> <td>0,0</td> <td>1,1</td> </tr> </table>
 
 Crucially, here the transformation requires more than *mere* team reasoning. The players also need focal points to know which of the two Pure Coordination equilibria offers the less risky prospect for social stabilization (Binmore 2008)[^binmore-2008]. In fact, Bacharach and his executors are interested in the relationship between Pure Coordination games and Hi-Lo games for a special reason. It does not seem to imply any criticism of NE as a solution concept that it doesn’t favor one strategy vector over another in a Pure Coordination game. However, NE *also* doesn’t favor the choice of (U, L) over (D, R) in the Hi-Lo game depicted, because (D, R) is also a NE. At this point Bacharach and his friends adopt the philosophical reasoning of the refinement program. Surely, they complain, ‘rationality’ recommends (U, L). Therefore, they conclude, axioms for team reasoning should be built into refined foundations of game theory.
 
@@ -636,7 +589,7 @@ As Binmore (2009)[^binmore-2009] and Gintis (2009a)[^gintis-2009a] both stress, 
 
 Game theory has been fruitfully applied in evolutionary biology, where species and/or genes are treated as players, since pioneering work by Maynard Smith (1982)[^maynard-1982][^smith-1982] and his collaborators. Evolutionary (or *dynamic*) game theory subsequently developed into a significant mathematical extension, with several distinct sub-extensions, applicable to many settings apart from the biological. Skyrms (1996)[^skyrms-1996] uses evolutionary game theory to try to answer questions Lewis could not even ask, about the conditions under which language, concepts of justice, the notion of private property, and other non-designed, general phenomena of interest to philosophers would be likely to arise. What is novel about evolutionary game theory is that moves are not chosen through deliberation by the individual agents. Instead, agents are typically hard-wired with particular strategies, and success for a strategy is defined in terms of the number of copies of itself that it will leave to play in the games of succeeding generations, given a population in which other strategies with which it acts are distributed at particular frequencies. In this kind of problem setting, the strategies themselves are the players, and individuals who play these strategies are their relatively blind executors, who receive the immediate-run costs and benefits associated with outcomes not because they choose the outcomes in question, but because ancestors from whom they inherited their strategic dispositions recurrently benefited from the outcomes of *their* similar games.
 
-The discussion here will closely follow Skyrms’s. This involves a restriction in generality. Reference was made above to evolutionary game theory as including ‘distinct sub-extensions’. What was meant by that is that, like classical game theory, it features a plurality of ‘solution’ concepts. Strictly speaking, these are different concepts of dynamic *stability*, which is a different idea of equilibrium from the economic equilibrium notion represented by classical game-theoretic *literal* solution concepts. An extensive literature (see immediately below) maps the stability concepts for evolutionary games onto the classical solution concepts. Reviewing the range of stability concepts would involve redundancy in the present context, because that is the main task of a sister entry in the *Stanford Encyclopedia of Philosophy* by J. McKenzie Alexander: [Game Theory, Evolutionary](https://plato.stanford.edu/entries/game-evolutionary/). This complements a fuller exposition with emphasis on philosophical issues in Alexander (2023)[^alexander-2023], which in turn rests on formal foundations reviewed in classic texts by Weibull (1995)[^weibull-1995] and Samuelson (1997)[^samuelson-1997]. The Skyrms analysis summarized here relies on just one of the stability concepts, *the replicator dynamics*.
+The discussion here will closely follow Skyrms’s. This involves a restriction in generality. Reference was made above to evolutionary game theory as including ‘distinct sub-extensions’. What was meant by that is that, like classical game theory, it features a plurality of ‘solution’ concepts. Strictly speaking, these are different concepts of dynamic *stability*, which is a different idea of equilibrium from the economic equilibrium notion represented by classical game-theoretic *literal* solution concepts. An extensive literature (see immediately below) maps the stability concepts for evolutionary games onto the classical solution concepts. Reviewing the range of stability concepts would involve redundancy in the present context, because that is the main task of a sister entry in the *Stanford Encyclopedia of Philosophy* by J. McKenzie Alexander: [Game Theory, Evolutionary](../g/game-evolutionary.md). This complements a fuller exposition with emphasis on philosophical issues in Alexander (2023)[^alexander-2023], which in turn rests on formal foundations reviewed in classic texts by Weibull (1995)[^weibull-1995] and Samuelson (1997)[^samuelson-1997]. The Skyrms analysis summarized here relies on just one of the stability concepts, *the replicator dynamics*.
 
 Consider how natural selection works to change lineages of animals, modifying, creating and destroying species. The basic mechanism is *differential reproduction*. Any animal with *heritable* features that increase its *expected relative frequency of offspring* in a population of organisms will tend to increase in prevalence so long as the environment remains relatively stable. These offspring will typically inherit the features in question (with some variation due to mutations, and some variation in frequencies due to statistical noise). Therefore, the proportion of these features in the population will gradually increase as generations pass. Some of these features may *go to fixation*, that is, eventually take over the entire population (until the environment changes).
 
@@ -825,22 +778,18 @@ In the following section, books and articles which no one seriously interested i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=game-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/game-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=game-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/game-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=game-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/game-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=game-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/game-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Abbas, A., 2003, “[The Algebra of Utility Inference](https://arxiv.org/abs/cs/0310044),” Cornell University working paper.
-- [What is Game Theory?](http://www.dklevine.com/general/whatis.htm), David K. Levine, Economics, UCLA.
-- [Game Theory, Experimental Economics, and Market Design](https://web.stanford.edu/~alroth/alroth.html), page maintained by Al Roth (Economics, Stanford).
-- [ Mindshapring, Conditional Games, and the Harsanyi Doctrone, Don Ros and Wynn C. Stirling](https://cear.gsu.edu/files/2023/03/Mindshaping-Conditional-Games-and-the-Harsanyi-Doctrine-March-2.pdf). Center for the Economic Analysis of Risk (CEAR) Working Paper 2023–03.
+* Abbas, A., 2003, “[The Algebra of Utility Inference](https://arxiv.org/abs/cs/0310044),” Cornell University working paper.
+* [What is Game Theory?](http://www.dklevine.com/general/whatis.htm), David K. Levine, Economics, UCLA.
+* [Game Theory, Experimental Economics, and Market Design](https://web.stanford.edu/~alroth/alroth.html), page maintained by Al Roth (Economics, Stanford).
+* [ Mindshapring, Conditional Games, and the Harsanyi Doctrone, Don Ros and Wynn C. Stirling](https://cear.gsu.edu/files/2023/03/Mindshaping-Conditional-Games-and-the-Harsanyi-Doctrine-March-2.pdf). Center for the Economic Analysis of Risk (CEAR) Working Paper 2023–03.
 
 ## Related Entries
 
-economics: philosophy of | game theory: and ethics | game theory: evolutionary | logic: and games | preferences | prisoner’s dilemma
+[economics: philosophy of](../e/economics.md) | [game theory: and ethics](../g/game-ethics.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [logic: and games](../l/logic-games.md) | [preferences](../p/preferences.md) | [prisoner’s dilemma](../p/prisoner-dilemma.md)
 
 ### Acknowledgments
 

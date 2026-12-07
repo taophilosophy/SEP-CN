@@ -2,7 +2,7 @@
 
 > （《intuitionistic-logic-development》词条补充材料，源：plato.stanford.edu/entries/intuitionistic-logic-development/heyting-logic.html）
 
-#### Supplement to The Development of Intuitionistic Logic
+## Supplement to The Development of Intuitionistic Logic
 
 ## The Turn to Heyting’s Formalized Logic and Arithmetic
 
@@ -25,7 +25,6 @@ Such mathematical interpretations are not meaning explanations. There are two ar
 It would therefore be a mistake to see in mathematical interpretations of intuitionistic systems ways to make the Proof Interpretation “rigorous” or “precise”. The difference is not one of degree but of kind.[^note-33] The point is general, and it makes no difference if the interpreting theory $V$ is intuitionistic.[^note-34] On the other hand, it is not at all ruled out that for an interpreting theory $V$ itself an explanation can be given that is arguably superior to the Proof Interpretation in some respect; this was Gödel’s philosophical aim for his Dialectica Interpretation.
 
 A related point can be made about model-theoretic semantics for a(ny) logic (Dummett 1973: 293–294): these map formulas to mathematical objects, without there being an intrinsic connection between those objects and the concepts related to our understanding and use of a language. By itself, therefore, such a semantics does not contribute to a meaning explanation. (The first argument on mathematical interpretations, above, is essentially the same as this one.) But for metamathematical purposes, such model-theoretic semantics have proved extremely valuable. Note that Heyting (1930) used model-theoretic semantics to show the independence of his axioms for propositional logic. A wide variety of model-theoretic semantics for intuitionistic systems has been developed since, beginning with the topological ones of Stone (1937) and Tarski (1938). Of the remaining ones, among the best known are Beth models (Beth 1956), Kripke models (Kripke 1965), and topos models. For Kripke models, see the section *Kripke semantics for intuitionistic logic* of Moschovakis 2007; for other models and further references, see Kleene and Vesley 1965: 6 and Artemov 2001.
-
 
 ## Notes（原文脚注，引自主文）
 

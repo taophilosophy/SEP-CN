@@ -1,4 +1,5 @@
 # Hume’s Aesthetics
+
 **First published Wed Dec 17, 2003; substantive revision Tue Apr 21, 2020**
 
 *Gracyk, Theodore*
@@ -35,7 +36,7 @@ Hume regards the natural capacity of taste as fundamental to the human ability t
 
 Hume’s eighteenth-century terminology includes a pair of terms no longer in general use. In his basic nomenclature, “taste in morals, eloquence, or beauty” assigns either “approbation” or “disapprobation” (or some combination of both) to objects of taste (T, 547n). Approbation is “a peculiar delight” (T, 298) and a “*particular* kind of pleasure” (T, 472). It feels different from other pleasures. He variously characterizes approbation as a feeling of approval, liking, or affection. A beautiful object or action strikes us as amiable, agreeable, and desirable. Yet moral and aesthetic responses are not identical, for “the satisfaction is different, [which] keeps our sentiments concerning them from being confounded” (T, 472). Hume describes the feeling of disapprobation as one of disapproving, disliking, and contempt. An ugly object or vicious action feels odious, disagreeable, and undesirable.
 
-In the eighteenth-century context of moral theory, “sentiment” is a generic label for emotions. (Hume’s theory is sometimes identified as “sentimentalism,” but that term has unfortunate modern connotations—though see the entry on moral sentimentalism.) In Hume’s technical vocabulary, all emotions are impressions, not ideas. The sentiments associated with beauty and ugliness are reflective impressions. They are not “impressions of the senses.” Instead, they are responses to sensory impressions (T, 276).
+In the eighteenth-century context of moral theory, “sentiment” is a generic label for emotions. (Hume’s theory is sometimes identified as “sentimentalism,” but that term has unfortunate modern connotations—though see the entry on [moral sentimentalism](../m/moral-sentimentalism.md).) In Hume’s technical vocabulary, all emotions are impressions, not ideas. The sentiments associated with beauty and ugliness are reflective impressions. They are not “impressions of the senses.” Instead, they are responses to sensory impressions (T, 276).
 
 Beauty is a feeling of approbation, and an original, simple impression of the mind. Impressions are contrasted with ideas, which he alternatively calls “thoughts.” Ideas are “copies” of impressions, and seldom have the force or clarity of the experiences they copy. For Hume, experiencing a particular kind of approbation is a necessary condition for thinking about the idea of beauty. An individual cannot construct the idea of beauty out of other ideas, which is equivalent to saying that the idea derives from the proper sentiment of approbation (T, 469). In the complete absence of the operations of taste, thoughts about beauty would not occur.
 
@@ -188,12 +189,12 @@ Unfortunately, this interpretation merely heightens the problem. What is it that
 The abbreviations and texts cited above are as follows:
 
 | [T] | *A Treatise of Human Nature*, edited by L. A. Selby-Bigge, 2nd ed. revised by P.H. Nidditch, Oxford: Clarendon Press, 1975. [Page references above are to this edition.] |
-| --- | --- |
-|   | *A Treatise of Human Nature*, edited by David Fate Norton and Mary J. Norton, Oxford/New York: Oxford University Press, 2000. |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| | *A Treatise of Human Nature*, edited by David Fate Norton and Mary J. Norton, Oxford/New York: Oxford University Press, 2000. |
 | [EHU] | *An Enquiry concerning Human Understanding*, in *Enquiries concerning Human Understanding and concerning the Principles of Morals*, edited by L. A. Selby-Bigge, 3rd edition revised by P. H. Nidditch, Oxford: Clarendon Press, 1975. |
 | [EHUa] | *An Enquiry concerning Human Understanding*, edited by Tom L. Beauchamp, Oxford/New York: Oxford University Press, 1999. |
 | [EPM] | *An Enquiry concerning the Principles of Morals*, in *Enquiries concerning Human Understanding and concerning the Principles of Morals*, edited by L. A. Selby-Bigge, 3rd edition revised by P. H. Nidditch, Oxford: Clarendon Press, 1975.[Page references above are to this edition.] |
-|   | *Enquiry concerning the Principles of Morals*, edited by Tom L. Beauchamp, Oxford/New York: Oxford University Press, 1998. |
+| | *Enquiry concerning the Principles of Morals*, edited by Tom L. Beauchamp, Oxford/New York: Oxford University Press, 1998. |
 | [HL] | *The Letters of David Hume*, edited by J.Y.T. Greig, 2 volumes, Oxford: Clarendon Press, 1932. |
 | [PW] | *The Philosophical Works of David Hume*, edited by T. H. Green and T. H. Grose. 4 volumes, London: Longman, Green, 1874–75. [Page references below to individual essays are to volume 3 of this edition.] |
 | [C] | “Of Commerce,” in PW, Volume 3. |
@@ -211,22 +212,18 @@ The abbreviations and texts cited above are as follows:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hume-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hume-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hume-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hume-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hume-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hume-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [American Society for Aesthetics: Aesthetics On-line](https://www.aesthetics-online.org/)
-- [David Hume: Links](http://comp.uark.edu/~rlee/semiau98/humelink.html)
-- [Hume: Essays, Moral, Political, and Literary](http://www.econlib.org/library/LFBooks/Hume/hmMPL.html) (Complete Text online)
-- [The Hume Society](http://humesociety.org/)
+* [American Society for Aesthetics: Aesthetics On-line](https://www.aesthetics-online.org/)
+* [David Hume: Links](http://comp.uark.edu/~rlee/semiau98/humelink.html)
+* [Hume: Essays, Moral, Political, and Literary](http://www.econlib.org/library/LFBooks/Hume/hmMPL.html) (Complete Text online)
+* [The Hume Society](http://humesociety.org/)
 
 ## Related Entries
 
-aesthetics: aesthetic judgment | aesthetics: British, in the 18th century | Aristotle, General Topics: aesthetics | beauty | Hume, David | Hume, David: moral philosophy | moral sentimentalism | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of]
+[aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [beauty](../b/beauty.md) | [Hume, David](../h/hume.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md)
 
 [^baceski-2013]: Baceski, Tina, 2013. “Hume on Art Critics, Wise Men, and the Virtues of Taste,” *Hume Studies*, 39: 233–56.
 

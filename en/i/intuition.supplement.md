@@ -2,7 +2,7 @@
 
 > （《intuition》词条补充材料，源：plato.stanford.edu/entries/intuition/supplement.html）
 
-#### Supplement to Intuition
+## Supplement to Intuition
 
 ## The Logical Structure of the Method of Cases
 
@@ -11,7 +11,7 @@ If one considers the four examples of the method of cases in §2.2, it may seem 
 As this sketch would have it, the proposition which entails the falsity of the analysis in question is justified in some manner by the content of an intuition. However, Williamson (2007) argues, in connection with the Gettier intuition, that difficulties are revealed by considering how to formalize the implicit argument. In particular, as a hypothetical case is being described, one may wonder about the precise content of the allegedly refuting intuition. After all, the scenario contemplated is not believed to be actual. In light of the traditional rationalist’s view that intuition reveals necessary truths, consider a regimentation on which the central intuition has as its content a claim about necessity:
 
 | $\mathrm{K}(x, p)$: | *x* knows that *p*. |
-| --- | --- |
+| ------------------- | ------------------- |
 | $\textrm{JTB}(x, p)$: | *x* has a justified true belief that *p*. |
 | $\textrm{GC}(x, p)$: | *x* stands to *p* as in the Gettier text. |
 
@@ -102,7 +102,7 @@ Much of the relevant literature appears to assume that Williamson’s worry will
 However, there may be cases in which the relevant second premise is not, even formalized as a necessary universal quantification, open to Williamson’s worry. Consider, as one example, the standard New Evil Demon case, in which we are to suppose that there are persons who have (and have always had) internal mental lives exactly like our own but who are radically deceived by an evil demon (Cohen 1984). The intuition that they are justified in believing as they do is taken to refute a crude form of reliabilism. Here, the ambitious reading of (2) appears to go through:
 
 | $\mathrm{J}(x, p)$: | *x* is justified in believing *p*. |
-| --- | --- |
+| ------------------- | ---------------------------------- |
 | $\textrm{ED}(x, p)$: | *x* stands to *p* as in the Evil Demon story. |
 | $\textrm{R}(x, p)$: | *x*’s belief that *p* is reliably produced. |
 

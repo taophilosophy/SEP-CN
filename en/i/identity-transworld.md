@@ -1,4 +1,5 @@
 # Transworld Identity
+
 **First published Tue Jul 25, 2006; substantive revision Thu Aug 18, 2022**
 
 *Mackie, Penelope, Jago, Mark*
@@ -235,11 +236,7 @@ A natural reaction to Lewis’s challenge is to point out that a proponent of tr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=identity-transworld). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/identity-transworld/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=identity-transworld&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/identity-transworld/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=identity-transworld" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/identity-transworld/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=identity-transworld&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/identity-transworld/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -247,7 +244,7 @@ A natural reaction to Lewis’s challenge is to point out that a proponent of tr
 
 ## Related Entries
 
-essential vs. accidental properties | haecceitism | haecceity: medieval theories of | identity | identity: over time | identity: relative | possibilism-actualism debate | possible objects | possible worlds | temporal parts
+[essential vs. accidental properties](../e/essential-accidental.md) | [haecceitism](../h/haecceitism.md) | [haecceity: medieval theories of](../m/medieval-haecceity.md) | [identity](../i/identity.md) | [identity: over time](../i/identity-time.md) | [identity: relative](../i/identity-relative.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible objects](../p/possible-objects.md) | [possible worlds](../p/possible-worlds.md) | [temporal parts](../t/temporal-parts.md)
 
 [^adams-1974]: Adams, R. M., 1974, “Theories of Actuality”, *Noûs*, 8: 211–231; reprinted in Loux 1979.
 

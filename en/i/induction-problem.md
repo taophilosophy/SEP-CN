@@ -1,4 +1,5 @@
 # The Problem of Induction
+
 **First published Wed Mar 21, 2018; substantive revision Tue Nov 22, 2022**
 
 *Henderson, Leah*
@@ -165,7 +166,7 @@ There are also those who dispute the consequences of the dilemma. For example, s
 
 There are also interpreters who have argued that Hume is merely trying to exclude a specific kind of justification of induction, based on a conception of reason predominant among rationalists of his time, rather than a justification in general (Beauchamp & Rosenberg 1981; Baier 2009)[^baier-2009][^beauchamp-1981]. In particular, it has been claimed that it is “an attempt to refute the rationalist belief that at least some inductive arguments are demonstrative” (Beauchamp & Rosenberg 1981: xviii)[^beauchamp-1981]. Under this interpretation, premise P8 should be modified to read something like:
 
-- If there is no chain of reasoning based on demonstrative arguments from the premises to the conclusion of inference *I*, then inference *I* is not justified.
+* If there is no chain of reasoning based on demonstrative arguments from the premises to the conclusion of inference *I*, then inference *I* is not justified.
 
 Such interpretations do however struggle with the fact that Hume’s argument is explicitly a two-pronged attack, which concerns not just demonstrative arguments, but also probable arguments.
 
@@ -519,21 +520,17 @@ Popper’s account appears to be incomplete in an important way. There are alway
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=induction-problem). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/induction-problem/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=induction-problem&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/induction-problem/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=induction-problem" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/induction-problem/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=induction-problem&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/induction-problem/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Vickers, John, “The Problem of Induction,” *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/induction-problem/](https://plato.stanford.edu/archives/spr2018/entries/induction-problem/)>. [This was the previous entry on the problem of induction in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=induction-problem).]
-- [Teaching Theory of Knowledge: Probability and Induction](http://www.ditext.com/clay/armendt2.html), organization of topics and bibliography by Brad Armendt (Arizona State University) and Martin Curd (Purdue).
-- [Forecasting Principles](http://www.forecastingprinciples.com/), A brief survey of prediction markets.
+* Vickers, John, “The Problem of Induction,” *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/induction-problem/](../i/induction-problem.md)>. [This was the previous entry on the problem of induction in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=induction-problem).]
+* [Teaching Theory of Knowledge: Probability and Induction](http://www.ditext.com/clay/armendt2.html), organization of topics and bibliography by Brad Armendt (Arizona State University) and Martin Curd (Purdue).
+* [Forecasting Principles](http://www.forecastingprinciples.com/), A brief survey of prediction markets.
 
 ## Related Entries
 
-Bayes’ Theorem | belief, formal representations of | confirmation | epistemology, formal | Feigl, Herbert | Goodman, Nelson | Hume, David | Kant, Immanuel: and Hume on causality | laws of nature | learning theory, formal | logic: inductive | Popper, Karl | probability, interpretations of | Reichenbach, Hans | simplicity | skepticism | statistics, philosophy of | Strawson, Peter Frederick
+[Bayes’ Theorem](../b/bayes-theorem.md) | [belief, formal representations of](../f/formal-belief.md) | [confirmation](../c/confirmation.md) | [epistemology, formal](../f/formal-epistemology.md) | [Feigl, Herbert](../f/feigl.md) | [Goodman, Nelson](../g/goodman.md) | [Hume, David](../h/hume.md) | [Kant, Immanuel: and Hume on causality](../k/kant-hume-causality.md) | [laws of nature](../l/laws-of-nature.md) | [learning theory, formal](../l/learning-formal.md) | [logic: inductive](../l/logic-inductive.md) | [Popper, Karl](../p/popper.md) | [probability, interpretations of](../p/probability-interpret.md) | [Reichenbach, Hans](../r/reichenbach.md) | [simplicity](../s/simplicity.md) | [skepticism](../s/skepticism.md) | [statistics, philosophy of](../s/statistics.md) | [Strawson, Peter Frederick](../s/strawson.md)
 
 ### Acknowledgments
 
@@ -569,7 +566,7 @@ Particular thanks are due to Don Garrett and Tom Sterkenburg for helpful feedbac
 
 [^carnap-1952]: –––, 1952, *The Continuum of Inductive Methods*, Chicago: University of Chicago Press.
 
-[^carroll-2016]: Carroll, John W., 2016, “Laws of Nature”, *Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/laws-of-nature/](https://plato.stanford.edu/archives/fall2016/entries/laws-of-nature/)>.
+[^carroll-2016]: Carroll, John W., 2016, “Laws of Nature”, *Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/laws-of-nature/](../l/laws-of-nature.md)>.
 
 [^carroll-1895]: Carroll, Lewis, 1895, “What the Tortoise said to Achilles”, *Mind*, 4(14): 278–280.
 
@@ -585,7 +582,7 @@ Particular thanks are due to Don Garrett and Tom Sterkenburg for helpful feedbac
 
 [^finetti-1964]: de Finetti, Bruno, 1964, “Foresight: its logical laws, its subjective sources”, in H.E. Kyburg (ed.), *Studies in subjective probability*, New York: Wiley, pp. 93–158.
 
-[^pierris-2013]: de Pierris, Graciela and Michael Friedman, 2013, “Kant and Hume on Causality”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/kant-hume-causality/](https://plato.stanford.edu/archives/win2013/entries/kant-hume-causality/)>.
+[^pierris-2013]: de Pierris, Graciela and Michael Friedman, 2013, “Kant and Hume on Causality”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/kant-hume-causality/](../k/kant-hume-causality.md)>.
 
 [^dretske-1977]: Dretske, Fred I., 1977, “Laws of Nature”, *Philosophy of Science*, 44(2): 248–68.
 
@@ -607,7 +604,7 @@ Particular thanks are due to Don Garrett and Tom Sterkenburg for helpful feedbac
 
 [^hacking-1975]: Hacking, Ian, 1975, *The Emergence of Probability: a Philosophical Study of Early Ideas About Probability, Induction and Statistical Inference*, Cambridge: Cambridge University Press.
 
-[^hájek-2011]: Hájek, Alan, 2011, “Interpretations of Probability”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/probability-interpret/](https://plato.stanford.edu/archives/win2012/entries/probability-interpret/)>.
+[^hájek-2011]: Hájek, Alan, 2011, “Interpretations of Probability”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/probability-interpret/](../p/probability-interpret.md)>.
 
 [^harman-1968]: Harman, Gilbert, 1968, “Enumerative Induction as Inference to the Best Explanation”, *Journal of Philosophy*, 65(18): 529–533.
 
@@ -653,7 +650,7 @@ Particular thanks are due to Don Garrett and Tom Sterkenburg for helpful feedbac
 
 [^mitchell-1997]: Mitchell, Tom, 1997, *Machine Learning*: McGraw-Hill.
 
-[^morris-2014]: Morris, William E., and Charlotte R. Brown, 2014 [2017], “David Hume”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/hume/](https://plato.stanford.edu/archives/spr2017/entries/hume/)>.
+[^morris-2014]: Morris, William E., and Charlotte R. Brown, 2014 [2017], “David Hume”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/hume/](../h/hume.md)>.
 
 [^norton-2003]: Norton, John D., 2003, “A Material Theory of Induction”, *Philosophy of Science*, 70(4): 647–670.
 
@@ -699,7 +696,7 @@ Particular thanks are due to Don Garrett and Tom Sterkenburg for helpful feedbac
 
 [^schulte-2000]: –––, 2000, “What to believe and what to take seriously: a reply to David Chart concerning the riddle of induction”, *British Journal for the Philosophy of Science,* 51: 151–153.
 
-[^schulte-2017]: –––, 2017 [2018], “Formal Learning Theory”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/learning-formal/](https://plato.stanford.edu/archives/spr2018/entries/learning-formal/)>.
+[^schulte-2017]: –––, 2017 [2018], “Formal Learning Theory”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/learning-formal/](../l/learning-formal.md)>.
 
 [^schurz-2008]: Schurz, Gerhard, 2008, “The Meta-inductivist’s Winning Strategy in the Prediction Game: A New Approach to Hume’s Problem”, *Philosophy of Science*, 75(3): 278–305.
 

@@ -1,4 +1,5 @@
 # Henricus Regius
+
 **First published Tue Aug 12, 2008; substantive revision Tue Mar 3, 2026**
 
 *Clarke, Desmond, Bos, Erik-Jan*
@@ -107,19 +108,15 @@ Many of Regius’ disputations have survived and are scattered throughout librar
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=henricus-regius). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/henricus-regius/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=henricus-regius&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/henricus-regius/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=henricus-regius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/henricus-regius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=henricus-regius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/henricus-regius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Portrait of Regius, [Rijksmuseum, Amsterdam, The Netherlands](https://id.rijksmuseum.nl/200230749).
+* Portrait of Regius, [Rijksmuseum, Amsterdam, The Netherlands](https://id.rijksmuseum.nl/200230749).
 
 ## Related Entries
 
-Arnauld, Antoine | Astell, Mary | cognition: embodied | cosmological argument | dependence, ontological | Descartes, René | Descartes, René: epistemology | Descartes, René: ethics | Descartes, René: life and works | Descartes, René: mathematics | Descartes, René: modal metaphysics | Descartes, René: ontological argument | Descartes, René: physics | Descartes, René: theory of ideas | essential vs. accidental properties | God: and other necessary beings | innate/acquired distinction | innateness: and contemporary theories of cognition | innateness: and language | innateness: historical controversies | Leibniz, Gottfried Wilhelm: philosophy of mind | Locke, John | Malebranche, Nicolas | mind/brain identity theory | More, Henry | ontological arguments | perception: auditory | perception: epistemological problems of | perception: the contents of | perception: the disjunctive theory of | perception: the problem of | rationalism, early modern | religion: philosophy of | Spinoza, Baruch: modal metaphysics | substance
+[Arnauld, Antoine](../a/arnauld.md) | [Astell, Mary](../a/astell.md) | [cognition: embodied](../e/embodied-cognition.md) | [cosmological argument](../c/cosmological-argument.md) | [dependence, ontological](../d/dependence-ontological.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: ethics](../d/descartes-ethics.md) | [Descartes, René: life and works](../d/descartes-works.md) | [Descartes, René: mathematics](../d/descartes-mathematics.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [Descartes, René: ontological argument](../d/descartes-ontological.md) | [Descartes, René: physics](../d/descartes-physics.md) | [Descartes, René: theory of ideas](../d/descartes-ideas.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [God: and other necessary beings](../g/god-necessary-being.md) | [innate/acquired distinction](../i/innate-acquired.md) | [innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [innateness: and language](../i/innateness-language.md) | [innateness: historical controversies](../i/innateness-history.md) | [Leibniz, Gottfried Wilhelm: philosophy of mind](../l/leibniz-mind.md) | [Locke, John](../l/locke.md) | [Malebranche, Nicolas](../m/malebranche.md) | [mind/brain identity theory](../m/mind-identity.md) | [More, Henry](../h/henry-more.md) | [ontological arguments](../o/ontological-arguments.md) | [perception: auditory](../p/perception-auditory.md) | [perception: epistemological problems of](../p/perception-episprob.md) | [perception: the contents of](../p/perception-contents.md) | [perception: the disjunctive theory of](../p/perception-disjunctive.md) | [perception: the problem of](../p/perception-problem.md) | [rationalism, early modern](../r/rationalism-early-modern.md) | [religion: philosophy of](../p/philosophy-religion.md) | [Spinoza, Baruch: modal metaphysics](../s/spinoza-modal.md) | [substance](../s/substance.md)
 
 ### Acknowledgments
 

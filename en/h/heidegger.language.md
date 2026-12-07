@@ -2,17 +2,17 @@
 
 > （《heidegger》词条补充材料，源：plato.stanford.edu/entries/heidegger/language.html）
 
-#### Supplement to Martin Heidegger
+## Supplement to Martin Heidegger
 
 ## Heidegger on Language
 
 In *Being and Time* and works of that period, Heidegger argued that there is a fundamental, pre-linguistic level of significations which forms the foundation of language. “To significations”, Heidegger wrote, “words accrue” (SZ 161; see also GA20: 364). Thus, language was taken to be derivative of our pre-linguistic familiarity with the world. Paradoxically, however, Heidegger simultaneously held that *discourse* (*Rede*), in contrast to *language* (*Sprache*), is ontologically fundamental in articulating the significance of the world: “there is language only because there is discourse, not the other way around” (GA20: 366; see also SZ 161). But discourse seems to be a linguistic phenomenon of some sort or other—after all, ‘*reden*’ in colloquial German just means ‘to talk’ or ‘to speak’. In the years after the publication of *Being and Time,* Heidegger increasingly turned his attention to the interdependence of language, being, and thinking. By as early as 1932 he seemed to revise his view of the derivative status of language, holding that “where there is no language, there is no understanding of being” (GA35: 180). In his later work, language—and especially poetic language—became a central focus of Heidegger’s work.
 
-- 1. Heidegger’s Expressive-Constitutivism
-- 2. What is “language”?
-- 3. Language as making manifest versus language as producing
-- 4. Language “Speaks”
-- 5. Poetic Language
+* 1\. Heidegger’s Expressive-Constitutivism
+* 2\. What is “language”?
+* 3\. Language as making manifest versus language as producing
+* 4\. Language “Speaks”
+* 5\. Poetic Language
 
 ### 1. Heidegger’s Expressive-Constitutivism
 
@@ -221,7 +221,6 @@ It is in the “shining” revelation of entities that we come to recognize the 
 > in the festive mode (mood) we stand not just in the ‘essence’ of things but also in the ‘wonder’ of the world’s worlding. We step into wonder and adoration of the things that there are, into gratitude for the fact that they are and that we are among them…. In the festive mood, [Heidegger] says, things possess a special ‘gleam’ *(Glanz*), a gleam which comes from ‘the lighting and shining of the essential’. In the festive mode, that is, things show up as belonging to a *sacred* order and since they themselves share in this sacredness, command of us love and respect. (Young 2001: 88, quoting GA52: 66)
 
 Poesy or poetry in the narrow sense is, then, is a way of using language to bring us to recognize the “unsayable” background source of intelligibility that governs our world. It shows us what really matters to us, and what is ultimately at stake in our form of life. Moreover, it presents an ethos or form of life in such a way that it draws us to it, attunes us to it, and helps us connect to what truly matters in our world. But these are, according to Heidegger, precisely the characteristics of great works of art (see Thomson, “Heidegger’s Aesthetics”). Thus, in a typical instance of Heideggerian redefinition, he concludes that “all art is in essence poetry” (GA5: 60 / OTBT 45 / PLT 70).
-
 
 ## Notes（原文脚注，引自主文）
 

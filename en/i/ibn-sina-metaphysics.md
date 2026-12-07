@@ -1,4 +1,5 @@
 # Ibn Sina’s Metaphysics
+
 **First published Wed Dec 2, 2015; substantive revision Tue Jun 9, 2026**
 
 *Lizzini, Olga*
@@ -190,21 +191,17 @@ Other important references can be found in the works cited.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-sina-metaphysics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ibn-sina-metaphysics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ibn-sina-metaphysics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ibn-sina-metaphysics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-sina-metaphysics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-sina-metaphysics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-sina-metaphysics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ibn-sina-metaphysics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Philosophy on the Border of Civilizations and Intellectual Endeavors: Towards a Critical Edition of the Metaphysics of Avicenna](https://www.avicennaproject.eu/), Scuola Normale Superiore, Pisa ; School for Advanced Studies, Lucca, Italy
-- [Islamic Philosophy Online](https://muslimphilosophy.org/)
-- [Brief Bibliographical Guides in Medieval Islamic Philosophy and Theology](https://philosophy.catholic.edu/faculty-and-research/publications/dr.-druarts-bibliographic-guide.html), by Thérèse-Anne Druart, Catholic University of America
+* [Philosophy on the Border of Civilizations and Intellectual Endeavors: Towards a Critical Edition of the Metaphysics of Avicenna](https://www.avicennaproject.eu/), Scuola Normale Superiore, Pisa ; School for Advanced Studies, Lucca, Italy
+* [Islamic Philosophy Online](https://muslimphilosophy.org/)
+* [Brief Bibliographical Guides in Medieval Islamic Philosophy and Theology](https://philosophy.catholic.edu/faculty-and-research/publications/dr.-druarts-bibliographic-guide.html), by Thérèse-Anne Druart, Catholic University of America
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Aristotle | Aristotle, General Topics: metaphysics | Ibn Sina [Avicenna] | Plotinus | Proclus | Theology of Aristotle
+[Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Aristotle](../a/aristotle.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Plotinus](../p/plotinus.md) | [Proclus](../p/proclus.md) | [Theology of Aristotle](../t/theology-aristotle.md)
 
 ## Notes（原文脚注）
 
@@ -212,17 +209,17 @@ Arabic and Islamic Philosophy, historical and methodological topics in: Greek so
 
 [^note-2]: According to Bertolacci (2006: Ch. 5) Avicenna’s *Metaphysics* can be divided into the following parts:
 
-- preliminary remarks (I, 1–4);
-- epistemological foundations (I, 5–8);
-- the species of being (II–III);
-- the properties of being (IV–VI);
-- the causes of being (VIII–X, 3);
-- a sort of appendix to theoretical philosophy (X, 4–5), dealing with ethics, social and political life.
+* preliminary remarks (I, 1–4);
+* epistemological foundations (I, 5–8);
+* the species of being (II–III);
+* the properties of being (IV–VI);
+* the causes of being (VIII–X, 3);
+* a sort of appendix to theoretical philosophy (X, 4–5), dealing with ethics, social and political life.
 
 To the anatomization of metaphysics conceived as a science of being, should be added that of metaphysics seen as an investigation of unity:
 
-- III, 2–6, 9 are concerned with the species of unity and multiplicity;
-- VII considers the properties of unity and multiplicity.
+* III, 2–6, 9 are concerned with the species of unity and multiplicity;
+* VII considers the properties of unity and multiplicity.
 
 Menn (2013: 144–147)[^menn-2013] highlights the points that Avicenna and Aristotle have in common: Avicenna’s *Metaphysics* begins with an account of being and unity and their attributes, proceeds to examine the different kinds of cause, and then argues that the first cause of being is a single first being (God); this could be said to correspond in a very broad sense to the structure of Aristotle’s *Metaphysics*: Α, Β, Γ discuss being and unity; Δ deals with general concepts such as the kinds of cause, the kinds of priority, and the different senses and attributes of being and unity, ΕΖΗΘ discuss being and describe kinds of being such as substance (ΖΗ) and potentiality and actuality (Θ); Book I describes unity and plurality and related attributes; the conclusions reached in previous books are used to argue for the existence of a divine First Principle and Its attributes (Λ). (Κ repeats other material, ΜΝ argue against Academic theories of forms and numbers); Lambda considers God, primarily as a first cause of motion, whereas for Avicenna the First Principle is a cause of being. In addition to these detailed divisions there is a more general one: in his *Metaphysics* Avicenna first presents his ontology and the founding elements of the analysis of being (existence, the species and the properties of being, the causes), then builds up his system using the Neo-Platonic idea of emanation: VII discusses the idea of separation, VIII–IX deal with the Principle and Its emanation and X (which might be read as a treatise on human being, in which the descending moment of procession and the ascending moment to the Principle coincide), deals with social, political and religious issues in the light of metaphysics and of the necessity that the human species be permanent. X (especially X 4–5) has its ultimate source in Plato’s *Republic* and it is clearly reminiscent of the metaphysical-political ideas al-Fārābī expresses in his *Virtuous City* (*Kitāb fī ārāʾ ahl al-Madīna al-fāḍila)* and in his *The Principles of beings* or *The Book of the Political Government* (*K. al-Siyāsa al-madaniya*). For the project of a critical edition of the *Ilāhiyyāt* of *K. al-Šifā*, see Bertolacci 2008a,b.
 

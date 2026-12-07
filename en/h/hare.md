@@ -1,4 +1,5 @@
 # Richard Mervyn Hare
+
 **First published Wed Jun 4, 2014; substantive revision Fri May 10, 2019**
 
 *Price, Anthony*
@@ -58,21 +59,21 @@ It is arguable that the notion of *implicitly prescribing* fails to determine an
 
 (1) The simplest examples involve only imperative sentences. These may invite the simple thought that one imperative entails another if the first cannot be satisfied without the second being satisfied also (Hare identifies this as a “logic of satisfaction”, 1971a: 63). This may seem plausible in the following case:
 
-- (A) Do *X* and *Y*. So, do *X*.
+* (A) Do *X* and *Y*. So, do *X*.
 
 Less plausible, however, may appear to be this:
 
-- (B) Do *X*. So, do *X* or *Y*.
+* (B) Do *X*. So, do *X* or *Y*.
 
 (Hare discusses the following instance, “Post the letter; so post the letter or burn it”, 1967: 25–34). And yet it is equally true with (B) as with (A) that the premise cannot be satisfied without the conclusion being satisfied. Moreover, (B) can be derived from (A) by contraposition and substitution. If (A) is valid, so should (C) be:
 
-- (C) Don’t do *X*. So, don’t (do *X* and *Y*). So, do not *X* or not *Y*.
+* (C) Don’t do *X*. So, don’t (do *X* and *Y*). So, do not *X* or not *Y*.
 
 Then we have only to replace “don’t” by “do”, and we have (B).
 
 Williams (1962/3) judged (B) to be invalid, on the ground that its conclusion carried a “permissive presupposition” that the hearer may do *X* or do *Y*. Hare defended it on the ground that the permission is a conversational implicature that is cancelled in the context defined by the premise “Do *X*”. However, even (A) may be less plausible than it looks. Take this example (which comes from Bob Hale):
 
-- (D) Light the fuse and step back three paces. So, light the fuse.
+* (D) Light the fuse and step back three paces. So, light the fuse.
 
 It is certainly true that the conclusion reiterates *part* of what was prescribed in the premise. And yet I may hesitate to tell someone to light the fuse, even when I am happy to tell him to light the fuse and step back, if I know that, given his tendency to be carried away, he is most likely, if he lights the fuse, *not* to remember to step back. (As we might put the point in terms of possible worlds, I won’t tell him to light the fuse if the closest world to this one in which he lights the fuse is one where he forgets to step back; indeed, one solution is to require, for the inference to go through, the addition of a factual premise to the effect that if he lights the fuse, he *will* remember to step back.) And how can I be telling someone implicitly to do a thing that I would be unwilling to tell him to do explicitly?
 
@@ -80,13 +81,13 @@ Again, however, Hare would presumably say that any suggestion, implicit in the e
 
 (2) New problems arise when we have mixed inferences, involving indicative as well as imperative premises. The simplest way of extending a logic of satisfaction to these is by the following rule: a set of premises entails a conclusion if the premises cannot be true (if indicative) or satisfied (if imperative) without the conclusion being true or satisfied also. However, we also need restrictive rules of which an example (already stated in 1952: 28) would be that no imperative conclusion can be drawn from purely indicative premises—but that is doubtless too simple. Take an example from Aristotle’s *De Motu Animalium* (7, 701a19–22). It involves reasoning from one intention to another. Given Hare’s willingness to represent intentions as self-addressed imperatives, we can rewrite it as follows:
 
-- (E) Let me make a cloak. If I make a cloak, I must do such-and-such. So, let me do such-and-such.
+* (E) Let me make a cloak. If I make a cloak, I must do such-and-such. So, let me do such-and-such.
 
 Here, if the second premise is true, the first premise cannot be satisfied without the conclusion’s being satisfied also; so the inference goes through on a logic of satisfaction.
 
 Now this evidently needs to be restricted. Take the following:
 
-- (F) Let me get drunk. Whoever gets drunk is bound to have a hangover. So, let me have a hangover.
+* (F) Let me get drunk. Whoever gets drunk is bound to have a hangover. So, let me have a hangover.
 
 It is true that, if I advise someone “Get drunk”, he might respond “Are you telling me to have a hangover?” Yet this inference is not acceptable as leading from one intention to another; for predicted side-effects of realizing one’s intentions are not thereby intended, even if (in another case) they are welcome. Inferences that may take one from one intention to another need rather to relate, as Aristotle intended (E) (though its wording is actually ambiguous), to means towards, or ways of, achieving a given goal.
 
@@ -96,8 +97,8 @@ What would Hare say to all this? He can reply that while a self-addressed impera
 
 (3) A problem that we all face is how to reconcile the following two conditional imperatives. (I take my example from Price 2008: 60; but it is of a kind that Hare was long conscious of, and discusses in Hare 1968.)[^price-2008]
 
-- (a) If you want to get drunk every evening, you should work in a bar.
-- (b) If you want to get drunk every evening, you shouldn’t work in a bar.
+* (a) If you want to get drunk every evening, you should work in a bar.
+* (b) If you want to get drunk every evening, you shouldn’t work in a bar.
 
 These look contradictory, but need not be in any way inconsistent: (a) may be true in that working in a bar is the only way through which you can manage to get drunk every evening; (b) may be true in that, given that you are a potential alcoholic with a weak will, not working in a bar is a necessary condition of your maintaining your health (which you either *are* much concerned about, or *ought* to be). We can distinguish (a) and (b) most clearly by asking how to detach the consequent. This seems straightforward in the case of (b): one can detach “You shouldn’t work in a bar” from (b) by asserting “You (do) want to get drunk every evening”. But how, if at all, can we detach the consequent of (a)?
 
@@ -261,11 +262,7 @@ At the heart of Hare’s ethical theory, therefore, lies a vision of human being
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hare). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hare/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hare&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hare/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hare" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hare/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hare&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hare/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -273,7 +270,7 @@ At the heart of Hare’s ethical theory, therefore, lies a vision of human being
 
 ## Related Entries
 
-cognitivism vs. non-cognitivism, moral | metaethics | practical reason | weakness of will
+[cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [metaethics](../m/metaethics.md) | [practical reason](../p/practical-reason.md) | [weakness of will](../w/weakness-will.md)
 
 ### Acknowledgments
 

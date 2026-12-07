@@ -1,4 +1,5 @@
 # Gratitude
+
 **First published Thu Mar 19, 2015; substantive revision Mon Aug 26, 2019**
 
 *Manela, Tony*
@@ -229,11 +230,7 @@ The argument from gratitude for political obligation, even in its weaker form, m
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gratitude). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/gratitude/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=gratitude&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/gratitude/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gratitude" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/gratitude/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=gratitude&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/gratitude/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -241,7 +238,7 @@ The argument from gratitude for political obligation, even in its weaker form, m
 
 ## Related Entries
 
-Aquinas, Thomas | character, moral | emotion | ethics: environmental | ethics: virtue | Kant, Immanuel | moral motivation | moral responsibility | political obligation
+[Aquinas, Thomas](../a/aquinas.md) | [character, moral](../m/moral-character.md) | [emotion](../e/emotion.md) | [ethics: environmental](../e/ethics-environmental.md) | [ethics: virtue](../e/ethics-virtue.md) | [Kant, Immanuel](../k/kant.md) | [moral motivation](../m/moral-motivation.md) | [moral responsibility](../m/moral-responsibility.md) | [political obligation](../p/political-obligation.md)
 
 [^aquinas-nd]: Aquinas, T., *Summa Theologiae*, [available online](http://www.newadvent.org/summa/).
 

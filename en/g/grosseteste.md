@@ -1,4 +1,5 @@
 # Robert Grosseteste
+
 **First published Tue Jul 10, 2007; substantive revision Mon Sep 23, 2024**
 
 *Lewis, Neil, Polloni, Nicola*
@@ -25,30 +26,30 @@ Grosseteste passed away on October 8–9, 1253. Although remembered by his conte
 
 Grosseteste’s extensive and diverse body of writings encompasses works of various genres and domains, including scientific and philosophical treatises, commentaries on Aristotle’s and biblical works, theological writings, sermon collections, letters, and a substantial collection of short theological pieces known as the *Dicta*. Additionally, Grosseteste ventured into Anglo-Norman poetry. His works of philosophical interest can be classified as follows:
 
-- **Scientific treatises**. Grosseteste’s early scientific works, likely composed in the 1210s and 1220s, include
-- *On the Liberal Arts* (*De artibus liberalibus*),
-- *On the Generation of Sounds* (*De generatione sonorum*), and
-- *On the Sphere* (*De sphaera*). Expanding his scientific inquiry, Grosseteste later wrote on specific natural problems in works like
-- *On Comets* (*De cometis*),
-- *On Lines, Angles, and Figures* (*De lineis, angulis et figuris*),
-- *On the Nature of Places* (*De natura locorum*),
-- *On the Rainbow* (*De iride*),
-- *On Color* (*De colore*),
-- *On Local Differences* (*De differentiis localibus*), and
-- *On the Movement of the Supercelestial Bodies* (*De motu supercaelestium*) (for an outline, see Dales 1961 and Panti 2001)[^panti-2001][^dales-1961]. Further works ascribed to Grosseteste, namely,
-- *On the Heat of the Sun* (*De calore solis*),
-- *On the Tides* (*De fluxu et refluxu maris*),
-- *On the Generation of the Stars* (*De generatione stellarum*), and
-- *On the Impressions of the Air* (*De impressionibus aeris*) are likely inauthentic, with the first two probably written by Adam of Exeter (Panti 2013b)[^panti-2013b].
-- **Philosophical treatises**. Grosseteste composed several short philosophical works, the most renowned of which is *On Light* (*De luce*). Another noteworthy piece, *On Bodily Movement and Light* (*De motu corporali et luce*) shares a close thematic connection with *On Light*. In addition to these, Grosseteste authored several treatises, including
-- *On Potency and Act* (*De potentia et actu*),
-- *On the Halt of Causes* (*De statu causarum*),
-- *On the Subsistence of a Thing* (*De subsistentia rei*),
-- *On the Truth of the Proposition* (*De veritate propositionis*), and
-- *On the Finitude of Movement and Time* (*De finitate motus et temporis*).
-- **Commentaries on Aristotle**. Grosseteste wrote commentaries on two Aristotelian works, namely, the *Posterior Analytics* and the *Physics*, which are among the earliest surviving commentaries on these works in the Latin West. The commentary on the *Posterior Analytics*, **likely** written in the 1220s, is an important source for Grosseteste’s epistemological views. The commentary on the *Physics* appears to have been assembled by a later editor(s) from notes Grosseteste had written in his copy of the *Physics* to serve as the basis for a more structured commentary like that on the *Posterior Analytics*. Although incomplete, these notes comprise a substantial and coherent work, the bulk of which was also probably written in the 1220s, with some later additions based on Averroes’s long commentary on the *Physics* (see Lewis 2003)[^lewis-2003]. Extant manuscripts also include a paraphrase of the *Prior Analytics*, attributed to and possibly genuine to Grosseteste, along with a commentary on the *Sophistici Elenchi* and a second commentary on the *Physics* which, however, appear to be inauthentic.
-- **Philosophical-theological works**. Grosseteste delved into the intricate intersection of philosophical and theological inquiries through a series of works. Among them is *On Free Decision* (*De libero arbitrio*), a relatively lengthy exploration in two versions that confronts arguments challenging the existence of free decision (*liberum arbitrium*). This work is complemented by shorter treatises such as *On Truth* (*De veritate*) and *On God’s Knowledge* (*De scientia Dei*), likely composed in the late 1220s or early 1230s. Another notable contribution is found in *On the Order of the Emanation of Caused Things from God* (*De ordine emamandi causatorum a Deo*), where Grosseteste challenges the notion that an eternal being can only create eternal creatures. In a lengthy letter addressed to Adam Rufus (Adam of Exeter), Grosseteste explores the idea that God is the form of all things, delving into the relationship between body and soul and the celestial abode of angels. In the manuscripts, this letter is often divided into two distinct works, *On the Unique Form of all Things* (*De unica forma omnium*) and *On the Intelligences* (*De intelligentiis*).
-- **Theological works of philosophical interest**. Some of Grosseteste’s theological works carry notable philosophical significance. In *On the Cessation of the Ceremonial Laws* (*De cessatione legalium*), Grosseteste argues that the Incarnation would have occurred even without the Fall, and touches on the nature of human happiness and natural law. *On the Ten Commandments* (*De decem mandatis*) offers glimpses into Grosseteste’s ethical thinking, while his theological masterpiece, the *Hexaæmeron*, thoroughly explores the issue of the eternity of the world. Philosophically relevant material is also present in the *Dicta*, some of Grosseteste’s later sermons (most notably the sermon *Ecclesia sancta celebrat*, where he outlines his account of human nature), and his commentaries on the Pseudo-Dionysius
+* **Scientific treatises**. Grosseteste’s early scientific works, likely composed in the 1210s and 1220s, include
+* *On the Liberal Arts* (*De artibus liberalibus*),
+* *On the Generation of Sounds* (*De generatione sonorum*), and
+* *On the Sphere* (*De sphaera*). Expanding his scientific inquiry, Grosseteste later wrote on specific natural problems in works like
+* *On Comets* (*De cometis*),
+* *On Lines, Angles, and Figures* (*De lineis, angulis et figuris*),
+* *On the Nature of Places* (*De natura locorum*),
+* *On the Rainbow* (*De iride*),
+* *On Color* (*De colore*),
+* *On Local Differences* (*De differentiis localibus*), and
+* *On the Movement of the Supercelestial Bodies* (*De motu supercaelestium*) (for an outline, see Dales 1961 and Panti 2001)[^panti-2001][^dales-1961]. Further works ascribed to Grosseteste, namely,
+* *On the Heat of the Sun* (*De calore solis*),
+* *On the Tides* (*De fluxu et refluxu maris*),
+* *On the Generation of the Stars* (*De generatione stellarum*), and
+* *On the Impressions of the Air* (*De impressionibus aeris*) are likely inauthentic, with the first two probably written by Adam of Exeter (Panti 2013b)[^panti-2013b].
+* **Philosophical treatises**. Grosseteste composed several short philosophical works, the most renowned of which is *On Light* (*De luce*). Another noteworthy piece, *On Bodily Movement and Light* (*De motu corporali et luce*) shares a close thematic connection with *On Light*. In addition to these, Grosseteste authored several treatises, including
+* *On Potency and Act* (*De potentia et actu*),
+* *On the Halt of Causes* (*De statu causarum*),
+* *On the Subsistence of a Thing* (*De subsistentia rei*),
+* *On the Truth of the Proposition* (*De veritate propositionis*), and
+* *On the Finitude of Movement and Time* (*De finitate motus et temporis*).
+* **Commentaries on Aristotle**. Grosseteste wrote commentaries on two Aristotelian works, namely, the *Posterior Analytics* and the *Physics*, which are among the earliest surviving commentaries on these works in the Latin West. The commentary on the *Posterior Analytics*, **likely** written in the 1220s, is an important source for Grosseteste’s epistemological views. The commentary on the *Physics* appears to have been assembled by a later editor(s) from notes Grosseteste had written in his copy of the *Physics* to serve as the basis for a more structured commentary like that on the *Posterior Analytics*. Although incomplete, these notes comprise a substantial and coherent work, the bulk of which was also probably written in the 1220s, with some later additions based on Averroes’s long commentary on the *Physics* (see Lewis 2003)[^lewis-2003]. Extant manuscripts also include a paraphrase of the *Prior Analytics*, attributed to and possibly genuine to Grosseteste, along with a commentary on the *Sophistici Elenchi* and a second commentary on the *Physics* which, however, appear to be inauthentic.
+* **Philosophical-theological works**. Grosseteste delved into the intricate intersection of philosophical and theological inquiries through a series of works. Among them is *On Free Decision* (*De libero arbitrio*), a relatively lengthy exploration in two versions that confronts arguments challenging the existence of free decision (*liberum arbitrium*). This work is complemented by shorter treatises such as *On Truth* (*De veritate*) and *On God’s Knowledge* (*De scientia Dei*), likely composed in the late 1220s or early 1230s. Another notable contribution is found in *On the Order of the Emanation of Caused Things from God* (*De ordine emamandi causatorum a Deo*), where Grosseteste challenges the notion that an eternal being can only create eternal creatures. In a lengthy letter addressed to Adam Rufus (Adam of Exeter), Grosseteste explores the idea that God is the form of all things, delving into the relationship between body and soul and the celestial abode of angels. In the manuscripts, this letter is often divided into two distinct works, *On the Unique Form of all Things* (*De unica forma omnium*) and *On the Intelligences* (*De intelligentiis*).
+* **Theological works of philosophical interest**. Some of Grosseteste’s theological works carry notable philosophical significance. In *On the Cessation of the Ceremonial Laws* (*De cessatione legalium*), Grosseteste argues that the Incarnation would have occurred even without the Fall, and touches on the nature of human happiness and natural law. *On the Ten Commandments* (*De decem mandatis*) offers glimpses into Grosseteste’s ethical thinking, while his theological masterpiece, the *Hexaæmeron*, thoroughly explores the issue of the eternity of the world. Philosophically relevant material is also present in the *Dicta*, some of Grosseteste’s later sermons (most notably the sermon *Ecclesia sancta celebrat*, where he outlines his account of human nature), and his commentaries on the Pseudo-Dionysius
 
 ## 3. Sources
 
@@ -274,19 +275,15 @@ In the Continent, Grosseteste’s philosophical impact primarily centered around
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grosseteste). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/grosseteste/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=grosseteste&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/grosseteste/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grosseteste" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/grosseteste/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=grosseteste&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/grosseteste/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- The [Roger Bacon Research Society](https://rogerbaconresearchsociety.com/), a learned society dedicated to the study of Roger Bacon. Its website provides a comprehensive bibliography, including numerous studies related to Grosseteste.
+* The [Roger Bacon Research Society](https://rogerbaconresearchsociety.com/), a learned society dedicated to the study of Roger Bacon. Its website provides a comprehensive bibliography, including numerous studies related to Grosseteste.
 
 ## Related Entries
 
-Augustine of Hippo | Bacon, Roger | continuity and infinitesimals | demonstration: medieval theories of | divine: illumination | free will: divine foreknowledge and | future contingents: medieval theories of | modality: medieval theories of
+[Augustine of Hippo](../a/augustine.md) | [Bacon, Roger](../r/roger-bacon.md) | [continuity and infinitesimals](../c/continuity.md) | [demonstration: medieval theories of](../d/demonstration-medieval.md) | [divine: illumination](../i/illumination.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [modality: medieval theories of](../m/modality-medieval.md)
 
 [^gieben-1962]: Gieben, Servus, 1962, “Bibliographia universa Roberti Grosseteste ab anno 1473 ad annum 1960”, *Collectanea Franciscana*, 39: 362–418.
 

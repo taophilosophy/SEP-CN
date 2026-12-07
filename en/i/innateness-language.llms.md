@@ -2,15 +2,15 @@
 
 > （《innateness-language》词条补充材料，源：plato.stanford.edu/entries/innateness-language/llms.html）
 
-#### Supplement to Innateness and Language
+## Supplement to Innateness and Language
 
 ## A. Innateness and (Large) Language Models
 
-- A.1 Nativism and (Large) Language Models
-- A.2 Small Language Models
-- A.3 Embodied and Multi-Modal Language Models
-- A.4 Language Models and Impossible Languages
-- A.5 Testing Language Model Competence
+* A.1 Nativism and (Large) Language Models
+* A.2 Small Language Models
+* A.3 Embodied and Multi-Modal Language Models
+* A.4 Language Models and Impossible Languages
+* A.5 Testing Language Model Competence
 
 ## A.1 Nativism and (Large) Language Models
 

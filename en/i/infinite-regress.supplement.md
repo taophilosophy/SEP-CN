@@ -2,7 +2,7 @@
 
 > （《infinite-regress》词条补充材料，源：plato.stanford.edu/entries/infinite-regress/supplement.html）
 
-#### Supplement to Infinite Regress Arguments
+## Supplement to Infinite Regress Arguments
 
 ## Metaphysical Foundationalism and the Well-Foundedness of Grounding
 

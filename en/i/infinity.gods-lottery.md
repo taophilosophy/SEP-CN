@@ -2,7 +2,7 @@
 
 > （《infinity》词条补充材料，源：plato.stanford.edu/entries/infinity/gods-lottery.html）
 
-#### Supplement to Infinity
+## Supplement to Infinity
 
 ## God’s Lottery
 

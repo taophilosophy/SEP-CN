@@ -2,7 +2,7 @@
 
 > （《goedel-incompleteness》词条补充材料，源：plato.stanford.edu/entries/goedel-incompleteness/sup1.html）
 
-#### Supplement to Gödel’s Incompleteness Theorems
+## Supplement to Gödel’s Incompleteness Theorems
 
 ## Gödel Numbering
 
@@ -17,10 +17,10 @@ To begin with, to each primitive symbol $s$ of the language of the formalized sy
 For example, in the case of the standard language of arithmetic, with symbols $0, ', +, \times , =$, (, ), $\neg , \rightarrow , \forall$ (for simplicity, let us assume that $\neg , \rightarrow$ and $\forall$ are the only primitive logical symbols, and that $\wedge , \vee , \leftrightarrow$ and $\exists$ are defined with the help of them), one might proceed, e.g., as follows:
 
 | $\num(\lsq 0\rsq) = 1$ | $\num(\lsq {=}\rsq) = 5$ | $\num(\lsq \neg\rsq) = 9$ |
-| --- | --- | --- |
+| ---------------------- | ------------------------ | ------------------------- |
 | $\num(\lsq\,'\,\rsq) = 2$ | $\num(\lsq (\rsq ) = 6$ | $\num(\lsq \forall\rsq) = 10$ |
 | $\num(\lsq {+}\rsq) = 3$ | $\num(\lsq )\rsq) = 7$ | $\num(\lsq x_i\rsq) = 11 + i$ |
-| $\num(\lsq {\times}\rsq) = 4$ | $\num(\lsq {\rightarrow}\rsq) = 8$ |   |
+| $\num(\lsq {\times}\rsq) = 4$ | $\num(\lsq {\rightarrow}\rsq) = 8$ | |
 
 ### 2. Coding sequences
 
@@ -71,7 +71,7 @@ it can be seen that the encoded sequence of symbols is $\langle 0, '\rangle$, th
 It is then possible to develop the key notions of exact syntax in the arithmetized form, mimicking their ordinary definitions, though the rigorous definitions tend to get a bit complicated. That is, it is possible to define, in an arithmetical language, properties such as:
 
 | $\textit{Const}(x)$ | $x$ is (a Gödel number of) a constant. |
-| --- | --- |
+| ------------------- | -------------------------------------- |
 | $\textit{Var}(x)$ | $x$ is (a Gödel number of) a variable. |
 | $\textit{Term}(x)$ | $x$ is (a Gödel number of) a term. |
 | $\textit{Form}(x)$ | $x$ is (a Gödel number of) a formula. |
@@ -83,7 +83,7 @@ $\textit{neg}(x)$   the arithmetical function that sends the Gödel number of 
 Given that $y$ ($z$) is (a Gödel number of) a formula, the following syntactic relations can be also defined in arithmetic:
 
 | $\textit{Free}(x,y)$ | $x$ is free variable in $y$. |
-| --- | --- |
+| -------------------- | ---------------------------- |
 | $\textit{FreeFor}(x,y,z)$ | $x$ is free for $y$ in $z$. |
 
 The following operation on Gödel numbers plays a particularly important role:
@@ -101,7 +101,7 @@ For example, there is an arithmetical formula $M(x, y, z)$ which is true exactly
 When the specific formal system $F$ at stake has been fixed, the following properties and relations can also be defined:
 
 | $\textit{Axiom}_F(x)$ | $x$ is the Gödel number of a non-logical axiom of $F$. |
-| --- | --- |
+| --------------------- | ------------------------------------------------------ |
 | $\textit{Prf}_F(x,y)$ | $x$ is the Gödel number of a derivation (in $F)$ of the formula with the Gödel number $y$. |
 | $\textit{Prov}_F(y)$ | $\exists x \textit{Prf}_F(x, y)$, i.e., the formula (with the Gödel number) $y$ is provable (derivable) in $F$. |
 

@@ -1,4 +1,5 @@
 # Harriet Taylor Mill
+
 **First published Mon Mar 11, 2002; substantive revision Fri Jul 29, 2022**
 
 *Miller, Dale E.*
@@ -149,21 +150,17 @@ No firm conclusions have been reached here as to what personal qualities Taylor 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=harriet-mill). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/harriet-mill/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=harriet-mill&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/harriet-mill/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=harriet-mill" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/harriet-mill/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=harriet-mill&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/harriet-mill/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[On the Probable Futurity of the Working Class](http://socserv.socsci.mcmaster.ca/~econ/ugcm/3ll3/mill/prin/book4/bk4ch07),” *Principles of Political Economy*, Bk. 4, Ch. 7
-- [Helen Taylor’s essay “The Claim of Englishwomen to the Suffrage Constitutionally Considered” (1867)](http://www.indiana.edu/~letrs/vwwp/taylor/suffrage.html)
-- [Harriet Taylor](http://spartacus-educational.com/Wtaylor.htm), Spartacus Educational page.
+* “[On the Probable Futurity of the Working Class](http://socserv.socsci.mcmaster.ca/~econ/ugcm/3ll3/mill/prin/book4/bk4ch07),” *Principles of Political Economy*, Bk. 4, Ch. 7
+* [Helen Taylor’s essay “The Claim of Englishwomen to the Suffrage Constitutionally Considered” (1867)](http://www.indiana.edu/~letrs/vwwp/taylor/suffrage.html)
+* [Harriet Taylor](http://spartacus-educational.com/Wtaylor.htm), Spartacus Educational page.
 
 ## Related Entries
 
-feminist philosophy, interventions: liberal feminism | liberalism | Mill, John Stuart | Mill, John Stuart: moral and political philosophy
+[feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [liberalism](../l/liberalism.md) | [Mill, John Stuart](../m/mill.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Philosophy in Han Dynasty China
+
 **First published Mon Jan 3, 2022**
 
 *McLeod, Alexus*
@@ -11,7 +12,7 @@ Much of the most prominent philosophy in the Han period in China was closely ass
 
 In the Han we also find the origins of the commentarial tradition on philosophical texts. There was already an established commentarial tradition by the time of the Han on the historical and ritual texts known as the *Five Classics*. The commentarial tradition on the ancient historical text *Chunqiu*, in particular, became central in the early Han. A new commentarial tradition developed in the Han, however, connected to philosophical texts such as the *Analects*, *Daodejing*, *Zhuangzi*, and others. The commentarial tradition surrounding these texts became a major source of philosophical development throughout the rest of the history of philosophy in China (see Makeham 2003)[^makeham-2003].
 
-An additional important feature of Han philosophy is what we might call the “naturalistic shift”. Scientific developments in the Han, particularly in astronomy and medicine, linked philosophical concerns to those of areas that were newly developing at the time and more empirical in nature (see entries on Chinese philosophy and Chinese medicine and on science and Chinese philosophy).
+An additional important feature of Han philosophy is what we might call the “naturalistic shift”. Scientific developments in the Han, particularly in astronomy and medicine, linked philosophical concerns to those of areas that were newly developing at the time and more empirical in nature (see entries on [Chinese philosophy and Chinese medicine](../c/chinese-phil-medicine.md) and on [science and Chinese philosophy](../c/chinese-phil-science.md)).
 
 ## 2. Western Han (202 BCE–9 CE)
 
@@ -231,21 +232,17 @@ All citations of Chinese texts follow the Chinese Text Project (CTP) ([https://c
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=han-dynasty). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/han-dynasty/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=han-dynasty&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/han-dynasty/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=han-dynasty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/han-dynasty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=han-dynasty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/han-dynasty/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Han Dynasty 漢 (206 BCE – 200 CE)](http://www.chinaknowledge.de/History/Han/han.html), Ulrich Theobald (Tübingen). Part of the ChinaKnowledge.de site; an overview of the Han period with links to discussions of Han philosophy and other areas of thought, as well as specific texts and thinkers.
-- [Traditions of Exemplary Women: Liu Xiang’s Lienü Zhuan](http://www2.iath.virginia.edu/xwomen/), Anne Behnke Kinney (Virginia); collection of texts related to the *Lienü Zhuan*.
-- [Chinese Text Project](https://ctext.org/), Donald Sturgeon (Durham); collection of important pre-modern Chinese texts online; includes a host of Han texts and other texts in Classical Chinese, with hyperlinked dictionary and citation information, and English translation for certain texts.
+* [Han Dynasty 漢 (206 BCE – 200 CE)](http://www.chinaknowledge.de/History/Han/han.html), Ulrich Theobald (Tübingen). Part of the ChinaKnowledge.de site; an overview of the Han period with links to discussions of Han philosophy and other areas of thought, as well as specific texts and thinkers.
+* [Traditions of Exemplary Women: Liu Xiang’s Lienü Zhuan](http://www2.iath.virginia.edu/xwomen/), Anne Behnke Kinney (Virginia); collection of texts related to the *Lienü Zhuan*.
+* [Chinese Text Project](https://ctext.org/), Donald Sturgeon (Durham); collection of important pre-modern Chinese texts online; includes a host of Han texts and other texts in Classical Chinese, with hyperlinked dictionary and citation information, and English translation for certain texts.
 
 ## Related Entries
 
-Chinese Philosophy: Chinese medicine | Chinese Philosophy: legalism in | Chinese Philosophy: science | Daoism | Laozi | Xunzi | Zhuangzi
+[Chinese Philosophy: Chinese medicine](../c/chinese-phil-medicine.md) | [Chinese Philosophy: legalism in](../c/chinese-legalism.md) | [Chinese Philosophy: science](../c/chinese-phil-science.md) | [Daoism](../d/daoism.md) | [Laozi](../l/laozi.md) | [Xunzi](../x/xunzi.md) | [Zhuangzi](../z/zhuangzi.md)
 
 [^lunyu-nd]: [Analects](https://ctext.org/analects) (*Lunyu*).
 

@@ -1,4 +1,5 @@
 # Concepts of Disease and Health
+
 **First published Mon Sep 22, 2008; substantive revision Wed Mar 18, 2020**
 
 *Murphy, Dominic*
@@ -201,21 +202,17 @@ For constructivists, the big problem is to say why we judge some human phenomena
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=health-disease). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/health-disease/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=health-disease&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/health-disease/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=health-disease" target="other">How to cite this entry</a>.</td> </tr> <tr><td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/health-disease/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=health-disease&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/health-disease/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [President’s Council on Bioethics](https://bioethicsarchive.georgetown.edu/pcbe/)
-- [Center for Bioethics](http://www.bioethics.upenn.edu/), University of Pennsylvania
-- [Joint Centre for Bioethics](https://jcb.utoronto.ca), University of Toronto
+* [President’s Council on Bioethics](https://bioethicsarchive.georgetown.edu/pcbe/)
+* [Center for Bioethics](http://www.bioethics.upenn.edu/), University of Pennsylvania
+* [Joint Centre for Bioethics](https://jcb.utoronto.ca), University of Toronto
 
 ## Related Entries
 
-causation: and manipulability | disability: and well-being | disability: definitions and models | feminist philosophy, interventions: bioethics | human enhancement | mental disorder | social norms | teleology: teleological notions in biology | well-being
+[causation: and manipulability](../c/causation-mani.md) | [disability: and well-being](../d/disability-well-being.md) | [disability: definitions and models](../d/disability.md) | [feminist philosophy, interventions: bioethics](../f/feminist-bioethics.md) | [human enhancement](../e/enhancement.md) | [mental disorder](../m/mental-disorder.md) | [social norms](../s/social-norms.md) | [teleology: teleological notions in biology](../t/teleology-biology.md) | [well-being](../w/well-being.md)
 
 ### Acknowledgments
 

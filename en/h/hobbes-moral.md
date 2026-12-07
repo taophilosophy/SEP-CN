@@ -1,4 +1,5 @@
 # Hobbes’s Moral and Political Philosophy
+
 **First published Tue Feb 12, 2002; substantive revision Mon Sep 12, 2022**
 
 *Lloyd, Sharon A., Sreedhar, Susanne*
@@ -83,21 +84,17 @@ We find similar ambiguities and tensions in what Hobbes says about race (or what
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hobbes-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hobbes-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hobbes-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hobbes-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hobbes-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hobbes-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hobbes-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hobbes-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Entry on [Thomas Hobbes](http://www.iep.utm.edu/h/hobmoral.htm), by Garrath Williams, *Internet Encyclopedia of Philosophy*.
-- A blog discussing [Hobbes’s relevance to contemporary issues](http://hobbestoday.blogspot.com/).
-- [European Hobbes Society](https://europeanhobbessociety.squarespace.com/).
+* Entry on [Thomas Hobbes](http://www.iep.utm.edu/h/hobmoral.htm), by Garrath Williams, *Internet Encyclopedia of Philosophy*.
+* A blog discussing [Hobbes’s relevance to contemporary issues](http://hobbestoday.blogspot.com/).
+* [European Hobbes Society](https://europeanhobbessociety.squarespace.com/).
 
 ## Related Entries
 
-contractarianism | egoism | ethics: natural law tradition | game theory | Hobbes, Thomas | legal rights | liberalism | Locke, John: political philosophy | nature of law: natural law theories | prisoner’s dilemma | rights
+[contractarianism](../c/contractarianism.md) | [egoism](../e/egoism.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [game theory](../g/game-theory.md) | [Hobbes, Thomas](../h/hobbes.md) | [legal rights](../l/legal-rights.md) | [liberalism](../l/liberalism.md) | [Locke, John: political philosophy](../l/locke-political.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [prisoner’s dilemma](../p/prisoner-dilemma.md) | [rights](../r/rights.md)
 
 [^hobbes’s-1990]: The secondary literature on Hobbes’s moral and political philosophy (not to speak of his entire body of work) is vast, appearing across many disciplines and in many languages. The following is a narrow selection of fairly recent works by philosophers, political theorists, and intellectual historians, available in English, on main areas of inquiry in Hobbes’s moral and political thought. Very helpful for further reference is the critical bibliography of Hobbes scholarship to 1990 contained in Zagorin, P., 1990, “Hobbes on Our Mind”, *Journal of the History of Ideas*, 51(2).
 

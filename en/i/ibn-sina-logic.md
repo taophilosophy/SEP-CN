@@ -1,4 +1,5 @@
 # Ibn Sina’s Logic
+
 **First published Wed Aug 15, 2018**
 
 *Strobino, Riccardo*
@@ -74,27 +75,27 @@ The two parameters jointly yield a variety of types of modalized propositions, a
 
 Temporal
 
-- A referential perpetuity (*dāʾima*)
-- X₁ referential one-sided absoluteness (*muṭlaqa ʿāmma*)
-- X₂ referential two-sided absoluteness (*muṭlaqa ḫāṣṣa, wuğūdiyya lā dāʾima*)
-- A_{d1} descriptional unrestricted perpetuity (*ʿurfiyya ʿāmma*)
-- X_{d1} descriptional one-sided absoluteness (*ḥiniyya muṭlaqa*)
+* A referential perpetuity (*dāʾima*)
+* X₁ referential one-sided absoluteness (*muṭlaqa ʿāmma*)
+* X₂ referential two-sided absoluteness (*muṭlaqa ḫāṣṣa, wuğūdiyya lā dāʾima*)
+* A<sub>d1</sub> descriptional unrestricted perpetuity (*ʿurfiyya ʿāmma*)
+* X<sub>d1</sub> descriptional one-sided absoluteness (*ḥiniyya muṭlaqa*)
 
 Alethic
 
-- Lreferential necessity (*ḍarūriyya*)
-- M₁referential one-sided possibility (*mumkina ʿāmma*)
-- M₂referential two-sided possibility (*mumkina ḫāṣṣa*)
-- L_{d1}descriptional unrestricted necessity (*mašrūṭa ʿāmma*)
-- M_{d1}descriptional one-sided possibility (*ḥiniyya mumkina*)
+* Lreferential necessity (*ḍarūriyya*)
+* M₁referential one-sided possibility (*mumkina ʿāmma*)
+* M₂referential two-sided possibility (*mumkina ḫāṣṣa*)
+* L<sub>d1</sub>descriptional unrestricted necessity (*mašrūṭa ʿāmma*)
+* M<sub>d1</sub>descriptional one-sided possibility (*ḥiniyya mumkina*)
 
 Mixed Alethic and Temporal
 
-- Treferential temporal determinate (*waqtiyya*)
-- Ureferential temporal indeterminate (*muntašira*)
-- X₃referential non-necessary absoluteness (*wuğūdiyya lā ḍarūriyya*)
-- L_{d2}descriptional restricted necessity (*mašrūṭa ḫāṣṣa*)
-- A_{d2}descriptional restricted perpetuity (*ʿurfiyya ḫāṣṣa*)
+* Treferential temporal determinate (*waqtiyya*)
+* Ureferential temporal indeterminate (*muntašira*)
+* X₃referential non-necessary absoluteness (*wuğūdiyya lā ḍarūriyya*)
+* L<sub>d2</sub>descriptional restricted necessity (*mašrūṭa ḫāṣṣa*)
+* A<sub>d2</sub>descriptional restricted perpetuity (*ʿurfiyya ḫāṣṣa*)
 
 For a full list of instances of a-, e-, i-, and o-propositions see [appendix A](ibn-sina-logic.appendix-a.md).
 
@@ -118,33 +119,13 @@ A classification of hypothetical propositions is given at the beginning of *Qiy�
 
 Avicenna considers the following types of hypothetical propositions in *Qiyās* V.3:
 
-|   |   | Conditional | Disjunctive |
-| --- | --- | --- | --- |
-| (i) | cat-cat | [categorical] → [categorical] | [categorical] ∨ [categorical] |
-| (ii) | c-c | (…→ …) → (… → …) | ( … → …) ∨ ( … → …) |
-| (iii) | d-d | (… ∨ …) → (… ∨ …) | ( … ∨ …) ∨ ( … ∨ …) |
-| (iv) | c-d | (… → …) → (… ∨ …) | (… → …) ∨ (… ∨ …) |
-| (… ∨ …) → (… → …) |   |   |   |
-| (v) | cat-c | [categorical] → (… → …) | (… → …) ∨ [categorical] |
-| (… → …) → [categorical] |   |   |   |
-| (vi) | cat-d | [categorical] → (… ∨ …) | (… ∨ …) ∨ [categorical] |
-| (… ∨ …) → [categorical] |   |   |   |
+<table> <tr> <td></td> <td></td> <td>Conditional </td> <td>Disjunctive </td> </tr> <tr> <td>(i)</td> <td>cat-cat </td> <td>[categorical] &rarr; [categorical] </td> <td>[categorical] &or; [categorical] </td> </tr> <tr> <td>(ii)</td> <td>c-c</td> <td>(&hellip;&rarr; &hellip;) &rarr; (&hellip; &rarr; &hellip;)</td> <td>( &hellip; &rarr; &hellip;) &or; ( &hellip; &rarr; &hellip;) </td> </tr> <tr> <td>(iii) </td> <td>d-d </td> <td>(&hellip; &or; &hellip;) &rarr; (&hellip; &or; &hellip;) </td> <td>( &hellip; &or; &hellip;) &or; ( &hellip; &or; &hellip;) </td> </tr> <tr> <td rowspan="2">(iv) </td> <td rowspan="2">c-d </td> <td>(&hellip; &rarr; &hellip;) &rarr; (&hellip; &or; &hellip;) </td> <td rowspan="2">(&hellip; &rarr; &hellip;) &or; (&hellip; &or; &hellip;) </td> </tr> <tr> <td style="border-left: 1px solid black">(&hellip; &or; &hellip;) &rarr; (&hellip; &rarr; &hellip;) </td> </tr> <tr> <td rowspan="2">(v) </td> <td rowspan="2">cat-c </td> <td>[categorical] &rarr; (&hellip; &rarr; &hellip;) </td> <td rowspan="2">(&hellip; &rarr; &hellip;) &or; [categorical] </td> </tr> <tr> <td style="border-left: 1px solid black">(&hellip; &rarr; &hellip;) &rarr; [categorical] </td> </tr> <tr> <td rowspan="2">(vi) </td> <td rowspan="2">cat-d </td> <td>[categorical] &rarr; (&hellip; &or; &hellip;) </td> <td rowspan="2">(&hellip; &or; &hellip;) &or; [categorical] </td> </tr> <tr> <td style="border-left: 1px solid black">(&hellip; &or; &hellip;) &rarr; [categorical] </td> </tr> </table>
 
 The first type comprises the most basic kind of hypothetical propositions, which take categorical propositions as their parts. The hypotheticals discussed in the development of the hypothetical syllogistic in *Qiyās* VI are of type (i) only. That is to say, the premise-pairs of hypothetical syllogisms are either type-(i) propositions (conditional-conditional; conditional-disjunctive; disjunctive-disjunctive); or combinations of type (i) propositions with categoricals (conditional-categorical; disjunctive-categorical). The former class comprises purely hypothetical syllogisms, the latter mixed hypothetical syllogisms.
 
 Avicenna illustrates the above types by means of the following examples (*Qiyās* V.3, 253.1–255.2):
 
-|   |   | Conditional | Disjunctive |
-| --- | --- | --- | --- |
-| (i) | cat-cat | **If** [the sun rises], **then** [it is day] | **Either** [this number is even] **or** [<this number> is odd] |
-| (ii) | c-c | **If** (always if [it is day], then [the sun has risen]), **then** (always if [it is night], then [the sun has set]) | **Either** (always if [the sun rises], then [it is day]) **or** (sometimes if [the sun rises], then [it is not day]) |
-| (iii) | d-d | **If** (either [the body is at rest] or [<the body is> in motion]), **then** (either [some substances are at rest] or [<they are> in motion]) | **Either** (either [this fever is yellowish] or [<this fever is> scarlet]) **or** (either [this fever is phlegmish] or [<this fever is> melancholic]) |
-| (iv) | c-d | **If** (always if [the sun rises], then [it is day]), **then** (either [it is day] or [the sun has not risen]) | **Either** (if [the sun rises], then [it is day]) **or** (either [the sun rises] or [it is day]) |
-| **If** (either [this number is even] or [<this number> is odd]), **then** (if [<this number> is even] then [<this number> is not odd]) |   |   |   |
-| (v) | cat-c | **If** [the sun is the cause of day], **then** (always if [it is day], then [the sun has risen]) | **Either** (always if [it is day], then [the sun has risen]) **or** [the sun is not the cause of day] |
-| **If** (always if [it is day], then [the sun has risen]), **then** [the sun is the cause of day] |   |   |   |
-| (vi) | cat-d | **If** [this is a number], **then** (either [this is even] or [<this is> odd]) | **Either** (either [this is even] or [<this is> odd]) **or** [<this> is not a number] |
-| **If** (either [this is even] or [<this is> odd]), **then** [this is a number] |   |   |   |
+<table> <tr> <td> </td> <td> </td> <td>Conditional </td> <td>Disjunctive </td> </tr> <tr> <td>(i) </td> <td><span class="nobr">cat-cat</span> </td> <td><strong>If</strong> [the sun rises], <strong>then</strong> [it is day] </td> <td><strong>Either</strong> [this number is even] <strong>or</strong> [&lt;this number&gt; is odd] </td> </tr> <tr> <td>(ii) </td> <td>c-c </td> <td><strong>If</strong> (always if [it is day], then [the sun has risen]), <strong>then</strong> (always if [it is night], then [the sun has set]) </td> <td><strong>Either</strong> (always if [the sun rises], then [it is day]) <strong>or</strong> (sometimes if [the sun rises], then [it is not day]) </td> </tr> <tr> <td>(iii) </td> <td>d-d </td> <td><strong>If</strong> (either [the body is at rest] or [&lt;the body is&gt; in motion]), <strong>then</strong> (either [some substances are at rest] or [&lt;they are&gt; in motion]) </td> <td><strong>Either</strong> (either [this fever is yellowish] or [&lt;this fever is&gt; scarlet]) <strong>or</strong> (either [this fever is phlegmish] or [&lt;this fever is&gt; melancholic]) </td> </tr> <tr> <td rowspan="2">(iv) </td> <td rowspan="2">c-d </td> <td><strong>If</strong> (always if [the sun rises], then [it is day]), <strong>then</strong> (either [it is day] or [the sun has not risen]) </td> <td rowspan="2"><strong>Either</strong> (if [the sun rises], then [it is day]) <strong>or</strong> (either [the sun rises] or [it is day]) </td> </tr> <tr> <td style="border-left: 1px solid black"><strong>If</strong> (either [this number is even] or [&lt;this number&gt; is odd]), <strong>then</strong> (if [&lt;this number&gt; is even] then [&lt;this number&gt; is not odd]) </td> </tr> <tr> <td rowspan="2">(v) </td> <td rowspan="2">cat-c </td> <td><strong>If</strong> [the sun is the cause of day], <strong>then</strong> (always if [it is day], then [the sun has risen]) </td> <td rowspan="2"><strong>Either</strong> (always if [it is day], then [the sun has risen]) <strong>or</strong> [the sun is not the cause of day] </td> </tr> <tr> <td style="border-left: 1px solid black"><strong>If</strong> (always if [it is day], then [the sun has risen]), <strong>then</strong> [the sun is the cause of day] </td> </tr> <tr> <td rowspan="2">(vi) </td> <td rowspan="2">cat-d </td> <td><strong>If</strong> [this is a number], <strong>then</strong> (either [this is even] or [&lt;this is&gt; odd]) </td> <td rowspan="2"><strong>Either</strong> (either [this is even] or [&lt;this is&gt; odd]) <strong>or</strong> [&lt;this&gt; is not a number] </td> </tr> <tr> <td style="border-left: 1px solid black"><strong>If</strong> (either [this is even] or [&lt;this is&gt; odd]), <strong>then</strong> [this is a number] </td> </tr> </table>
 
 #### 3.2.2 Types of following
 
@@ -212,7 +193,7 @@ Avicenna is keen to point out on various occasions throughout the treatment of c
 
 ### 4.3 Conversion of Categorical Propositions
 
-(Some of) the rules of conversion for categorical propositions constitute another major departure from Aristotle. On Avicenna’s model, the absolute universal negative proposition, X₁-e, fails to convert due to its being a one-sided temporal proposition (in general it is not true that if no A is always B, then no B is always A, as in “No animal always sleeps” and “Nothing that sleeps is always an animal”). L-a and L-i propositions do not convert as L-i propositions but rather as M₁-i propositions (for a general presentation and an account of the proofs see Street 2002, Thom 2003)[^street-2002][^thom-2003]. L-e and L_{d1}-e propositions convert as such. In the first case, the proof is one of the most controversial points in Avicenna’s system, directly connected with the validity of first-figure syllogisms with a one-sided possibility, M₁, minor premise. The conversion of L_{d1}-propositions as L_{d1}-propositions is in fact the minimal essential requirement for the productivity of second-figure moods involving absolutes in XX and XM mixes. For Avicenna’s account of why an L_{d1}-proposition may legitimately be regarded as an absolute proposition, see *Qiyās* I.4 and *Burhān* II.1, discussed in (Strobino forthcoming).
+(Some of) the rules of conversion for categorical propositions constitute another major departure from Aristotle. On Avicenna’s model, the absolute universal negative proposition, X₁-e, fails to convert due to its being a one-sided temporal proposition (in general it is not true that if no A is always B, then no B is always A, as in “No animal always sleeps” and “Nothing that sleeps is always an animal”). L-a and L-i propositions do not convert as L-i propositions but rather as M₁-i propositions (for a general presentation and an account of the proofs see Street 2002, Thom 2003)[^street-2002][^thom-2003]. L-e and L<sub>d1</sub>-e propositions convert as such. In the first case, the proof is one of the most controversial points in Avicenna’s system, directly connected with the validity of first-figure syllogisms with a one-sided possibility, M₁, minor premise. The conversion of L<sub>d1</sub>-propositions as L<sub>d1</sub>-propositions is in fact the minimal essential requirement for the productivity of second-figure moods involving absolutes in XX and XM mixes. For Avicenna’s account of why an L<sub>d1</sub>-proposition may legitimately be regarded as an absolute proposition, see *Qiyās* I.4 and *Burhān* II.1, discussed in (Strobino forthcoming).
 
 ### 4.4 Conversion of Hypothetical Propositions
 
@@ -246,7 +227,7 @@ The culmination of Avicenna’s formal logic is the development of an elaborate 
 
 The theory of the syllogism (*qiyās*), in its main divisions, occupies a prominent part in all of Avicenna’s logical works. The doctrinal skeleton remains the same in spite of a significant re-arrangement of the material, especially in the *Išārāt*. In the works of the middle period, especially the *Nağāt* and the extensive treatment of the *Qiyās*, Avicenna follows the path charted by the *Prior Analytics*.[^note-13]
 
-##### Types of syllogisms: connective and repetitive
+### Types of syllogisms: connective and repetitive
 
 Among the several innovations Avicenna may be credited with is the codification of a canonical division, echoing distinctions already brewing in ancient and late ancient logic, of syllogisms in a number of categories that became standard conceptual vocabulary in later Arabic logic.
 
@@ -280,17 +261,13 @@ Categorical syllogisms are argument forms consisting of triplets of terms (*ḥu
 
 The middle term may be (i) subject of the major premise and predicate of the minor premise; (ii) predicate of both; or (iii) subject of both. The resulting configurations are called (i) first figure (*šakl awwal*), (ii) second figure (*šakl ṯānin*), and (iii) third figure (*šakl ṯāliṯ*). Like Aristotle, Avicenna does not contemplate a fourth figure.[^note-14] Each figure contains a number of valid moods (*ḍurūb*), identified by the quantity, quality, and modality of the premises and conclusion. For the sake of simplicity, I use standard vocabulary for the treatment of the Aristotelian syllogistic (in particular the list of mnemonic tags developed in the Latin middle ages for the identification of moods).[^note-15] The moods of the first figure are Barbara, Celarent, Darii, Ferio. The moods of the second figure are Cesare, Camestres, Festino, Baroco. The moods of the third figure are Darapti, Felapton, Datisi, Disamis, Bocardo, and Ferison. Each of the above will be productive with certain combinations of modalized premises and not with others.
 
-The discussion of productive moods in the *Qiyās* and in the *Nağāt* follows the order and method of presentation of the *Prior Analytics* and focuses on different modal mixes (*iḫtilāṭāt*) that are then distinguished by figure (for example, the LX or the LM combinations in the first, second, and third figure). In the *Išārāt* Avicenna chooses a different approach and discusses productivity by figure, not by mix. This enables him to present more effectively a number of general principles governing inferences in each figure, and most importantly modifications to the so-called rule of the major for the first figure (Street forthcoming). The rule of the major tells us that the modality of the conclusion in first-figure syllogisms follows the modality of the major premise, except in two cases that will be discussed below (L_{d1}LL and XMM). Given the logical priority ascribed by Avicenna to the first figure, this move represents a significant gain in terms of simplicity.
+The discussion of productive moods in the *Qiyās* and in the *Nağāt* follows the order and method of presentation of the *Prior Analytics* and focuses on different modal mixes (*iḫtilāṭāt*) that are then distinguished by figure (for example, the LX or the LM combinations in the first, second, and third figure). In the *Išārāt* Avicenna chooses a different approach and discusses productivity by figure, not by mix. This enables him to present more effectively a number of general principles governing inferences in each figure, and most importantly modifications to the so-called rule of the major for the first figure (Street forthcoming). The rule of the major tells us that the modality of the conclusion in first-figure syllogisms follows the modality of the major premise, except in two cases that will be discussed below (L<sub>d1</sub>LL and XMM). Given the logical priority ascribed by Avicenna to the first figure, this move represents a significant gain in terms of simplicity.
 
 Below is a schematic summary of the productive combinations of modalized premises in each figure (the combinations in square brackets are productive but not always explicitly identified by Avicenna).
 
-|   | XX | LL | LX | MM | MX | ML |
-| --- | --- | --- | --- | --- | --- | --- |
-| First figure | XXX [XXM] | LLL [LLM] | LXL XLX L_{d1}LL | MMM | MXM XMM [XMX] [MXX] | LML MLM [LMM] |
-| Second figure | only with X converting as itself | LLL | LXL XLL | no moods | only with X converting as itself | LML MLL [LMM] [MLM] |
-| Third figure | XXX [XXM] | LLL | LXL XLX | MMM | MXM XMM [XMX] [XXM] [MXX] | LML MLM [LMM] |
+<table> <tr> <td> </td> <td>XX</td> <td>LL </td> <td>LX </td> <td>MM </td> <td>MX </td> <td>ML </td> </tr> <tr> <td>First <br /> figure </td> <td>XXX <br /> [XXM] </td> <td>LLL <br /> [LLM] </td> <td>LXL <br /> XLX <br /> L<sub>d1</sub>LL </td> <td>MMM </td> <td>MXM <br /> XMM <br /> [XMX] <br /> [MXX] </td> <td>LML <br /> MLM <br /> [LMM] </td> </tr> <tr> <td>Second <br /> figure </td> <td>only with <br /> X converting as itself </td> <td>LLL </td> <td>LXL <br /> XLL </td> <td>no moods </td> <td>only with <br /> X converting as itself </td> <td>LML <br /> MLL <br /> [LMM] <br /> [MLM] </td> </tr> <tr> <td>Third <br /> figure </td> <td>XXX <br /> [XXM] </td> <td>LLL </td> <td>LXL <br /> XLX </td> <td>MMM </td> <td>MXM <br /> XMM <br /> [XMX] <br /> [XXM] <br /> [MXX] </td> <td>LML <br /> MLM <br /> [LMM] </td> </tr> </table>
 
-In the first figure, according to the terse account offered in the *Išārāt*, if the minor premise is an actuality proposition (X or L), the conclusion follows the modality of the major (X, L or M). There are, however, two exceptions in which the conclusion follows the modality of the minor premise. The first exception is L_{d1}LL, where the major is a descriptional necessity proposition and the conclusion, like the minor, is an L-proposition (stronger than the major). The second exception is XMM, where the major is an absolute proposition and the conclusion, like the minor, is an M-proposition proposition (weaker than the major). In the remaining two cases in which the minor is an M-proposition, namely MMM and LML, the rule of the major applies.
+In the first figure, according to the terse account offered in the *Išārāt*, if the minor premise is an actuality proposition (X or L), the conclusion follows the modality of the major (X, L or M). There are, however, two exceptions in which the conclusion follows the modality of the minor premise. The first exception is L<sub>d1</sub>LL, where the major is a descriptional necessity proposition and the conclusion, like the minor, is an L-proposition (stronger than the major). The second exception is XMM, where the major is an absolute proposition and the conclusion, like the minor, is an M-proposition proposition (weaker than the major). In the remaining two cases in which the minor is an M-proposition, namely MMM and LML, the rule of the major applies.
 
 MMM and MLM moods in the first figure are perfect (*Qiyās* IV.1, 181.2–4, 184.3–6, and IV.3, 199.5–6, where the latter are explicitly characterized as instances of the *maqūl ʿalā l-kull* or *dictum de omni*). LML moods, by contrast, require proof.
 
@@ -300,7 +277,7 @@ A crucial intuition that lies at the core of Avicenna’s understanding of modal
 
 > In sum, be aware of the fact that that for which it is possible to be necessary is always necessary (*mā yumkinu an yaṣīra ḍarūriyyan fa-huwa ḍarūriyyun dāʾiman*) and that it may [also] be possible in the more general sense (*wa-amkanahū l-imkān al-aʿāmm*). (*Qiyās* IV.3, 203.4–5)
 
-A similar line of reasoning applies to the case of LXL moods (*Qiyās* IV.3, 202, *Nağāt* 71) and, *mutatis mutandis*, to L_{d1}LL moods with regard to the minor premise.
+A similar line of reasoning applies to the case of LXL moods (*Qiyās* IV.3, 202, *Nağāt* 71) and, *mutatis mutandis*, to L<sub>d1</sub>LL moods with regard to the minor premise.
 
 Avicenna explicitly formulates a generalized modal version of the *dictum de omni* at *Qiyās* IV.1, 184.3–5:
 
@@ -308,7 +285,7 @@ Avicenna explicitly formulates a generalized modal version of the *dictum de omn
 
 Perhaps the most striking feature of Avicenna’s system is the productivity (and foundational role) of first-figure syllogisms with a possibility minor premise, which has traditionally been regarded as problematic by many of Avicenna’s commentators. The case in support of this view hinges primarily on a certain reading of the terms and the idea that possibility propositions express relations of compatibility (or separability) among conceptions or essences, which Avicenna often spells out in terms of natures (of the subject and predicate) (Thom 2008, 2012)[^thom-2008][^thom-2012].
 
-A noteworthy property of the second figure is that as a result of Avicenna’s replacement of the Aristotelian assertoric with his own general absolute, there are, *strictly speaking*, no productive moods out of two absolute premises, due to their failure to convert as themselves (Street 2002)[^street-2002]. Avicenna, however, is committed to the productivity of the familiar four moods in the second figure when the absolute is taken in a qualified sense, according to which it converts as itself, namely when it is at least as strong as an L_{d1}-proposition (the same applies to second-figure XM moods). Avicenna consistently discusses this essential requirement in his logical works, often in conjunction with the claim that this qualified reading is the default sense of the e-proposition as well as being the one adopted in the sciences (Strobino forthcoming).
+A noteworthy property of the second figure is that as a result of Avicenna’s replacement of the Aristotelian assertoric with his own general absolute, there are, *strictly speaking*, no productive moods out of two absolute premises, due to their failure to convert as themselves (Street 2002)[^street-2002]. Avicenna, however, is committed to the productivity of the familiar four moods in the second figure when the absolute is taken in a qualified sense, according to which it converts as itself, namely when it is at least as strong as an L<sub>d1</sub>-proposition (the same applies to second-figure XM moods). Avicenna consistently discusses this essential requirement in his logical works, often in conjunction with the claim that this qualified reading is the default sense of the e-proposition as well as being the one adopted in the sciences (Strobino forthcoming).
 
 An account of Avicenna’s modal syllogistic influenced by considerations of this sort and aiming to look at its logical properties in tandem with Avicenna’s metaphysics has been recently offered by (Thom 2012)[^thom-2012]. The project is inspired by principles that are similar to those underpinning the most significant recent developments in the interpretation of Aristotle’s modal syllogistic (Malink 2013)[^malink-2013][^malink-2013-2]. A model that stresses the two-dimensional character of Avicenna’s logic and reads Avicenna as reducing alethic modalities to temporal modalities only has been proposed by (Hodges and Johnston 2017)[^hodges-2017][^hodges-2017-2].
 
@@ -337,7 +314,7 @@ The first figure comprises the four characteristic moods, which are described as
 First figure
 
 | Hyp. Barbara $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{a-}\mathbb{C})rq$; $(\textrm{a-}\mathbb{C})pr ⊢ (\textrm{a-}\mathbb{C})pq$[^note-17] |
-| --- | --- |
+| ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | Hyp. Celarent $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{e-}\mathbb{C})rq$; $(\textrm{a-}\mathbb{C})pr ⊢ (\textrm{e-}\mathbb{C})pq$ |
 | Hyp. Darii $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{a-}\mathbb{C})rq$; $(\textrm{i-}\mathbb{C})pr ⊢ (\textrm{i-}\mathbb{C})pq$ |
 | Hyp. Ferio $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{e-}\mathbb{C})rq$; $(\textrm{i-}\mathbb{C})pr ⊢ (\textrm{o-}\mathbb{C})pq$ |
@@ -345,7 +322,7 @@ First figure
 Second figure
 
 | Hyp. Cesare $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{e-}\mathbb{C})qr$; $(\textrm{a-}\mathbb{C})pr ⊢ (\textrm{e-}\mathbb{C})pq$ |
-| --- | --- |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Hyp. Camestres $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{a-}\mathbb{C})qr$; $(\textrm{e-}\mathbb{C})pr ⊢ (\textrm{e-}\mathbb{C})pq$ |
 | Hyp. Baroco $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{a-}\mathbb{C})qr$; $(\textrm{o-}\mathbb{C})pr ⊢ (\textrm{o-}\mathbb{C})pq$ |
 | Hyp. Festino $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{e-}\mathbb{C})qr$; $(\textrm{i-}\mathbb{C})pr ⊢ (\textrm{o-}\mathbb{C})pq$ |
@@ -361,7 +338,7 @@ All of the above moods may be proved, according to Avicenna, either by convertin
 Third figure
 
 | Hyp. Darapti $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{a-}\mathbb{C})rq$; $(\textrm{a-}\mathbb{C})rp ⊢ (\textrm{i-}\mathbb{C})pq$ |
-| --- | --- |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Hyp. Felapton $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{e-}\mathbb{C})rq$; $(\textrm{a-}\mathbb{C})rp ⊢ (\textrm{o-}\mathbb{C})pq$ |
 | Hyp. Datisi $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{a-}\mathbb{C})rq$; $(\textrm{i-}\mathbb{C})rp ⊢ (\textrm{i-}\mathbb{C})pq$ |
 | Hyp. Disamis $\mathbb{C}\textrm{-}\mathbb{C}\textrm{-}\mathbb{C}$ | $(\textrm{i-}\mathbb{C})rq$; $(\textrm{a-}\mathbb{C})rp ⊢ (\textrm{i-}\mathbb{C})pq$ |
@@ -462,12 +439,7 @@ In each case and figure, Avicenna distinguishes the moods also according to the 
 
 1. universal affirmative conditional premise
 
-   | Hyp. Barbara $\textrm{Cat-}(\textrm{a-}\mathbb{C})\textrm{-}(\textrm{a-}\mathbb{C})$ | BaC; $(\textrm{a-}\mathbb{C})p\textrm{-AaB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AaC}$ |
-   | --- | --- |
-   | Every B is C; Always, if H is Z, then every A is B ⊢ Always, if H is Z, then every A is C (where *p* stands for “H is Z”) |   |
-   | Hyp. Celarent $\textrm{Cat-}(\textrm{a-}\mathbb{C})\textrm{-}(\textrm{a-}\mathbb{C})$ | BeC; $(\textrm{a-}\mathbb{C})p\textrm{-AaB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AeC}$ |
-   | Hyp. Darii $\textrm{Cat-}(\textrm{a-}\mathbb{C})\textrm{-}(\textrm{a-}\mathbb{C})$ | BaC; $(\textrm{a-}\mathbb{C})p\textrm{-AiB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AiC}$ |
-   | Hyp. Ferio $\textrm{Cat-}(\textrm{a-}\mathbb{C})\textrm{-}(\textrm{a-}\mathbb{C})$ | BeC; $(\textrm{a-}\mathbb{C})p\textrm{-AiB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AoC}$ |
+   <table class="cellpad-med-dense vert-top smaller"> <tr> <td>Hyp. Barbara $\textrm{Cat-}(\textrm{a-}\mathbb{C})\textrm{-}(\textrm{a-}\mathbb{C})$ </td> <td>BaC; $(\textrm{a-}\mathbb{C})p\textrm{-AaB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AaC}$ </td> </tr> <tr> <td colspan="2"><p>Every B is C; Always, if H is Z, then every A is B &#8866; Always, if H is Z, then every A is C (where <i>p</i> stands for &ldquo;H is Z&rdquo;)</p></td> </tr> <tr> <td>Hyp. Celarent $\textrm{Cat-}(\textrm{a-}\mathbb{C})\textrm{-}(\textrm{a-}\mathbb{C})$</td> <td> BeC; $(\textrm{a-}\mathbb{C})p\textrm{-AaB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AeC}$</td> </tr> <tr> <td>Hyp. Darii $\textrm{Cat-}(\textrm{a-}\mathbb{C})\textrm{-}(\textrm{a-}\mathbb{C})$</td> <td> BaC; $(\textrm{a-}\mathbb{C})p\textrm{-AiB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AiC}$</td> </tr> <tr> <td>Hyp. Ferio $\textrm{Cat-}(\textrm{a-}\mathbb{C})\textrm{-}(\textrm{a-}\mathbb{C})$ </td> <td>BeC; $(\textrm{a-}\mathbb{C})p\textrm{-AiB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AoC}$</td> </tr> </table>
 2. particular affirmative conditional premise: Avicenna simply states that there are four productive moods, presumably the analogues of the above where the minor premise and the conclusion are i-conditionals.
 3. universal negative conditional premise: in this case, the fact that the conditional premise is negative affects the categorical consequent, which is denied at all times and under all circumstances. Avicenna presents three moods that are in fact equivalent, in virtue of the relations of mutual implication discussed in *Qiyās* VII.1, to three moods of case (a) (he does not explicitly discuss the hypothetical equivalent of Celarent, which is also productive via the corresponding Ferio):
 
@@ -515,12 +487,7 @@ In each case and figure, Avicenna distinguishes the moods also according to the 
 
 1. universal affirmative conditional premise
 
-   | Hyp. Barbara $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ | $(\textrm{a-}\mathbb{C})p\textrm{-BaC; AaB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AaC}$[^note-23] |
-   | --- | --- |
-   | Always, if H is Z, then every B is C; Every A is B ⊢ Always, if H is Z, then every A is C |   |
-   | Hyp. Celarent $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ | $(\textrm{a-}\mathbb{C})p\textrm{-BeC; AaB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AeC}$ |
-   | Hyp. Darii $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ | $(\textrm{a-}\mathbb{C})p\textrm{-BaC; AiB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AiC}$ |
-   | Hyp. Ferio $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ | $(\textrm{a-}\mathbb{C})p\textrm{-BeC; AiB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AoC}$ |
+   <table class="cellpad-med-dense vert-top smaller"> <tr> <td>Hyp. Barbara $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ </td> <td>$(\textrm{a-}\mathbb{C})p\textrm{-BaC; AaB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AaC}$<sup>[<a href="notes.html#note-23" id="ref-23">23</a>]</sup></td> </tr> <tr> <td colspan="2"> <p> Always, if H is Z, then every B is C; Every A is B &#8866; Always, if H is Z, then every A is C</p></td> </tr> <tr> <td>Hyp. Celarent $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ </td> <td>$(\textrm{a-}\mathbb{C})p\textrm{-BeC; AaB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AeC}$</td> </tr> <tr> <td>Hyp. Darii $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ </td> <td> $(\textrm{a-}\mathbb{C})p\textrm{-BaC; AiB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AiC}$</td> </tr> <tr> <td>Hyp. Ferio $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ </td> <td> $(\textrm{a-}\mathbb{C})p\textrm{-BeC; AiB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AoC}$</td> </tr> </table>
 
 When the conditional premise is (e-$\mathbb{C}$), (i-$\mathbb{C}$) or (o-$\mathbb{C}$), the moods are four in each case, in virtue of the canonical equivalences.
 
@@ -580,14 +547,14 @@ At *Nağāt* 91, i, Avicenna offers a straightforward example of a r*eductio* pr
 First syllogism (connective hypothetical of type 4, with a conditional minor)
 
 | i. | CaB | (major premise of the initial syllogism = major premise of 1) |
-| --- | --- | --- |
+| -- | --- | ------------------------------------------------------------- |
 | ii. | If ¬ AaB, then AoB | (minor premise of 1, based on a/o contradiction) |
 | iii. | If ¬ AaB, then AoC | (i, ii, Hyp. Baroco $\textrm{Cat-}(\textrm{a-}\mathbb{C})\textrm{-}(\textrm{a-}\mathbb{C})$, *Qiyās* VI.4, 328). |
 
 Second syllogism (repetitive)
 
 | iv. | If ¬ AaB, then AoC | (conclusion of 1 = major premise of 2) |
-| --- | --- | --- |
+| --- | ------------------ | -------------------------------------- |
 | v. | AaC | (minor premise of the initial syllogism = minor premise of 2) |
 | vi. | AaB | (iv, v, *modus tollens*) QED |
 
@@ -717,21 +684,21 @@ The treatment of fallacies is complemented by a parallel classification of falla
 I use standard abbreviations for quantified categorical propositions: a-, e-, i-, and o-propositions (universal affirmative, universal negative, particular affirmative, and particular negative).
 
 | AaB | “Every A is B” | (*kull* A B) |
-| --- | --- | --- |
+| --- | -------------- | ------------ |
 | AeB | “No A is B” | (*lā šayʾ min* A B) |
 | AiB | “Some A is B” | (*baʿḍ* A B) |
 | AoB | “Not every A is B” | (*laysa kull* A B) |
 
-In the case of modalized categoricals, the modality is prefixed (for the one-sided absolute proposition, I omit the identifier X₁ unless required to avoid ambiguity). A full list of abbreviations is given below. For example, L_{d1}-AaB stands for “Every A is necessarily B as long as it is A”, M₁-AiB for “Some A is possibly B”, and A-AeB for “No A is ever B”.
+In the case of modalized categoricals, the modality is prefixed (for the one-sided absolute proposition, I omit the identifier X₁ unless required to avoid ambiguity). A full list of abbreviations is given below. For example, L<sub>d1</sub>-AaB stands for “Every A is necessarily B as long as it is A”, M₁-AiB for “Some A is possibly B”, and A-AeB for “No A is ever B”.
 
 In the case of hypotheticals, I indicate first between parentheses quantification and type (conditional or disjunctive), followed by an indication of the quality and quantity of the parts (or, when the latter is not required, by simple propositional variables); in some cases the syntactic structure of an embedded categorical is made explicit in the above canonical form. Below are a few examples of expressions frequently used in this entry:
 
 | (a-$\mathbb{C}$)aa | “Always, if every A is B, then every C is D” |
-| --- | --- |
+| ------------------ | -------------------------------------------- |
 | (e-$\mathbb{C}$)ia | “Never, if some A is B, then every C is D” |
 | (i-$\mathbb{C}$)oe | “Sometimes, if not every A is B, then no C is D” |
 | (o-$\mathbb{C}$)ee | “Not always, if no A is B, then no C is D” |
-|   |   |
+| | |
 | (a-$\mathbb{D}$)aa | “Always, either every A is B or every C is D” |
 | (e-$\mathbb{D}$)ia | “Never, either some A is B or every C is D” |
 | (i-$\mathbb{D}$)oe | “Sometimes, either not every A is B or no C is D” |
@@ -739,7 +706,7 @@ In the case of hypotheticals, I indicate first between parentheses quantificatio
 | (a-$\mathbb{C}$)*pq* | “Always, if *p*, then *q*” |
 | (a-$\mathbb{C}$)*p*-AaB | “Always, if *p*, then every A is B” |
 
-Occasionally, a more fine-grained distinction between types of conditionals (*luzūmī* or *ittifāqī*) or types of disjunctions (exclusive and exhaustive; exclusive but non-exhaustive; inclusive) is required. Similarly, it is sometimes necessary to identify antecedents and consequents of conditionals (for conversion and inferential relations with disjunctions). In such cases the above abbreviations are expanded to include the required additional information. For instance to express the claim that a universal affirmative exclusive and exhaustive disjunction implies a universal affirmative *luzūmī* conditional in which antecedent and consequent are contradictories and may be any of the parts of the disjunctive, I will write that (a-$\mathbb{D}$¹)a¹a² implies (a-$\mathbb{C}$^{*l*})a¹o², (a-$\mathbb{C}$^{*l*})a²o¹, (a-$\mathbb{C}$^{*l*})o¹a², and (a-$\mathbb{C}$^{*l*})o²a¹, where superscript “*l*” stands for *luzūmī*, and the superscript numbers are used to track the disjuncts where they appear as antecedent or consequent of the conditional statements.
+Occasionally, a more fine-grained distinction between types of conditionals (*luzūmī* or *ittifāqī*) or types of disjunctions (exclusive and exhaustive; exclusive but non-exhaustive; inclusive) is required. Similarly, it is sometimes necessary to identify antecedents and consequents of conditionals (for conversion and inferential relations with disjunctions). In such cases the above abbreviations are expanded to include the required additional information. For instance to express the claim that a universal affirmative exclusive and exhaustive disjunction implies a universal affirmative *luzūmī* conditional in which antecedent and consequent are contradictories and may be any of the parts of the disjunctive, I will write that (a-$\mathbb{D}$¹)a¹a² implies (a-$\mathbb{C}$<sup>*l*</sup>)a¹o², (a-$\mathbb{C}$<sup>*l*</sup>)a²o¹, (a-$\mathbb{C}$<sup>*l*</sup>)o¹a², and (a-$\mathbb{C}$<sup>*l*</sup>)o²a¹, where superscript “*l*” stands for *luzūmī*, and the superscript numbers are used to track the disjuncts where they appear as antecedent or consequent of the conditional statements.
 
 ## References（引用注释）
 
@@ -751,27 +718,23 @@ Occasionally, a more fine-grained distinction between types of conditionals (*lu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-sina-logic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ibn-sina-logic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ibn-sina-logic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/ibn-sina-logic/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-sina-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-sina-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-sina-logic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/ibn-sina-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Brief Bibliographical Guide in Medieval Islamic Philosophy and Theology 1998–2011](http://philosophy.cua.edu/faculty/tad/), Th. A. Druart
-- [Glossarium Graeco-Arabicum](http://telota.bbaw.de/glossga/), G. Endress, R. Arnzen, Y. Arzhanov
-- [Arabic and Latin Glossary](https://algloss.de.dariah.eu), D. N. Hasse
-- [Islamic Philosophy Online](http://www.muslimphilosophy.com)
-- [Rational Sciences in Islam Project](http://islamsci.mcgill.ca/RASI/), R. Wisnovski
-- [Islamic Manuscripts](http://www.islamicmanuscripts.info), J. J. Witkam
-- [Presentations and Papers on Arabic Logic and Semantics](http://wilfridhodges.co.uk), W. Hodges
-- [Avicenna’s Logic](https://www.iep.utm.edu/av-logic/), entry by S. Chatti, in the *Internet Encyclopedia of Philosophy*.
-- [Philosophy on the Border of Civilizations and Intellectual Endeavours: Towards a Critical Edition of the Metaphysics (Ilāhiyyāt of Kitāb al-Šifā) of Avicenna (Ibn Sīnā)](http://www.avicennaproject.eu/index.php?id=2ʾ), A. Bertolacci
+* [Brief Bibliographical Guide in Medieval Islamic Philosophy and Theology 1998–2011](http://philosophy.cua.edu/faculty/tad/), Th. A. Druart
+* [Glossarium Graeco-Arabicum](http://telota.bbaw.de/glossga/), G. Endress, R. Arnzen, Y. Arzhanov
+* [Arabic and Latin Glossary](https://algloss.de.dariah.eu), D. N. Hasse
+* [Islamic Philosophy Online](http://www.muslimphilosophy.com)
+* [Rational Sciences in Islam Project](http://islamsci.mcgill.ca/RASI/), R. Wisnovski
+* [Islamic Manuscripts](http://www.islamicmanuscripts.info), J. J. Witkam
+* [Presentations and Papers on Arabic Logic and Semantics](http://wilfridhodges.co.uk), W. Hodges
+* [Avicenna’s Logic](https://www.iep.utm.edu/av-logic/), entry by S. Chatti, in the *Internet Encyclopedia of Philosophy*.
+* [Philosophy on the Border of Civilizations and Intellectual Endeavours: Towards a Critical Edition of the Metaphysics (Ilāhiyyāt of Kitāb al-Šifā) of Avicenna (Ibn Sīnā)](http://www.avicennaproject.eu/index.php?id=2ʾ), A. Bertolacci
 
 ## Related Entries
 
-al-Farabi | Arabic and Islamic Philosophy, disciplines in: metaphysics | Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Aristotle, General Topics: logic | demonstration: medieval theories of | Ibn Sina [Avicenna] | logic, history of: modal logic | logic: ancient | logic: modal | modality: medieval theories of | syllogism: medieval theories of
+[al-Farabi](../a/al-farabi.md) | [Arabic and Islamic Philosophy, disciplines in: metaphysics](../a/arabic-islamic-metaphysics.md) | [Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic](../a/arabic-islamic-language.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [demonstration: medieval theories of](../d/demonstration-medieval.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [logic, history of: modal logic](../l/logic-modal-origins.md) | [logic: ancient](../l/logic-ancient.md) | [logic: modal](../l/logic-modal.md) | [modality: medieval theories of](../m/modality-medieval.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md)
 
 ## Notes（原文脚注）
 
@@ -1025,7 +988,7 @@ Cf. also *Qiyās* VII.2, 379.6–7 with a reference to a “time and state” (*
 
 [^street-2012]: –––, 2012, “Medieval and Modern Interpretations of Avicenna’s Modal Syllogistic”, in *Islamic Philosophy, Science, Culture, and Religion*, edited by Felicitas Meta Maria Opwis and David Reisman, Leiden: Brill, 233–255.
 
-[^street-2013]: –––, 2013, “Arabic and Islamic Philosophy of Language and Logic” (Winter 2013 edition), in *The Stanford Encyclopedia of Philosophy*, Edward Zalta (ed.), (first version Fall 2008, substantive revision Winter 2013) URL = <[https://plato.stanford.edu/archives/win2013/entries/arabic-islamic-language/](https://plato.stanford.edu/archives/win2013/entries/arabic-islamic-language/)>, accessed on 30 June 2017.
+[^street-2013]: –––, 2013, “Arabic and Islamic Philosophy of Language and Logic” (Winter 2013 edition), in *The Stanford Encyclopedia of Philosophy*, Edward Zalta (ed.), (first version Fall 2008, substantive revision Winter 2013) URL = <[https://plato.stanford.edu/archives/win2013/entries/arabic-islamic-language/](../a/arabic-islamic-language.md)>, accessed on 30 June 2017.
 
 [^street-2014a]: –––, 2014a, “ Afḍal al-Dīn al-Khūnajī (d. 1248) on the Conversion of Modal Propositions”, *Oriens*, 42(3–4): 454—513. doi:10.1163/18778372-04203006
 

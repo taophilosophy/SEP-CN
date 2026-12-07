@@ -1,4 +1,5 @@
 # George Eliot
+
 **First published Mon Apr 28, 2025**
 
 *Carlisle, Clare*
@@ -285,20 +286,16 @@ Abbreviations to cited texts are as follows; where applicable the abbreviation i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=george-eliot). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/george-eliot/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=george-eliot&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/george-eliot/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=george-eliot" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/george-eliot/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=george-eliot&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/george-eliot/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [George Eliot Archive](https://georgeeliotarchive.org/)
-- [George Eliot Review Online](https://georgeeliotreview.org/)
+* [George Eliot Archive](https://georgeeliotarchive.org/)
+* [George Eliot Review Online](https://georgeeliotreview.org/)
 
 ## Related Entries
 
-aesthetics: 19th Century Romantic | Aristotle | Beauvoir, Simone de | Comte, Auguste | consequentialism | feminist philosophy, interventions: aesthetics | Feuerbach, Ludwig Andreas | Hegel, Georg Wilhelm Friedrich | Mill, John Stuart | Nietzsche, Friedrich | Spencer, Herbert | Spinoza, Baruch | Spinoza, Baruch: psychological theory | Theophrastus | utilitarianism: history of | Wollstonecraft, Mary
+[aesthetics: 19th Century Romantic](../a/aesthetics-19th-romantic.md) | [Aristotle](../a/aristotle.md) | [Beauvoir, Simone de](../b/beauvoir.md) | [Comte, Auguste](../c/comte.md) | [consequentialism](../c/consequentialism.md) | [feminist philosophy, interventions: aesthetics](../f/feminism-aesthetics.md) | [Feuerbach, Ludwig Andreas](../l/ludwig-feuerbach.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Mill, John Stuart](../m/mill.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Spencer, Herbert](../s/spencer.md) | [Spinoza, Baruch](../s/spinoza.md) | [Spinoza, Baruch: psychological theory](../s/spinoza-psychological.md) | [Theophrastus](../t/Theophrastus.md) | [utilitarianism: history of](../u/utilitarianism-history.md) | [Wollstonecraft, Mary](../w/wollstonecraft.md)
 
 [^all-1878]: All references to George Eliot’s fictional works are to the Cabinet Edition of her works. These volumes were all published in 1878 by John Blackwood in Edinburgh, with the exception of *Impressions of Theophrastus Such* which was published in 1879.
 
@@ -450,7 +447,7 @@ aesthetics: 19th Century Romantic | Aristotle | Beauvoir, Simone de | Comte, Aug
 
 [^levine-2019]: Levine, George and Nancy Henry (eds), 2019, *The Cambridge Companion to George Eliot* (Cambridge Companions to Literature), second edition, Cambridge/New York: Cambridge University Press. doi:10.1017/9781108147743
 
-[^look-2008]: Look, Brandon C., 2008 [2022], “Leibniz’s Modal Metaphysics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2022), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/leibniz-modal/](https://plato.stanford.edu/archives/win2022/entries/leibniz-modal/)>.
+[^look-2008]: Look, Brandon C., 2008 [2022], “Leibniz’s Modal Metaphysics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2022), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/leibniz-modal/](../l/leibniz-modal.md)>.
 
 [^lynn-1996]: Lynn, Andrew B., 1996, “Bondage, Acquiescence, and Blessedness: Spinoza’s Three Kinds of Knowledge and ‘Scenes of Clerical Life’”, *George Eliot–George Henry Lewes Studies*, 30/31: 32–47.
 

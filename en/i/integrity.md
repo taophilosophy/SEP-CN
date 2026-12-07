@@ -1,4 +1,5 @@
 # Integrity
+
 **First published Mon Apr 9, 2001; substantive revision Tue Sep 9, 2025**
 
 *Cox, Damian, La Caze, Marguerite, Levine, Michael*
@@ -199,19 +200,15 @@ Other authors investigate the relationship between integrity and the claims of j
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=integrity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/integrity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=integrity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/integrity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=integrity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/integrity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=integrity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/integrity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Integrity and Supererogation in Ethical Communities](https://www.bu.edu/wcp/Papers/Soci/SociTori.htm), The Paideia Project, by Eugene Torisky, hosted by Boston University
+* [Integrity and Supererogation in Ethical Communities](https://www.bu.edu/wcp/Papers/Soci/SociTori.htm), The Paideia Project, by Eugene Torisky, hosted by Boston University
 
 ## Related Entries
 
-consequentialism | ethics: virtue | impartiality | moral psychology: empirical approaches | Williams, Bernard
+[consequentialism](../c/consequentialism.md) | [ethics: virtue](../e/ethics-virtue.md) | [impartiality](../i/impartiality.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [Williams, Bernard](../w/williams-bernard.md)
 
 [^alcoff-2002]: Alcoff, Linda Martín, 2002. ‘Does the Public Intellectual Have Intellectual Integrity?’ *Metaphilosophy*, 33: 521–534.
 
@@ -225,7 +222,7 @@ consequentialism | ethics: virtue | impartiality | moral psychology: empirical a
 
 [^babbitt-1997]: Babbitt, Susan E., 1997. ‘Personal Integrity, Politics and Moral Imagination,’ in S. Brennan, T. Isaacs, and M. Milde (eds.), *A Question of Values: New Canadian Perspectives on Ethics and Political Philosophy*, Amsterdam and Atlanta: Rodopi, pp. 107–31.
 
-[^bagnoli-2011]: Bagnoli, Carla, 2011, ‘Constructivism in Metaethics,’ *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/constructivism-metaethics](https://plato.stanford.edu/archives/win2011/entries/constructivism-metaethics/)>.
+[^bagnoli-2011]: Bagnoli, Carla, 2011, ‘Constructivism in Metaethics,’ *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/constructivism-metaethics](../c/constructivism-metaethics.md)>.
 
 [^baron-1995]: Baron, Marcia, 1995. *Kantian Ethics Almost without Apology*, Ithaca, NY: Cornell University Press.
 

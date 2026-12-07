@@ -1,4 +1,5 @@
 # Godfrey of Fontaines
+
 **First published Fri Aug 17, 2001; substantive revision Fri Sep 18, 2026**
 
 *Hoffmann, Tobias, Wippel, John*
@@ -191,11 +192,7 @@ A question Godfrey was asked in *Quodlibet* XI gave him the opportunity to profe
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=godfrey). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/godfrey/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=godfrey&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/godfrey/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=godfrey" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/godfrey/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=godfrey&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/godfrey/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -203,7 +200,7 @@ A question Godfrey was asked in *Quodlibet* XI gave him the opportunity to profe
 
 ## Related Entries
 
-Aquinas, Thomas | causation: medieval theories of | condemnation of 1277 | Giles of Rome | Henry of Ghent | James of Viterbo | Kilwardby, Robert
+[Aquinas, Thomas](../a/aquinas.md) | [causation: medieval theories of](../c/causation-medieval.md) | [condemnation of 1277](../c/condemnation.md) | [Giles of Rome](../g/giles.md) | [Henry of Ghent](../h/henry-ghent.md) | [James of Viterbo](../j/james-viterbo.md) | [Kilwardby, Robert](../r/robert-kilwardby.md)
 
 ### Acknowledgments
 

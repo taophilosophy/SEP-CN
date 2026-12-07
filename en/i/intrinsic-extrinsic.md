@@ -1,4 +1,5 @@
 # Intrinsic vs. Extrinsic Properties
+
 **First published Sat Jan 5, 2002; substantive revision Mon Sep 18, 2023**
 
 *Marshall, Dan, Weatherson, Brian*
@@ -441,19 +442,15 @@ This modified version of Rosen’s account appears to correctly classify existen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intrinsic-extrinsic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/intrinsic-extrinsic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=intrinsic-extrinsic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/intrinsic-extrinsic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intrinsic-extrinsic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intrinsic-extrinsic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intrinsic-extrinsic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intrinsic-extrinsic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Naturalness, Intrinsicality, and Duplication](http://tedsider.org/papers/diss.pdf) (Theodore Sider, Ph.D. thesis)
+* [Naturalness, Intrinsicality, and Duplication](http://tedsider.org/papers/diss.pdf) (Theodore Sider, Ph.D. thesis)
 
 ## Related Entries
 
-aboutness | abstract objects | Davidson, Donald | descriptions | disjunctive properties | events | fundamentality | grounding, metaphysical | identity: of indiscernibles | justification, epistemic: internalist vs. externalist conceptions of | mereology | perfect naturalness | properties | propositions | qualitative properties | states of affairs structured propositions
+aboutness | [abstract objects](../a/abstract-objects.md) | [Davidson, Donald](../d/davidson.md) | [descriptions](../d/descriptions.md) | disjunctive properties | [events](../e/events.md) | [fundamentality](../f/fundamentality.md) | [grounding, metaphysical](../g/grounding.md) | [identity: of indiscernibles](../i/identity-indiscernible.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [mereology](../m/mereology.md) | perfect naturalness | [properties](../p/properties.md) | [propositions](../p/propositions.md) | qualitative properties | [states of affairs](../s/states-of-affairs.md) structured propositions
 
 ### Acknowledgments
 

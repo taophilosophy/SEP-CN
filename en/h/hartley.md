@@ -218,11 +218,7 @@ In the end, Hartley is profoundly optimistic about the ultimate future of human 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hartley). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hartley/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hartley&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hartley/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hartley" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hartley/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hartley&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hartley/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -230,7 +226,7 @@ In the end, Hartley is profoundly optimistic about the ultimate future of human 
 
 ## Related Entries
 
-Berkeley, George | Descartes, René | emotion: 17th and 18th century theories of | Hume, David | Locke, John | Newton, Isaac | Reid, Thomas
+[Berkeley, George](../b/berkeley.md) | [Descartes, René](../d/descartes.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Hume, David](../h/hume.md) | [Locke, John](../l/locke.md) | [Newton, Isaac](../n/newton.md) | [Reid, Thomas](../r/reid.md)
 
 [^listed-1791]: Listed are the two most commonly available editions of the *Observations on Man*, both of which have been reprinted in paperback and are available online. Because the text of all editions is the same, citations are to volume and proposition, rather than to page. Users of the one-volume 1791 edition should note that the propositions are numbered consecutively throughout. The 1749 edition has 99 propositions in volume 1; proposition 1 in volume 2 of that edition is proposition 100 in the 1791 edition. Readers referring to the 1775 abridgment should note that the propositions included in that volume are numbered consecutively in that volume, and hence do not correspond to the other editions.
 

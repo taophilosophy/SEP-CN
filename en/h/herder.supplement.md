@@ -2,7 +2,7 @@
 
 > （《herder》词条补充材料，源：plato.stanford.edu/entries/herder/supplement.html）
 
-#### Supplement to Johann Gottfried von Herder
+## Supplement to Johann Gottfried von Herder
 
 ## Supplementary Discussion
 

@@ -1,4 +1,5 @@
 # Giovanni Francesco [Gianfrancesco] Pico della Mirandola
+
 **First published Fri Mar 13, 2026**
 
 *Molinarolo, Francesco*
@@ -103,20 +104,16 @@ The complete works of Gianfrancesco Pico, including his correspondence, have bee
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gianfrancesco-pico). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/gianfrancesco-pico/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=gianfrancesco-pico&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/gianfrancesco-pico/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gianfrancesco-pico" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/gianfrancesco-pico/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=gianfrancesco-pico&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/gianfrancesco-pico/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Pico, Giovan Francesco](https://www.treccani.it/enciclopedia/giovan-francesco-pico_(Dizionario-Biografico)/) (2015, in Italian), in *Dizionario biografico degli italiani*, L’Istituto della Enciclopedia Italiana
-- [Centro internazionale di cultura “Pico della Mirandola”](https://www.picodellamirandola.it/)
+* [Pico, Giovan Francesco](https://www.treccani.it/enciclopedia/giovan-francesco-pico_(Dizionario-Biografico)/) (2015, in Italian), in *Dizionario biografico degli italiani*, L’Istituto della Enciclopedia Italiana
+* [Centro internazionale di cultura “Pico della Mirandola”](https://www.picodellamirandola.it/)
 
 ## Related Entries
 
-Ficino, Marsilio | Pico della Mirandola, Giovanni | Sextus Empiricus | skepticism: medieval
+[Ficino, Marsilio](../f/ficino.md) | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md) | [Sextus Empiricus](../s/sextus-empiricus.md) | [skepticism: medieval](../s/skepticism-medieval.md)
 
 [^vita-nd]: 1496, *Vita Ioannis Pici*, in Giovanni Pico della Mirandola, *Opera*, Bologna: Benedetto Faelli
 

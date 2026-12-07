@@ -1,4 +1,5 @@
 # Ibn ‘Arabī
+
 **First published Tue Aug 5, 2008; substantive revision Fri Dec 5, 2025**
 
 *Chittick, William*
@@ -223,20 +224,16 @@ Qūnawī seems to have been the first to speak of “the Five Divine Presences�
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-arabi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ibn-arabi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ibn-arabi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ibn-arabi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-arabi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-arabi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-arabi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ibn-arabi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Writings of Ibn Arabi](https://ibnarabisociety.org/writings-by-ibn-arabi/), hosted at the Muhyiddin Ibn Arabi Society.
-- [Manuscript Archive, Ibn al-Arabi Foundation](https://manuscripts.ibnularabifoundation.org/manuscripts).
+* [The Writings of Ibn Arabi](https://ibnarabisociety.org/writings-by-ibn-arabi/), hosted at the Muhyiddin Ibn Arabi Society.
+* [Manuscript Archive, Ibn al-Arabi Foundation](https://manuscripts.ibnularabifoundation.org/manuscripts).
 
 ## Related Entries
 
-al-Ghazali | al-Kindi | Arabic and Islamic Philosophy, special topics in: mysticism | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Ibn Taymiyya | Latin Averroism | Mulla Sadra | Suhrawardi
+[al-Ghazali](../a/al-ghazali.md) | [al-Kindi](../a/al-kindi.md) | [Arabic and Islamic Philosophy, special topics in: mysticism](../a/arabic-islamic-mysticism.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Ibn Taymiyya](../i/ibn-taymiyya.md) | Latin Averroism | [Mulla Sadra](../m/mulla-sadra.md) | [Suhrawardi](../s/suhrawardi.md)
 
 [^anqā-1999]: *‘Anqā mughrib fī khatm al-awliyā’ wa shams al-maghrib*, G. T. Elmore (trans.), *Islamic Sainthood in the Fullness of Time: Ibn al-‘Arabī’s Book of the Fabulous Gryphon*, Leiden: E. J. Brill, 1999.
 

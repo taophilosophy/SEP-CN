@@ -1,4 +1,5 @@
 # Johann Georg Hamann
+
 **First published Sat Jun 29, 2002; substantive revision Wed Sep 23, 2026**
 
 *Griffith-Dickson, Gwen*
@@ -211,21 +212,17 @@ The International Hamann-Colloquium meets every few years. Collections of its pa
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hamann). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hamann/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hamann&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hamann/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hamann" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hamann/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hamann&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hamann/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Hamann-Ausgabe](https://hamann-ausgabe.de/) contains the new critically-edited and noted editions of Hamann’s letters. They also have updates on the publications of the new critical edition of Hamann’s works.
-- [Internationales Hamann-Kolloquium](http://www.hamann-kolloquium.de/). The International Hamann Colloquium website, under the directorship of Professor Bernhard Gajek, contains bibliography and information about the colloquium meetings and publications.
-- [Johann Georg Hamann (1730–1788). A portata di click l’intero corpus dell’edizione critica del Briefwechsel del filosofo prussiano](https://www.vitaepensiero.it/landing-page/johann-georg-hamann-1730-1788-a-portata-di-click-lintero-corpus-delledizione-critica-del-briefwechsel-del-filosofo-prussiano-5272.html), an Italian resource for downloading a critical edition of Hamann’s letters, by Angelo Pupi.
+* [The Hamann-Ausgabe](https://hamann-ausgabe.de/) contains the new critically-edited and noted editions of Hamann’s letters. They also have updates on the publications of the new critical edition of Hamann’s works.
+* [Internationales Hamann-Kolloquium](http://www.hamann-kolloquium.de/). The International Hamann Colloquium website, under the directorship of Professor Bernhard Gajek, contains bibliography and information about the colloquium meetings and publications.
+* [Johann Georg Hamann (1730–1788). A portata di click l’intero corpus dell’edizione critica del Briefwechsel del filosofo prussiano](https://www.vitaepensiero.it/landing-page/johann-georg-hamann-1730-1788-a-portata-di-click-lintero-corpus-delledizione-critica-del-briefwechsel-del-filosofo-prussiano-5272.html), an Italian resource for downloading a critical edition of Hamann’s letters, by Angelo Pupi.
 
 ## Related Entries
 
-Berkeley, George | Hegel, Georg Wilhelm Friedrich | Herder, Johann Gottfried von | Hume, David | Jacobi, Friedrich Heinrich | Kant, Immanuel | Kierkegaard, Søren | Rorty, Richard
+[Berkeley, George](../b/berkeley.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Herder, Johann Gottfried von](../h/herder.md) | [Hume, David](../h/hume.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [Kant, Immanuel](../k/kant.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Rorty, Richard](../r/rorty.md)
 
 [^all-1996]: All translations from Hamann’s works and letters in this entry are by Gwen Griffith Dickson in works cited below, except for the translation from the letter to Kraus, which is cited in the translation by Garrett Green, in James Schmidt (ed.), *What is Enlightenment? Eighteenth-Century Answers and Twentieth-Century Questions*, Berkeley and Los Angeles: University of California Press, 1996.
 

@@ -1,4 +1,5 @@
 # Gregory of Rimini
+
 **First published Mon Sep 24, 2001; substantive revision Fri Feb 25, 2022**
 
 *Schabel, Christopher, Girard, Charles*
@@ -133,11 +134,7 @@ Note: The bibliography below is necessarily limited, given the large number of s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gregory-rimini). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/gregory-rimini/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=gregory-rimini&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/gregory-rimini/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gregory-rimini" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/gregory-rimini/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=gregory-rimini&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/gregory-rimini/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -145,7 +142,7 @@ Note: The bibliography below is necessarily limited, given the large number of s
 
 ## Related Entries
 
-Bradwardine, Thomas | Chatton, Walter | FitzRalph, Richard | Ockham [Occam], William | Wodeham, Adam de
+Bradwardine, Thomas | [Chatton, Walter](../w/walter-chatton.md) | [FitzRalph, Richard](../f/fitzralph.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Wodeham, Adam de](../w/wodeham.md)
 
 ### Acknowledgments
 

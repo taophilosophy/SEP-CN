@@ -1,4 +1,5 @@
 # Holes
+
 **First published Thu Dec 5, 1996; substantive revision Mon May 12, 2025**
 
 *Casati, Roberto, Varzi, Achille*
@@ -48,11 +49,7 @@ As is often the case, the choice between all these alternatives—whether holes 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=holes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/holes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=holes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/holes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=holes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/holes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=holes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/holes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -60,7 +57,7 @@ As is often the case, the choice between all these alternatives—whether holes 
 
 ## Related Entries
 
-existence | location and mereology | mereology | nothingness | object | ordinary objects | space and time: singularities and black holes | space and time: the hole argument
+[existence](../e/existence.md) | [location and mereology](../l/location-mereology.md) | [mereology](../m/mereology.md) | [nothingness](../n/nothingness.md) | [object](../o/object.md) | [ordinary objects](../o/ordinary-objects.md) | [space and time: singularities and black holes](../s/spacetime-singularities.md) | [space and time: the hole argument](../s/spacetime-holearg.md)
 
 [^arnheim-1948]: Arnheim, R., 1948, ‘The Holes of Henry Moore: On the Function of Space in Sculpture’, *The Journal of Aesthetics and Art Criticism*, 7: 29–38.
 

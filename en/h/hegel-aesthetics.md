@@ -1,4 +1,5 @@
 # Hegel’s Aesthetics
+
 **First published Tue Jan 20, 2009; substantive revision Wed Apr 3, 2024**
 
 *Houlgate, Stephen*
@@ -315,20 +316,16 @@ These claims by Hegel are normative, not just descriptive, and impose certain re
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hegel-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hegel-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hegel-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hegel-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hegel-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hegel-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hegel-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hegel-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Hegel Society of America](http://www.hegel.org/)
-- [Hegel Society of Great Britain](http://hegel-society.org.uk/)
+* [Hegel Society of America](http://www.hegel.org/)
+* [Hegel Society of Great Britain](http://hegel-society.org.uk/)
 
 ## Related Entries
 
-Adorno, Theodor W. | aesthetics: German, in the 18th century | Aristotle, General Topics: aesthetics | art, definition of | Gadamer, Hans-Georg: aesthetics | Hegel, Georg Wilhelm Friedrich | Herder, Johann Gottfried von | Kant, Immanuel: aesthetics and teleology | Nietzsche, Friedrich | Nietzsche, Friedrich: aesthetics | Schelling, Friedrich Wilhelm Joseph von | Schlegel, Friedrich | Schopenhauer, Arthur | Schopenhauer, Arthur: aesthetics
+[Adorno, Theodor W.](../a/adorno.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [art, definition of](../a/art-definition.md) | [Gadamer, Hans-Georg: aesthetics](../g/gadamer-aesthetics.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Herder, Johann Gottfried von](../h/herder.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Nietzsche, Friedrich: aesthetics](../n/nietzsche-aesthetics.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schlegel, Friedrich](../s/schlegel.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Schopenhauer, Arthur: aesthetics](../s/schopenhauer-aesthetics.md)
 
 [^gesammelte-1968]: *Gesammelte Werke*, ed. Rheinisch-Westfälische Akademie der Wissenschaften, Hamburg: Felix Meiner, 1968–.
 

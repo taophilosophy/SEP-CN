@@ -2,7 +2,7 @@
 
 > （《intuitionistic-logic-development》词条补充材料，源：plato.stanford.edu/entries/intuitionistic-logic-development/objections.html）
 
-#### Supplement to The Development of Intuitionistic Logic
+## Supplement to The Development of Intuitionistic Logic
 
 ## Objections to the Proof Interpretation
 
@@ -22,10 +22,10 @@ These criticisms also targeted the universal quantifier and negation, which are 
 
 Thematically, the objections of Johansson, Freudenthal, and Griss are closely related, as are those of Gentzen and Gödel, Kuroda, and Kreisel. In a discussion of the Proof Interpretation as a codification of Brouwer’s explanation of logic, the former three are potentially the strongest ones as they were formulated from a point of view that was either avowedly intuitionistic (Freudenthal, Griss), or close enough to be interpreted that way (Johansson). That was less the case for Gentzen, and certainly less for Gödel; on the other hand, their objections have had a much wider influence, corresponding to the fact that intuitionism has remained a minority view. For the moment, we will discuss the first group.
 
-- 1. Implication is Not Strict Enough (Johansson 1935–1937)
-- 2. Hypothetical Constructions Are Not in Intuition (Freudenthal 1937, Griss 1941–1951)
-- 2.1 Freudenthal 1937
-- 2.2 Griss 1941–1951
+* 1\. Implication is Not Strict Enough (Johansson 1935–1937)
+* 2\. Hypothetical Constructions Are Not in Intuition (Freudenthal 1937, Griss 1941–1951)
+* 2.1 Freudenthal 1937
+* 2.2 Griss 1941–1951
 
 ### 1. Implication is Not Strict Enough (Johansson 1935–1937)
 
@@ -188,7 +188,6 @@ For further philosophical discussion of affirmative and negationless mathematics
 Griss’ negationless logic has been connected to the Curry-Howard isomorphism (e.g., Colson & Michel 2007, 2008, 2009; Michel 2008) and to the Calculus of Constructions (Demange 2015). These authors speak of “pedagogical logic”, as it reflects the pedagogical ideal that newly introduced hypotheses and definitions be motivated by examples.
 
 An example of recent mathematical work that finds inspiration in the negationless approach is Veldman 2008.
-
 
 ## Notes（原文脚注，引自主文）
 

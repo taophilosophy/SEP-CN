@@ -1,9 +1,10 @@
 # History of Western Philosophy of Music: Antiquity to 1800
+
 **First published Tue Jul 13, 2021; substantive revision Tue Sep 2, 2025**
 
 *Ravasio, Matteo*
 
-Since its origins in ancient Greece, the Western philosophical tradition has investigated the nature and value of music. This entry examines the development of Western philosophy of music from Greek Antiquity to the end of the eighteenth century. Subsequent developments are covered by the entry on history of western philosophy of music: since 1800.
+Since its origins in ancient Greece, the Western philosophical tradition has investigated the nature and value of music. This entry examines the development of Western philosophy of music from Greek Antiquity to the end of the eighteenth century. Subsequent developments are covered by the entry on [history of western philosophy of music: since 1800](../h/hist-westphilmusic-since-1800.md).
 
 Aesthetic concerns remain in the background of Western philosophical thinking on music until the early modern period. Plato and Aristotle are interested in music chiefly because of its educational and political implications, and medieval thinkers typically relate music to metaphysical speculations. This relative neglect of music as an art may be surprising, but it is in line with the late emergence of aesthetics as a branch of philosophy.
 
@@ -59,7 +60,7 @@ However, Plato also holds that the musical imitation of some human emotions may 
 
 > imitate the violent or voluntary tones of voice of those who are moderate and courageous, whether in good fortune or in bad. (*Republic*, 3.399c)
 
-Thus, Plato construes musical imitation of emotions as grounded on the resemblance of music to human expressive behavior, particularly vocal. At least on one occasion, he also seems to hold that music imitates the bodily movements associated with emotions (*Laws*, 2.654e–655a). This could be considered the first defense of the idea that musical expressiveness is due to the music’s resemblance to human expressive behavior, a position that remains popular to this day (see the entry on history of western philosophy of music: since 1800, section 2.6).
+Thus, Plato construes musical imitation of emotions as grounded on the resemblance of music to human expressive behavior, particularly vocal. At least on one occasion, he also seems to hold that music imitates the bodily movements associated with emotions (*Laws*, 2.654e–655a). This could be considered the first defense of the idea that musical expressiveness is due to the music’s resemblance to human expressive behavior, a position that remains popular to this day (see the entry on [history of western philosophy of music: since 1800, section 2.6](../h/hist-westphilmusic-since-1800.md)).
 
 How does the musical imitation of courage and moderation achieve its educational purpose? At least some passages suggest that Plato thought music to be capable of influencing human character in virtue of the common harmonic nature shared by the soul, music, and the universe. For instance, in the *Republic*, Socrates tells Glaucon that
 
@@ -319,7 +320,7 @@ Despite its charm, Rousseau’s view of musical imitation does not seem to withs
 
 ### 3.6 Music between Form and Content: Kant
 
-While his comments on music are at times disparaged as lacking artistic sensitivity, Immanuel Kant (1724–1804) is arguably the first major modern philosopher to discuss instrumental music in the context of a systematic account of the arts. His influence on subsequent musical thinking, and particularly on the formalist strand, is undeniable (see the entry on [history of western philosophy of music: since 1800, section 1.6](https://plato.stanford.edu/entries/hist-westphilmusic-since-1800/#AbsoMusiRiseForm)), but more controversial is whether he himself defends a variety of formalism. Kant’s main discussion of music is contained in the first section of the *Critique of the Power of Judgment* (1790), but some remarks are also found in his *Anthropology from a Pragmatic Point of View* (1798).
+While his comments on music are at times disparaged as lacking artistic sensitivity, Immanuel Kant (1724–1804) is arguably the first major modern philosopher to discuss instrumental music in the context of a systematic account of the arts. His influence on subsequent musical thinking, and particularly on the formalist strand, is undeniable (see the entry on [history of western philosophy of music: since 1800, section 1.6](../h/hist-westphilmusic-since-1800.md)), but more controversial is whether he himself defends a variety of formalism. Kant’s main discussion of music is contained in the first section of the *Critique of the Power of Judgment* (1790), but some remarks are also found in his *Anthropology from a Pragmatic Point of View* (1798).
 
 Kant’s views on music follow from an account of beauty that must be briefly reconstructed. Kant contrasts the *beautiful*, which aspires to universality, with the *agreeable*, which is subjective and idiosyncratic. According to Kant, when we ascribe beauty to objects we are making judgments of taste. These are subjective judgments, and include a feeling of pleasure. In this sense, judgments of taste are quite like judgments of agreeableness. The beautiful, however, is different from the agreeable in that it requires disinterested pleasure (*interessenloses Wohlgefallen*), that is, pleasure that does not presuppose the existence of its object. For example, I may find beautiful an imagined tune or painting, but I can’t find a refreshing drink agreeable if I merely think about it (Kant 1790: §2)[^kant-1790].
 
@@ -357,11 +358,7 @@ Regardless of whether Kant’s formalism is or not a nineteenth century construc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hist-westphilmusic-to-1800). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hist-westphilmusic-to-1800/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hist-westphilmusic-to-1800&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hist-westphilmusic-to-1800/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hist-westphilmusic-to-1800" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hist-westphilmusic-to-1800/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hist-westphilmusic-to-1800&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hist-westphilmusic-to-1800/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -369,7 +366,7 @@ Regardless of whether Kant’s formalism is or not a nineteenth century construc
 
 ## Related Entries
 
-aesthetics: British, in the 18th century | aesthetics: French, in the 18th century | aesthetics: German, in the 18th century | al-Farabi | Archytas | Aristotle, General Topics: aesthetics | Descartes, René | Du Bos, Jean-Baptiste | Herder, Johann Gottfried von | Kant, Immanuel: aesthetics and teleology | Mersenne, Marin | music: history of western philosophy of, since 1800 | music: philosophy of | Philodemus | Plato: aesthetics | Pythagoras | Pythagoreanism | Rousseau, Jean Jacques
+[aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [aesthetics: French, in the 18th century](../a/aesthetics-18th-french.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [al-Farabi](../a/al-farabi.md) | [Archytas](../a/archytas.md) | [Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [Descartes, René](../d/descartes.md) | [Du Bos, Jean-Baptiste ](../d/du-bos.md) | [Herder, Johann Gottfried von](../h/herder.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Mersenne, Marin](../m/mersenne.md) | [music: history of western philosophy of, since 1800](../h/hist-westphilmusic-since-1800.md) | [music: philosophy of](../m/music.md) | [Philodemus](../p/philodemus.md) | [Plato: aesthetics](../p/plato-aesthetics.md) | [Pythagoras](../p/pythagoras.md) | [Pythagoreanism](../p/pythagoreanism.md) | [Rousseau, Jean Jacques](../r/rousseau.md)
 
 ### Acknowledgments
 

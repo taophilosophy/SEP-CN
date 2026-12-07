@@ -1,4 +1,5 @@
 # Intellectual Property
+
 **First published Tue Mar 8, 2011; substantive revision Thu Aug 18, 2022**
 
 *Moore, Adam, Himma, Ken*
@@ -263,21 +264,17 @@ A second reply is that rights of all sorts restrict what individuals can do with
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intellectual-property). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/intellectual-property/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=intellectual-property&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/intellectual-property/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intellectual-property" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intellectual-property/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intellectual-property&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intellectual-property/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Intellectual Property](https://www.eff.org/issues/intellectual-property/the-term), Electronic Frontier Foundation.
-- [The Intellectual Property Law Server](http://www.intelproplaw.com), iKnight Technologies Inc.
-- [Creative Commons](http://creativecommons.org/).
+* [Intellectual Property](https://www.eff.org/issues/intellectual-property/the-term), Electronic Frontier Foundation.
+* [The Intellectual Property Law Server](http://www.intelproplaw.com), iKnight Technologies Inc.
+* [Creative Commons](http://creativecommons.org/).
 
 ## Related Entries
 
-consequentialism | desert | freedom: of speech | Hegel, Georg Wilhelm Friedrich | Locke, John | Marx, Karl | property and ownership | rights
+[consequentialism](../c/consequentialism.md) | [desert](../d/desert.md) | [freedom: of speech](../f/freedom-speech.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Locke, John](../l/locke.md) | [Marx, Karl](../m/marx.md) | [property and ownership](../p/property.md) | [rights](../r/rights.md)
 
 [^axelrod-1981]: Axelrod, Robert, 1981, *The Emergence of Cooperation Among Egoists*, *American Political Science Review* 75 (1981): 306–18 –––, 1984, *The Evolution of Cooperation*, New York, Basic Books.
 

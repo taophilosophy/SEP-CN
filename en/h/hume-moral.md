@@ -1,4 +1,5 @@
 # Hume’s Moral Philosophy
+
 **First published Fri Oct 29, 2004; substantive revision Sun Nov 22, 2026**
 
 *Cohon, Rachel*
@@ -195,21 +196,17 @@ In the moral *Enquiry* Hume is more explicit about what he takes to be the error
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hume-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hume-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hume-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hume-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hume-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hume-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Hume Society](https://humesociety.org/)
-- “[[Hume’] Moral Theory](https://www.iep.utm.edu/hume/#H7)”, section of the entry on Hume, by James Fieser (U. Tennessee/Martin), in the *Internet Encyclopedia of Philosophy*.
-- [Hume Texts Online](https://davidhume.org/), edited by Peter Millican and Amyas Merivale.
+* [The Hume Society](https://humesociety.org/)
+* “[[Hume’] Moral Theory](https://www.iep.utm.edu/hume/#H7)”, section of the entry on Hume, by James Fieser (U. Tennessee/Martin), in the *Internet Encyclopedia of Philosophy*.
+* [Hume Texts Online](https://davidhume.org/), edited by Peter Millican and Amyas Merivale.
 
 ## Related Entries
 
-Hume, David | Kant, Immanuel: and Hume on morality | moral sentimentalism | property and ownership
+[Hume, David](../h/hume.md) | [Kant, Immanuel: and Hume on morality](../k/kant-hume-morality.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [property and ownership](../p/property.md)
 
 [^treatise-2007]: *A Treatise of Human Nature: A Critical Edition*, David Fate Norton and Mary J. Norton (eds.), Oxford, Clarendon Press, 2007. (References to this work start with **T** and are followed by Book, Part, Section and paragraph number, in parentheses in the text.)
 

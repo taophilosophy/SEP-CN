@@ -2,7 +2,7 @@
 
 > （《infinity》词条补充材料，源：plato.stanford.edu/entries/infinity/decision-problems.html）
 
-#### Supplement to Infinity
+## Supplement to Infinity
 
 ## Tacitly Infinite Decision Problems: Two Envelopes
 
@@ -52,4 +52,4 @@ However, conglomerability of expected utility fails in such infinite cases. Cond
 
 To summarize: the expected utility of the amount in each of the envelopes is either finite or infinite. If it is finite, then 1 and 2 are false. If it is infinite, then the argument from 2 to 3 is invalid. See Arntzenius and McCarthy (1997) and Chalmers (2002).
 
-For further discussion of the two-envelope—‘trading’, ‘exchange’—paradox, see, for example, Littlewood (1953), Nalebuff (1989), Cargile (1992), Christensen and Utts (1992), Castell and Batens (1994), Jackson, Menzies and Oppy (1994), Broome (1995), Arntzenius and McCarthy (1997), McGrew, Shier and Silverstein (1997), Scott and Scott (1997), Wagner (1999), Clark and Schackel (2000), Chalmers (2002), Chase (2002), McDonnell and Abbott (2009), Markosian (2011), and Powers (2015). For more about decision theory, see the entries on decision theory, interpretations of probability, and philosophy of statistics.
+For further discussion of the two-envelope—‘trading’, ‘exchange’—paradox, see, for example, Littlewood (1953), Nalebuff (1989), Cargile (1992), Christensen and Utts (1992), Castell and Batens (1994), Jackson, Menzies and Oppy (1994), Broome (1995), Arntzenius and McCarthy (1997), McGrew, Shier and Silverstein (1997), Scott and Scott (1997), Wagner (1999), Clark and Schackel (2000), Chalmers (2002), Chase (2002), McDonnell and Abbott (2009), Markosian (2011), and Powers (2015). For more about decision theory, see the entries on [decision theory](../d/decision-theory.md), [interpretations of probability](../p/probability-interpret.md), and [philosophy of statistics](../s/statistics.md).

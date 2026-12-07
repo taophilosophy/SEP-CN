@@ -1,4 +1,5 @@
 # Giles of Rome
+
 **First published Fri Dec 21, 2001; substantive revision Thu Aug 7, 2025**
 
 *Lambertini, Roberto*
@@ -67,22 +68,18 @@ The most complete list of Giles’ works can be found in Del Punta–Donati–Lu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=giles). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/giles/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=giles&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/giles/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=giles" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/giles/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=giles&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/giles/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bettina Holstein’s Ph. D. Thesis, [*A Commentary on the De predestinatione et prescientia, paradiso et inferno by Giles of Rome on the Basis of MS Cambrai 487 (455)*.](http://dx.doi.org/10.14279/depositonce-1650)
-- Entry on [Egidio Colonna](http://www.newadvent.org/cathen/04127a.htm), *Catholic Encyclopedia*.
-- Entry on [Gilles de Rome](https://www.arlima.net/eh/gilles_de_rome.html) (in French), *Arlima*.
-- Text of [*On the Errors of the Philosophers*](http://medieval.ucdavis.edu/20B/Giles.html), Giles of Rome, Medieval Studies at U. California/Davis.
+* Bettina Holstein’s Ph. D. Thesis, [*A Commentary on the De predestinatione et prescientia, paradiso et inferno by Giles of Rome on the Basis of MS Cambrai 487 (455)*.](http://dx.doi.org/10.14279/depositonce-1650)
+* Entry on [Egidio Colonna](http://www.newadvent.org/cathen/04127a.htm), *Catholic Encyclopedia*.
+* Entry on [Gilles de Rome](https://www.arlima.net/eh/gilles_de_rome.html) (in French), *Arlima*.
+* Text of [*On the Errors of the Philosophers*](http://medieval.ucdavis.edu/20B/Giles.html), Giles of Rome, Medieval Studies at U. California/Davis.
 
 ## Related Entries
 
-Aquinas, Thomas | condemnation of 1277 | demonstration: medieval theories of | Godfrey of Fontaines | Henry of Ghent
+[Aquinas, Thomas](../a/aquinas.md) | [condemnation of 1277](../c/condemnation.md) | [demonstration: medieval theories of](../d/demonstration-medieval.md) | [Godfrey of Fontaines](../g/godfrey.md) | [Henry of Ghent](../h/henry-ghent.md)
 
 [^de-1929]: *De ecclesiastica potestate*, R. Scholz (ed.), Weimar 1929 (New critical edition and revised English translation in R. W. Dyson, *Giles of Rome’s On Ecclesiastical Power. A Medieval Theory of World Government*, New York 2004).
 

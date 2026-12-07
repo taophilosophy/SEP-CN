@@ -1,4 +1,5 @@
 # Georg Wilhelm Friedrich Hegel
+
 **First published Thu Feb 13, 1997; substantive revision Fri Sep 19, 2025**
 
 *Redding, Paul*
@@ -33,7 +34,7 @@ Before surveying these competing views, however, something needs to be said abou
 
 As Leibniz’s use of Plato to exemplify idealism suggests, idealists in the German tradition tended to hold to the reality or objectivity of ideas in the Platonic sense, and for Plato, it would seem, such ideas were not conceived as *in* any mind at all—not even the mind of Plato’s god. The type of picture found in Berkeley was only to be found in certain late antique Platonists and, in particular, early Christian Platonists like Saint Augustine, Bishop of Hippo. But especially for the German idealists like Hegel, Plato’s philosophy was understood through the lenses of more Aristotelian varieties of neo-Platonism, which pictured the thoughts of a divine mind as immanent in matter, and not as contained in some purely immaterial or spiritual mind. It thus had features closer to the more pantheistic picture of divine thought found in Spinoza, for example, for whom matter and mind were attributes of the one substance.
 
-Even for Leibniz, whose later monadological metaphysics was perhaps closer to Berkeley’s immaterialist philosophy, an opposition to materialism didn’t necessarily imply immaterialism. Leibniz had resisted Descartes’ postulation of distinct spiritual and material substances, treating corporeal bodies as inseparable combinations of form and matter after the manner of Aristotle. The materialists to whom he was opposed (mechanistic corpuscularists of his time) conceived of unformed matter as a type of self-subsistent substance, and it seems to have been that conception to which he was opposed, at least in some periods of his work, not the reality of matter *per se*. Leibniz’s combination of Platonic and Aristotelian notions played a role in the thought of the later idealists, giving their opposition to materialism its distinctive character. These anti-immaterialist features of the idealism of the Germans became more prominent in the post-Kantian period as they moved progressively away from the more subjectivistic features of Leibniz’s thought (Beiser 2002)[^beiser-2002]. For further discussions see also the entry on idealism as well as Pinkard (2002)[^pinkard-2002] and Guyer and Horstmann (2023).
+Even for Leibniz, whose later monadological metaphysics was perhaps closer to Berkeley’s immaterialist philosophy, an opposition to materialism didn’t necessarily imply immaterialism. Leibniz had resisted Descartes’ postulation of distinct spiritual and material substances, treating corporeal bodies as inseparable combinations of form and matter after the manner of Aristotle. The materialists to whom he was opposed (mechanistic corpuscularists of his time) conceived of unformed matter as a type of self-subsistent substance, and it seems to have been that conception to which he was opposed, at least in some periods of his work, not the reality of matter *per se*. Leibniz’s combination of Platonic and Aristotelian notions played a role in the thought of the later idealists, giving their opposition to materialism its distinctive character. These anti-immaterialist features of the idealism of the Germans became more prominent in the post-Kantian period as they moved progressively away from the more subjectivistic features of Leibniz’s thought (Beiser 2002)[^beiser-2002]. For further discussions see also the entry on [idealism](../i/idealism.md) as well as Pinkard (2002)[^pinkard-2002] and Guyer and Horstmann (2023).
 
 ### 2.2 The traditional metaphysical view of Hegel’s philosophy
 
@@ -235,7 +236,7 @@ Hegel, influenced by the work of a former colleague, the Heidelberg philologist 
 
 > the finitudes incidental to anthropomorphism [which] pervert the gods into the reverse of what constitutes the essence of the substantial and Divine (Aes I: 502–4)
 
-A new form of art will be needed to resolve these contradictions, and this is provided by romantic art. But the material for this form will not come from within art itself. While Greek art can be understood as simultaneously belonging to aesthetic and religious realms, romantic art results from a fission within the symbolic realm of what in the *Phenomenology* Hegel had treated as a single category, Art-Religion. The transition from classical art to romantic art represents both a liberation of art from religion and of religion from art and the sensuous. Thus Christianity, whose rituals centered around the myth of God becoming man in the person of Jesus, had avoided the type of reliance on the beautiful productions of art in the way that characterized Greek religions. The shift from classical to romantic art, then, represents a broader shift between a culture whose final authority was an aesthetic one and a culture in which this authority was handed over to religion, and thus represents a shift in the authoritativeness of different cognitive forms. This loss of ultimate authority is the meaning of Hegel’s often misunderstood thesis of *the death of art*. For further discussion, see the entry on Hegel’s aesthetics as well as Pippin 2013, Moland 2017 and 2019, and Peters 2014.
+A new form of art will be needed to resolve these contradictions, and this is provided by romantic art. But the material for this form will not come from within art itself. While Greek art can be understood as simultaneously belonging to aesthetic and religious realms, romantic art results from a fission within the symbolic realm of what in the *Phenomenology* Hegel had treated as a single category, Art-Religion. The transition from classical art to romantic art represents both a liberation of art from religion and of religion from art and the sensuous. Thus Christianity, whose rituals centered around the myth of God becoming man in the person of Jesus, had avoided the type of reliance on the beautiful productions of art in the way that characterized Greek religions. The shift from classical to romantic art, then, represents a broader shift between a culture whose final authority was an aesthetic one and a culture in which this authority was handed over to religion, and thus represents a shift in the authoritativeness of different cognitive forms. This loss of ultimate authority is the meaning of Hegel’s often misunderstood thesis of *the death of art*. For further discussion, see the entry on [Hegel’s aesthetics](../h/hegel-aesthetics.md) as well as Pippin 2013, Moland 2017 and 2019, and Peters 2014.
 
 ##### Religion
 
@@ -277,20 +278,16 @@ Philosophy proper only thrives under conditions of at-homeness in the world, and
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hegel). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hegel/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hegel&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hegel/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hegel" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hegel/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hegel&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hegel/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Hegel Society of America Home Page](http://www.hegel.org/index.html)
-- [Extensive Bibliography by Andrew Chitty](http://www.sussex.ac.uk/Users/sefd0/bib/hegel.htm)
+* [Hegel Society of America Home Page](http://www.hegel.org/index.html)
+* [Extensive Bibliography by Andrew Chitty](http://www.sussex.ac.uk/Users/sefd0/bib/hegel.htm)
 
 ## Related Entries
 
-Fichte, Johann Gottlieb | Hegel, Georg Wilhelm Friedrich: aesthetics | Hegel, Georg Wilhelm Friedrich: dialectics | Hegel, Georg Wilhelm Friedrich: social and political philosophy | Hölderlin, Johann Christian Friedrich | idealism | Jacobi, Friedrich Heinrich | Kant, Immanuel | Marx, Karl | Schelling, Friedrich Wilhelm Joseph von
+[Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Hegel, Georg Wilhelm Friedrich: aesthetics](../h/hegel-aesthetics.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [Hegel, Georg Wilhelm Friedrich: social and political philosophy](../h/hegel-social-political.md) | Hölderlin, Johann Christian Friedrich | [idealism](../i/idealism.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [Kant, Immanuel](../k/kant.md) | [Marx, Karl](../m/marx.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md)
 
 ### Acknowledgments
 

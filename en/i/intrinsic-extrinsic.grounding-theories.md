@@ -2,7 +2,7 @@
 
 > （《intrinsic-extrinsic》词条补充材料，源：plato.stanford.edu/entries/intrinsic-extrinsic/grounding-theories.html）
 
-#### Supplement to Intrinsic vs. Extrinsic Properties
+## Supplement to Intrinsic vs. Extrinsic Properties
 
 ## More on Grounding Theories of Intrinsicality
 

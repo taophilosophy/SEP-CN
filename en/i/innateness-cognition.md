@@ -1,9 +1,10 @@
 # Innateness and Contemporary Theories of Cognition
+
 **First published Wed Jul 22, 2026**
 
 *Cain, Mark*
 
-[*Editor’s Note: The following new entry by Mark Cain replaces the [former entry](https://plato.stanford.edu/archives/sum2026/entries/innateness-cognition/) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by Mark Cain replaces the [former entry](../i/innateness-cognition.md) on this topic by the previous author.*]
 
 The central debate between nativists and their empiricist opponents concerns the sources of the concepts and knowledge that we draw upon in thinking and which support our successful engagement with the external world. Put bluntly, a nativist with respect to a particular body of concepts/knowledge regards it as being part of the initial state of the individual or as developing from that initial state without the need for external input from the environment. An empiricist, on the other hand, regards the body of concepts/knowledge as being acquired on the basis of experience with learning being a particularly important form of experience based acquisition.
 
@@ -129,9 +130,9 @@ The second form of shared intentionality is collective intentionality. This is a
 
 Tomasello (2003, 2024)[^tomasello-2003][^tomasello-2024] has a detailed conception of what is learned when we learn language as he endorses construction grammar, the view that languages are inventories of constructions. A construction is a “symbolic unit with meaning” (Tomasello 2003: 160)[^tomasello-2003]. Hence, any particular concrete word or sentence (such as “dog”, “chased”, “the dog chased the cat”, and so on) is a construction. Many constructions are abstract as concrete sentences instantiate more abstract forms. For example, the concrete construction “the dog chased the cat” instantiates the more abstract constructions:
 
-- X chased the cat
-- X chased Y
-- transitive-subject transitive-verbed transitive-object
+* X chased the cat
+* X chased Y
+* transitive-subject transitive-verbed transitive-object
 
 Each construction in this list is more abstract that the one that it follows, the first two being item based constructions—as they feature at least one concrete word—and the third being an abstract utterance level construction. For Tomasello, when an individual utters a particular sentence in order to communicate a particular message (or understands the communicative intentions of someone else when they utter a particular sentence) they draw upon constructions represented in their mind. If an abstract construction is involved, then particular concrete words are placed into the slots that figure in that abstract construction.
 
@@ -175,19 +176,15 @@ Tomasello’s agency based approach constitutes an important alternative to both
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-cognition). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/innateness-cognition/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=innateness-cognition&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/innateness-cognition/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-cognition" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/innateness-cognition/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=innateness-cognition&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/innateness-cognition/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Samet, Jerry, and Deborah Zaitchek, “Innateness and Contemporary Theories of Cognition”, *Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/innateness-cognition/](https://plato.stanford.edu/archives/sum2026/entries/innateness-cognition/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-cognition).]
+* Samet, Jerry, and Deborah Zaitchek, “Innateness and Contemporary Theories of Cognition”, *Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/innateness-cognition/](../i/innateness-cognition.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-cognition).]
 
 ## Related Entries
 
-Bayes’ Theorem | childhood, the philosophy of | connectionism | innate/acquired distinction | innateness: and language | innateness: historical controversies | mind: modularity of | psychology: evolutionary | rationalism vs. empiricism
+[Bayes’ Theorem](../b/bayes-theorem.md) | [childhood, the philosophy of](../c/childhood.md) | [connectionism](../c/connectionism.md) | [innate/acquired distinction](../i/innate-acquired.md) | [innateness: and language](../i/innateness-language.md) | [innateness: historical controversies](../i/innateness-history.md) | [mind: modularity of](../m/modularity-mind.md) | [psychology: evolutionary](../e/evolutionary-psychology.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md)
 
 [^baillargeon-1993]: Baillargeon, Renée, 1993, “The Object Concept Revisited: New Directions in the Investigation of Infants’ Physical Knowledge”, in *Visual Perception and Cognition in Infancy*, Carl E. Granud (ed.), Hillsdale, NJ: Erlbaum, 265–315 (ch. 9).
 

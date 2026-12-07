@@ -1,4 +1,5 @@
 # Genomics and Postgenomics
+
 **First published Thu Oct 20, 2016**
 
 *Guttinger, Stephan, Dupré, John*
@@ -11,7 +12,7 @@ But many things are also different now. For instance, China has emerged as a maj
 
 Section 1 will introduce and discuss several key terms, such as ‘genome’ or ‘genomics’. Section 2 will then turn to the question of what it means to read and interpret the genome. What did the sequencing and the mapping of the human genome entail and what philosophical issues arose in the context of the human genome project? How did sequencing evolve into a much larger ‘postgenomic’ enterprise and what issues did this transformation bring about? To answer the last question Section 3 will consider two different projects, perhaps newly emerging fields, namely the HapMap project, and metagenomics. In the supplementary document [The ENCODE Project and the ENCODE Controversy](genomics.encode-project.md), we will look at the ENCODE project and the controversy that surrounded it. These three cases will highlight key issues that come up again and again in the context of genomics and postgenomics.
 
-It is also important to point out what this article is *not* about. There are already a number of entries in the *Stanford Encyclopedia of Philosophy* (SEP) that deal specifically with genes, genetics and also the HGP, and the present entry will not, therefore, address in much detail the history of, or the philosophical issues surrounding, the concept of the ‘gene’ (see SEP entry gene, but also the entries molecular biology, molecular genetics, and the human genome project), or the history of the HGP (see SEP entry, the human genome project). Broader issues that also play a role in genomics, such as the notion of biological information and the issue of reductionism have also been discussed in a set of SEP entries (for more on reductionism see reductionism in biology; gene; HGP; and molecular genetics and for more on the metaphor of a ‘genetic program’ and biological information see entries on biological information; gene; molecular genetics; and molecular biology). Furthermore, and probably most importantly of all, our focus here will be on the epistemological, ontological and methodological issues raised by genomics rather than the ethical, legal and social issues that the sequencing of DNA inevitably brings up (but see HGP entry for more on these topics).
+It is also important to point out what this article is *not* about. There are already a number of entries in the *Stanford Encyclopedia of Philosophy* (SEP) that deal specifically with genes, genetics and also the HGP, and the present entry will not, therefore, address in much detail the history of, or the philosophical issues surrounding, the concept of the ‘gene’ (see SEP entry [gene](../g/gene.md), but also the entries [molecular biology](../m/molecular-biology.md), [molecular genetics](../m/molecular-genetics.md), and [the human genome project](../h/human-genome.md)), or the history of the HGP (see SEP entry, [the human genome project](../h/human-genome.md)). Broader issues that also play a role in genomics, such as the notion of biological information and the issue of reductionism have also been discussed in a set of SEP entries (for more on reductionism see [reductionism in biology](../r/reduction-biology.md); [gene](../g/gene.md); [HGP](../h/human-genome.md); and [molecular genetics](../m/molecular-genetics.md) and for more on the metaphor of a ‘genetic program’ and biological information see entries on [biological information](../i/information-biological.md); [gene](../g/gene.md); [molecular genetics](../m/molecular-genetics.md); and [molecular biology](../m/molecular-biology.md)). Furthermore, and probably most importantly of all, our focus here will be on the epistemological, ontological and methodological issues raised by genomics rather than the ethical, legal and social issues that the sequencing of DNA inevitably brings up (but see [HGP](../h/human-genome.md) entry for more on these topics).
 
 ## 1. Terminology and Definitions
 
@@ -19,7 +20,7 @@ It is also important to point out what this article is *not* about. There are al
 
 The term ‘genomics’ derives from the term ‘genome’, which itself derives (in part) from the term ‘gene’. The meaning(s) of—and the relationships between—these different terms is by no means simple.
 
-The term ‘gene’ was introduced in 1909 by the Danish biologist Wilhelm Johannsen, who used it to refer to the (then uncharacterised) elements that specify the inherited characteristics of an organism (see gene and molecular genetics entries for an overview of the complex history of the term ‘gene’).
+The term ‘gene’ was introduced in 1909 by the Danish biologist Wilhelm Johannsen, who used it to refer to the (then uncharacterised) elements that specify the inherited characteristics of an organism (see [gene](../g/gene.md) and [molecular genetics](../m/molecular-genetics.md) entries for an overview of the complex history of the term ‘gene’).
 
 The term ‘genome’ was introduced in 1920 by the German botanist Hans Winkler (1877–1945) in his publication “Verbreitung und Ursache der Parthenogenesis im Pflanzen- und Tierreiche” (Prevalence and Cause of Parthenogenesis in the Plant and Animal Kingdom). Winkler defined the term as follows:
 
@@ -53,7 +54,7 @@ The combination of these two aspects is highly problematic. The definition from 
 
 The problem is not hard to see. Attempting to combine aspects of the material base of the genome and its informational content, as all these definitions do, inevitably assume some simple relation between these two; but in fact the relationship is extremely complex. Because the informational content of the genome is dependent in multiple ways on elements that are not, on any account, part of the genome, an account in terms purely of informational content seems a hopeless project.
 
-One commonly held view that can be quickly dismissed, is the idea that the genome is just the sum total of an organism’s genes. The problem here is just that even passing over the well-known problems with saying what a gene is (see Barnes & Dupré 2008; SEP entry on the gene)[^barnes-2008][^dupré-2008], on any tenable account of genes, there is far more to the genome than genes, and only a fraction of the actual DNA contained in the chromosomes would be part of the genome, at least in the case of humans and other organisms that have a relatively large amount of non-coding DNA (Barnes & Dupré 2008: 76)[^barnes-2008][^dupré-2008].[^note-4] Even if ‘gene’ is interpreted in the widest possible sense, including any section of the genome that has some identifiable function, no one denies that a significant amount of DNA is not functional. The rest of the DNA would not form part of the genome, an outcome that contradicts all definitions of the genome of which we are aware, and makes nonsense of such familiar concepts as ‘whole-genome sequencing’, which refers to the analysis of all the DNA found in the chromosomes.
+One commonly held view that can be quickly dismissed, is the idea that the genome is just the sum total of an organism’s genes. The problem here is just that even passing over the well-known problems with saying what a gene is (see Barnes & Dupré 2008; SEP entry on the [gene](../g/gene.md)), on any tenable account of genes, there is far more to the genome than genes, and only a fraction of the actual DNA contained in the chromosomes would be part of the genome, at least in the case of humans and other organisms that have a relatively large amount of non-coding DNA (Barnes & Dupré 2008: 76)[^barnes-2008][^dupré-2008].[^note-4] Even if ‘gene’ is interpreted in the widest possible sense, including any section of the genome that has some identifiable function, no one denies that a significant amount of DNA is not functional. The rest of the DNA would not form part of the genome, an outcome that contradicts all definitions of the genome of which we are aware, and makes nonsense of such familiar concepts as ‘whole-genome sequencing’, which refers to the analysis of all the DNA found in the chromosomes.
 
 There are, we suggest, two initially tenable approaches to the problem.[^note-5] The first, and one that is often implicitly or explicitly assumed to be correct, is to define the genome as the sequence of nucleotides. This may or may not contain extranuclear DNA, as in mitochondria or chloroplasts; the genome.gov definition explicitly includes the former. This last question figured largely in debates over the moral permissibility of so-called mitochondrial transplants (a designation that speaks volumes, incidentally, about the almost magical importance attached to DNA as opposed to the remaining contents of the cell), but it is not one of great philosophical significance. The alternative approach is to understand the genome strictly as a material object, presumably, in most cases, the nuclear chromosomes.
 
@@ -205,7 +206,7 @@ The rise of metagenomics is also linked to other changes in biological sciences 
 
 Moving away from a focus on single organisms or monogenomic species allows us to make better sense of many recent findings in microbiology (in which metagenomics has played a key role). Central to all of this are mobile DNA elements that can travel horizontally, meaning between different members of a community (including between different kinds of organisms). Obtaining such mobile DNA elements can have a crucial effect on the survival and reproduction capacity of the recipient cell. Mobile DNA can therefore be a key element in the evolutionary processes as it becomes a ‘communal resource’ (McFall-Ngai et al. 2013)[^mcfall-ngai-2013]. Acquired antibiotic resistance is only one of many benefits cells are known to obtain through acquired DNA elements.
 
-It is then the composition of functional elements that the community as a whole contains which is preserved over evolutionary time. And the community could be seen as an assembly of biochemical activities and not of distinct microbial lineages (see for instance Turnbaugh et al. 2009 and also Burke et al. 2011)[^burke-2011][^turnbaugh-2009]. The metagenome then becomes a ‘genome of communities’ and not a ‘community of genomes’ (Doolittle & Zhaxybayeva 2010)[^doolittle-2010]. All of this also feeds into the more general, and currently very active, discussion about the problem of individuality in biology (Clarke 2010; Bouchard & Huneman 2013; Ereshefsky & Pedroso 2013; Guay & Pradeu 2015; SEP entry on the biological notion of individual)[^bouchard-2013][^clarke-2010][^ereshefsky-2013][^guay-2015].
+It is then the composition of functional elements that the community as a whole contains which is preserved over evolutionary time. And the community could be seen as an assembly of biochemical activities and not of distinct microbial lineages (see for instance Turnbaugh et al. 2009 and also Burke et al. 2011)[^burke-2011][^turnbaugh-2009]. The metagenome then becomes a ‘genome of communities’ and not a ‘community of genomes’ (Doolittle & Zhaxybayeva 2010)[^doolittle-2010]. All of this also feeds into the more general, and currently very active, discussion about the problem of individuality in biology (Clarke 2010; Bouchard & Huneman 2013; Ereshefsky & Pedroso 2013; Guay & Pradeu 2015; SEP entry on [the biological notion of individual](../b/biology-individual.md)).
 
 Apart from these issues in biological ontology, there are also epistemological issues raised by metagenomics, namely the discrepancy between our ability to sequence DNA and to interpret it. These discussions about the challenges of DNA sequence interpretation are not just a problem for (meta)genomics and other -omics approaches, but also for biomedicine more generally and its push towards a truly personalised medicine. A key issue for this push is the discrepancy between the (ever-decreasing) costs of obtaining a personal genome sequence (Bennett et al. 2005; Mardis 2006; Check 2014a,b)[^bennett-2005][^check-2014a][^mardis-2006] and the high costs of making sure the data can be appropriately interpreted (Mardis 2006; Sboner et al. 2011; Phillips et al. 2015)[^mardis-2006][^phillips-2015][^sboner-2011]. This problem is related to the so-called ‘bioinformatic bottleneck’, the handling and the interpretation of the large amounts of sequence data that provides the main obstacle to progress (Green et al. 2011; Desai et al. 2012; Scholz et al. 2012; Marx 2013)[^desai-2012][^green-2011][^marx-2013][^scholz-2012]. In the days of next-generation sequencing the sequencing step itself is no longer the rate-limiting step.
 
@@ -223,37 +224,33 @@ As so often, an interesting and even pressing question is where all of this is g
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=genomics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/genomics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=genomics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/genomics/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=genomics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/genomics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=genomics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/genomics/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- National Human Genome Research Institute (NHGRI) [[https://www.genome.gov/](https://www.genome.gov/)]
-- [A brief guide to genomics](https://www.genome.gov/18016863/a-brief-guide-to-genomics/)
-- [All about the Human Genome Project (HGP)](https://www.genome.gov/10001772/all-about-the--human-genome-project-hgp/)
-- [About NHGRI: A Brief History and Timeline](https://www.genome.gov/10001763/about-nhgri-a-brief-history-and-timeline/)
-- [Talking Glossary: genome](https://www.genome.gov/Glossary/index.cfm?id=90), accessed: 2016-Oct-10
-- [Talking Glossary: allele](https://www.genome.gov/glossary/?id=4), accessed: 2016-Oct-10
-- National Institutes of Health
-- [Decommissioned NCBI HapMap Resource](https://www.ncbi.nlm.nih.gov/variation/news/NCBI_retiring_HapMap)
-- [Genome Information by organism](http://www.ncbi.nlm.nih.gov/genome/browse), National Center for Biotechnology Information (NCBI)
-- [Animal Genome Size Database](http://www.genomesize.com/), maintained by T. Ryan Gregory, University of Guelph, Canada.
-- -omes and -omics lists
-- [-Omes and -omics glossary & taxonomy](http://www.genomicglossaries.com/content/omes.asp), Cambridge Healthtech Institute,
-- [A video explaining the Sanger method of DNA sequencing](https://www.youtube.com/watch?v=vK-HlMaitnE)
-- [The International Sheep HapMap](http://www.sheephapmap.org/hapmap.php)
-- [*Nature* magazine ENCODE publications explorer](http://www.nature.com/encode/#/threads)
-- Scitable, Nature Education, Nature Publishing Group,
-- Definition: [allele](http://www.nature.com/scitable/definition/allele-48), accessed: 2016-Oct-10
-- Definition: [genome](http://www.nature.com/scitable/definition/genome-43), accessed: 2016-Oct-10
-- [Department of Energy Metagenome Program](http://jgi.doe.gov/our-science/science-programs/metagenomics/)
+* National Human Genome Research Institute (NHGRI) [[https://www.genome.gov/](https://www.genome.gov/)]
+* [A brief guide to genomics](https://www.genome.gov/18016863/a-brief-guide-to-genomics/)
+* [All about the Human Genome Project (HGP)](https://www.genome.gov/10001772/all-about-the--human-genome-project-hgp/)
+* [About NHGRI: A Brief History and Timeline](https://www.genome.gov/10001763/about-nhgri-a-brief-history-and-timeline/)
+* [Talking Glossary: genome](https://www.genome.gov/Glossary/index.cfm?id=90), accessed: 2016-Oct-10
+* [Talking Glossary: allele](https://www.genome.gov/glossary/?id=4), accessed: 2016-Oct-10
+* National Institutes of Health
+* [Decommissioned NCBI HapMap Resource](https://www.ncbi.nlm.nih.gov/variation/news/NCBI_retiring_HapMap)
+* [Genome Information by organism](http://www.ncbi.nlm.nih.gov/genome/browse), National Center for Biotechnology Information (NCBI)
+* [Animal Genome Size Database](http://www.genomesize.com/), maintained by T. Ryan Gregory, University of Guelph, Canada.
+* -omes and -omics lists
+* [-Omes and -omics glossary & taxonomy](http://www.genomicglossaries.com/content/omes.asp), Cambridge Healthtech Institute,
+* [A video explaining the Sanger method of DNA sequencing](https://www.youtube.com/watch?v=vK-HlMaitnE)
+* [The International Sheep HapMap](http://www.sheephapmap.org/hapmap.php)
+* [*Nature* magazine ENCODE publications explorer](http://www.nature.com/encode/#/threads)
+* Scitable, Nature Education, Nature Publishing Group,
+* Definition: [allele](http://www.nature.com/scitable/definition/allele-48), accessed: 2016-Oct-10
+* Definition: [genome](http://www.nature.com/scitable/definition/genome-43), accessed: 2016-Oct-10
+* [Department of Energy Metagenome Program](http://jgi.doe.gov/our-science/science-programs/metagenomics/)
 
 ## Related Entries
 
-biological individuals | gene | genetics: molecular | human genome project | information: biological | molecular biology | race | reduction, scientific: in biology
+[biological individuals](../b/biology-individual.md) | [gene](../g/gene.md) | [genetics: molecular](../m/molecular-genetics.md) | [human genome project](../h/human-genome.md) | [information: biological](../i/information-biological.md) | [molecular biology](../m/molecular-biology.md) | [race](../r/race.md) | [reduction, scientific: in biology](../r/reduction-biology.md)
 
 ## Notes（原文脚注）
 
@@ -305,7 +302,7 @@ See Graur 2013, for more on the history of the term ‘junk DNA’.
 
 > With this profound new knowledge, humankind is on the verge of gaining immense, new power to heal. Genome science will have a real impact on all our lives—and even more, on the lives of our children. It will revolutionize the diagnosis, prevention and treatment of most, if not all, human diseases. (White House 2000)[^white-2000]
 
-[^note-22]: For an overview and discussion of the literature on race (and ethnic categories) as socially and historically constructed see Fujimura et al. 2014: 209. Lisa Gannett claims that the concept of race has never really been abandoned in biology but was rather transformed from a typological into a population-based understanding of race (Gannett 2001)[^gannett-2001]. For more on the history of the race concept see Stolley (1999)[^stolley-1999], Marks (2008)[^marks-2008], Yudell (2011)[^yudell-2011], and the SEP entry on race.
+[^note-22]: For an overview and discussion of the literature on race (and ethnic categories) as socially and historically constructed see Fujimura et al. 2014: 209. Lisa Gannett claims that the concept of race has never really been abandoned in biology but was rather transformed from a typological into a population-based understanding of race (Gannett 2001)[^gannett-2001]. For more on the history of the race concept see Stolley (1999)[^stolley-1999], Marks (2008)[^marks-2008], Yudell (2011)[^yudell-2011], and the SEP entry on [race](../r/race.md).
 
 [^note-23]: The anomaly consists of the discrepancy between the proportion of living microbes that can be detected in the original sample using a microscope and the proportion of microbes of that same sample that then grow on an agar plate, the key means of culturing microbes.
 

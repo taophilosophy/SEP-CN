@@ -1,4 +1,5 @@
 # Galen
+
 **First published Fri Mar 18, 2016; substantive revision Fri Dec 3, 2021**
 
 *Singer, P. N.*
@@ -287,10 +288,10 @@ Galen exemplifies and expounds this view at length in his refutation of Chrysipp
 
 A stronger case for a mind–body identity theory in Galen, however, is provided by the discussion of the relationship between rational soul and physical features of the brain, especially in *QAM.* The central aim of that work is to demonstrate the extent of the influence of the body, specifically bodily mixture, on the soul; this Galen does with examples from medicine (e.g., mental derangements with physical causes) as well as everyday experience (drunkenness, effects of physical environment). How, he asks, could a soul which is not corporeal be be affected by such physical factors, and indeed be caused to leave the body as a result of certain physical conditions (*QAM* 3, 381)? In a number of passages, he suggests not just the dependence of the soul on bodily mixture, but the identity of the two:
 
-- (a) “Aristotle says that the soul is form of the body … it is necessary for him to posit the mixture of these qualities [*sc.* of matter] as the form, so that it seems as if the substance of the soul … will be some mixture …” (*QAM* 3, 380–1);
-- (b) “ … if the reasoning form of the soul is mortal, it too will be a particular mixture, namely of the brain” (ibid.);
-- (c) “… it is better to state … that the mortal part of the soul actually *is* precisely this: the mixture of the body” (*QAM* 4, 386);
-- (d) “Andronicus … says that [the soul] is either a mixture or a capacity dependent on the mixture; I disapprove of the addition of ‘capacity’ … it is not possible to say anything other than the mixture …” (ibid.).
+* (a) “Aristotle says that the soul is form of the body … it is necessary for him to posit the mixture of these qualities [*sc.* of matter] as the form, so that it seems as if the substance of the soul … will be some mixture …” (*QAM* 3, 380–1);
+* (b) “ … if the reasoning form of the soul is mortal, it too will be a particular mixture, namely of the brain” (ibid.);
+* (c) “… it is better to state … that the mortal part of the soul actually *is* precisely this: the mixture of the body” (*QAM* 4, 386);
+* (d) “Andronicus … says that [the soul] is either a mixture or a capacity dependent on the mixture; I disapprove of the addition of ‘capacity’ … it is not possible to say anything other than the mixture …” (ibid.).
 
 On this basis, some have taken this assertion of the identity of soul and mixture as representing Galen’s final position, or at least that which he finds most plausible (see most recently Marechal 2019; Vinkesteijn 2019)[^marechal-2019][^vinkesteijn-2019]. A consideration of all the relevant evidence seems to lead to a less clear-cut picture. Interpretation of *QAM* must take into account the polemical nature and structure of the text, which is aimed at refuting the extreme denial of bodily influence by certain “self-styled Platonists”, and in that context proceeds by giving as strong a statement as possible of the physicalist aspect of the theories found in a range of medical and philosophical authorites (Hippocrates, Plato, Aristotle, the Stoics; see Lloyd 1988)[^lloyd-1988]. More specifically, what look like the clearest identity statements ((a) and (d) above) come in dialectical contexts; it is at least arguable that Galen is here asserting the identity position not as his own but as the correct *Aristotelian* conclusion, on the basis of their equation of soul with form (Singer 2013, Ch. 4)[^singer-2013][^singer-2013-2]. (It should also be mentioned that the passages in question are not free from textual and interpretive problems.) Passages (b) and (c), meanwhile, clearly affirm the identity of the *mortal* parts of the soul with bodily mixtures. That, then, would be a definitive conclusion about the non-rational parts; but, within this same text, even after statement (d), Galen leaves open the Platonic possibility that the (rational) soul is a non-bodily substance. As we have seen (§3.4), such indeterminacy is consistent with his explicit statements of ignorance—including in texts probably later than *QAM*—on this very question, the “substance of the soul”. (Those other statements do not in fact specify that it is only the *rational* soul that is at issue; but, as we have seen, Galen may, somewhat confusingly, use “*psuchē*” with that narrower reference.) Other relevant evidence is the lack of clarity, in the medical texts mentioned above, as to the causal relation between mental events and physical correlates; and that some kind of interactionist picture seems implied by statements about the mutually beneficial relationship of soul and body and of their respective training (especially in *San. Tu.*, e.g., I.8, 19–21). An important contribution to the discussion is Havrda 2017, arguing, on the basis of a wide range of texts, that for Galen mixture provides a sufficient causal account of all but a distinct range of goal-directed functions.
 
@@ -370,11 +371,7 @@ N.B. In several cases, noted below, translations also appear alongside the Greek
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=galen). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/galen/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=galen&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/galen/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=galen" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/galen/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=galen&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/galen/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -382,7 +379,7 @@ N.B. In several cases, noted below, translations also appear alongside the Greek
 
 ## Related Entries
 
-Aristotle, General Topics: logic | atomism: ancient | form vs. matter | rationalism vs. empiricism | Stoicism
+[Aristotle, General Topics: logic](../a/aristotle-logic.md) | [atomism: ancient](../a/atomism-ancient.md) | [form vs. matter](../f/form-matter.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [Stoicism](../s/stoicism.md)
 
 ### Acknowledgments
 

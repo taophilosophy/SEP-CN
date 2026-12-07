@@ -1,4 +1,5 @@
 # Idealism
+
 **First published Sun Aug 30, 2015; substantive revision Tue May 5, 2026**
 
 *Guyer, Paul, Horstmann, Rolf-Peter*
@@ -709,21 +710,17 @@ All translations are by the authors unless otherwise noted.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=idealism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/idealism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=idealism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/idealism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=idealism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/idealism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=idealism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/idealism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Idealism](https://philpapers.org/browse/idealism), edited bibliography at PhilPapers
-- [German Idealism](https://www.iep.utm.edu/germidea/), Internet Encyclopedia of Philosophy
-- [Idealism](https://www.philosophybasics.com/branch_idealism.html), The Basics of Philosophy
+* [Idealism](https://philpapers.org/browse/idealism), edited bibliography at PhilPapers
+* [German Idealism](https://www.iep.utm.edu/germidea/), Internet Encyclopedia of Philosophy
+* [Idealism](https://www.philosophybasics.com/branch_idealism.html), The Basics of Philosophy
 
 ## Related Entries
 
-Bayle, Pierre | Berkeley, George | Bradley, Francis Herbert | Cambridge Platonists | Carnap, Rudolf | Cassirer, Ernst | Cohen, Hermann | Collingwood, Robin George | Descartes, René | Dilthey, Wilhelm | dualism | egoism | Epicurus | epistemology | Feyerabend, Paul | Fichte, Johann Gottlieb | Green, Thomas Hill | Hegel, Georg Wilhelm Friedrich | Heidegger, Martin | Hobbes, Thomas | Hume, David | Jacobi, Friedrich Heinrich | James, William | Kant, Immanuel | Kuhn, Thomas | Leibniz, Gottfried Wilhelm | Locke, John | Malebranche, Nicolas | McTaggart, John M. E. | Merleau-Ponty, Maurice | monism | Moore, George Edward | naturalism | Nietzsche, Friedrich | occasionalism | ontology | Peirce, Charles Sanders | physicalism | Plato | rationalism vs. empiricism | realism | Reinhold, Karl Leonhard | Royce, Josiah | Russell, Bertrand | Schelling, Friedrich Wilhelm Joseph von | Schopenhauer, Arthur | self-consciousness | Sellars, Wilfrid | skepticism | Spinoza, Baruch | Wolff, Christian
+[Bayle, Pierre](../b/bayle.md) | [Berkeley, George](../b/berkeley.md) | [Bradley, Francis Herbert](../b/bradley.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [Carnap, Rudolf](../c/carnap.md) | [Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [Collingwood, Robin George](../c/collingwood.md) | [Descartes, René](../d/descartes.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [dualism](../d/dualism.md) | [egoism](../e/egoism.md) | [Epicurus](../e/epicurus.md) | [epistemology](../e/epistemology.md) | [Feyerabend, Paul](../f/feyerabend.md) | [Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Green, Thomas Hill](../g/green.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Heidegger, Martin](../h/heidegger.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [James, William](../j/james.md) | [Kant, Immanuel](../k/kant.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Locke, John](../l/locke.md) | [Malebranche, Nicolas](../m/malebranche.md) | [McTaggart, John M. E.](../m/mctaggart.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [monism](../m/monism.md) | [Moore, George Edward](../m/moore.md) | [naturalism](../n/naturalism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [occasionalism](../o/occasionalism.md) | ontology | [Peirce, Charles Sanders](../p/peirce.md) | [physicalism](../p/physicalism.md) | [Plato](../p/plato.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [realism](../r/realism.md) | [Reinhold, Karl Leonhard](../k/karl-reinhold.md) | [Royce, Josiah](../r/royce.md) | [Russell, Bertrand](../r/russell.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [self-consciousness](../s/self-consciousness.md) | [Sellars, Wilfrid](../s/sellars.md) | [skepticism](../s/skepticism.md) | [Spinoza, Baruch](../s/spinoza.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Edmund Husserl
+
 **First published Fri Aug 8, 2025**
 
 *Zahavi, Dan*
@@ -341,22 +342,18 @@ References to the Husserliana, the text critical edition of Husserl’s work, ar
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=husserl). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/husserl/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=husserl&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/husserl/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=husserl" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/husserl/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=husserl&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/husserl/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Husserl Page](http://www.husserlpage.com/)
-- [The Open Commons of Phenomenology](https://ophen.org/home.php)
-- [Husserl Archives Leuven](https://hiw.kuleuven.be/hua)
-- Beyer, Christian, “Edmund Husserl”, *Stanford Encyclopedia of Philosophy* (Summer 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2025/entries/husserl/](https://plato.stanford.edu/archives/sum2025/entries/husserl/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=husserl).]
+* [The Husserl Page](http://www.husserlpage.com/)
+* [The Open Commons of Phenomenology](https://ophen.org/home.php)
+* [Husserl Archives Leuven](https://hiw.kuleuven.be/hua)
+* Beyer, Christian, “Edmund Husserl”, *Stanford Encyclopedia of Philosophy* (Summer 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2025/entries/husserl/](../h/husserl.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=husserl).]
 
 ## Related Entries
 
-consciousness | consciousness: and intentionality | Heidegger, Martin | idealism | intentionality | Kant, Immanuel | Kant, Immanuel: transcendental idealism | Merleau-Ponty, Maurice | other minds | phenomenology | psychologism | Sartre, Jean-Paul | self-consciousness: phenomenological approaches to | Stein, Edith
+[consciousness](../c/consciousness.md) | [consciousness: and intentionality](../c/consciousness-intentionality.md) | [Heidegger, Martin](../h/heidegger.md) | [idealism](../i/idealism.md) | [intentionality](../i/intentionality.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: transcendental idealism](../k/kant-transcendental-idealism.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [other minds](../o/other-minds.md) | [phenomenology](../p/phenomenology.md) | [psychologism](../p/psychologism.md) | [Sartre, Jean-Paul](../s/sartre.md) | [self-consciousness: phenomenological approaches to](../s/self-consciousness-phenomenological.md) | [Stein, Edith](../s/stein.md)
 
 ## Notes（原文脚注）
 
@@ -608,7 +605,7 @@ consciousness | consciousness: and intentionality | Heidegger, Martin | idealism
 
 [^rodemeyer-2006]: Rodemeyer, Lanei M., 2006, *Intersubjective Temporality: It’s about Time* (Phaenomenologica 176), Dordrecht: Springer. doi:10.1007/1-4020-4214-0
 
-[^salice-2015]: Salice, Alessandro, 2015 [2020], “The Phenomenology of the Munich and Göttingen Circles”, *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2020/entries/phenomenology-mg/](https://plato.stanford.edu/archives/win2020/entries/phenomenology-mg/)>.
+[^salice-2015]: Salice, Alessandro, 2015 [2020], “The Phenomenology of the Munich and Göttingen Circles”, *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2020/entries/phenomenology-mg/](../p/phenomenology-mg.md)>.
 
 [^sheehan-1997]: Sheehan, Thomas, 1997, “Husserl and Heidegger: The making and unmaking for a relationship”, in *Psychological and Transcendental Phenomenology and the Confrontation with Heidegger (1927–1931)*, Thomas Sheehan and Richard E. Palmer (eds/trans), Dordrecht: Kluwer Academic, 1–32.
 

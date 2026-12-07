@@ -1,4 +1,5 @@
 # God and Other Ultimates
+
 **First published Fri Dec 17, 2021**
 
 *Diller, Jeanine*
@@ -31,7 +32,7 @@ Schellenberg’s account of what it takes to be ultimate is already somewhat vag
 
 Even disjunctivized, the Schellenbergian view adopted here is clearly an inheritance from Abrahamic perfect being theology,[^note-9] so two cautions about scope. First, when we look outward and find that some non-Abrahamic traditions have ultimacy in the sense here—as we will in Section 2 for Hinduism and Daoism—we should acknowledge that this result comes framed from the outside. Second, not all non-Abrahamic traditions will have ultimates in the sense just adopted. For instance, to offer just one example, Barbara Mann suggests that in non-colonized interpretations of Native American spiritualities there is nothing that is ultimate in Schellenberg’s sense (2010: 33–36).[^note-10] So ultimacy as just defined may be widespread in the world’s religions and spiritualities, but it is not universal.
 
-Finally, three points of clarification about terminology. First, talking about ultimacy does not entail that anything ultimate exists. The concern that it might is related to “the problem of singular negative existential statements”, to which Frege and Russell offered solutions that in turn have been enshrined in predicate logic, though not without complaint (for more see Kripke 2013 and the SEP articles on existence and on nonexistent objects)[^kripke-2013]. Second, the term “ultimate reality” could be taken to mean *how reality ultimately is*—i.e., that which is metaphysically ultimate, perhaps a part of every complete ontology—instead of meaning the richer sense of “ultimacy” at issue here, which is not a part of every complete ontology.[^note-11] To avoid confusion, this entry will reserve the term “ultimate reality” for metaphysical ultimacy *per se* and use “ultimate” and variants for the combinations of the Schellenbergian disjunction.[^note-12] Thus framed, the distinction leaves open this central question: is ultimate reality ultimate? Lastly, regarding the choice of the term “ultimate” and its variants, there is a syntactic parallel to the semantic issue above: we need a sufficiently vague kind of speech to cover the diverse ontological kinds implicit in accounts of ultimacy, including concrete or abstract particular things (e.g., God or Brahman on some views); states of being (e.g., Existence-Consciousness-Bliss for Brahman, see Section 2.1); properties (e.g., everything is empty on Buddhism or divinely intentional for Karl Pfeifer, see Section 2.2); actions and events that things perform or undergo (D. Cooper models God as “a verb” as in “God-ing”, 1997: 70; cf. Bishop & Perszyk 2017)[^bishop-2017][^cooper-1997]; and grounds of being that are meant to be category-less (e.g., as in “the creative source of the categories themselves”, Vallicella 2006 [2019], see also, e.g., Tillich in Section 2.2, the Dao in Section 2.3)[^vallicella-2006]. Though no term is quite right given the diversity, this entry uses the adjective form of being “ultimate” as primary, to describe *x* as metaphysically, axiologically or soteriologically ultimate per above, whatever *x*’s ontological kind (cf. with the more familiar term from Abrahamic monotheism of “divine”). It also uses “ultimacy” as a noun for the nature or state of being ultimate (cf. “divinity”), the nouns “the ultimate”, “an ultimate” or “ultimates” to function flexibly both as a mass noun (such as “water” or “butter”) for the property or uncountable substance of being ultimate and as a count noun for things, events and grounds of being (cf. “God” or “gods”); and “to ultimize” as the verb form, if ever we need it.[^note-13]
+Finally, three points of clarification about terminology. First, talking about ultimacy does not entail that anything ultimate exists. The concern that it might is related to “the problem of singular negative existential statements”, to which Frege and Russell offered solutions that in turn have been enshrined in predicate logic, though not without complaint (for more see Kripke 2013 and the SEP articles on [existence](../e/existence.md) and on [nonexistent objects](../n/nonexistent-objects.md)). Second, the term “ultimate reality” could be taken to mean *how reality ultimately is*—i.e., that which is metaphysically ultimate, perhaps a part of every complete ontology—instead of meaning the richer sense of “ultimacy” at issue here, which is not a part of every complete ontology.[^note-11] To avoid confusion, this entry will reserve the term “ultimate reality” for metaphysical ultimacy *per se* and use “ultimate” and variants for the combinations of the Schellenbergian disjunction.[^note-12] Thus framed, the distinction leaves open this central question: is ultimate reality ultimate? Lastly, regarding the choice of the term “ultimate” and its variants, there is a syntactic parallel to the semantic issue above: we need a sufficiently vague kind of speech to cover the diverse ontological kinds implicit in accounts of ultimacy, including concrete or abstract particular things (e.g., God or Brahman on some views); states of being (e.g., Existence-Consciousness-Bliss for Brahman, see Section 2.1); properties (e.g., everything is empty on Buddhism or divinely intentional for Karl Pfeifer, see Section 2.2); actions and events that things perform or undergo (D. Cooper models God as “a verb” as in “God-ing”, 1997: 70; cf. Bishop & Perszyk 2017)[^bishop-2017][^cooper-1997]; and grounds of being that are meant to be category-less (e.g., as in “the creative source of the categories themselves”, Vallicella 2006 [2019], see also, e.g., Tillich in Section 2.2, the Dao in Section 2.3)[^vallicella-2006]. Though no term is quite right given the diversity, this entry uses the adjective form of being “ultimate” as primary, to describe *x* as metaphysically, axiologically or soteriologically ultimate per above, whatever *x*’s ontological kind (cf. with the more familiar term from Abrahamic monotheism of “divine”). It also uses “ultimacy” as a noun for the nature or state of being ultimate (cf. “divinity”), the nouns “the ultimate”, “an ultimate” or “ultimates” to function flexibly both as a mass noun (such as “water” or “butter”) for the property or uncountable substance of being ultimate and as a count noun for things, events and grounds of being (cf. “God” or “gods”); and “to ultimize” as the verb form, if ever we need it.[^note-13]
 
 ### 1.2 Definition of “model”
 
@@ -65,11 +66,11 @@ Some also claim to make true statements about what is ultimate by restricting th
 
 For those who decide to model what is ultimate in the face of or informed by these challenges, there are several common categories, or “model types” as Philip Clayton once called them, which distinguish kinds of models of what is ultimate from each other. Knowing these categories can organize what might be an otherwise haphazard array of models, in something like the way knowing what an oak, maple and birch are can help sort the sights on a walk through a forest. The categories of ultimacy are best grasped by framing them with a question. For example, Hartshorne and Reese (1953) categorized models of God in particular as the logically possible variations on a theme of five questions, whose positive answers get symbolized by ETCKW:
 
-- E: Is God eternal?
-- T: Is God temporal?
-- C: Is God conscious?
-- K: Does God know the world?
-- W: Does God include the world?
+* E: Is God eternal?
+* T: Is God temporal?
+* C: Is God conscious?
+* K: Does God know the world?
+* W: Does God include the world?
 
 To use models that will be discussed in Section 2, Shankara’s pantheism is ECKW since he takes Brahman to be an “Eternal Consciousness, Knowing and including the World” but which is atemporal and never changes; Hartshorne and Reese’s own panentheism is ETCKW, etc. (see their 1953 [2000: 17] and Viney 2013 for more examples)[^viney-2013]. Wildman (2017)[^wildman-2017] has his own set of questions and entire system built out of them (more in Section 3), which adds another important question that ETCKW leaves out or perhaps merely implies: Is what is ultimate personal/anthropomorphic—i.e., is it aware and does it have intentions—or is it impersonal/non-anthropomorphic? One might also look for functional categories: is what is ultimate the efficient, material or final cause of the universe?, does it intervene in it?, does it provoke religious experience?, and more.
 
@@ -79,10 +80,10 @@ Another question that may be asked about a particular model is: How many ultimat
 
 Probably the most frequently-used categories to sort models from each other are the logically exhaustive answers to the question: How does the ultimate or ultimates relate to the world? Though the answers (and question actually) are commonly framed with the word “God”, as the *theos* root in some of the category names below belies, their descriptions at least are framed here with “ultimacy” to include non-theistic ultimates, too:[^note-21]
 
-- *Monism* (literally, one-ism): There exists just one thing or one kind of thing (the “One” or “Unity”), depending on how the monism is read: either ultimacy is identical to the world, or all there is is ultimacy, or all there is is the world. *Pantheism* is a species of monism in which the one thing or kind of thing is God, or as Linda Mercadante once said in conversation, it is a monism in which the emphasis is on the divinity of the world instead of on the worldliness of the divine. Baruch Spinoza’s view of “God, or Nature” (*Deus sive natura*) is often deemed a pantheism,[^note-22] though some experts deem it a panentheism (1677, Part IV.4; see, e.g., Edwin Curley 2013)[^curley-2013].
-- *Panentheism* (all-in-God-ism): The world is a proper part of ultimacy. I.e., though the world is in ultimacy, ultimacy is more than the world. Panentheism is a wide tent since there is ambiguity in the “in”, but R. T. Mullins, for example, offers one disambiguated panentheism: take space and time to be attributes of God, and “affirm that the universe is literally in God because the universe is spatially and temporally located in God” (2016: 343).
-- *Merotheism* (part-God-ism): Ultimacy is a proper part of the world. I.e., though ultimacy is in the world, the world is more than ultimacy. This type is rare, but see, e.g., Alexander 1920 and Draper 2019 (more soon).
-- *Dualism* (two-ism): Ultimacy is not the world and the world is not ultimacy, so there are two fundamentally different things or kinds of things, depending on how the underlying ontology is read. Dualism includes both the view that ultimacy and the world are disjoint (they share no parts) and the view that they bear a relation of proper overlap (they overlap in part, but not in whole).[^note-23]
+* *Monism* (literally, one-ism): There exists just one thing or one kind of thing (the “One” or “Unity”), depending on how the monism is read: either ultimacy is identical to the world, or all there is is ultimacy, or all there is is the world. *Pantheism* is a species of monism in which the one thing or kind of thing is God, or as Linda Mercadante once said in conversation, it is a monism in which the emphasis is on the divinity of the world instead of on the worldliness of the divine. Baruch Spinoza’s view of “God, or Nature” (*Deus sive natura*) is often deemed a pantheism,[^note-22] though some experts deem it a panentheism (1677, Part IV.4; see, e.g., Edwin Curley 2013)[^curley-2013].
+* *Panentheism* (all-in-God-ism): The world is a proper part of ultimacy. I.e., though the world is in ultimacy, ultimacy is more than the world. Panentheism is a wide tent since there is ambiguity in the “in”, but R. T. Mullins, for example, offers one disambiguated panentheism: take space and time to be attributes of God, and “affirm that the universe is literally in God because the universe is spatially and temporally located in God” (2016: 343).
+* *Merotheism* (part-God-ism): Ultimacy is a proper part of the world. I.e., though ultimacy is in the world, the world is more than ultimacy. This type is rare, but see, e.g., Alexander 1920 and Draper 2019 (more soon).
+* *Dualism* (two-ism): Ultimacy is not the world and the world is not ultimacy, so there are two fundamentally different things or kinds of things, depending on how the underlying ontology is read. Dualism includes both the view that ultimacy and the world are disjoint (they share no parts) and the view that they bear a relation of proper overlap (they overlap in part, but not in whole).[^note-23]
 
 The various models of God, Brahman and the Dao in Section 2 taken together will instantiate all four of these categories.
 
@@ -228,32 +229,28 @@ When Wildman ran his competitors against these criteria, the naturalist ground o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=god-ultimates). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/god-ultimates/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=god-ultimates&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/god-ultimates/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=god-ultimates" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/god-ultimates/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=god-ultimates&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/god-ultimates/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [All Things Cosmic, The Center for Process Studies](https://www.listennotes.com/podcasts/all-things-cosmic-center-for-process-studies-UMFSsAcpdWT/), on process philosophy and theology
-- [The Analytic Theology Project (2010–2014)](https://philreligion.nd.edu/research-initiatives/the-analytic-theology-project/), about the growing field of analytic theology.
-- Interviews at *Closer to Truth* site:
-- [What is Ultimate Reality? (Part 1)](https://www.closertotruth.com/series/what-ultimate-reality-part-1)
-- [What is Ultimate Reality? (Part 2)](https://www.closertotruth.com/series/what-ultimate-reality-part-2)
-- [Is Consciousness Ultimate Reality?](https://www.closertotruth.com/series/consciousness-ultimate-reality)
-- [Alternative Concepts of God? (Part 1)](https://www.closertotruth.com/series/alternative-concepts-god-part-1)
-- [Alternative Concepts of God? (Part 2)](https://www.closertotruth.com/series/alternative-concepts-god-part-2)
-- [Comparative Theology, Harvard Divinity School](https://hds.harvard.edu/news/topic-tags/comparative-theology)
-- [Gifford Lectures](https://www.giffordlectures.org/), renowned lecture series on natural theology since 1888, some of which develop ideas of God or ultimacy, e.g., William James, Samuel Alexander, etc.
-- Paul Hedges’ Weblog on comparative theology, e.g., “[Critical Reflections on the Theology Without Walls Project](https://logosdao.wordpress.com/2020/12/21/critical-reflections-on-the-tww-theology-without-walls-project/)”, in 21 December 2020.
-- Nagasawa, Yujin and Andrei Buckareff, 2017–19, [The Pantheism and Panentheism Project](https://sites.google.com/site/pantheismandpanentheismproject/home).
-- [The Panpsycast Philosophy Podcast](https://thepanpsycast.com/home), showcases in podcast form some of the fruits of Templeton’s Pantheism and Panentheism Project, see especially: Episode 57: ‘Pantheism, Personhood, Consciousness, and God’ with Sam Coleman, Episode 58: ‘The Idealism and Pantheism of May Sinclair’ with Emily Thomas, and Episode 63: ‘Alternative Concepts of God’ with Andrei Buckareff.
-- [Theology Without Walls](http://theologywithoutwalls.com/), about an emerging movement to theologize with all religious texts as a starting point.
+* [All Things Cosmic, The Center for Process Studies](https://www.listennotes.com/podcasts/all-things-cosmic-center-for-process-studies-UMFSsAcpdWT/), on process philosophy and theology
+* [The Analytic Theology Project (2010–2014)](https://philreligion.nd.edu/research-initiatives/the-analytic-theology-project/), about the growing field of analytic theology.
+* Interviews at *Closer to Truth* site:
+* [What is Ultimate Reality? (Part 1)](https://www.closertotruth.com/series/what-ultimate-reality-part-1)
+* [What is Ultimate Reality? (Part 2)](https://www.closertotruth.com/series/what-ultimate-reality-part-2)
+* [Is Consciousness Ultimate Reality?](https://www.closertotruth.com/series/consciousness-ultimate-reality)
+* [Alternative Concepts of God? (Part 1)](https://www.closertotruth.com/series/alternative-concepts-god-part-1)
+* [Alternative Concepts of God? (Part 2)](https://www.closertotruth.com/series/alternative-concepts-god-part-2)
+* [Comparative Theology, Harvard Divinity School](https://hds.harvard.edu/news/topic-tags/comparative-theology)
+* [Gifford Lectures](https://www.giffordlectures.org/), renowned lecture series on natural theology since 1888, some of which develop ideas of God or ultimacy, e.g., William James, Samuel Alexander, etc.
+* Paul Hedges’ Weblog on comparative theology, e.g., “[Critical Reflections on the Theology Without Walls Project](https://logosdao.wordpress.com/2020/12/21/critical-reflections-on-the-tww-theology-without-walls-project/)”, in 21 December 2020.
+* Nagasawa, Yujin and Andrei Buckareff, 2017–19, [The Pantheism and Panentheism Project](https://sites.google.com/site/pantheismandpanentheismproject/home).
+* [The Panpsycast Philosophy Podcast](https://thepanpsycast.com/home), showcases in podcast form some of the fruits of Templeton’s Pantheism and Panentheism Project, see especially: Episode 57: ‘Pantheism, Personhood, Consciousness, and God’ with Sam Coleman, Episode 58: ‘The Idealism and Pantheism of May Sinclair’ with Emily Thomas, and Episode 63: ‘Alternative Concepts of God’ with Andrei Buckareff.
+* [Theology Without Walls](http://theologywithoutwalls.com/), about an emerging movement to theologize with all religious texts as a starting point.
 
 ## Related Entries
 
-atheism and agnosticism | Chinese Philosophy: metaphysics | Daoism | Daoism: religious | existence | Indian Philosophy (Classical): epistemology | monotheism | Neo-Daoism | nonexistent objects | panentheism | panpsychism | pantheism | process theism | religion: philosophy of | religious diversity | religious language | Śaṅkara | simplicity: divine | Zhuangzi
+[atheism and agnosticism](../a/atheism-agnosticism.md) | [Chinese Philosophy: metaphysics](../c/chinese-metaphysics.md) | [Daoism](../d/daoism.md) | [Daoism: religious](../d/daoism-religion.md) | [existence](../e/existence.md) | [Indian Philosophy (Classical): epistemology](../e/epistemology-india.md) | [monotheism](../m/monotheism.md) | [Neo-Daoism](../n/neo-daoism.md) | [nonexistent objects](../n/nonexistent-objects.md) | [panentheism](../p/panentheism.md) | [panpsychism](../p/panpsychism.md) | [pantheism](../p/pantheism.md) | [process theism](../p/process-theism.md) | [religion: philosophy of](../p/philosophy-religion.md) | [religious diversity](../r/religious-pluralism.md) | [religious language](../r/religious-language.md) | [Śaṅkara](../s/shankara.md) | [simplicity: divine](../d/divine-simplicity.md) | [Zhuangzi](../z/zhuangzi.md)
 
 ### Acknowledgments
 
@@ -496,7 +493,7 @@ Interestingly, the Samkhya school has a view of God reminiscent of Aristotle’s
 
 [^hadot-1981]: Hadot, Pierre, 1981 [1995], *Exercices spirituels et philosophie antique*, Paris : Etudes augustiniennes. Translated as *Philosophy as a Way of Life*, Arnold Davidson (ed.), Michael Chase (trans.), Oxford: Blackwell, 1995.
 
-[^hansen-2020]: Hansen, Chad, 2020, “Daoism”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/daoism/](https://plato.stanford.edu/archives/spr2020/entries/daoism/)>
+[^hansen-2020]: Hansen, Chad, 2020, “Daoism”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/daoism/](../d/daoism.md)>
 
 [^hartshorne-1984]: Hartshorne, Charles, 1984, *Omnipotence and Other Theological Mistakes*, Albany, NY: State University of New York Press.
 
@@ -608,11 +605,11 @@ Interestingly, the Samkhya school has a view of God reminiscent of Aristotle’s
 
 [^perkins-2014]: Perkins, Franklin, 2014, “Divergences within the Lǎozǐ: A Study of Chapters 67–81”, *T’oung Pao*, 100(1–3): 1–32, reprinted as ch. 31 in Kelly James Clark (ed.), 2017, *Readings in the Philosophy of Religion*, Peterborough, Ontario: Broadview Press: 463–473. doi:10.1163/15685322-10013p01
 
-[^perkins-2019]: –––, 2019, “Metaphysics in Chinese Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/chinese-metaphysics/](https://plato.stanford.edu/archives/sum2019/entries/chinese-metaphysics/)>
+[^perkins-2019]: –––, 2019, “Metaphysics in Chinese Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/chinese-metaphysics/](../c/chinese-metaphysics.md)>
 
 [^pfeifer-2016]: Pfeifer, Karl, 2016, “Pantheism as Panpsychism”, in Buckareff and Nagasawa 2016: 41–49. doi:10.1093/acprof:oso/9780198722250.003.0003
 
-[^phillips-2019]: Phillips, Stephen, 2019, “Epistemology in Classical Indian Philosophy”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/epistemology-india/](https://plato.stanford.edu/archives/spr2019/entries/epistemology-india/)>
+[^phillips-2019]: Phillips, Stephen, 2019, “Epistemology in Classical Indian Philosophy”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/epistemology-india/](../e/epistemology-india.md)>
 
 [^pinnock-1994]: Pinnock, Clark H., Richard Rice, John Sanders, William Hasker and David Basinger, 1994, *The Openness of God: a Biblical Challenge to the Traditional Understanding of God*, Downers Grove, IL: InterVarsity Press.
 
@@ -622,7 +619,7 @@ Interestingly, the Samkhya school has a view of God reminiscent of Aristotle’s
 
 [^plotinus-1966]: Plotinus*, Enneads*. Loeb edition, vols. 1–7, A. H. Armstrong (trans.), Cambridge, MA: Harvard University Press, 1966–1988.
 
-[^pregadio-2016]: Pregadio, Fabrizio, 2016 [2020], “Religious Daoism”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/daoism-religion/](https://plato.stanford.edu/archives/fall2020/entries/daoism-religion/)>
+[^pregadio-2016]: Pregadio, Fabrizio, 2016 [2020], “Religious Daoism”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/daoism-religion/](../d/daoism-religion.md)>
 
 [^rambachan-2006]: Rambachan, Anantanand, 2006, *The Advaita Worldview: God, World and Humanity*, Albany, NY: State University of New York Press.
 
@@ -680,7 +677,7 @@ Interestingly, the Samkhya school has a view of God reminiscent of Aristotle’s
 
 [^tillich-1957b]: –––, 1957b, *Systematic Theology II*, Chicago, IL: University of Chicago Press.
 
-[^vallicella-2006]: Vallicella, William F., 2006 [2019], “Divine Simplicity”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/divine-simplicity/](https://plato.stanford.edu/archives/spr2019/entries/divine-simplicity/)>
+[^vallicella-2006]: Vallicella, William F., 2006 [2019], “Divine Simplicity”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/divine-simplicity/](../d/divine-simplicity.md)>
 
 [^vireswarananda-1936]: Vireswarananda, Swami, 1936, *Brahma-Sutras: With Text, Word-for-word Translation, English Rendering, Comments and Index*, Calcutta, India: The Art Press.
 

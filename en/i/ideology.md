@@ -1,4 +1,5 @@
 # Ideology
+
 **First published Fri Mar 7, 2025**
 
 *Roberts, William Clare*
@@ -245,19 +246,15 @@ Many epistemic critiques of ideology combine these modes of fault-finding. For i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ideology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ideology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ideology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ideology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ideology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ideology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ideology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ideology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Science and Ideology](https://iep.utm.edu/sci-ideo/)”, entry by Eric C. Martin in the *Internet Encyclopedia of Philosophy*.
+* “[Science and Ideology](https://iep.utm.edu/sci-ideo/)”, entry by Eric C. Martin in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-agency | alienation | Althusser, Louis | conservatism | critical philosophy of race | critical theory | double consciousness | Enlightenment | feminist philosophy, interventions: epistemology and philosophy of science | feminist philosophy, interventions: moral psychology | feminist philosophy, topics: perspectives on autonomy | law: and ideology | Lukács, Georg [György] | Marx, Karl | revolution | social norms
+[agency](../a/agency.md) | [alienation](../a/alienation.md) | [Althusser, Louis](../a/althusser.md) | [conservatism](../c/conservatism.md) | [critical philosophy of race](../c/critical-phil-race.md) | [critical theory](../c/critical-theory.md) | [double consciousness](../d/double-consciousness.md) | [Enlightenment](../e/enlightenment.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, interventions: moral psychology](../f/feminism-moralpsych.md) | [feminist philosophy, topics: perspectives on autonomy](../f/feminism-autonomy.md) | [law: and ideology](../l/law-ideology.md) | [Lukács, Georg \[György\]](../l/lukacs.md) | [Marx, Karl](../m/marx.md) | [revolution](../r/revolution.md) | [social norms](../s/social-norms.md)
 
 ### Acknowledgments
 
@@ -443,7 +440,7 @@ For helpful conversations and feedback, the author owes a debt of gratitude to H
 
 [^lepold-2018]: Lepold, Kristina, 2018, “An Ideology Critique of Recognition: Judith Butler in the Context of the Contemporary Debate on Recognition”, *Constellations*, 25(3): 474–484. doi:10.1111/1467-8675.12368
 
-[^lewis-2009]: Lewis, William, 2009 [2022], “Louis Althusser”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/althusser/](https://plato.stanford.edu/archives/fall2022/entries/althusser/)>.
+[^lewis-2009]: Lewis, William, 2009 [2022], “Louis Althusser”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/althusser/](../a/althusser.md)>.
 
 [^louette-2023]: Louette, Antoine, 2023, “The Market Ideology Conception of Fetishism: An Interpretation and Defense”, *Journal of Social Philosophy*, 54(4): 548–564. doi:10.1111/josp.12497
 

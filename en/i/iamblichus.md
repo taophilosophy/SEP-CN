@@ -1,4 +1,5 @@
 # Iamblichus
+
 **First published Tue Aug 27, 2019; substantive revision Tue Nov 7, 2023**
 
 *Chiaradonna, Riccardo, Lecerf, Adrien*
@@ -293,11 +294,7 @@ It is worth noting that the author of the *Prolegomena* sets out the hierarchy o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=iamblichus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/iamblichus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=iamblichus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/iamblichus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=iamblichus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/iamblichus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=iamblichus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/iamblichus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -305,7 +302,7 @@ It is worth noting that the author of the *Prolegomena* sets out the hierarchy o
 
 ## Related Entries
 
-Aristotle | Aristotle, General Topics: categories | Neoplatonism | Plato | Plotinus | Porphyry | Proclus | Pythagoreanism | Syrianus
+[Aristotle](../a/aristotle.md) | [Aristotle, General Topics: categories](../a/aristotle-categories.md) | [Neoplatonism](../n/neoplatonism.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md) | [Pythagoreanism](../p/pythagoreanism.md) | [Syrianus](../s/syrianus.md)
 
 ### Acknowledgments
 
@@ -609,7 +606,7 @@ Riccardo Chiaradonna is the author of Sections 2.1, 2.3, 2.4, 5, and 7. Adrien L
 
 [^huffman-2014]: Huffman, Carl A. (ed.), 2014, *A History of Pythagoreanism*, Cambridge: Cambridge University Press. doi:10.1017/CBO9781139028172
 
-[^huffman-2006]: –––, 2006 [2019], “Pythagoreanism”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/pythagoreanism/](https://plato.stanford.edu/archives/sum2019/entries/pythagoreanism/)>.
+[^huffman-2006]: –––, 2006 [2019], “Pythagoreanism”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/pythagoreanism/](../p/pythagoreanism.md)>.
 
 [^lecerf-2012]: Lecerf, Adrien, 2012, “Iamblichus and Julian’s ‘Third Demiurge’: A Proposition”, in Afonasin, Dillon, and Finamore (eds.) 2012: 177–201. doi:10.1163/9789004230118_012
 

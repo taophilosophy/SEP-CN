@@ -1,4 +1,5 @@
 # Intuitionism in the Philosophy of Mathematics
+
 **First published Thu Sep 4, 2008; substantive revision Tue Jun 11, 2019**
 
 *Iemhoff, Rosalie*
@@ -65,12 +66,12 @@ Although Brouwer’s development of intuitionism played an important role in the
 
 In intuitionism, knowing that a statement *A* is true means having a proof of it. In 1934 Arend Heyting, who had been a student of Brouwer, introduced a form of what became later known as the *Brouwer-Heyting-Kolmogorov-interpretation*, which captures the meaning of the logical symbols in intuitionism, and in constructivism in general as well. It defines in an informal way what an intuitionistic proof should consist of by indicating how the connectives and quantifiers should be interpreted.
 
-- $\bot$ is not provable.
-- A proof of $A\wedge B$ consists of a proof of $A$ and a proof of $B$.
-- A proof of $A \vee B$ consists of a proof of $A$ or a proof of $B$.
-- A proof of $A \rightarrow B$ is a construction which transforms any proof of $A$ into a proof of $B$.
-- A proof of $\exists x A(x)$ is given by presenting an element $d$ of the domain and a proof of $A(d)$.
-- A proof of $\forall x A(x)$ is a construction which transforms every proof that $d$ belongs to the domain into a proof of $A(d)$.
+* $\bot$ is not provable.
+* A proof of $A\wedge B$ consists of a proof of $A$ and a proof of $B$.
+* A proof of $A \vee B$ consists of a proof of $A$ or a proof of $B$.
+* A proof of $A \rightarrow B$ is a construction which transforms any proof of $A$ into a proof of $B$.
+* A proof of $\exists x A(x)$ is given by presenting an element $d$ of the domain and a proof of $A(d)$.
+* A proof of $\forall x A(x)$ is a construction which transforms every proof that $d$ belongs to the domain into a proof of $A(d)$.
 
 The negation $\neg A$ of a formula $A$ is proven once it has been shown that there cannot exist a proof of $A$, which means providing a construction that derives falsum from any possible proof of $A$. Thus $\neg A$ is equivalent to $A \rightarrow \bot$. The BHK-interpretation is not a formal definition because the notion of construction is not defined and therefore open to different interpretations. Nevertheless, already on this informal level one is forced to reject one of the logical principles ever-present in classical logic: the principle of the excluded middle $(A\vee \neg A)$. According to the BHK-interpretation this statement holds intuitionistically if the Creating Subject knows a proof of $A$ or a proof that $A$ cannot be proved. In the case that neither for $A$ nor for its negation a proof is known, the statement $(A \vee \neg A)$ does not hold. The existence of open problems, such as the Goldbach conjecture or the Riemann hypothesis, illustrates this fact. But once a proof of $A$ or a proof of its negation is found, the situation changes, and for this particular $A$ the principle $(A \vee \neg A)$ is true from that moment on.
 
@@ -78,13 +79,7 @@ The negation $\neg A$ of a formula $A$ is proven once it has been shown that the
 
 Brouwer rejected the principle of the excluded middle on the basis of his philosophy, but Arend Heyting was the first to formulate a comprehensive logic of principles acceptable from an intuitionistic point of view. Intuitionistic logic, which is the logic of most other forms of constructivism as well, is often referred to as “classical logic without the principle of the excluded middle”. It is denoted by IQC, which stands for Intuitionistic Quantifier Logic, but other names occur in the literature as well. A possible axiomatization in Hilbert style consists of the principles
 
-| $A \wedge B \rightarrow A$ | $A \wedge B \rightarrow B$ | $A \rightarrow A \vee B$ | $B \rightarrow A \vee B$ |
-| --- | --- | --- | --- |
-| $A \rightarrow (B \rightarrow A)$ | $\forall x A(x) \rightarrow A(t)$ | $A(t) \rightarrow \exists x A(x)$ | $\bot \rightarrow A$ |
-| $(A \rightarrow (B \rightarrow C)) \rightarrow ((A \rightarrow B) \rightarrow (A \rightarrow C))$ |   |   |   |
-| $A \rightarrow (B \rightarrow A \wedge B)$ |   |   |   |
-| $(A \rightarrow C) \rightarrow ( (B \rightarrow C) \rightarrow (A \vee B \rightarrow C))$ |   |   |   |
-| $\forall x (B \rightarrow A(x)) \rightarrow (B \rightarrow \forall x A(x))$ | $\forall x (A(x) \rightarrow B) \rightarrow (\exists x A(x) \rightarrow B)$ |   |   |
+<table> <tr> <td>$A \wedge B \rightarrow A$</td> <td>$A \wedge B \rightarrow B$</td> <td>$A \rightarrow A \vee B$</td> <td>$B \rightarrow A \vee B$</td> </tr> <tr> <td>$A \rightarrow (B \rightarrow A)$</td> <td>$\forall x A(x) \rightarrow A(t)$</td> <td>$A(t) \rightarrow \exists x A(x)$</td> <td>$\bot \rightarrow A$</td> </tr> <tr> <td colspan="4">$(A \rightarrow (B \rightarrow C)) \rightarrow ((A \rightarrow B) \rightarrow (A \rightarrow C))$</td> </tr> <tr> <td colspan="4">$A \rightarrow (B \rightarrow A \wedge B)$</td></tr> <tr> <td colspan="4">$(A \rightarrow C) \rightarrow ( (B \rightarrow C) \rightarrow (A \vee B \rightarrow C))$</td> </tr> <tr> <td colspan="2">$\forall x (B \rightarrow A(x)) \rightarrow (B \rightarrow \forall x A(x))$</td> <td colspan="2">$\forall x (A(x) \rightarrow B) \rightarrow (\exists x A(x) \rightarrow B)$</td> </tr> </table>
 
 with the usual side conditions for the last two axioms, and the rule Modus Ponens,
 
@@ -218,7 +213,7 @@ $$\tag{\({\bf BI}\)} \begin{align} & [\forall\alpha\forall n \big( A(\alpha(\ove
 
 Here *ε* stands for the empty sequence, $\cdot$ for concatenation, **BI** for Bar Induction, and the subscript **D** refers to the decidability of the predicate $A$. The bar principle provides intuitionism with an induction principle for trees; it expresses a well-foundedness principle for spreads with respect to decidable properties. Extensions of this principle in which the decidability requirement is weakened can be extracted from Brouwer’s work but will be omitted here. Continuity and the bar principle are sometimes captured in one axiom called the *bar continuity axiom*.
 
-There is a close connection between the bar principle and the neighborhood functions mentioned in the section on continuity axioms. Let $\mathcal{IK}$ be the inductively defined class of neighborhood functions, consisting of all constant non-zero sequences $\lambda m.n+1$, and such that if $f(0)=0$ and $\lambda m.f(x\cdot m)\in \mathcal{IK}$ for all $x$, then $f \in \mathcal{IK}$. The statement $\mathcal{K}=\mathcal{IK}$, that is, the statement that the neighborhood functions can be generated inductively, is equivalent to **BI_{D}**.
+There is a close connection between the bar principle and the neighborhood functions mentioned in the section on continuity axioms. Let $\mathcal{IK}$ be the inductively defined class of neighborhood functions, consisting of all constant non-zero sequences $\lambda m.n+1$, and such that if $f(0)=0$ and $\lambda m.f(x\cdot m)\in \mathcal{IK}$ for all $x$, then $f \in \mathcal{IK}$. The statement $\mathcal{K}=\mathcal{IK}$, that is, the statement that the neighborhood functions can be generated inductively, is equivalent to **BI<sub>D</sub>**.
 
 Brouwer’s proof of the bar theorem is remarkable in that it uses well-ordering properties of *hypothetical* proofs. It is based on the assumption that any proof that a property *A* on sequences is a bar can be decomposed into a *canonical proof* that is well-ordered. Although it is classically valid, Brouwer’s proof of the principle shows that the reason for accepting it as a valid principle in intuitionism differs fundamentally from the argument supporting its acceptability in classical mathematics.
 
@@ -380,11 +375,7 @@ Various forms of *Finitism* are based on a similar view as the one expressed by 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/intuitionism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=intuitionism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/intuitionism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intuitionism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intuitionism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intuitionism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -392,7 +383,7 @@ Various forms of *Finitism* are based on a similar view as the one expressed by 
 
 ## Related Entries
 
-Brouwer, Luitzen Egbertus Jan | category theory | choice, axiom of | Gödel, Kurt | Hilbert, David | Hilbert, David: program in the foundations of mathematics | logic, history of: intuitionistic logic | logic: classical | logic: intuitionistic | mathematics, philosophy of: formalism | mathematics: constructive | phenomenology | Platonism: in metaphysics | set theory | type theory
+[Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [category theory](../c/category-theory.md) | [choice, axiom of](../a/axiom-choice.md) | [Gödel, Kurt](../g/goedel.md) | Hilbert, David | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [logic, history of: intuitionistic logic](../i/intuitionistic-logic-development.md) | [logic: classical](../l/logic-classical.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [mathematics, philosophy of: formalism](../f/formalism-mathematics.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [phenomenology](../p/phenomenology.md) | [Platonism: in metaphysics](../p/platonism.md) | [set theory](../s/set-theory.md) | [type theory](../t/type-theory.md)
 
 ### Acknowledgments
 

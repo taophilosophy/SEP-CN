@@ -1,4 +1,5 @@
 # Intentionality in Ancient Philosophy
+
 **First published Mon Sep 22, 2003; substantive revision Fri Oct 18, 2019**
 
 *Caston, Victor*
@@ -99,11 +100,7 @@ Whenever an object produces a representation, then, there will be a correspondin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intentionality-ancient). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/intentionality-ancient/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=intentionality-ancient&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/intentionality-ancient/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intentionality-ancient" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intentionality-ancient/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intentionality-ancient&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intentionality-ancient/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -111,7 +108,7 @@ Whenever an object produces a representation, then, there will be a correspondin
 
 ## Related Entries
 
-Aristotle, General Topics: psychology | Augustine of Hippo | Brentano, Franz | Gorgias | Husserl, Edmund | intentionality | intentionality: medieval theories of | mental representation | Parmenides | Plato: *Cratylus* | propositions | Protagoras | Stoicism
+[Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Augustine of Hippo](../a/augustine.md) | [Brentano, Franz](../b/brentano.md) | Gorgias | [Husserl, Edmund](../h/husserl.md) | [intentionality](../i/intentionality.md) | intentionality: medieval theories of | [mental representation](../m/mental-representation.md) | [Parmenides](../p/parmenides.md) | [Plato: *Cratylus*](../p/plato-cratylus.md) | [propositions](../p/propositions.md) | [Protagoras](../p/protagoras.md) | [Stoicism](../s/stoicism.md)
 
 [^brentano-1874]: Brentano, Franz, 1874 [1995], *Psychology from an Empirical Standpoint*, ed. by Linda L. McAlister, trans. by Antos C. Rancurello, D. B. Terrell, and Linda McAlister (from the second edition of 1924, ed. by Oskar Kraus). Second edition, with a new introduction by Peter Simons. London: Routledge, 1995. (First German edition, 1874; first edition of English translation, 1973.)
 

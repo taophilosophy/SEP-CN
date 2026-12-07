@@ -1,4 +1,5 @@
 # Thomas Hobbes
+
 **First published Wed Mar 11, 2009; substantive revision Sat Mar 1, 2025**
 
 *Duncan, Stewart*
@@ -177,22 +178,18 @@ References to *The Elements of Law*, *Leviathan*, and *De Corpore* are by chapte
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hobbes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hobbes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hobbes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hobbes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hobbes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hobbes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hobbes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hobbes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Text of [Leviathan](http://www.gutenberg.org/etext/3207) at Project Gutenberg.
-- A history of [squaring the circle](https://mathshistory.st-andrews.ac.uk/HistTopics/Squaring_the_circle/) at St Andrews’ MacTutor History of Mathematics archive.
-- Entry on [William Harvey](http://galileo.rice.edu/Catalog/NewFiles/harvey.html) by Richard Westfall at the Galileo Project
-- Episode 359 of Peter Adamson’s History of Philosophy Without Any Gaps podcast, [There and Back Again: Zabarella on Scientific Method](https://historyofphilosophy.net/zabarella-scientific-method) provides an accessible introduction to the topic.
+* Text of [Leviathan](http://www.gutenberg.org/etext/3207) at Project Gutenberg.
+* A history of [squaring the circle](https://mathshistory.st-andrews.ac.uk/HistTopics/Squaring_the_circle/) at St Andrews’ MacTutor History of Mathematics archive.
+* Entry on [William Harvey](http://galileo.rice.edu/Catalog/NewFiles/harvey.html) by Richard Westfall at the Galileo Project
+* Episode 359 of Peter Adamson’s History of Philosophy Without Any Gaps podcast, [There and Back Again: Zabarella on Scientific Method](https://historyofphilosophy.net/zabarella-scientific-method) provides an accessible introduction to the topic.
 
 ## Related Entries
 
-Bacon, Francis | Boyle, Robert | Cambridge Platonists | Cavendish, Margaret Lucas | Descartes, René | emotion: 17th and 18th century theories of | Galileo Galilei | Gassendi, Pierre | Hobbes, Thomas: moral and political philosophy | Hume, David | Hume, David: on religion | Leibniz, Gottfried Wilhelm | Locke, John | Mersenne, Marin | mind: computational theory of | Zabarella, Giacomo
+[Bacon, Francis](../f/francis-bacon.md) | [Boyle, Robert](../b/boyle.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [Cavendish, Margaret Lucas](../m/margaret-cavendish.md) | [Descartes, René](../d/descartes.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Galileo Galilei](../g/galileo.md) | [Gassendi, Pierre](../g/gassendi.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Hume, David](../h/hume.md) | [Hume, David: on religion](../h/hume-religion.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Locke, John](../l/locke.md) | [Mersenne, Marin](../m/mersenne.md) | [mind: computational theory of](../c/computational-mind.md) | [Zabarella, Giacomo](../z/zabarella.md)
 
 ## Notes（原文脚注）
 

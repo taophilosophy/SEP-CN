@@ -1,9 +1,10 @@
 # The Genotype/Phenotype Distinction
+
 **First published Fri Oct 2, 2026**
 
 *Dietrich, Michael, DiMarco, Marina*
 
-[*Editor’s Note: The following new entry by Michael Dietrich and Marina DiMarco replaces the [former entry](https://plato.stanford.edu/archives/fall2026/entries/genotype-phenotype/) on this topic by the previous authors.*]
+[*Editor’s Note: The following new entry by Michael Dietrich and Marina DiMarco replaces the [former entry](../g/genotype-phenotype.md) on this topic by the previous authors.*]
 
 The distinction between genotype and phenotype is fundamental to the understanding of the heredity, development, and evolution of organisms. As the word *genotype* suggests, this is a type that describes a set of hereditary constituents. For sexually reproducing animals, for instance, the hereditary material is usually understood to consist of the DNA contributed by the sperm and egg of its two parents. This can include nuclear and mitochondrial DNA as well as perhaps some patterns of epigenetic modification of that DNA. The *phenotype* is a set of characteristics; for example, an organism’s size and shape, its metabolic activities, or its pattern of movement. An individual organism’s specific characteristics or hereditary constituents could be tokens of those types.
 
@@ -231,23 +232,19 @@ Like many other scientific concepts, genotype and phenotype are adapted to a var
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=genotype-phenotype). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/genotype-phenotype/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=genotype-phenotype&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/genotype-phenotype/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=genotype-phenotype" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/genotype-phenotype/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=genotype-phenotype&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/genotype-phenotype/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Previous major versions of the entry, for more complete information see the [the Genotype/Phenotype Distinction version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=genotype-phenotype).
-- Taylor, Peter and Richard Lewontin, “The Genotype/Phenotype Distinction”, in *The Stanford Encyclopedia of Philosophy* (Fall 2026), Edward N. Zalta & Uri Nodelman (eds.), URL = [<https://plato.stanford.edu/archives/fall2026/entries/genotype-phenotype/](https://plato.stanford.edu/archives/fall2026/entries/genotype-phenotype/)>.
-- Lewontin, Richard, “The Genotype/Phenotype Distinction”, *Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/genotype-phenotype/](https://plato.stanford.edu/archives/spr2017/entries/genotype-phenotype/)>.
-- [MendelWeb](http://www.mendelweb.org/).
-- Peirson, Erick, 2012, [“Wilhelm Johannsen’s Genotype-Phenotype Distinction”](https://embryo.asu.edu/pages/wilhelm-johannsens-genotype-phenotype-distinction), [Embryo Project Encyclopedia](https://embryo.asu.edu/), 2012-12-07. [[Peirson 2012 pdf](https://hdl.handle.net/10776/4206)]
+* Previous major versions of the entry, for more complete information see the [the Genotype/Phenotype Distinction version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=genotype-phenotype).
+* Taylor, Peter and Richard Lewontin, “The Genotype/Phenotype Distinction”, in *The Stanford Encyclopedia of Philosophy* (Fall 2026), Edward N. Zalta & Uri Nodelman (eds.), URL = [<https://plato.stanford.edu/archives/fall2026/entries/genotype-phenotype/](../g/genotype-phenotype.md)>.
+* Lewontin, Richard, “The Genotype/Phenotype Distinction”, *Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/genotype-phenotype/](../g/genotype-phenotype.md)>.
+* [MendelWeb](http://www.mendelweb.org/).
+* Peirson, Erick, 2012, [“Wilhelm Johannsen’s Genotype-Phenotype Distinction”](https://embryo.asu.edu/pages/wilhelm-johannsens-genotype-phenotype-distinction), [Embryo Project Encyclopedia](https://embryo.asu.edu/), 2012-12-07. [[Peirson 2012 pdf](https://hdl.handle.net/10776/4206)]
 
 ## Related Entries
 
-biological development: theories of | biological individuals | biomedicine, philosophy of | developmental biology | developmental biology: evolution and development | evolution | gene | genetics | genetics: molecular | genetics: population | genomics and postgenomics | heritability | human genome project | inheritance systems | innate/acquired distinction | mental disorder | molecular biology | natural kinds | natural selection: units and levels of | operationalism | psychiatry, philosophy of | replication and reproduction | types and tokens
+[biological development: theories of](../t/theories-biological-development.md) | [biological individuals](../b/biology-individual.md) | [biomedicine, philosophy of](../b/biomedicine.md) | [developmental biology](../b/biology-developmental.md) | [developmental biology: evolution and development](../e/evolution-development.md) | [evolution](../e/evolution.md) | [gene](../g/gene.md) | [genetics](../g/genetics.md) | [genetics: molecular](../m/molecular-genetics.md) | [genetics: population](../p/population-genetics.md) | [genomics and postgenomics](../g/genomics.md) | [heritability](../h/heritability.md) | [human genome project](../h/human-genome.md) | [inheritance systems](../i/inheritance-systems.md) | [innate/acquired distinction](../i/innate-acquired.md) | [mental disorder](../m/mental-disorder.md) | [molecular biology](../m/molecular-biology.md) | [natural kinds](../n/natural-kinds.md) | [natural selection: units and levels of](../s/selection-units.md) | [operationalism](../o/operationalism.md) | [psychiatry, philosophy of](../p/psychiatry.md) | [replication and reproduction](../r/replication.md) | [types and tokens](../t/types-tokens.md)
 
 ### Acknowledgments
 
@@ -257,11 +254,11 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^barnes-2008]: Barnes, Barry and John Dupré, 2008, *Genomes and What to Make of Them*, Chicago: University of Chicago Press.
 
-[^baedke-2020]: Baedke, Jan and Scott F. Gilbert, 2020 [2024], “Evolution and Development”, *The Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta & Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2024/entries/evolution-development/](https://plato.stanford.edu/archives/win2024/entries/evolution-development/)>.
+[^baedke-2020]: Baedke, Jan and Scott F. Gilbert, 2020 [2024], “Evolution and Development”, *The Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta & Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2024/entries/evolution-development/](../e/evolution-development.md)>.
 
 [^bernstein-2007]: Bernstein, Bradley E., Alexander Meissner, and Eric S. Lander, 2007, “The Mammalian Epigenome”, *Cell*, 128(4): 669–681. doi:10.1016/j.cell.2007.01.033
 
-[^bird-2022]: Bird, Alexander and Emma Tobin, 2022 [2025], “Natural Kinds”, in *The Stanford Encyclopedia of Philosophy* (Winter 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2025/entries/natural-kinds/](https://plato.stanford.edu/archives/win2025/entries/natural-kinds/)>.
+[^bird-2022]: Bird, Alexander and Emma Tobin, 2022 [2025], “Natural Kinds”, in *The Stanford Encyclopedia of Philosophy* (Winter 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2025/entries/natural-kinds/](../n/natural-kinds.md)>.
 
 [^borsa-2024]: Borsa, Alexander, Miriam Miyagi, Kelsey Ichikawa, Kai De Jesus, Kai Jillson, Marion Boulicault, and Sarah S. Richardson, 2024, “The New Genetics of Sexuality”, *GLQ: A Journal of Lesbian and Gay Studies*, 30(1): 119–140. doi:10.1215/10642684-10938512
 
@@ -277,7 +274,7 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^chang-2012]: –––, 2012, *Is Water H₂O? Evidence, Realism and Pluralism* (Boston Studies in the Philosophy and History of Science 293), Dordrecht: Springer. doi:10.1007/978-94-007-3932-1
 
-[^chang-2009]: –––, 2009 [2021], “Operationalism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/operationalism/](https://plato.stanford.edu/archives/fall2021/entries/operationalism/)>.
+[^chang-2009]: –––, 2009 [2021], “Operationalism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/operationalism/](../o/operationalism.md)>.
 
 [^churchill-1974]: Churchill, Frederick B., 1974, “William Johannsen and the Genotype Concept”, *Journal of the History of Biology*, 7(1): 5–30. doi:10.1007/BF00179291
 
@@ -303,11 +300,11 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^doolittle-2013]: Doolittle, W. Ford, 2013, “Is Junk DNA Bunk? A Critique of ENCODE”, *Proceedings of the National Academy of Sciences*, 110(14): 5294–5300. doi:10.1073/pnas.1221376110
 
-[^downes-2024]: Downes, Stephen M. and Lucas Matthews, 2024 [2025], “Heritability”, in *The Stanford Encyclopedia of Philosophy* (Summer 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2025/entries/heritability/](https://plato.stanford.edu/archives/sum2025/entries/heritability/)>.
+[^downes-2024]: Downes, Stephen M. and Lucas Matthews, 2024 [2025], “Heritability”, in *The Stanford Encyclopedia of Philosophy* (Summer 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2025/entries/heritability/](../h/heritability.md)>.
 
 [^dubrul-1954]: DuBrul, E. Lloyd and Harry Sicher, 1954, *The Adaptive Chin.*, (American Lectures in Anatomy), Springfield, IL: Charles C. Thomas.
 
-[^fagan-2022]: Fagan, Melinda Bonnie and Jane Maienschein, 2022, “Theories of Biological Development”, in *The Stanford Encyclopedia of Philosophy* (Summer 2022), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/theories-biological-development/](https://plato.stanford.edu/archives/sum2022/entries/theories-biological-development/)>.
+[^fagan-2022]: Fagan, Melinda Bonnie and Jane Maienschein, 2022, “Theories of Biological Development”, in *The Stanford Encyclopedia of Philosophy* (Summer 2022), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/theories-biological-development/](../t/theories-biological-development.md)>.
 
 [^fisher-1931]: Fisher, R. A., 1931, “The Evolution of Dominance”, *Biological Reviews*, 6(4): 345–368. doi:10.1111/j.1469-185X.1931.tb01030.x
 
@@ -315,7 +312,7 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^flint-2007]: Flint, Jonathan and Marcus R. Munafò, 2007, “The Endophenotype Concept in Psychiatric Genetics”, *Psychological Medicine*, 37(2): 163–180. doi:10.1017/S0033291706008750
 
-[^gannett-2008]: Gannett, Lisa, 2008 [2025], “The Human Genome Project”, in *The Stanford Encyclopedia of Philosophy* (Fall 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2025/entries/human-genome/](https://plato.stanford.edu/archives/fall2025/entries/human-genome/)>.
+[^gannett-2008]: Gannett, Lisa, 2008 [2025], “The Human Genome Project”, in *The Stanford Encyclopedia of Philosophy* (Fall 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2025/entries/human-genome/](../h/human-genome.md)>.
 
 [^gilbert-2012]: Gilbert, Scott F, 2012, “Commentary: ‘The Epigenotype’ by C.H. Waddington”, *International Journal of Epidemiology*, 41(1): 20–23. doi:10.1093/ije/dyr186
 
@@ -331,13 +328,13 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^griesemer-2005]: Griesemer, James R., 2005, “The Informational Gene and the Substantial Body: On the Generalization of Evolutionary Theory by Abstraction”, in *Idealization XII: Correcting the Model: Idealization and Abstraction in the Sciences* (Poznań Studies in the Philosophy of the Sciences and the Humanities 86), Martin R. Jones and Nancy Cartwright (eds), Leiden: Brill, 59–115.
 
-[^griffiths-2021]: Griffiths, Paul E. and Stefan Linquist, 2021 [2025], “The Distinction between Innate and Acquired Characteristics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2025/entries/innate-acquired/](https://plato.stanford.edu/archives/win2025/entries/innate-acquired/)>.
+[^griffiths-2021]: Griffiths, Paul E. and Stefan Linquist, 2021 [2025], “The Distinction between Innate and Acquired Characteristics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2025/entries/innate-acquired/](../i/innate-acquired.md)>.
 
 [^griffiths-2006]: Griffiths, Paul E. and Karola Stotz, 2006, “Genes in the Postgenomic Era”, *Theoretical Medicine and Bioethics*, 27(6): 499–521. doi:10.1007/s11017-006-9020-y
 
 [^griffiths-2013]: –––, 2013, *Genetics and Philosophy: An Introduction* (Cambridge Introductions to Philosophy and Biology), Cambridge, UK/New York: Cambridge University Press. doi:10.1017/CBO9780511744082
 
-[^guttinger-2016]: Guttinger, Stephan and John Dupré, 2016, “Genomics and Postgenomics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/genomics/](https://plato.stanford.edu/archives/win2016/entries/genomics/)>.
+[^guttinger-2016]: Guttinger, Stephan and John Dupré, 2016, “Genomics and Postgenomics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/genomics/](../g/genomics.md)>.
 
 [^haldane-1939]: Haldane, J. B. S., 1939, “The Theory of the Evolution of Dominance”, *Journal of Genetics*, 37(2): 365–374. doi:10.1007/BF02982734
 
@@ -375,7 +372,7 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^krashniak-2021]: Krashniak, Adam and Ehud Lamm, 2021, “Francis Galton’s Regression towards Mediocrity and the Stability of Types”, *Studies in History and Philosophy of Science Part A*, 86: 6–19. doi:10.1016/j.shpsa.2020.12.008
 
-[^lamm-2012]: Lamm, Ehud, 2012 [2021], “Inheritance Systems”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2021/entries/inheritance-systems/](https://plato.stanford.edu/archives/spr2021/entries/inheritance-systems/)>.
+[^lamm-2012]: Lamm, Ehud, 2012 [2021], “Inheritance Systems”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2021/entries/inheritance-systems/](../i/inheritance-systems.md)>.
 
 [^lederberg-2001]: Lederberg, Joshua and Alexa T. McCray, 2001, “ ’Ome Sweet ’Omics—A Genealogical Treasury of Words”, *The Scientist*, 15(7): 8.
 
@@ -391,9 +388,9 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^lewontin-2001]: Lewontin, Richard C., Diane Paul, John Beatty, and Costas B. Krimbas, 2001, “Interview of R. C. Lewontin”, in *Thinking about Evolution: Historical, Philosophical, and Political Perspectives, Volume 2*, Rama S. Singh, Costas B. Krimbas, Diane B. Paul, and John Beatty (eds), Cambridge/New York: Cambridge University Press, 22–61 (ch. 2).
 
-[^lloyd-2005]: Lloyd, Elisabeth, 2005 [2024], “Units and Levels of Selection”, in *The Stanford Encyclopedia of Philosophy* (Summer 2024), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/selection-units/](https://plato.stanford.edu/archives/sum2024/entries/selection-units/)>.
+[^lloyd-2005]: Lloyd, Elisabeth, 2005 [2024], “Units and Levels of Selection”, in *The Stanford Encyclopedia of Philosophy* (Summer 2024), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/selection-units/](../s/selection-units.md)>.
 
-[^love-2015]: Love, Alan, 2015, “Developmental Biology”, in *The Stanford Encyclopedia of Philosophy* (Summer 2015), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2025/entries/biology-developmental/](https://plato.stanford.edu/archives/sum2015/entries/biology-developmental/)>.
+[^love-2015]: Love, Alan, 2015, “Developmental Biology”, in *The Stanford Encyclopedia of Philosophy* (Summer 2015), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2025/entries/biology-developmental/](../b/biology-developmental.md)>.
 
 [^mahner-1997]: Mahner, Martin and Michael Kary, 1997, “What Exactly Are Genomes, Genotypes and Phenotypes? And What About Phenomes?”, *Journal of Theoretical Biology*, 186(1): 55–63. doi:10.1006/jtbi.1996.0335
 
@@ -415,11 +412,11 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^meneganzin-2024]: Meneganzin, Andra, Grant Ramsey, and James DiFrisco, 2024, “What Is a Trait? Lessons from the Human Chin”, *Journal of Experimental Zoology Part B: Molecular and Developmental Evolution*, 342(2): 65–75. doi:10.1002/jez.b.23249
 
-[^meunier-2022]: Meunier, Robert, 2022 [2025], “Gene”, in *The Stanford Encyclopedia of Philosophy* (Spring 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2025/entries/gene/](https://plato.stanford.edu/archives/spr2025/entries/gene/)>.
+[^meunier-2022]: Meunier, Robert, 2022 [2025], “Gene”, in *The Stanford Encyclopedia of Philosophy* (Spring 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2025/entries/gene/](../g/gene.md)>.
 
 [^morimoto-2019]: Morimoto, Juliano and David A. Baltrus, 2019, “The Extended Genotype: To What Extent? A Comment on Carthey et al.”, *Trends in Ecology & Evolution*, 34(3): 186–187. doi:10.1016/j.tree.2018.12.010
 
-[^murphy-2010]: Murphy, Dominic, 2010 [2025], “Philosophy of Psychiatry”, in *The Stanford Encyclopedia of Philosophy* (Winter 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2025/entries/psychiatry/](https://plato.stanford.edu/archives/win2025/entries/psychiatry/)>.
+[^murphy-2010]: Murphy, Dominic, 2010 [2025], “Philosophy of Psychiatry”, in *The Stanford Encyclopedia of Philosophy* (Winter 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2025/entries/psychiatry/](../p/psychiatry.md)>.
 
 [^neto-2025]: Neto, Celso, 2025, “The Risk of Biological Race”, *History and Philosophy of the Life Sciences*, 47(3): article 39. doi:10.1007/s40656-025-00684-4
 
@@ -443,7 +440,7 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^prum-2023]: Prum, Richard, 2023, *Performance All the Way Down: Genes, Development, and Sexual Difference*, Chicago: University of Chicago Press.
 
-[^radden-2024]: Radden, Jennifer and Jonathan Y. Tsou, 2024, “Mental Disorder (Illness)”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/mental-disorder/](https://plato.stanford.edu/archives/fall2024/entries/mental-disorder/)>.
+[^radden-2024]: Radden, Jennifer and Jonathan Y. Tsou, 2024, “Mental Disorder (Illness)”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/mental-disorder/](../m/mental-disorder.md)>.
 
 [^rendel-1967]: Rendel, James Meadows, 1967, *Canalization and Gene Control*, New York: Academic Press.
 
@@ -475,7 +472,7 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^taylor-2018]: –––, 2018, “An Invitation to Explore Unexamined Shifts and Variety in the Meanings of Genotype and Phenotype, and Their Distinction”, *Philosophy, Theory, and Practice in Biology*, 10: article 006. doi:10.3998/ptpbio.16039257.0010.006
 
-[^taylor-2017]: Taylor, Peter and Richard Lewontin, 2017 [2021], “The Genotype/Phenotype Distinction”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021), Edward N. Zalta (ed.), URL = [<https://plato.stanford.edu/archives/sum2021/entries/genotype-phenotype/](https://plato.stanford.edu/archives/sum2021/entries/genotype-phenotype/)>.
+[^taylor-2017]: Taylor, Peter and Richard Lewontin, 2017 [2021], “The Genotype/Phenotype Distinction”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021), Edward N. Zalta (ed.), URL = [<https://plato.stanford.edu/archives/sum2021/entries/genotype-phenotype/](../g/genotype-phenotype.md)>.
 
 [^encode-2012]: The ENCODE Project Consortium, 2012, “An Integrated Encyclopedia of DNA Elements in the Human Genome”, *Nature*, 489 (7414): 57–74. doi:10.1038/nature11247.
 
@@ -495,11 +492,11 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^west-eberhard-2003]: West-Eberhard, Mary Jane, 2003, *Developmental Plasticity and Evolution*, Oxford/New York: Oxford University Press.
 
-[^wetzel-2006]: Wetzel, Linda, 2006 [2018], “Types and Tokens”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/types-tokens/](https://plato.stanford.edu/archives/fall2018/entries/types-tokens/)>.
+[^wetzel-2006]: Wetzel, Linda, 2006 [2018], “Types and Tokens”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/types-tokens/](../t/types-tokens.md)>.
 
 [^whitelaw-2006]: Whitelaw, Nadia C. and Emma Whitelaw, 2006, “How Lifetimes Shape Epigenotype within and across Generations”, *Human Molecular Genetics*, 15(supplement 2): R131–R137. doi:10.1093/hmg/ddl200
 
-[^wilson-2019]: Wilson, Robert A. and Matthew J. Barker, 2019 [2024], “Biological Individuals”, in *The Stanford Encyclopedia of Philosophy* (Spring 2024), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/biology-individual/](https://plato.stanford.edu/archives/spr2024/entries/biology-individual/)>.
+[^wilson-2019]: Wilson, Robert A. and Matthew J. Barker, 2019 [2024], “Biological Individuals”, in *The Stanford Encyclopedia of Philosophy* (Spring 2024), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/biology-individual/](../b/biology-individual.md)>.
 
 [^woltereck-1909]: Woltereck, R., 1909, “Weitere experimentelle Untersuchungen über Artveränderung, speziell über das Wesen quantitativer Artunderscheide bei Daphniden”, *Verhandlungen der Deutschen Zoologischen Gesellschaft*, 19(1909): 110–172.
 

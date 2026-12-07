@@ -2,7 +2,7 @@
 
 > （《geometry-finitism》词条补充材料，源：plato.stanford.edu/entries/geometry-finitism/supplement.html）
 
-#### Supplement to Finitism in Geometry
+## Supplement to Finitism in Geometry
 
 ## Supplement: Finite Fields as Models for Euclidean Plane Geometry
 
@@ -26,8 +26,7 @@ It is straightforward to see that the real numbers $\Re$ with the usual addition
 
 The tables for addition and multiplication tell the whole story:
 
-| <table class="all-rules cellpad-small cell-center"> <tr> <td><strong>+</strong></td> <td><strong>0</strong></td> <td><strong>1</strong></td> <td><strong>2</strong></td> </tr> <tr> <td><strong>0</strong></td> <td>0</td> <td>1</td> <td>2</td> </tr> <tr> <td><strong>1</strong></td> <td>1</td> <td>2</td> <td>0</td> </tr> <tr> <td><strong>2</strong></td> <td>2</td> <td>0</td> <td>1</td> </tr> </table> |   | <table class="all-rules cellpad-small cell-center"> <tr> <td>&middot;</td> <td><strong>0</strong></td> <td><strong>1</strong></td> <td><strong>2</strong></td> </tr> <tr> <td><strong>0</strong></td> <td>0</td> <td>0</td> <td>0</td> </tr> <tr> <td><strong>1</strong></td> <td>0</td> <td>1</td> <td>2</td> </tr> <tr> <td><strong>2</strong></td> <td>0</td> <td>2</td> <td>1</td> </tr> </table> |
-| --- | --- | --- |
+<table> <tr> <td> <table class="all-rules cellpad-small cell-center"> <tr> <td><strong>+</strong></td> <td><strong>0</strong></td> <td><strong>1</strong></td> <td><strong>2</strong></td> </tr> <tr> <td><strong>0</strong></td> <td>0</td> <td>1</td> <td>2</td> </tr> <tr> <td><strong>1</strong></td> <td>1</td> <td>2</td> <td>0</td> </tr> <tr> <td><strong>2</strong></td> <td>2</td> <td>0</td> <td>1</td> </tr> </table> </td><td>&nbsp;&nbsp;&nbsp;&nbsp;</td><td> <table class="all-rules cellpad-small cell-center"> <tr> <td>&middot;</td> <td><strong>0</strong></td> <td><strong>1</strong></td> <td><strong>2</strong></td> </tr> <tr> <td><strong>0</strong></td> <td>0</td> <td>0</td> <td>0</td> </tr> <tr> <td><strong>1</strong></td> <td>0</td> <td>1</td> <td>2</td> </tr> <tr> <td><strong>2</strong></td> <td>0</td> <td>2</td> <td>1</td> </tr> </table> </td></tr> </table>
 
 In the first case, $1 + 1 + 1 = 0$.
 

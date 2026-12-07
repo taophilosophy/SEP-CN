@@ -1,4 +1,5 @@
 # Robert Holkot
+
 **First published Mon Jul 23, 2001; substantive revision Wed Feb 15, 2017**
 
 *Gelber, Hester, Slotemaker, John T.*
@@ -165,19 +166,15 @@ By the time of Holcot, the analysis of future contingency in terms of a possible
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=holkot). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/holkot/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=holkot&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/holkot/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=holkot" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/holkot/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=holkot&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/holkot/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Mediaevalia: Studies in Medieval and Reformation Thought* ](https://slotemaker.wordpress.com/), contains a complete list of Robert Holcot’s works (and a catalog of editions, incunabula, and manuscripts), maintained by John Slotemaker.
+* [*Mediaevalia: Studies in Medieval and Reformation Thought* ](https://slotemaker.wordpress.com/), contains a complete list of Robert Holcot’s works (and a catalog of editions, incunabula, and manuscripts), maintained by John Slotemaker.
 
 ## Related Entries
 
-Aristotle, Special Topics: on non-contradiction | categories: medieval theories of | causation: medieval theories of | condemnation of 1277 | conscience: medieval theories of | Descartes, René | Duns Scotus, John | future contingents: medieval theories of | medieval philosophy | modality: medieval theories of | Ockham [Occam], William | Pascal’s wager | practical reason: medieval theories of
+[Aristotle, Special Topics: on non-contradiction](../a/aristotle-noncontradiction.md) | [categories: medieval theories of](../m/medieval-categories.md) | [causation: medieval theories of](../c/causation-medieval.md) | [condemnation of 1277](../c/condemnation.md) | [conscience: medieval theories of](../c/conscience-medieval.md) | [Descartes, René](../d/descartes.md) | [Duns Scotus, John](../d/duns-scotus.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [medieval philosophy](../m/medieval-philosophy.md) | [modality: medieval theories of](../m/modality-medieval.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Pascal’s wager](../p/pascal-wager.md) | [practical reason: medieval theories of](../p/practical-reason-med.md)
 
 ### Acknowledgments
 

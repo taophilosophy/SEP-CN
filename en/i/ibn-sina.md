@@ -1,4 +1,5 @@
 # Ibn Sina [Avicenna]
+
 **First published Thu Sep 15, 2016; substantive revision Fri Oct 31, 2025**
 
 *Gutas, Dimitri*
@@ -121,7 +122,7 @@ Chapter 4: Household management.
 
 Chapter 5: Politics (the caliphate and legislation); ethics.
 
-For further reading, see the entries on Ibn Sina’s metaphysics and Ibn Sina’s natural philosophy.
+For further reading, see the entries on [Ibn Sina’s metaphysics](../i/ibn-sina-metaphysics.md) and [Ibn Sina’s natural philosophy](../i/ibn-sina-natural.md).
 
 ## 5. Conclusion
 
@@ -140,7 +141,7 @@ Apart from the references in the text, the bibliography also lists several recen
 ### Works by Ibn Sina
 
 | GL 4 | *The Science of Logic, in verse* (*Urjūza fī ʿilm* *al-manṭiq*). Text in *Manṭiq* *al-mashriqiyyīn wa-l-Qaṣīda al-muzdawija, taṣnīf al-Raʾīs Abī* *ʿAlī Ibn Sīnā*, Cairo 1910, pp. 1–18. Modern Latin translation in Aug. Schmoelders, *Documenta philosophiae Arabum*, Bonn 1836, pp. 26–42. |
-| --- | --- |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | GM 7 | *Alive, Son of Awake* (*Ḥayy* *Ibn-Yaqẓān*). Text in M.A.F. Mehren, *Traités mystiques d’Abou Alî al-Hosain b. Abdallah b. Sînâ ou d’Avicenne*, I, Leiden 1889–1899. French translation by Goichon 1959. |
 | GM 8 | *The Bird* (*al-Ṭayr*). Text in Mehren (as in GM 7), II,27–32. English translation in Heath 1990. |
 | GM 9 | *The Divine Pearl: On Professing the Unity of God* (*Al-Jumāna al-ilāhiyya fī l-tawḥīd*). No edition or translation available. |
@@ -172,11 +173,7 @@ Apart from the references in the text, the bibliography also lists several recen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-sina). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ibn-sina/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ibn-sina&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ibn-sina/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-sina" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-sina/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-sina&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ibn-sina/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -184,7 +181,7 @@ Apart from the references in the text, the bibliography also lists several recen
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Ibn Sina [Avicenna]: logic | Ibn Sina [Avicenna]: metaphysics | Ibn Sina [Avicenna]: natural philosophy
+[Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Ibn Sina \[Avicenna\]: logic](../i/ibn-sina-logic.md) | [Ibn Sina \[Avicenna\]: metaphysics](../i/ibn-sina-metaphysics.md) | [Ibn Sina \[Avicenna\]: natural philosophy](../i/ibn-sina-natural.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Incompatibilist (Nondeterministic) Theories of Free Will
+
 **First published Thu Aug 17, 2000; substantive revision Tue Nov 17, 2026**
 
 *Clarke, Randolph, Capes, Justin, Swenson, Philip*
@@ -217,22 +218,18 @@ If an incompatibilist theory of free will is correct, it thus appears to be an o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=incompatibilism-theories). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/incompatibilism-theories/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=incompatibilism-theories&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/incompatibilism-theories/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=incompatibilism-theories" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/incompatibilism-theories/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=incompatibilism-theories&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/incompatibilism-theories/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Determinism and Freedom Philosophy Website](http://www.ucl.ac.uk/%7Euctytho/dfwIntroIndex.htm), edited by Ted Honderich (University College London)
-- [Flickers of Freedom](http://philosophycommons.typepad.com/flickers_of_freedom/): a blog about free will and moral responsibility
-- [Bibliography on Free Will](http://philpapers.org/browse/free-will/), edited by Justin Capes (Flagler College), at PhilPapers.org
-- [Philosophy of Action](https://philosophyofaction.com/), edited by Istvan Zoltan Zardai (Oxford Brookes University)
+* [The Determinism and Freedom Philosophy Website](http://www.ucl.ac.uk/%7Euctytho/dfwIntroIndex.htm), edited by Ted Honderich (University College London)
+* [Flickers of Freedom](http://philosophycommons.typepad.com/flickers_of_freedom/): a blog about free will and moral responsibility
+* [Bibliography on Free Will](http://philpapers.org/browse/free-will/), edited by Justin Capes (Flagler College), at PhilPapers.org
+* [Philosophy of Action](https://philosophyofaction.com/), edited by Istvan Zoltan Zardai (Oxford Brookes University)
 
 ## Related Entries
 
-action | agency | causation: probabilistic | causation: the metaphysics of | compatibilism | determinism: causal | free will | incompatibilism: arguments for | moral responsibility | quantum theory: and consciousness
+[action](../a/action.md) | [agency](../a/agency.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [compatibilism](../c/compatibilism.md) | [determinism: causal](../d/determinism-causal.md) | [free will](../f/freewill.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [moral responsibility](../m/moral-responsibility.md) | [quantum theory: and consciousness](../q/qt-consciousness.md)
 
 [^almeida-2003]: Almeida, M. and M. Bernstein, 2003. “Lucky Libertarianism,” *Philosophical Studies*, 113: 93–119.
 

@@ -2,7 +2,7 @@
 
 > （《goodman》词条补充材料，源：plato.stanford.edu/entries/goodman/supplement.html）
 
-#### Supplement to Nelson Goodman
+## Supplement to Nelson Goodman
 
 ## The Calculus of Individuals in its different versions
 
@@ -56,7 +56,7 @@ $ xy =_{df} \mathbin{\mbox{Nu}^\prime} (\{x\}\cup \{y\}) $ the mereological prod
 
 $ -x =_{df} \mathbin{\mbox{Fu}^\prime} \hat{y}(y \int x) $ the complement individual of $x$ is the fusion of the set of all $y$ that are discrete from $x$
 
-Note that “$V$” denotes the class of all individuals; “$\cup$” denotes the binary function of set-theoretic union; “{” and “}” are set brackets, so “{$x$}” denotes the singleton set of $x$. “($\iota x$)” is Russell's well-known definite descriptions operator (“the unique $x$ that is …”), and “$\hat{y}$” is the class abstraction operator (see also the entry on the notation in *Principia Mathematica*). “$R^\prime y$” denotes the nowadays perhaps less familiar “descriptive function” of a relation $R$ for an argument $y$, as defined in Whitehead and Russell's *Principia Mathematica* (Whitehead and Russell 1910–13):
+Note that “$V$” denotes the class of all individuals; “$\cup$” denotes the binary function of set-theoretic union; “{” and “}” are set brackets, so “{$x$}” denotes the singleton set of $x$. “($\iota x$)” is Russell's well-known definite descriptions operator (“the unique $x$ that is …”), and “$\hat{y}$” is the class abstraction operator (see also the entry on [the notation in *Principia Mathematica*](../p/pm-notation.md)). “$R^\prime y$” denotes the nowadays perhaps less familiar “descriptive function” of a relation $R$ for an argument $y$, as defined in Whitehead and Russell's *Principia Mathematica* (Whitehead and Russell 1910–13):
 
 \*30.01
 
@@ -84,7 +84,7 @@ Leonard and Goodman do not give a full exploration of the system, but they state
 
 $(x \overlaps y \land x \ne U \land y \ne U) \supset xy = -(-x + -y)$ If $x$ and $y$ overlap, and neither is identical to the universe, then the product of $x$ and $y$ is the complement individual of the sum of the complement of $x$ and the complement of $y$ (i.e., under the given conditions, the DeMorgan equivalence holds for mereological product and sum)
 
-The system can be shown to be equivalent to Tarski's (1929) axiomatization of Leśniewski mereology (see Ridder 2002 for the equivalence proof). Systems of this strength are now known as *classical mereology*. The distinctive features of classical mereology are *unrestricted fusion* (there is an individual that is the fusion of any collection of individuals, no matter how heterogeneous and dispersed they are—as discussed in the main text), and that various *supplementation* principles hold (see Simons 1987; see also the discussion of supplementation in the entry on mereology). Classical mereology can easily be seen to be equivalent to a complete Boolean algebra with the zero-element removed (Tarski 1935; Simons 1987: 25; Ridder 2002: ch. 3; Cotnoir and Varzi 2019; see the discussion of unrestricted composition in the entry on mereology).
+The system can be shown to be equivalent to Tarski's (1929) axiomatization of Leśniewski mereology (see Ridder 2002 for the equivalence proof). Systems of this strength are now known as *classical mereology*. The distinctive features of classical mereology are *unrestricted fusion* (there is an individual that is the fusion of any collection of individuals, no matter how heterogeneous and dispersed they are—as discussed in the main text), and that various *supplementation* principles hold (see Simons 1987; see also the discussion of supplementation in the entry on [mereology](../m/mereology.md)). Classical mereology can easily be seen to be equivalent to a complete [Boolean algebra](../b/boolalg-math.md) with the zero-element removed (Tarski 1935; Simons 1987: 25; Ridder 2002: ch. 3; Cotnoir and Varzi 2019; see the discussion of unrestricted composition in the entry on [mereology](../m/mereology.md)).
 
 The version of the Calculus of Individuals that Goodman uses in *A Study of Qualities* (SQ) is essentially the same as the one presented above: it is a minor variant of the system presented by Leonard and Goodman and equivalent to it. Like the former version, it is based on discreteness as a primitive notion and formulated using class terms. Both of these features change in the version of the calculus that Goodman presents in *The Structure of Appearance* (SA), ten years later in 1951*.* Goodman now rejects the use of class terms (see the main text, §3) and formulates a nominalistically acceptable version of the calculus. The primitive Goodman now chooses is overlap, “$\overlaps$”, instead of its discreteness. As I.13 above suggests, the relations are straightforwardly interdefinable. Indeed, Goodman defines “discrete” in SA (§II.4) in analogy to the above mentioned axiom of the previous version of the calculus:
 

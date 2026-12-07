@@ -1,4 +1,5 @@
 # Biological Information
+
 **First published Fri Jul 19, 2024**
 
 *Artiga, Marc*
@@ -187,21 +188,17 @@ The content of animal signals also remains a contested topic of research. An imp
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=information-biological). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/information-biological/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=information-biological&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/information-biological/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=information-biological" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/information-biological/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=information-biological&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/information-biological/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Godfrey-Smith, Peter and Kim Sterelny, “Biological Information”, *Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/information-biological/](https://plato.stanford.edu/archives/sum2024/entries/information-biological/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=information-biological).]
+* Godfrey-Smith, Peter and Kim Sterelny, “Biological Information”, *Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/information-biological/](../i/information-biological.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=information-biological).]
 
 ## Related Entries
 
-animal: cognition | game theory: evolutionary | gene | genetics: genotype/phenotype distinction | genetics: molecular | information | information: semantic conceptions of | mental content: teleological theories of | mental representation | teleology: teleological notions in biology
+[animal: cognition](../c/cognition-animal.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [gene](../g/gene.md) | [genetics: genotype/phenotype distinction](../g/genotype-phenotype.md) | [genetics: molecular](../m/molecular-genetics.md) | [information](../i/information.md) | [information: semantic conceptions of](../i/information-semantic.md) | [mental content: teleological theories of](../c/content-teleological.md) | [mental representation](../m/mental-representation.md) | [teleology: teleological notions in biology](../t/teleology-biology.md)
 
-[^alexander-2002]: Alexander, J. McKenzie, 2002 [2021], “Evolutionary Game Theory”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/game-evolutionary/](https://plato.stanford.edu/archives/sum2021/entries/game-evolutionary/)>.
+[^alexander-2002]: Alexander, J. McKenzie, 2002 [2021], “Evolutionary Game Theory”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/game-evolutionary/](../g/game-evolutionary.md)>.
 
 [^allen-1993]: Allen, Colin and Marc Hauser, 1993, “Communication and Cognition: Is Information the Connection?”, *PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association*, 1992(2): 80–91.
 
@@ -341,7 +338,7 @@ animal: cognition | game theory: evolutionary | gene | genetics: genotype/phenot
 
 [^martínez-2016]: Martínez, Manolo and Peter Godfrey-Smith, 2016, “Common Interest and Signaling Games: A Dynamic Analysis”, *Philosophy of Science*, 83(3): 371–392. doi:10.1086/685743
 
-[^meunier-2022]: Meunier, Robert, 2022 [2023], “Gene”, in *The Stanford Encyclopedia of Philosophy* (Fall 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2023/entries/gene/](https://plato.stanford.edu/archives/fall2023/entries/gene/)>.
+[^meunier-2022]: Meunier, Robert, 2022 [2023], “Gene”, in *The Stanford Encyclopedia of Philosophy* (Fall 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2023/entries/gene/](../g/gene.md)>.
 
 [^maynard-2000]: Maynard Smith, John, 2000, “The Concept of Information in Biology”, *Philosophy of Science*, 67(2): 177–194. doi:10.1086/392768
 

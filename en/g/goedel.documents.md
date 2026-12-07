@@ -2,7 +2,7 @@
 
 > （《goedel》词条补充材料，源：plato.stanford.edu/entries/goedel/documents.html）
 
-#### Supplement to Kurt Gödel
+## Supplement to Kurt Gödel
 
 ## Gödel’s Documents
 

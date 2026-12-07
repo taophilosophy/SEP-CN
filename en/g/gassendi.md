@@ -1,4 +1,5 @@
 # Pierre Gassendi
+
 **First published Tue May 31, 2005; substantive revision Tue Mar 19, 2024**
 
 *Fisher, Saul*
@@ -245,22 +246,18 @@ The starting point of Gassendi’s philosophy, in Popkin’s view, is skepticism
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gassendi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/gassendi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=gassendi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/gassendi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gassendi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/gassendi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=gassendi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/gassendi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Catalogue du Fonds Gassendi – Oeuvres, biographies, études critiques, articles de revues scientifiques](http://www.gassendi.fr/bm_digne_gassendi_catalogue.pdf), hosted by the Médiathèque intercommunale des Trois Vallées (Digne-les-Bains)
-- [Pierre Gassendi](https://www.britishmuseum.org/collection/term/BIOG139506), The British Museum
-- [Pierre Gassendi (1592–1655)](https://data.bnf.fr/12025039/pierre_gassendi/), Bibliothèque nationale de France
-- [Pierre Gassendi](https://mathshistory.st-andrews.ac.uk/Biographies/Gassendi/), J.J. O’Connor and E.F. Robertson, for the MacTutor History of Mathematics Archive (University of St Andrews)
+* [Catalogue du Fonds Gassendi – Oeuvres, biographies, études critiques, articles de revues scientifiques](http://www.gassendi.fr/bm_digne_gassendi_catalogue.pdf), hosted by the Médiathèque intercommunale des Trois Vallées (Digne-les-Bains)
+* [Pierre Gassendi](https://www.britishmuseum.org/collection/term/BIOG139506), The British Museum
+* [Pierre Gassendi (1592–1655)](https://data.bnf.fr/12025039/pierre_gassendi/), Bibliothèque nationale de France
+* [Pierre Gassendi](https://mathshistory.st-andrews.ac.uk/Biographies/Gassendi/), J.J. O’Connor and E.F. Robertson, for the MacTutor History of Mathematics Archive (University of St Andrews)
 
 ## Related Entries
 
-atomism: 17th to 20th century | atomism: ancient | Boyle, Robert | Copernicus, Nicolaus | Descartes, René | Descartes, René: epistemology | Descartes, René: ontological argument | Descartes, René: physics | Epicurus | Galileo Galilei | Hobbes, Thomas: moral and political philosophy | Kepler, Johannes | Locke, John | Lucretius | rationalism vs. empiricism | skepticism: ancient | Zabarella, Giacomo
+[atomism: 17th to 20th century](../a/atomism-modern.md) | [atomism: ancient](../a/atomism-ancient.md) | [Boyle, Robert](../b/boyle.md) | [Copernicus, Nicolaus](../c/copernicus.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: ontological argument](../d/descartes-ontological.md) | [Descartes, René: physics](../d/descartes-physics.md) | [Epicurus](../e/epicurus.md) | [Galileo Galilei](../g/galileo.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Kepler, Johannes](../k/kepler.md) | [Locke, John](../l/locke.md) | [Lucretius](../l/lucretius.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [Zabarella, Giacomo](../z/zabarella.md)
 
 [^exercitationes-1624]: *Exercitationes paradoxicae adversus aristoteleos, in quibus praecipua totius peripateticae doctrinae fundamenta excutiuntur, opiniones vero aut novae, aut ex vetustioribus obsoletae stabiliuntur, auctore Petro Gassendo.* Grenoble: Pierre Verdier, 1624 [Book One]; Lyon: Laurent Anisson and Jean Baptiste Devenet, 1658 [Book Two].
 

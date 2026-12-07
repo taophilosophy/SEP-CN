@@ -1,4 +1,5 @@
 # Inner Speech
+
 **First published Thu Sep 14, 2023**
 
 *Gregory, Daniel, Langland-Hassan, Peter*
@@ -286,11 +287,7 @@ Nevertheless, the comparator approach to AVHs and thought insertion has come in 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=inner-speech). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/inner-speech/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=inner-speech&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/inner-speech/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=inner-speech" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/inner-speech/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=inner-speech&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/inner-speech/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -298,7 +295,7 @@ Nevertheless, the comparator approach to AVHs and thought insertion has come in 
 
 ## Related Entries
 
-cognition: embodied | introspection | language of thought hypothesis | mental imagery | mind: modularity of | perception: auditory | perception: the contents of | self-consciousness | self-knowledge | speech acts
+[cognition: embodied](../e/embodied-cognition.md) | [introspection](../i/introspection.md) | [language of thought hypothesis](../l/language-thought.md) | [mental imagery](../m/mental-imagery.md) | [mind: modularity of](../m/modularity-mind.md) | [perception: auditory](../p/perception-auditory.md) | [perception: the contents of](../p/perception-contents.md) | [self-consciousness](../s/self-consciousness.md) | [self-knowledge](../s/self-knowledge.md) | [speech acts](../s/speech-acts.md)
 
 ### Acknowledgments
 
@@ -570,7 +567,7 @@ We thank Peter Carruthers, Christopher Gauker, Christopher Hill, Marta Jorba, Fe
 
 [^sandler-2012]: Sandler, Wendy, 2012, “The Phonological Organization of Sign Languages: Sign Language Phonology”, *Language and Linguistics Compass*, 6(3): 162–182. doi:10.1002/lnc3.326
 
-[^schwitzgebel-2010]: Schwitzgebel, Eric, 2010 [2019], “Introspection”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/introspection/](https://plato.stanford.edu/archives/sum2014/entries/introspection/)>.
+[^schwitzgebel-2010]: Schwitzgebel, Eric, 2010 [2019], “Introspection”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/introspection/](../i/introspection.md)>.
 
 [^searle-1969]: Searle, John R., 1969, *Speech Acts: An Essay in the Philosophy of Language*, London: Cambridge University Press.
 
@@ -578,7 +575,7 @@ We thank Peter Carruthers, Christopher Gauker, Christopher Hill, Marta Jorba, Fe
 
 [^shoemaker-1994]: Shoemaker, Sydney, 1994, “Self-Knowledge and ‘Inner Sense’: Lecture I: The Object Perception Model”, *Philosophy and Phenomenological Research*, 54(2): 249–269. doi:10.2307/2108488
 
-[^siegel-2005]: Siegel, Susanna, 2005 [2021], “The Contents of Perception”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta, URL = <[https://plato.stanford.edu/archives/fall2021/entries/perception-contents/](https://plato.stanford.edu/archives/fall2021/entries/perception-contents/)>.
+[^siegel-2005]: Siegel, Susanna, 2005 [2021], “The Contents of Perception”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta, URL = <[https://plato.stanford.edu/archives/fall2021/entries/perception-contents/](../p/perception-contents.md)>.
 
 [^sollberger-2014]: Sollberger, Michael, 2014, “Making Sense of an Endorsement Model of Thought-Insertion”, *Mind & Language*, 29(5): 590–612. doi:10.1111/mila.12067
 

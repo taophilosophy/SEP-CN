@@ -2,7 +2,7 @@
 
 > （《heidegger》词条补充材料，源：plato.stanford.edu/entries/heidegger/other-beginning.html）
 
-#### Supplement to Martin Heidegger
+## Supplement to Martin Heidegger
 
 ## Heidegger and the Other Beginning (Dwelling and the Fourfold)
 
@@ -10,10 +10,10 @@ Much of Heidegger’s later work is concerned with “overcoming metaphysics” 
 
 The “other beginning” that Heidegger envisioned moves beyond metaphysics by retrieving possible modes of thinking and possible modes of human existence that were opened up in early Greek thought, but eclipsed by the development of western metaphysics. With this other beginning, Heidegger thought, we could grasp more clearly our true dignity as human beings: to be preservers and guardians of the disclosure of being. Heidegger’s effort to prepare for the overcoming of metaphysics thus involved the articulation of an ethos rooted in our relationship to being. To be human, Heidegger argues, is (1) to play a role in disclosing being, (2) to be capable of a plurality of different forms of life (i.e., understandings of being), and (3) to be a “dweller”—that is, to be defined by our particular relations to the entities that emerge in the local places we help disclose. Heidegger’s later work on human dwelling is an attempt to articulate a form of existence in which we move beyond metaphysics to realize “the dignity of responsibility” (GA73.1: 854)—responsibility, that is, for disclosing our local world and embracing the fundamental pluralism of human existence.
 
-- 1. The Other Beginning
-- 2. Human being as a discloser of being
-- 3. Dwelling
-- 4. The Fourfold
+* 1\. The Other Beginning
+* 2\. Human being as a discloser of being
+* 3\. Dwelling
+* 4\. The Fourfold
 
 ### 1. The Other Beginning
 
@@ -198,7 +198,6 @@ Heidegger’s account of poetic dwelling with the fourfold underwrites his criti
 In such a world, “the mutuality of the four ‘voices of destiny’ no longer rings out” (GA4: 178/202).
 
 Unlike technological resources, then, things in the heightened sense depend on an integrated nexus of the four regions in order to function. Such things make demands on us and, in the process, *condition* us, because we can only use them well—be at home with them, dwell in and amongst them—to the degree that we are ourselves adapted to that particular integration of the four. One danger of the technological age is that we are turning everything (things, earth, sky, our own mortality, divinities) into entities that cannot condition and thus cannot matter to us. The way to counteract the technological age, then, is to allow ourselves to be conditioned.
-
 
 ## Notes（原文脚注，引自主文）
 

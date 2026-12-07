@@ -2,7 +2,7 @@
 
 > （《idiolects》词条补充材料，源：plato.stanford.edu/entries/idiolects/appendix.html）
 
-#### Supplement to Idiolects
+## Supplement to Idiolects
 
 ## Appendix: Lewis’s Theory of Languages as Conventions
 

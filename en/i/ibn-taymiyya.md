@@ -1,4 +1,5 @@
 # Ibn Taymiyya
+
 **First published Wed May 22, 2024**
 
 *Hoover, Jon*
@@ -165,20 +166,16 @@ Like other post-classical Muslim jurists, Ibn Taymiyya sometimes overrides expli
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-taymiyya). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ibn-taymiyya/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ibn-taymiyya&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ibn-taymiyya/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-taymiyya" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-taymiyya/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-taymiyya&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ibn-taymiyya/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[By the Book: Ibn Taymiyya](https://www.historyofphilosophy.net/ibn-taymiyya)”, episode 181 (Islamic) podcast at the History of Philosophy without any gaps, posted 22 June 2014.
-- [Taymiyyan Studies resources](https://sites.google.com/site/jhoover363/taymiyyan-studies), by Jon Hoover, Department of Theology and Religious Studies, University of Nottingham.
+* “[By the Book: Ibn Taymiyya](https://www.historyofphilosophy.net/ibn-taymiyya)”, episode 181 (Islamic) podcast at the History of Philosophy without any gaps, posted 22 June 2014.
+* [Taymiyyan Studies resources](https://sites.google.com/site/jhoover363/taymiyyan-studies), by Jon Hoover, Department of Theology and Religious Studies, University of Nottingham.
 
 ## Related Entries
 
-al-Razi, Fakhr al-Din | Arabic and Islamic Philosophy, disciplines in: philosophy of religion | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Ibn Sina [Avicenna]: logic | Ibn Sina [Avicenna]: metaphysics
+[al-Razi, Fakhr al-Din](../a/al-din-al-razi.md) | [Arabic and Islamic Philosophy, disciplines in: philosophy of religion](../a/arabic-islamic-religion.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Ibn Sina \[Avicenna\]: logic](../i/ibn-sina-logic.md) | [Ibn Sina \[Avicenna\]: metaphysics](../i/ibn-sina-metaphysics.md)
 
 [^al-rāzī-2011]: Al-Rāzī, Fakhr al-Dīn, *Taʾsīs al-taqdīs*, Anas Muḥammad ʿAdnān al-Sharafāwī and Aḥmad Muḥammad Khayr al-Khaṭīb (eds.), Damascus: Dār nūr al-ṣabāḥ, 2011.
 

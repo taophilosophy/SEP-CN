@@ -1,4 +1,5 @@
 # Indexicals
+
 **First published Fri Sep 14, 2001; substantive revision Thu Sep 3, 2026**
 
 *Braun, David, Radulescu, Alexandru*
@@ -25,27 +26,27 @@ Some of the expressions in the earlier list of indexicals have both indexical an
 
 The pronouns in (1)–(2) would typically be used as indexicals in utterances of (1)–(2) that are accompanied by pointing gestures.
 
-- (1) He was born in Detroit. [Pointing at John]
-- (2) Her paper was published. [Pointing at Mary]
+* (1) He was born in Detroit. [Pointing at John]
+* (2) Her paper was published. [Pointing at Mary]
 
 When used demonstratively, the extensions and contents of ‘he’, ‘her’, and sentences (1) and (2) can vary from context to context, depending in some way on the speaker’s demonstrations or referential intentions or other contextual factors.
 
 By contrast, the occurrence of ‘he’ and ‘her’ in (3) and (4), on the relevant ways of understanding them, function like occurrences of variables bound by quantifier phrases.
 
-- (3) Every young boy thinks that he will go to school.
-- (4) Every young girl rode her bike.
+* (3) Every young boy thinks that he will go to school.
+* (4) Every young girl rode her bike.
 
 Consequently, we could reasonably symbolize (3) and (4) with (5) and (6) below.
 
-- (5) (Every $x: x$ is a young boy) *x* thinks that *x* will go to school.
-- (6) (Every $x: x$ is a young girl) *x* rode *x*’s bike.
+* (5) (Every $x: x$ is a young boy) *x* thinks that *x* will go to school.
+* (6) (Every $x: x$ is a young girl) *x* rode *x*’s bike.
 
 The contents of (5) and (6) do not vary from context to context (or at least do not do so in virtue of the occurrences of the pronouns).
 
-Finally, these same pronouns are also sometimes used as *unbound anaphors*. That is, some occurrences seem not to be used demonstratively, and not to be within the scope of prior explicit quantifier phrases or other binding linguistic expressions, and yet seem to depend for their interpretation on prior occurrences of linguistic expressions. (See the entries on anaphora and discourse representation theory.) For example, ‘he’ appears to be used as an unbound anaphor in discourse (7) and ‘she’ seems to be so used in (8).
+Finally, these same pronouns are also sometimes used as *unbound anaphors*. That is, some occurrences seem not to be used demonstratively, and not to be within the scope of prior explicit quantifier phrases or other binding linguistic expressions, and yet seem to depend for their interpretation on prior occurrences of linguistic expressions. (See the entries on [anaphora](../a/anaphora.md) and [discourse representation theory](../d/discourse-representation-theory.md).) For example, ‘he’ appears to be used as an unbound anaphor in discourse (7) and ‘she’ seems to be so used in (8).
 
-- (7) Johnny was riding a bike. He was having a good time.
-- (8) A woman came to my office today. She worked for Gigantic Academic Press. She tried to persuade me to adopt their logic book.
+* (7) Johnny was riding a bike. He was having a good time.
+* (8) A woman came to my office today. She worked for Gigantic Academic Press. She tried to persuade me to adopt their logic book.
 
 These three uses of pronouns seem quite different. Consequently, Kaplan (1989b, p. 572) sometimes says that ‘he’ is lexically ambiguous, and that the demonstrative ‘he’ and the anaphoric ‘he’ are homonymous expressions (Kaplan 1989b, p. 593)[^kaplan-1989b]. Most theorists, however, do not hold that these pronouns are ambiguous or that these uses involve distinct homonymous words. Many theorists who work on demonstratives and anaphora emphasize their similarities to variables. For demonstratives and variables, see Heim and Kratzer 1998, chapter 9; for anaphora and variables, see Kamp and Reyle 1993, Chierchia 1992, and Salmon 2006. For related discussion, see Partee (1989)[^partee-1989], Condoravdi and Gawron (1996), and Neale (2005)[^neale-2005].
 
@@ -75,7 +76,7 @@ Another family of views appeals to the notion of salience: the referent of a dem
 
 Another type of view, conventionalism, claims that demonstratives need nothing extra-linguistic in order to secure a referent (Stojnić et al. 2013, 2017, Stojnić 2021)[^stojnić-2021][^stojnić-2013][^stojnić-2017]. The key move here is to enlarge what counts as a linguistic feature. We start from the observation that some sequences of sentences can be interpreted in several ways, depending on the discourse relation between them:
 
-- (9) Phil tickled Stanley. Liz poked him.
+* (9) Phil tickled Stanley. Liz poked him.
 
 ‘Him’ can be interpreted as picking out Stanley, in which case we are taking the second sentence as describing a parallel situation to the first one. Or ‘him’ can be interpreted as referring to Phil, in which case the sequence is interpreted as an event-result one (e.g. Liz poked Phil because he tickled Stanley). Suppose we include these discourse relations as part of the input for the semantics. Using the notion of discourse coherence developed in Kehler 2002, conventionalism claims that in any discourse there are stacks of prominent objects (e.g. one for the subject position and another one for the object position). Linguistic prominence, they claim, is a feature encoded in the grammar, and rising and falling in prominence happens only via intra-linguistic means. In order to make this last claim work, objectivism counts demonstrations as linguistic expressions, since pointing at an object can raise it into the top prominent position. A central argument here is that demonstrating is done differently in different parts of the world, and thus a conventionalized action, on a par with other kinds of language use. And for this to work, conventionalism needs to hold that demonstrations have their referent essentially: when a demonstration makes it into a discourse, its referent automatically comes with it.
 
@@ -103,11 +104,11 @@ A semantic theory that says that an expression is context-sensitive, or is an in
 
 *Adjectives and Nouns that Optionally Take Complements* Paradigm examples of adjectives of this sort are ‘ready’, ‘late’, ‘relevant’, ‘local’, and ‘eligible’, and paradigm examples of nouns of this sort are ‘neighbor’ and ‘enemy’. A speaker who utters ‘Tipper is ready’ typically means that Tipper is ready for *X*, where *X* is some event or activity the speaker has in mind. In one context, a speaker might mean that Tipper is ready to work; in another context, he might mean that Tipper is ready for a certain party. Therefore, some theorists hold that ‘ready’ is context-sensitive. Somewhat similarly, a speaker who utters ‘Smith is a neighbor’ may mean that Smith is a neighbor of his (the speaker’s) or that Smith is a neighbor of someone else (say, Jones). Again, it may be claimed that ‘neighbor’ is context-sensitive. See Partee 1989, Condoravdi and Gawron 1996, Bach 2005, Gauker 2012.
 
-‘*Know*’ Speakers in some contexts may judge that the sentence ‘John knows that the bank will be open on Saturday’ is true. Speakers in other contexts who are aware of the same facts about John may, at the same time, judge that this same sentence is false. Consequently some philosophers hold that ‘know’ has different contents in different contexts, depending on the standards of justification that speakers of the context take for granted, or depending on the epistemic alternatives that are salient to the speakers of that context. See Cohen 1988, DeRose 1995, Lewis 1996, and the entry on epistemic contextualism.
+‘*Know*’ Speakers in some contexts may judge that the sentence ‘John knows that the bank will be open on Saturday’ is true. Speakers in other contexts who are aware of the same facts about John may, at the same time, judge that this same sentence is false. Consequently some philosophers hold that ‘know’ has different contents in different contexts, depending on the standards of justification that speakers of the context take for granted, or depending on the epistemic alternatives that are salient to the speakers of that context. See Cohen 1988, DeRose 1995, Lewis 1996, and the entry on [epistemic contextualism](../c/contextualism-epistemology.md).
 
 *Quantifier phrases* Examples of *quantifiers* are ‘every’, ‘all’, ‘some’, ‘no’, ‘most’, ‘many’, and ‘few’. *Quantifier phrases* are (roughly) noun phrases or determiner phrases that include both a quantifier and a common noun or noun phrase, for example, ‘every student’, ‘some dog’, and ‘no black cats’. Two speakers who utter the same sentence containing a quantifier phrase may mean different things. If Smith is teaching a class of first-graders and utters ‘Every student has a pencil’, he means something like *every student in Smith’s first-grade class has a pencil*’. If Jones is proctoring a multiple-choice exam in a large college course, and utters that same sentence, then she means something like *every student taking exam E has a pencil*, where *E* is the relevant exam. This phenomenon is often called *quantifier-domain restriction*. Some theorists propose to explain this variation by hypothesizing that quantifier phrases are context-sensitive. See von Fintel 1994, Stanley and Szabo 2000.
 
-Theorists have proposed contextualist theories for many other expressions, including: Conditionals (Lewis 1973, Kratzer 2012, and the entry on conditionals)[^kratzer-2012][^lewis-1973]; deontic terms, such as ‘ought’ and ‘should’ (Lewis 1973, Kratzer 2012, Portner 2009)[^kratzer-2012][^lewis-1973][^portner-2009]; perspectival expressions, such as ‘come’, ‘go’, ‘left’, ‘right’, and ‘behind’ (Lewis 1979b)[^lewis-1979b]; weather predicates, such as ‘rain’ and ‘hot’ (see Sennett 2008 for an overview)[^sennett-2008]; propositional attitude verbs, such as ‘believe’ (Richard 1990, and the entry on propositional attitude reports)[^richard-1990]; common nouns, such as ‘student’ and ‘table’ (Stanley and Szabo 2000)[^stanley-2000]; and vague expressions, which include nearly all expressions in natural languages (Raffman 1996, Soames 1999, Fara 2000, and the entry on vagueness)[^fara-2000][^raffman-1996][^soames-1999].
+Theorists have proposed contextualist theories for many other expressions, including: Conditionals (Lewis 1973, Kratzer 2012, and the entry on [conditionals](../c/conditionals.md)); deontic terms, such as ‘ought’ and ‘should’ (Lewis 1973, Kratzer 2012, Portner 2009)[^kratzer-2012][^lewis-1973][^portner-2009]; perspectival expressions, such as ‘come’, ‘go’, ‘left’, ‘right’, and ‘behind’ (Lewis 1979b)[^lewis-1979b]; weather predicates, such as ‘rain’ and ‘hot’ (see Sennett 2008 for an overview)[^sennett-2008]; propositional attitude verbs, such as ‘believe’ (Richard 1990, and the entry on [propositional attitude reports](../p/prop-attitude-reports.md)); common nouns, such as ‘student’ and ‘table’ (Stanley and Szabo 2000)[^stanley-2000]; and vague expressions, which include nearly all expressions in natural languages (Raffman 1996, Soames 1999, Fara 2000, and the entry on [vagueness](../v/vagueness.md)).
 
 If the above expressions are indexicals, then their contents seem to depend (at least in part) on speakers’ intentions. They are not, however, appropriately called ‘true demonstratives’, for pointing gestures seem completely irrelevant to fixing their contents and references. Perry’s term ‘discretionary indexical’ would be more apt.
 
@@ -135,8 +136,8 @@ Sentences that contain paradigm indexicals pass these tests. But some opponents 
 
 Another test for context-sensitivity uses attitude ascriptions (Cappelen and Lepore 2005)[^cappelen-2005]. Paradigmatic indexicals behave differently from non-indexicals in attitude ascriptions. Consider the following utterances.
 
-- (10) Smith: “Mary is a philosopher.” Jones: “Smith said that Mary is a philosopher.”
-- (11) Smith: “I am hungry.” Jones: “Smith said that I am hungry.”
+* (10) Smith: “Mary is a philosopher.” Jones: “Smith said that Mary is a philosopher.”
+* (11) Smith: “I am hungry.” Jones: “Smith said that I am hungry.”
 
 Jones *disquotes* Smith in both of these cases: that is, Jones utters a says-that ascription whose embedded clause contains the very sentence that Smith utters. But Jones’s says-ascription in (10) is true (in Jones’s context), whereas Jones’s says-ascriptions in (10) is false (in Jones’s context). So, disquotation can fail when the subject of the ascription utters a context-sensitive sentence. Thus, Cappelen and Lepore propose roughly the following test for context-sensitivity.
 
@@ -152,7 +153,7 @@ As mentioned above, Kaplan’s theory of indexicals is highly influential and se
 
 Let us consider again an example that can motivate Kaplan’s theory.
 
-- (12) Mary: “I am a philosopher.” John: “I am a philosopher.”
+* (12) Mary: “I am a philosopher.” John: “I am a philosopher.”
 
 Mary and John utter the same unambiguous sentence, yet they say different things, for Mary says that she is a philosopher whereas John says that he is a philosopher. Moreover, we can imagine that Mary is a philosopher and John is not, so *what Mary says* is true whereas *what John says* is false. In view of these considerations, Kaplan (1989a)[^kaplan-1989a] proposes a distinction between two kinds of meaning, *character* and *content*. The sentence ‘I am a philosopher’ has a single character, but has different contents with respect to different contexts. Kaplan usually identifies character with linguistic meaning, which is a kind of meaning fixed by linguistic convention.
 
@@ -160,7 +161,7 @@ Mary and John utter the same unambiguous sentence, yet they say different things
 
 On Kaplan’s (1989a)[^kaplan-1989a] theory, indexicals have contents *in*, or *with respect to*, *contexts*. Each context has associated with it at least an agent, time, location, and possible world. The content of ‘I’ with respect to a context *c* is the agent of *c*. The content of ‘here’ is the location of *c*. The content of ‘now’ is the time of *c*. The content of ‘actually’ is (roughly) the property of being the case (being true) with respect to the world of *c*.
 
-Kaplan extends his theory of content to linguistic expressions in general, both simple and complex. On his view, the content of a predicate, with respect to a context, is a property or relation. The content of a sentence, with respect to a context, is a *structured proposition*, that is, a proposition with a constituent structure whose ultimate constituents are individual, properties, and relations. (See the entry on structured propositions.) The content of a sentence *S* with respect to a context *c* has, as its ultimate constituents, the contents of (roughly) the words in *S* with respect to *c*.
+Kaplan extends his theory of content to linguistic expressions in general, both simple and complex. On his view, the content of a predicate, with respect to a context, is a property or relation. The content of a sentence, with respect to a context, is a *structured proposition*, that is, a proposition with a constituent structure whose ultimate constituents are individual, properties, and relations. (See the entry on [structured propositions](../p/propositions-structured.md).) The content of a sentence *S* with respect to a context *c* has, as its ultimate constituents, the contents of (roughly) the words in *S* with respect to *c*.
 
 To illustrate, consider the sentence ‘I am a philosopher’. Suppose that the agent of context $c_1$ is Mary. Then the content of ‘I’ in $c_1$ is Mary herself, while the content of ‘is a philosopher’ in $c_1$ is the property of being a philosopher. The content of the whole sentence, in $c_1$, is a proposition whose constituents are just those two items. We can represent this proposition with the ordered pair $\langle \text{Mary},$ $\text{being a philosopher} \rangle$. A structured proposition which, like the preceding one, has an individual as a constituent, is a *singular proposition*. The content of ‘I’ with respect to another context $c_2$, in which John is the agent, is John, and the content of ‘I am a philosopher’ in $c_2$ is the singular proposition $\langle \text{John},$ $\text{being a philosopher} \rangle$.
 
@@ -188,7 +189,7 @@ Two expressions may have different contents in *c* and yet have the same intensi
 
 Kaplan contemplates two ways of extending his theory to true demonstratives. In his 1989a, he uses *dthat-terms* to do so. A dthat-term is a term of the form “dthat[*t*]”, where *t* is a singular term, such as a definite description or proper name. The content of ‘dthat[*t*]’ in a context *c* is the object to which the term *t* refers in *c*. For example, the content of ‘dthat[the dog I see now]’, in a context *c*, is Fido iff: there is exactly one dog in the world of *c* whom the agent of *c* sees at the time of *c* in the world of *c*, and that dog is Fido. Kaplan (1989a)[^kaplan-1989a] uses dthat-terms to represent the demonstrative ‘that’ together with a type of demonstration. Kaplan holds that a type of demonstration presents a demonstratum in a particular way, and a definite description (that may contain indexicals) can capture the way in which the demonstration presents the demonstratum. Thus, Kaplan (1989a)[^kaplan-1989a] might use the dthat-term ‘dthat[the dog I see to my left]’ to represent Mary’s use of the word ‘that’ together with the type of demonstration that she uses to present a dog to her left. If Mary utters ‘That is larger than that’ while pointing first to a dog to her left and then to a dog to her right, then Kaplan might use the formal sentence (13) to represent Mary’s sentence-plus-demonstrations.
 
-- (13) Dthat[the dog I see to my left] is larger than dthat[the dog I see to my right].
+* (13) Dthat[the dog I see to my left] is larger than dthat[the dog I see to my right].
 
 If *c* is a context in which the agent of *c* sees Fido to her left and Rover to her right, then the content in *c* of the first dthat-term is Fido and the content of the second dthat-term in *c* is Rover. Kaplan anticipates treating other true demonstratives, such as ‘you’, in similar ways. (For critical discussion, see Salmon 2002.)[^salmon-2002]
 
@@ -256,9 +257,9 @@ For further criticisms of Kaplan’s theory (other than those that will emerge b
 
 Castañeda (1966, 1967)[^castañeda-1966][^castañeda-1967] argues that ‘he himself’ and ‘she herself’ can be used to ascribe first-person indexical beliefs and cannot be used to ascribe beliefs that are not first-person indexical. Consider again the messy shopper, and let $t_0$ be the time at which John first utters ‘He is making a mess’. Castañeda would hold that ascription (19) is true but ascription (20) is false.
 
-- (18) John [at $t_0$]: “He is making a mess.”
-- (19) John believed at $t_0$ that he was making a mess.
-- (20) John believed at $t_0$ that he himself was making a mess.
+* (18) John [at $t_0$]: “He is making a mess.”
+* (19) John believed at $t_0$ that he was making a mess.
+* (20) John believed at $t_0$ that he himself was making a mess.
 
 Castañeda uses the term *quasi-indicator* for expressions such as ‘he himself’ and ‘she herself’ that he claims can be used to ascribe (only) indexical beliefs that the subject would express with a first-person pronoun such as ‘I’. Castañeda uses ‘he\*’ and ‘she\*’ as abbreviations for ‘he himself’ and ‘she herself’.
 
@@ -266,8 +267,8 @@ Perry (2000, Chapter 5) argues that belief attributions containing ‘he himself
 
 There are other attitude ascriptions that do not contain ‘he himself’ or ‘she herself’, but which also seem to require, or at least strongly suggest, that their subjects have first-person attitudes. Suppose that John is in a pizza parlor, and observes a customer in a mirror who appears to be too thin to be healthy. John points at him in the mirror and sincerely utters ‘I want him to eat a large slice of pizza’. John, however, is not feeling hungry, and so he says ‘I do not want to eat a large slice of pizza’. In fact, however, the person that John sees in the mirror is himself. Attribution (21) seems to be true in this situation, whereas attribution (22) seems to be false.
 
-- (21) John wants him to eat a large slice of pizza [pointing at John in the mirror].
-- (22) John wants to eat a slice of pizza.
+* (21) John wants him to eat a large slice of pizza [pointing at John in the mirror].
+* (22) John wants to eat a slice of pizza.
 
 Some theorists would claim that (22) is true only if John has a first-person desire, that is, a desire that he would naturally express with ‘I want to eat a large slice of pizza’. Some of these theorists would attribute the seemingly mandatory first-person reading of (22) to the presence of a silent, pronoun-like expression that serves as a subject for the embedded infinitival phrase ‘to eat a slice of pizza’. This sort of pronominal expression is often called ‘PRO’. For discussion, see Dowty 1985, Chierchia 1989, and Cappelen and Dever 2013.
 
@@ -279,27 +280,27 @@ Singular-term theories of complex demonstratives must deal with two major issues
 
 The arguments for and against these views are complicated. To take one example: intermediate theorists might claim that (23) is false in some contexts, and argue that this is incompatible with maximal theories.
 
-- (23) It is a necessary truth that if that philosopher exists, then something is a philosopher.
+* (23) It is a necessary truth that if that philosopher exists, then something is a philosopher.
 
 But maximal theorists, if they agree with this judgment about (22), can add rigidifying devices, such as ‘actually’, to obtain this result.
 
 Taylor (1981), King (2001)[^king-2001], and Neale (2004)[^neale-2004] endorse quantificational theories of complex demonstratives. For example, on King’s view, the content of (24), in some contexts in which the agent perceives Mary and believes Mary to be a philosopher, is necessarily equivalent to the content of (25) in that same context (assuming that definite descriptions are quantifier phrases, not singular terms).
 
-- (24) That philosopher was born in Boise.
-- (25) The individual that is actually a philosopher and is identical with Mary was born in Boise.
+* (24) That philosopher was born in Boise.
+* (25) The individual that is actually a philosopher and is identical with Mary was born in Boise.
 
 The arguments for and against singular-term theories and quantifier phrase theories are (again) complicated. For example, King argues that intermediate singular-term theories of complex demonstratives have difficulties dealing with cases of quantifying into complex demonstratives, as in examples like (26) below.
 
-- (26) Every university professor cherishes that first publication of hers.
+* (26) Every university professor cherishes that first publication of hers.
 
 Borg (2000)[^borg-2000], Lepore and Johnson (2002), Salmon (2002)[^salmon-2002], and Braun (2008)[^braun-2008] respond to King’s argument, and criticize his view. King defends his argument, and his view, in King 2008a and 2008b. See Lepore and Ludwig 2000, Dever 2001, Roberts 2002, and Elbourne 2008 for views of complex demonstratives that do not fit easily into the above classification scheme.
 
 One reaction to (26) is to claim that complex demonstratives are just definite descriptions, perhaps with some special features to account for the difference between seemingly singular and seemingly quantificational uses. This claim has the problem that there are sentences where the complex demonstrative cannot be exchanged for a definite description (27–28), where other very similar sentences do allow it (29–30) (see Wolter 2006, 2006, 2009; Nowak 2021)[^nowak-2021][^nowak-2021-2][^wolter-2006][^wolter-2009]:
 
-- (27) The author of *Waverley* also wrote *Ivanhoe*.
-- (28) #That author of *Waverley* also wrote *Ivanhoe*.
-- (29) The guy who wrote *Waverley* also wrote *Ivanhoe*.
-- (30) That guy who wrote *Waverley* also wrote *Ivanhoe*.
+* (27) The author of *Waverley* also wrote *Ivanhoe*.
+* (28) #That author of *Waverley* also wrote *Ivanhoe*.
+* (29) The guy who wrote *Waverley* also wrote *Ivanhoe*.
+* (30) That guy who wrote *Waverley* also wrote *Ivanhoe*.
 
 Nowak argues that these pairs of sentences also pose problems for hidden-argument views like King’s, because those views cannot explain why (30) is acceptable, but (28) is not.
 
@@ -307,13 +308,13 @@ Nowak argues that these pairs of sentences also pose problems for hidden-argumen
 
 Multiple occurrences of demonstratives present difficulties for some theories. Sentence (31) below contains multiple occurrences of the demonstrative ‘that’.
 
-- (31) That is not identical with that.
+* (31) That is not identical with that.
 
 In the right circumstances, a speaker could use (31) to assert a true proposition. This strongly suggests that (31) is true in some contexts. But ‘that’ is unambiguous, and so has a single linguistic meaning. If linguistic meaning determines reference in a context (in the way that Kaplan’s characters do), then all occurrences of ‘that’ in (31) have the same reference with respect to any given context. So, (31) should be false in all contexts.
 
 Kaplan’s theories of true demonstratives allow sentences that resemble (31) to be false in some contexts, but at the cost of attributing a type of ambiguity to ‘that’. For example, on his later indexical theory of demonstratives, some formal analogs of (31), such as (32), are true in contexts in which the first demonstratum of the context is distinct from the second.
 
-- (32) That₁ is not identical with that₂.
+* (32) That₁ is not identical with that₂.
 
 But on this theory each subscripted ‘that’ has a different character. So this theory does not identify a reasonable candidate for the single linguistic meaning of the unsubscripted English word ‘that’. This may be why Kaplan (1989b)[^kaplan-1989b] speaks of the “exotic ambiguity” of demonstratives.
 
@@ -341,11 +342,7 @@ Deferred utterance views face some challenges. The simplest one is that they nee
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=indexicals). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/indexicals/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=indexicals&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/indexicals/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=indexicals" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/indexicals/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=indexicals&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/indexicals/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -353,7 +350,7 @@ Deferred utterance views face some challenges. The simplest one is that they nee
 
 ## Related Entries
 
-anaphora | contextualism, epistemic | discourse representation theory | Frege, Gottlob | names | propositional attitude reports | propositions: singular | propositions: structured | reference | rigid designators | self-locating beliefs
+[anaphora](../a/anaphora.md) | [contextualism, epistemic](../c/contextualism-epistemology.md) | [discourse representation theory](../d/discourse-representation-theory.md) | [Frege, Gottlob](../f/frege.md) | [names](../n/names.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [propositions: singular](../p/propositions-singular.md) | [propositions: structured](../p/propositions-structured.md) | [reference](../r/reference.md) | [rigid designators](../r/rigid-designators.md) | [self-locating beliefs](../s/self-locating-beliefs.md)
 
 [^almog-1989]: Almog, J., Perry, J. and Wettstein, H., 1989. *Themes from Kaplan*, Oxford: Oxford University Press.
 

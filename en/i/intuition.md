@@ -1,4 +1,5 @@
 # Intuition
+
 **First published Tue Dec 4, 2012; substantive revision Fri Aug 23, 2024**
 
 *Pust, Joel*
@@ -545,19 +546,15 @@ The third is the exact import of self-defeat. As many skeptical arguments agains
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuition). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/intuition/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=intuition&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/intuition/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuition" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intuition/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intuition&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intuition/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [PhilPapers “Intuition” Category](http://www.philpapers.org/browse/intuition/)
+* [PhilPapers “Intuition” Category](http://www.philpapers.org/browse/intuition/)
 
 ## Related Entries
 
-*a priori* justification and knowledge | experimental moral philosophy | justification, epistemic: foundationalist theories of | mathematics, philosophy of: indispensability arguments in the | morality: and evolutionary biology | reflective equilibrium | reliabilist epistemology | thought experiments
+[*a priori* justification and knowledge](../a/apriori.md) | [experimental moral philosophy](../e/experimental-moral.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [mathematics, philosophy of: indispensability arguments in the](../m/mathphil-indis.md) | [morality: and evolutionary biology](../m/morality-biology.md) | [reflective equilibrium](../r/reflective-equilibrium.md) | [reliabilist epistemology](../r/reliabilism.md) | [thought experiments](../t/thought-experiment.md)
 
 ### Acknowledgments
 

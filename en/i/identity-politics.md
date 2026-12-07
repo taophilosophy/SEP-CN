@@ -1,4 +1,5 @@
 # Identity Politics
+
 **First published Tue Jul 16, 2002; substantive revision Fri Nov 1, 2024**
 
 *Heyes, Cressida*
@@ -79,21 +80,17 @@ Increasingly, this long list of confounding variables for identity political tho
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=identity-politics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/identity-politics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=identity-politics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/identity-politics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=identity-politics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/identity-politics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=identity-politics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/identity-politics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Beauchamp, Zack, 2020, “[Identity Politics isn’t Hurting Liberalism. It’s Saving It](https://www.vox.com/2020/2/20/20954059/liberalism-identity-politics-defense),” article at vox.com, 20 Febaruary 2020.
-- Kimberlé Crenshaw, 2016, “[The Urgency of Intersectionality](https://www.youtube.com/watch?v=akOe5-UsQ2o),” TED Talk on youtube.com.
-- Remnick, David, 2017, “[A Conversation with Mark Lilla on His Critique of Identity Politics](https://www.newyorker.com/news/news-desk/a-conversation-with-mark-lilla-on-his-critique-of-identity-politics),” *The New Yorker*, August 25, 2017.
+* Beauchamp, Zack, 2020, “[Identity Politics isn’t Hurting Liberalism. It’s Saving It](https://www.vox.com/2020/2/20/20954059/liberalism-identity-politics-defense),” article at vox.com, 20 Febaruary 2020.
+* Kimberlé Crenshaw, 2016, “[The Urgency of Intersectionality](https://www.youtube.com/watch?v=akOe5-UsQ2o),” TED Talk on youtube.com.
+* Remnick, David, 2017, “[A Conversation with Mark Lilla on His Critique of Identity Politics](https://www.newyorker.com/news/news-desk/a-conversation-with-mark-lilla-on-his-critique-of-identity-politics),” *The New Yorker*, August 25, 2017.
 
 ## Related Entries
 
-civil rights | disability: critical disability theory | discrimination | feminist philosophy | feminist philosophy, topics: perspectives on power | feminist philosophy, topics: perspectives on the self | feminist philosophy, topics: perspectives on trans issues | homosexuality | identity | liberalism | Marxism, analytical | multiculturalism | race | rights: group
+[civil rights](../c/civil-rights.md) | [disability: critical disability theory](../d/disability-critical.md) | [discrimination](../d/discrimination.md) | [feminist philosophy](../f/feminist-philosophy.md) | [feminist philosophy, topics: perspectives on power](../f/feminist-power.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [feminist philosophy, topics: perspectives on trans issues](../f/feminism-trans.md) | [homosexuality](../h/homosexuality.md) | [identity](../i/identity.md) | [liberalism](../l/liberalism.md) | [Marxism, analytical](../m/marxism-analytical.md) | [multiculturalism](../m/multiculturalism.md) | [race](../r/race.md) | [rights: group](../r/rights-group.md)
 
 ### Acknowledgments
 
@@ -119,7 +116,7 @@ The author would like to thank Joshua Ayer, who provided research assistance for
 
 [^bennett-2009]: Bennett, Jane, 2009, *Vibrant Matter: A Political Ecology of Things*, Durham, NC: Duke University Press.
 
-[^bettcher-2014]: Bettcher, Talia, 2014, “Feminist Perspectives on Trans Issues,” *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/feminism-trans/](https://plato.stanford.edu/archives/spr2014/entries/feminism-trans/)>.
+[^bettcher-2014]: Bettcher, Talia, 2014, “Feminist Perspectives on Trans Issues,” *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/feminism-trans/](../f/feminism-trans.md)>.
 
 [^bhambra-2010]: Bhambra, Gurminder K. and Victoria Margree, 2010, “Identity Politics and the Need for a ‘Tomorrow’,” *Economic and Political Weekly*, 45(15): 59–66.
 

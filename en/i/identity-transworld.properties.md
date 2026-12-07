@@ -2,7 +2,7 @@
 
 > （《identity-transworld》词条补充材料，源：plato.stanford.edu/entries/identity-transworld/properties.html）
 
-#### Supplement to Transworld Identity
+## Supplement to Transworld Identity
 
 ## Transworld Identity of Properties
 

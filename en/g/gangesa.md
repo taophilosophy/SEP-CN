@@ -1,4 +1,5 @@
 # Gaṅgeśa
+
 **First published Thu Jun 18, 2020; substantive revision Tue Jun 4, 2024**
 
 *Phillips, Stephen*
@@ -116,7 +117,7 @@ Considering the development of logic in the West, it important to keep in mind t
 A set of logical terms is standard across Nyāya and most of the other classical schools, and Gaṅgeśa both uses them and provides his own precise definitions:
 
 > | *pakṣa* | (*a*) inferential subject; a mountain in a stock example |
-> | --- | --- |
+> | ------- | -------------------------------------------------------- |
 > | *sādhana* | ($H$) prover (‘*hetu*’ is a synonym); smokiness |
 > | *sādhya* | ($S$) probandum, the property to be proved; fieriness |
 > | *vyāpti* | $\forall x (Hx \to Sx)$ inference-grounding pervasion; “Wherever smoke, there fire” |
@@ -134,7 +135,7 @@ A stock example of an inference:
 Gaṅgeśa devotes several long sections of the chapter to issues surrounding the inductive support that inferential knowledge presumes, a basis for the proper formation of the inference-informing *saṃskāra* or “mental disposition” responsible for a subject’s being able to remember (in a crucial mental event called “reflection,” *parāmarśa*) a *vyāpti* or inclusion of all things $H$ as also things $S$. This is the “example.”
 
 > | *dṛṣṭānta* | $Hb,Sb$ & $\neg Hc, \neg Sc$ pervasion-supportive example, a location known to possess both the prover and the probandum (a fiery kitchen hearth); also, a known absence of the prover where there is a known absence of the probandum. |
-> | --- | --- |
+> | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 Inference-grounding “pervasions,” *vyāpti*, are of different sorts, but they all obtain in nature, such as that between smokiness and fieriness. Gaṅgeśa and all Naiyāyikas are much occupied with pervasions, their nature and how they are known.
 
@@ -327,20 +328,16 @@ About the principles of transference, he has little to say other than to point t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gangesa). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/gangesa/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=gangesa&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/gangesa/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=gangesa" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/gangesa/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=gangesa&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/gangesa/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Göttingen Register of Electronic Texts in Indian Languages](http://gretil.sub.uni-goettingen.de/gretil.html).
-- [Sanskritdictionary.com](http://sanskritdictionary.com/).
+* [Göttingen Register of Electronic Texts in Indian Languages](http://gretil.sub.uni-goettingen.de/gretil.html).
+* [Sanskritdictionary.com](http://sanskritdictionary.com/).
 
 ## Related Entries
 
-Early Modern India, analytic philosophy in | Indian Philosophy (Classical): epistemology | Indian Philosophy (Classical): language and testimony | Indian Philosophy (Classical): logic | Indian Philosophy (Classical): naturalism | Indian Philosophy (Classical): perceptual experience and concepts
+[Early Modern India, analytic philosophy in](../e/early-modern-india.md) | [Indian Philosophy (Classical): epistemology](../e/epistemology-india.md) | [Indian Philosophy (Classical): language and testimony](../l/language-india.md) | [Indian Philosophy (Classical): logic](../l/logic-india.md) | [Indian Philosophy (Classical): naturalism](../n/naturalism-india.md) | [Indian Philosophy (Classical): perceptual experience and concepts](../p/perception-india.md)
 
 [^tattva-cintā-maṇi-2020]: *Tattva-cintā-maṇi*, (“*Jewel*”), translated by S. Phillips, *Jewel of Reflection on the Truth about Epistemology*. 3 volumes, London: Bloomsbury, 2020.
 

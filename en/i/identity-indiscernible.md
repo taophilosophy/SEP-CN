@@ -1,4 +1,5 @@
 # The Identity of Indiscernibles
+
 **First published Wed Jun 4, 2025**
 
 *Rodriguez-Pereyra, Gonzalo*
@@ -161,11 +162,7 @@ Obviously, this puzzle does not affect those who think identity is ungrounded, f
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=identity-indiscernible). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/identity-indiscernible/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=identity-indiscernible&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/identity-indiscernible/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=identity-indiscernible" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/identity-indiscernible/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=identity-indiscernible&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/identity-indiscernible/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -173,7 +170,7 @@ Obviously, this puzzle does not affect those who think identity is ungrounded, f
 
 ## Related Entries
 
-Bolzano, Bernard | Clarke, Samuel | Leibniz, Gottfried Wilhelm | Leibniz, Gottfried Wilhelm: philosophy of physics | possible worlds | principle of sufficient reason | properties | tropes
+[Bolzano, Bernard](../b/bolzano.md) | [Clarke, Samuel](../c/clarke.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leibniz, Gottfried Wilhelm: philosophy of physics](../l/leibniz-physics.md) | [possible worlds](../p/possible-worlds.md) | [principle of sufficient reason](../s/sufficient-reason.md) | [properties](../p/properties.md) | [tropes](../t/tropes.md)
 
 [^adams-1979]: Adams, Robert Merrihew, 1979, “Primitive Thisness and Primitive Identity”, *The Journal of Philosophy*, 76(1): 5–26. doi:10.2307/2025812
 
@@ -201,7 +198,7 @@ Bolzano, Bernard | Clarke, Samuel | Leibniz, Gottfried Wilhelm | Leibniz, Gottfr
 
 [^cowling-2015a]: Cowling, Sam, 2015a, “Non-Qualitative Properties”, *Erkenntnis*, 80(2): 275–301. doi:10.1007/s10670-014-9626-9
 
-[^cowling-2015b]: –––, 2015b [2023], “Haecceitism”, *The Stanford Encyclopedia of Philosophy* (Spring 2023 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2023/entries/haecceitism/](https://plato.stanford.edu/archives/spr2023/entries/haecceitism/)>.
+[^cowling-2015b]: –––, 2015b [2023], “Haecceitism”, *The Stanford Encyclopedia of Philosophy* (Spring 2023 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2023/entries/haecceitism/](../h/haecceitism.md)>.
 
 [^de-2012]: De Clercq, Rafael, 2012, “On Some Putative Graph-Theoretic Counterexamples to the Principle of the Identity of Indiscernibles”, *Synthese*, 187(2): 661–672. doi:10.1007/s11229-010-9867-3
 
@@ -215,7 +212,7 @@ Bolzano, Bernard | Clarke, Samuel | Leibniz, Gottfried Wilhelm | Leibniz, Gottfr
 
 [^erdrich-2020]: Erdrich, Nicolas, 2020, “Répliques, Doubles et Coïncidents Purs. Trois Régimes d’indiscernables”, *Philosophia Scientae*, 24(2): 29–52. doi:10.4000/philosophiascientiae.2241
 
-[^falguera-2021]: Falguera, José L., Concha Martínez-Vidal, and Gideon Rosen, 2021 [2022], “Abstract Objects”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/abstract-objects/](https://plato.stanford.edu/archives/sum2022/entries/abstract-objects/)>.
+[^falguera-2021]: Falguera, José L., Concha Martínez-Vidal, and Gideon Rosen, 2021 [2022], “Abstract Objects”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/abstract-objects/](../a/abstract-objects.md)>.
 
 [^french-1989]: French, Steven, 1989, “Why the Principle of the Identity of Indiscernibles Is Not Contingently True Either”, *Synthese*, 78(2): 141–166. doi:10.1007/BF00869370
 

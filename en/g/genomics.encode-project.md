@@ -2,7 +2,7 @@
 
 > （《genomics》词条补充材料，源：plato.stanford.edu/entries/genomics/encode-project.html）
 
-#### Supplement to Genomics and Postgenomics
+## Supplement to Genomics and Postgenomics
 
 ## The ENCODE Project and the ENCODE Controversy
 
@@ -43,7 +43,6 @@ This is exactly the point on which a recently published critique of the critics 
 In all of this the ENCODE researchers themselves did not stay silent. It is interesting to note that in a reply to their critics key ENCODE members toned down their claims about the percentage of functional elements present in the human genome – the 80.4% number is not mentioned again (Kellis et al. 2014). In fact, no numbers are mentioned in this paper and the authors remark that in their opinion creating an open access resource (i.e., the ENCODE library) is “far more important than any interim estimate of the fraction of the human genome that is functional” (2014: 6136). The authors also point out that in their eyes all experimental and theoretical approaches to functional ascriptions have their limitations and that no account or assay will get it right on their own, which is why they advocate both a methodological and theoretical pluralism, again defusing many of the stronger claims made earlier on both sides of the dispute.
 
 The issue (Germain et al. 2014) raise concerns the *type* of scientific project ENCODE is. As also in the context of the HapMap project, we encounter the long-standing dispute about the value of hypothesis-free or exploratory research (see Section 3.1.3 of the main text). Eddy (2013), for instance, laments that the project was originally a mapping project but was then spun retrospectively as a project that aimed at testing a hypothesis. Graur et al. (2013) also make the point that ENCODE overstepped their remit of a big science project - which, they claim, is simply to provide data – and that the ENCODE researchers ventured into ‘small science’ territory by trying to deliver an interpretation of that data. In contrast to the criticisms the HGP originally encountered, these modern-day critics don’t have a problem anymore with the *idea* of a descriptive mapping project; their worry is rather that the project is sold as something it isn’t.
-
 
 ## Notes（原文脚注，引自主文）
 

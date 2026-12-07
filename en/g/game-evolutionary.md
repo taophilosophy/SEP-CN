@@ -1,4 +1,5 @@
 # Evolutionary Game Theory
+
 **First published Mon Jan 14, 2002; substantive revision Sat Apr 24, 2021**
 
 *Alexander, J. McKenzie*
@@ -9,7 +10,7 @@ Evolutionary game theory originated as an application of the mathematical theory
 
 Evolutionary game theory was first developed by R. A. Fisher [see *The Genetic Theory of Natural Selection* (1930)] in his attempt to explain the approximate equality of the sex ratio in mammals. The puzzle Fisher faced was this: why is it that the sex ratio is approximately equal in many species where the majority of males never mate? (See, for example, the Northern elephant seal *Mirounga angustirostris*.) In these species, the non-mating males would seem to be excess baggage carried around by the rest of the population, having no real use. Fisher realized that if we measure individual fitness in terms of the expected number of *grandchildren*, then individual fitness depends on the distribution of males and females in the population. When there is a greater number of females in the population, males have a higher individual fitness; when there are more males in the population, females have a higher individual fitness. Fisher pointed out that, in such a situation, the evolutionary dynamics lead to the sex ratio becoming fixed at equal numbers of males and females. The fact that individual fitness depends upon the relative frequency of males and females in the population introduces a strategic element to evolution.
 
-Fisher’s argument can be understood game theoretically, but he did not state it in those terms. In 1961, R. C. Lewontin made the first explicit application of game theory to evolutionary biology in “Evolution and the Theory of Games” (not to be confused with the Maynard Smith work of the same name). In 1972, Maynard Smith first introduced the concept of an *evolutionarily stable strategy* (hereafter ESS) in the chapter “Game Theory and the Evolution of Fighting.” However, it was the publication of “The Logic of Animal Conflict,” by Maynard Smith and Price in 1973 that introduced the concept of an ESS into widespread circulation. In 1982, Maynard Smith’s seminal text *Evolution and the Theory of Games* appeared, followed shortly thereafter by Robert Axelrod’s famous work *The Evolution of Cooperation* in 1984. Since then, there has been a veritable explosion of interest by economists and social scientists in evolutionary game theory (see the bibliography below).
+Fisher’s argument can be understood game theoretically, but he did not state it in those terms. In 1961, R. C. Lewontin made the first explicit application of [game theory](../g/game-theory.md) to evolutionary biology in “Evolution and the Theory of Games” (not to be confused with the Maynard Smith work of the same name). In 1972, Maynard Smith first introduced the concept of an *evolutionarily stable strategy* (hereafter ESS) in the chapter “Game Theory and the Evolution of Fighting.” However, it was the publication of “The Logic of Animal Conflict,” by Maynard Smith and Price in 1973 that introduced the concept of an ESS into widespread circulation. In 1982, Maynard Smith’s seminal text *Evolution and the Theory of Games* appeared, followed shortly thereafter by Robert Axelrod’s famous work *The Evolution of Cooperation* in 1984. Since then, there has been a veritable explosion of interest by economists and social scientists in evolutionary game theory (see the bibliography below).
 
 Initially, it was thought that evolutionary game theory might provide an inroad into solving the *equilibrium selection problem* of traditional game theory. Although the fundamental solution concept of traditional game theory, the *Nash equilibrium*, had the desirable property of always existing for any game with a finite number of players and strategies, provided that mixed strategies were allowed, it had several deficencies. A Nash equilibrium was not guaranteed to be unique (sometimes even with uncountable many Nash equilibria existing), did not always seem to correspond to a reasonable outcome (see Hargreaves Heap and Varoufakis, 2004)[^hargreaves-2004], and occasionally conflicted with people’s intuitions as to what ought to count as a *rational* outcome. In contrast, it could be shown that a completely mixed evolutionarily stable strategy was unique, that there were at most only a finite number of evolutionarily stable strategies, and that several intuitive definitions of evolutionarily stability were equivalent to the original definition of Maynard Smith and Price.
 
@@ -29,10 +30,7 @@ To see why the traditional game theoretic solution concept of a Nash equilibrium
 
 To see this, suppose that a population of individuals all followed the strategy $S_2$. If a mutant appeared who played the strategy $S_1$, the payoff of the $S_1$-mutant would be the same as the rest of population, and hence there would be no selection pressure against the mutant. If a second mutant appeared, the payoff earned by an $S_1-S_1$ interaction would yield a fitness to both greater than the average fitness of the population. This would allow the $S_1$ mutant to spread and eventually take over the rest of the population.
 
-|   | **$S_1$** | $S_2$ |
-| --- | --- | --- |
-| **$S_1$** | $ (2, 2) $ | $ (1, 1) $ |
-| **$S_2$** | $ (1, 1) $ | $ (1, 1) $ |
+<table> <tr> <td>&nbsp;</td> <td><strong>$S_1$</strong></td> <td>$S_2$</td> </tr> <tr> <td><strong>$S_1$</strong></td> <td>$ (2, 2) $</td> <td>$ (1, 1) $</td> </tr> <tr> <td><strong>$S_2$ </strong></td> <td>$ (1, 1) $</td> <td>$ (1, 1) $</td> </tr> </table>
 
 *Figure 1.* A Nash equilibrium is insufficient to capture the notion of a Nash equilibrium
 
@@ -41,7 +39,7 @@ A *strict* Nash equilibrium is one where any unilateral deviation from a player�
 To see this, consider the Hawk-Dove game, analyzed by Maynard Smith and Price in their 1973 paper “The Logic of Animal Conflict.” In this game, two individuals compete for a resource of a fixed value $V$. (In biological contexts, the value $V$ of the resource corresponds to an increase in the Darwinian fitness of the individual who obtains the resource; in a cultural context, the value $V$ of the resource would need to be given an alternate interpretation more appropriate to the specific model at hand.) Each individual follows exactly one of two strategies described below:
 
 | **Hawk.** | Initiate aggressive behaviour, and do not stop until injured or until one’s opponent backs down. |
-| --- | --- |
+| --------- | ------------------------------------------------------------------------------------------------ |
 | **Dove.** | Retreat immediately if one’s opponent initiates aggressive behaviour. |
 
 Now assume the following:
@@ -53,10 +51,7 @@ Now assume the following:
 
 Given this, the fitness payoffs for the Hawk-Dove game are summarized according to the following matrix:
 
-|   | **Hawk** | **Dove** |
-| --- | --- | --- |
-| **Hawk** | $ \left( \frac{V - C}{2}, \frac{V-C}{2} \right)$ | $ (V,0) $ |
-| **Dove** | (0, V) | $ \left( \frac{V}{2}, \frac{V}{2} \right) $ |
+<table> <tr> <td>&nbsp;</td> <td><strong>Hawk</strong></td> <td><strong>Dove</strong></td> </tr> <tr> <td><strong>Hawk</strong></td> <td>$ \left( \frac{V - C}{2}, \frac{V-C}{2} \right)$</td> <td>$ (V,0) $</td> </tr> <tr> <td><strong>Dove</strong></td> <td>(0, V)</td> <td>$ \left( \frac{V}{2}, \frac{V}{2} \right) $</td> </tr> </table>
 
 *Figure 2.* The Hawk-Dove Game. (It is assumed that $ V\lt C $, as otherwise Hawk dominates Dove.)
 
@@ -77,11 +72,7 @@ The second definition, while trivially logically equivalent to the first, has th
 
 From this, we see that an evolutionarily stable strategy is a Nash equilibrium with an additional second-order stability criterion. It is a proper strengthening of the Nash equilibrium concept, because whereas every game with finitely many players and a finite number, of strategies has at least one Nash equilibrium (if mixed strategies are allowed), not every game has an evolutionarily stable strategy. It is easily shown that the game of Rock-Scissors-Paper, shown in figure 3, does not have an evolutionarily stable strategy. (The only potential candidate for being evolutionarily stable is the Nash equilibrium mixed strategy *σ* which assigns equal probability to all three pure strategies. But since $ \pi( \sigma \mid \sigma) = \pi( \text{Rock} \mid \sigma) $ and $\pi(\sigma \mid \text{Rock}) = \pi( \text{Rock} \mid \text{Rock})$, it is not evolutionarily stable.)
 
-|   | **Rock** | **Scissors** | **Paper** |
-| --- | --- | --- | --- |
-| **Rock** | $ (0,0) $ | $ (1,-1) $ | $ ( -1, 1)$ |
-| **Scissors** | $ (-1, 1) $ | $ (0,0) $ | $ (1, -1) $ |
-| **Paper** | $ (1, -1$ | $ (-1, 1) $ | $ (0,0) $ |
+<table> <tr> <td>&nbsp;</td> <td><strong>Rock</strong></td> <td><strong>Scissors</strong></td> <td><strong>Paper</strong></td> </tr> <tr> <td><strong>Rock</strong></td> <td class="payoffs">$ (0,0) $</td> <td class="payoffs">$ (1,-1) $</td> <td class="payoffs">$ ( -1, 1)$</td> </tr> <tr> <td><strong>Scissors</strong></td> <td class="payoffs">$ (-1, 1) $</td> <td class="payoffs">$ (0,0) $</td> <td class="payoffs">$ (1, -1) $</td> </tr> <tr> <td><strong>Paper</strong></td> <td class="payoffs">$ (1, -1$</td> <td class="payoffs">$ (-1, 1) $</td> <td class="payoffs">$ (0,0) $</td> </tr> </table>
 
 *Figure 3.* The game of Rock-Scissors-Paper has no evolutionarily stable strategy.
 
@@ -107,12 +98,7 @@ One can then prove the following:
 
 In the years following the original work of Maynard Smith and Price, alternate analytic solution concepts have been proposed for evolutionary game theory. One such alternative is the idea of an *evolutionarily stable set* (see Thomas 1984, 1985a,b)[^thomas-1984][^thomas-1985a]. Consider, by way of motivation, the game shown in figure 4. In that game, there are no evolutionarily stable strategies, since both $S_1$ and $S_2$ receive the same payoff when played against each other. However, any population containing a *mix* of $S_1$ and $S_2$ is, in a sense, stable: although drift will certainly occur regarding the exact proportion of $S_1$ and $S_2$, regardless of the specific mix the population will still tend to drive out any $S_3$ or $S_4$ mutants due to the differences in expected fitness.
 
-|   | $S_1$ | $S_2$ | $S_3$ | $S_4$ |
-| --- | --- | --- | --- | --- |
-| $S_1$ | $ (1,1) $ | $ (1,1) $ | $ (1, \frac12)$ | $ (1, \frac12)$ |
-| $S_2$ | $ (1, 1) $ | $ (1, 1) $ | $ (1, \frac12)$ | $ (1, \frac12)$ |
-| $S_3$ | $ (\frac12, 1$ | $ (\frac12, 1) $ | $ (\frac12, \frac12) $ | $ (\frac12, \frac12) $ |
-| $S_4$ | $ (\frac12, 1$ | $ (\frac12, 1) $ | $ (\frac12, \frac12) $ | $ (\frac12, \frac12) $ |
+<table> <tr> <td>&nbsp;</td> <td>$S_1$</td> <td>$S_2$</td> <td>$S_3$</td> <td>$S_4$</td> </tr> <tr> <td>$S_1$</td> <td class="payoffs">$ (1,1) $</td> <td class="payoffs">$ (1,1) $</td> <td class="payoffs">$ (1, \frac12)$</td> <td class="payoffs">$ (1, \frac12)$</td> </tr> <tr> <td>$S_2$</td> <td class="payoffs">$ (1, 1) $</td> <td class="payoffs">$ (1, 1) $</td> <td class="payoffs">$ (1, \frac12)$</td> <td class="payoffs">$ (1, \frac12)$</td> </tr> <tr> <td>$S_3$</td> <td class="payoffs">$ (\frac12, 1$</td> <td class="payoffs">$ (\frac12, 1) $</td> <td class="payoffs">$ (\frac12, \frac12) $</td> <td class="payoffs">$ (\frac12, \frac12) $</td> </tr> <tr> <td>$S_4$</td> <td class="payoffs">$ (\frac12, 1$</td> <td class="payoffs">$ (\frac12, 1) $</td> <td class="payoffs">$ (\frac12, \frac12) $</td> <td class="payoffs">$ (\frac12, \frac12) $</td> </tr> </table>
 
 *Figure 4.* A game with no evolutionarily stable strategy, but one with an evolutionarily stable set.
 
@@ -122,10 +108,7 @@ Other analytic solution concepts exist, as well. Swinkels (1992)[^swinkels-1992]
 
 As an example of the second approach, consider the well-known Prisoner’s Dilemma. In this game, individuals choose one of two strategies, typically called “Cooperate” and “Defect.” Here is the general form of the payoff matrix for the prisoner’s dilemma:
 
-|   | **Cooperate** | **Defect** |
-| --- | --- | --- |
-| **Cooperate** | $(R,R)$ | $(S,T)$ |
-| **Defect** | $(T,S)$ | $(P,P)$ |
+<table> <tr> <td>&nbsp;</td> <td><strong>Cooperate</strong></td> <td><strong>Defect</strong></td> </tr> <tr> <td><strong>Cooperate</strong></td> <td class="payoffs">$(R,R)$</td> <td class="payoffs">$(S,T)$</td> </tr> <tr> <td><strong>Defect</strong></td> <td class="payoffs">$(T,S)$</td> <td class="payoffs">$(P,P)$</td> </tr> </table>
 
 *Figure 5.* Payoff Matrix for the Prisoner’s Dilemma.
 
@@ -201,10 +184,7 @@ What the above theorem shows is that, although there are cases where strictly do
 
 However, the same does not hold for *weakly* dominated strategies. A strategy $A$ is said to weakly dominate the strategy $B$ if $A$ does at least as well as $B$ against all possible competitors, and there is at least one case where $A$ does strictly better. When this happens, the strategy $B$ is known as a weakly dominated strategy. Weakly dominated strategies *can* can appear in a Nash equilibrium, as figure 7 shows below. When both players adopt $S_2$, it is in neither player’s interest to switch because they continue to receive a payoff of 100 — and so we have a Nash equilibrium when both players adopt $S_2$. Yet it is also the case that $S_1$ weakly dominates $S_2$.
 
-|   | $S_1$ | $S_2$ |
-| --- | --- | --- |
-| $S_1$ | $(1,1)$ | $(100,0)$ |
-| $S_2$ | $(0,100)$ | $(100,100)$ |
+<table> <tr> <td>&nbsp;</td> <td>$S_1$</td> <td>$S_2$</td> </tr> <tr> <td>$S_1$</td> <td class="payoffs">$(1,1)$</td> <td class="payoffs">$(100,0)$</td> </tr> <tr> <td>$S_2$</td> <td class="payoffs">$(0,100)$</td> <td class="payoffs">$(100,100)$</td> </tr> </table>
 
 *Figure 7.* A game in which a weakly dominated strategy $(S_2)$ appears in a Nash equilibrium.
 
@@ -214,12 +194,7 @@ The potential disagreement between the outcomes of an evolutionary dynamic and w
 
 Consider the game of figure 8 below. This is known as the game of “Rock-Paper-Scissors with a feeble twin”. In this game, the Twin strategy is identical to Paper with the exception that all of its payoffs are decreased uniformly by some small amount $\varepsilon > 0$ (hence, the “feeble twin”). This means that the Twin strategy is strictly dominated by Paper, since there are absolutely no instances in which it is rationally preferable to play Twin instead of Paper. Yet, under the Smith dynamic, there are a nontrivial number of initial conditions which end up trapped in cycles where the Twin strategy is played by a nontrivial portion of the population.
 
-|   | **Rock** | **Scissors** | **Paper** | **Twin** |
-| --- | --- | --- | --- | --- |
-| **Rock** | $ (0,0) $ | $ (1,-1) $ | $ ( -1, 1)$ | $ ( -1, 1-\varepsilon)$ |
-| **Scissors** | $ (-1, 1) $ | $ (0,0) $ | $ (1, -1) $ | $ (1, -1 - \varepsilon) $ |
-| **Paper** | $ (1, -1) $ | $ (-1, 1) $ | $ (0,0) $ | $ (0, - \varepsilon) $ |
-| **Twin** | $ (1-\varepsilon, -1) $ | $ (-1-\varepsilon, 1) $ | $ (-\varepsilon, 0) $ | $ (-\varepsilon, - \varepsilon) $ |
+<table> <tr> <td>&nbsp;</td> <td><strong>Rock</strong></td> <td><strong>Scissors</strong></td> <td><strong>Paper</strong></td> <td><strong>Twin</strong></td> </tr> <tr> <td><strong>Rock</strong></td> <td class="payoffs">$ (0,0) $</td> <td class="payoffs">$ (1,-1) $</td> <td class="payoffs">$ ( -1, 1)$</td> <td class="payoffs">$ ( -1, 1-\varepsilon)$</td> </tr> <tr> <td><strong>Scissors</strong></td> <td class="payoffs">$ (-1, 1) $</td> <td class="payoffs">$ (0,0) $</td> <td class="payoffs">$ (1, -1) $</td> <td class="payoffs">$ (1, -1 - \varepsilon) $</td> </tr> <tr> <td><strong>Paper</strong></td> <td class="payoffs">$ (1, -1) $</td> <td class="payoffs">$ (-1, 1) $</td> <td class="payoffs">$ (0,0) $</td> <td class="payoffs">$ (0, - \varepsilon) $</td> </tr> <tr> <td><strong>Twin</strong></td> <td class="payoffs">$ (1-\varepsilon, -1) $</td> <td class="payoffs">$ (-1-\varepsilon, 1) $</td> <td class="payoffs">$ (-\varepsilon, 0) $</td> <td class="payoffs">$ (-\varepsilon, - \varepsilon) $</td> </tr> </table>
 
 *Figure 8.* Rock-Scissors-Paper with a feeble twin.
 
@@ -227,21 +202,13 @@ The connection between ESSs and stable states under an evolutionary dynamical mo
 
 When the payoff matrix for the population has the values $T = 2.8$, $R = 1.1$, $P = 0.1$, and $S = 0$, the evolutionary dynamics of the local interaction model agree with those of the replicator dynamics, and lead to a state where each individual follows the strategy Defect—which is, as noted before, the only evolutionarily stable strategy in the prisoner’s dilemma. The figure below illustrates how rapidly one such population converges to a state where everyone defects.
 
-| ![A mostly white square with sparse black specks](../assets/game-evolutionary/img91.gif) | ![A white square moderately filled with small black squares](../assets/game-evolutionary/img92.gif) | ![The white square is now almost entirely filled but there are still some patches of white](../assets/game-evolutionary/img93.gif) |   |
-| --- | --- | --- | --- |
-| Generation 1 | Generation 2 | Generation 3 |   |
-| ![The white square is not mostly filled with a couple of small patches of white](../assets/game-evolutionary/img94.gif) | ![An almost entirely black square with a small white speck](../assets/game-evolutionary/img95.gif) | ![An entirely black square](../assets/game-evolutionary/img96.gif) |   |
-| Generation 4 | Generation 5 | Generation 6 |   |
+<table> <tr> <td> <img alt="A mostly white square with sparse black specks" src="../assets/game-evolutionary/img91.gif" width="136" /> </td> <td> <img alt="A white square moderately filled with small black squares" src="../assets/game-evolutionary/img92.gif" width="136" /> </td> <td> <img alt="The white square is now almost entirely filled but there are still some patches of white" src="../assets/game-evolutionary/img93.gif" width="136" /> </td> </tr> <tr> <td>Generation 1</td> <td>Generation 2</td> <td>Generation 3</td> <td>&nbsp;</td> </tr> <tr> <td> <img alt="The white square is not mostly filled with a couple of small patches of white" height="141" src="../assets/game-evolutionary/img94.gif" width="141" /> </td> <td> <img alt="An almost entirely black square with a small white speck" height="141" src="../assets/game-evolutionary/img95.gif" width="141" /> </td> <td> <img alt="An entirely black square" height="141" src="../assets/game-evolutionary/img96.gif" width="141" /> </td> </tr> <tr> <td>Generation 4</td> <td>Generation 5</td> <td>Generation 6</td> </tr> </table>
 
 *Figure 9:* Prisoner’s Dilemma: All Defect [[View a movie of this model]](../assets/game-evolutionary/pd-defect.gif)
 
 However, when the payoff matrix has values of $T = 1.2, R = 1.1, P = 0$.1, and $S = 0$, the evolutionary dynamics carry the population to a stable cycle oscillating between two states. In this cycle cooperators and defectors coexist, with some regions containing “blinkers” oscillating between defectors and cooperators (as seen in generation 19 and 20).
 
-| ![A mostly white square with sparse black specks](../assets/game-evolutionary/img101.gif) | ![The blackspecks are larger and now balance the white within the square](../assets/game-evolutionary/img102.gif) |
-| --- | --- |
-| Generation 1 | Generation 2 |
-| ![A mostly white square with some small black dots and lines](../assets/game-evolutionary/img103.gif) | ![A mostly white square with more black dots and lines](../assets/game-evolutionary/img104.gif) |
-| Generation 19 | Generation 20 |
+<table> <tbody> <tr> <td> <img alt="A mostly white square with sparse black specks" src="../assets/game-evolutionary/img101.gif" width="136" /> </td> <td> <img alt="The blackspecks are larger and now balance the white within the square" src="../assets/game-evolutionary/img102.gif" width="136" /> </td> </tr> <tr> <td>Generation 1</td> <td>Generation 2</td> </tr> <tr> <td> <img alt="A mostly white square with some small black dots and lines" src="../assets/game-evolutionary/img103.gif" width="136" /> </td> <td> <img alt="A mostly white square with more black dots and lines" src="../assets/game-evolutionary/img104.gif" width="136" /> </td> </tr> <tr> <td>Generation 19</td> <td>Generation 20</td> </tr> </tbody> </table>
 
 *Figure 10:* Prisoner’s Dilemma: Cooperate [[View a movie of this model]](../assets/game-evolutionary/pd-cooperate.gif)
 
@@ -249,13 +216,7 @@ Notice that with these particular settings of payoff values, the evolutionary dy
 
 A phenomenon of greater interest occurs when we choose payoff values of $T = 1.61, R = 1.01, P = 0$.01, and $S = 0$. Here, the dynamics of local interaction lead to a world constantly in flux: under these values regions occupied predominantly by Cooperators may be successfully invaded by Defectors, and regions occupied predominantly by Defectors may be successfully invaded by Cooperators. In this model, there is no “stable strategy” in the traditional dynamical sense. [^note-5]
 
-| ![A mostly white square with small black specks](../assets/game-evolutionary/img111.gif) | ![The black splotches now take up much of the square but leave some areas of white](../assets/game-evolutionary/img112.gif) | ![A mostly black square with some splotches of white](../assets/game-evolutionary/img113.gif) |
-| --- | --- | --- |
-| Generation 1 | Generation 3 | Generation 5 |
-| ![A black square with slightly larger splotches of white](../assets/game-evolutionary/img114.gif) | ![A square with splotches of black and white mixed](../assets/game-evolutionary/img115.gif) | ![A square with more large splotches of white and less black](../assets/game-evolutionary/img116.gif) |
-| Generation 7 | Generation 9 | Generation 11 |
-| ![A square of large white splotches and smaller black splotches](../assets/game-evolutionary/img117.gif) | ![A square with some large and some small splotches of black and white](../assets/game-evolutionary/img118.gif) |   |
-| Generation 13 | Generation 15 |   |
+<table> <tbody> <tr> <td> <img alt="A mostly white square with small black specks" src="../assets/game-evolutionary/img111.gif" width="136" /> </td> <td> <img alt="The black splotches now take up much of the square but leave some areas of white" src="../assets/game-evolutionary/img112.gif" width="136" /> </td> <td> <img alt="A mostly black square with some splotches of white" src="../assets/game-evolutionary/img113.gif" width="136" /> </td> </tr> <tr> <td>Generation 1</td> <td>Generation 3</td> <td>Generation 5</td> </tr> <tr> <td> <img alt="A black square with slightly larger splotches of white" src="../assets/game-evolutionary/img114.gif" width="136" /> </td> <td> <img alt="A square with splotches of black and white mixed" src="../assets/game-evolutionary/img115.gif" width="136" /> </td> <td> <img alt="A square with more large splotches of white and less black" src="../assets/game-evolutionary/img116.gif" width="136" /> </td> </tr> <tr> <td>Generation 7</td> <td>Generation 9</td> <td>Generation 11</td> </tr> <tr> <td> <img alt="A square of large white splotches and smaller black splotches" src="../assets/game-evolutionary/img117.gif" width="136" /> </td> <td> <img alt="A square with some large and some small splotches of black and white" src="../assets/game-evolutionary/img118.gif" width="136" /> </td> <td>&nbsp;</td> </tr> <tr> <td>Generation 13</td> <td>Generation 15</td> <td>&nbsp;</td> </tr> </tbody> </table>
 
 *Figure 11:* Prisoner’s Dilemma: Chaotic [[view a movie of this model]](../assets/game-evolutionary/pd-chaotic.gif)
 
@@ -267,14 +228,11 @@ Although evolutionary game theory has provided numerous insights to particular e
 
 ### 4.1 The equilibrium selection problem
 
-The concept of a Nash equilibrium (see the entry on game theory) has been the most used solution concept in game theory since its introduction by John Nash (1950)[^nash-1950]. A selection of strategies by a group of agents is said to be in a Nash equilibrium if each agent’s strategy is a best-response to the strategies chosen by the other players. By best-response, we mean that no individual can improve her payoff by switching strategies unless at least one other individual switches strategies as well. This need not mean that the payoffs to each individual are optimal in a Nash equilibrium: indeed, one of the disturbing facts of the prisoner’s dilemma is that the only Nash equilbrium of the game—when both agents defect—is suboptimal.[^note-6]
+The concept of a Nash equilibrium (see the entry on [game theory](../g/game-theory.md)) has been the most used solution concept in game theory since its introduction by John Nash (1950)[^nash-1950]. A selection of strategies by a group of agents is said to be in a Nash equilibrium if each agent’s strategy is a best-response to the strategies chosen by the other players. By best-response, we mean that no individual can improve her payoff by switching strategies unless at least one other individual switches strategies as well. This need not mean that the payoffs to each individual are optimal in a Nash equilibrium: indeed, one of the disturbing facts of the prisoner’s dilemma is that the only Nash equilbrium of the game—when both agents defect—is suboptimal.[^note-6]
 
 Yet a difficulty arises with the use of Nash equilibrium as a solution concept for games: if we restrict players to using pure strategies, not every game has a Nash equilbrium. The game “Matching Pennies” illustrates this problem.
 
-|   | **Heads** | **Tails** |
-| --- | --- | --- |
-| **Heads** | (0,1) | (1,0) |
-| **Tails** | (1,0) | (0,1) |
+<table> <tr> <td>&nbsp;</td> <td><strong>Heads</strong></td> <td><strong>Tails</strong></td> </tr> <tr> <td><strong>Heads</strong></td> <td>(0,1)</td> <td>(1,0)</td> </tr> <tr> <td><strong>Tails</strong></td> <td>(1,0)</td> <td>(0,1)</td> </tr> </table>
 
 *Figure 12:* Payoff matrix for the game of Matching Pennies. (Row wins if the two coins do not match, whereas Column wins if the two coins match).
 
@@ -326,13 +284,9 @@ Now consider the following evolutionary model: suppose we have a population of i
 
 The replicator dynamics allows us to model how the distribution of strategies in the population changes over time, beginning from a particular initial condition. Figure 14 below shows two evolutionary outcomes under the continuous replicator dynamics. Notice that although fair division can evolve, as in Figure 14(a), it is not the only evolutionary stable outcome, as Figure 14(b) illustrates.
 
-| ![A graph of Frequency in population vs Time with three curves labelled 'Demand 4', 'Demand 5', and 'Demand 6'. At time 0, Demand 4 starts at .05, rising to .5 at time 4 and decending to 0 and time 10. Demand 5 starts just above .05 rising slowly at first then rising faster around time 4.5 and asymptotically approaching 1.0 around time 9. Demand 6 starts at .15, peaks at .25 at time 2 and then descends to 0 around time 6.](../assets/game-evolutionary/dtd-fig-1.gif) |
-| --- |
-| (a) The evolution of fair division. |
+<table> <tr> <td> <img alt="A graph of Frequency in population vs Time with three curves labelled 'Demand 4', 'Demand 5', and 'Demand 6'. At time 0, Demand 4 starts at .05, rising to .5 at time 4 and decending to 0 and time 10. Demand 5 starts just above .05 rising slowly at first then rising faster around time 4.5 and asymptotically approaching 1.0 around time 9. Demand 6 starts at .15, peaks at .25 at time 2 and then descends to 0 around time 6." src="../assets/game-evolutionary/dtd-fig-1.gif" width="500" /> </td> </tr> <tr> <td>(a) The evolution of fair division.</td> </tr> </table>
 
-| ![A graph of Frequency in population vs Time with three curves labelled 'Demand 4', 'Demand 5', and 'Demand 6'. At time 0, Demand 4 start at .8 and rises asymptotically to .68. Demand 5 starts at 0, rising to .02 at time 2 and back to 0 around time 6. Demand 6 starts at .025 rising to .35 at time 2.5 and back down asymptotically to .34 by time 5.](../assets/game-evolutionary/dtd-fig-2.gif) |
-| --- |
-| (b) The evolution of an unequal division rule. |
+<table> <tr> <td> <img alt="A graph of Frequency in population vs Time with three curves labelled 'Demand 4', 'Demand 5', and 'Demand 6'. At time 0, Demand 4 start at .8 and rises asymptotically to .68. Demand 5 starts at 0, rising to .02 at time 2 and back to 0 around time 6. Demand 6 starts at .025 rising to .35 at time 2.5 and back down asymptotically to .34 by time 5." src="../assets/game-evolutionary/dtd-fig-2.gif" width="500" /> </td> </tr> <tr> <td>(b) The evolution of an unequal division rule.</td> </tr> </table>
 
 *Figure 14:* Two evolutionary outcomes under the continuous replicator dynamics for the game of divide-the-cake. Of the eleven strategies present, only three are colour-coded so as to be identifiable in the plot, as noted in the legend.
 
@@ -342,11 +296,7 @@ However, it is important to realise that the replicator dynamics assumes any pai
 
 When correlation is introduced, the frequency with which fair division emerges changes drastically. The amount of correlation in the model is represented by the *correlation coefficient* *ε*, which can range between 0 and 1. When $\varepsilon=0$, there is no correlation at all and the likelihood of pairwise interactions is determined simply by the proportion of agents in the population following a particular strategy. When $\varepsilon=1$, correlation is perfect and agents following a particular strategy only interact with their own kind. Intermediate levels of correlation introduce some tendency for agents to interact with their own kind, where the tendency increases with the value of *ε*. Figure 15 illustrates how the basin of attraction of All Demand 5 changes as the correlation coefficient *ε* increases from 0 to 0.2.[^note-9] Once the amount of correlation present in the interactions reaches $\varepsilon = 0.2$, fair division is virtually an evolutionary certainty. Note that this does not depend on there only being three strategies present: allowing for some correlation between interactions increases the probability of fair division evolving even if the initial conditions contain individuals using any of the eleven possible strategies.
 
-| ![image](../assets/game-evolutionary/nash-4-5-6-simplex-nobox.gif) | ![image](../assets/game-evolutionary/nash-4-5-6-corr-1.gif) |
-| --- | --- |
-| (a) $\varepsilon = 0$ | (b) $\varepsilon = 0$.1 |
-| ![image](../assets/game-evolutionary/nash-4-5-6-corr-2.gif) |   |
-| (c) $\varepsilon = 0.2$ |   |
+<table> <tr> <td> <img alt="image" src="../assets/game-evolutionary/nash-4-5-6-simplex-nobox.gif" width="275" /> </td> <td> <img alt="image" src="../assets/game-evolutionary/nash-4-5-6-corr-1.gif" width="275" /> </td> </tr> <tr> <td>(a) $\varepsilon = 0$</td> <td>(b) $\varepsilon = 0$.1</td> </tr> <tr> <td colspan="2"> <img alt="image" src="../assets/game-evolutionary/nash-4-5-6-corr-2.gif" width="275" /> </td> </tr> <tr> <td colspan="2">(c) $\varepsilon = 0.2$</td></tr> </table>
 
 *Figure 15:* Three diagrams showing how, as the amount of correlation among interactions increases, fair division is more likely to evolve. In figures 15(a) and 15(b), there is an unstable fixed point in the interior of space where all three strategies are present in the population. (This is the point where the evolutionary trajectories appear to intersect.) This fixed point is what is known as a *saddle point* in dynamical systems theory: the smallest perturbation will cause the population to evolve away from that point to one of the other two attractors.
 
@@ -414,9 +364,7 @@ The problem, of course, with signaling systems 3 and 4 is that neither Player 1 
 
 As a first approach to the dynamics of sender-receiver games, let us restrict attention to the four strategies (Sender 1, Receiver 1), (Sender 2, Receiver 2), (Sender 3, Receiver 3), and (Sender 4, Receiver 4). Figure 16 illustrates the state space under the continuous replicator dynamics for the sender-receiver game consisting of two states of the world, two signals, and two responses, where players are restricted to using one of the previous four strategies. One can see that evolution leads the population in almost all cases[^note-13] to converge to one of the two signaling systems.[^note-14]
 
-| ![image](../assets/game-evolutionary/sr-N2-fig01.gif) | ![image](../assets/game-evolutionary/sr-N2-fig02.gif) |
-| --- | --- |
-| ![image](../assets/game-evolutionary/sr-N2-fig03.gif) |   |
+<table> <tbody> <tr> <td> <img alt="image" src="../assets/game-evolutionary/sr-N2-fig01.gif" width="275" /> </td> <td> <img alt="image" src="../assets/game-evolutionary/sr-N2-fig02.gif" width="275" /> </td> </tr> <tr> <td colspan="2"> <img alt="image" src="../assets/game-evolutionary/sr-N2-fig03.gif" width="275" /> </td> </tr> </tbody> </table>
 
 *Figure 16:* The evolution of signaling systems.
 
@@ -464,21 +412,17 @@ This criticism seems less serious than the charge of irrelevancy. Cultural evolu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=game-evolutionary). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/game-evolutionary/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=game-evolutionary&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/game-evolutionary/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=game-evolutionary" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/game-evolutionary/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=game-evolutionary&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/game-evolutionary/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Evolving Artificial Moral Ecologies](http://www.ethics.ubc.ca/eame/), (with interactive simulators), by Peter Danielson (U. British Columbia) and William Harms (Bowling Green State).
-- [Brookings Center on Social and Economic Dynamics](http://www.brookings.edu/dynamics.aspx).
-- [Complexity of Cooperation](http://www-personal.umich.edu/~axe/ComplexCoop.html), website on Robert Axelrod's book.
+* [Evolving Artificial Moral Ecologies](http://www.ethics.ubc.ca/eame/), (with interactive simulators), by Peter Danielson (U. British Columbia) and William Harms (Bowling Green State).
+* [Brookings Center on Social and Economic Dynamics](http://www.brookings.edu/dynamics.aspx).
+* [Complexity of Cooperation](http://www-personal.umich.edu/~axe/ComplexCoop.html), website on Robert Axelrod's book.
 
 ## Related Entries
 
-altruism | altruism: biological | evolution | evolution: cultural | game theory | prisoner’s dilemma
+[altruism](../a/altruism.md) | [altruism: biological](../a/altruism-biological.md) | [evolution](../e/evolution.md) | [evolution: cultural](../e/evolution-cultural.md) | [game theory](../g/game-theory.md) | [prisoner’s dilemma](../p/prisoner-dilemma.md)
 
 ## Notes（原文脚注）
 

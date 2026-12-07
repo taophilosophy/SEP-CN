@@ -1,4 +1,5 @@
 # Privacy and Information Technology
+
 **First published Thu Nov 20, 2014; substantive revision Fri Oct 4, 2024**
 
 *van den Hoven, Jeroen, Blaauw, Martijn, Pieters, Wolter, Warnier, Martijn*
@@ -212,37 +213,33 @@ Within the relation between privacy and information technology, we thus see that
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=it-privacy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/it-privacy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=it-privacy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/it-privacy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=it-privacy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/it-privacy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=it-privacy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/it-privacy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Albright, J., 2016, “[How Trump’s campaign used the new data-industrial complex to win the election](https://blogs.lse.ac.uk/usappblog/2016/11/26/how-trumps-campaign-used-the-new-data-industrial-complex-to-win-the-election/)”, LSE, US Centre, USApp-American Politics and Policy Blog.
-- Allen, C., 2016, [The Path to Self-Sovereign Identity](https://www.coindesk.com/markets/2016/04/27/the-path-to-self-sovereign-identity), Coindesk.
-- Broenink, G., J.H. Hoepman, C.V.T. Hof, R. Van Kranenburg, D. Smits, & T. Wisman, 2010, “[The privacy coach: Supporting Customer Privacy in the Internet of Things](http://arxiv.org/abs/1001.4459)”, *arXiv manuscript* 1001.4459.
-- Cadwalladr, C., 2019, [Facebook’s role in Brexit – and the threat to democracy](https://www.ted.com/talks/carole_cadwalladr_facebook_s_role_in_brexit_and_the_threat_to_democracy). TED Talk
-- Campbell, D., 2023, [Patient privacy fears as US spy tech firm Palantir wins £330m NHS contract](https://www.theguardian.com/society/2023/nov/21/patient-privacy-fears-us-spy-tech-firm-palantir-wins-nhs-contract) The Guardian
-- Danezis, G & S. Gürses, 2010, “[A critical review of 10 years of Privacy Technology](http://homes.esat.kuleuven.be/~sguerses/papers/DanezisGuersesSurveillancePets2010.pdf).”
-- [Electronic Privacy Information Center](http://epic.org/).
-- [European Commission, Data protection](https://ec.europa.eu/info/law/law-topic/data-protection_en).
-- Gellman, R., 2014, “[Fair information practices: a basic history](http://bobgellman.com/rg-docs/rg-FIPShistory.pdf),”, Version 2.12, August 3, 2014, online manuscript.
-- Germain, R., 2023, “[Google Says It’ll Scrape Everything You Post Online for AI](https://gizmodo.com/google-says-itll-scrape-everything-you-post-online-for-1850601486)”, Gizmodo.
-- Inan, H. A., Ramadan, O., Wutschitz, L., Jones, D., Rühle, V., Withers, J., & Sim, R., 2021, “[Training data leakage analysis in language models](https://arxiv.org/abs/2101.05405)”, arXiv.org
-- Nakamoto, S., [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf), www.bitcoin.org.
-- [Neuralink](https://neuralink.com/).
-- [OpenAI, ChatGPT](https://chat.openai.com/).
-- PCI DSS (= Payment Card Industry Data Security Standard), v3.2 (2018), [PCI DSS related documents](https://www.pcisecuritystandards.org/document_library), PCI Security Standards Council, LLC.
-- Richter, H., W. Mostowski, & E. Poll, 2008, “[Fingerprinting passports](http://cs.ru.nl/E.Poll/papers/nluug.pdf)”, presented at NLUUG Spring Conference on Security.
-- Stickgold, Robert, Antonio Zadra, and AJH Haar, 2021 [Advertising in Dreams is Coming: Now What](https://dxe.pubpub.org/pub/dreamadvertising/release/1) – An opinion piece on recent developments in dream incubation technologies and their ethical implications.
-- [U.S. Department of State, Privacy Policy](https://www.state.gov/privacy-policy/).
-- [U.S. Department of Treasury, Privacy Act of 1974](https://home.treasury.gov/footer/privacy-act).
+* Albright, J., 2016, “[How Trump’s campaign used the new data-industrial complex to win the election](https://blogs.lse.ac.uk/usappblog/2016/11/26/how-trumps-campaign-used-the-new-data-industrial-complex-to-win-the-election/)”, LSE, US Centre, USApp-American Politics and Policy Blog.
+* Allen, C., 2016, [The Path to Self-Sovereign Identity](https://www.coindesk.com/markets/2016/04/27/the-path-to-self-sovereign-identity), Coindesk.
+* Broenink, G., J.H. Hoepman, C.V.T. Hof, R. Van Kranenburg, D. Smits, & T. Wisman, 2010, “[The privacy coach: Supporting Customer Privacy in the Internet of Things](http://arxiv.org/abs/1001.4459)”, *arXiv manuscript* 1001.4459.
+* Cadwalladr, C., 2019, [Facebook’s role in Brexit – and the threat to democracy](https://www.ted.com/talks/carole_cadwalladr_facebook_s_role_in_brexit_and_the_threat_to_democracy). TED Talk
+* Campbell, D., 2023, [Patient privacy fears as US spy tech firm Palantir wins £330m NHS contract](https://www.theguardian.com/society/2023/nov/21/patient-privacy-fears-us-spy-tech-firm-palantir-wins-nhs-contract) The Guardian
+* Danezis, G & S. Gürses, 2010, “[A critical review of 10 years of Privacy Technology](http://homes.esat.kuleuven.be/~sguerses/papers/DanezisGuersesSurveillancePets2010.pdf).”
+* [Electronic Privacy Information Center](http://epic.org/).
+* [European Commission, Data protection](https://ec.europa.eu/info/law/law-topic/data-protection_en).
+* Gellman, R., 2014, “[Fair information practices: a basic history](http://bobgellman.com/rg-docs/rg-FIPShistory.pdf),”, Version 2.12, August 3, 2014, online manuscript.
+* Germain, R., 2023, “[Google Says It’ll Scrape Everything You Post Online for AI](https://gizmodo.com/google-says-itll-scrape-everything-you-post-online-for-1850601486)”, Gizmodo.
+* Inan, H. A., Ramadan, O., Wutschitz, L., Jones, D., Rühle, V., Withers, J., & Sim, R., 2021, “[Training data leakage analysis in language models](https://arxiv.org/abs/2101.05405)”, arXiv.org
+* Nakamoto, S., [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf), www.bitcoin.org.
+* [Neuralink](https://neuralink.com/).
+* [OpenAI, ChatGPT](https://chat.openai.com/).
+* PCI DSS (= Payment Card Industry Data Security Standard), v3.2 (2018), [PCI DSS related documents](https://www.pcisecuritystandards.org/document_library), PCI Security Standards Council, LLC.
+* Richter, H., W. Mostowski, & E. Poll, 2008, “[Fingerprinting passports](http://cs.ru.nl/E.Poll/papers/nluug.pdf)”, presented at NLUUG Spring Conference on Security.
+* Stickgold, Robert, Antonio Zadra, and AJH Haar, 2021 [Advertising in Dreams is Coming: Now What](https://dxe.pubpub.org/pub/dreamadvertising/release/1) – An opinion piece on recent developments in dream incubation technologies and their ethical implications.
+* [U.S. Department of State, Privacy Policy](https://www.state.gov/privacy-policy/).
+* [U.S. Department of Treasury, Privacy Act of 1974](https://home.treasury.gov/footer/privacy-act).
 
 ## Related Entries
 
-computing: and moral responsibility | ethics: search engines and | information | information technology: and moral values | privacy | social networking and ethics
+[computing: and moral responsibility](../c/computing-responsibility.md) | [ethics: search engines and](../e/ethics-search.md) | [information](../i/information.md) | [information technology: and moral values](../i/it-moral-values.md) | [privacy](../p/privacy.md) | [social networking and ethics](../e/ethics-social-networking.md)
 
 [^abelson-2015]: Abelson, H., Anderson, R., Bellovin, S. M., Benaloh, J., Blaze, M., Diffie, W., & Rivest, R. L., 2015, “Keys under doormats: mandating insecurity by requiring government access to all data and communications”, *Journal of Cybersecurity*, 1(1): 69–79.
 

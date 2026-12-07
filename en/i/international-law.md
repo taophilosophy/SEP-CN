@@ -1,4 +1,5 @@
 # Philosophy of International Law
+
 **First published Thu May 12, 2022; substantive revision Tue Aug 18, 2026**
 
 *Tasioulas, John, Verdirame, Guglielmo*
@@ -7,7 +8,7 @@ The English phrase “international law” was first coined by the utilitarian p
 
 In the modern era, the Dutch natural lawyer Hugo Grotius is credited with laying the foundations for the rise of international law as a genuine system of positive law, rather than simply a source of universal moral or “natural law” principles. By insisting that his system of law would be justifiable even if it were assumed that God does not exist, i.e., the “*etiamsi daremus*” argument in the Prolegomena to his *De Jure Belli ac Pacis* (1625: para. XI), Grotius paved the way for a more genuinely universalist conception of international law, independent of Christian beliefs and thus more ideologically inclusive (Nussbaum 2019: 97–140)[^nussbaum-2019]. Subsequently, important contributions were made by other major philosophers, including Pufendorf, Kant, Hegel, Bentham. Although the two leading legal philosophers of the twentieth century—Hans Kelsen and H.L.A. Hart—devoted attention to international law, and extensively so in the case of the former (Bernstorff 2010)[^bernstorff-2010], international law was neglected by the Anglophone legal and political philosophers who followed them, and important works by international law scholars with potential significance to philosophical debate—e.g., Brierly (1928)[^brierly-1928] or Lauterpacht (1933)[^lauterpacht-1933]—seldom resonated outside the field of international law. By the end of the last century, however, there was a surge in philosophical engagement with international law. This change is reflected in the publication of *The Law of Peoples,* the last book written by John Rawls (1999)[^rawls-1999], and also in the more philosophically inclined works of prominent international lawyers, such as Thomas Franck (1995)[^franck-1995].
 
-The focus of this entry is on developments that have occurred since World War II. In the aftermath of World War II, an unprecedentedly sophisticated international architecture of legal norms and institutions, to a large extent associated with the United Nations system, was established. With the end of the Cold War, and the spread of globalization, this architecture reached new heights of ambition, claiming authority over a diverse range of governmental matters that were formerly treated as falling within the exclusive province of state authority. The scope of international law expanded to cover new areas, such as human rights, migration, and the environment. Many, however, perceive this “international rule-based order” to be now imperilled by different forces: the rise of authoritarian powers, populism, and growing disenchantment, including in places once viewed as the main sponsors of the international legal order, such as the United States and the European Union (Alston 2017; Ginsburg 2020; Neuman 2020; Ohlin 2015; Pollack 2021; Wuerth 2017)[^alston-2017][^ginsburg-2020][^neuman-2020][^ohlin-2015][^pollack-2021][^wuerth-2017]. For others, the expansion of international law poses a challenge to the liberal foundations of domestic sovereignty. This entry is inevitably selective, focusing on some general conceptual and normative questions, but discussions of the discrete concepts or domains of international law can be found elsewhere in this encyclopedia (see, e.g., the entries on human rights; sovereignty; or war).
+The focus of this entry is on developments that have occurred since World War II. In the aftermath of World War II, an unprecedentedly sophisticated international architecture of legal norms and institutions, to a large extent associated with the United Nations system, was established. With the end of the Cold War, and the spread of globalization, this architecture reached new heights of ambition, claiming authority over a diverse range of governmental matters that were formerly treated as falling within the exclusive province of state authority. The scope of international law expanded to cover new areas, such as human rights, migration, and the environment. Many, however, perceive this “international rule-based order” to be now imperilled by different forces: the rise of authoritarian powers, populism, and growing disenchantment, including in places once viewed as the main sponsors of the international legal order, such as the United States and the European Union (Alston 2017; Ginsburg 2020; Neuman 2020; Ohlin 2015; Pollack 2021; Wuerth 2017)[^alston-2017][^ginsburg-2020][^neuman-2020][^ohlin-2015][^pollack-2021][^wuerth-2017]. For others, the expansion of international law poses a challenge to the liberal foundations of domestic sovereignty. This entry is inevitably selective, focusing on some general conceptual and normative questions, but discussions of the discrete concepts or domains of international law can be found elsewhere in this encyclopedia (see, e.g., the entries on [human rights](../r/rights-human.md); [sovereignty](../s/sovereignty.md); or [war](../w/war.md)).
 
 ## 1. Conceptual and Normative Argument on International Law
 
@@ -17,7 +18,7 @@ Second, there are normative questions about the proper goals that international 
 
 ## 2. International Law as Law
 
-The two features of international law most commonly invoked by those who call into question its legal character are the absence of a centralized system of enforcement and the role of state consent in the formation of rules of international law. Some legal philosophers, while recognizing that international law possesses some features characteristic of law, dispute its status as a genuine and fully-fledged legal order (e.g., Hart 1961 [2012])[^hart-1961]. A separate challenge to the legal character of international law, which is addressed elsewhere in this encyclopedia (see, e.g., the entry on political realism and international relations), is that international law cannot realistically act as a meaningful constraint within the sphere of international politics as this is inherently dominated by power and interests.
+The two features of international law most commonly invoked by those who call into question its legal character are the absence of a centralized system of enforcement and the role of state consent in the formation of rules of international law. Some legal philosophers, while recognizing that international law possesses some features characteristic of law, dispute its status as a genuine and fully-fledged legal order (e.g., Hart 1961 [2012])[^hart-1961]. A separate challenge to the legal character of international law, which is addressed elsewhere in this encyclopedia (see, e.g., the entry on [political realism and international relations](../r/realism-intl-relations.md)), is that international law cannot realistically act as a meaningful constraint within the sphere of international politics as this is inherently dominated by power and interests.
 
 ### 2.1 Lack of Centralized Enforcement Mechanisms
 
@@ -292,21 +293,17 @@ Yet a serious problem remains with another component of the rule of law, which i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=international-law). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/international-law/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=international-law&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/international-law/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=international-law" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/international-law/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=international-law&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/international-law/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Nussbaum, Martha, 2018, “[Minimum Core Obligations: Toward a Deeper Philosophical Inquiry](http://jamesgstewart.com/minimum-core-obligations-toward-a-deeper-philosophical-inquiry/)”, *Jamesgstewart.com*, 11 May 2018. Accessed 31 May 2021.
-- Osiel, Mark J., 2014, “[The Demise of International Criminal Law](http://humanityjournal.org/blog/the-demise-of-international-criminal-law/)”, *Humanity Journal Blog*, 10 June 2014.
-- ICSID, 2006, [International Centre for Settlement of Investment Disputes (ICSID) Convention, Regulations and Rules (pdf)](https://icsid.worldbank.org/sites/default/files/documents/ICSID%20Convention%20English.pdf), Washington, DC.
+* Nussbaum, Martha, 2018, “[Minimum Core Obligations: Toward a Deeper Philosophical Inquiry](http://jamesgstewart.com/minimum-core-obligations-toward-a-deeper-philosophical-inquiry/)”, *Jamesgstewart.com*, 11 May 2018. Accessed 31 May 2021.
+* Osiel, Mark J., 2014, “[The Demise of International Criminal Law](http://humanityjournal.org/blog/the-demise-of-international-criminal-law/)”, *Humanity Journal Blog*, 10 June 2014.
+* ICSID, 2006, [International Centre for Settlement of Investment Disputes (ICSID) Convention, Regulations and Rules (pdf)](https://icsid.worldbank.org/sites/default/files/documents/ICSID%20Convention%20English.pdf), Washington, DC.
 
 ## Related Entries
 
-Austin, John | authority | Bentham, Jeremy | democracy | Grotius, Hugo | Hobbes, Thomas | justice: international distributive | Kant, Immanuel: social and political philosophy | legal obligation and authority | legitimacy, political | nature of law: natural law theories | Rawls, John | rights: human | Rousseau, Jean Jacques | rule of law and procedural fairness | sovereignty | war | world government
+[Austin, John](../a/austin-john.md) | [authority](../a/authority.md) | [Bentham, Jeremy](../b/bentham.md) | [democracy](../d/democracy.md) | [Grotius, Hugo](../g/grotius.md) | [Hobbes, Thomas](../h/hobbes.md) | [justice: international distributive](../i/international-justice.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [legal obligation and authority](../l/legal-obligation.md) | [legitimacy, political](../l/legitimacy.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [Rawls, John](../r/rawls.md) | [rights: human](../r/rights-human.md) | [Rousseau, Jean Jacques](../r/rousseau.md) | [rule of law and procedural fairness](../r/rule-of-law.md) | [sovereignty](../s/sovereignty.md) | [war](../w/war.md) | [world government](../w/world-government.md)
 
 ### Acknowledgments
 
@@ -410,7 +407,7 @@ We would like to thank Roger Crisp and Gopal Sreenivasan for their comments on a
 
 [^goodman-2013]: Goodman, Ryan and Derek Jinks, 2013, *Socializing States: Promoting Human Rights through International Law*, Oxford: Oxford University Press.
 
-[^green-2004]: Green, Leslie, 2004 [2012], “Legal Obligation and Authority”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), first version 2004, URL = <[https://plato.stanford.edu/archives/win2012/entries/legal-obligation/](https://plato.stanford.edu/archives/win2012/entries/legal-obligation/)>.
+[^green-2004]: Green, Leslie, 2004 [2012], “Legal Obligation and Authority”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), first version 2004, URL = <[https://plato.stanford.edu/archives/win2012/entries/legal-obligation/](../l/legal-obligation.md)>.
 
 [^grimm-2015]: Grimm, Dieter, *Sovereignty*, 2015, New York, NY: Columbia University Press.
 
@@ -444,7 +441,7 @@ We would like to thank Roger Crisp and Gopal Sreenivasan for their comments on a
 
 [^lauterpacht-1933]: Lauterpacht, Hersch, 1933, *The Function of Law in the International Community*, Oxford: Oxford University Press.
 
-[^lazar-2016]: Lazar, Seth, 2016 [2020], “War”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), first version 2016. URL = <[https://plato.stanford.edu/archives/spr2020/entries/war/](https://plato.stanford.edu/archives/spr2020/entries/war/)>.
+[^lazar-2016]: Lazar, Seth, 2016 [2020], “War”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), first version 2016. URL = <[https://plato.stanford.edu/archives/spr2020/entries/war/](../w/war.md)>.
 
 [^lefkowitz-2020]: Lefkowitz, David, 2020, *Philosophy and International Law: A Critical Introduction*, Cambridge: Cambridge University Press. doi:10.1017/9781316481653
 
@@ -466,7 +463,7 @@ We would like to thank Roger Crisp and Gopal Sreenivasan for their comments on a
 
 [^neyer-2011b]: ––– (eds.), 2011b, *Political Theory of the European Union*, Oxford/New York, NY: Oxford University Press.
 
-[^nickel-2003]: Nickel, James, 2003 [2019], “Human Rights”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N Zalta (ed.), first version 2003, URL = <[https://plato.stanford.edu/archives/sum2019/entries/rights-human/](https://plato.stanford.edu/archives/sum2019/entries/rights-human/)>.
+[^nickel-2003]: Nickel, James, 2003 [2019], “Human Rights”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N Zalta (ed.), first version 2003, URL = <[https://plato.stanford.edu/archives/sum2019/entries/rights-human/](../r/rights-human.md)>.
 
 [^nussbaum-2019]: Nussbaum, Martha, 2019, *The Cosmopolitan Tradition: A Noble But Flawed Ideal*, Cambridge, MA: Harvard University Press.
 
@@ -554,7 +551,7 @@ We would like to thank Roger Crisp and Gopal Sreenivasan for their comments on a
 
 [^waldron-2014]: –––, 2014, “International Law: ‘A Relatively Small and Unimportant’ Part of Jurisprudence”, in *Reading HLA Hart’s The Concept of Law*, Luis Duarte D’Almeida, James Edwards, and Andrea Dolcetti (eds.), London: Hart Publishing, 209–226.
 
-[^waldron-2016]: –––, 2016, “Rule of Law”, *The Stanford Encyclopedia of Philosophy* (June 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/rule-of-law/](https://plato.stanford.edu/archives/fall2016/entries/rule-of-law/)>.
+[^waldron-2016]: –––, 2016, “Rule of Law”, *The Stanford Encyclopedia of Philosophy* (June 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/rule-of-law/](../r/rule-of-law.md)>.
 
 [^walker-2003]: Walker, Neil, 2003 [2006], “Late Sovereignty in the European Union”, in *Sovereignty in Transition*, Neil Walker (ed.), Oxford: Hart, 3–32. Reprinted in Walker 2006: 521–550 (ch. 20).
 
@@ -562,6 +559,6 @@ We would like to thank Roger Crisp and Gopal Sreenivasan for their comments on a
 
 [^wagner-2017]: Wagner, Andreas, 2017, “Alberico Gentili”, in *System, Order, and International Law: The Early History of International Legal Thought from Machiavelli to Hegel*, Stefan Kadelbach, Thomas Kleinlein, and David Roth-Isigkeit (eds.), Oxford: Oxford University Press, ch. 5. doi:10.1093/acprof:oso/9780198768586.001.0001
 
-[^wenar-2008]: Wenar, Leif, 2008 [2021], “John Rawls”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), first version 2008, URL = <[https://plato.stanford.edu/archives/sum2021/entries/rawls/](https://plato.stanford.edu/archives/sum2021/entries/rawls/)>.
+[^wenar-2008]: Wenar, Leif, 2008 [2021], “John Rawls”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), first version 2008, URL = <[https://plato.stanford.edu/archives/sum2021/entries/rawls/](../r/rawls.md)>.
 
 [^wuerth-2017]: Wuerth, Ingrid, 2017, “International Law in the Post-Human Rights Era”, *Texas Law Review*, 96(2): 279–349.

@@ -1,9 +1,10 @@
 # David Hume
+
 **First published Tue Jun 16, 2026**
 
 *Qu, Hsueh, Radcliffe, Elizabeth S.*
 
-[*Editor’s Note: The following new entry by Hsueh Qu and Elizabeth S. Radcliffe replaces the [former entry](https://plato.stanford.edu/archives/spr2026/entries/hume/) on this topic by the previous authors.*]
+[*Editor’s Note: The following new entry by Hsueh Qu and Elizabeth S. Radcliffe replaces the [former entry](../h/hume.md) on this topic by the previous authors.*]
 
 David Hume (1711–1776), a prominent intellectual of the Scottish Enlightenment, is renowned as the modern thinker who most rigorously applied the experimental method to traditional problems in philosophy. His impact, overall, is arguably even greater than Scottish luminaries such as Adam Smith and Thomas Reid, and Rousseau and Voltaire on the French side. His approach generated innovative theories of human understanding, knowledge, belief, emotion, moral and political practice, and other areas of human endeavor. Hume’s early philosophical writing earned him a reputation in the eighteenth century as a sceptical and atheistic thinker, although these were not necessarily accurate labels. Hume’s account of human nature is said to have subverted the authority of reason and made the case that even belief is a function of feeling, thus casting doubt “on the very possibility of enlightened reform and improvement” (Harris 2015, 21)[^harris-2015]. Hume’s views were subtle, however, and often misunderstood by his contemporaries. He *does* offer norms for improving ourselves and society. How he does so, given his scientific, descriptive approach, is territory for debate.
 
@@ -80,7 +81,7 @@ There has been considerable scholarly debate about Hume’s attitude towards nec
 Hume offers two definitions of a cause:
 
 > …an object, followed by another, and where all the objects, similar to the first, are followed by objects similar to the second. (EHU 7.29)
-
+>
 > …an object followed by another, and whose appearance always conveys the thought to that other. (EHU 7.29)
 
 The first definition identifies causation with constant conjunction between cause and effect, identifying the relevant external impressions; the second definition defines causation in terms of the expectation that one relatum carries to the other, thus identifying the relevant internal impressions. The two definitions are interpretively puzzling insofar as they are neither co-intensive (they do not carry the same meaning) nor co-extensive (they do not pick out exactly the same things as causally related). Commentators, particularly Old Humeans, have argued that the first definition is to be prioritised; others, particularly New Humeans, have argued that neither is meant as a strict definition; meanwhile, other commentators have argued that the two definitions are in fact co-extensive when construed correctly (e.g., Garrett 1997)[^garrett-1997].
@@ -97,10 +98,7 @@ Hume’s epistemology has long been regarded, with some justification, as a deep
 
 Hume argues that all our inductive inferences are founded on the Uniformity Principle: ‘all our experimental conclusions proceed upon the supposition, that the future will be conformable to the past’ (EHU 4.19). In the *Enquiry concerning Human Understanding*, we can see four possible foundations for the Uniformity Principle, corresponding to two dichotomies: Hume’s Fork, and immediate versus non-immediate foundations. This gives rise to the following:
 
-|   | Immediate | Non-immediate |
-| --- | --- | --- |
-| *Relation of ideas* | Intuition | Demonstrative arguments |
-| *Matters of fact* | Sensation | Probable arguments |
+<table> <thead> <tr> <td></td> <th>Immediate</th> <th>Non-immediate</th> </tr> </thead> <tbody> <tr> <th><em>Relation of ideas</em></th> <td>Intuition</td> <td>Demonstrative arguments</td> </tr> <tr> <th><em>Matters of fact</em></th> <td>Sensation</td> <td>Probable arguments</td> </tr> </tbody> </table>
 
 Sensation can be ruled out, since it does not reveal any secret powers of an object to bring about its effects; more to the point, sensation cannot tell us anything about the unobserved, but only the currently observed (EHU 4.16). Intuition can also be ruled out, since the Uniformity Principle is not intuitive (EHU 4.16). This leaves us with the non-immediate foundations—that is, inference. Demonstrative arguments cannot serve as the foundation for the Uniformity Principle, since the negation of the Uniformity Principle (that is, that the unobserved fails to resemble the past) can always be conceived—if the Uniformity Principle were founded on a relation of ideas (such as demonstrative arguments or intuition), then its negation would be inconceivable (EHU 4.18). This leaves probable argument. But Hume points out that any probable argument in support of the Uniformity Principle would itself have to presuppose the Uniformity Principle, rendering it circular (EHU 4.19). Thus, Hume concludes that the Uniformity Principle is not founded on reason. Hume goes on to argue that our inductive propensities are due to “custom or habit,” which is a propensity to renew the same act of operation without the intervention of any reasoning (EHU 5.5).
 
@@ -142,7 +140,7 @@ Commentators have disagreed on how to understand Hume’s taxonomy, and indeed H
 
 This last scheme appears to ignore the distinction between the instincts and derived, or reflective, passions and perhaps forgets that all reflective pleasures are calm, while instincts are violent (Fieser 1992)[^fieser-1992]. However, Hume appears to say that there are also some calm instincts, when he writes: “Now ’tis certain, there are certain calm desires and tendencies, which, tho’ they be real passions, produce little emotion in the mind…. These desires are of two kinds; either certain instincts originally implanted in our natures … or the general appetite to good, and aversion to evil, consider’d merely as such” (T 2.3.3.8). A little later, Hume adds to the list of instincts: desire of punishment for our enemies and of happiness for our friends, hunger, lust, and a few other bodily appetites (T 2.3.9.8), a list that includes generally violent passions. Consequently, it is difficult to classify the primary passions, or instincts, as either generally calm or generally violent. One suggestion is that the instincts are not themselves direct passions but are existing states from which direct passions like joy, grief, hope, fear, desire, and aversion sometimes arise (Cohon 2008a)[^cohon-2008a]. Hume writes, “beside good and evil, or in other words, pain and pleasure, the direct passions frequently arise from a natural impulse or instinct, which is perfectly unaccountable” (T 2.3.9.8). However, there is also evidence to the contrary: at T 2.3.3.8 (quoted above), when Hume insists that the calm passions are “real passions,” he names some of the instincts as examples.
 
-Don Garrett (2026)[^garrett-2026] has offered a new interpretation of Hume’s “mental geography.” He notes first that not all secondary impressions for Hume are passions. He says Hume identifies virtually all secondary impressions with emotion as a mental feeling (emotion_{mf}), only some of which are passions (although Hume does not explicitly label as emotions some secondary impressions—volitions and feelings from mental operations). Passions are the typically violent emotions_{mf}, and they divide into direct and indirect. The rest of the emotions_{mf} divide into the sentiments of taste (morality and beauty), sensible agitations, feelings from mental operations (for instance, the impression of necessary connection), and volitions. The sensible agitations are caused by emotions regarded as physical movement, “a sense of emotion,” Garrett notes, that has passed out of usage since the 1820s. Garrett’s treatment adds categories to Hume’s taxonomy that have not before been discussed.
+Don Garrett (2026)[^garrett-2026] has offered a new interpretation of Hume’s “mental geography.” He notes first that not all secondary impressions for Hume are passions. He says Hume identifies virtually all secondary impressions with emotion as a mental feeling (emotion<sub>mf</sub>), only some of which are passions (although Hume does not explicitly label as emotions some secondary impressions—volitions and feelings from mental operations). Passions are the typically violent emotions<sub>mf</sub>, and they divide into direct and indirect. The rest of the emotions<sub>mf</sub> divide into the sentiments of taste (morality and beauty), sensible agitations, feelings from mental operations (for instance, the impression of necessary connection), and volitions. The sensible agitations are caused by emotions regarded as physical movement, “a sense of emotion,” Garrett notes, that has passed out of usage since the 1820s. Garrett’s treatment adds categories to Hume’s taxonomy that have not before been discussed.
 
 ### 3.2 Psychological Principles
 
@@ -186,9 +184,9 @@ Some moral rationalists writing in the seventeenth and eighteenth centuries, suc
 
 The argument is simply two premises and a conclusion:
 
-- (1) Morals influence or excite passions and produce or prevent actions.
-- (2) Reason (by itself) does not have any such influence.
-- (Conclusion) Morals cannot be derived from reason or are not conclusions of reason.
+* (1) Morals influence or excite passions and produce or prevent actions.
+* (2) Reason (by itself) does not have any such influence.
+* (Conclusion) Morals cannot be derived from reason or are not conclusions of reason.
 
 Premise (1) is commonly taken to mean that our recognition of the content of morality (for instance, of an action as our duty) affects our motivating passions and our behavior—a point that Hume thinks is apparent from experience (T 3.1.1.5). He does not imply that people always do what they perceive to be right, but that typically, they feel a psychological effect, even if not strong enough to move them, when they acknowledge that a behavior is the right or wrong thing to do. Premise (2) is defended in his treatment of the passions and motivation, discussed above. After presenting this argument, Hume adds that “an active principle cannot be founded on an inactive” one, which makes the Motivation Argument valid, since perception of morality is active and reason is not. It is important also to note that, even though it is not explicit in the above passage, premise (2) means, not that reason has no effect on passions and action, but that by itself it does not. Hume makes this clear in many places (e.g., T 2.3.3.1, 2.3.3.4, 3.1.1.4, 3.1.1.6). Sophie Botros (2006)[^botros-2006] has argued that Hume was inconsistent—in fact, contradictory—on this point, but her view is an outlier.
 
@@ -306,23 +304,19 @@ The second major interpretive issue is Philo’s dramatic reversal and apparent 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hume/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hume&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hume/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hume/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hume&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hume/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Hume’s texts on-line (open access)](https://davidhume.org/) (created by A. Merivale and P. Millican)
-- [*Hume Studies*](https://www.humesociety.org/ojs/index.php/hs) (academic journal)
-- [The Hume Society](https://www.humesociety.org/) (learned society promoting research on Hume and his context)
-- [David Hume in the Internet Encyclopedia of Philosophy](https://iep.utm.edu/hume/) (entry by J. Fieser)
-- Morris, William Edward, and Charlotte R. Brown, “David Hume”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/hume/](https://plato.stanford.edu/archives/spr2026/entries/hume/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume).]
+* [Hume’s texts on-line (open access)](https://davidhume.org/) (created by A. Merivale and P. Millican)
+* [*Hume Studies*](https://www.humesociety.org/ojs/index.php/hs) (academic journal)
+* [The Hume Society](https://www.humesociety.org/) (learned society promoting research on Hume and his context)
+* [David Hume in the Internet Encyclopedia of Philosophy](https://iep.utm.edu/hume/) (entry by J. Fieser)
+* Morris, William Edward, and Charlotte R. Brown, “David Hume”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/hume/](../h/hume.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume).]
 
 ## Related Entries
 
-Clarke, Samuel | Cudworth, Ralph | economics: in early modern philosophy | emotion: 17th and 18th century theories of | Hobbes, Thomas | Hume, David: aesthetics | Hume, David: moral philosophy | Hume, David: Newtonianism and Anti-Newtonianism | Hume, David: on free will | Hume, David: on religion | induction: problem of | justice: as a virtue | Kant, Immanuel: and Hume on causality | Kant, Immanuel: and Hume on morality | Locke, John | miracles | Scottish Philosophy: in the 18th Century | Shepherd, Mary
+[Clarke, Samuel](../c/clarke.md) | [Cudworth, Ralph](../c/cudworth.md) | [economics: in early modern philosophy](../e/economics-early-modern.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [Hume, David: Newtonianism and Anti-Newtonianism](../h/hume-newton.md) | [Hume, David: on free will](../h/hume-freewill.md) | [Hume, David: on religion](../h/hume-religion.md) | [induction: problem of](../i/induction-problem.md) | [justice: as a virtue](../j/justice-virtue.md) | [Kant, Immanuel: and Hume on causality](../k/kant-hume-causality.md) | [Kant, Immanuel: and Hume on morality](../k/kant-hume-morality.md) | [Locke, John](../l/locke.md) | [miracles](../m/miracles.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shepherd, Mary](../m/mary-shepherd.md)
 
 [^letters-1727]: *The Letters of David Hume*, 1727–1776, 2 vols., J.Y.T. Greig (ed.), Oxford: Clarendon Press, 1932. [**HL** volume, page]
 

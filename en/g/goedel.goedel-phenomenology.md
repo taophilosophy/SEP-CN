@@ -2,7 +2,7 @@
 
 > （《goedel》词条补充材料，源：plato.stanford.edu/entries/goedel/goedel-phenomenology.html）
 
-#### Supplement to Kurt Gödel
+## Supplement to Kurt Gödel
 
 ## Gödel’s Turn to Phenomenology
 
@@ -12,7 +12,7 @@ The situation seems to have been at least temporarily resolved by Gödel’s tur
 
 With Husserl, Gödel saw the problem of mathematical evidence, i.e., the question: what sort of data should count as evidence for the truth of a mathematical assertion, as fundamental. In the Dialectica paper Gödel refers to the fact that “a precise definition of either concrete or abstract evidence” is lacking (Gödel 1990, p. 273). And in Gödel’s list “My Notes, 1940–1970” he refers to the “main question” in philosophy as one which is bound up with the problem of evidence, by which problem he means, presumably, that of giving a precise characterization of it. Thus the direction taken at this point was an appropriate one in that phenomenology also places the notion of evidence, or more specifically the problem of giving a proper analysis of evidence, in a central position.
 
-Very roughly put, phenomenology holds that the world is constituted, in a special sense, but *correctly*, in consciousness. (For an introduction to phenomenology see for example the entry on phenomenology in this encyclopedia.) In particular, in the later Husserlian phenomenology that interested Gödel, consciousness constitutes both subjectivity and objectivity (and thereby makes the latter accessible to the former). (See van Atten and Kennedy 2003.)
+Very roughly put, phenomenology holds that the world is constituted, in a special sense, but *correctly*, in consciousness. (For an introduction to phenomenology see for example the entry on [phenomenology](../p/phenomenology.md) in this encyclopedia.) In particular, in the later Husserlian phenomenology that interested Gödel, consciousness constitutes both subjectivity and objectivity (and thereby makes the latter accessible to the former). (See van Atten and Kennedy 2003.)
 
 Gödel described it as the only philosophy that “really did justice to the core of Kant’s thought”;[^note-supp3-note1] as one which avoids “both the death-defying leaps of idealism into a new metaphysics as well as the positivistic rejection of all metaphysics” (Gödel 1995, p. 387). A “beginning,” but as he remarked to Wang, “Husserl’s thoroughly systematic beginning is better than Kant’s sloppy architectonic” (Wang 1996, 9.2.6).
 
@@ -23,7 +23,6 @@ Gödel’s conversion to phenomenology seems to have been a genuine intellectual
 That the lecture was undelivered does not say very much about Gödel’s commitment to it, as the writing of undelivered or unsubmitted manuscripts was typical of Gödel’s philosophical activity from about the 1950s. On the other hand, “The Modern Development of the Foundations of Mathematics in Light of Philosophy” was not included in either of the two lists found in the Nachlass entitled “Was Ich publizieren könnte”.
 
 For further discussion of Gödel and phenomenology see Gödel’s conversations with Wang and Toledo 2011. See also Tieszen 1992, Tieszen 2006, Føllesdahl 1995 and the introduction and first chapter of Tragesser 1977.
-
 
 ## Notes（原文脚注，引自主文）
 

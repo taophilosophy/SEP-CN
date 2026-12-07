@@ -1,4 +1,5 @@
 # The Incommensurability of Scientific Theories
+
 **First published Wed Feb 25, 2009; substantive revision Tue May 7, 2024**
 
 *Oberheim, Eric, Hoyningen-Huene, Paul*
@@ -145,19 +146,15 @@ Finally, there is a central, substantive point of agreement between Kuhn and Fey
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=incommensurability). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/incommensurability/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=incommensurability&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/incommensurability/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=incommensurability" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/incommensurability/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=incommensurability&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/incommensurability/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Incommensurability in Science](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0022.xml), entry in Oxford Bibliographies.
+* [Incommensurability in Science](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0022.xml), entry in Oxford Bibliographies.
 
 ## Related Entries
 
-Duhem, Pierre | Einstein, Albert: Einstein-Bohr debates | Feyerabend, Paul | Fleck, Ludwik | Kuhn, Thomas | physics: structuralism in | reduction, scientific | science: unity of | scientific progress | scientific revolutions | theoretical terms in science
+[Duhem, Pierre](../d/duhem.md) | Einstein, Albert: Einstein-Bohr debates | [Feyerabend, Paul](../f/feyerabend.md) | [Fleck, Ludwik](../f/fleck.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [physics: structuralism in](../p/physics-structuralism.md) | [reduction, scientific](../s/scientific-reduction.md) | [science: unity of](../s/scientific-unity.md) | [scientific progress](../s/scientific-progress.md) | [scientific revolutions](../s/scientific-revolutions.md) | [theoretical terms in science](../t/theoretical-terms-science.md)
 
 [^barker-2003]: Barker, P., Chen, X. and Andersen, H., 2003, “Kuhn on Concepts and Categorization”, in T. Nickels (ed.), *Thomas Kuhn*, Cambridge: Cambridge University Press, pp. 212–245.
 

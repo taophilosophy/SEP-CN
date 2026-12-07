@@ -1,4 +1,5 @@
 # Isaac Israeli
+
 **First published Mon Sep 10, 2007; substantive revision Mon Aug 31, 2026**
 
 *Levin, Leonard, Walker, R. David, Sadik, Shalom*
@@ -171,19 +172,15 @@ As Neoplatonist philosophy waned, in addition to the Galenic medical tradition o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=israeli). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/israeli/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=israeli&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/israeli/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=israeli" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/israeli/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=israeli&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/israeli/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Isaac Israeli](http://www.jewishencyclopedia.com/view.jsp?artid=323&letter=I), article by Richard Gottheil and M. Seligson.
+* [Isaac Israeli](http://www.jewishencyclopedia.com/view.jsp?artid=323&letter=I), article by Richard Gottheil and M. Seligson.
 
 ## Related Entries
 
-al-Kindi | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Aristotle, commentators on | Neoplatonism | Plotinus | Saadya [Saadiah]
+[al-Kindi](../a/al-kindi.md) | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Neoplatonism](../n/neoplatonism.md) | [Plotinus](../p/plotinus.md) | [Saadya \[Saadiah\]](../s/saadya.md)
 
 [^altmann-1957]: Altmann, Alexander, 1957. “Isaac Israeli’s Book of Definitions: Some Fragments of a Second Hebrew Translation,” *Journal of Semitic Studies*, 2(3): 232–242.
 

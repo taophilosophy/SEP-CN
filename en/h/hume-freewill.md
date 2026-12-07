@@ -1,4 +1,5 @@
 # Hume on Free Will
+
 **First published Fri Dec 14, 2007; substantive revision Wed May 27, 2020**
 
 *Russell, Paul*
@@ -65,8 +66,8 @@ Finally, on this reading, Hume is understood as defending an essentially forward
 
 What we need to ask now is to what extent the classical interpretation serves to capture the essentials of Hume’s position on this subject? From the perspective of the alternative naturalistic reading there are two fundamental flaws in the classical reading:
 
-- First, and foremost, the classical reading fails to provide any proper account of the role of moral sentiment in Hume’s understanding of (the nature and conditions) of moral responsibility. Part of the explanation for this is that the classical interpretation treats Hume’s views on free will in isolation from other parts of his philosophical system. In particular, it fails to adequately integrate his discussion of free will with his theory of the passions (T 2.1 and 2.2). We are more vulnerable to this mistake if we rely too heavily on Hume’s discussion “Of liberty and necessity” as presented in the *Enquiry*.
-- Second, and related to the first issue, the classical reading suggests an overly simple, if not crude, account of the relationship between freedom and moral responsibility. Whereas the classical account suggests that responsibility may be analyzed directly in terms of free (or voluntary) action, the naturalistic interpretation suggests a very different picture of this relationship. It would not be correct, for example, to interpret Hume as endorsing what J.L. Mackie has called “the straight rule of responsibility”: which is that “an agent is responsible for all and only his intentional actions” (Mackie, 1977)[^mackie-1977]: 208; and also 221–2). This is, nevertheless, a view that the classical interpretation encourages.
+* First, and foremost, the classical reading fails to provide any proper account of the role of moral sentiment in Hume’s understanding of (the nature and conditions) of moral responsibility. Part of the explanation for this is that the classical interpretation treats Hume’s views on free will in isolation from other parts of his philosophical system. In particular, it fails to adequately integrate his discussion of free will with his theory of the passions (T 2.1 and 2.2). We are more vulnerable to this mistake if we rely too heavily on Hume’s discussion “Of liberty and necessity” as presented in the *Enquiry*.
+* Second, and related to the first issue, the classical reading suggests an overly simple, if not crude, account of the relationship between freedom and moral responsibility. Whereas the classical account suggests that responsibility may be analyzed directly in terms of free (or voluntary) action, the naturalistic interpretation suggests a very different picture of this relationship. It would not be correct, for example, to interpret Hume as endorsing what J.L. Mackie has called “the straight rule of responsibility”: which is that “an agent is responsible for all and only his intentional actions” (Mackie, 1977)[^mackie-1977]: 208; and also 221–2). This is, nevertheless, a view that the classical interpretation encourages.
 
 In order to see where the classical interpretation goes wrong we need to begin with an examination of Hume’s arguments in support of the claim that necessity is essential to morality and that “indifference” would make morality impossible (T 2.3.2.5–7/410–2).
 
@@ -177,7 +178,7 @@ Suffice it to note, for our present purposes, that *throughout* his writings, Hu
 In the entry above, we follow the convention given in the Nortons’ *Treatise* and Beauchamp’s *Enquiries*: we cite Book. Part. Section. Paragraph; followed by references to the Selby-Bigge/Nidditch editions. Thus T 1.2.3.4/34: will indicate *Treatise* Bk.1, Pt.2, Sec.3, Para.4/ Selby-Bigge pg.34. References to *Abstract* [TA] are to the two editions of the *Treatise* mentioned above (paragraph/page). In the case of the *Enquiries* we cite Section and Paragraph; followed by page reference to the Selby-Bigge edition. Thus EU 12.1/149 refers to *Enquiry Concerning Human Understanding*, Sect.12, Para. 1 / Selby-Bigge pg. 149.
 
 | **T** | *A Treatise of Human Nature*, edited by L. A. Selby-Bigge, 2nd ed. revised by P.H. Nidditch, Oxford: Clarendon Press, 1975. *A Treatise of Human Nature*, edited by David Fate Norton and Mary J. Norton, Oxford/New York: Oxford University Press, 2000. |
-| --- | --- |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **EU** | *Enquiry concerning Human Understanding*, in *Enquiries concerning Human Understanding and concerning the Principles of Morals*, edited by L. A. Selby-Bigge, 3rd edition revised by P. H. Nidditch, Oxford: Clarendon Press, 1975. *Enquiry concerning Human Understanding*, edited by Tom L. Beauchamp, Oxford/New York: Oxford University Press, 1999. |
 | **EM** | *Enquiry concerning the Principles of Morals*, in *Enquiries concerning Human Understanding and concerning the Principles of Morals*, edited by L. A. Selby-Bigge, 3rd edition revised by P. H. Nidditch, Oxford: Clarendon Press, 1975. *Enquiry concerning the Principles of Morals*, edited by Tom L. Beauchamp, Oxford/New York: Oxford University Press, 1998 |
 | **ESY** | *Essays: Moral, Political, and Literary*, rev. ed. by E.F. Miller (Indianapolis: Liberty Classics, 1985). |
@@ -191,22 +192,18 @@ In the entry above, we follow the convention given in the Nortons’ *Treatise* 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume-freewill). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/hume-freewill/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=hume-freewill&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/hume-freewill/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume-freewill" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hume-freewill/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hume-freewill&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hume-freewill/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Hume Texts Online [Peter Millican].](https://davidhume.org/scholarship/).
-- [The Hume Society](http://www.humesociety.org/).
-- [David Hume](http://www.iep.utm.edu/hume/), entry by James Fieser, in the *Internet Encyclopedia of Philosophy*.
-- [Compatibilism: Can free will and determinism co-exist?](https://web.archive.org/web/20220731144601/https://news.stanford.edu/pr/2011/pr-compatibilism-perry-philosophy-091511.html), John Perry, in the *Stanford News Service*. LINK CHECKER-->
+* [Hume Texts Online [Peter Millican].](https://davidhume.org/scholarship/).
+* [The Hume Society](http://www.humesociety.org/).
+* [David Hume](http://www.iep.utm.edu/hume/), entry by James Fieser, in the *Internet Encyclopedia of Philosophy*.
+* [Compatibilism: Can free will and determinism co-exist?](https://web.archive.org/web/20220731144601/https://news.stanford.edu/pr/2011/pr-compatibilism-perry-philosophy-091511.html), John Perry, in the *Stanford News Service*. LINK CHECKER-->
 
 ## Related Entries
 
-Clarke, Samuel | compatibilism | determinism: causal | free will | Hume, David | Hume, David: moral philosophy | Hume, David: on religion | incompatibilism: (nondeterministic) theories of free will | incompatibilism: arguments for | luck: moral | moral responsibility | punishment, legal | Reid, Thomas
+[Clarke, Samuel](../c/clarke.md) | [compatibilism](../c/compatibilism.md) | [determinism: causal](../d/determinism-causal.md) | [free will](../f/freewill.md) | [Hume, David](../h/hume.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [Hume, David: on religion](../h/hume-religion.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [luck: moral](../m/moral-luck.md) | [moral responsibility](../m/moral-responsibility.md) | [punishment, legal](../l/legal-punishment.md) | [Reid, Thomas](../r/reid.md)
 
 ### Acknowledgments
 
@@ -274,7 +271,7 @@ The editors would like to thank Sally Ferguson for noticing and reporting a numb
 
 [^mackie-1977]: Mackie, J.L., 1977. *Ethics: Inventing right and Wrong*, Harmondsworth, Middlesex: Penguin.
 
-[^mckenna-2004]: McKenna, Michael, 2004. “Compatibilism”, *The Stanford Encyclopedia of Philosophy* (Summer 2004 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2004/entries/compatibilism/](https://plato.stanford.edu/archives/sum2004/entries/compatibilism/)>.
+[^mckenna-2004]: McKenna, Michael, 2004. “Compatibilism”, *The Stanford Encyclopedia of Philosophy* (Summer 2004 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2004/entries/compatibilism/](../c/compatibilism.md)>.
 
 [^millican-2010]: Millican, Peter, 2010. “Hume’s Determinism”, *Canadian Journal of Philosophy.* 40.4: 611–642.
 
@@ -322,7 +319,7 @@ The editors would like to thank Sally Ferguson for noticing and reporting a numb
 
 [^russell-2021]: ––– , 2021. *Recasting Hume and Early Modern Philosophy: Selected Essays* , New York & Oxford: Oxford University Press.
 
-[^russell-2005]: Russell, Paul, and Anders Kraal, 2005 [2017]. “Hume on Religion”, *The Stanford Encyclopedia of Philosophy* , Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/hume-religion/#RelMor/](https://plato.stanford.edu/archives/sum2017/entries/hume-religion/)>.
+[^russell-2005]: Russell, Paul, and Anders Kraal, 2005 [2017]. “Hume on Religion”, *The Stanford Encyclopedia of Philosophy* , Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/hume-religion/#RelMor/](../h/hume-religion.md)>.
 
 [^schlick-1939]: Schlick, Moritz, 1939. ‘When is a Man Responsible?,’ David Rynin (trans.), in *Problems of Ethics*, New York: Prentice Hall, pp. 143–158; reprinted in Berofsky (ed.) 1966, pp. 54–63.
 

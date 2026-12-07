@@ -1,4 +1,5 @@
 # Max Horkheimer
+
 **First published Wed Jun 24, 2009; substantive revision Mon Nov 16, 2026**
 
 *Berendzen, J.C.*
@@ -147,19 +148,15 @@ Below are the bibliographical entries for the cited English translations, listed
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=horkheimer). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/horkheimer/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=horkheimer&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/horkheimer/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=horkheimer" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/horkheimer/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=horkheimer&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/horkheimer/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Horkheimer Archive at the University of Frankfurt](http://www.ub.uni-frankfurt.de/archive/horkheimer_en.html)
+* [The Horkheimer Archive at the University of Frankfurt](http://www.ub.uni-frankfurt.de/archive/horkheimer_en.html)
 
 ## Related Entries
 
-Adorno, Theodor W. | critical theory | Dilthey, Wilhelm | Freud, Sigmund | Habermas, Jürgen | Hegel, Georg Wilhelm Friedrich | Kant, Immanuel | Marcuse, Herbert | Marx, Karl | Scheler, Max | Schopenhauer, Arthur
+[Adorno, Theodor W.](../a/adorno.md) | [critical theory](../c/critical-theory.md) | [Dilthey, Wilhelm](../d/dilthey.md) | Freud, Sigmund | [Habermas, Jürgen](../h/habermas.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Kant, Immanuel](../k/kant.md) | [Marcuse, Herbert](../m/marcuse.md) | [Marx, Karl](../m/marx.md) | [Scheler, Max](../s/scheler.md) | [Schopenhauer, Arthur](../s/schopenhauer.md)
 
 ## Notes（原文脚注）
 
@@ -279,4 +276,4 @@ Adorno, Theodor W. | critical theory | Dilthey, Wilhelm | Freud, Sigmund | Haber
 
 [^wolin-1992]: Wolin, R., 1992, *The Terms of Cultural Criticism: The Frankfurt School, Existentialism, and Poststructuralism*, New York: Columbia University Press.
 
-[^zuidervaart-2008]: Zuidervaart, L., 2008, “Theodor W. Adorno”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/adorno/](https://plato.stanford.edu/archives/fall2008/entries/adorno/)>.
+[^zuidervaart-2008]: Zuidervaart, L., 2008, “Theodor W. Adorno”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/adorno/](../a/adorno.md)>.

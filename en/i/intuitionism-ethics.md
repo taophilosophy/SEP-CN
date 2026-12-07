@@ -1,9 +1,10 @@
 # Intuitionism in Ethics
+
 **First published Mon Jul 27, 2026**
 
 *Bedke, Matthew S.*
 
-[*Editor’s Note: The following new entry by Matt Bedke replaces the [former entry](https://plato.stanford.edu/archives/sum2026/entries/intuitionism-ethics/) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by Matt Bedke replaces the [former entry](../i/intuitionism-ethics.md) on this topic by the previous author.*]
 
 What would philosophical ethics be without intuitions? Consider the following sample of cases and propositions, which are meant to elicit an intuitive response.
 
@@ -255,9 +256,9 @@ Some of this literature taps into the broader issue of peer disagreement, where 
 
 Consider the following three cases:
 
-- **Switch:** there are five people on the rail track, and an out of control trolley that will kill all five of them. There is a lever that would divert the trolley onto a different track. But there is a single person on that track who would be killed if you pull the lever and divert the trolley.
-- **Bridge:** there are five people on the rail track, and an out of control trolley that will kill all five of them. There is a large man standing on the bridge over the track. If you pushed him off the bridge onto the track, he would be killed. But he would derail the trolley and so the five people on the track would be saved.
-- **Trap door:** there are five people on the rail track, and an out of control trolley that will kill all five of them. There is a man standing on the bridge over the track. If he fell onto the track he would be killed, but would derail the trolley thus saving the five people on the track. He is standing on a trap door that would open and drop him onto the track if you pulled a lever.
+* **Switch:** there are five people on the rail track, and an out of control trolley that will kill all five of them. There is a lever that would divert the trolley onto a different track. But there is a single person on that track who would be killed if you pull the lever and divert the trolley.
+* **Bridge:** there are five people on the rail track, and an out of control trolley that will kill all five of them. There is a large man standing on the bridge over the track. If you pushed him off the bridge onto the track, he would be killed. But he would derail the trolley and so the five people on the track would be saved.
+* **Trap door:** there are five people on the rail track, and an out of control trolley that will kill all five of them. There is a man standing on the bridge over the track. If he fell onto the track he would be killed, but would derail the trolley thus saving the five people on the track. He is standing on a trap door that would open and drop him onto the track if you pulled a lever.
 
 People tend to say that they should pull the lever in Switch, but that they ought not to push the man off the bridge in Bridge. Bridge looks similar to Switch in that you would be killing one person to save five. So why the different intuitions? One could try to explain away these apparently conflicting intuitions by providing principles that identify the morally relevant differences between the cases. That is grist for the deontologist’s mill.
 
@@ -319,19 +320,15 @@ Nathan Ballantyne and Joshua C. Thurow (2013) disagree on this last point. Couch
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionism-ethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/intuitionism-ethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=intuitionism-ethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/intuitionism-ethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionism-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intuitionism-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intuitionism-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intuitionism-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Stratton-Lake, Philip, “Intuitionism in Ethics”, *Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/intuitionism-ethics/](https://plato.stanford.edu/archives/sum2026/entries/intuitionism-ethics/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionism-ethics).]
+* Stratton-Lake, Philip, “Intuitionism in Ethics”, *Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/intuitionism-ethics/](../i/intuitionism-ethics.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionism-ethics).]
 
 ## Related Entries
 
-*a priori* justification and knowledge | Clarke, Samuel | experimental moral philosophy | intuition | Moore, George Edward: moral philosophy | moral epistemology | moral non-naturalism | moral realism | naturalism: moral | Price, Richard | Prichard, Harold Arthur | Ross, William David | Sidgwick, Henry
+[*a priori* justification and knowledge](../a/apriori.md) | [Clarke, Samuel](../c/clarke.md) | [experimental moral philosophy](../e/experimental-moral.md) | [intuition](../i/intuition.md) | [Moore, George Edward: moral philosophy](../m/moore-moral.md) | [moral epistemology](../m/moral-epistemology.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [moral realism](../m/moral-realism.md) | [naturalism: moral](../n/naturalism-moral.md) | [Price, Richard](../r/richard-price.md) | [Prichard, Harold Arthur](../p/prichard.md) | [Ross, William David](../w/william-david-ross.md) | [Sidgwick, Henry](../s/sidgwick.md)
 
 [^andow-2018]: Andow, James, 2018, “Are Intuitions About Moral Relevance Susceptible to Framing Effects?”, *Review of Philosophy and Psychology*, 9(1): 115–141. doi:10.1007/s13164-017-0352-5
 

@@ -1,9 +1,10 @@
 # Innateness and Language
+
 **First published Mon Jun 29, 2026**
 
 *Dupre, Gabe*
 
-[*Editor’s Note: The following new entry by Gabe Dupre replaces the [former entry](https://plato.stanford.edu/archives/sum2026/entries/innateness-language/) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by Gabe Dupre replaces the [former entry](../i/innateness-language.md) on this topic by the previous author.*]
 
 Questions about the role of experience in biological development, specifically cognitive development, are as old as philosophy (discussed by, e.g., Plato and Mencius). In the early modern period, these debates took central stage, focusing on the role of experience in the provision and justification of various forms of knowledge, with rationalists like Descartes and Leibniz arguing that knowledge of, for example, God or mathematics is in some sense independent of sensory experience, against empiricists like Locke and Hume who viewed all knowledge as a product of sensory experience (see Markie & Folescu 2021)[^markie-2021].
 
@@ -23,8 +24,8 @@ This raises the question: given that all parties agree that there must be someth
 
 This entry will be focused on the original, and still most significant, argument for linguistic nativism: the poverty of the stimulus argument (PoS). In section 2, I will discuss Chomsky’s original PoS argument as well as several variations. Section 3 situates these discussions of innateness within the broader scope of linguistic, psychological, and biological theory. Section 4 expands the range of targets from syntax to phonology and morphology. Section 5 details PoS arguments within semantics. Sections 6 and 7 introduce the major forms of empiricist response to PoS arguments, and shows how these result in alternative models of linguistic competence and acquisition. Two supplements
 
-- [A. Innateness and (Large) Language Models](innateness-language.llms.md) addresses the relevance of recent developments in Generative AI, specifically Language Models, to the nativism debate, and
-- [B. Suggestive, But Inconclusive, Lines of Research into Nativism](innateness-language.nativism.md) addresses the wide range of considerations other than PoS arguments which have been appealed to in discussions of nativism, such as the speed and ease of language acquisition, neural localization, dissociation, language universals, and critical periods.
+* [A. Innateness and (Large) Language Models](innateness-language.llms.md) addresses the relevance of recent developments in Generative AI, specifically Language Models, to the nativism debate, and
+* [B. Suggestive, But Inconclusive, Lines of Research into Nativism](innateness-language.nativism.md) addresses the wide range of considerations other than PoS arguments which have been appealed to in discussions of nativism, such as the speed and ease of language acquisition, neural localization, dissociation, language universals, and critical periods.
 
 ## 2. Chomsky’s Poverty of the Stimulus Argument
 
@@ -372,24 +373,20 @@ As noted above, while most research into questions of linguistic nativism has fo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-language). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/innateness-language/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=innateness-language&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/innateness-language/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-language" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/innateness-language/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=innateness-language&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/innateness-language/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Cowie, Fiona, “Innateness and Language”, *Stanford Encyclopedia of Philosophy* (Summer 2006 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2006/entries/innateness-language/](https://plato.stanford.edu/archives/sum2006/entries/innateness-language/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-language).]
-- Goldberg, Yoav, 2019, “[Assessing BERT’s Syntactic Abilities](https://arxiv.org/abs/1901.05287)”, arXiv:1901.05287. doi:10.48550/ARXIV.1901.05287
-- Idsardi, William J., 2005, “[Poverty of the Stimulus Arguments in Phonology](https://scispace.com/pdf/poverty-of-the-stimulus-arguments-in-phonology-qubvoeru7z.pdf)”
-- [Papers on linguistic innateness](https://philpapers.org/browse/linguistic-innateness), compiled at PhilPapers.org.
-- [Papers on Large Language Models](https://philpapers.org/browse/large-language-models), compild at PhilPapers.org.
-- Entries on [Noam Chomsky](https://iep.utm.edu/chomsky-philosophy/) and [Knowledge of Language](https://iep.utm.edu/knowlang/) in the *Internet Encyclopedia of Philosophy*.
+* Cowie, Fiona, “Innateness and Language”, *Stanford Encyclopedia of Philosophy* (Summer 2006 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2006/entries/innateness-language/](../i/innateness-language.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-language).]
+* Goldberg, Yoav, 2019, “[Assessing BERT’s Syntactic Abilities](https://arxiv.org/abs/1901.05287)”, arXiv:1901.05287. doi:10.48550/ARXIV.1901.05287
+* Idsardi, William J., 2005, “[Poverty of the Stimulus Arguments in Phonology](https://scispace.com/pdf/poverty-of-the-stimulus-arguments-in-phonology-qubvoeru7z.pdf)”
+* [Papers on linguistic innateness](https://philpapers.org/browse/linguistic-innateness), compiled at PhilPapers.org.
+* [Papers on Large Language Models](https://philpapers.org/browse/large-language-models), compild at PhilPapers.org.
+* Entries on [Noam Chomsky](https://iep.utm.edu/chomsky-philosophy/) and [Knowledge of Language](https://iep.utm.edu/knowlang/) in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-childhood, the philosophy of | compositionality | connectionism | innate/acquired distinction | innateness: and contemporary theories of cognition | innateness: historical controversies | linguistics: philosophy of | meaning: of words | mind: modularity of | rationalism vs. empiricism
+[childhood, the philosophy of](../c/childhood.md) | [compositionality](../c/compositionality.md) | [connectionism](../c/connectionism.md) | [innate/acquired distinction](../i/innate-acquired.md) | [innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [innateness: historical controversies](../i/innateness-history.md) | [linguistics: philosophy of](../l/linguistics.md) | [meaning: of words](../w/word-meaning.md) | [mind: modularity of](../m/modularity-mind.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md)
 
 ### Acknowledgments
 
@@ -555,7 +552,7 @@ Thanks to Gabbrielle Johnson and Jared Meoni for looking at a draft of this entr
 
 [^gallistel-1998]: Gallistel, Charles R., 1998, “Symbolic Processes in the Brain”, in *An Invitation to Cognitive Science, Volume 4: Methods, Models, and Conceptual Issues*, Daniel N. Osherson, Saul Sternberg, and Don Scarborough (eds), Cambridge, MA: The MIT Press, 1–51 (ch. 1). doi:10.7551/mitpress/3967.003.0004
 
-[^gasparri-2015]: Gasparri, Luca and Diego Marconi, 2015 [2024], “Word Meaning”, in *The Stanford Encyclopedia of Philosophy* (Summer 2024 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2024/entries/word-meaning/](https://plato.stanford.edu/archives/sum2024/entries/word-meaning/).
+[^gasparri-2015]: Gasparri, Luca and Diego Marconi, 2015 [2024], “Word Meaning”, in *The Stanford Encyclopedia of Philosophy* (Summer 2024 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2024/entries/word-meaning/](../w/word-meaning.md).
 
 [^gilkerson-2017]: Gilkerson, Jill, Jeffrey A. Richards, Steven F. Warren, Judith K. Montgomery, Charles R. Greenwood, D. Kimbrough Oller, John H. L. Hansen, and Terrance D. Paul, 2017, “Mapping the Early Language Environment Using All-Day Recordings and Automated Analysis”, *American Journal of Speech-Language Pathology*, 26(2): 248–265. doi:10.1044/2016_AJSLP-15-0169
 
@@ -683,7 +680,7 @@ Thanks to Gabbrielle Johnson and Jared Meoni for looking at a draft of this entr
 
 [^margolis-2013]: Margolis, Eric and Stephen Laurence, 2013, “In Defense of Nativism”, *Philosophical Studies*, 165(2): 693–718. doi:10.1007/s11098-012-9972-x
 
-[^markie-2021]: Markie, Peter and M. Folescu, 2021 [2023], “Rationalism vs. Empiricism” (Spring 2023), in *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2023/entries/rationalism-empiricism/](https://plato.stanford.edu/archives/spr2023/entries/rationalism-empiricism/)>.
+[^markie-2021]: Markie, Peter and M. Folescu, 2021 [2023], “Rationalism vs. Empiricism” (Spring 2023), in *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2023/entries/rationalism-empiricism/](../r/rationalism-empiricism.md)>.
 
 [^markman-1989]: Markman, Ellen M., 1989, *Categorization and Naming in Children: Problems of Induction* (The MIT Press Series in Learning, Development, and Conceptual Change), Cambridge, MA: The MIT Press. doi:10.7551/mitpress/1750.001.0001
 
@@ -761,7 +758,7 @@ Thanks to Gabbrielle Johnson and Jared Meoni for looking at a draft of this entr
 
 [^reiss-2018]: Reiss, Charles, 2018, “Substance Free Phonology”, in *The Routledge Handbook of Phonological Theory*, S. J. Hannahs and Anna R. K. Bosch (eds), London: Routledge, 425–452 (ch. 15).
 
-[^robbins-2009]: Robbins, Philip and Zoe Drayson, 2009 [2025], “Modularity of Mind”, in *The Stanford Encyclopedia of Philosophy* (Fall 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2025/entries/modularity-mind/](https://plato.stanford.edu/archives/fall2025/entries/modularity-mind/)>.
+[^robbins-2009]: Robbins, Philip and Zoe Drayson, 2009 [2025], “Modularity of Mind”, in *The Stanford Encyclopedia of Philosophy* (Fall 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2025/entries/modularity-mind/](../m/modularity-mind.md)>.
 
 [^ross-1967]: Ross, John Robert, 1967, *Constraints on Variables in Syntax*, PhD Thesis, Massachusetts Institute of Technology.
 

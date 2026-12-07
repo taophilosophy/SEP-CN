@@ -1,4 +1,5 @@
 # Homosexuality
+
 **First published Tue Aug 6, 2002; substantive revision Tue Apr 28, 2020**
 
 *Pickett, Brent*
@@ -105,19 +106,15 @@ Yet as the foregoing also clearly shows, the policy and legal debates surroundin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=homosexuality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/homosexuality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=homosexuality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/homosexuality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=homosexuality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/homosexuality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=homosexuality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/homosexuality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Queer Theory Reading List](https://www.brown.edu/campus-life/support/lgbtq/graduate-student-resources/queer-theory-reading-list), compiled by the LGBTQ Center, Brown University
+* [Queer Theory Reading List](https://www.brown.edu/campus-life/support/lgbtq/graduate-student-resources/queer-theory-reading-list), compiled by the LGBTQ Center, Brown University
 
 ## Related Entries
 
-Aquinas, Thomas | ethics: natural law tradition | feminist philosophy, topics: perspectives on the self | Foucault, Michel
+[Aquinas, Thomas](../a/aquinas.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [Foucault, Michel](../f/foucault.md)
 
 [^alderson-2016]: Alderson, David, 2016, *Sex, Needs & Queer Culture: From liberation to the Postgay*, London: Zed Books.
 

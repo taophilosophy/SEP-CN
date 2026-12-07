@@ -1,4 +1,5 @@
 # Inquiry
+
 **First published Tue Nov 17, 2026**
 
 *Falbo, Arianna, Thorstad, David, Whitcomb, Dennis*
@@ -75,7 +76,7 @@ What is a question? When considering this question—which has been dubbed the �
 
 #### 2.2.1 Contents of Questions
 
-Debates regarding the content of questions (see the entry on questions) matter for inquiry because they inform our understanding of when a question counts as being answered or fully resolved. As we will see (Section 2.5), many philosophers argue that answering a question is a necessary condition for achieving the aim of inquiry.
+Debates regarding the content of questions (see the entry on [questions](../q/questions.md)) matter for inquiry because they inform our understanding of when a question counts as being answered or fully resolved. As we will see (Section 2.5), many philosophers argue that answering a question is a necessary condition for achieving the aim of inquiry.
 
 Some theorists reduce the contents of questions to the contents of certain sentences with which (they claim) interrogatives are synonymous. Interrogative sentences like “Does Alice sing?” may be synonymous with *performative sentences* like “I ask you whether Alice sings” (Lewis 1970)[^lewis-1970] or *imperative sentences* like “Bring it about that I know whether Alice sings” (Åqvist 1975, Hintikka 1976)[^åqvist-1975][^hintikka-1976]. While there are several candidates for the contents of these latter sentences, Lewis and Åqvist and Hintikka treat their contents as propositions. This may have objectionable consequences, such as the implication that the contents of questions can be true or false (Braun 2019)[^braun-2019].
 
@@ -205,7 +206,7 @@ Most work in the virtue epistemology of inquiry comes from the *responsibilist* 
 
 An alternative *virtue reliabilist* tradition identifies epistemic virtues with reliable faculties such as vision or memory. In this tradition, Sosa (2007, 2009, 2021)[^sosa-2007][^sosa-2009][^sosa-2021] influentially understands epistemic normativity as a kind of performance normativity. We can evaluate an archer’s performance for accuracy (hitting the target), adroitness (deploying the archer’s competence or skill), and aptness (hitting the target because of the archer’s skill). For Sosa, we can likewise view beliefs as performances to be assessed for accuracy (when true), adroitness (when deploying reliable faculties) and aptness (when true because of the deployment of reliable faculties). Sosa analyzes knowledge as apt belief, and also argues that there is a second branch of epistemology in addition to the theory of knowledge: *intellectual ethics*. Intellectual ethics involves “evaluation and norms pertinent to intellectual matters generally” (Sosa 2007, 89)[^sosa-2007], including many matters involved with inquiry (such as the matter of whether one’s beliefs are trivial or significant). Several theorists have drawn upon this broad framework to evaluate zetetic conduct (Navarro and Pino 2024, Carter and Willard-Kyle 2025, Fleisher 2025)[^carter-2025][^fleisher-2025][^navarro-2024].
 
-A further framework (often overlapping with virtue epistemology) is *regulative epistemology* (Goldman 1978, Bishop and Trout 2005, Roberts and Wood 2007, Ballantyne 2019)[^ballantyne-2019][^bishop-2005][^goldman-1978][^roberts-2007]. Regulative epistemology aims to *guide* intellectual practices, including practices of inquiry, by providing actionable advice for inquirers, especially in light of their cognitive biases or other limitations. This guidance differs from *analysis* (the attempt to delineate the nature of some phenomenon such as knowledge; see the entry on the analysis of knowledge) and from *evaluation* (the attempt to adjudicate whether some phenomenon possesses some evaluative feature such as rationality).
+A further framework (often overlapping with virtue epistemology) is *regulative epistemology* (Goldman 1978, Bishop and Trout 2005, Roberts and Wood 2007, Ballantyne 2019)[^ballantyne-2019][^bishop-2005][^goldman-1978][^roberts-2007]. Regulative epistemology aims to *guide* intellectual practices, including practices of inquiry, by providing actionable advice for inquirers, especially in light of their cognitive biases or other limitations. This guidance differs from *analysis* (the attempt to delineate the nature of some phenomenon such as knowledge; see the entry on the [analysis of knowledge](../k/knowledge-analysis.md)) and from *evaluation* (the attempt to adjudicate whether some phenomenon possesses some evaluative feature such as rationality).
 
 Unlike analysis and evaluation, guidance is in the business of telling us what to do in an implementable, followable way (Steinberger 2019)[^steinberger-2019]. Guidance thus aims to provide useful tools and methods for inquirers. These tools and methods include algorithms (Bishop and Trout 2005)[^bishop-2005], case studies of virtuous exemplars (Roberts and Wood 2007)[^roberts-2007], mental “pictures”—images and metaphors—to integrate into our thinking (Ballantyne 2019)[^ballantyne-2019], and snappy sayings to internalize—such as the saying “Causal arguments have holes if they don’t have controls” (Bishop et al. 2026.
 
@@ -241,7 +242,7 @@ The first norm prohibits agents from inquiring into questions whose answers they
 
 By contrast, those who deny Inquiry-IA Link (Falbo 2021, 2023a; D. Friedman 2025a)[^falbo-2021][^falbo-2023a][^friedman-2025a] more sharply distinguish norms governing inquiry from norms governing interrogative attitudes.
 
-Meanwhile, *Ignorance Norm for Asking* applies only to the speech act of asking—and more specifically, at least in the work of the authors who have developed its details thus far—only to certain *kinds* of asking. Other normative principles involving asking have been explored as well. For example, it has been argued that we should ask someone a question only if we have reason to believe that they know its answer (Sorensen 1981)[^sorensen-1981], or only if they *do* know its answer (Schaffer 2006, Haziza 2023c)[^haziza-2023c][^schaffer-2006]. Theorists have also explored interrogative analogues of Gricean conversational maxims (see the entry on pragmatics): analogues of those maxims which govern, not assertions, but askings (Braun 2011)[^braun-2011].
+Meanwhile, *Ignorance Norm for Asking* applies only to the speech act of asking—and more specifically, at least in the work of the authors who have developed its details thus far—only to certain *kinds* of asking. Other normative principles involving asking have been explored as well. For example, it has been argued that we should ask someone a question only if we have reason to believe that they know its answer (Sorensen 1981)[^sorensen-1981], or only if they *do* know its answer (Schaffer 2006, Haziza 2023c)[^haziza-2023c][^schaffer-2006]. Theorists have also explored interrogative analogues of Gricean conversational maxims (see the entry on [pragmatics](../p/pragmatics.md)): analogues of those maxims which govern, not assertions, but askings (Braun 2011)[^braun-2011].
 
 A second dimension concerns the *epistemic modality* in which norms are formulated. Norms can be formulated using modalities such as belief (J. Friedman 2019a, Fraser 2026)[^fraser-2026][^friedman-2019a], knowledge (Rescher 2000, Sapir and van Elswyk 2021)[^rescher-2000][^sapir-2021], understanding (El Shazly 2025), epistemic improvement (Archer 2021; Falbo 2023a, 2024)[^archer-2021][^falbo-2023a][^falbo-2024]**,** and being sure (Goodman and Holguín 2023)[^goodman-2023]. For example:
 
@@ -275,7 +276,7 @@ A fifth dimension concerns *positive* and *negative* norms. Negative norms forbi
 
 This norm requires agents to wonder about at least one disjunct of any disjunctive question they wonder about.
 
-The distinction between positive and negative norms often overlaps a sixth dimension of variation: the *scope* of norms (see the entry on structural rationality). *Narrow scope* norms feature deontic operators that take narrower scope than some other operators, as in the stylized requirement: if *A*, ought(not *B*). *Wide scope* norms give deontic operators wider scope, as in the stylized requirement: ought(if *A*, not *B*).
+The distinction between positive and negative norms often overlaps a sixth dimension of variation: the *scope* of norms (see the entry on [structural rationality](../r/rationality-structural.md)). *Narrow scope* norms feature deontic operators that take narrower scope than some other operators, as in the stylized requirement: if *A*, ought(not *B*). *Wide scope* norms give deontic operators wider scope, as in the stylized requirement: ought(if *A*, not *B*).
 
 We can often study wide scope counterparts to narrow scope norms, such as:
 
@@ -303,18 +304,18 @@ Many normative discussions relate inquiry to *evidence*. Failures to properly co
 
 For example, consider the following recent views on the relationship between inquiry and evidence.
 
-- If you are trying to make up your mind about whether p, and there is a unique sound path of reasoning from your evidence to p, then you have an epistemic duty to reason via that path. (McGrath 2025)[^mcgrath-2025]
-- We ought to collect information relevant to a given question whenever we want to settle it and don’t yet possess information which does as much. (Rosa 2024)[^rosa-2024]
+* If you are trying to make up your mind about whether p, and there is a unique sound path of reasoning from your evidence to p, then you have an epistemic duty to reason via that path. (McGrath 2025)[^mcgrath-2025]
+* We ought to collect information relevant to a given question whenever we want to settle it and don’t yet possess information which does as much. (Rosa 2024)[^rosa-2024]
 
 Relatedly, when analyzing the concept of *obliviousness*, and specifically, cases where an inquirer completely misses something that should have been obvious to them, Martín (2025)[^martín-2025] defends the following:
 
-- *S* should take the rational route to *p* that is immediately available to *S* at *t* when knowledge of *p* is directly relevant to pursuing an aim that *S* is or should be actively pursuing at *t*. (Martín 2025)[^martín-2025]
+* *S* should take the rational route to *p* that is immediately available to *S* at *t* when knowledge of *p* is directly relevant to pursuing an aim that *S* is or should be actively pursuing at *t*. (Martín 2025)[^martín-2025]
 
 These claims are examples of what Simion (2024a)[^simion-2024a] calls “principles of responsibility in inquiry”, whose implications for inquiry and justified belief have been explored at length (Kelp 2023, Simion 2024b, Kelp et al. 2025)[^kelp-2023][^kelp-2025][^simion-2024b].
 
 There are also views which concern the relationship between one’s evidence and whether one ought to inquire further or open inquiry into some question.
 
-- You ought not to inquire into *p* if the available evidence is such that you ought to have reached a firm conclusion about *p*. (Hubacher Haerle 2023)[^hubacher-2023]
+* You ought not to inquire into *p* if the available evidence is such that you ought to have reached a firm conclusion about *p*. (Hubacher Haerle 2023)[^hubacher-2023]
 
 This principle addresses the puzzling phenomenon of double (or triple-, or quadruple-, etc.) checking the facts, continuing to inquire about them after we should perhaps have stopped. Several theorists of inquiry have focused their gaze on this phenomenon, offering a range of accounts of its nature and normativity (Whitcomb 2010, J. Friedman 2019b, Vazard 2022, Falbo 2023a, Haziza 2023a, Carter and Hawthorne 2024, Woodard 2024, Gaszczyk 2026, Soles 2025)[^carter-2025][^carter-2024][^falbo-2023a][^falbo-2024][^friedman-2019b][^gaszczyk-2026][^haziza-2023a][^haziza-2024][^soles-2025][^vazard-2022][^whitcomb-2010][^woodard-2024].
 
@@ -346,7 +347,7 @@ Beyond epistemic injustice, some authors study *zetetic rights*, which consider 
 
 A relatively new and related area of scholarship concerns neurodivergent inquirers, including inquirers with autism, ADHD, and OCD (Vazard 2022, Hubacher Haerle 2023, Flores 2023, Field and Sylvan 2025, Steglich-Petersen and Varga 2025, Varga and Steglich-Petersen 2026)[^field-2025][^flores-2023][^flores-2023-2][^hubacher-2023][^steglich-petersen-2025][^varga-2026][^vazard-2022]. This work has highlighted how neurodivergent cognition (including some patterns of neurodivergent attention and forms of inquiry) may offer distinct benefits to individuals and groups, and may illustrate gaps in contemporary normative theorizing about inquiry, which has commonly centered on neurotypical inquirers (for a survey see Field and Sylvan 2025)[^field-2025].
 
-More generally, theorists have emphasized how curiosity, as well as the broader perspectives we take in our inquiries—such as the topics and questions we take to be relevant and worthy of pursuit—can be significantly shaped by social and political forces (Zurn 2021, Watson 2023, Sliwa 2024, Yumuşak 2024, Vazard 2026)[^sliwa-2024][^vazard-2026][^watson-2023][^yumuşak-2024][^zurn-2021]. Related themes have been widely discussed in the philosophy of science, especially in work that criticizes the “value-free” ideal, the idea that scientific inquiry should aim wholly at ends that are (traditionally classified as being) purely epistemic such as truth (Longino 1990, Anderson 1995, Kitcher 2001, Douglas 2009, and the entry on scientific objectivity)[^anderson-1995][^douglas-2009][^kitcher-2001][^longino-1990]. Many theorists have argued that it is impossible to conduct scientific research in a way that is free from social or political values. One key place where values emerge is within the process of topic selection, where researchers must determine which questions to investigate. An illustrative example comes from Anderson (2004)[^anderson-2004], who documents how traditional research on divorce (which has treated lifelong marriage as a normative ideal) often inquires into whether divorce has negative effects, whereas less traditional feminist researchers have inquired into questions about how individuals vary in their opinions about divorce, and in how they cope with it. The general lesson is that values inform inquiry, guiding what we learn about the world.
+More generally, theorists have emphasized how curiosity, as well as the broader perspectives we take in our inquiries—such as the topics and questions we take to be relevant and worthy of pursuit—can be significantly shaped by social and political forces (Zurn 2021, Watson 2023, Sliwa 2024, Yumuşak 2024, Vazard 2026)[^sliwa-2024][^vazard-2026][^watson-2023][^yumuşak-2024][^zurn-2021]. Related themes have been widely discussed in the philosophy of science, especially in work that criticizes the “value-free” ideal, the idea that scientific inquiry should aim wholly at ends that are (traditionally classified as being) purely epistemic such as truth (Longino 1990, Anderson 1995, Kitcher 2001, Douglas 2009, and the entry on [scientific objectivity](../s/scientific-objectivity.md)). Many theorists have argued that it is impossible to conduct scientific research in a way that is free from social or political values. One key place where values emerge is within the process of topic selection, where researchers must determine which questions to investigate. An illustrative example comes from Anderson (2004)[^anderson-2004], who documents how traditional research on divorce (which has treated lifelong marriage as a normative ideal) often inquires into whether divorce has negative effects, whereas less traditional feminist researchers have inquired into questions about how individuals vary in their opinions about divorce, and in how they cope with it. The general lesson is that values inform inquiry, guiding what we learn about the world.
 
 ## References（引用注释）
 
@@ -354,20 +355,16 @@ More generally, theorists have emphasized how curiosity, as well as the broader 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=inquiry). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/inquiry/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=inquiry&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/inquiry/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=inquiry" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/inquiry/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=inquiry&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/inquiry/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Philpapers Topic: Inquiry](https://philpapers.org/browse/inquiry) (edited by Joshua Habgood-Coote)
-- [The Inquiry Network](https://inquirynetwork.weebly.com/)
+* [Philpapers Topic: Inquiry](https://philpapers.org/browse/inquiry) (edited by Joshua Habgood-Coote)
+* [The Inquiry Network](https://inquirynetwork.weebly.com/)
 
 ## Related Entries
 
-attention | epistemology | epistemology: virtue | evidence, higher-order | feminist philosophy, interventions: epistemology and philosophy of science | learning theory, formal | metaepistemology | Peirce, Charles Sanders | questions | rationality: structural | scientific objectivity
+[attention](../a/attention.md) | [epistemology](../e/epistemology.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [evidence, higher-order](../h/higher-order-evidence.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [learning theory, formal](../l/learning-formal.md) | [metaepistemology](../m/metaepistemology.md) | [Peirce, Charles Sanders](../p/peirce.md) | [questions](../q/questions.md) | [rationality: structural](../r/rationality-structural.md) | [scientific objectivity](../s/scientific-objectivity.md)
 
 ### Acknowledgments
 
@@ -895,7 +892,7 @@ The authors wish to thank Christoph Kelp and Christopher Willard-Kyle for helpfu
 
 [^sorensen-1981]: Sorensen, Roy, 1981, “Pragmatic Paradox Liable Questions”, *Philosophical Studies*, 39(2): 155–162.
 
-[^sorensen-2024]: –––, 2024, “Epistemic Paradoxes”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/epistemic-paradoxes/](https://plato.stanford.edu/archives/fall2024/entries/epistemic-paradoxes/)>.
+[^sorensen-2024]: –––, 2024, “Epistemic Paradoxes”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/epistemic-paradoxes/](../e/epistemic-paradoxes.md)>.
 
 [^sosa-2007]: Sosa, Ernest, 2007, *A Virtue Epistemology: Apt Belief and Reflective Knowledge* (Volume 1), Oxford: Oxford University Press.
 

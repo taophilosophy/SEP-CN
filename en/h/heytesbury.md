@@ -1,4 +1,5 @@
 # William Heytesbury
+
 **First published Fri Jan 19, 2018; substantive revision Fri Jun 19, 2026**
 
 *Hanke, Miroslav, Jung, Elzbieta*
@@ -13,26 +14,26 @@ Heytesbury’s extant writings, which are currently agreed to have originated in
 
 **Works agreed to be authentic:**
 
-- *Regulae solvendi sophismata* [RSS] or *Logica*
-- *Sophismata* [Soph]
-- *Sophismata asinina* [SophAs]
-- *Iuxta hunc textum* [IHT] or *Consequentiae Heytesbury*
-- *De sensu composito et diviso* [SCD]
+* *Regulae solvendi sophismata* [RSS] or *Logica*
+* *Sophismata* [Soph]
+* *Sophismata asinina* [SophAs]
+* *Iuxta hunc textum* [IHT] or *Consequentiae Heytesbury*
+* *De sensu composito et diviso* [SCD]
 
 *Regulae solvendi sophismata* [RSS] or *Logica* (a collection of six treatises: on paradoxes, on knowing and doubting, on relative terms, on beginning and ceasing, on maxima and minima, and on the speed of motions) is concerned with instructions for solving different types of sophisms in the first year of logical studies. In a way, [RSS] is a paradigm of authenticity for Heytesbury’s works (mutual coherence being used as the criterion of authenticity). *Sophismata* [Soph] is a collection of sophisms for advanced students working on natural philosophy. *Sophismata asinina* [SophAs] is a collection of sophistical proofs that the reader is a donkey. *Iuxta hunc textum* [IHT], also known as *Consequentiae Heytesbury*, is a collection of sophisms designed for testing formal inference rules. *De sensu composito et diviso* [SCD] is a manual on the logical analysis of the *de re*/*de dicto* ambiguity.
 
 **Works of uncertain authenticity:**
 
-- *Probationes conclusionum*
-- *Casus obligationis* [CO]
-- *De propositionibus multiplicibus* or *De propositionum multiplicium significatione*
-- *Termini naturales*
+* *Probationes conclusionum*
+* *Casus obligationis* [CO]
+* *De propositionibus multiplicibus* or *De propositionum multiplicium significatione*
+* *Termini naturales*
 
 *Probationes conclusionum* follows [RSS] and analyses sophisms of various kinds. *Casus obligationis* [CO] is a collection of epistemic sophisms, related to the second chapter of [RSS]. *De propositionibus multiplicibus* is a short treatise on the analysis and inferential roles of various kinds of sentences. *Termini naturales* is a vocabulary of elementary physics, very popular in the late-medieval period.[^note-3]
 
 **Works which have been erroneously attributed to Heytesbury in the past:**
 
-- *De veritate et falsitate propositionis* (authored by Henry Hopton)
+* *De veritate et falsitate propositionis* (authored by Henry Hopton)
 
 *De veritate et falsitate propositionis* is a treatise on sentential semantics motivated by the analysis of the sophism “*Every sentence is true or* *false*”.[^note-4]
 
@@ -49,7 +50,7 @@ Sentences proposed to the respondent split into “relevant” or “irrelevant�
 *Game 1.*
 
 | *Opponent’s moves* | *Respondent’s moves* | *Justification* |
-| --- | --- | --- |
+| ------------------ | -------------------- | --------------- |
 | **[O1] POSITIO**: The king is seated or you are in Rome. | **[R1]** I admit the *casus*. | The *casus* is possible. |
 | **[O2] PROPONITUR:** The king is seated. | **[R2]** I doubt that. | Irrelevant and not known to be true or false in the external world. |
 | **[O3] PROPONITUR:** You are in Rome. | **[R3]** I negate that. | Irrelevant and known to be false. |
@@ -68,7 +69,7 @@ A principle utilized in Heytesbury’s solution to various paradoxes states that
 *Game 2.*
 
 | *Opponent’s moves* | *Respondent’s moves* | *Justification* |
-| --- | --- | --- |
+| ------------------ | -------------------- | --------------- |
 | **[O1] POSITIO**: “All mice are grey” signifies that all cats are blue. All cats are white. | **[R1]** I concede the *casus*. | The *casus* is possible. |
 | **[O2] PROPONITUR:** All mice are grey. | **[R2]** I concede that. | Irrelevant and known to be true in the external world. |
 | **[O3] PROPONITUR:** The sentence “all mice are grey” is true. | **[R3]** I negate that. | Relevant and inconsistent with the *casus*. |
@@ -81,14 +82,14 @@ The genre of “*proprietates terminorum*” developed in the twelfth century al
 
 Supposition is a semantic relation between terms and the object(s) they stand for in a sentential context. The modes of supposition are connected to the way sentences can be analyzed (*expositio*), in particular, to the way general terms can be replaced by a structured collection of subordinate terms, the so-called “*descensus*”. The following classifications of suppositions can be reconstructed from Heytesbury’s writings:
 
-- (1) material supposition (*s. materialis*)
-- (2) personal supposition (*s. personalis*)
-- (2.1) discrete supposition (*s. discreta*)
-- (2.2) common supposition (*s. communis*)
-- (2.21) determinate supposition (*s. determinata*)
-- (2.22) confused supposition (*s. confusa*)
-- (2.221) merely confused or non-distributive supposition (*s. confusa tantum*, *confusa non distributiva*)
-- (2.222) confused and distributive supposition (*s. confusa distributiva*)
+* (1) material supposition (*s. materialis*)
+* (2) personal supposition (*s. personalis*)
+* (2.1) discrete supposition (*s. discreta*)
+* (2.2) common supposition (*s. communis*)
+* (2.21) determinate supposition (*s. determinata*)
+* (2.22) confused supposition (*s. confusa*)
+* (2.221) merely confused or non-distributive supposition (*s. confusa tantum*, *confusa non distributiva*)
+* (2.222) confused and distributive supposition (*s. confusa distributiva*)
 
 Material supposition (“only you are a donkey” in “only you are a donkey is false”) consists in mentioning an expression ([SophAs] 403), whereas personal (or significative) supposition consists in using it ([SophAs] 404). Discrete supposition is a personal supposition of a singular term ([SophAs] 390);[^note-14] its complement is usually called “common” supposition and is further divided into determinate and confused suppositions. Determinate supposition is exemplified by the supposition of “human” in “some human is an animal” ([SCD] 1494: fol. 3va [1988a: 427]), connected to the *descensus*, whereby it can be paraphrased as “this human is an animal or that human is an animal etc.” ([SophAs] 387). Merely confused or non-distributive supposition is exemplified by the supposition of “animal” in “every human is an animal” and connected to “disjunctive” *descensus* ([SCD] 1494, fol. 2va–vb [1988a: 420–421]; [Soph] soph. 7 [1494: fol. 106rb] and soph. 16 (1494: fol. 127vb)), whereby it can be paraphrased as “every man is this animal or that animal etc.” Confused and distributive suppositions are most typically exemplified by the supposition of “human” in “every human is an animal”, connecting the *descensus* to every instance of the common term, whereby it can be paraphrased as “this human is an animal and that human is an animal etc.” ([SCD] 1494: fol. 2va–vb [1988a: 420–421]; [Soph] soph. 7 [1494: fol. 106rb] and soph. 16 [1494: fol. 127vb]).
 
@@ -208,13 +209,13 @@ or:
 
 The solution to paradoxes is exemplified by the *casus*, where Socrates only pronounces the sentence “Socrates is saying something false”, henceforth labelled (s). Five elementary settings differ in assumptions concerning its meaning:
 
-- (1) the meaning of (s) is not posited
-- (2) the meaning of (s) is posited, such that:
-- (2.1) (s) has precisely its standard meaning
-- (2.2) (s) has its standard meaning, but not precisely its standard meaning, and the additional meaning is not certified
-- (2.3) (s) has its standard meaning and its additional meaning is certified, such that:
-- (2.31) (s) has a logical form of a conjunction
-- (2.32) (s) has a logical form of a disjunction
+* (1) the meaning of (s) is not posited
+* (2) the meaning of (s) is posited, such that:
+* (2.1) (s) has precisely its standard meaning
+* (2.2) (s) has its standard meaning, but not precisely its standard meaning, and the additional meaning is not certified
+* (2.3) (s) has its standard meaning and its additional meaning is certified, such that:
+* (2.31) (s) has a logical form of a conjunction
+* (2.32) (s) has a logical form of a disjunction
 
 For Heytesbury, “to solve a paradox” is to instruct the respondent in the corresponding *obligatio*-game. His instructions are as follows:
 
@@ -227,7 +228,7 @@ The corresponding moves are:
 *Game 3.*
 
 | *Opponent’s moves* | *Respondent’s moves* | *Justification* |
-| --- | --- | --- |
+| ------------------ | -------------------- | --------------- |
 | **[O1] POSITIO**: Socrates only pronounces (s). | **[R1]** I admit the *casus*. | The *casus* is possible. |
 | **[O2] PROPONITUR:** (s) is false. | **[R2]** ??? | Irrelevant and ??? |
 
@@ -242,7 +243,7 @@ The corresponding moves are:
 *Game 4.*
 
 | *Opponent’s moves* | *Respondent’s moves* | *Justification* |
-| --- | --- | --- |
+| ------------------ | -------------------- | --------------- |
 | **[O1] POSITIO**: Socrates only pronounces (s) and (s) signifies precisely that (s) is false | **[R1]** I do not admit the *casus*. | The *casus* is inconsistent. |
 
 Since *obligationes* are consistency-maintenance games, the only non-losing strategy for a respondent is not to start such a game, for otherwise he would be dragged into inconsistency via the well-known paradoxical reasoning.
@@ -256,7 +257,7 @@ The corresponding moves are:
 *Game 5.*
 
 | *Opponent’s moves* | *Respondent’s moves* | *Justification* |
-| --- | --- | --- |
+| ------------------ | -------------------- | --------------- |
 | **[O1] POSITIO**: Socrates only pronounces (s) and (s) signifies that (s) is false | **[R1]** I admit the *casus*. | The *casus* is consistent. |
 | **[O2] PROPONITUR:** (s) is false. | **[R2]** I concede that. | Implied by the *casus*. |
 | **[O3] PROPONITUR:** “(s) is false” is true. | **[R3]** I deny that. | Incompatible with the *casus*. |
@@ -349,25 +350,21 @@ As a logician, Heytesbury strongly influenced logic in fourteenth and fifteenth-
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heytesbury). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/heytesbury/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=heytesbury&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/heytesbury/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heytesbury" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/heytesbury/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=heytesbury&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/heytesbury/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Longeway, John, “William Heytesbury,” *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/heytesbury/](https://plato.stanford.edu/archives/win2017/entries/heytesbury/)>. [This was the previous entry on Heytesbury in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heytesbury).]
+* Longeway, John, “William Heytesbury,” *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/heytesbury/](../h/heytesbury.md)>. [This was the previous entry on Heytesbury in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=heytesbury).]
 
 ## Related Entries
 
-Bradwardine, Thomas | Burley [Burleigh], Walter | consequence, medieval theories of | insolubles [= *insolubilia*] | Kilvington, Richard | logic: epistemic | logical consequence | *obligationes*, medieval theories of | *sophismata* [= sophisms] | terms, properties of: medieval theories of
+Bradwardine, Thomas | [Burley \[Burleigh\], Walter](../b/burley.md) | [consequence, medieval theories of](../c/consequence-medieval.md) | [insolubles \[= *insolubilia*\]](../i/insolubles.md) | [Kilvington, Richard](../k/kilvington.md) | [logic: epistemic](../l/logic-epistemic.md) | [logical consequence](../l/logical-consequence.md) | [*obligationes*, medieval theories of](../o/obligationes.md) | [*sophismata* \[= sophisms\]](../s/sophismata.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md)
 
 ## Notes（原文脚注）
 
 [^note-1]: This is Kaye’s interpretation derived from Olga Weijers (1998: 34–36)[^weijers-1998]. Some sources interpret it as a recipient of a scholarship (cf. Wilson 1956: 7 and Spade’s introduction to Heytesbury 1979: 1)[^wilson-1956].
 
-[^note-2]: For more bibliographical information concerning Heytesbury, see Longeway’s [previous entry on Heytesbury in the SEP](https://plato.stanford.edu/archives/win2017/entries/heytesbury/) and Longeway 2011.
+[^note-2]: For more bibliographical information concerning Heytesbury, see Longeway’s [previous entry on Heytesbury in the SEP](../h/heytesbury.md) and Longeway 2011.
 
 [^note-3]: *Probationes conclusionum* have been held to be inauthentic since Duhem (see Duhem 1985, 71, critically evaluated in Murdoch 1991: 268–270)[^duhem-1985][^murdoch-1991], followed by Wilson who refers to the author simply as “the author of the ‘Probationes conclusionum’,” emphasises that it is described as “anonymous” in one manuscript (see Wilson 1956: 210 and *passim*, followed by King 1991: 58)[^king-1991][^wilson-1956] and lists it among the doubtful works (Wilson 1972: 380)[^wilson-1972], while Spade described the text as “sometimes wrongly attributed to Heytesbury” (Spade 1989: 302)[^spade-1989]. On the other hand, the text is “tentatively accepted” as being Heytesbury’s by Clagett, who however admits that the author “may not actually be Heytesbury” (Clagett 1959: 201 and 263 and *passim*, cited by Sylla 2010: 352)[^sylla-2010]. Regardless of the authenticity, the text deserves further attention and seems to be a good candidate for future editorial work (possibly piecewise, as it is divided into several sections thematically, like [RSS]), but a preliminary survey indicates that the manuscripts and incunabular editions display significant variation (see Clagett 1959: 287 and Hanke 2018a: 181–195)[^hanke-2018a]. The discussion is summarised and further developed in Hanke 2025b. The authenticity debate on *Casus obligationis* is summarized in Hanke 2021b, which offers a critical edition of the text. The text is related to [RSS]. The authenticity of [CO] is at this point neither conclusively proven nor disproven. *De propositionibus multiplicibus*, or *De propositionum multiplicium significatione*, preserved in two manuscripts, needs more research (a critical edition of the text is currently being prepared, large portions of the Venetian manuscript are transcribed in Maierù 1993b: 489–498)[^maierù-1993b]. Based on Weisheipl 1969: 213 and Sharpe 2003: 775, the colophon describes the text as “*ualde raro inuentus*”, which is consistent with only two manuscripts being known. As Heytesbury’s texts which are regarded as authentic typically survive in dozens of copies, the rarity is suggestive of inauthenticity. *Termini naturales* survives in multiple versions, some of which are amplifications of the original text, and seems to have played an important role in the dissemination of Oxford physics in the late-medieval period. The attribution to Heytesbury is based on the fifteenth-century ms. München, Bayerische Staatsbibliothek, Clm 8997, that was used (with three other mss) in Weiheipl’s partial edition (see Weisheipl 1956: 369–391)[^weisheipl-1956]. There is another edition of the same text based on two different mss in Verboon 2010: 239–250 (with an improved version in Verboon and Bos 2012)[^verboon-2012]. The entire textual tradition was discussed in Tabarroni 1984, Verboon 2010 and, most recently, the critical edition of Richard Lavenham’s *Tractatus terminorum naturalium* was published in Hanke 2023; at this point, the evidence for the authenticity of *Termini naturales* is limited to a small number of attributions in fifteenth-century manuscripts and seems inconclusive.
 
@@ -715,7 +712,7 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^dutilh-2008]: –––, 2008, “A Comparative Taxonomy of Medieval and Modern Approaches to Liar Sentences”, *History and Philosophy of Logic*, 29(3): 227–261. doi:10.1080/01445340701614464
 
-[^dutilh-2016]: –––, 2016, “Medieval Theories of Consequence”, *The Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), <[https://plato.stanford.edu/archives/fall2016/entries/consequence-medieval/](https://plato.stanford.edu/archives/fall2016/entries/consequence-medieval/)>.
+[^dutilh-2016]: –––, 2016, “Medieval Theories of Consequence”, *The Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), <[https://plato.stanford.edu/archives/fall2016/entries/consequence-medieval/](../c/consequence-medieval.md)>.
 
 [^franklin-2012]: Franklin, James, 2012, “Science by Conceptual Analysis: the Genius of the Late Scholastics”, *Studia Neoaristotelica*, 9(1): 3–24. [[Franklin 2012 available online](http://web.maths.unsw.edu.au/~jim/latescholastics.pdf)] doi:10.5840/studneoar2012911
 
@@ -745,7 +742,7 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^jung-2004]: –––, 2004, “Why was medieval Mechanics Doomed? The Failure to Substitute Mathematical Physics for Aristotelianism”, in Jan A. Aertsen and Martin Pickavé (eds.), *“Herbst des Mittelalters”? Fragen zur Bewertung des 14. und 15. Jahrhunderts, (Miscellanea Mediaevalia Bd. 31)*, Berlin: Walter de Gruyter, pp. 495–512.
 
-[^jung-2016]: –––, 2016, “Richard Kilvington”, The Stanford Encyclopedia of Philosophy (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/kilvington/](https://plato.stanford.edu/archives/win2016/entries/kilvington/)>
+[^jung-2016]: –––, 2016, “Richard Kilvington”, The Stanford Encyclopedia of Philosophy (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/kilvington/](../k/kilvington.md)>
 
 [^jung-2020]: Jung, Elżbieta, Podkoński, Robert, 2020, *Towards the Modern Theory of Motion. Oxford Calculators and the New Interpretation of Aristotle*, (Research on Science and Natural Philosophy, 4), Łódź: Wydawnictwo Uniwersytetu Łódzkiego.
 
@@ -805,9 +802,9 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^spade-1982]: –––, 1982, “Obligations: Developments in the Fourteenth-Century”, in Norman Kretzmann, Anthony Kenny, Jan Pinborg, Eleonore Stump (eds.), *Cambridge History of Later Medieval Philosophy*, Cambridge: Cambridge University Press, pp. 335–341. doi:10.1017/CHOL9780521226059.019
 
-[^spade-2013]: Spade, Paul Vincent and Stephen Read, 2013, “Insolubles”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/insolubles/](https://plato.stanford.edu/archives/fall2013/entries/insolubles/)>.
+[^spade-2013]: Spade, Paul Vincent and Stephen Read, 2013, “Insolubles”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/insolubles/](../i/insolubles.md)>.
 
-[^spade-2014]: Spade, Paul Vincent and Mikko Yrjönsuuri, 2014, “Medieval Theories of *Obligationes*”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/obligationes/](https://plato.stanford.edu/archives/win2014/entries/obligationes/)>.
+[^spade-2014]: Spade, Paul Vincent and Mikko Yrjönsuuri, 2014, “Medieval Theories of *Obligationes*”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/obligationes/](../o/obligationes.md)>.
 
 [^strobino-2012]: Strobino, Riccardo, 2012, “Truth and Paradox in Late XIVth Century Logic: Peter of Mantua’s Treatise on Insoluble Propositions”, *Documenti e studi sulla tradizione filosofica medievale*, 23: 475–519.
 

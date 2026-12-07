@@ -1,4 +1,5 @@
 # Johann Gottfried von Herder
+
 **First published Tue Oct 23, 2001; substantive revision Thu May 19, 2022**
 
 *Forster, Michael*
@@ -483,19 +484,15 @@ The latter edition includes very helpful notes.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=herder). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/herder/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=herder&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/herder/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=herder" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/herder/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=herder&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/herder/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Herder Bibliography](https://tinomarkworth.com/herder-bibliography/), maintained by Tino Markworth.
+* [Herder Bibliography](https://tinomarkworth.com/herder-bibliography/), maintained by Tino Markworth.
 
 ## Related Entries
 
-cosmopolitanism | Dilthey, Wilhelm | dualism | egalitarianism | Hamann, Johann Georg | Hegel, Georg Wilhelm Friedrich | hermeneutics | history and historiography, philosophy of | Humboldt, Wilhelm von | Kant, Immanuel | Kant, Immanuel: aesthetics and teleology | liberalism | Mill, John Stuart | nationalism | naturalism | Nietzsche, Friedrich | physicalism | rationalism vs. empiricism | relativism | religion: philosophy of | Schelling, Friedrich Wilhelm Joseph von | Schlegel, Friedrich | Schleiermacher, Friedrich Daniel Ernst | skepticism | Spinoza, Baruch | Wolff, Christian
+[cosmopolitanism](../c/cosmopolitanism.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [dualism](../d/dualism.md) | [egalitarianism](../e/egalitarianism.md) | [Hamann, Johann Georg](../h/hamann.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [hermeneutics](../h/hermeneutics.md) | [history and historiography, philosophy of](../h/history.md) | [Humboldt, Wilhelm von](../w/wilhelm-humboldt.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [liberalism](../l/liberalism.md) | [Mill, John Stuart](../m/mill.md) | [nationalism](../n/nationalism.md) | [naturalism](../n/naturalism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [physicalism](../p/physicalism.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [relativism](../r/relativism.md) | [religion: philosophy of](../p/philosophy-religion.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schlegel, Friedrich](../s/schlegel.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md) | [skepticism](../s/skepticism.md) | [Spinoza, Baruch](../s/spinoza.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 [^johann-1877]: *Johann Gottfried Herder Sämtliche Werke*, B. Suphan et al. (eds.), Berlin: Weidmann, 1877–.
 

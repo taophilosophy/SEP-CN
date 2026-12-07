@@ -1,9 +1,10 @@
 # Personal Identity
+
 **First published Tue Aug 20, 2002; substantive revision Fri Jun 30, 2023**
 
 *Olson, Eric T.*
 
-Personal identity deals with philosophical questions that arise about ourselves by virtue of our being people (or as lawyers and philosophers like to say, *persons*). This contrasts with questions about ourselves that arise by virtue of our being living things, conscious beings, moral agents, or material objects. Many of these questions occur to nearly all of us now and again: What am I? When did I begin? What will happen to me when I die? Others are more abstruse. They have been discussed since the origins of Western philosophy, and most major figures have had something to say about them. (There is also a rich but challenging literature on the topic in Eastern philosophy: see the entry Mind in Indian Buddhist Philosophy.)
+Personal identity deals with philosophical questions that arise about ourselves by virtue of our being people (or as lawyers and philosophers like to say, *persons*). This contrasts with questions about ourselves that arise by virtue of our being living things, conscious beings, moral agents, or material objects. Many of these questions occur to nearly all of us now and again: What am I? When did I begin? What will happen to me when I die? Others are more abstruse. They have been discussed since the origins of Western philosophy, and most major figures have had something to say about them. (There is also a rich but challenging literature on the topic in Eastern philosophy: see the entry [Mind in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md).)
 
 The topic is sometimes discussed under the problematic term *self*. This term is sometimes synonymous with ‘person’, but often means something different: a sort of unchanging, immaterial subject of consciousness, for instance (as in the phrase ‘the myth of the self’). It is often used without any clear meaning and will be avoided here.
 
@@ -43,13 +44,13 @@ The population question is sometimes called the problem of “synchronic identit
 
 Here are some of the main proposed accounts of what we are (Olson 2007)[^olson-2007]:
 
-- We are biological organisms (“animalism”: van Inwagen 1990, Olson 1997, 2003a)[^olson-1997][^inwagen-1990][^inwagen-1997].
-- We are material things “constituted by” organisms: a person is made of the same matter as a certain animal, but they are different things because what it takes for them to persist is different (Baker 2000, Johnston 2007, Shoemaker 2011)[^baker-2000][^johnston-2007][^shoemaker-2011].
-- We are temporal parts of animals: each of us stands to an organism as your childhood stands to your life as a whole (Lewis 1976)[^lewis-1976].
-- We are spatial parts of animals: something like brains, perhaps (Campbell and McMahan 2016, Parfit 2012)[^campbell-2016][^parfit-2012], or temporal parts of brains (Hudson 2001, 2007)[^hudson-2001][^hudson-2007].
-- We are partless immaterial substances—souls—as Plato, Descartes, and Leibniz thought (Unger 2006: ch. 7)[^unger-2006], or compound things made up of an immaterial soul and a biological organism (Swinburne 1984: 21)[^swinburne-1984].
-- We are collections of mental states or events: “bundles of perceptions”, as Hume said (1978 [1739]: 252; see also Quinton 1962, Campbell 2006)[^campbell-2006][^quinton-1962].
-- There is nothing that we are: we don’t really exist at all (Russell 1985: 50, Unger 1979, Sider 2013)[^sider-2013][^unger-1979].
+* We are biological organisms (“animalism”: van Inwagen 1990, Olson 1997, 2003a)[^olson-1997][^inwagen-1990][^inwagen-1997].
+* We are material things “constituted by” organisms: a person is made of the same matter as a certain animal, but they are different things because what it takes for them to persist is different (Baker 2000, Johnston 2007, Shoemaker 2011)[^baker-2000][^johnston-2007][^shoemaker-2011].
+* We are temporal parts of animals: each of us stands to an organism as your childhood stands to your life as a whole (Lewis 1976)[^lewis-1976].
+* We are spatial parts of animals: something like brains, perhaps (Campbell and McMahan 2016, Parfit 2012)[^campbell-2016][^parfit-2012], or temporal parts of brains (Hudson 2001, 2007)[^hudson-2001][^hudson-2007].
+* We are partless immaterial substances—souls—as Plato, Descartes, and Leibniz thought (Unger 2006: ch. 7)[^unger-2006], or compound things made up of an immaterial soul and a biological organism (Swinburne 1984: 21)[^swinburne-1984].
+* We are collections of mental states or events: “bundles of perceptions”, as Hume said (1978 [1739]: 252; see also Quinton 1962, Campbell 2006)[^campbell-2006][^quinton-1962].
+* There is nothing that we are: we don’t really exist at all (Russell 1985: 50, Unger 1979, Sider 2013)[^sider-2013][^unger-1979].
 
 There is no consensus or even a dominant view on this question.
 
@@ -201,19 +202,15 @@ The temporal-parts ontology implies that each of us shares our current thoughts 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=identity-personal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/identity-personal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=identity-personal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/identity-personal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=identity-personal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/identity-personal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=identity-personal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/identity-personal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [PhilPapers bibliography on personal identity](http://philpapers.org/browse/personal-identity)
+* [PhilPapers bibliography on personal identity](http://philpapers.org/browse/personal-identity)
 
 ## Related Entries
 
-animalism | identity | identity: relative | Locke, John | mind: in Indian Buddhist Philosophy | personal identity: and ethics | temporal parts | zombies
+[animalism](../a/animalism.md) | [identity](../i/identity.md) | [identity: relative](../i/identity-relative.md) | [Locke, John](../l/locke.md) | [mind: in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md) | [personal identity: and ethics](../i/identity-ethics.md) | [temporal parts](../t/temporal-parts.md) | [zombies](../z/zombies.md)
 
 ### Acknowledgments
 

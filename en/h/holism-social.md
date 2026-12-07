@@ -1,4 +1,5 @@
 # Methodological Holism in the Social Sciences
+
 **First published Mon Mar 21, 2016; substantive revision Mon Oct 23, 2023**
 
 *Zahle, Julie*
@@ -17,7 +18,7 @@ Within philosophy and the social sciences, whether in the context of the dispens
 
 The methodological individualism-holism debate that concerns the proper focus of social scientific explanations is just one among several individualism-holism disputes. Most notably, there are individualism-holism debates about ontology, confirmation, and morality. Within these discussions, holism is the view that social phenomena exist *sui generis*, or in their own right (the ontological debate); that social scientific explanations need not always be confirmed by looking at what happens at the level of individuals (the debate on confirmation); and that moral responsibility may sometimes be ascribed to social entities such as groups (one version of the moral debate). It is perfectly possible, and in fact quite common, to subscribe to methodological holism in the sense defined in this entry without endorsing these other forms of holism. Though interesting, these debates will not be directly addressed here.
 
-The following discussion of methodological holism consists of two parts. Sections 1 and 2 examine the dispensability debate, and Sections 3 and 4 consider the microfoundations debate. Both parts focus on methodological holists’ views—and arguments—in these disputes. For a characterization of methodological individualism, see the entry on methodological individualism.
+The following discussion of methodological holism consists of two parts. Sections 1 and 2 examine the dispensability debate, and Sections 3 and 4 consider the microfoundations debate. Both parts focus on methodological holists’ views—and arguments—in these disputes. For a characterization of methodological individualism, see the entry on [methodological individualism](../m/methodological-individualism.md).
 
 ## 1. The Dispensability Debate
 
@@ -213,11 +214,7 @@ Another version of the argument has been offered by Julian Reiss, who draws atte
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=holism-social). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/holism-social/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=holism-social&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/holism-social/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=holism-social" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/holism-social/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=holism-social&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/holism-social/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -225,7 +222,7 @@ Another version of the argument has been offered by Julian Reiss, who draws atte
 
 ## Related Entries
 
-individualism, methodological | mechanism in science | reduction, scientific | scientific explanation: 20th century theories | social institutions
+[individualism, methodological](../m/methodological-individualism.md) | [mechanism in science](../s/science-mechanisms.md) | [reduction, scientific](../s/scientific-reduction.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [social institutions](../s/social-institutions.md)
 
 ### Acknowledgments
 

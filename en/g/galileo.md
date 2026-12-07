@@ -1,4 +1,5 @@
 # Galileo Galilei
+
 **First published Fri Mar 4, 2005; substantive revision Wed Dec 17, 2025**
 
 *Miller, David Marshall*
@@ -199,21 +200,17 @@ Collections of primary sources in English:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=galileo). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/galileo/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=galileo&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/galileo/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=galileo" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/galileo/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=galileo&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/galileo/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Galileo Galilei’s Notes on Motion](http://www.imss.fi.it/ms72), Joint project of the Biblioteca Nazionale Centrale, Florence; Museo Galileo, Florence; Max Planck Institute for the History of Science, Berlin.
-- [The Galileo Project](http://galileo.rice.edu/), maintained by Albert Van Helden; contains Dava Sobel’s translations of all 124 letters from Suor Maria Celeste to Galileo in the sequence in which they were written.
-- [Museo Galileo](https://www.museogalileo.it/en/), The Institute and Museum of the History of Science, Florence, Italy.
+* [Galileo Galilei’s Notes on Motion](http://www.imss.fi.it/ms72), Joint project of the Biblioteca Nazionale Centrale, Florence; Museo Galileo, Florence; Max Planck Institute for the History of Science, Berlin.
+* [The Galileo Project](http://galileo.rice.edu/), maintained by Albert Van Helden; contains Dava Sobel’s translations of all 124 letters from Suor Maria Celeste to Galileo in the sequence in which they were written.
+* [Museo Galileo](https://www.museogalileo.it/en/), The Institute and Museum of the History of Science, Florence, Italy.
 
 ## Related Entries
 
-[primary and secondary qualities in early modern philosophy](https://plato.stanford.edu/entries/qualities-prim-sec/) | [thought experiments](https://plato.stanford.edu/entries/thought-experiment/) | Copernicus, Nicolaus | natural philosophy: in the Renaissance | religion: and science
+[primary and secondary qualities in early modern philosophy](../q/qualities-prim-sec.md) | [thought experiments](../t/thought-experiment.md) | [Copernicus, Nicolaus](../c/copernicus.md) | [natural philosophy: in the Renaissance](../n/natphil-ren.md) | [religion: and science](../r/religion-science.md)
 
 ### Acknowledgments
 
@@ -297,11 +294,11 @@ Thanks to Zvi Biener and Paolo Palmieri for commenting on earlier versions of th
 
 [^biener-2004]: Biener, Zvi, 2004, “Galileo’s First New Science: The Science of Matter,” *Perspectives on Science*, 12 (3): 262–287.
 
-[^bolton-2025]: Bolton, Martha, 2025, “Primary and Secondary Qualities in Early Modern Philosophy,” *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), E. N. Zalta and U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/qualities-prim-sec/](https://plato.stanford.edu/archives/win2025/entries/qualities-prim-sec/)>.
+[^bolton-2025]: Bolton, Martha, 2025, “Primary and Secondary Qualities in Early Modern Philosophy,” *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), E. N. Zalta and U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/qualities-prim-sec/](../q/qualities-prim-sec.md)>.
 
 [^brown-1985]: Brown, Harold I., 1985, “Galileo on the Telescope and the Eye.” *Journal of the History of Ideas*, 46 (4): 487–501.
 
-[^brown-2023]: Brown, James Robert, and Yiftach Fehige, 2023, “Thought Experiments,” *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2023/entries/thought-experiment/>.](https://plato.stanford.edu/archives/win2023/entries/thought-experiment/)
+[^brown-2023]: Brown, James Robert, and Yiftach Fehige, 2023, “Thought Experiments,” *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2023/entries/thought-experiment/>.](../t/thought-experiment.md)
 
 [^bucciantini-2015]: Bucciantini, Massimo, Michele Camerota, and Franco Giudice, 2015, *Galileo’s Telescope: A European Story*, C. Bolton (trans.), Cambridge, MA: Harvard University Press.
 

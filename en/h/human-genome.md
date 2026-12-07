@@ -1,4 +1,5 @@
 # The Human Genome Project
+
 **First published Wed Nov 26, 2008; substantive revision Thu Sep 14, 2023**
 
 *Gannett, Lisa*
@@ -155,38 +156,34 @@ ELSI itself has become an object of research in science and technology studies (
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=human-genome). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/human-genome/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=human-genome&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/human-genome/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=human-genome" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/human-genome/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=human-genome&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/human-genome/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Coop, Graham, 2022, “[Genetic Similarity versus Genetic Ancestry Groups as Sample Descriptors in Human Genetics](https://arxiv.org/abs/2207.11595v2),” manuscript at arXiv.org
-- [About | National Institutes of Health (NIH) — All of Us](https://allofus.nih.gov/about)
-- [Council for Responsible Genetics](http://www.gene-watch.org/)
-- [Department of Energy (DOE) Human Genome Project Information](http://www.ornl.gov/sci/techresources/Human_Genome/home.shtml)
-- [ELSIhub](https://elsihub.org/)
-- [Ensembl Human Genome Browser](http://www.ensembl.org/Homo_sapiens/index.html)
-- [Human Genome Organization (HUGO)](http://www.hugo-international.org/)
-- [*Human Genome News* (DOE/NHGRI publication)](http://www.ornl.gov/sci/techresources/Human_Genome/publicat/hgn/hgn.shtml)
-- [National Center for Biotechnology Information (NCBI) Human Genome Resources](http://www.ncbi.nlm.nih.gov/genome/guide/human/)
-- [National Human Genome Research Institute (NHGRI) All About the Human Genome Project (HGP)](http://www.genome.gov/10001772)
-- [Native BioData Consortium](https://nativebio.org/)
-- [NCBI Human Genome Resources](http://www.ncbi.nlm.nih.gov/genome/guide/human/)
-- [NHGRI ELSI Research Program](http://www.genome.gov/10001618)
-- [*Nature* Human Genome Collection](http://www.nature.com/nature/supplements/collections/humangenome/)
-- [Nuffield Council on Bioethics](http://www.nuffieldbioethics.org/)
-- [*Science* Human Genome Special Issue 16 February 2001](http://www.sciencemag.org/content/vol291/issue5507/)
-- [The Human Genome Project: An Annotated & Interactive Scholarly Guide to the Project in the United States (cshl.edu)](http://library.cshl.edu/Guide-to-HGP/)
-- [UK Biobank – UK Biobank](https://www.ukbiobank.ac.uk/)
-- [Wellcome Trust Sanger Institute Human Genome Project](http://www.sanger.ac.uk/)
-- [World Health Organization Genomic Resource Centre](http://www.who.int/genomics/en/)
+* Coop, Graham, 2022, “[Genetic Similarity versus Genetic Ancestry Groups as Sample Descriptors in Human Genetics](https://arxiv.org/abs/2207.11595v2),” manuscript at arXiv.org
+* [About | National Institutes of Health (NIH) — All of Us](https://allofus.nih.gov/about)
+* [Council for Responsible Genetics](http://www.gene-watch.org/)
+* [Department of Energy (DOE) Human Genome Project Information](http://www.ornl.gov/sci/techresources/Human_Genome/home.shtml)
+* [ELSIhub](https://elsihub.org/)
+* [Ensembl Human Genome Browser](http://www.ensembl.org/Homo_sapiens/index.html)
+* [Human Genome Organization (HUGO)](http://www.hugo-international.org/)
+* [*Human Genome News* (DOE/NHGRI publication)](http://www.ornl.gov/sci/techresources/Human_Genome/publicat/hgn/hgn.shtml)
+* [National Center for Biotechnology Information (NCBI) Human Genome Resources](http://www.ncbi.nlm.nih.gov/genome/guide/human/)
+* [National Human Genome Research Institute (NHGRI) All About the Human Genome Project (HGP)](http://www.genome.gov/10001772)
+* [Native BioData Consortium](https://nativebio.org/)
+* [NCBI Human Genome Resources](http://www.ncbi.nlm.nih.gov/genome/guide/human/)
+* [NHGRI ELSI Research Program](http://www.genome.gov/10001618)
+* [*Nature* Human Genome Collection](http://www.nature.com/nature/supplements/collections/humangenome/)
+* [Nuffield Council on Bioethics](http://www.nuffieldbioethics.org/)
+* [*Science* Human Genome Special Issue 16 February 2001](http://www.sciencemag.org/content/vol291/issue5507/)
+* [The Human Genome Project: An Annotated & Interactive Scholarly Guide to the Project in the United States (cshl.edu)](http://library.cshl.edu/Guide-to-HGP/)
+* [UK Biobank – UK Biobank](https://www.ukbiobank.ac.uk/)
+* [Wellcome Trust Sanger Institute Human Genome Project](http://www.sanger.ac.uk/)
+* [World Health Organization Genomic Resource Centre](http://www.who.int/genomics/en/)
 
 ## Related Entries
 
-biological development: theories of | developmental biology | developmental biology: evolution and development | disability: critical disability theory | disability: definitions and models | donation and sale of human eggs and sperm | ethics, biomedical: privacy in health care and research | eugenics | feminist philosophy, interventions: bioethics | feminist philosophy, interventions: philosophy of biology | feminist philosophy, topics: perspectives on disability | feminist philosophy, topics: perspectives on reproduction and the family | gene | genetics | genetics: genotype/phenotype distinction | genetics: molecular | genetics: population | genomics and postgenomics | health | heritability | human enhancement | human nature | information: biological | medicine, philosophy of | molecular biology | parenthood and procreation | race | reduction, scientific: in biology | scientific research and big data | systems and synthetic biology, philosophy of
+[biological development: theories of](../t/theories-biological-development.md) | [developmental biology](../b/biology-developmental.md) | [developmental biology: evolution and development](../e/evolution-development.md) | [disability: critical disability theory](../d/disability-critical.md) | [disability: definitions and models](../d/disability.md) | [donation and sale of human eggs and sperm](../g/gametes-donation-sale.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [eugenics](../e/eugenics.md) | [feminist philosophy, interventions: bioethics](../f/feminist-bioethics.md) | [feminist philosophy, interventions: philosophy of biology](../f/feminist-philosophy-biology.md) | [feminist philosophy, topics: perspectives on disability](../f/feminism-disability.md) | [feminist philosophy, topics: perspectives on reproduction and the family](../f/feminism-family.md) | [gene](../g/gene.md) | [genetics](../g/genetics.md) | [genetics: genotype/phenotype distinction](../g/genotype-phenotype.md) | [genetics: molecular](../m/molecular-genetics.md) | [genetics: population](../p/population-genetics.md) | [genomics and postgenomics](../g/genomics.md) | [health](../h/health-disease.md) | [heritability](../h/heritability.md) | [human enhancement](../e/enhancement.md) | [human nature](../h/human-nature.md) | [information: biological](../i/information-biological.md) | [medicine, philosophy of](../m/medicine.md) | [molecular biology](../m/molecular-biology.md) | [parenthood and procreation](../p/parenthood.md) | [race](../r/race.md) | [reduction, scientific: in biology](../r/reduction-biology.md) | [scientific research and big data](../s/science-big-data.md) | [systems and synthetic biology, philosophy of](../s/systems-synthetic-biology.md)
 
 ### Acknowledgment
 

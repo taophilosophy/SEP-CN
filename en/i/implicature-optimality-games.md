@@ -1,4 +1,5 @@
 # Optimality-Theoretic and Game-Theoretic Approaches to Implicature
+
 **First published Fri Dec 1, 2006; substantive revision Thu Jul 2, 2026**
 
 *van Rooij, Robert, Franke, Michael*
@@ -20,7 +21,7 @@ The first condition requires that $i$ is an optimal interpretation of form $f$. 
 Bi-OT accounts for classical Quantity implicatures. A convenient (though controversial) example is the ‘exactly’-interpretation of number terms. Let us assume, for the sake of example, that number terms semantically have an ‘at least’-meaning.[^note-1] Still, we want to account for the intuition that the sentence “Three children came to the party” is normally interpreted as saying that *exactly* three children came to the party. One way to do this is to assume that the alternative expressions that the speaker could use are of the form “(*At least*) $n$ children came to the party”, while the alternative interpretations for the hearer are of type $i_n$ meaning that “*Exactly* $n$ children came to the party”.[^note-2] If we assume, again for the sake of example, that all relevant interpretations are considered equally likely and that it is already commonly assumed that some children came, but not more than four, the strongly optimal form-interpretation pairs can be read off the following table:
 
 | $P(i\mid \llbracket f\rrbracket)$ | $i_1$ | $i_2$ | $i_3$ | $i_4$ |
-| --- | --- | --- | --- | --- |
+| --------------------------------- | ----- | ----- | ----- | ----- |
 | ‘one’ | $\Rightarrow$¼ | ¼ | ¼ | ¼ |
 | ‘two’ | 0 | $\Rightarrow ⅓$ | $⅓$ | $⅓$ |
 | ‘three’ | 0 | 0 | $\Rightarrow$ ½ | ½ |
@@ -39,7 +40,7 @@ With numeral terms, the semantic meanings of the alternative expressions give ri
 Suppose that John and Bill are the only relevant persons and that it is presupposed that somebody came to the party. In that case the table that illustrates bidirectional optimality reasoning looks as follows (where $i_x$ is the interpretation that only $x$ came):
 
 | $P(i\mid \llbracket f\rrbracket)$ | $i_j$ | $i_b$ | $i_{jb}$ |
-| --- | --- | --- | --- |
+| --------------------------------- | ----- | ----- | -------- |
 | ‘John’ | $\Rightarrow ½$ | 0 | $½$ |
 | ‘Bill’ | 0 | $\Rightarrow ½$ | $½$ |
 | ‘John and Bill’ | 0 | 0 | $\Rightarrow 1$ |
@@ -115,19 +116,15 @@ Bidirectional Optimality Theory and Game Theory are quite natural, and similar, 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=implicature-optimality-games). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/implicature-optimality-games/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=implicature-optimality-games&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/implicature-optimality-games/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=implicature-optimality-games" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/implicature-optimality-games/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=implicature-optimality-games&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/implicature-optimality-games/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Probabilistic language understanding: An introduction to the Rational Speech Act framework](http://www.problang.org/), an interactive web-book, by Gregory Scontras, Michael Henry Tessler and Michael Franke, which introduces probabilistic pragmatic reasoning models.
+* [Probabilistic language understanding: An introduction to the Rational Speech Act framework](http://www.problang.org/), an interactive web-book, by Gregory Scontras, Michael Henry Tessler and Michael Franke, which introduces probabilistic pragmatic reasoning models.
 
 ## Related Entries
 
-defaults in semantics and pragmatics | game theory | Grice, Paul | implicature | logic: and games | pragmatics
+[defaults in semantics and pragmatics](../d/defaults-semantics-pragmatics.md) | [game theory](../g/game-theory.md) | [Grice, Paul](../g/grice.md) | [implicature](../i/implicature.md) | [logic: and games](../l/logic-games.md) | [pragmatics](../p/pragmatics.md)
 
 ## Notes（原文脚注）
 

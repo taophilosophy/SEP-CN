@@ -2,7 +2,7 @@
 
 > （《ibn-sina-logic》词条补充材料，源：plato.stanford.edu/entries/ibn-sina-logic/appendix-b.html）
 
-#### Supplement to Ibn Sina’s Logic
+## Supplement to Ibn Sina’s Logic
 
 ## Appendix B: Quantified Hypotheticals
 
@@ -11,7 +11,7 @@
 #### B.1.1 Universal affirmative conditional
 
 | 1. | (a-$\mathbb{C}$)aa | Always, if every A is B, then every C is D (*kullamā kāna kull A B fa-kull C D*) |
-| --- | --- | --- |
+| -- | ------------------ | -------------------------------------------------------------------------------- |
 | 2. | (a-$\mathbb{C}$)ai | Always, if every A is B, then some C is D (*kullamā kāna kull A B fa-baʿḍ C D*) |
 | 3. | (a-$\mathbb{C}$)ia | Always, if some A is B, then every C is D (*kullamā kāna baʿḍ A B fa-kull C D*) |
 | 4. | (a-$\mathbb{C}$)ii | Always, if some A is B, then some C is D (*kullamā kāna baʿḍ A B fa-baʿḍ C D*) |
@@ -35,7 +35,7 @@ Note that the *luzūmī-ittifāqī* distinction is often expressed by syntactic 
 #### B.1.2 Universal negative conditional
 
 | 1. | (e-$\mathbb{C}$)aa | Never, if every A is B, then every C is D (*laysa albattata in/iḏā … fa-…*) |
-| --- | --- | --- |
+| -- | ------------------ | --------------------------------------------------------------------------- |
 | 2. | (e-$\mathbb{C}$)ai | Never, if every A is B, then some C is D |
 | 3. | (e-$\mathbb{C}$)ia | Never, if some A is B, then every C is D |
 | 4. | (e-$\mathbb{C}$)ii | Never, if some A is B, then some C is D |
@@ -55,7 +55,7 @@ Note that the *luzūmī-ittifāqī* distinction is often expressed by syntactic 
 #### B.1.3 Particular affirmative conditional
 
 | 1. | (i-$\mathbb{C}$)aa | Sometimes, if every A is B, then every C is D (*qad yakūnu iḏā … fa-…*) |
-| --- | --- | --- |
+| -- | ------------------ | ----------------------------------------------------------------------- |
 | 2. | (i-$\mathbb{C}$)ai | Sometimes, if every A is B, then some C is D |
 | 3. | (i-$\mathbb{C}$)ia | Sometimes, if some A is B, then every C is D |
 | 4. | (i-$\mathbb{C}$)ii | Sometimes, if some A is B, then some C is D |
@@ -75,7 +75,7 @@ Note that the *luzūmī-ittifāqī* distinction is often expressed by syntactic 
 #### B.1.4 Particular negative conditional
 
 | 1. | (o-$\mathbb{C}$)aa | Not always, if every A is B, then every C is D (*laysa kullamā … fa-…*) |
-| --- | --- | --- |
+| -- | ------------------ | ----------------------------------------------------------------------- |
 | 2. | (o-$\mathbb{C}$)ia | Not always, if some A is B, then every C is D |
 | 3. | (o-$\mathbb{C}$)ai | Not always, if every A is B, then some C is D |
 | 4. | (o-$\mathbb{C}$)ii | Not always, if some A is B, then some C is D |
@@ -97,7 +97,7 @@ Note that the *luzūmī-ittifāqī* distinction is often expressed by syntactic 
 #### B.2.1 Universal affirmative disjunction
 
 | 1. | (a-$\mathbb{D}$)aa | Always, either every A is B or every C is D (*dāʾiman immā an yakūna … aw …*) |
-| --- | --- | --- |
+| -- | ------------------ | ----------------------------------------------------------------------------- |
 | 2. | (a-$\mathbb{D}$)ai | Always, either every A is B or some C is D |
 | 3. | (a-$\mathbb{D}$)ia | Always, either some A is B or every C is D |
 | 4. | (a-$\mathbb{D}$)ii | Always, either some A is B or some C is D |
@@ -117,7 +117,7 @@ Note that the *luzūmī-ittifāqī* distinction is often expressed by syntactic 
 #### B.2.2 Universal negative disjunction
 
 | 1. | (e-$\mathbb{D}$)aa | Never, either every A is B or every C is D (*laysa al-battata immā … wa-immā …*) |
-| --- | --- | --- |
+| -- | ------------------ | -------------------------------------------------------------------------------- |
 | 2. | (e-$\mathbb{D}$)ai | Never, either every A is B or some C is D |
 | 3. | (e-$\mathbb{D}$)ia | Never, either some A is B or every C is D |
 | 4. | (e-$\mathbb{D}$)ii | Never, either some A is B or some C is D |
@@ -137,7 +137,7 @@ Note that the *luzūmī-ittifāqī* distinction is often expressed by syntactic 
 #### B.2.3 Particular affirmative disjunction
 
 | 1. | (i-$\mathbb{D}$)aa | Sometimes, either every A is B or every C is D (*qad yakūnu immā an yakūna … aw …*) |
-| --- | --- | --- |
+| -- | ------------------ | ----------------------------------------------------------------------------------- |
 | 2. | (i-$\mathbb{D}$)ai | Sometimes, either every A is B or some C is D |
 | 3. | (i-$\mathbb{D}$)ia | Sometimes, either some A is B or every C is D |
 | 4. | (i-$\mathbb{D}$)ii | Sometimes, either some A is B or some C is D |
@@ -157,7 +157,7 @@ Note that the *luzūmī-ittifāqī* distinction is often expressed by syntactic 
 #### B.2.4 Particular negative disjunction
 
 | 1. | (o-$\mathbb{D}$)aa | Not always, either every A is B or every C is D (*laysa dāʾiman immā … wa-immā …*) |
-| --- | --- | --- |
+| -- | ------------------ | ---------------------------------------------------------------------------------- |
 | 2. | (o-$\mathbb{D}$)ai | Not always, either every A is B or some C is D |
 | 3. | (o-$\mathbb{D}$)ia | Not always, either some A is B or every C is D |
 | 4. | (o-$\mathbb{D}$)ii | Not always, either some A is B or some C is D |
