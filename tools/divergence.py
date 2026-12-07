@@ -35,14 +35,25 @@ import argparse
 import difflib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from tools.common import BASELINE_LOCK, load_json, repo_path, sha256_bytes, sha256_file, utcnow_iso, write_json_verified
+from tools.common import (
+    BASELINE_LOCK,
+    contained_path,
+    load_json,
+    repo_path,
+    sha256_bytes,
+    sha256_file,
+    utcnow_iso,
+    write_json_verified,
+)
 
 # stdout 重包守卫：CI/unittest 下可能已是被别的模块重包过的流，重复包会关闭底层 buffer
 if (sys.stdout.encoding or "").lower().replace("-", "") != "utf8":
@@ -223,7 +234,7 @@ def cmd_register(args):
         if rec is None:
             sys.stderr.write("[divergence] %s 不在台账，先 fetch_entry\n" % p)
             return 2
-        full = repo_path(p)
+        full = contained_path(ROOT, p, root=ROOT)
         if not os.path.exists(full):
             sys.stderr.write("[divergence] %s 文件缺失\n" % p)
             return 2
@@ -295,7 +306,7 @@ def cmd_patch(args):
         sys.stderr.write("[divergence] 原始字节不可取（%s）\n" % d.get("base_commit", d.get("base_snapshot", "?")))
         return 2
     old = base.decode("utf-8", "replace").splitlines()
-    new = open(repo_path(p), "rb").read().decode("utf-8", "replace").splitlines()
+    new = Path(contained_path(ROOT, p, root=ROOT)).read_bytes().decode("utf-8", "replace").splitlines()
     sys.stdout.writelines(
         difflib.unified_diff(
             old, new, fromfile="pristine:%s:%s" % (d["base_commit"][:10], p), tofile="local:%s" % p, lineterm=""
@@ -311,12 +322,14 @@ def _three_way_merge(base_b, ours_b, theirs_b, labels):
     <0 工具错误。"""
     tmpdir = tempfile.mkdtemp(prefix="divcarry-")
     try:
-        paths = {}
-        for name, data in (("base", base_b), ("ours", ours_b), ("theirs", theirs_b)):
-            fp = os.path.join(tmpdir, name)
-            with open(fp, "wb") as f:
-                f.write(data)
-            paths[name] = fp
+        # 由 tempfile 生成文件名，不把任何外部字符串拼进临时路径。
+        def spill(data):
+            handle = tempfile.NamedTemporaryFile(prefix="part-", dir=tmpdir, delete=False)
+            with handle:
+                handle.write(data)
+            return handle.name
+
+        paths = {"base": spill(base_b), "ours": spill(ours_b), "theirs": spill(theirs_b)}
         r = subprocess.run(
             [
                 "git",
@@ -340,8 +353,14 @@ def _three_way_merge(base_b, ours_b, theirs_b, labels):
         shutil.rmtree(tmpdir, ignore_errors=True)
 
 
+def _safe_component(value):
+    """把 slug/名称收敛成单层文件名片段，挡掉分隔符与 ..。"""
+    safe = re.sub(r"[^A-Za-z0-9._-]+", "-", str(value)).strip(".-")
+    return safe or "entry"
+
+
 def _tmp_stem(slug):
-    return "carry-%s-%s" % (slug, utcnow_iso().replace(":", "").replace("-", ""))
+    return "carry-%s-%s" % (_safe_component(slug), utcnow_iso().replace(":", "").replace("-", ""))
 
 
 def cmd_carry(args):
@@ -353,18 +372,18 @@ def cmd_carry(args):
     if d is None:
         sys.stderr.write("[divergence] %s 未登记分歧\n" % p)
         return 2
-    full = repo_path(p)
+    full = contained_path(ROOT, p, root=ROOT)
     if not os.path.exists(full):
         sys.stderr.write("[divergence] %s 文件缺失\n" % p)
         return 2
-    ours = open(full, "rb").read()
+    ours = Path(full).read_bytes()
     if sha256_bytes(ours) != d["local_sha256"]:
         sys.stderr.write("[divergence] %s 现文件与账目 local_sha256 不符（登记后又被改），先核对\n" % p)
         return 2
     if not os.path.exists(args.new):
         sys.stderr.write("[divergence] 新上游快照 %s 不存在\n" % args.new)
         return 2
-    theirs = open(args.new, "rb").read()
+    theirs = Path(args.new).read_bytes()
     new_sha = sha256_bytes(theirs)
     if new_sha == d["upstream_sha256"]:
         print(
@@ -376,8 +395,7 @@ def cmd_carry(args):
         sys.stderr.write("[divergence] 原始字节不可取（锚点缺失）\n")
         return 2
     if args.merged:
-        with open(args.merged, "rb") as f:
-            merged = f.read()
+        merged = Path(args.merged).read_bytes()
         conflicts = 0
     else:
         merged, conflicts = _three_way_merge(
@@ -391,10 +409,12 @@ def cmd_carry(args):
         out = repo_path("script", "tmp")
         os.makedirs(out, exist_ok=True)
         stem = _tmp_stem(d["slug"])
-        cf = os.path.join(out, stem + ".html")
-        open(cf, "wb").write(merged)
-        open(os.path.join(out, stem + "-ours.html"), "wb").write(ours)
-        open(os.path.join(out, stem + "-theirs.html"), "wb").write(theirs)
+        cf = contained_path(out, stem + ".html")
+        ours_f = contained_path(out, stem + "-ours.html")
+        theirs_f = contained_path(out, stem + "-theirs.html")
+        Path(cf).write_bytes(merged)
+        Path(ours_f).write_bytes(ours)
+        Path(theirs_f).write_bytes(theirs)
         def rel(x):
             return os.path.relpath(x, repo_path(".")).replace(os.sep, "/")
         print(
@@ -417,16 +437,15 @@ def cmd_carry(args):
         sys.stderr.write("[divergence] 合并结果与本地一致（上游变更未体现，可疑）\n")
         return 2
     # 落盘三件：归档新上游快照（不可变，拒绝覆盖）→ 写 merged → 移钉 → 更新账目
-    snap_rel = "%s/%s-%s.html" % ("/".join(SNAP_DIR), d["slug"], utcnow_iso().replace(":", "").replace("-", ""))
-    snap_path = repo_path(*SNAP_DIR, os.path.basename(snap_rel))
+    snap_name = "%s-%s.html" % (_safe_component(d["slug"]), utcnow_iso().replace(":", "").replace("-", ""))
+    snap_path = contained_path(repo_path(*SNAP_DIR), snap_name, root=ROOT)
+    snap_rel = os.path.relpath(snap_path, ROOT).replace(os.sep, "/")
     os.makedirs(os.path.dirname(snap_path), exist_ok=True)
     if os.path.exists(snap_path):
         sys.stderr.write("[divergence] 快照 %s 已存在，拒绝覆盖\n" % snap_rel)
         return 2
-    with open(snap_path, "wb") as f:
-        f.write(theirs)
-    with open(full, "wb") as f:
-        f.write(merged)
+    Path(snap_path).write_bytes(theirs)
+    Path(full).write_bytes(merged)
     epath = repo_path("baseline", "entries.json")
     with BASELINE_LOCK:
         base_all = load_json(epath)

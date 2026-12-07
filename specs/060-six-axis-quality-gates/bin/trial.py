@@ -16,7 +16,9 @@
 import collections
 import json
 import os
+import re
 import sys
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.dirname(os.path.abspath(__file__)))))
@@ -25,8 +27,23 @@ sys.path.insert(0, ROOT)
 from tools import axis_lib as ax  # noqa: E402
 from tools import (cite_audit, grammar_audit, logic_audit, measure_audit,  # noqa: E402
                    punct_audit, register_audit)
+from tools.common import contained_path  # noqa: E402
 
-STATE = os.path.join(ROOT, "state", "axis")
+STATE = Path(ROOT, "state", "axis").resolve()
+_SLUG_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?$")
+
+
+def safe_slug(slug):
+    """词条 slug 只允许小写字母/数字/连字符；挡掉 ../、绝对路径与分隔符。"""
+    if not isinstance(slug, str) or not _SLUG_RE.fullmatch(slug):
+        raise ValueError("非法 slug：%r" % (slug,))
+    return slug
+
+
+def state_file(slug, suffix):
+    """state/axis 内的目标文件；contained_path 保证真实路径不越出 STATE。"""
+    return contained_path(STATE, safe_slug(slug) + suffix)
+
 
 
 def ensure_state():
@@ -35,14 +52,14 @@ def ensure_state():
 
 def init_cite(slug, items):
     data, added = cite_audit.merge_manifest(slug, items)
-    with open(os.path.join(STATE, slug + ".cite.json"), "w", encoding="utf-8",
+    with open(state_file(slug, ".cite.json"), "w", encoding="utf-8",
               newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     return added
 
 
 def init_logic(slug, rows):
-    with open(os.path.join(STATE, slug + ".logic.jsonl"), "w", encoding="utf-8",
+    with open(state_file(slug, ".logic.jsonl"), "w", encoding="utf-8",
               newline="\n") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
@@ -54,31 +71,36 @@ def init_grammar(slug, issues):
 
 def init_register(slug, data):
     data = register_audit.merge(slug, data)
-    with open(os.path.join(STATE, slug + ".register.json"), "w", encoding="utf-8",
+    with open(state_file(slug, ".register.json"), "w", encoding="utf-8",
               newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
 
 
 def init_measure(slug, data):
     data = measure_audit.merge(slug, data)
-    with open(os.path.join(STATE, slug + ".measure.json"), "w", encoding="utf-8",
+    with open(state_file(slug, ".measure.json"), "w", encoding="utf-8",
               newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
 
 
 def init_punct(slug, data):
     data = punct_audit.merge(slug, data)
-    with open(os.path.join(STATE, slug + ".punct.json"), "w", encoding="utf-8",
+    with open(state_file(slug, ".punct.json"), "w", encoding="utf-8",
               newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
 
 
 def find(slug):
-    p = os.path.join(ROOT, slug[0], slug + ".md")
-    return p if os.path.exists(p) else None
+    slug = safe_slug(slug)
+    p = contained_path(ROOT, "zh", slug[0], slug + ".md", root=ROOT)
+    return p if os.path.isfile(p) else None
 
 
 def run_one(slug):
+    try:
+        slug = safe_slug(slug)
+    except ValueError as exc:
+        return {"slug": str(slug), "error": str(exc)}
     p = find(slug)
     if not p:
         return {"slug": slug, "error": "文档不存在"}
@@ -91,7 +113,7 @@ def run_one(slug):
     out["inventory"]["q1"] = len(citems)
     if citems:
         data, _ = cite_audit.merge_manifest(slug, citems)
-        with open(os.path.join(STATE, slug + ".cite.json"), "w", encoding="utf-8",
+        with open(state_file(slug, ".cite.json"), "w", encoding="utf-8",
                   newline="\n") as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
     out["gate"]["q1"] = cite_audit.gate(slug, citems, None) if citems else []
@@ -131,7 +153,7 @@ def run_one(slug):
             reasons[msg.split(" ")[0]] += 1
     out["block_reasons"] = dict(reasons)
     # q2 待裁定实数（gate 输出截断到 80，估算不用截断值）
-    lpath = os.path.join(STATE, slug + ".logic.jsonl")
+    lpath = state_file(slug, ".logic.jsonl")
     pending = 0
     if os.path.exists(lpath):
         with open(lpath, encoding="utf-8") as f:
@@ -145,7 +167,7 @@ def run_one(slug):
 
     # 人工裁定工作量：英文直引 10 分钟（抽查锚点），非英文直引 40 分钟（查证原文），
     # 逻辑非平凡句 5 分钟，语法/标点 10 分钟，语域/计量 15 分钟；给出上下限
-    cpath = os.path.join(STATE, slug + ".cite.json")
+    cpath = state_file(slug, ".cite.json")
     en_q = other_q = 0
     if os.path.exists(cpath):
         with open(cpath, "rb") as f:
@@ -168,8 +190,8 @@ def main():
         return 2
     slugs = [a for a in sys.argv[1:] if not a.startswith("--")]
     rep = {"schema": "six-axis-trial/v1", "items": [run_one(s) for s in slugs]}
-    out = os.path.join(ROOT, "specs", "060-six-axis-quality-gates", "results",
-                       "trial-report.json")
+    out = contained_path(ROOT, "specs", "060-six-axis-quality-gates", "results",
+                       "trial-report.json", root=ROOT)
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         json.dump(rep, f, ensure_ascii=False, indent=1)
     print("%-24s %-42s %s" % ("slug", "清单 q1/q2/q3/q4/q5/q6", "gate"))
