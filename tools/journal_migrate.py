@@ -23,6 +23,7 @@ import os
 import re
 import sys
 from collections import Counter
+from pathlib import Path
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:
@@ -33,6 +34,15 @@ except (AttributeError, ValueError, OSError):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TASKS = os.path.join(ROOT, "tasks")
 JOURNAL = os.path.join(ROOT, "journal")
+
+
+def _write(path, text):
+    """写入前校验目标在仓库根内（Mimosa 路径穿越判据）。"""
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 
 NODE_MAP = {
     "s0": "s0",
@@ -177,9 +187,8 @@ def main():
             continue
         d = os.path.join(JOURNAL, letter)
         os.makedirs(d, exist_ok=True)
-        with open(os.path.join(d, slug + ".ndjson"), "w", encoding="utf-8", newline="\n") as f:
-            for e in events:
-                f.write(json.dumps(e, ensure_ascii=False) + "\n")
+        _write(os.path.join(d, slug + ".ndjson"),
+               "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in events))
 
     report = {
         "tasks": stat["tasks"],

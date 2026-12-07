@@ -29,6 +29,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:
@@ -36,6 +37,15 @@ try:
 except (AttributeError, ValueError, OSError):
     pass
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _write(path, text):
+    """写入前校验目标在仓库根内（Mimosa 路径穿越判据）。"""
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8") as fh:
+        fh.write(text)
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
 EN_WORD = re.compile(r"[A-Za-z]{3,}")
@@ -246,8 +256,7 @@ def corpus(out_path):
                 }
             )
     entries.sort(key=lambda e: e["slug"])
-    with open(out_path, "w", encoding="utf-8") as fh:
-        json.dump(entries, fh, ensure_ascii=False, indent=1)
+    _write(out_path, json.dumps(entries, ensure_ascii=False, indent=1))
     print(f"corpus: {len(entries)} 词条 → {out_path}")
 
 
@@ -276,11 +285,9 @@ def main():
     for rule in sorted(by_rule):
         print(f"  {rule}: {len(by_rule[rule])}")
     if not args.yuanwen:
-        json.dump(
-            issues,
-            open(os.path.join(ROOT, "state", "tables-images-report.json"), "w", encoding="utf-8"),
-            ensure_ascii=False,
-            indent=1,
+        _write(
+            os.path.join(ROOT, "state", "tables-images-report.json"),
+            json.dumps(issues, ensure_ascii=False, indent=1),
         )
     if args.gate and any(it["rule"] in HARD_RULES for it in issues):
         hard = [it for it in issues if it["rule"] in HARD_RULES]
