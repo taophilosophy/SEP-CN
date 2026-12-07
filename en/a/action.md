@@ -1,4 +1,5 @@
 # Action
+
 **First published Wed Jan 11, 2023**
 
 *Piñeros Glasscock, Juan S., Tenenbaum, Sergio*
@@ -447,22 +448,18 @@ In light of all these considerations, animal agency skepticism is nowadays a mor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=action). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/action/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=action&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/action/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=action" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/action/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=action&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/action/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Wilson, George, and Samuel Shpall, “Action”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/action/](https://plato.stanford.edu/archives/win2022/entries/action/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=action).]
-- Wasserman, Ryan, 2004, “[Is Causation Extensional?](https://www.academia.edu/27802061/Is_Causation_Extensional)”, unpublished paper.
-- [Action Theory](http://www.angelfire.com/ab3/freewill/ActionTheory.html), Andrei Buckareff, University of Rochester
-- [Action Theory](http://actiontheory.free.fr/), Élisabeth Pacherie, Institut Jean-Nicod, CNRS
+* Wilson, George, and Samuel Shpall, “Action”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/action/](../a/action.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=action).]
+* Wasserman, Ryan, 2004, “[Is Causation Extensional?](https://www.academia.edu/27802061/Is_Causation_Extensional)”, unpublished paper.
+* [Action Theory](http://www.angelfire.com/ab3/freewill/ActionTheory.html), Andrei Buckareff, University of Rochester
+* [Action Theory](http://actiontheory.free.fr/), Élisabeth Pacherie, Institut Jean-Nicod, CNRS
 
 ## Related Entries
 
-agency: shared | Anscombe, Gertrude Elizabeth Margaret | Daoism | Davidson, Donald | *episteme* and *techne* [= scientific knowledge and expertise] | events | free will | incompatibilism: (nondeterministic) theories of free will | intention | intentionality: collective | knowledge how | practical reason | practical reason: and the structure of actions | reasons for action: internal vs. external | self-knowledge
+[agency: shared](../s/shared-agency.md) | [Anscombe, Gertrude Elizabeth Margaret](../a/anscombe.md) | [Daoism](../d/daoism.md) | [Davidson, Donald](../d/davidson.md) | [*episteme* and *techne* \[= scientific knowledge and expertise\]](../e/episteme-techne.md) | [events](../e/events.md) | [free will](../f/freewill.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [intention](../i/intention.md) | [intentionality: collective](../c/collective-intentionality.md) | [knowledge how](../k/knowledge-how.md) | [practical reason](../p/practical-reason.md) | [practical reason: and the structure of actions](../p/practical-reason-action.md) | [reasons for action: internal vs. external](../r/reasons-internal-external.md) | [self-knowledge](../s/self-knowledge.md)
 
 ### Acknowledgments
 
@@ -490,7 +487,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^alvarez-2013]: Alvarez, Maria, 2013, “Agency and Two-Way Powers”, *Proceedings of the Aristotelian Society*, 113: 101–121.
 
-[^alvarez-2017]: –––, 2017, “Reasons for Action: Justification, Motivation, Explanation”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/reasons-just-vs-expl/](https://plato.stanford.edu/archives/win2017/entries/reasons-just-vs-expl/)>.
+[^alvarez-2017]: –––, 2017, “Reasons for Action: Justification, Motivation, Explanation”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/reasons-just-vs-expl/](../r/reasons-just-vs-expl.md)>.
 
 [^alvarez-1998]: Alvarez, Maria, and John Hyman, 1998, “Agents and their Actions”, *Philosophy*, 73 (2): 219–245.
 
@@ -522,7 +519,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^bach-2010]: Bach, Kent, 2010, “Refraining, Omitting, and Negative Acts”, in Timothy O’Connor and Constantine Sandis (eds.), *A Companion to the Philosophy of Action*, Chichester, West Sussex: Wiley-Blackwell, pp. 50–57.
 
-[^bagnoli-2017]: Bagnoli, Carla, 2017, “Constructivism in Metaethics”, *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/constructivism-metaethics/](https://plato.stanford.edu/archives/win2017/entries/constructivism-metaethics/)>.
+[^bagnoli-2017]: Bagnoli, Carla, 2017, “Constructivism in Metaethics”, *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/constructivism-metaethics/](../c/constructivism-metaethics.md)>.
 
 [^bagnoli-2022]: –––, 2022, *Ethical Constructivism*, Cambridge: Cambridge University Press.
 
@@ -704,7 +701,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^haddock-2011]: Haddock, Adrian, 2011, “The Knowledge That a Man Has of His Intentional Actions”, in Anton Ford, Jennifer Hornsby and Frederick Stoutland (eds.), *Essays on Anscombe’s Intention*, Cambridge, MA: Harvard University Press, pp. 147–169.
 
-[^hansen-2020]: Hansen, Chad, 2020, “Daoism”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/daoism/](https://plato.stanford.edu/archives/spr2020/entries/daoism/)>.
+[^hansen-2020]: Hansen, Chad, 2020, “Daoism”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/daoism/](../d/daoism.md)>.
 
 [^harman-1986]: Harman, Gilbert, 1986, “Willing and Intending”, in R. E. Grandy and Warner (ed.), *Philosophical Grounds of Rationality*, Oxford: Oxford University Press, pp. 363–380.
 
@@ -756,7 +753,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^ivanhoe-1993]: Ivanhoe, P.J., 1993, “Zhuangzi on skepticism, skill, and the ineffable Dao”, *Journal of the American Academy of Religion*, 61 (4): 639–654.
 
-[^kasulis-2019]: Kasulis, Thomas, 2019, “Japanese Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/japanese-philosophy/](https://plato.stanford.edu/archives/sum2019/entries/japanese-philosophy/)>.
+[^kasulis-2019]: Kasulis, Thomas, 2019, “Japanese Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/japanese-philosophy/](../j/japanese-philosophy.md)>.
 
 [^katsafanas-2013]: Katsafanas, Paul, 2013, *Agency and the Foundation of Ethics: Nietzschean Constitutivism*, Oxford: Oxford University Press.
 
@@ -782,7 +779,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^korsgaard-2018]: –––, 2018, *Fellow Creatures: Our Obligations to the Other Animals*, Oxford: Oxford University Press.
 
-[^kratzer-2021]: Kratzer, Angelika, 2021, “Situations in Natural Language Semantics”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/situations-semantics/](https://plato.stanford.edu/archives/win2021/entries/situations-semantics/)>.
+[^kratzer-2021]: Kratzer, Angelika, 2021, “Situations in Natural Language Semantics”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/situations-semantics/](../s/situations-semantics.md)>.
 
 [^krupenye-2016]: Krupenye, Christopher, Fumihiro Kano, Satoshi Hirata, Josep Call and Michael Tomasello, 2016, “Great Apes Anticipate That Other Individuals Will Act According to False Beliefs”, *Science*, 354 (6308): 110–114.
 
@@ -872,7 +869,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^o’brien-2007]: O’Brien, Lucy, 2007, *Self-knowing agents*, Oxford: Oxford University Press.
 
-[^o’connor-2022]: O’Connor, Timothy and Christopher Franklin, 2022, “Free Will”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/freewill/](https://plato.stanford.edu/archives/sum2022/entries/freewill/)>.
+[^o’connor-2022]: O’Connor, Timothy and Christopher Franklin, 2022, “Free Will”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/freewill/](../f/freewill.md)>.
 
 [^o’shaughnessy-1980]: O’Shaughnessy, Brian, 1980, *The Will*, Cambridge: Cambridge University Press.
 
@@ -882,7 +879,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^parsons-1990]: Parsons, Terence, 1990, *Events in the Semantics of English: A Study in Subatomic Semantics*, Cambridge, MA: MIT Press.
 
-[^parry-2021]: Parry, Richard, 2021, “*Episteme* and *Techne*”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/episteme-techne/](https://plato.stanford.edu/archives/win2021/entries/episteme-techne/)>.
+[^parry-2021]: Parry, Richard, 2021, “*Episteme* and *Techne*”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/episteme-techne/](../e/episteme-techne.md)>.
 
 [^paul-2009a]: Paul, Sarah, 2009a, “How We Know What We’re Doing”, *Philosophers’ Imprint*, 9 (11): 1–24.
 
@@ -934,7 +931,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^ross-2009]: Ross, Jacob, 2009, “How to be a Cognitivist about Practical Reason”, *Oxford Studies in Metaethics*, 4: 243–281.
 
-[^roth-2017]: Roth, A.S., 2017, “Shared Agency”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/shared-agency/](https://plato.stanford.edu/archives/sum2017/entries/shared-agency/)>.
+[^roth-2017]: Roth, A.S., 2017, “Shared Agency”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/shared-agency/](../s/shared-agency.md)>.
 
 [^russell-2018]: Russell, Devlin, 2018, “Intention as Action Under Development: Why Intention is Not a Mental State”, *Canadian Journal of Philosophy*, 48 (5): 742–761.
 
@@ -954,7 +951,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^schueler-2003]: Schueler, G. F., 2003, *Reasons and Purposes: Human Rationality and the Teleological Explanation of Action*, Oxford and New York: Oxford University Press.
 
-[^schweikard-2021]: Schweikard, D.P., and Schmid, H.B., 2021, “Collective Intentionality”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/shared-agency/](https://plato.stanford.edu/archives/fall2021/entries/collective-intentionality/)>.
+[^schweikard-2021]: Schweikard, D.P., and Schmid, H.B., 2021, “Collective Intentionality”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/shared-agency/](../c/collective-intentionality.md)>.
 
 [^schwenkler-2012]: Schwenkler, John, 2012, “Non-Observational Knowledge of Action”, *Philosophy Compass*, 7 (10): 731–740.
 
@@ -988,7 +985,7 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^setiya-2016b]: –––, 2016b, “Akrasia and the Constitution of Agency”, in *Practical Knowledge: Selected Essays*, New York: Oxford University Press, pp. 253–271.
 
-[^setiya-2022]: –––, 2022, “Intention”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/intention/](https://plato.stanford.edu/archives/fall2022/entries/intention/)>.
+[^setiya-2022]: –––, 2022, “Intention”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/intention/](../i/intention.md)>.
 
 [^shah-2008]: Shah, Nishi, 2008, “How Action Governs Intention”, *Philosophers’ Imprint*, 8 (5): 1–19.
 
@@ -1110,6 +1107,6 @@ with the unwelcome result that the buttering relation in each sentence is differ
 
 [^yaffe-2010]: Yaffe, Gideon, 2010, *Attempts: In the Philosophy of Action and the Criminal Law*, Oxford and New York: Oxford University Press.
 
-[^wong-2020]: Wong, David, 2020, “Comparative Philosophy: Chinese and Western”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/comparphil-chiwes/](https://plato.stanford.edu/archives/fall2020/entries/comparphil-chiwes/)>.
+[^wong-2020]: Wong, David, 2020, “Comparative Philosophy: Chinese and Western”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/comparphil-chiwes/](../c/comparphil-chiwes.md)>.
 
 [^wong-2018]: Wong, H.Y., 2018, “Embodied agency”, *Philosophy and Phenomenological Research*, 97(3): 584–612.

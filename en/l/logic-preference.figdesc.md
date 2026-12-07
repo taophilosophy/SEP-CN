@@ -2,7 +2,7 @@
 
 > （《logic-preference》词条补充材料，源：plato.stanford.edu/entries/logic-preference/figdesc.html）
 
-#### Supplement to Preference Logic
+## Supplement to Preference Logic
 
 ## Long descriptions for some figures in Preference Logic
 

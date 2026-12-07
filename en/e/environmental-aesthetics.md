@@ -1,4 +1,5 @@
 # Environmental Aesthetics
+
 **First published Fri Aug 16, 2024**
 
 *Parsons, Glenn, Carlson, Allen*
@@ -201,20 +202,16 @@ Some see here not only an aesthetic, but a moral error. One view, for instance, 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=environmental-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/environmental-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=environmental-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/environmental-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=environmental-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/environmental-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=environmental-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/environmental-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Semczyszyn, Nola, 2013b, “Visual Media in Environmental Aesthetics”, Unpublished Presentation to the 2013 Annual Meeting of the Canadian Society for Aesthetics, Victoria BC. [[Semczyszyn 2013b available online](https://www.academia.edu/7329800/Visual_media_in_environmental_aesthetics)].
-- Carlson, Allen, “Environmental Aesthetics”, *Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/environmental-aesthetics/](https://plato.stanford.edu/archives/sum2024/entries/environmental-aesthetics/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=environmental-aesthetics).]
+* Semczyszyn, Nola, 2013b, “Visual Media in Environmental Aesthetics”, Unpublished Presentation to the 2013 Annual Meeting of the Canadian Society for Aesthetics, Victoria BC. [[Semczyszyn 2013b available online](https://www.academia.edu/7329800/Visual_media_in_environmental_aesthetics)].
+* Carlson, Allen, “Environmental Aesthetics”, *Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/environmental-aesthetics/](../e/environmental-aesthetics.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=environmental-aesthetics).]
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetics: 19th Century Romantic | aesthetics: aesthetic judgment | aesthetics: British, in the 18th century | aesthetics of the everyday | architecture, philosophy of | ethics: environmental | Hume, David: aesthetics | Kant, Immanuel: aesthetics and teleology
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetics: 19th Century Romantic](../a/aesthetics-19th-romantic.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [aesthetics of the everyday](../a/aesthetics-of-everyday.md) | [architecture, philosophy of](../a/architecture.md) | [ethics: environmental](../e/ethics-environmental.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md)
 
 ### Acknowledgments
 
@@ -478,7 +475,7 @@ The new version of this entry published in 2024 was almost entirely rewritten by
 
 [^fisher-2007]: –––, 2007, “Performing Nature”, *Environmental Philosophy*, 4(1/2): 15–28. doi:10.5840/envirophil200741/23
 
-[^fisher-2015]: Fisher, Saul, 2015 [2016], “Philosophy of Architecture”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/architecture/](https://plato.stanford.edu/archives/win2016/entries/architecture/)>.
+[^fisher-2015]: Fisher, Saul, 2015 [2016], “Philosophy of Architecture”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/architecture/](../a/architecture.md)>.
 
 [^foster-1992]: Foster, Cheryl, 1992, “Aesthetic Disillusionment: Environment, Ethics, Art”, *Environmental Values*, 1(3): 205–215. doi:10.3197/096327192776680052
 
@@ -822,7 +819,7 @@ The new version of this entry published in 2024 was almost entirely rewritten by
 
 [^saito-2014]: –––, 2014, “Future Directions for Environmental Aesthetics”, in Drenthen and Keulartz 2014: 25–40 (ch. 2).
 
-[^saito-2015]: –––, 2015 [2024], “Aesthetics of the Everyday”, *The Stanford Encyclopedia of Philosophy* (Summer 2024), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2024/entries/aesthetics-of-everyday/](https://plato.stanford.edu/archives/sum2024/entries/aesthetics-of-everyday/)>.
+[^saito-2015]: –––, 2015 [2024], “Aesthetics of the Everyday”, *The Stanford Encyclopedia of Philosophy* (Summer 2024), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2024/entries/aesthetics-of-everyday/](../a/aesthetics-of-everyday.md)>.
 
 [^saito-2018]: –––, 2018, “Consumer Aesthetics and Environmental Ethics: Problems and Possibilities”, *The Journal of Aesthetics and Art Criticism*, 76(4): 429–439. doi:10.1111/jaac.12594
 

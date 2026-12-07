@@ -2,7 +2,7 @@
 
 > （《japanese-aesthetics》词条补充材料，源：plato.stanford.edu/entries/japanese-aesthetics/ginkakuji-kinkakuji.html）
 
-#### Supplement to Japanese Aesthetics
+## Supplement to Japanese Aesthetics
 
 ## Enlarged Photographs of Silver Pavilion at Ginkakuji
 

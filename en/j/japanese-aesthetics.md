@@ -1,4 +1,5 @@
 # Japanese Aesthetics
+
 **First published Mon Dec 12, 2005; substantive revision Wed Dec 6, 2023**
 
 *Parkes, Graham, Loughnane, Adam*
@@ -192,7 +193,7 @@ The notion of cut-continuation is exemplified in the highly stylized gait of the
 Cutting also appears in the “cut-syllable” (*kireji*) in the art of *haiku* poetry, which cuts off one image from—at the same time as it links it to—the next. There is a famous cut-syllable, *ya*, at the end of the first line of the best-known haiku by Bashō, the most famous haiku poet:
 
 > | *Furuike ya* *Kawazu tobikomu* *Mizu no oto*. | Ah, an ancient pond— Suddenly a frog jumps in! The sound of water. |
-> | --- | --- |
+> | --------------------------------------------- | ------------------------------------------------------------------ |
 
 The most distinctively Japanese style of garden, the “dry landscape” (*karesansui*) garden, owes its existence to the landscape’s being “cut off” from the natural world beyond its borders. The epitome of this style is the rock garden at Ryōanji in Kyoto, where fifteen “mountain”-shaped rocks are set in beds of moss in a rectangular “sea” of white gravel.
 
@@ -232,19 +233,15 @@ For each cut Ozu has arranged for at least one formal element to provide continu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=japanese-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/japanese-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=japanese-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/japanese-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=japanese-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/japanese-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=japanese-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/japanese-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Japanese Aesthetics, Wabi-Sabi, and the Tea Ceremony](http://www.art.unt.edu/ntieva/download/teaching/Curr_resources/mutli_culture/Japan/Aesthetics/Japanese%20Aesthetics_Wabi-Sabi_Tea%20Ceremony.pdf), web page hosted by the North Texas Institute for Educators on the Visual Arts (University of North Texas).
+* [Japanese Aesthetics, Wabi-Sabi, and the Tea Ceremony](http://www.art.unt.edu/ntieva/download/teaching/Curr_resources/mutli_culture/Japan/Aesthetics/Japanese%20Aesthetics_Wabi-Sabi_Tea%20Ceremony.pdf), web page hosted by the North Texas Institute for Educators on the Visual Arts (University of North Texas).
 
 ## Related Entries
 
-film, philosophy of
+[film, philosophy of](../f/film.md)
 
 ### Acknowledgments
 

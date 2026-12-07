@@ -1,4 +1,5 @@
 # Propositional Dynamic Logic
+
 **First published Thu Feb 1, 2007; substantive revision Thu Feb 16, 2023**
 
 *Troquard, Nicolas, Balbiani, Philippe*
@@ -33,25 +34,25 @@ We present the syntax and semantics of PDL in section 2.1. The proof theory of P
 
 Propositional dynamic logic (PDL) is designed for representing and reasoning about propositional properties of programs. Its syntax is based upon two sets of symbols: a countable set $\Phi_0$ of atomic formulas and a countable set $\Pi_0$ of atomic programs. Complex formulas and complex programs over this base are defined as follows.
 
-- Every atomic formula is a formula.
-- $0$ (“false”) is a formula.
-- If $A$ is a formula then $\lnot A$ (“not $A$”) is a formula.
-- If $A$ and $B$ are formulas then $(A\lor B)$ (“$A$ or $B$”) is a formula.
-- If *α* is a program and *A* is a formula then $[\alpha]A$ (“every execution of *α* from the present state leads to a state where $A$ is true”) is a formula.
-- Every atomic program is a program.
-- If *α* and *β* are programs then $(\alpha;\beta)$ (“do *α* followed by *β*”) is a program.
-- If *α* and *β* are programs then $(\alpha\cup\beta)$ (“do *α* or *β*, non-deterministically”) is a program.
-- If *α* is a program then $\alpha^*$ (“repeat *α* a finite, but non-deterministically determined, number of times”) is a program.
-- If $A$ is a formula then $A?$ (“proceed if $A$ is true, else fail”) is a program.
+* Every atomic formula is a formula.
+* $0$ (“false”) is a formula.
+* If $A$ is a formula then $\lnot A$ (“not $A$”) is a formula.
+* If $A$ and $B$ are formulas then $(A\lor B)$ (“$A$ or $B$”) is a formula.
+* If *α* is a program and *A* is a formula then $[\alpha]A$ (“every execution of *α* from the present state leads to a state where $A$ is true”) is a formula.
+* Every atomic program is a program.
+* If *α* and *β* are programs then $(\alpha;\beta)$ (“do *α* followed by *β*”) is a program.
+* If *α* and *β* are programs then $(\alpha\cup\beta)$ (“do *α* or *β*, non-deterministically”) is a program.
+* If *α* is a program then $\alpha^*$ (“repeat *α* a finite, but non-deterministically determined, number of times”) is a program.
+* If $A$ is a formula then $A?$ (“proceed if $A$ is true, else fail”) is a program.
 
 The other Boolean connectives $1$, $\land$, $\to$, and $\leftrightarrow$ are used as abbreviations in the standard way. In addition, we abbreviate $\lnot[\alpha]\lnot A$ to $\langle\alpha\rangle A$ (“some execution of *α* from the present state leads to a state where $A$ is true”) as in modal logic. We write $\alpha^n$ for $\alpha;\ldots ;\alpha$ with $n$ occurrences of *α*. More formally:
 
-- $\alpha^0 := 1?$
-- $\alpha^{n+1} := \alpha;\alpha^n$
+* $\alpha^0 := 1?$
+* $\alpha^{n+1} := \alpha;\alpha^n$
 
 Also:
 
-- $\alpha^+ := \alpha;\alpha^*$
+* $\alpha^+ := \alpha;\alpha^*$
 
 is often useful to represent an iteration that is unbounded but occurs at least once. Finally, we adopt the standard rules for omission of parentheses.
 
@@ -59,14 +60,14 @@ Formulas can be used to describe the properties that hold after the successful e
 
 Informally, the mapping $R$ assigns to each atomic program $\pi\in\Pi_0$ some binary relation $R(\pi)$ on $W$ with the intended meaning that $xR(\pi)y$ iff there exists an execution of *π* from $x$ that leads to $y$, whereas the mapping $V$ assigns to each atomic formula $p\in\Phi_0$ some subset $V(p)$ of $W$ with the intended meaning that $x \in V(p)$ iff $p$ is true in the state $x$. Given our readings of $0$, $\lnot A$, $A\lor B$, $[\alpha]A$, $\alpha;\beta$, $\alpha\cup\beta$, $\alpha^*$ and $A?$, it is clear that $R$ and $V$ must be extended inductively as follows to supply the intended meanings for the complex programs and formulas:
 
-- $xR(\alpha;\beta)y$ iff there exists a world $z$ such that $xR(\alpha)z$ and $zR(\beta)y$
-- $xR(\alpha\cup\beta)y$ iff $xR(\alpha)y$ or $xR(\beta)y$
-- $xR(\alpha^*)y$ iff there exists a non-negative integer $n$ and there exists a sequence of states $z_0, \ldots, z_n$ such that $z_0 = x$, $z_n = y$ and for all $k = 1 \ldots n$, $z_{k-1}R(\alpha)z_k$
-- $xR(A?)y$ iff $x = y$ and $y \in V(A)$
-- $V(0) = \emptyset$
-- $V(\lnot A) = W \setminus V(A)$
-- $V((A\lor B) = V(A) \cup V(B)$
-- $V([\alpha]A) = \{x \mid \text{for all worlds } y, \text{ if } xR(\alpha)y \text{ then } y \in V(A)\}$
+* $xR(\alpha;\beta)y$ iff there exists a world $z$ such that $xR(\alpha)z$ and $zR(\beta)y$
+* $xR(\alpha\cup\beta)y$ iff $xR(\alpha)y$ or $xR(\beta)y$
+* $xR(\alpha^*)y$ iff there exists a non-negative integer $n$ and there exists a sequence of states $z_0, \ldots, z_n$ such that $z_0 = x$, $z_n = y$ and for all $k = 1 \ldots n$, $z_{k-1}R(\alpha)z_k$
+* $xR(A?)y$ iff $x = y$ and $y \in V(A)$
+* $V(0) = \emptyset$
+* $V(\lnot A) = W \setminus V(A)$
+* $V((A\lor B) = V(A) \cup V(B)$
+* $V([\alpha]A) = \{x \mid \text{for all worlds } y, \text{ if } xR(\alpha)y \text{ then } y \in V(A)\}$
 
 If $x \in V(A)$ then we say that $A$ is satisfied at state $x$ in $M$, or $\ldquo M, x$ sat $A\rdquo$.
 
@@ -78,14 +79,14 @@ Two Labeled Transition Systems: $M = (W,R,V)$ (left) and $M' = (W',R',V')$ (righ
 
 Call $M$ the LTS depicted above on the left and $M'$ the LTS depicted on the right. Defined formally, we have $M = (W, R, V)$ with $W = \{x_1,x_2\}$, $R(\pi_1) = \{(x_1,x_1)\}$, $R(\pi_2) = \{(x_1,x_2)\}$, $V(p) = \{x_1\}$, $V(q) = \{x_2\}$, and we have $M' = (W',R',V')$ with $W' = \{y_1, y_2, y_3, y_4\}$, $R'(\pi_1) = \{(y_1, y_2), (y_2, y_2)\}$, $R'(\pi_2) = \{(y_1, y_3), (y_2, y_4)\}$, $V'(p) = \{y_1, y_2\}$, $V'(q) = \{y_3, y_4\}$. We have for instance:
 
-- $M,x_1$ sat $p$
-- $M,x_2$ sat $q$
-- $M,x_1$ sat $\langle \pi_1 \rangle p \land \langle \pi_2 \rangle q$
-- $M,x_1$ sat $[\pi_1]p \land [\pi^*_1]p$
-- $M',y_1$ sat $\langle \pi^*_1;\pi_2\rangle q$
-- $M',y_2$ sat $[\pi^*_1] p$
-- $M',y_1$ sat $[\pi_1 \cup \pi_2] (p \lor q)$
-- $M',y_3$ sat $[\pi_1 \cup \pi_2] 0$
+* $M,x_1$ sat $p$
+* $M,x_2$ sat $q$
+* $M,x_1$ sat $\langle \pi_1 \rangle p \land \langle \pi_2 \rangle q$
+* $M,x_1$ sat $[\pi_1]p \land [\pi^*_1]p$
+* $M',y_1$ sat $\langle \pi^*_1;\pi_2\rangle q$
+* $M',y_2$ sat $[\pi^*_1] p$
+* $M',y_1$ sat $[\pi_1 \cup \pi_2] (p \lor q)$
+* $M',y_3$ sat $[\pi_1 \cup \pi_2] 0$
 
 Now consider a formula $A$. We say that $A$ is valid in $M$ or that $M$ is a model of $A$, or “$M \models A$”, iff for all worlds $x$, $x \in V(A)$. $A$ is said to be valid, or “$\models A$”, iff for all models $M$, $M \models A$. We say that $A$ is satisfiable in $M$ or that $M$ satisfies $A$, or “$M$ sat $A$”, iff there exists a world $x$ such that $x \in V(A)$. $A$ is said to be satisfiable, or “sat $A$”, iff there exists a model $M$ such that $M$ sat $A$. It is notably the case that,
 
@@ -103,16 +104,16 @@ One interesting notion concerns the information, expressed with PDL formulas, th
 
 Given two LTSs, one may ask whether they satisfy the same formulas. The notion of bisimulation has become the standard measure for equivalence of Kripke models and Labeled Transition Systems. A *bisimulation* between the LTSs $M = (W,R,V)$ and $M' = (W',R',V')$ is a binary relation $Z$ between their set of states such that for all worlds $x$ in $W$ and for all worlds $x'$ in $W'$, if $xZx'$ then,
 
-- for all atomic formulas $p\in \Phi_0$, we have $x\in V(p)$ iff $x' \in V'(p)$,
-- for all atomic programs $\pi \in \Pi_0$ and for all worlds $y \in W$, we have that if $x R(\pi)y$ then there exists a world $y' \in W'$ such that $yZy'$ and $x' R'(\pi)y'$,
-- for all atomic programs $\pi \in \Pi_0$ and for all worlds $y' \in W'$, we have that if $x' R'(\pi)y'$ then there exists a world $y \in W$ such that $yZy'$ and $x R(\pi)y$.
+* for all atomic formulas $p\in \Phi_0$, we have $x\in V(p)$ iff $x' \in V'(p)$,
+* for all atomic programs $\pi \in \Pi_0$ and for all worlds $y \in W$, we have that if $x R(\pi)y$ then there exists a world $y' \in W'$ such that $yZy'$ and $x' R'(\pi)y'$,
+* for all atomic programs $\pi \in \Pi_0$ and for all worlds $y' \in W'$, we have that if $x' R'(\pi)y'$ then there exists a world $y \in W$ such that $yZy'$ and $x R(\pi)y$.
 
 We say that two LTSs are *bisimilar* when there exists a bisimulation between them.
 
 It is the case that in two bisimilar LTSs $M = (W,R,V)$ and $M' = (W',R',V')$, for all worlds $x$ in $W$ and for all worlds $x'$ in $W'$, if $xZx'$ then for all PDL formulas $A$, $x \in V(A)$ iff $x' \in V'(A)$. Thus when two LTSs are bisimilar under the definition of bisimulation above, it is the case that, if $xZx'$ then
 
-- for all programs *α* and for all worlds $y \in W$, we have that if $x R(\alpha)y$ then there exists a world $y' \in W'$ such that $yZy'$ and $x' R'(\alpha)y'$,
-- for all programs *α* and for all worlds $y' \in W'$, we have that if $x' R'(\alpha)y'$ then there exists a world $y \in W$ such that $yZy'$ and $x R(\alpha)y$.
+* for all programs *α* and for all worlds $y \in W$, we have that if $x R(\alpha)y$ then there exists a world $y' \in W'$ such that $yZy'$ and $x' R'(\alpha)y'$,
+* for all programs *α* and for all worlds $y' \in W'$, we have that if $x' R'(\alpha)y'$ then there exists a world $y \in W$ such that $yZy'$ and $x R(\alpha)y$.
 
 Hence one can simply compare the behaviors of two LTSs by inspecting solely the atomic programs and safely extrapolate on the comparative behavior of these LTSs even for complex programs. We say that the program constructs of PDL are *safe for bisimulation*. See Van Benthem [1998] for precise characterizations of program constructs that are safe for bisimulation.
 
@@ -171,7 +172,7 @@ $A \land [\alpha^*](A \rightarrow [\alpha]A) \rightarrow [\alpha^*]A$
 Let us first establish that (I) is a derived rule of the proof system based on (A1), (A2), (A3), (A4) and (A5):
 
 | 1. | $A \rightarrow [\alpha]A$ | premise |
-| --- | --- | --- |
+| -- | ------------------------- | ------- |
 | 2. | $[\alpha^*](A \rightarrow [\alpha]A)$ | from 1 using (N) |
 | 3. | $A \land [\alpha^*](A \rightarrow [\alpha]A) \rightarrow [\alpha^*]A$ | axiom schema (A5) |
 | 4. | $[\alpha^*](A \rightarrow [\alpha]A) \rightarrow (A \rightarrow [\alpha^*]A)$ | from 3 using propositional reasoning |
@@ -180,7 +181,7 @@ Let us first establish that (I) is a derived rule of the proof system based on (
 Let us next establish that (A5) is $\vdash$-deducible:
 
 | 1. | $[\alpha^*](A \rightarrow [\alpha]A)\ \leftrightarrow\ $ $(A \rightarrow [\alpha]A) \land [\alpha][\alpha^*](A \rightarrow [\alpha]A)$ | axiom schema (A3) |
-| --- | --- | --- |
+| -- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | 2. | $A \land [\alpha^*](A \rightarrow [\alpha]A)\ \rightarrow\ $ $[\alpha](A \land [\alpha^*](A \rightarrow [\alpha]A))$ | from 1 using propositional reasoning and distributivity of $[\alpha]$ over $\land$ |
 | 3. | $A \land [\alpha^*](A \rightarrow [\alpha]A)\ \rightarrow\ $ $[\alpha^*](A \land [\alpha^*](A \rightarrow [\alpha]A))$ | from 2 using (I) |
 | 4. | $[\alpha^*](A \rightarrow [\alpha]A) \rightarrow (A \rightarrow [\alpha^*]A)$ | from 3 using propositional reasoning and distributivity of $[\alpha^*]$ over $\land$ |
@@ -272,29 +273,29 @@ $A \rightarrow [\alpha]B$.
 
 In addition, important programming constructs are easily introduced in PDL by definitional abbreviation:
 
-- $\mathsf{if}~ A ~\mathsf{then}~ \alpha ~\mathsf{else}~ \beta := ((A?;\alpha) \cup (\lnot A?;\beta))$
-- $\mathsf{while}~ A ~\mathsf{do}~ \alpha := ((A?;\alpha)^*;\lnot A?)$
-- $\mathsf{repeat}~ \alpha ~\mathsf{until}~ A := (\alpha;((\lnot A;\alpha)^*;A?))$
-- $\mathsf{abort} := 0?$
-- $\mathsf{skip} := 1?$
+* $\mathsf{if}~ A ~\mathsf{then}~ \alpha ~\mathsf{else}~ \beta := ((A?;\alpha) \cup (\lnot A?;\beta))$
+* $\mathsf{while}~ A ~\mathsf{do}~ \alpha := ((A?;\alpha)^*;\lnot A?)$
+* $\mathsf{repeat}~ \alpha ~\mathsf{until}~ A := (\alpha;((\lnot A;\alpha)^*;A?))$
+* $\mathsf{abort} := 0?$
+* $\mathsf{skip} := 1?$
 
 Thus, it seems that with PDL we are well-equipped to logically prove the correctness of structured programs. Beyond this rather hand-waving connection between PDL and Hoare calculus, perhaps it is not yet clear how they relate formally. PDL is in fact a generalization of Hoare calculus in the sense that all the rules of the Hoare calculus can be proven in the axiomatic system of PDL. (Rigorously, the Hoare calculus contains axioms that would require the extended language of first-order Dynamic Logic.) This is quite remarkable, so we will show how they can be derived.
 
 The proofs start by assuming the premises of the rules. Then by using these assumptions, axioms and rules of PDL, and nothing else, the objective is to establish that the conclusion of the rules logically follows. Hence, for the rule of composition, we start by assuming $\{A\}\alpha_1\{B\}$, that is $A \rightarrow [\alpha_1]B$ in its PDL formulation, and by assuming $\{B\}\alpha_2\{C\}$, that is $B \rightarrow [\alpha_2]C$. The objective is to prove that $\{A\}\alpha_1;\alpha_2\{C\}$. Precisely, we want to establish that $A \rightarrow [\alpha_1;\alpha_2]C$ is $\vdash$-deducible from the set of formulas $\{A \rightarrow [\alpha_1]B, B \rightarrow [\alpha_2]C\}$.
 
 | 1. | $A \rightarrow [\alpha_1]B$ | assumption $\{A\}\alpha_1\{B\}$ |
-| --- | --- | --- |
+| -- | --------------------------- | ------------------------------- |
 | 2. | $B \rightarrow [\alpha_2]C$ | assumption $\{B\}\alpha_2\{C\}$ |
 | 3. | $[\alpha_1]B \rightarrow [\alpha_1][\alpha_2]C$ | from 2 using monotony of $[\alpha_1]$ |
 | 4. | $A \rightarrow [\alpha_1][\alpha_2]C$ | from 1 and 3 using propositional reasoning |
 | 5. | $[\alpha_1;\alpha_2]C \leftrightarrow [\alpha_1][\alpha_2]C$ | axiom schema (A1) |
 | 6. | $A \rightarrow [\alpha_1;\alpha_2]C$ | from 4 and 5 using propositional reasoning |
-| — | $\{A\}\alpha_1;\alpha_2\{C\}$ |   |
+| — | $\{A\}\alpha_1;\alpha_2\{C\}$ | |
 
 The proof of the rule of iteration is slightly more involved.
 
 | 1. | $A\land B \rightarrow [\alpha ]A$ | assumption $\{A \land B\}\alpha \{A\}$ |
-| --- | --- | --- |
+| -- | --------------------------------- | -------------------------------------- |
 | 2. | $A \rightarrow (B \rightarrow [\alpha ]A)$ | from 1 using propositional reasoning |
 | 3. | $[B?][\alpha ]A \leftrightarrow (B \rightarrow [\alpha ]A)$ | axiom schema (A4) |
 | 4. | $A \rightarrow [B?][\alpha ]A$ | from 2 and 3 using propositional reasoning |
@@ -307,7 +308,7 @@ The proof of the rule of iteration is slightly more involved.
 | 11. | $A \rightarrow [(B?;\alpha )^*][\lnot B?](\lnot B\land A)$ | from 9 and 10 using monotony of $[(B?;\alpha )^*]$ and propositional reasoning |
 | 12. | $[(B?;\alpha )^* ; \lnot B?](\lnot B\land A)\ \leftrightarrow\ $ $[(B?;\alpha )^*][\lnot B?](\lnot B\land A)$ | axiom schema (A1) |
 | 13. | $A \rightarrow [(B?;\alpha )^* ; \lnot B?](\lnot B\land A)$ | from 12 using propositional reasoning |
-| — | $\{A\}\mathsf{while}~ B ~\mathsf{do}~ \alpha \{\lnot B\land A\}$ |   |
+| — | $\{A\}\mathsf{while}~ B ~\mathsf{do}~ \alpha \{\lnot B\land A\}$ | |
 
 In the context of PDL, the two rules of consequence are in fact special cases of the rule of composition. To obtain the first rule, substitute $\alpha_1$ with *α* and $\alpha_2$ with $\mathsf{skip}$. To obtain the second rule, substitute $\alpha_1$ with $\mathsf{skip}$ and $\alpha_2$ with *α*. It suffices to apply the axiom schema (A4), and to remark that $[\alpha;\mathsf{skip}]A \leftrightarrow [\alpha]A$ and $[\mathsf{skip};\alpha]A \leftrightarrow [\alpha]A$ are also $\vdash$-deducible for all $A$ and all *α*.
 
@@ -323,7 +324,7 @@ The expression $\langle\alpha\rangle B$ means that there is an execution of *α*
 
 A general solution to the problem of total correctness exists in the realm of PDL. But we need to extend it a little. Pratt had already alluded in Pratt [1980b] that PDL is not expressive enough to capture the infinite looping of programs. In reaction, PDL with repeating (RPDL) was introduced by Streett [1982]. It contains, for all programs *α*, the expression $\Delta\alpha$ standing for a new proposition with semantics:
 
-- $V(\Delta\alpha) = \{x: $ there exists an infinite sequence $z_0, z_1, \ldots$ of states such that $z_0 = x$ and for all $n \geq 0, z_n R(\alpha) z_{n+1}\}$.
+* $V(\Delta\alpha) = \{x: $ there exists an infinite sequence $z_0, z_1, \ldots$ of states such that $z_0 = x$ and for all $n \geq 0, z_n R(\alpha) z_{n+1}\}$.
 
 Streett [1982] conjectured that RPDL can be axiomatized by adding to the proof system of PDL precisely the following axiom schemas.
 
@@ -357,11 +358,11 @@ The axiom schema $[A?]B \leftrightarrow (A \rightarrow B)$ seems to indicate tha
 
 $\langle \mathsf{while}~ p~ \mathsf{do}~ \pi \rangle \langle \pi \rangle p$,
 
-and proved that there is no PDL₀ formula equivalent to it. Hence, PDL has more expressive power than PDL₀. Their argument actually can be generalized as follows. For all $n \geq 0$, let PDL_{*n*+1} be the subset of PDL in which programs can contain tests $A?$ only if $A$ is a PDL_{*n*} formula. For all $n \geq 0$, Berman and Paterson considered the PDL_{*n*+1} formula $A_{n+1}$ defined by
+and proved that there is no PDL₀ formula equivalent to it. Hence, PDL has more expressive power than PDL₀. Their argument actually can be generalized as follows. For all $n \geq 0$, let PDL<sub>*n*+1</sub> be the subset of PDL in which programs can contain tests $A?$ only if $A$ is a PDL<sub>*n*</sub> formula. For all $n \geq 0$, Berman and Paterson considered the PDL<sub>*n*+1</sub> formula $A_{n+1}$ defined by
 
 $\langle \mathsf{while}~ A_n~ \mathsf{do}~ \pi_n\rangle \langle \pi_n\rangle A_n$,
 
-where $A_0 = p$ and $\pi_0 = \pi$ and proved that for all $n \geq 0$, there is no PDL_{*n*} formula equivalent to $A_{n+1}$. Hence, for all $n \geq 0$, PDL_{*n*+1} has more expressive power than PDL_{*n*}.
+where $A_0 = p$ and $\pi_0 = \pi$ and proved that for all $n \geq 0$, there is no PDL<sub>*n*</sub> formula equivalent to $A_{n+1}$. Hence, for all $n \geq 0$, PDL<sub>*n*+1</sub> has more expressive power than PDL<sub>*n*</sub>.
 
 ### 4.2 PDL with converse
 
@@ -399,10 +400,10 @@ With a carefully chosen set $FL(A)$ that depends on a PDL formula $A$ (the so-ca
 
 We can now consider the filtration of the LTS $M=(W,R,V)$ such that
 
-- $W = \{(i,j) : j \text{ and } i \text{ integers}, 1 \leq j \leq i\} \cup \{ u \}$
-- $(i,j)R(\pi )(i,j-1)$ when $1 \leq j \leq i$
-- $uR(\pi )(i,i)$ for every $i$
-- $V(p) = \emptyset$ for every $p \in \Phi_0$
+* $W = \{(i,j) : j \text{ and } i \text{ integers}, 1 \leq j \leq i\} \cup \{ u \}$
+* $(i,j)R(\pi )(i,j-1)$ when $1 \leq j \leq i$
+* $uR(\pi )(i,i)$ for every $i$
+* $V(p) = \emptyset$ for every $p \in \Phi_0$
 
 In one sentence, what goes on in $M$ is that from the world $u$, there is an infinite number of finite *π*-paths of growing length. We have both $M, u$ sat $\lnot\Delta\pi$ and $M, u$ sat $\lnot\infty(\pi^*)$. Yet, for every PDL formula $A$, we will have both $\Delta\pi$ and $\infty(\pi^*)$ that are satisfied at the equivalence class of $u$ in the model obtained by filtration of $M$ with $FL(A)$. Indeed, the filtration must collapse some states of $M$ and create some loops. Thus, there exists no PDL formula that can express $\Delta\pi$ and there exists no PDL formula that can express $\infty(\pi^*)$.
 
@@ -450,11 +451,7 @@ This article has focused on propositional dynamic logic and some of its signific
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-dynamic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-dynamic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-dynamic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-dynamic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-dynamic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-dynamic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-dynamic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-dynamic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -462,7 +459,7 @@ This article has focused on propositional dynamic logic and some of its signific
 
 ## Related Entries
 
-computability and complexity | computer science, philosophy of | logic: action | logic: and information | logic: modal | logic: temporal
+[computability and complexity](../c/computability.md) | [computer science, philosophy of](../c/computer-science.md) | [logic: action](../l/logic-action.md) | [logic: and information](../l/logic-information.md) | [logic: modal](../l/logic-modal.md) | [logic: temporal](../l/logic-temporal.md)
 
 [^apt-1981]: Apt, K., 1981, “Ten years of Hoare’s logic: A survey — Part I”, *ACM Transactions on Programming Languages and Systems*, 3(4): 431–483.
 

@@ -2,27 +2,27 @@
 
 > （《imprecise-probabilities》词条补充材料，源：plato.stanford.edu/entries/imprecise-probabilities/supplement-historical.html）
 
-#### Supplement to Imprecise Probabilities
+## Supplement to Imprecise Probabilities
 
 ## Historical appendix: Theories of imprecise belief
 
 In this section we review some authors who held views that were or can be interpreted as IP friendly. This list is not exhaustive: these authors are those who have been influential or who had particularly interesting theories. These sections offer mere sketches of the often rich and interesting theories that have been put forward.
 
-- 1. J.M. Keynes
-- 2. I.J. Good
-- 3. Isaac Levi
-- 4. Henry Kyburg
-- 5. The SIPTA community
-- 6. Richard Jeffrey
-- 7. Arthur Dempster and Glenn Shafer
-- 8. Peter Gärdenfors and Nils-Eric Sahlin
+* 1\. J.M. Keynes
+* 2\. I.J. Good
+* 3\. Isaac Levi
+* 4\. Henry Kyburg
+* 5\. The SIPTA community
+* 6\. Richard Jeffrey
+* 7\. Arthur Dempster and Glenn Shafer
+* 8\. Peter Gärdenfors and Nils-Eric Sahlin
 
 ### 1. J.M. Keynes
 
 In his *Treatise on Probability* Keynes argued that “probabilities” needn’t always be amenable to numerical comparisons (Keynes 1921). He said:
 
 > [N]o exercise of the practical judgment is possible, by which a numerical value can actually be given to the probability of every argument. So far from our being able to measure them, it is not even clear that we are always able to place them in an order of magnitude. Nor has any theoretical rule for their evaluation ever been suggested. The doubt, in view of these facts, whether any two probabilities are in every case even theoretically capable of comparison in terms of numbers, has not, however, received serious consideration. There seems to me to be exceedingly strong reasons for entertaining the doubt. (Keynes 1921: 29)
-
+>
 > I maintain … that there are some pairs of probabilities between the members of which *no* comparison of magnitude is possible; that we can say, nevertheless, of some pairs of relations of probability that the one is greater and the other less, although it is not possible to measure the difference between them; and that in a very special type of case … a meaning can be given to a *numerical* comparison of magnitude. (Keynes 1921: 36, Keynes’ emphasis)
 
 Keynes’ *Theory of Probability* contains the diagram reproduced in Figure H1, and it’s clear from this that he thought there could be degrees of belief that were not numerically comparable. Keynes interprets the *O* and *I* as the contradiction and tautology respectively and *A* is a proposition with a numerically measurable probability. The lines connect those propositions (denoted by letters) that can be compared. So *V* and *W* can be compared and *W* is more likely that *V* (since it is closer to *I*). Those propositions without lines between them (for example *X* and *Y*) are incomparable. Keynes’ own discussion of the diagram is on page 42 of Keynes (1921).
@@ -63,9 +63,9 @@ Levi sees precise Bayesianism as suppressing this distinction. The only way a Ba
 
 For Levi, the output of $C(K)$ is a set of probability functions, $P$, with the following properties:
 
-- $P$ is non-empty.
-- $P$ is convex, meaning if $p,q\in P$ then for $0 \ge \lambda\ge 1$, $\lambda p + (1-\lambda) q \in P$.
-- If you learn $E$ with certainty and nothing else, then $C(K+E) = Q$ where $Q = \{p(\cdot \mid E)\}$.
+* $P$ is non-empty.
+* $P$ is convex, meaning if $p,q\in P$ then for $0 \ge \lambda\ge 1$, $\lambda p + (1-\lambda) q \in P$.
+* If you learn $E$ with certainty and nothing else, then $C(K+E) = Q$ where $Q = \{p(\cdot \mid E)\}$.
 
 The first and third of these properties shouldn’t strike anyone as particularly surprising or unusual. The second, however, needs further comment. Recall that Levi thought that sets of probabilities were useful as a way of representing conflict. If you are conflicted between $p$ and $q$ (represented by both being in your representor) then any convex combination of $p$ and $q$ will:
 

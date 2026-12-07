@@ -50,6 +50,25 @@ static AUTHOR_RE: LazyLock<Regex> =
 static BLANK3_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\n{3,}").unwrap());
 static SUPP_REF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^(note-[^\]\s]+)\]").unwrap());
 static DEF_KEY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\[\^(note-[^\]]+)\]:").unwrap());
+static LOCAL_ENTRY_LINK_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\]\(\.\./([a-z0-9])/([A-Za-z0-9_-]+)\.md\)").unwrap());
+
+/// Related Entries 等交叉引用先生成本地 `../<letter>/<slug>.md`；
+/// 本地目标不存在的只登记缺失（不回退外链、不静默），供报告与阶段门禁。
+fn missing_entry_links(md: &str, root: &std::path::Path) -> Vec<String> {
+    let mut out = Vec::new();
+    for caps in LOCAL_ENTRY_LINK_RE.captures_iter(md) {
+        let letter = caps.get(1).map_or("", |m| m.as_str());
+        let slug = caps.get(2).map_or("", |m| m.as_str());
+        let target = root.join("en").join(letter).join(format!("{slug}.md"));
+        if !target.is_file() {
+            out.push(format!("{letter}/{slug}"));
+        }
+    }
+    out.sort();
+    out.dedup();
+    out
+}
 
 #[derive(Debug, Clone, PartialEq)]
 pub struct RawBlock {
@@ -618,6 +637,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
     });
     let mut supplements: Vec<Value> = Vec::new();
     let mut supp_files: Vec<String> = Vec::new();
+    let mut missing_links: Vec<String> = Vec::new();
     let src_dir = root.join("html").join(slug);
     if let Ok(rd) = std::fs::read_dir(&src_dir) {
         let mut files: Vec<String> = rd
@@ -688,6 +708,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
                 sp = normalize::normalize_markdown(&sp);
                 sp.push('\n');
             }
+            missing_links.extend(missing_entry_links(&sp, root));
             if write {
                 let dir = root.join("en").join(&letter);
                 if let Err(err) = std::fs::create_dir_all(&dir) {
@@ -726,7 +747,10 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
     if normalize_md {
         md = normalize::normalize_markdown(&md);
     }
-    let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x16', '\x1b']
+    missing_links.extend(missing_entry_links(&md, root));
+    missing_links.sort();
+    missing_links.dedup();
+    let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x16', '\x17', '\x1b']
         .into_iter()
         .filter(|c| md.contains(*c))
         .collect();
@@ -820,6 +844,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
         "notes": note_defs.len(),
         "supplements": supplements,
         "images": images,
+        "missing_entry_links": missing_links,
         "written": written,
     }))
 }

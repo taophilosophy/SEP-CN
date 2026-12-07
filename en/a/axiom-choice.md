@@ -1,4 +1,5 @@
 # The Axiom of Choice
+
 **First published Tue Jan 8, 2008; substantive revision Fri Dec 10, 2021**
 
 *Bell, John L.*
@@ -55,7 +56,7 @@ It is to be noted that **AC1** and **CAC** for *finite* collections of sets are 
 
 Zermelo’s original purpose in introducing *AC* was to establish a central principle of Cantor’s set theory, namely, that every set admits a well-ordering and so can also be assigned a cardinal number. Zermelo’s 1904 introduction of the axiom, as well as the use to which he put it, provoked considerable criticism from the mathematicians of the day. The chief objection raised was to what some saw as its highly non-constructive, even idealist, character: while the axiom asserts the possibility of making a number of—perhaps even an uncountable number—of arbitrary “choices”, it gives no indication whatsoever of how these latter are actually to be effected, of how, otherwise put, choice functions are to be *defined*. This was particularly objectionable to mathematicians of a “constructive” bent such as the so-called French Empiricists Baire, Borel and Lebesgue, for whom a mathematical object could be asserted to exist only if it can be defined in such a way as to characterize it uniquely. Zermelo’s response to his critics came in the form in two papers in 1908. In the first of these, as remarked above, he reformulated *AC* in terms of transversals; in the second (1908a) he made explicit the further assumptions needed to carry through his proof of the well-ordering theorem. These assumptions constituted the first explicit presentation of an axiom system for set theory.
 
-As the debate concerning the Axiom of Choice rumbled on, it became apparent that the proofs of a number of significant mathematical theorems made essential use of it, thereby leading many mathematicians to treat it as an indispensable tool of their trade. Hilbert, for example, came to regard *AC* as an essential principle of mathematics[^note-5] and employed it in his defence of classical mathematical reasoning against the attacks of the intuitionists. Indeed his ε-operators are essentially just choice functions (see the entry on the epsilon calculus).
+As the debate concerning the Axiom of Choice rumbled on, it became apparent that the proofs of a number of significant mathematical theorems made essential use of it, thereby leading many mathematicians to treat it as an indispensable tool of their trade. Hilbert, for example, came to regard *AC* as an essential principle of mathematics[^note-5] and employed it in his defence of classical mathematical reasoning against the attacks of the intuitionists. Indeed his ε-operators are essentially just choice functions (see the entry on the [epsilon calculus](../e/epsilon-calculus.md)).
 
 Although the usefulness of *AC* quickly become clear, doubts about its soundness remained. These doubts were reinforced by the fact that it had certain strikingly counterintuitive consequences. The most spectacular of these was Banach and Tarski’s *paradoxical decompositions of the sphere* (Banach and Tarski 1924)[^banach-1924]: any solid sphere can be split into finitely many pieces which can be reassembled to form two solid spheres of the same size; and any solid sphere can be split into finitely many pieces in such a way as to enable them to be reassembled to form a solid sphere of arbitrary size. (See Wagon 1993.)[^wagon-1993]
 
@@ -64,7 +65,7 @@ It was not until the middle 1930s that the question of the soundness of *AC* was
 Here is a brief chronology of *AC*:[^note-6]
 
 | 1904/1908 | Zermelo introduces axioms of set theory, explicitly formulates *AC* and uses it to prove the well-ordering theorem, thereby raising a storm of controversy. |
-| --- | --- |
+| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1904 | Russell recognizes *AC* as the *multiplicative axiom*: the product of arbitrary nonzero cardinal numbers is nonzero. |
 | 1914 | Hausdorff derives from *AC* the existence of nonmeasurable sets in the “paradoxical” form that $\bfrac{1}{2}$ of a sphere is congruent to $\bfrac{1}{3}$ of it (Hausdorff 1914)[^hausdorff-1914]. |
 | 1922 | Fraenkel introduces the “permutation method” to establish independence of *AC* from a system of set theory with atoms (Fraenkel 1922)[^fraenkel-1922]. |
@@ -89,7 +90,7 @@ The point here is that for a symmetric function $f$ defined on $P$ there is a fi
 
 This argument shows that collections of *sets of atoms* need not necessarily have choice functions, but it fails to establish the same fact for the “usual” sets of mathematics, for example the set of real numbers. This had to wait until 1963 when Paul Cohen showed that it is consistent with the standard axioms of set theory (which preclude the existence of atoms) to assume that a countable collection of pairs of sets of real numbers fails to have a choice function. The core of Cohen’s method of proof—the celebrated method of *forcing*—was vastly more general than any previous technique; nevertheless his independence proof also made essential use of permutation and symmetry in essentially the form in which Fraenkel had originally employed them.
 
-Gödel’s proof of the relative consistency of *AC* with the axioms of set theory (see the entry on Kurt Gödel) rests on an entirely different idea: that of *definability*. He introduced a new hierarchy of sets—the *constructible* hierarchy—by analogy with the cumulative type hierarchy. We recall that the latter is defined by the following recursion on the ordinals, where $\sP(X)$ is the power set of $X$, *α* is an ordinal, and *λ* is a limit ordinal::
+Gödel’s proof of the relative consistency of *AC* with the axioms of set theory (see the entry on [Kurt Gödel](../g/goedel.md)) rests on an entirely different idea: that of *definability*. He introduced a new hierarchy of sets—the *constructible* hierarchy—by analogy with the cumulative type hierarchy. We recall that the latter is defined by the following recursion on the ordinals, where $\sP(X)$ is the power set of $X$, *α* is an ordinal, and *λ* is a limit ordinal::
 
 $$\begin{align} V_0 &= \varnothing \\ V_{\alpha+1} &= \sP(V_{\alpha}) \\ V_{\lambda} &= {\bigcup}_{\alpha \lt \lambda} V_{\alpha} \end{align}$$
 
@@ -126,7 +127,7 @@ We note that while Zorn’s lemma and the Axiom of Choice are set-theoretically 
 Here is a brief chronology of maximal principles.
 
 | 1909 | Hausdorff introduces first explicit formulation of a maximal principle and derives it from *AC* (Hausdorff 1909)[^hausdorff-1909] |
-| --- | --- |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------- |
 | 1914 | Hausdorff’s *Grundzüge der Mengenlehre* (one of the first books on set theory and general topology) includes several maximal principles. |
 | 1922 | Kuratowski formulates and employs several maximal principles in avoiding use of transfinite ordinals (Kuratowski 1922)[^kuratowski-1922]. |
 | 1926–28 | Bochner and others independently introduce maximal principles (Bochner 1928, Moore 1932)[^bochner-1928][^moore-1932]. |
@@ -147,11 +148,11 @@ Another early equivalent of *AC* is
 
 Early applications of *AC* include:
 
-- Every infinite set has a denumerable subset. This principle, again weaker than *AC*, cannot be proved without it in the context of the remaining axioms of set theory.
-- Every infinite cardinal number is equal to its square. This was proved equivalent to *AC* in Tarski 1924.
-- Every vector space has a basis (initiated by Hamel 1905)[^hamel-1905]. This was proved equivalent to *AC* in Blass 1984.
-- Every field has an algebraic closure (Steinitz 1910)[^steinitz-1910]. This assertion is weaker than *AC*, indeed is a consequence of the (weaker) compactness theorem for first-order logic (see below).
-- There is a Lebesgue nonmeasurable set of real numbers (Vitali 1905)[^vitali-1905]. This was shown much later to be a consequence of **BPI** (see below) and hence weaker than *AC*. Solovay (1970)[^solovay-1970] established its independence of the remaining axioms of set theory.
+* Every infinite set has a denumerable subset. This principle, again weaker than *AC*, cannot be proved without it in the context of the remaining axioms of set theory.
+* Every infinite cardinal number is equal to its square. This was proved equivalent to *AC* in Tarski 1924.
+* Every vector space has a basis (initiated by Hamel 1905)[^hamel-1905]. This was proved equivalent to *AC* in Blass 1984.
+* Every field has an algebraic closure (Steinitz 1910)[^steinitz-1910]. This assertion is weaker than *AC*, indeed is a consequence of the (weaker) compactness theorem for first-order logic (see below).
+* There is a Lebesgue nonmeasurable set of real numbers (Vitali 1905)[^vitali-1905]. This was shown much later to be a consequence of **BPI** (see below) and hence weaker than *AC*. Solovay (1970)[^solovay-1970] established its independence of the remaining axioms of set theory.
 
 A significant “folklore” equivalent of *AC* is
 
@@ -165,22 +166,22 @@ A much-studied special case of *AC* is the
 
 Mathematical equivalents of *AC* include:
 
-- **Tychonov’s Theorem** (1930): the product of compact topological spaces is compact. This was proved equivalent to *AC* in Kelley 1950. But for compact Hausdorff spaces it is equivalent to **BPI** (see below) and hence weaker than *AC*
-- **Löwenheim-Skolem-Tarski Theorem** (Löwenheim 1915, Skolem 1920, Tarski and Vaught 1957)[^tarski-1957]: a first-order sentence having a model of infinite cardinality *κ* also has a model of any infinite cardinality $\mu$ such that $\mu \le \kappa$. This was proved equivalent to *AC* by Tarski.
-- **Krein-Milman Theorem**: the unit ball $B$ of the dual of a real normed linear space has an extreme point, that is, one which is not an interior point of any line segment in $B$. This was proved equivalent to *AC* in Bell and Fremlin 1972a. There it is shown that, given any indexed family $\sA$ of nonempty sets, there is a natural bijection between choice functions on $\sA$ and the extreme points of the unit ball of the dual of a certain real normed linear space constructed from $\sA$.
-- Every distributive lattice has a maximal ideal. This was proved equivalent to *AC* in Klimovsky 1958, and for lattices of sets in Bell and Fremlin 1972.
-- Every commutative ring with identity has a maximal ideal. This was proved equivalent to *AC* by Hodges 1979.
+* **Tychonov’s Theorem** (1930): the product of compact topological spaces is compact. This was proved equivalent to *AC* in Kelley 1950. But for compact Hausdorff spaces it is equivalent to **BPI** (see below) and hence weaker than *AC*
+* **Löwenheim-Skolem-Tarski Theorem** (Löwenheim 1915, Skolem 1920, Tarski and Vaught 1957)[^tarski-1957]: a first-order sentence having a model of infinite cardinality *κ* also has a model of any infinite cardinality $\mu$ such that $\mu \le \kappa$. This was proved equivalent to *AC* by Tarski.
+* **Krein-Milman Theorem**: the unit ball $B$ of the dual of a real normed linear space has an extreme point, that is, one which is not an interior point of any line segment in $B$. This was proved equivalent to *AC* in Bell and Fremlin 1972a. There it is shown that, given any indexed family $\sA$ of nonempty sets, there is a natural bijection between choice functions on $\sA$ and the extreme points of the unit ball of the dual of a certain real normed linear space constructed from $\sA$.
+* Every distributive lattice has a maximal ideal. This was proved equivalent to *AC* in Klimovsky 1958, and for lattices of sets in Bell and Fremlin 1972.
+* Every commutative ring with identity has a maximal ideal. This was proved equivalent to *AC* by Hodges 1979.
 
 There are a number of mathematical consequences of *AC* which are known to be weaker[^note-14] than it, in particular:
 
-- **The Boolean Prime Ideal Theorem** (**BPI**): every Boolean algebra has a maximal (or prime) ideal. This was shown to be weaker than *AC* in Halpern and Levy 1971.
-- **The Stone Representation Theorem for Boolean algebras** (Stone 1936)[^stone-1936]: every Boolean algebra is isomorphic to a field of sets. This is equivalent to **BPI** and hence weaker than *AC*
-- **Compactness Theorem for First-Order Logic** (Gödel 1930, Malcev 1937, others): if every finite subset of a set of first-order sentences has a model, then the set has a model. This was shown, in Henkin 1954, to be equivalent to **BPI**, and hence weaker than *AC*.
-- **Completeness Theorem for First-Order Logic** (Gödel 1930, Henkin 1954): each consistent set of first-order sentences has a model. This was shown by Henkin in 1954 to be equivalent to **BPI**, and hence weaker than *AC*. If the cardinality of the model is specified in the right way, the assertion becomes equivalent to *AC*.
+* **The Boolean Prime Ideal Theorem** (**BPI**): every Boolean algebra has a maximal (or prime) ideal. This was shown to be weaker than *AC* in Halpern and Levy 1971.
+* **The Stone Representation Theorem for Boolean algebras** (Stone 1936)[^stone-1936]: every Boolean algebra is isomorphic to a field of sets. This is equivalent to **BPI** and hence weaker than *AC*
+* **Compactness Theorem for First-Order Logic** (Gödel 1930, Malcev 1937, others): if every finite subset of a set of first-order sentences has a model, then the set has a model. This was shown, in Henkin 1954, to be equivalent to **BPI**, and hence weaker than *AC*.
+* **Completeness Theorem for First-Order Logic** (Gödel 1930, Henkin 1954): each consistent set of first-order sentences has a model. This was shown by Henkin in 1954 to be equivalent to **BPI**, and hence weaker than *AC*. If the cardinality of the model is specified in the right way, the assertion becomes equivalent to *AC*.
 
 Finally, there is
 
-- **The Sikorski Extension Theorem for Boolean algebras** (Sikorski 1949): every complete Boolean algebra is injective, i.e., for any Boolean algebra $A$ and any complete Boolean algebra $B$, any homomorphism of a subalgebra of $A$ into $B$ can be extended to the whole of $A$.
+* **The Sikorski Extension Theorem for Boolean algebras** (Sikorski 1949): every complete Boolean algebra is injective, i.e., for any Boolean algebra $A$ and any complete Boolean algebra $B$, any homomorphism of a subalgebra of $A$ into $B$ can be extended to the whole of $A$.
 
 The question of the equivalence of this with *AC* is one of the few remaining interesting open questions in this area; while it clearly implies **BPI**, it was proved independent of **BPI** in Bell 1983.
 
@@ -240,7 +241,7 @@ The fact that the Axiom of Choice implies Excluded Middle seems at first sight t
 
 To resolve the difficulty, we note that in deriving Excluded Middle from **ACL1** essential use was made of the principles of Predicative Comprehension and Extensionality of Functions[^note-18]. It follows that, in systems of constructive mathematics affirming **AC** (but not Excluded Middle) *either the principle of Predicative Comprehension or the principle of Extensionality of Functions must fail*. While the principle of Predicative Comprehension can be given a constructive justification, no such justification can be provided for the principle of Extensionality of Functions. Functions on predicates are given intensionally, and satisfy just the corresponding principle of Intensionality $\forall X \forall Y \forall F[X = Y \rightarrow FX = FY]$. The principle of Extensionality can easily be made to fail by considering, for example, the predicates $P$: *rational featherless biped* and $Q$: *human being* and the function $K$ on predicates which assigns to each predicate the number of words in its description. Then we can agree that $P \approx Q$ but $KP = 3$ and $KQ = 2$.
 
-In intuitionistic set theory (that is, set theory based on intuitionistic as opposed to classical logic—we shall abbreviate this as **IST**) and in topos theory the principles of Predicative Comprehension and Extensionality of Functions (both appropriately construed) hold and so there **AC** implies Excluded Middle.[^note-19] ^{,} [^note-20]
+In intuitionistic set theory (that is, set theory based on intuitionistic as opposed to classical logic—we shall abbreviate this as **IST**) and in topos theory the principles of Predicative Comprehension and Extensionality of Functions (both appropriately construed) hold and so there **AC** implies Excluded Middle.[^note-19] <sup>,</sup> [^note-20]
 
 The derivation of Excluded Middle from *AC* was first given by Diaconescu (1975)[^diaconescu-1975] in a category-theoretic setting. His proof employed essentially different ideas from the proof presented above; in particular, it makes no use of extensionality principles but instead employs the idea of the quotient of an object (or set) by an equivalence relation. It is instructive to formulate Diaconescu’s argument within **IST**. To do this, let us call a subset $U$ of a set $A$ *detachable* if there is a subset $V$ of $A$ for which $U \cap V = \varnothing$ and $U \cup V = A$. Diaconescu’s argument amounts to a derivation from **AC4** (see above) of the assertion that every subset of a set is detachable, from which Excluded Middle readily follows. Here it is.
 
@@ -277,7 +278,7 @@ It can be shown (Bell 2006)[^bell-2006] that each of a number of intuitionistica
 Here are the logical principles at issue:
 
 | **SLEM** | $\alpha \vee \neg \alpha$ (*α* any sentence) |
-| --- | --- |
+| -------- | -------------------------------------------- |
 | **Lin** | $(\alpha \rightarrow \beta) \vee (\beta \rightarrow \alpha)$ (*α*, *β* any sentences) |
 | **Stone** | $\neg \alpha \vee \neg\neg \alpha$ (*α* any sentence) |
 | **Ex** | $\exists x[ \exists x \alpha(x) \rightarrow \alpha(x)]$ ($\alpha(x)$ any formula with at most $x$ free) |
@@ -291,7 +292,7 @@ In what follows the empty set is denoted by 0, $\{0\}$ by 1, and $\{0, 1\}$ by 2
 We formulate the following choice principles—here $X$ is an arbitrary set, $\Fun(X)$ the class of functions with domain $X$ and $\phi(x,y)$ an arbitrary formula of the language of set theory with at most the free variables $x$, $y$:
 
 | **AC**$_X$ | $\forall x\in X\ \exists y \phi(x,y) \rightarrow \exists f \in \Fun(X)\ \forall x \in X\ \phi(x,fx)$ |
-| --- | --- |
+| ---------- | ---------------------------------------------------------------------------------------------------- |
 | **AC**$^*_X$ | ${\exists f \inn \Fun(X)} [{\forall x\inn X}\ \exists y \phi(x,y) \rightarrow {\forall x \inn X}\ \phi(x,fx)]$ |
 | **DAC**$_X$ | $\forall f \inn Fun(X)\ {\exists x \inn X}\ \phi(x,fx) \rightarrow {\exists x \inn X}\ \forall y \phi(x,y)$ |
 | **DAC**$^*_X$ | ${\exists f \inn \Fun(X)}\ [{\exists x\inn X}\ \phi(x,fx) \rightarrow {\exists x \inn X}\ \forall y \phi(x,y)]$ |
@@ -306,17 +307,17 @@ This principle, a straightforward consequence of the axiom of choice, asserts th
 
 Each of the logical principles tabulated above is equivalent (in **IST**) to a choice principle. In fact:
 
-- **WESP** and **SLEM** are equivalent over **IST**.
-- **AC**$^*_1$ and **Ex** are equivalent over **IST**.
+* **WESP** and **SLEM** are equivalent over **IST**.
+* **AC**$^*_1$ and **Ex** are equivalent over **IST**.
 
 Further, while **DAC**$_1$ is easily seen to be provable in **IST**, we have
 
-- **DAC**$^*_1$ and **Un** are equivalent over **IST**.
+* **DAC**$^*_1$ and **Un** are equivalent over **IST**.
 
 Next, while **AC**$_2$ is easily proved in **IST**, by contrast we have
 
-- **DAC**$_2$ and **Dis** are equivalent over **IST**.
-- Over **IST**, **DAC**$^*_2$ is equivalent to **Un**, and hence also to **DAC**$^*_1$.
+* **DAC**$_2$ and **Dis** are equivalent over **IST**.
+* Over **IST**, **DAC**$^*_2$ is equivalent to **Un**, and hence also to **DAC**$^*_1$.
 
 In order to provide choice schemes equivalent to **Lin** and **Stone** we introduce
 
@@ -344,19 +345,15 @@ Readers interested in the topic of the axiom of choice and type theory may consu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=axiom-choice). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/axiom-choice/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=axiom-choice&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/axiom-choice/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=axiom-choice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/axiom-choice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=axiom-choice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/axiom-choice/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [A home page for the axiom of choice](http://www.math.vanderbilt.edu/~schectex/ccc/choice.html), maintained by Eric Schecter (Vanderbilt).
+* [A home page for the axiom of choice](http://www.math.vanderbilt.edu/~schectex/ccc/choice.html), maintained by Eric Schecter (Vanderbilt).
 
 ## Related Entries
 
-category theory | Gödel, Kurt | logic, history of: intuitionistic logic | logic: intuitionistic | mathematics: constructive | set theory: constructive and intuitionistic ZF | set theory: Zermelo’s axiomatization of | type theory: intuitionistic
+[category theory](../c/category-theory.md) | [Gödel, Kurt](../g/goedel.md) | [logic, history of: intuitionistic logic](../i/intuitionistic-logic-development.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [set theory: constructive and intuitionistic ZF](../s/set-theory-constructive.md) | [set theory: Zermelo’s axiomatization of](../z/zermelo-set-theory.md) | [type theory: intuitionistic](../t/type-theory-intuitionistic.md)
 
 ### Acknowledgments
 

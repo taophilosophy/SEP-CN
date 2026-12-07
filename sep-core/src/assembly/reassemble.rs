@@ -2490,12 +2490,23 @@ mod tests {
         std::fs::read_to_string(p).unwrap_or_else(|e| panic!("读 {} 失败：{e}", p.display()))
     }
 
+    /// ADR-0122：Related Entries／条目交叉引用的目标串由转换链统一本地化，
+    /// reassemble 的 Python parity 只比链接文字与文档结构，不比链接目标。
+    fn strip_link_targets(s: &str) -> String {
+        regex::Regex::new(r"\[([^\[\]]*)\]\([^)]*\)")
+            .unwrap()
+            .replace_all(s, "$1")
+            .to_string()
+    }
+
     fn assert_same(label: &str, got: &str, want: &str) {
+        let got = strip_link_targets(got);
+        let want = strip_link_targets(want);
         if got == want {
             return;
         }
-        let a = char_vec(got);
-        let b = char_vec(want);
+        let a = char_vec(&got);
+        let b = char_vec(&want);
         let mut i = 0;
         while i < a.len() && i < b.len() && a[i] == b[i] {
             i += 1;

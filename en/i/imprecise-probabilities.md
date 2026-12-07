@@ -1,4 +1,5 @@
 # Imprecise Probabilities
+
 **First published Sat Dec 20, 2014; substantive revision Tue Feb 19, 2019**
 
 *Bradley, Seamus*
@@ -15,17 +16,17 @@ For these, and many other reasons, there is growing interest in *Imprecise Proba
 
 IP models are used in a number of fields including:
 
-- Statistics (Walley 1991; Ruggeri et al. 2005; Augustin et al. 2014)[^augustin-2014][^ruggeri-2005][^walley-1991]
-- Psychology of reasoning (Pfeifer and Kleiter 2007)[^pfeifer-2007]
-- Linguistic processing of uncertainty (Wallsten and Budescu 1995)[^wallsten-1995]
-- Neurological response to ambiguity and conflict (Smithson and Pushkarskaya 2015)[^smithson-2015]
-- Philosophy (Levi 1980; Joyce 2011; Sturgeon 2008; Kaplan 1983; Kyburg 1983)[^joyce-2011][^kaplan-1983][^kyburg-1983][^levi-1980][^sturgeon-2008]
-- Behavioural economics (Ellsberg 1961; Camerer and Weber 1992; Smithson and Campbell 2009)[^camerer-1992][^ellsberg-1961][^smithson-2009]
-- Mathematical economics (Gilboa 1987)[^gilboa-1987]
-- Engineering (Ferson and Ginzburg 1996; Ferson and Hajagos 2004; Oberguggenberger 2014)[^ferson-1996][^ferson-2004][^oberguggenberger-2014]
-- Computer science (Cozman 2000; Cozman and Walley 2005)[^cozman-2000][^cozman-2005]
-- Scientific computing (Oberkampf and Roy 2010, chapter 13)[^oberkampf-2010]
-- Physics (Suppes and Zanotti 1991; Hartmann and Suppes 2010; Frigg et al. 2014)[^frigg-2014][^hartmann-2010][^suppes-1991]
+* Statistics (Walley 1991; Ruggeri et al. 2005; Augustin et al. 2014)[^augustin-2014][^ruggeri-2005][^walley-1991]
+* Psychology of reasoning (Pfeifer and Kleiter 2007)[^pfeifer-2007]
+* Linguistic processing of uncertainty (Wallsten and Budescu 1995)[^wallsten-1995]
+* Neurological response to ambiguity and conflict (Smithson and Pushkarskaya 2015)[^smithson-2015]
+* Philosophy (Levi 1980; Joyce 2011; Sturgeon 2008; Kaplan 1983; Kyburg 1983)[^joyce-2011][^kaplan-1983][^kyburg-1983][^levi-1980][^sturgeon-2008]
+* Behavioural economics (Ellsberg 1961; Camerer and Weber 1992; Smithson and Campbell 2009)[^camerer-1992][^ellsberg-1961][^smithson-2009]
+* Mathematical economics (Gilboa 1987)[^gilboa-1987]
+* Engineering (Ferson and Ginzburg 1996; Ferson and Hajagos 2004; Oberguggenberger 2014)[^ferson-1996][^ferson-2004][^oberguggenberger-2014]
+* Computer science (Cozman 2000; Cozman and Walley 2005)[^cozman-2000][^cozman-2005]
+* Scientific computing (Oberkampf and Roy 2010, chapter 13)[^oberkampf-2010]
+* Physics (Suppes and Zanotti 1991; Hartmann and Suppes 2010; Frigg et al. 2014)[^frigg-2014][^hartmann-2010][^suppes-1991]
 
 This article identifies a variety of motivations for IP models; introduces various formal models that are broadly in this area; and discusses some open problems for these frameworks. The focus will be on formal models of belief.
 
@@ -37,8 +38,8 @@ This article is about formal models of belief and as such, there needs to be a c
 
 The standard view of degree of belief is that degrees of belief are represented by real numbers and belief states by probability functions; this is a normative requirement. Probability functions are functions, $p$, from the algebra of beliefs to real numbers satisfying:
 
-- $0 = p(\emptyset) \le p(X) \le p(\Omega) = 1$
-- If $X\cap Y = \emptyset$ then $p(X\cup Y) = p(X) + p(Y)$
+* $0 = p(\emptyset) \le p(X) \le p(\Omega) = 1$
+* If $X\cap Y = \emptyset$ then $p(X\cup Y) = p(X) + p(Y)$
 
 So if your belief state or doxastic state is represented by $p$, then your degree of belief in $X$ is the value assigned to $X$ by $p$; that is, $p(X)$.
 
@@ -92,12 +93,7 @@ There are a number of examples of decision problems where we are intuitively dra
 
 Consider the indicator gambles for various events in this scenario. Consider a choice between a bet that wins if the marble drawn is red (I), versus a bet that wins if the marble drawn is blue (II). You might prefer I to II since I involves *risk* while II involves *ambiguity*. A prospect is risky if its outcome is uncertain but its outcomes occur with known probability. A prospect is ambiguous if the outcomes occur with unknown or only partially known probabilities. Now consider a choice between a bet that wins if the marble drawn is not blue (III) versus a bet that wins if the marble drawn is not red (IV). Now it is III that is ambiguous, while IV is unambiguous but risky, and thus IV might seem better to you if you preferred risky to ambiguous prospects. Such a pattern of preferences (I preferred to II but IV preferred to III) cannot be rationalised as the choices of a precise expected utility maximiser. The gambles are summarised in the table.
 
-|   | R | B | Y |
-| --- | --- | --- | --- |
-| I | 1 | 0 | 0 |
-| II | 0 | 1 | 0 |
-| III | 1 | 0 | 1 |
-| IV | 0 | 1 | 1 |
+<table> <tr> <td></td> <td>R</td> <td>B</td> <td>Y</td> </tr> <tr> <td>I</td> <td>1</td> <td>0</td> <td>0</td> </tr> <tr> <td>II</td> <td>0</td> <td>1</td> <td>0</td> </tr> <tr> <td>III</td> <td>1</td> <td>0</td> <td>1</td> </tr> <tr> <td>IV</td> <td>0</td> <td>1</td> <td>1</td> </tr> </table>
 
 *Table 1:* The Ellsberg bets. The urn contains 30 red marbles and 60 blue/yellow marbles
 
@@ -295,8 +291,8 @@ A more serious worry confronts IP when you have to make sequences of decisions. 
 
 A version of the problem is as follows. You are about to be offered two bets on a coin of unknown bias, $A$ and $B$, one after the other. The bets pay out as follows:
 
-- $A$ loses 10 if the coin lands heads and wins 15 otherwise
-- $B$ wins 15 if the coin lands heads and loses 10 otherwise
+* $A$ loses 10 if the coin lands heads and wins 15 otherwise
+* $B$ wins 15 if the coin lands heads and loses 10 otherwise
 
 If we assume you have beliefs represented by $P(H)=[0,1]$, these bets have expectations of $[-10,15]$. Refusing each bet has expectation of 0. So accepting and refusing $A$ are incomparable with respect to your beliefs. Likewise for $B$. The problem is that refusing *both* bets seems to be irrational, since accepting both bets gets you a guaranteed payoff of 5. Elga argues that no decision rule for imprecise probabilities can rule out refusing both bets. He then argues that this shows that imprecise probabilities are bad epistemology. Neither argument works. Chandler (2014)[^chandler-2014] and Sahlin and Weirich (2014) both point out that a certain kind of imprecise decision rule does make refusing both bets impermissible and Elga has acknowledged this in an erratum to his paper. Bradley and Steele (2014a) argue that decision rules that make refusing both bets merely permissible are legitimate ways to make imprecise decisions. They also point out that the rule that Chandler, and Sahlin and Weirich advocate has counterintuitive consequences in other decision problems.
 
@@ -314,8 +310,8 @@ One standard interpretation of the probability calculus is that probabilities re
 
 One of the most straightforward understandings of degree of belief is that credences are interpreted in terms of an agent’s limiting willingness to bet. This is an idea which goes back to Ramsey (1926)[^ramsey-1926] and de Finetti (1964, 1990 [1974]). The idea is that your credence in $X$ is *α* just in case *α* is the value at which you are indifferent between the gambles:
 
-- Win $1-\alpha$ if $X$, lose *α* otherwise
-- Lose $1- \alpha $ if $X$, win *α* otherwise
+* Win $1-\alpha$ if $X$, lose *α* otherwise
+* Lose $1- \alpha $ if $X$, win *α* otherwise
 
 This is the “betting interpretation”. This is the interpretation behind Dutch book arguments: this interpretation of belief makes the link between betting quotients and belief strong enough to sanction the Dutch book theorem’s claim that *beliefs* must be probabilistic. Williamson in fact takes issue with IP because IP cannot be given this betting interpretation (2010: 68–72). He argues that Smith’s and Walley’s contributions notwithstanding (see [formal appendix](imprecise-probabilities.supplement-formal.md)), the single-value betting interpretation makes sense as a standard for credence in a way that the one-sided betting interpretation doesn’t. The idea is that you may refuse all bets unless they are at extremely favourable odds by your lights. Such behaviour doesn’t speak to your credences. However, *if you were to offer a single value* then this tells us something about your epistemic state. There is something to this idea, but it must be traded off against the worry that *forcing* agents to have such single numbers systematically misrepresents their epistemic states. As Kaplan puts it
 
@@ -359,22 +355,18 @@ Imprecise probabilities offer a model of rational belief that does away with som
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=imprecise-probabilities). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/imprecise-probabilities/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=imprecise-probabilities&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/imprecise-probabilities/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=imprecise-probabilities" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/imprecise-probabilities/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=imprecise-probabilities&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/imprecise-probabilities/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bradley, Seamus, 2013, “[Weak rationality and imprecise choice](http://www.lse.ac.uk/CPNSS/research/currentResearchProjects/ChoiceGroup/PDF_files/bradleyS-ImpreciseChoice.pdf),” LSE Choice Group Working Paper.
-- Cozman, Fabio, [An Informal Introduction to the Theory of Sets of Probabilities](http://www.cs.cmu.edu/~qbayes/Tutorial/)
-- [SIPTA: the Society for Imprecise Probability, Theory and Applications](http://www.sipta.org/)
-- [PhilPapers category Imprecise Credences](http://philpapers.org/browse/imprecise-credences)
+* Bradley, Seamus, 2013, “[Weak rationality and imprecise choice](http://www.lse.ac.uk/CPNSS/research/currentResearchProjects/ChoiceGroup/PDF_files/bradleyS-ImpreciseChoice.pdf),” LSE Choice Group Working Paper.
+* Cozman, Fabio, [An Informal Introduction to the Theory of Sets of Probabilities](http://www.cs.cmu.edu/~qbayes/Tutorial/)
+* [SIPTA: the Society for Imprecise Probability, Theory and Applications](http://www.sipta.org/)
+* [PhilPapers category Imprecise Credences](http://philpapers.org/browse/imprecise-credences)
 
 ## Related Entries
 
-belief, formal representations of | epistemic utility arguments for epistemic norms | epistemology: Bayesian | probability, interpretations of | rational choice, normative: expected utility | statistics, philosophy of | vagueness
+[belief, formal representations of](../f/formal-belief.md) | [epistemic utility arguments for epistemic norms](../e/epistemic-utility.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [probability, interpretations of](../p/probability-interpret.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md) | [statistics, philosophy of](../s/statistics.md) | [vagueness](../v/vagueness.md)
 
 ### Acknowledgments
 
@@ -416,7 +408,7 @@ Many thanks to Teddy Seidenfeld, Greg Wheeler, Paul Pedersen, Aidan Lyon, Catrin
 
 [^brier-1950]: Brier, Glenn, 1950, “Verification of Forecasts Expressed in Terms of Probability”, *Monthly Weather Review*, 78: 1–3.
 
-[^briggs-2014]: Briggs, R.A., 2014, “Normative Theories of Rational Choice: Expected Utility”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/rationality-normative-utility/](https://plato.stanford.edu/archives/fall2014/entries/rationality-normative-utility/)>.
+[^briggs-2014]: Briggs, R.A., 2014, “Normative Theories of Rational Choice: Expected Utility”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/rationality-normative-utility/](../r/rationality-normative-utility.md)>.
 
 [^broome-2000]: Broome, John, 2000, “Incommensurable Values”, in *Well-Being and Morality: Essays in Honour of James Griffin*, R. Crisp and B. Hooker (eds), 21–38, Clarendon Press. Oxford.
 
@@ -514,7 +506,7 @@ Many thanks to Teddy Seidenfeld, Greg Wheeler, Paul Pedersen, Aidan Lyon, Catrin
 
 [^hájek-2008]: –––, 2008, “Arguments for—or against—probabilism?” *British Journal for the Philosophy of Science*, 59: 793–819.
 
-[^hájek-2011]: –––, 2011, “Interpretations of Probability”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/probability-interpret/](https://plato.stanford.edu/archives/win2012/entries/probability-interpret/)>.
+[^hájek-2011]: –––, 2011, “Interpretations of Probability”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/probability-interpret/](../p/probability-interpret.md)>.
 
 [^hájek-2012]: Hájek, Alan, and Michael Smithson, 2012, “Rationality and Indeterminate Probabilities”, *Synthese*, 187: 33–48.
 
@@ -542,7 +534,7 @@ Many thanks to Teddy Seidenfeld, Greg Wheeler, Paul Pedersen, Aidan Lyon, Catrin
 
 [^huber-2009]: Huber, Franz, 2009, “Belief and Degrees of Belief”, in Huber and Schmidt-Petri 2009: 1–33.
 
-[^huber-2014]: –––, 2014, “Formal Representations of Belief”, *Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/formal-belief/](https://plato.stanford.edu/archives/spr2014/entries/formal-belief/)>.
+[^huber-2014]: –––, 2014, “Formal Representations of Belief”, *Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/formal-belief/](../f/formal-belief.md)>.
 
 [^huber-2009-2]: Huber, Franz and Cristoph Schmidt-Petri (eds), 2009, *Degrees of Belief*, Springer. Dordrecht.
 
@@ -642,7 +634,7 @@ Many thanks to Teddy Seidenfeld, Greg Wheeler, Paul Pedersen, Aidan Lyon, Catrin
 
 [^pedersen-2014-2]: Pedersen, Arthur Paul, and Gregory Wheeler, 2014, “Demystifying Dilation”, *Erkenntnis*.79: 1305–1342.
 
-[^pettigrew-2011]: Pettigrew, Richard, 2011, “Epistemic Utility Arguments for Probabilism”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/epistemic-utility/](https://plato.stanford.edu/archives/win2011/entries/epistemic-utility/)>.
+[^pettigrew-2011]: Pettigrew, Richard, 2011, “Epistemic Utility Arguments for Probabilism”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/epistemic-utility/](../e/epistemic-utility.md)>.
 
 [^pfeifer-2007]: Pfeifer, Niki, and Gernot D. Kleiter, 2007, “Human reasoning with imprecise probabilities: Modus ponens and denying the antecedent”, *Proceedings of the 5th International Symposium on Imprecise Probability: Theory and Application*: 347–356.
 
@@ -694,7 +686,7 @@ Many thanks to Teddy Seidenfeld, Greg Wheeler, Paul Pedersen, Aidan Lyon, Catrin
 
 [^smithson-2015]: Smithson, Michael, and Helen Pushkarskaya, 2015, “Ignorance and the Brain: Are there Distinct Kinds of Unknowns?” in *Routledge International Handbook of Ignorance Studies*, Matthias Gross and Linsey McGoey (eds), Routledge.
 
-[^sorensen-2012]: Sorensen, Roy, 2012, “Vagueness”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/vagueness/](https://plato.stanford.edu/archives/win2013/entries/vagueness/)>.
+[^sorensen-2012]: Sorensen, Roy, 2012, “Vagueness”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/vagueness/](../v/vagueness.md)>.
 
 [^stainforth-2007]: Stainforth, David A., Miles R. Allen, E. R. Tredger, and Leonard A. Smith, 2007, “Confidence uncertainty and decision-support relevance in climate models”, *Philosophical Transactions of the Royal Society*, 365: 2145–2161.
 
@@ -710,7 +702,7 @@ Many thanks to Teddy Seidenfeld, Greg Wheeler, Paul Pedersen, Aidan Lyon, Catrin
 
 [^suppes-1991]: Suppes, Patrick, and Mario Zanotti, 1991, “Existence of Hidden Variables Having Only Upper Probability”, *Foundations of Physics*, 21: 1479–1499.
 
-[^talbott-2008]: Talbott, William, 2008, “Bayesian Epistemology”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/epistemology-bayesian/](https://plato.stanford.edu/archives/fall2013/entries/epistemology-bayesian/)>.
+[^talbott-2008]: Talbott, William, 2008, “Bayesian Epistemology”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/epistemology-bayesian/](../e/epistemology-bayesian.md)>.
 
 [^topey-2012]: Topey, Brett, 2012, “Coin flips, credences and the Reflection Principle”, *Analysis*, 72: 478–488.
 

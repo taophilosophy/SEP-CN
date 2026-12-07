@@ -145,16 +145,16 @@
       "missing": [],
       "yuanwen": {
         "md": "en/a/abduction.md",
-        "sha256": "e9a4907e424617ce43cb48f94bf28b69c1865eca27c73f008ff1657d8c54dfaf",
+        "sha256": "ced6b083a894fb0375e3d3025961ac4ff820954c2804dcb524b0687ea8941bc7",
         "source_sha256": "f15cabf1118658053a76f5b7813f0638e8acb88c370a1150b3c13283786ff8e6",
+        "converted_at": "2026-12-07T05:57:09Z",
         "cite_markers": 77,
         "cite_defs": 125,
         "supplements": [
           "abduction.peirce.md"
         ],
         "images": [],
-        "notes": 0,
-        "converted_at": "2026-11-21T14:55:48Z"
+        "notes": 0
       },
       "zh_doc": "zh/a/abduction.md"
     },
@@ -956,9 +956,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/a/action.md",
-        "sha256": "4644f82a17b471e4ae4c6cd0d4d6991f3092fcc9593c44bd8a955043f5ba8835",
+        "sha256": "4f5c64580b1907fc58ce189500e182c33e4d327a5c5911aaa6080abfbacfdaa8",
         "source_sha256": "81716c8b58e514fc0eb5597aafb6cde6523474a221695c22d79f64fe5b532189",
-        "converted_at": "2026-11-25T03:12:44Z",
+        "converted_at": "2026-12-07T05:48:06Z",
         "cite_markers": 379,
         "cite_defs": 314,
         "supplements": [],
@@ -11845,9 +11845,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/a/axiom-choice.md",
-        "sha256": "cd6004d6f4b7486cae093a8f877448a3260823034dac5ca873933574ced81dff",
+        "sha256": "4d87ba55866f9feb1dfb04938e9218abc3eda509a91b6d1911199d4bc8b0646c",
         "source_sha256": "4a723bef8246464d1506436bcf37b6dc8ceba6803b397435f51baa5b669e9c8f",
-        "converted_at": "2026-11-25T03:14:10Z",
+        "converted_at": "2026-12-07T05:48:17Z",
         "cite_markers": 42,
         "cite_defs": 90,
         "supplements": [
@@ -37459,14 +37459,14 @@
       "missing": [],
       "yuanwen": {
         "md": "en/d/digital-art.md",
-        "sha256": "d753c2459f52793bac5522c96f43b147170f37e2c5cb45926aa479cadc2543cd",
+        "sha256": "ebc968d57ee4cc673d9fdf7ff2da0c28f76c811201c78744a0e3b0da15997d51",
         "source_sha256": "25414cbbd1cbf9617ad046fdba1be17cd01e9f93edc183f41c1218f9d3edfc01",
+        "converted_at": "2026-12-07T05:48:25Z",
         "cite_markers": 67,
         "cite_defs": 60,
         "supplements": [],
         "images": [],
-        "notes": 0,
-        "converted_at": "2026-11-21T14:58:36Z"
+        "notes": 0
       }
     },
     {
@@ -42408,14 +42408,14 @@
       "missing": [],
       "yuanwen": {
         "md": "en/e/environmental-aesthetics.md",
-        "sha256": "fe72b9d67844393642ae2e76d307642a32c7713060f030ccf9b690c1c533c661",
+        "sha256": "d04080cbf0fdc185605e248228069fd607c4a36a7b9815b22d5e166d923a3a9e",
         "source_sha256": "cf76e1762767929905cfd650fbe9ca539b635e7719d062a127243d302be8257e",
+        "converted_at": "2026-12-07T05:48:09Z",
         "cite_markers": 489,
         "cite_defs": 369,
         "supplements": [],
         "images": [],
-        "notes": 0,
-        "converted_at": "2026-11-21T14:59:00Z"
+        "notes": 0
       }
     },
     {
@@ -61929,14 +61929,14 @@
       "missing": [],
       "yuanwen": {
         "md": "en/h/habermas.md",
-        "sha256": "38da6737dccbb15da96fdad9c410714956a2f1c9d75987230c5c734170cf3591",
+        "sha256": "fd8e128ea8dc038ff8da09938c8b5091068a4a6a0a3d0ecff382d7e738ed54d5",
         "source_sha256": "8f15af6efaba8c9c03cf4031227bee2bc57bc024c8a85739614571b611cebe32",
+        "converted_at": "2026-12-07T05:48:02Z",
         "cite_markers": 156,
         "cite_defs": 254,
         "supplements": [],
         "images": [],
-        "notes": 0,
-        "converted_at": "2026-11-26T00:33:55Z"
+        "notes": 0
       }
     },
     {
@@ -69284,9 +69284,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/i/imprecise-probabilities.md",
-        "sha256": "59d8e31bfaf8e7da36d36bfb9a42d25c868ececd7bd11a7c771c773f949455f4",
+        "sha256": "74351fb5e637a3a72c7147cbf69902cbb0fb5d68ac789daf093aace2c90bec10",
         "source_sha256": "ae9016a1bdc7ec3ef2a2023a75a7e3ceaba3b7c2f08e0c0deab1638eb3cc0767",
-        "converted_at": "2026-11-25T03:22:41Z",
+        "converted_at": "2026-12-07T05:48:15Z",
         "cite_markers": 178,
         "cite_defs": 189,
         "supplements": [
@@ -73153,8 +73153,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/j/japanese-aesthetics.md",
-        "sha256": "5a345e5194d76cb37650994d7b178ecb6c6c6e5bf8598ea6d93f5a3405779e80",
+        "sha256": "de4e10a082e2547ca359d25540e39effea78c295d121b99ab74ba83233f867e0",
         "source_sha256": "022caca637b16361067e407fa5648e57a6afadd919a7524aa6fc14e2bef0904d",
+        "converted_at": "2026-12-07T05:48:27Z",
         "cite_markers": 7,
         "cite_defs": 44,
         "supplements": [
@@ -73166,6 +73167,20 @@
           "japanese-aesthetics.tokyo-story.md"
         ],
         "images": [
+          "en/assets/japanese-aesthetics/ginkakuji1-thumb.jpg",
+          "en/assets/japanese-aesthetics/ginkakuji1.jpg",
+          "en/assets/japanese-aesthetics/ginkakuji2-thumb.jpg",
+          "en/assets/japanese-aesthetics/ginkakuji2.jpg",
+          "en/assets/japanese-aesthetics/ginkakuji3-thumb.jpg",
+          "en/assets/japanese-aesthetics/ginkakuji3.jpg",
+          "en/assets/japanese-aesthetics/ginkakuji4-thumb.jpg",
+          "en/assets/japanese-aesthetics/ginkakuji4.jpg",
+          "en/assets/japanese-aesthetics/ginkakuji5-thumb.jpg",
+          "en/assets/japanese-aesthetics/ginkakuji5.jpg",
+          "en/assets/japanese-aesthetics/kinkakuji1-thumb.jpg",
+          "en/assets/japanese-aesthetics/kinkakuji1.jpg",
+          "en/assets/japanese-aesthetics/kinkakuji2-thumb.jpg",
+          "en/assets/japanese-aesthetics/kinkakuji2.jpg",
           "en/assets/japanese-aesthetics/LSfathers1-thumb.jpg",
           "en/assets/japanese-aesthetics/LSfathers1.jpg",
           "en/assets/japanese-aesthetics/LSfathers2-thumb.jpg",
@@ -73184,32 +73199,6 @@
           "en/assets/japanese-aesthetics/LSrocks3.jpg",
           "en/assets/japanese-aesthetics/LSwindow-thumb.jpg",
           "en/assets/japanese-aesthetics/LSwindow.jpg",
-          "en/assets/japanese-aesthetics/TS-1-thumb.jpg",
-          "en/assets/japanese-aesthetics/TS-1.jpg",
-          "en/assets/japanese-aesthetics/TS-2-thumb.jpg",
-          "en/assets/japanese-aesthetics/TS-2.jpg",
-          "en/assets/japanese-aesthetics/TS-3-thumb.jpg",
-          "en/assets/japanese-aesthetics/TS-3.jpg",
-          "en/assets/japanese-aesthetics/TS-4-thumb.jpg",
-          "en/assets/japanese-aesthetics/TS-4.jpg",
-          "en/assets/japanese-aesthetics/TS-5-thumb.jpg",
-          "en/assets/japanese-aesthetics/TS-5.jpg",
-          "en/assets/japanese-aesthetics/TS-6-thumb.jpg",
-          "en/assets/japanese-aesthetics/TS-6.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji1-thumb.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji1.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji2-thumb.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji2.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji3-thumb.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji3.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji4-thumb.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji4.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji5-thumb.jpg",
-          "en/assets/japanese-aesthetics/ginkakuji5.jpg",
-          "en/assets/japanese-aesthetics/kinkakuji1-thumb.jpg",
-          "en/assets/japanese-aesthetics/kinkakuji1.jpg",
-          "en/assets/japanese-aesthetics/kinkakuji2-thumb.jpg",
-          "en/assets/japanese-aesthetics/kinkakuji2.jpg",
           "en/assets/japanese-aesthetics/ryoanji0-thumb.jpg",
           "en/assets/japanese-aesthetics/ryoanji0.jpg",
           "en/assets/japanese-aesthetics/ryoanji1-thumb.jpg",
@@ -73231,10 +73220,21 @@
           "en/assets/japanese-aesthetics/ryoanji9-thumb.jpg",
           "en/assets/japanese-aesthetics/ryoanji9.jpg",
           "en/assets/japanese-aesthetics/splashed-ink-landscape-thumb.jpg",
-          "en/assets/japanese-aesthetics/splashed-ink-landscape.jpg"
+          "en/assets/japanese-aesthetics/splashed-ink-landscape.jpg",
+          "en/assets/japanese-aesthetics/TS-1-thumb.jpg",
+          "en/assets/japanese-aesthetics/TS-1.jpg",
+          "en/assets/japanese-aesthetics/TS-2-thumb.jpg",
+          "en/assets/japanese-aesthetics/TS-2.jpg",
+          "en/assets/japanese-aesthetics/TS-3-thumb.jpg",
+          "en/assets/japanese-aesthetics/TS-3.jpg",
+          "en/assets/japanese-aesthetics/TS-4-thumb.jpg",
+          "en/assets/japanese-aesthetics/TS-4.jpg",
+          "en/assets/japanese-aesthetics/TS-5-thumb.jpg",
+          "en/assets/japanese-aesthetics/TS-5.jpg",
+          "en/assets/japanese-aesthetics/TS-6-thumb.jpg",
+          "en/assets/japanese-aesthetics/TS-6.jpg"
         ],
-        "notes": 0,
-        "converted_at": "2026-11-21T15:01:27Z"
+        "notes": 0
       }
     },
     {
@@ -78164,14 +78164,14 @@
       "missing": [],
       "yuanwen": {
         "md": "en/k/kokugaku-school.md",
-        "sha256": "949b7c8d3e4eef154f72f2a7662361c4683c6aeb2d721968b7efad12662fed73",
+        "sha256": "fb559110bd8ce732be2ac2ae9cf8f24d2397d32e3a2dc812d7711af648e78dd4",
         "source_sha256": "640fe38ece65b9bc1f8108f0799d28bc5ecb4271c836416d5258fddd1bdc71d3",
+        "converted_at": "2026-12-07T05:48:23Z",
         "cite_markers": 5,
         "cite_defs": 51,
         "supplements": [],
         "images": [],
-        "notes": 0,
-        "converted_at": "2026-11-26T20:46:57Z"
+        "notes": 0
       }
     },
     {
@@ -85924,9 +85924,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-dynamic.md",
-        "sha256": "f20dfc0c5805999ac3bb110d7faca4e47f345f6c17e92028306d455d5654fb05",
+        "sha256": "40d123efd0b5ad5a2c440516da54467a73bb1a02b38a3666ed6ead0253d6d296",
         "source_sha256": "bb7c36ae9f82ba0c7e5bc8c15382ff1572a79e9e3f394bfbff59677efdb35cf9",
-        "converted_at": "2026-11-25T03:25:10Z",
+        "converted_at": "2026-12-07T05:48:19Z",
         "cite_markers": 0,
         "cite_defs": 55,
         "supplements": [],
@@ -88936,9 +88936,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-preference.md",
-        "sha256": "b318ebb1637e2fbb568c75e2bfb9ba8c5c5d8132245a90f4bc2e448b82163bb7",
+        "sha256": "e98acbd67286807194e4d6a49019339bdc59a14c94ea19bce61314cbb571f2ab",
         "source_sha256": "dae6ec00990b57f16a1b254a09225e1d29918df59220165adfc892f6859b922b",
-        "converted_at": "2026-11-25T03:25:39Z",
+        "converted_at": "2026-12-07T05:48:12Z",
         "cite_markers": 64,
         "cite_defs": 67,
         "supplements": [
@@ -104876,8 +104876,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/n/newton-principia.md",
-        "sha256": "018d53e8a19e7986071e5017bdfc1ad7bf663a6746935828fb785cf3bdb12ccb",
+        "sha256": "d37a33282f933e2ea2af5aa25148606a85dc9ccb56adaaaba519318fe793b6ca",
         "source_sha256": "05a4a2b2ef2bbca8eda188bc2bc705767bb7183f6132cfc05adfa316a3ee6f38",
+        "converted_at": "2026-12-07T05:48:21Z",
         "cite_markers": 2,
         "cite_defs": 37,
         "supplements": [],
@@ -104886,8 +104887,7 @@
           "en/assets/newton-principia/fig2.jpg",
           "en/assets/newton-principia/fig3.jpg"
         ],
-        "notes": 60,
-        "converted_at": "2026-11-21T15:03:42Z"
+        "notes": 60
       }
     },
     {
@@ -155516,5 +155516,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-06T01:59:39Z"
+  "updated_at": "2026-12-07T05:57:09Z"
 }

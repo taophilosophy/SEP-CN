@@ -33,6 +33,7 @@
 * 转换边界：**格式层**差异（序号、缩进、空白、无语义标签）生成补丁写入 `baseline/en-patches/`，由转换层应用（命中计数硬校验，不符即硬失败）；**实质差异**（缺字、错字、标签致语义丢失）登记待勘误，**不在转换处修**。
 * `en/` 与 `html/` 逐字符镜像（ADR-0009）；上游错字照录。
 * **Markdown 格式面**（ADR-0121，2026-12-06 用户裁定）：转换器输出须过共同 markdownlint 规则面——`MD003`／`MD025`／`MD041`、`MD022`／`MD031`／`MD032`／`MD058`、`MD040`、`MD047`／`MD012`／`MD009`、`MD034`、`MD049`／`MD050`、`MD060`（`compact`＋`aligned_delimiter`）。不通过项**改转换器或打格式补丁**，不得为 `en/` 关闭规则；补丁仍守 ADR-0062 格式层准入与命中计数。`en/` 默认留在 `--fix` 的 globs 外（防直接写派生物），复核用同一规则面加 `--no-globs "en/**/*.md"` 只读运行。
+* **Related Entries 本地交叉引用**（ADR-0122，2026-12-07 用户裁定）：相对 `../<slug>/`、绝对 `/entries/<slug>/` 与归档 `/archives/.../entries/<slug>/` 一律映射为 `../<letter>/<slug>.md`；链接文字内层方括号按 `rules/01` 转义。本地目标缺失只登记 `missing_entry_links` 与报告 TSV，**不回退外链、不降级纯文本、不删链**；缺口处置由用户裁定。
 * **转义与 HTML 纯度**：非必要不转义；行首列表符／标题符、表格竖线、会被解析为 HTML 或数学的字符、确会形成强调的星／下划线之外，不机械转义。字面 `<...>` 若会被 CommonMark 当作 raw HTML，须以最小手段保持可见。HTML 只保留 Markdown 无法表达的特殊表格与必要行内语义（`sub`／`sup`／`br` 等），普通表格一律 pipe table；实体除数学／特殊表格确有需要外改 Unicode 或 Markdown 转义。文字层不动，I2／I3 仍为最终判据。
 * 次级页（supplement／appendix／figdesc／proofs 等）同规则转换，落 `en/<letter>/<slug>.<base>.md`；主文链接改写为点号路径，正文不合并（ADR-0112）。
 * 禁手改转换产物（ADR-0063）。

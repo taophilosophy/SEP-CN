@@ -1,4 +1,5 @@
 # The Kokugaku (Native Japan Studies) School
+
 **First published Fri Nov 16, 2018; substantive revision Mon Jun 21, 2021**
 
 *Fujiwara, Gideon, Nosco, Peter*
@@ -95,25 +96,13 @@ All one can know with certainty, according to Norinaga, is what is recorded in t
 
 For Norinaga, the native Japanese Heart (*mikunigokoro*) is damaged in every generation by contaminating exposure to Chinese moralism as represented especially by Confucianism; in its place an inferior Chinese Heart takes shape with the same deleterious effects in Japan as what Norinaga claimed one could observe in Chinese history. As he expressed this in verse:
 
-| Though he may think himself | Karagokoro |
-| --- | --- |
-| Rid of the Chinese heart | nashi to omoedo |
-| The heart of a man | fumira yomu |
-| Who reads Chinese | hito no kokoro wa |
-| Is still Chinese | nao zo Kara naru. |
-| (adapted from Muraoka 1964: 148) |   |
+<table> <tr> <td>Though he may think himself</td> <td> Karagokoro</td></tr> <tr> <td>Rid of the Chinese heart</td> <td> nashi to omoedo</td></tr> <tr> <td>The heart of a man</td> <td> fumira yomu</td></tr> <tr> <td>Who reads Chinese</td> <td> hito no kokoro wa</td></tr> <tr> <td>Is still Chinese</td> <td> nao zo Kara naru. </td></tr> <tr> <td style="text-align:right" colspan="2">(adapted from Muraoka 1964: 148)</td></tr> </table>
 
 The way to purify and reanimate one’s Japanese Heart was not through the medium of an ancient text like *Man’yōshū*, but rather through exorcising Chinese contamination through the mediation of the *kami*.
 
 Toward the end of his life Norinaga composed a liturgy for personal morning worship, which was his way of elevating his thoughts on Japan’s native ancient Way into something approaching a contemporary religion. If Norinaga was constrained in this regard, however, it was by *Kojiki* itself, which depicted life after death as an uninviting eternity in the depraved and polluted nether world called Yomi. As he expressed this in verse:
 
-| Polluted Yomi | Kitanakuni |
-| --- | --- |
-| Bourne of darkness— | yomi no kunibe |
-| How dirty and disgusting! | inashikome |
-| I want to stay in this world | chi yo toko to wa ni |
-| A thousand ages evermore! | kono yonomogamo. |
-| (adapted from Muraoka 1964: 151) |   |
+<table> <tr> <td>Polluted Yomi</td> <td> Kitanakuni</td></tr> <tr> <td>Bourne of darkness&mdash;</td> <td> yomi no kunibe</td></tr> <tr> <td>How dirty and disgusting!</td> <td> inashikome</td></tr> <tr> <td>I want to stay in this world</td> <td> chi yo toko to wa ni</td></tr> <tr> <td>A thousand ages evermore!</td> <td> kono yonomogamo. </td></tr> <tr> <td style="text-align:right" colspan="2">(adapted from Muraoka 1964: 151)</td></tr> </table>
 
 It is perhaps unsurprising that after Norinaga’s death the orientation of his school inclined toward the literary. There were no major texts from Japan’s ancient past that required deciphering, and the linguistic challenges to such enquiries were prohibitively difficult for Kokugaku to reach a broader audience. The mantle to the more religious side of his Kokugaku was, in turn, claimed by a student whom Norinaga never met.
 
@@ -181,30 +170,13 @@ Shinano province of present-day Nagano prefecture was home to another major agri
 
 It was through her *waka* poetry that Taseko voiced her loyalty to the imperial court and the cause of the Imperial Restoration. She expressed her ardent patriotism in verses like the following:
 
-| Even though I am not worthy to be counted | Sono michi ni |
-| --- | --- |
-| among the mighty warriors | idete tsukauru |
-| who go out to serve | mononofu no |
-| on that way | kasunarazu tomo |
-| graced with | o-nakata no |
-| the departed souls | kami no mitama wo |
-| of the imperial ancestors | tamawarite |
-| I shout bravely | Yamato kokoro wo |
-| to enflame | furi okoshi |
-| true Japanese hearts. | isami takebite |
-| (quoted in Walthall 1998: 229)[^walthall-1998] |   |
+<table> <tr> <td>Even though I am not worthy to be counted</td> <td> Sono michi ni </td></tr> <tr> <td>among the mighty warriors</td> <td> idete tsukauru </td></tr> <tr> <td>who go out to serve</td> <td> mononofu no </td></tr> <tr> <td>on that way</td> <td> kasunarazu tomo </td></tr> <tr> <td>graced with</td> <td> o-nakata no </td></tr> <tr> <td>the departed souls</td> <td> kami no mitama wo </td></tr> <tr> <td>of the imperial ancestors</td> <td> tamawarite </td></tr> <tr> <td>I shout bravely </td> <td>Yamato kokoro wo </td></tr> <tr> <td>to enflame</td> <td> furi okoshi </td></tr> <tr> <td>true Japanese hearts.</td> <td> isami takebite </td></tr> <tr> <td style="text-align:right" colspan="2"> (quoted in Walthall 1998: 229)[^walthall-1998]</td></tr> </table>
 
 Like many of Taseko’s verses, this poem expresses her reverence for soldiers who served the imperial court, even to the point of death. She evokes the memory of such figures like the samurai general Kusunoki Masashige (1294–1336) who in loyal support of Emperor Go-Daigo led his outnumbered army against the forces of Ashikaga Takauji at the Battle of Minatogawa in 1336. There Masashige faced defeat and committed ritual suicide. Taseko joined a growing number of imperial loyalists in the late-Tokugawa years including fellow Hirata disciples. In other verses, she lamented the sale of silk to foreign countries, complaining that she would rather reject quick profits from foreign trade than sell silk to “barbarians”.
 
 As a poet who was well travelled and interacted with important daimyo leaders and courtiers, Taseko expressed her admiration for men who devoted themselves to the cause of imperial loyalism, while lamenting that she was held back because she was a woman:
 
-| How awful | Masurao no |
-| --- | --- |
-| to have the ardent heart | kokorobayare to |
-| of a manly man | taoyame no |
-| and the useless body | kai naki mi koso |
-| of a weak woman. | kanashi kari keri |
-| (quoted in Walthall 1998: 231)[^walthall-1998] |   |
+<table> <tr> <td>How awful </td> <td> Masurao no </td></tr> <tr> <td>to have the ardent heart </td> <td> kokorobayare to </td></tr> <tr> <td>of a manly man </td> <td> taoyame no </td></tr> <tr> <td>and the useless body </td> <td> kai naki mi koso </td></tr> <tr> <td>of a weak woman. </td> <td> kanashi kari keri</td></tr> <tr> <td style="text-align:right" colspan="2"> (quoted in Walthall 1998: 231)[^walthall-1998]</td></tr> </table>
 
 The Hirata academy was not known for recruiting women or actively welcoming them into the school, and their percentage of female followers was significantly less than in the schools of Kamo no Mabuchi and Motoori Norinaga. Regardless, Taseko’s actions demonstrate her role in the events of the Restoration, as well as highlight the opportunities which the Hirata academy provided her to interact with notable political figures and to have her voice heard by them and her fellow Kokugaku students.
 
@@ -222,13 +194,7 @@ In *New Treatise on the Spirit Realm*, Rosen attributes sightings of the decease
 
 Likewise, Ariyo relies on Atsutane’s theories of the invisible other world to explain how human lives and the local land are governed by spirits. Ariyo’s *waka* poems express reverence for the deities of the Japanese tradition who protect and rule over Mount Iwaki and the surrounding terrain. He asserts the reality of their spirit realm in the following verses:
 
-| Though invisible | Tadabito no |
-| --- | --- |
-| to the eye of common people, | me ni wa mienedo |
-| how can one doubt | Iwaki ne no |
-| the spirit realm of gods | kami no yūfu wo |
-| of the Iwaki peaks? | utagau beshi ya |
-| (from *Iwaki san sanbyaku shu*, quoted in Fujiwara 2021: 159)[^fujiwara-2021] |   |
+<table> <tr> <td>Though invisible </td> <td> Tadabito no </td></tr> <tr> <td>to the eye of common people, </td> <td> me ni wa mienedo </td></tr> <tr> <td>how can one doubt </td> <td> Iwaki ne no </td></tr> <tr> <td>the spirit realm of gods </td> <td> kami no y&#363;fu wo </td></tr> <tr> <td>of the Iwaki peaks? </td> <td> utagau beshi ya</td></tr> <tr> <td style="text-align:right" colspan="2"> (from <em>Iwaki san sanbyaku shu</em>, quoted in Fujiwara 2021: 159)[^fujiwara-2021]</td></tr> </table>
 
 In his seminal treatise, *Enjoyment Visible and Invisible* or *Ken’yū rakuron*, completed in 1867, Ariyo argues that these deities should be revered, worshiped, and served not only during one’s lifetime, but even after death when people become spirits dwelling in the otherworld. Ariyo encourages people to live life with a positive outlook and to embrace enjoyment both while on earth and also in the afterlife.
 
@@ -246,13 +212,7 @@ Harumichi presents various proposals for the new Meiji government including the 
 
 Although Harumichi asserted lofty ideals for the Restoration at the outset, by the early years of Meiji, the state leaders increasingly adopted Western ideas and institutions. Furthermore, the efforts of radical members of the Hirata faction were suppressed and after a few years the National University was closed. In disappointment, Harumichi composed the following poem:
 
-| My assumption | Kashiwara no |
-| --- | --- |
-| that we were returning | miyo ni kaeru to |
-| to the divine age of Kashiwara | omoishi wa |
-| has become nothing more than | aranu yume nite |
-| the impossible dream. | arikeru mono wo |
-| (quoted in Walthall 1998: 301)[^walthall-1998] |   |
+<table> <tr> <td>My assumption</td> <td> Kashiwara no </td></tr> <tr> <td>that we were returning</td> <td> miyo ni kaeru to </td></tr> <tr> <td>to the divine age of Kashiwara</td> <td> omoishi wa </td></tr> <tr> <td>has become nothing more than</td> <td> aranu yume nite </td></tr> <tr> <td>the impossible dream. </td> <td>arikeru mono wo</td></tr> <tr> <td style="text-align:right" colspan="2"> (quoted in Walthall 1998: 301)[^walthall-1998]</td></tr> </table>
 
 Harumichi lamented that the dream of resurrecting the ideal ancient society of the seventh century shaped exclusively by Shinto and Kokugaku doctrine would not be realized. Harumichi’s sentiment was shared by many others in the Hirata school.
 
@@ -294,22 +254,18 @@ All the above-mentioned works are cited in the following bibliography, along wit
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kokugaku-school/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kokugaku-school&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/kokugaku-school/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kokugaku-school/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kokugaku-school&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/kokugaku-school/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Encyclopedia of Shinto](http://eos.kokugakuin.ac.jp/modules/xwords/), old version of the site (the new site isn’t yet available in English)
-- [Kokugaku](http://eos.kokugakuin.ac.jp/modules/xwords/entry.php?entryID=1172), entry in the Encyclopedia of Shinto, by Mori Mizue, 13 March 2007.
-- [Early Modern Kokugaku (National Studies) And New Kokugaku: Their Growth And Significance](https://www2.kokugakuin.ac.jp/ijcc/wp/cimac/uchino.html), by Uchino Goro (1914–1985), Professor of Kokugakuin University.
-- Burns, Susan, “The Kokugaku (Native Studies) School,” *Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/](https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school).]
+* [Encyclopedia of Shinto](http://eos.kokugakuin.ac.jp/modules/xwords/), old version of the site (the new site isn’t yet available in English)
+* [Kokugaku](http://eos.kokugakuin.ac.jp/modules/xwords/entry.php?entryID=1172), entry in the Encyclopedia of Shinto, by Mori Mizue, 13 March 2007.
+* [Early Modern Kokugaku (National Studies) And New Kokugaku: Their Growth And Significance](https://www2.kokugakuin.ac.jp/ijcc/wp/cimac/uchino.html), by Uchino Goro (1914–1985), Professor of Kokugakuin University.
+* Burns, Susan, “The Kokugaku (Native Studies) School,” *Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/](../k/kokugaku-school.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school).]
 
 ## Related Entries
 
-Japanese Philosophy | Japanese Philosophy: aesthetics | Japanese Philosophy: Confucian | Japanese Philosophy: Kūkai | Japanese Philosophy: Pure Land | Japanese Philosophy: Zen Buddhism | Watsuji Tetsurō
+[Japanese Philosophy](../j/japanese-philosophy.md) | [Japanese Philosophy: aesthetics](../j/japanese-aesthetics.md) | [Japanese Philosophy: Confucian](../j/japanese-confucian.md) | [Japanese Philosophy: Kūkai](../k/kukai.md) | [Japanese Philosophy: Pure Land](../j/japanese-pure-land.md) | [Japanese Philosophy: Zen Buddhism](../j/japanese-zen.md) | [Watsuji Tetsurō](../w/watsuji-tetsuro.md)
 
 [^kokugaku-1690]: A wealth of primary and secondary readings on Kokugaku are accessible in English owing to the growing scholarship on this important intellectual tradition. John R. Bentley’s *An Anthology of Kokugaku Scholars 1690–1868* introduces 13 key Kokugaku scholars ranging from Keichū to Suzuki Masayuki, and provides their various writings in translation under the categories of poetry, literature, scholarship, and “Japan/Religion.” Published over six decades since 1958, *Sources of Japanese Tradition* offers selected excerpts from representative works by major Kokugaku scholars including Kada no Azumamaro, Kamo no Mabuchi, and Hirata Atsutane. *Japanese Philosophy: A Sourcebook* devotes a section titled “Shinto and Native Studies” to key scholars of the Kokugaku and Shinto traditions. The above primary sources are accompanied by introductions to the authors and their writings. While the above collections demonstrate variety and breadth within the Kokugaku school, several annotated translations of Motoori Norinaga’s major texts allow for further in-depth study on the school’s single-most influential intellectual. These are the book-length *Kojikiden* Book 1 by Ann Wehmeyer and *Tamakatsuma* (*Basket of Jewels*) by Bentley, as well as article-length translations of “Naobi no mitama” (Rectifying Spirit) and “Uiyambumi” (First Steps Into the Mountains) by Sey Nishimura.
 

@@ -517,6 +517,51 @@ fn noteref_ref(ref_: &str) -> String {
     ref_.strip_prefix("note-").unwrap_or(ref_).to_string()
 }
 
+fn entry_letter(slug: &str) -> String {
+    let first = slug.chars().next().unwrap_or('1');
+    if first.is_ascii_alphabetic() {
+        first.to_ascii_lowercase().to_string()
+    } else {
+        "1".to_string()
+    }
+}
+
+fn local_entry_link(slug: &str) -> String {
+    format!("../{}/{slug}.md", entry_letter(slug))
+}
+
+fn valid_entry_slug(slug: &str) -> bool {
+    !slug.is_empty()
+        && slug
+            .chars()
+            .all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
+}
+
+fn entry_slug_from_href(href: &str) -> Option<String> {
+    let no_frag = href.split('#').next().unwrap_or(href);
+    let path = no_frag.trim_end_matches('/');
+    let rel = path.strip_prefix("../")?;
+    if rel.contains('/') || !valid_entry_slug(rel) {
+        return None;
+    }
+    Some(rel.to_string())
+}
+
+fn entry_slug_from_absolute(href: &str) -> Option<String> {
+    let no_frag = href.split('#').next().unwrap_or(href);
+    if !(no_frag.starts_with("https://plato.stanford.edu/")
+        || no_frag.starts_with("http://plato.stanford.edu/"))
+    {
+        return None;
+    }
+    let pos = no_frag.find("/entries/")?;
+    let slug = no_frag[pos + "/entries/".len()..].trim_end_matches('/');
+    if !valid_entry_slug(slug) {
+        return None;
+    }
+    Some(slug.to_string())
+}
+
 fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
     let caps = LINK_RE.captures(m).unwrap();
     let href = caps.name("href").map_or("", |x| x.as_str()).trim().to_string();
@@ -539,6 +584,15 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
             return format!("[{text}](notes.html#note-{ref_})");
         }
         return format!("[^note-{ref_}]");
+    }
+    // SEP 条目交叉引用：Related Entries 的 ../<slug>/ 与当前版绝对 URL
+    // 统一指向本地 en/<letter>/<slug>.md；归档版 URL 保留外链。
+    if let Some(target) = entry_slug_from_href(&href).or_else(|| entry_slug_from_absolute(&href)) {
+        // Related Entries 的显示文字常含 [= ...] 内层方括号；按 rules/01 必须转义，
+        // 否则 Markdown 在第一个 ] 处断链。用占位符避开后续 esc_lit 的反斜杠加倍，
+        // 在 inline_to_md 末尾还原为 \[ / \]。
+        let safe = text.replace('[', "\x17A").replace(']', "\x17B");
+        return format!("[{safe}]({})", local_entry_link(&target));
     }
     if let Some(slug) = slug
         && IMG_HTML_HREF_RE.is_match(&href)
@@ -731,6 +785,7 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
             .replace("\x16C", "<sup>")
             .replace("\x16D", "</sup>");
     }
+    s = s.replace("\x17A", "\\[").replace("\x17B", "\\]");
     for (i, v) in tstore.iter().enumerate() {
         // 嵌套表段原样还原：不解码、不归一（HTML 段不参与 markdown 处理）。
         s = s.replace(&format!("\x00T{i}\x00"), v);
@@ -755,6 +810,44 @@ mod tests {
     #[test]
     fn greek_in_strong_keeps_single_backslash() {
         assert_eq!(inline_to_md(r"<strong>\(\lambda\)</strong>", None), r"**\(\lambda\)**");
+    }
+
+    #[test]
+    fn related_relative_link_localized() {
+        assert_eq!(
+            inline_to_md("<a href=\"../shared-agency/\">agency: shared</a>", Some("action")),
+            "[agency: shared](../s/shared-agency.md)"
+        );
+    }
+
+    #[test]
+    fn related_absolute_link_localized() {
+        assert_eq!(
+            inline_to_md(
+                "<a href=\"https://plato.stanford.edu/entries/church/\">Church, Alonzo</a>",
+                Some("propositions")
+            ),
+            "[Church, Alonzo](../c/church.md)"
+        );
+    }
+
+    #[test]
+    fn related_link_text_brackets_escaped() {
+        assert_eq!(
+            inline_to_md("<a href=\"../episteme-techne/\">x [= y]</a>", Some("action")),
+            "[x \\[= y\\]](../e/episteme-techne.md)"
+        );
+    }
+
+    #[test]
+    fn archived_entry_link_localized() {
+        assert_eq!(
+            inline_to_md(
+                "<a href=\"https://plato.stanford.edu/archives/win2018/entries/experimental-moral/\">experimental moral</a>",
+                Some("x")
+            ),
+            "[experimental moral](../e/experimental-moral.md)"
+        );
     }
 
     #[test]

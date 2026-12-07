@@ -1,4 +1,5 @@
 # Preference Logic
+
 **First published Mon Jul 28, 2025**
 
 *Liu, Fenrong, van der Torre, Leon*
@@ -15,7 +16,7 @@ When agents make comparisons, the resulting preferences may either reflect their
 
 Extrinsic preferences require additional elements in a model in order to represent both preferences and the reasons that justify them. Such reasons can include priorities, object properties, or values. Several major frameworks have been proposed in logic and rational choice theory, where preferences were traditionally treated as fixed in both disciplines. The term “two-layer structure” will be used to describe these frameworks. This richer modeling approach enables reasoning about not only the preferences themselves but also the underlying reasons. Interestingly, a parallel development can be observed in deontic logic, where norm-based semantics introduces an additional structure to deontic notions, thus aligning closely with the ideas underpinning extrinsic preference models.
 
-Another key topic in preference logic is the study of preference change, aligning with broader trends in incorporating new information. Just as attitudes such as knowledge, belief and intention may need to be updated, preferences may evolve with new information, changes in the agent’s state, or other factors. This entry assumes familiarity with belief revision theory (see SEP entry on preferences) and dynamic epistemic logic (DEL; see entry on dynamic epistemic logic) and focuses specifically on the unique aspects of preference change.
+Another key topic in preference logic is the study of preference change, aligning with broader trends in incorporating new information. Just as attitudes such as knowledge, belief and intention may need to be updated, preferences may evolve with new information, changes in the agent’s state, or other factors. This entry assumes familiarity with belief revision theory (see SEP entry on [preferences](../p/preferences.md)) and dynamic epistemic logic (DEL; see entry on [dynamic epistemic logic](../d/dynamic-epistemic.md)) and focuses specifically on the unique aspects of preference change.
 
 In AI systems where decisions must be made, preferences often need to be represented concisely. One central notion in this context is *ceteris paribus* preference, which enables reasoning about preferences such as “*A* is preferable to *B*, all else being equal”. This concept has been studied extensively in logic and also forms the basis for frameworks like CP-nets (conditional preference networks) in the computer science literature. CP-nets is a well-known visual language that balances expressive power with computational efficiency. Accordingly, this entry devotes significant attention to *ceteris paribus* preferences.
 
@@ -59,8 +60,8 @@ Theory B consists of the rules and postulates in Figure 2. Postulates $B_1–B_5
 
 **Theory B**
 
-- All theorems of propositional calculus are postulates of B.
-- The inference rules $R_1, R_2$ and $R_3$ of Theory A apply also in Theory B.
+* All theorems of propositional calculus are postulates of B.
+* The inference rules $R_1, R_2$ and $R_3$ of Theory A apply also in Theory B.
 
 $$\begin{align*} \tag*{\(B_6\)} p>q \rightarrow\neg q>\neg p&& \textrm{(contraposition)}\\ \tag*{\(B_7\)} p>q \lor p\equiv q \lor q>p && \textrm{ (connected)} \end{align*}$$
 
@@ -88,10 +89,10 @@ reflecting all possible relations between *p* and $\neg p$. Interested readers c
 
 The second point of reference is *The Logic of Preference* by von Wright (1963)[^wright-1963]. In this book, von Wright distinguishes between three groups of concepts related to preferences while also noting that there are no sharp divisions between them. The relevant concept grouping is: deontological concepts (right, duty, command, prohibition), axiological concepts (good, evil, betterness), and anthropological concepts (need, want, decision, choice). These notions are explored in deontic logic and decision theory, and they intersect with preference logic. The connection will be discussed in Section 7. Von Wright also makes key distinctions that are relevant to the later development of preference logic:
 
-- preferences between states of affairs vs. preferences over means or methods,
-- intrinsic preference (intrinsic betterness) vs. extrinsic preference (preference with reasons),
-- qualitative preference vs. measurable value (e.g., utility), and
-- risk-free preference vs. preference under uncertainty.
+* preferences between states of affairs vs. preferences over means or methods,
+* intrinsic preference (intrinsic betterness) vs. extrinsic preference (preference with reasons),
+* qualitative preference vs. measurable value (e.g., utility), and
+* risk-free preference vs. preference under uncertainty.
 
 More concretely, the formal language adopted by von Wright is again a fragment of Halldén’s A-formulas, and it consists of only those sentences that do not contain nested occurrences of $>$ and $\equiv$. However, in contrast to the language of Theory B, if $\varphi>\psi$ or $\varphi\equiv\psi$ occurs in a formula, then *φ* and *ψ* may contain conjunction or disjunction symbols.
 
@@ -179,8 +180,8 @@ Van Dalen presents several theories—**PREFIR**, **PREF**, **PREFL**, and **PRE
 
 Van Dalen’s preference theories **PREFIR**, **PREF**, **PREFL** and **PREFR**
 
-- All tautologies of classical propositional logic are axioms.
-- *Modus ponens* and replacement (see Halldén’s Theory A)
+* All tautologies of classical propositional logic are axioms.
+* *Modus ponens* and replacement (see Halldén’s Theory A)
 
 $$\begin{align*} \tag*{P1} \neg (\varphi> \varphi) \\ \tag*{P2} \varphi>\psi \land \psi >\chi \rightarrow \varphi> \chi\\ \tag*{P3} \varphi>\psi \land \psi \equiv\chi \rightarrow \varphi> \chi\\ \tag*{P4} \varphi>\psi \rightarrow \neg \psi > \neg \varphi\\ \end{align*}$$
 
@@ -208,7 +209,7 @@ Moreover, Van Dalen shows that all systems have the finite model property and ar
 
 ### 3.2 Preference over possible worlds
 
-In an era of rapid advancements in modal logics (see entry on modal logic), binary preference relations have been incorporated naturally into possible world semantics to enable the comparison of different situations or worlds in various contexts. This subsection and the next review modal preference logic and discuss various methods for lifting preferences in order to compare sets of possible worlds.
+In an era of rapid advancements in modal logics (see entry on [modal logic](../l/logic-modal.md)), binary preference relations have been incorporated naturally into possible world semantics to enable the comparison of different situations or worlds in various contexts. This subsection and the next review modal preference logic and discuss various methods for lifting preferences in order to compare sets of possible worlds.
 
 Dyadic modal logic has been developed since the late 1960s to model conditional obligations (B. Hansson 1969)[^hansson-1969] along with related formalisms for conditionals (Lewis 1973; Makinson 1993)[^lewis-1973][^makinson-1993]. In these frameworks, a preference structure underlying possible world semantics was employed, particularly in studies of deontic logic and conditionals.
 
@@ -230,14 +231,14 @@ $\mathcal{M}, w \models E\varphi$    iff    for some $v, \mathcal{M}, v \mod
 
 **Modal preference logic**
 
-- S4 for $\lozenge^{\geq}$, S5 for *E*, K for $\lozenge^{>}$.
-- Inclusion axioms:
-- $\lozenge^{>} \varphi\rightarrow\lozenge^{\geq} \varphi$
-- $\lozenge^{\geq} \varphi\rightarrow\lozenge E\varphi$
-- Interaction axioms between $\lozenge^{\geq}\varphi$ and $\lozenge^{>} \varphi$:
-- $\lozenge^{>}\lozenge^{\geq} \varphi\rightarrow\lozenge^{>} \varphi$
-- $\lozenge^{\geq}\lozenge^{>} \varphi\rightarrow\lozenge^{>} \varphi$
-- $\psi\land \lozenge^{\geq}\varphi\rightarrow\lozenge^{>}\varphi\lor \lozenge^{\geq}(\varphi\land \lozenge^{\geq}\psi)$
+* S4 for $\lozenge^{\geq}$, S5 for *E*, K for $\lozenge^{>}$.
+* Inclusion axioms:
+* $\lozenge^{>} \varphi\rightarrow\lozenge^{\geq} \varphi$
+* $\lozenge^{\geq} \varphi\rightarrow\lozenge E\varphi$
+* Interaction axioms between $\lozenge^{\geq}\varphi$ and $\lozenge^{>} \varphi$:
+* $\lozenge^{>}\lozenge^{\geq} \varphi\rightarrow\lozenge^{>} \varphi$
+* $\lozenge^{\geq}\lozenge^{>} \varphi\rightarrow\lozenge^{>} \varphi$
+* $\psi\land \lozenge^{\geq}\varphi\rightarrow\lozenge^{>}\varphi\lor \lozenge^{\geq}(\varphi\land \lozenge^{\geq}\psi)$
 
 *Figure 6.*
 
@@ -347,9 +348,9 @@ Preferences are defined by a binary relation $\succeq_M$ over *X*, where $x \suc
 
 To account for varying preferences across motivational states, Dietrich and List (2013a,b) introduced the *weighing relation* $\geq$ over *property combinations*:
 
-- Each alternative *x* can be described by the set of properties it has, denoted as $S_x$.
-- For any two sets of properties, $S_x \geq S_y$ indicates that the properties in $S_x$ are preferred over those in $S_y$.
-- The weighing relation thus acts as a stable underlying structure that supports the agent’s preference ordering across different motivational states.
+* Each alternative *x* can be described by the set of properties it has, denoted as $S_x$.
+* For any two sets of properties, $S_x \geq S_y$ indicates that the properties in $S_x$ are preferred over those in $S_y$.
+* The weighing relation thus acts as a stable underlying structure that supports the agent’s preference ordering across different motivational states.
 
 Formally, if *x* and *y* are alternatives, then the agent’s preference $x \succeq_M y$ in state *M* can be represented as follows:
 
@@ -373,8 +374,8 @@ where *W* is the set of possible worlds and *S* indexes utility scales such as s
 
 To evaluate a choice such as whether or not to install a fire alarm, the model uses a “selection function” *s* to identify alternative worlds that are closest to the real world for comparison purposes. For example, it compares
 
-- world $w_1$, where a fire alarm is installed (a safer world), and
-- world $w_2$, where no fire alarm is installed (the current, less safe world).
+* world $w_1$, where a fire alarm is installed (a safer world), and
+* world $w_2$, where no fire alarm is installed (the current, less safe world).
 
 Formally, the “selection function” $s(w, A)$ selects a representative world from set *A* based on its similarity to the current world *w*:
 
@@ -390,20 +391,20 @@ Two-layer structures have become a standard approach to modeling preferences wit
 
 ## 5. Dynamics of preference change
 
-Preferences can change due to various triggers, making preference change a natural phenomenon to consider. Logical modeling has thus been proposed as a way to study reasoning about these dynamics. This section partially follows the categorization of preference change outlined by Lang and Van der Torre (2008), which is based on the type of input driving the change. Additionally, this section highlights the dynamical changes that can occur in two-layer structures. Grüne-Yanoff and Hansson (2009) discussed why preference change has been overlooked in the social sciences, particularly in economics, and the volume of essays presents various approaches to studying preference change (see also the section on preference change in the entry on [preferences](https://plato.stanford.edu/entries/preferences/#PreCha)). This section examines the primary ideas and formal frameworks within the logic tradition.
+Preferences can change due to various triggers, making preference change a natural phenomenon to consider. Logical modeling has thus been proposed as a way to study reasoning about these dynamics. This section partially follows the categorization of preference change outlined by Lang and Van der Torre (2008), which is based on the type of input driving the change. Additionally, this section highlights the dynamical changes that can occur in two-layer structures. Grüne-Yanoff and Hansson (2009) discussed why preference change has been overlooked in the social sciences, particularly in economics, and the volume of essays presents various approaches to studying preference change (see also the section on preference change in the entry on [preferences](../p/preferences.md)). This section examines the primary ideas and formal frameworks within the logic tradition.
 
 ### 5.1 Intrinsic preference revision
 
 The first type of preference change is analogous to belief change: just as belief revision incorporates newly acquired beliefs into an existing belief state, intrinsic preference revision incorporates new preferences into an existing preference state. Here, preferences are revised by other preferences to form new preferences, without beliefs intervening.
 
-Two main methodologies are used to model preference change: the Alchourrón, Gärdenfors and Makinson (AGM) postulational framework (see the description of the AGM belief revision theory in the entry on logic of belief revision) and dynamic logic-based systems (see entry on dynamic epistemic logic). Both have been widely adopted by researchers to explore various forms of preference change.
+Two main methodologies are used to model preference change: the Alchourrón, Gärdenfors and Makinson (AGM) postulational framework (see the description of the AGM belief revision theory in the entry on [logic of belief revision](../l/logic-belief-revision.md)) and dynamic logic-based systems (see entry on [dynamic epistemic logic](../d/dynamic-epistemic.md)). Both have been widely adopted by researchers to explore various forms of preference change.
 
 Sven Ove Hansson (1995)[^hansson-1995] provided a detailed analysis of preference change, identifying four distinct types within the AGM framework:
 
-- **revision**: acquiring a preference for *φ* over *ψ* with the revision statement “*φ* is preferable to *ψ*”.
-- **contraction**: removing the preference that “*φ* is preferable to *ψ*”.
-- **addition**: adding a new alternative to the set of options considered.
-- **subtraction**: removing an option from the set of options considered.
+* **revision**: acquiring a preference for *φ* over *ψ* with the revision statement “*φ* is preferable to *ψ*”.
+* **contraction**: removing the preference that “*φ* is preferable to *ψ*”.
+* **addition**: adding a new alternative to the set of options considered.
+* **subtraction**: removing an option from the set of options considered.
 
 While belief revision assigns priorities to minimize changes to prior beliefs, Hansson argues that priorities are unsuitable for preference revision. In preference revision, accommodating a new statement like $\varphi\succeq \psi$ can involve adjusting the position of either *φ* or *ψ*. He also proposes a similarity measure to keep the revised preference model as close to the original as possible, along with AGM-style postulates for these operators.
 
@@ -459,9 +460,9 @@ In a two-layer structure, the priority base can shift due to changes in the rela
 
 Suppose there is a priority base, denoted as $\mathscr{B}$, which is a set of prioritized propositions. When a new proposition *A* is added, there are straightforward options for incorporating it:
 
-- **give *A* the highest priority**: *A* can be placed at the top of the priority base to make it the most important proposition.
-- **give *A* the lowest priority**: *A* can be added to the bottom to give it the lowest priority.
-- **side by side**: *A* can be placed alongside $\mathscr{B}$ without establishing an order between *A* and the other priorities.
+* **give *A* the highest priority**: *A* can be placed at the top of the priority base to make it the most important proposition.
+* **give *A* the lowest priority**: *A* can be added to the bottom to give it the lowest priority.
+* **side by side**: *A* can be placed alongside $\mathscr{B}$ without establishing an order between *A* and the other priorities.
 
 The set $\alpha(\mathscr{B}, A)$ of basic graph updates is defined in a way that allows these possible changes to be captured:
 
@@ -535,15 +536,15 @@ where *Γ* is an arbitrary set of formulas. This way, “being equal” is part 
 
 A *ceteris paribus* preference model is a quadruple $\mathcal{M}$= $(W, \succeq, \trianglerighteq_{\Gamma}, V)$ where:
 
-- *W* is a set of states, $\succeq$ is a binary preference relation, *V* is an evaluation
-- $\trianglerighteq_{\Gamma}$ is the binary relation given by $w\trianglerighteq_{\Gamma}v$ iff $w\succeq v$ and $w \approx_{\Gamma} v$
-- the strict subrelation $\trianglerighteq_{\Gamma}$ is defined by $w\succ v$ and $w \approx_{\Gamma} v$
+* *W* is a set of states, $\succeq$ is a binary preference relation, *V* is an evaluation
+* $\trianglerighteq_{\Gamma}$ is the binary relation given by $w\trianglerighteq_{\Gamma}v$ iff $w\succeq v$ and $w \approx_{\Gamma} v$
+* the strict subrelation $\trianglerighteq_{\Gamma}$ is defined by $w\succ v$ and $w \approx_{\Gamma} v$
 
 The relation $\trianglerighteq_{\Gamma}$ is essentially an intersection of two relations over worlds: the basic preference relation and truth-value equivalence with respect to the formulas in *Γ*. The truth conditions for the new formulas that involve the equivalent classes are:
 
-- $\mathcal{M}, w \models \langle \Gamma \rangle^{\geq}\varphi$  iff   $\exists v$ s.t. $v \trianglerighteq_{\Gamma} w$ and $\mathcal{M}, v\models \varphi$
-- $\mathcal{M}, w \models \langle \Gamma \rangle^{>}\varphi$  iff   $\exists v$ s.t. $v \vartriangleright_{\Gamma} w$ and $\mathcal{M}, v\models \varphi$
-- $\mathcal{M}, w \models \langle \Gamma \rangle\varphi$  iff   $\exists v$ s.t. $v \approx_{\Gamma} w$ and $\mathcal{M}, v\models \varphi$
+* $\mathcal{M}, w \models \langle \Gamma \rangle^{\geq}\varphi$  iff   $\exists v$ s.t. $v \trianglerighteq_{\Gamma} w$ and $\mathcal{M}, v\models \varphi$
+* $\mathcal{M}, w \models \langle \Gamma \rangle^{>}\varphi$  iff   $\exists v$ s.t. $v \vartriangleright_{\Gamma} w$ and $\mathcal{M}, v\models \varphi$
+* $\mathcal{M}, w \models \langle \Gamma \rangle\varphi$  iff   $\exists v$ s.t. $v \approx_{\Gamma} w$ and $\mathcal{M}, v\models \varphi$
 
 For those cases where *Γ* is finite, Van Benthem, Girard, and Roy (2009) provide a complete axiomatization. For the features of *ceteris paribus*, the new set of axioms is found in Figure 8.
 
@@ -576,8 +577,8 @@ A conditional preference network (CP-net) is a graphical model defined as follow
 
 Let $V = \{X_1, X_2, \ldots, X_n\}$ be a set of variables where each $X_i$ has a finite domain $\text{Dom}(X_i)$ of possible values. There is a directed graph *G* where:
 
-- each variable $X_i$ corresponds to a node.
-- the parents of $X_i$, denoted as $\text{Pa}(X_i)$, are nodes with edges directed towards $X_i$. These parents represent the variables that influence the preferences over $X_i$. An edge from $X_i$ to $X_j$ means that the preferences for $X_j$ depend on the value of $X_i$.
+* each variable $X_i$ corresponds to a node.
+* the parents of $X_i$, denoted as $\text{Pa}(X_i)$, are nodes with edges directed towards $X_i$. These parents represent the variables that influence the preferences over $X_i$. An edge from $X_i$ to $X_j$ means that the preferences for $X_j$ depend on the value of $X_i$.
 
 Instead of listing preferences for all possible outcomes (which grows exponentially with the number of variables), CP-nets use conditional preference tables (CPTs) to capture only relevant dependencies (i.e., the elements that the preference depends on). Each node $X_i$ is annotated with a CPT that specifies a total order $\succ_{u}$ over $\text{Dom}(X_i)$ for every possible instantiation *u* of $\text{Pa}(X_i)$. For example:
 
@@ -635,7 +636,7 @@ In decision theory and game theory, the notions of “preference” and “prefe
 
 ### 7.4 Preference in social choice theory
 
-In social choice theory, the core issue is how to aggregate individual preferences into a coherent group preference. One well-known result in this area is Arrow’s (1951)[^arrow-1951] impossibility theorem, which demonstrates the limitations of creating a fair aggregation rule that meets certain desirable conditions. Further research has explored alternative assumptions, leading to new results. For instance, Andréka, Ryan, and Schobbens (2002) use graphs to represent alternative orderings of options as a method for aggregating individual preferences. List (2022)[^list-2022] (in the entry on social choice theory) provides a useful survey on this topic. In social settings, individual preferences are often not fully independent and are influenced by the views of peers. As a community, it is intriguing to consider how social preferences evolve over time and whether stable preferences can emerge. Seligman, Liu, and Girard (2011) and Liang and Seligman (2011)[^seligman-2011][^seligman-2011-2] discuss logic research on this topic. This area of study requires an exploration of community structures, mechanisms for updating individual preferences, and methods for defining social preferences. Related insights can be drawn from works on social belief, such as that of Shi (2021)[^shi-2021][^shi-2021-2]. A similar issue is investigated in evolutionary game theory, particularly in the so-called “indirect evolutionary approach” to social preference. For example, Bowles and Gintis (2011) explore how prosocial preferences such as altruism, fairness and cooperation can evolve and achieve stability.
+In social choice theory, the core issue is how to aggregate individual preferences into a coherent group preference. One well-known result in this area is Arrow’s (1951)[^arrow-1951] impossibility theorem, which demonstrates the limitations of creating a fair aggregation rule that meets certain desirable conditions. Further research has explored alternative assumptions, leading to new results. For instance, Andréka, Ryan, and Schobbens (2002) use graphs to represent alternative orderings of options as a method for aggregating individual preferences. List (2022)[^list-2022] (in the entry on [social choice theory](../s/social-choice.md)) provides a useful survey on this topic. In social settings, individual preferences are often not fully independent and are influenced by the views of peers. As a community, it is intriguing to consider how social preferences evolve over time and whether stable preferences can emerge. Seligman, Liu, and Girard (2011) and Liang and Seligman (2011)[^seligman-2011][^seligman-2011-2] discuss logic research on this topic. This area of study requires an exploration of community structures, mechanisms for updating individual preferences, and methods for defining social preferences. Related insights can be drawn from works on social belief, such as that of Shi (2021)[^shi-2021][^shi-2021-2]. A similar issue is investigated in evolutionary game theory, particularly in the so-called “indirect evolutionary approach” to social preference. For example, Bowles and Gintis (2011) explore how prosocial preferences such as altruism, fairness and cooperation can evolve and achieve stability.
 
 ## 8. Conclusions
 
@@ -649,11 +650,7 @@ The study of preference change and the concept of *ceteris paribus* preference h
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-preference). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/logic-preference/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=logic-preference&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/logic-preference/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-preference" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-preference/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-preference&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-preference/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -661,7 +658,7 @@ The study of preference change and the concept of *ceteris paribus* preference h
 
 ## Related Entries
 
-logic: dynamic epistemic | logic: modal | logic: of belief revision | preferences | social choice theory
+[logic: dynamic epistemic](../d/dynamic-epistemic.md) | [logic: modal](../l/logic-modal.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [preferences](../p/preferences.md) | [social choice theory](../s/social-choice.md)
 
 [^allen-2015]: Allen, Thomas E., 2015, “CP-Nets: From Theory to Practice”, in *Algorithmic Decision Theory* (Lecture Notes in Computer Science 9346), Toby Walsh (ed.), Cham: Springer, 555–560.
 
@@ -737,7 +734,7 @@ logic: dynamic epistemic | logic: modal | logic: of belief revision | preference
 
 [^liang-2011]: Liang Zhen and Jeremy Seligman, 2011, “A Logical Model of the Dynamics of Peer Pressure”, *Electronic Notes in Theoretical Computer Science*, 278: 275–288. doi:10.1016/j.entcs.2011.10.021
 
-[^list-2022]: List, Christian, 2022, “Social Choice Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2022), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2022/entries/social-choice/](https://plato.stanford.edu/archives/win2022/entries/social-choice/)>. First published 2013.
+[^list-2022]: List, Christian, 2022, “Social Choice Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2022), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2022/entries/social-choice/](../s/social-choice.md)>. First published 2013.
 
 [^liu-2008]: Liu, Fenrong, 2008, *Changing for the Better: Preference Dynamics and Agent Diversity*, Ph.D. thesis, ILLC, University of Amsterdam.
 

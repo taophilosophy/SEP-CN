@@ -153,3 +153,4 @@
 | [0119](0119-跨机并发写分支合并策略.md) | 跨机并发写＝分支合并（提交即推、推前 rebase、禁 force；不设跨机令牌；冲突人工合并，TBX 以 `check`／`check-md` 为判据；争议由所有者裁决） | accepted |
 | [0120](0120-en-markdown千文件变动前置批准.md) | en markdown 千文件变动前置批准（一次操作／批次写入或重写 `en/**/*.md` ≥1000 件，或覆盖全部 `en/` 的重转，须先询用户并取得明确批准；不得拆批规避；批准不继承） | accepted |
 | [0121](0121-Markdown-lint中英共用与转换链集成.md) | Markdown lint 中英共用规则面与 1.1／1.2／1.3 集成（`MD060` compact＋aligned_delimiter、CJK 记 2；中文加 md-padding＋autocorrect；en 不通过改转换器／补丁，禁关规则；补丁与转换规则分工；`lint-en` 只读 CI） | accepted |
+| [0122](0122-en-Related-Entries本地交叉引用.md) | en Related Entries 本地交叉引用（相对／绝对／归档 SEP 条目链接统一为 `../<letter>/<slug>.md`；内层方括号转义；本地目标缺失只登记 `missing_entry_links`／TSV，不回退外链、不删链；纳入 1.1／1.2／1.3 验收） | accepted |

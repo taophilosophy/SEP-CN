@@ -2,7 +2,7 @@
 
 > （《abduction》词条补充材料，源：plato.stanford.edu/entries/abduction/peirce.html）
 
-#### Supplement to Abduction
+## Supplement to Abduction
 
 ## Peirce on Abduction
 

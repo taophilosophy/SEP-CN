@@ -1,4 +1,5 @@
 # Abduction
+
 **First published Wed Mar 9, 2011; substantive revision Wed Jun 18, 2025**
 
 *Douven, Igor*
@@ -73,7 +74,7 @@ In textbooks on epistemology or the philosophy of science, one often encounters 
 
 **ABD1**
 
-Given evidence *E* and candidate explanations *H*₁,…, *H*_{*n*} of *E*, infer the truth of *that* *H*_{*i*} which best explains *E*.
+Given evidence *E* and candidate explanations *H*₁,…, *H*<sub>*n*</sub> of *E*, infer the truth of *that* *H*<sub>*i*</sub> which best explains *E*.
 
 An observation that is frequently made about this rule, and that points to a potential problem for it, is that it presupposes the notions of candidate explanation and best explanation, neither of which has a straightforward interpretation. While some still hope that the former can be spelled out in purely logical, or at least purely formal, terms, it is often said that the latter must appeal to the so-called theoretical virtues, like simplicity, generality, and coherence with well-established theories; the best explanation would then be the hypothesis which, on balance, does best with respect to these virtues. (See, for instance, Thagard 1978 and McMullin 1996.)[^mcmullin-1996][^thagard-1978] The problem is that none of the said virtues is presently particularly well understood. (Giere, in Callebaut (ed.) 1993 (232), even makes the radical claim that the theoretical virtues lack real content and play no more than a rhetorical role in science. In view of recent formal work both on simplicity and on coherence—for instance, Forster and Sober 1994, Li and Vitanyi 1997, and Sober 2015, on simplicity and Bovens and Hartmann 2003 and Olsson 2005, on coherence—the first part of this claim has become hard to maintain; also, Schupbach and Sprenger (2011) present an account of explanatory goodness directly in probabilistic terms. Psychological evidence casts doubt on the second part of the claim; see, for instance, Lombrozo 2007, on the role of simplicity in people’s assessments of explanatory goodness and Koslowski *et al*. 2008, on the role of coherence with background knowledge in those assessments.)
 
@@ -83,9 +84,9 @@ The real problem with ABD1 runs deeper than this, however. Because abduction is 
 
 How reasonable is it to suppose that this extra requirement is usually fulfilled? Not at all, presumably. To believe otherwise, we must assume some sort of privilege on our part to the effect that when we consider possible explanations of the data, we are somehow predisposed to hit, inter alia, upon the absolutely best explanation of those data. After all, hardly ever will we have considered, or will it even be possible to consider, *all* potential explanations. As van Fraassen (1989, 144)[^fraassen-1989] points out, it is *a priori* rather implausible to hold that we are thus privileged.
 
-In response to this, one might argue that the challenge to show that the best explanation is always or mostly among the hypotheses considered can be met without having to assume some form of privilege (see Schupbach 2014 for a different response, and see Dellsén 2017 for discussion)[^dellsén-2017][^schupbach-2014]. For given the hypotheses we have managed to come up with, we can always generate a set of hypotheses which jointly exhaust logical space. Suppose *H*₁,…,*H*_{*n*} are the candidate explanations we have so far been able to conceive. Then simply define *H*ₙ₊₁ := ¬*H*₁ ∧ … ∧ ¬*H*_{*n*} and add this new hypothesis as a further candidate explanation to the ones we already have. Obviously, the set {*H*₁,…,*H*ₙ₊₁} is exhaustive, in that one of its elements must be true. Following this in itself simple procedure would seem enough to make sure that we never miss out on the absolutely best explanation. (See Lipton 1993, for a proposal along these lines.)[^lipton-1993]
+In response to this, one might argue that the challenge to show that the best explanation is always or mostly among the hypotheses considered can be met without having to assume some form of privilege (see Schupbach 2014 for a different response, and see Dellsén 2017 for discussion)[^dellsén-2017][^schupbach-2014]. For given the hypotheses we have managed to come up with, we can always generate a set of hypotheses which jointly exhaust logical space. Suppose *H*₁,…,*H*<sub>*n*</sub> are the candidate explanations we have so far been able to conceive. Then simply define *H*ₙ₊₁ := ¬*H*₁ ∧ … ∧ ¬*H*<sub>*n*</sub> and add this new hypothesis as a further candidate explanation to the ones we already have. Obviously, the set {*H*₁,…,*H*ₙ₊₁} is exhaustive, in that one of its elements must be true. Following this in itself simple procedure would seem enough to make sure that we never miss out on the absolutely best explanation. (See Lipton 1993, for a proposal along these lines.)[^lipton-1993]
 
-Alas, there is a catch. For even though there may be many hypotheses *H*_{*j*} that imply *H*ₙ₊₁ and, had they been formulated, would have been evaluated as being a better explanation for the data than the best explanation among the candidate explanations we started out with, *H*ₙ₊₁ itself will in general be hardly informative; in fact, in general it will not even be clear what its empirical consequences are. Suppose, for instance, we have as competing explanations Special Relativity Theory and Lorentz’s version of the æther theory. Then, following the above proposal, we may add to our candidate explanations that neither of these two theories is true. But surely this further hypothesis will be ranked quite low *qua* explanation—if it will be ranked at all, which seems doubtful, as it does not make any concrete predictions. This is not to say that the suggested procedure may never work. The point is that in general it will give little assurance that the best explanation is among the candidate explanations we consider.
+Alas, there is a catch. For even though there may be many hypotheses *H*<sub>*j*</sub> that imply *H*ₙ₊₁ and, had they been formulated, would have been evaluated as being a better explanation for the data than the best explanation among the candidate explanations we started out with, *H*ₙ₊₁ itself will in general be hardly informative; in fact, in general it will not even be clear what its empirical consequences are. Suppose, for instance, we have as competing explanations Special Relativity Theory and Lorentz’s version of the æther theory. Then, following the above proposal, we may add to our candidate explanations that neither of these two theories is true. But surely this further hypothesis will be ranked quite low *qua* explanation—if it will be ranked at all, which seems doubtful, as it does not make any concrete predictions. This is not to say that the suggested procedure may never work. The point is that in general it will give little assurance that the best explanation is among the candidate explanations we consider.
 
 A more promising response to the above “argument of the bad lot” begins with the observation that the argument capitalizes on a peculiar asymmetry or incongruence in ABD1. The rule gives license to an absolute conclusion—that a given hypothesis is true—on the basis of a comparative premise, namely, that that particular hypothesis is the best explanation of the evidence relative to the other hypotheses available (see Kuipers 2000, 171)[^kuipers-2000]. This incongruence is not avoided by replacing “truth” with “probable truth” or “approximate truth.” In order to avoid it, one has two general options.
 
@@ -93,7 +94,7 @@ The first option is to modify the rule so as to have it require an absolute prem
 
 **ABD2**
 
-Given evidence *E* and candidate explanations *H*₁,…, *H*_{*n*} of *E*, infer the truth of *that* *H*_{*i*} which explains *E* best, provided *H*_{*i*} is satisfactory/good enough *qua* explanation.
+Given evidence *E* and candidate explanations *H*₁,…, *H*<sub>*n*</sub> of *E*, infer the truth of *that* *H*<sub>*i*</sub> which explains *E* best, provided *H*<sub>*i*</sub> is satisfactory/good enough *qua* explanation.
 
 Needless to say, ABD2 needs supplementing by a criterion for the satisfactoriness of explanations, or their being good enough, which, however, we are still lacking.
 
@@ -101,7 +102,7 @@ Secondly, one can formulate a symmetric or congruous version of abduction by hav
 
 **ABD3**
 
-Given evidence *E* and candidate explanations *H*₁,…, *H*_{*n*} of *E*, if *H*_{*i*} explains *E* better than any of the other hypotheses, infer that *H*_{*i*} is closer to the truth than any of the other hypotheses.
+Given evidence *E* and candidate explanations *H*₁,…, *H*<sub>*n*</sub> of *E*, if *H*<sub>*i*</sub> explains *E* better than any of the other hypotheses, infer that *H*<sub>*i*</sub> is closer to the truth than any of the other hypotheses.
 
 Clearly, ABD3 requires an account of closeness to the truth, but many such accounts are on offer today (see, e.g., Niiniluoto 1998)[^niiniluoto-1998].
 
@@ -177,11 +178,7 @@ Finally, a possibility that has so far not been considered in the literature is 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abduction). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/abduction/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=abduction&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/abduction/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abduction" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/abduction/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=abduction&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/abduction/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -189,7 +186,7 @@ Finally, a possibility that has so far not been considered in the literature is 
 
 ## Related Entries
 
-epistemology: Bayesian | induction: problem of | Peirce, Charles Sanders | scientific explanation: 20th century theories | scientific realism | simplicity | skepticism | underdetermination, of scientific theories
+[epistemology: Bayesian](../e/epistemology-bayesian.md) | [induction: problem of](../i/induction-problem.md) | [Peirce, Charles Sanders](../p/peirce.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific realism](../s/scientific-realism.md) | [simplicity](../s/simplicity.md) | [skepticism](../s/skepticism.md) | [underdetermination, of scientific theories](../s/scientific-underdetermination.md)
 
 [^achinstein-2001]: Achinstein, P., 2001. *The Book of Evidence*, Oxford: Oxford University Press.
 
@@ -411,7 +408,7 @@ epistemology: Bayesian | induction: problem of | Peirce, Charles Sanders | scien
 
 [^sober-2015]: Sober, E., 2015. *Ockham’s Razor: A User’s Manual*, Cambridge: Cambridge University Press.
 
-[^stanford-2009]: Stanford, K., 2009. “Underdetermination of Scientific Theory,” in *Stanford Encyclopedia of Philosophy* (Winter 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2009/entries/scientific-underdetermination/](https://plato.stanford.edu/archives/win2009/entries/scientific-underdetermination/)>.
+[^stanford-2009]: Stanford, K., 2009. “Underdetermination of Scientific Theory,” in *Stanford Encyclopedia of Philosophy* (Winter 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2009/entries/scientific-underdetermination/](../s/scientific-underdetermination.md)>.
 
 [^teller-1973]: Teller, P., 1973. “Conditionalization and Observation,” *Synthese*, 26: 218–258.
 

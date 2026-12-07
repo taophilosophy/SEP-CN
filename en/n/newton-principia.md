@@ -1,4 +1,5 @@
 # Newton’s *Philosophiae Naturalis Principia Mathematica*
+
 **First published Thu Dec 20, 2007**
 
 *Smith, George*
@@ -65,7 +66,7 @@ Finally, the second and third segments together not only point out that Kepleria
 
 The historical context in which Newton wrote the *Principia* involved a set of issues that readers of the first edition saw it as addressing: Was Kepler's approach to calculating the orbits, or some other, to be preferred? Was there some empirical basis for resolving the issue of the Copernican versus the Tychonic system? Were the true motions complicated and irregular versus the calculated motions? Can mathematical astronomy be an exact science? No reader of the *Principia* at the time had the benefit of seeing how Newton had these questions tied together in the “Copernican Scholium” because it did not appear in print until two hundred years later.[^note-12] Nothing, however, brings out more clearly the extent to which the expanded scope of the *Principia* stemmed from Newton's preoccupation with the problem of reaching conclusions that had claim to being exact from evidence that, by his reckoning, held at best to high approximation. This is why the “Copernican scholium” provides the most illuminating context for reading the *Principia*. Equally, its being unknown for so long helps to explain why the *Principia* has generally been read so simplistically.
 
-## 3. The Three Editions of the *Principia*^{[[^note-13]]}
+## 3. The Three Editions of the *Principia*<sup>[[^note-13]]</sup>
 
 Newton originally planned a two-book work, with the first book consisting of propositions mathematically derived from the laws of motion, including a handful concerning motion under resistance forces, and the second book, written and even formatted in the manner of Descartes's *Principia*, applying these propositions to lay out the system of the world. By the middle of 1686 Newton had switched to a three-book structure, with the second book devoted to motion in resisting media. What appears to have convinced him that this topic required a separate book was the promise of pendulum-decay experiments to allow him to measure the variation of resistance forces with velocity.[^note-14] When Hooke raised a priority issue on inverse-square forces, Newton dropped the original version of the last book, switching to presenting the system of the world in a sequence of mathematically argued propositions, many of which demand far more of the reader than anything in the original version. The original “System of the World” did appear in print the year after Newton died. No complete text for the original version of Book 1 has ever been found.
 
@@ -201,9 +202,9 @@ The argument that carried much more weight at the time — it convinced Huygens,
 
 To reach this conclusion Newton had to show that (1) the inertia of the fluid does indeed produce a resistance force proportional to its density, a force that (2) is independent of the tenacity (that is, surface friction) and the friction of the parts (that is, viscosity) of the fluid. Perhaps in part in emulation of the approach to centripetal forces that appeared to have succeeded so well in Books 1 and 3, the approach Newton takes in Book 2 is to develop, so far as he can, a generic mathematical theory of motion under resistance forces and then turn to experimental phenomena so that, in the words of Book 1, “it may be found out which conditions of forces apply” to different kinds of fluids. The theory in Book 1 is generic in that it examines centripetal forces that vary as different functions of the distance from the force center. The theory in Book 2 is generic in that it examines motion under resistance forces that vary as the velocity, the velocity squared, the sum of these two, and ultimately even the sum of two or three independent contributions, each of which is allowed to vary as any power of velocity whatever. Because Newton's goal was to reach a conclusion about the contribution to the total resistance made by the inertia of the fluid, and he recognized that surface friction and viscosity can contribute to the resistance as well, his empirical problem became one of *disaggregating* the inertial contribution from the total resistance, that is, the contribution that alone varies with the density of the fluid. Fortunately, because gravitational forces so totally dominate celestial motions, this need to disaggregate different sorts of forces did not arise in Book 3.
 
-From Newton's point of view, then, the basic problem — assuming that three independent mechanisms contribute to the total resistance forces, only one of which is proportional to the fluid density *ρ_{f}* — was to find an experimental phenomenon that would allow him to determine (1) the three exponents in the following schema, and (2) laws defining the three coefficients — or, more minimally, at least the variation of the coefficient of the last term for the specific case of spheres:
+From Newton's point of view, then, the basic problem — assuming that three independent mechanisms contribute to the total resistance forces, only one of which is proportional to the fluid density *ρ<sub>f</sub>* — was to find an experimental phenomenon that would allow him to determine (1) the three exponents in the following schema, and (2) laws defining the three coefficients — or, more minimally, at least the variation of the coefficient of the last term for the specific case of spheres:
 
-> *Fᵣₑₛᵢₛₜ* = *a₀v^{n₀}* + *a₁v^{n₁}* + *b₂ρ_{f}v^{n₂}*
+> *Fᵣₑₛᵢₛₜ* = *a₀v<sup>n₀</sup>* + *a₁v<sup>n₁</sup>* + *b₂ρ<sub>f</sub>v<sup>n₂</sup>*
 
 Some preliminary pendulum-decay experiments showed promise for doing this, leading him in the first edition to rely solely on this phenomenon. The idea was to start a pendulum from several different heights in order to cover a range of velocities and then to use simultaneous algebraic equations to fit a two or three term polynomial to two or three lost-arc data-points, changing the exponents until the polynomial achieved good agreement with the other lost-arc data points. The theoretical solutions for pendulum motion under resistance forces in Section 6 would then allow him to infer the forces from the rate of decay of the pendulum. These theoretical solutions covered resistance forces that vary not only as velocity to the powers 0, 1, and 2, but also as any power at all of velocity. In principle, therefore, he saw himself in a position to infer laws for resistance forces on spheres from the phenomenon of pendulum decay in full parallel with his deduction of the law of universal gravity from the phenomena of orbital motion in Book 3. And he could then conclude from the total absence of signs of resistance forces acting on the planets and, most especially, comets that the density of any fluid in the celestial regions must be exactly or very nearly zero.
 
@@ -325,21 +326,17 @@ Needless to say, these comments do not answer the philosophically most interesti
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=newton-principia). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/newton-principia/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=newton-principia&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/newton-principia/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=newton-principia" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/newton-principia/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=newton-principia&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/newton-principia/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [MacTutor History of Mathematics Archive](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/)
-- [The Newton Project](http://www.newtonproject.sussex.ac.uk)
-- [The Newton Project-Canada](http://www.isaacnewton.ca)
+* [MacTutor History of Mathematics Archive](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/)
+* [The Newton Project](http://www.newtonproject.sussex.ac.uk)
+* [The Newton Project-Canada](http://www.isaacnewton.ca)
 
 ## Related Entries
 
-Descartes, René | Duhem, Pierre | Kant, Immanuel | Leibniz, Gottfried Wilhelm | Mach, Ernst | Newton, Isaac | Newton, Isaac: views on space, time, and motion | scientific revolutions | Whewell, William
+[Descartes, René](../d/descartes.md) | [Duhem, Pierre](../d/duhem.md) | [Kant, Immanuel](../k/kant.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Mach, Ernst](../e/ernst-mach.md) | [Newton, Isaac](../n/newton.md) | [Newton, Isaac: views on space, time, and motion](../n/newton-stm.md) | [scientific revolutions](../s/scientific-revolutions.md) | [Whewell, William](../w/whewell.md)
 
 ## Notes（原文脚注）
 

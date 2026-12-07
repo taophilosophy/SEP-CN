@@ -2,15 +2,15 @@
 
 > （《imprecise-probabilities》词条补充材料，源：plato.stanford.edu/entries/imprecise-probabilities/supplement-formal.html）
 
-#### Supplement to Imprecise Probabilities
+## Supplement to Imprecise Probabilities
 
 ## Formal appendix
 
 Some formal machinery was introduced in section 1.1. Refer back to that section for definitions. Recall that the objects of belief are an algebra of subsets of some set of states $\Omega$.
 
-- 1. Properties of strength of belief
-- 2. The betting justification of IP
-- 3. From lower probabilities to credal sets
+* 1\. Properties of strength of belief
+* 2\. The betting justification of IP
+* 3\. From lower probabilities to credal sets
 
 ### 1. Properties of strength of belief
 
@@ -54,15 +54,15 @@ Here’s how we now proceed. We describe some reasonable “coherence constraint
 
 Now, $D$ is a coherent set of gambles—i.e., it satisfies the above four properties—if and only if $\underline{E}$ has the following structure:
 
-- $\underline{E}(f) \ge \inf_{\Omega} \{f(\omega), \omega\in\Omega\}$
-- $\underline{E}(f+g) \ge \underline{E}(f) + \underline{E}(g)$
-- if $\lambda >0$ then $\underline{E}(\lambda f) = \lambda \underline{E}(f)$
+* $\underline{E}(f) \ge \inf_{\Omega} \{f(\omega), \omega\in\Omega\}$
+* $\underline{E}(f+g) \ge \underline{E}(f) + \underline{E}(g)$
+* if $\lambda >0$ then $\underline{E}(\lambda f) = \lambda \underline{E}(f)$
 
 Call a lower prevision coherent if and only if it satisfies these properties. Call a set of gambles $D$ *maximal* when $f\in D$ iff $-f\notin D$ for all $f\neq 0$. $\underline{E} = \overline{E}$ iff $D$ is coherent and maximal. The above is, strictly speaking, not quite true. There are some subtleties about topological properties of sets of desirable gambles—whether bets on the boundary of $D$ are in $D$—that preclude the link being quite this straightforward, but these need not detain us (Quaeghebeur 2014). When $\underline{E} = \overline{E}$, we call this function, $E$, a *linear prevision* because such previsions satisfy the following properties:
 
-- $E(f) \ge \inf_{\Omega} \{f(\omega), \omega\in\Omega\}$
-- $E(f+g) = E(f) + E(g)$
-- and therefore $E(\lambda f) = \lambda E(f)$ for all $\lambda \in\mathbb{R}$
+* $E(f) \ge \inf_{\Omega} \{f(\omega), \omega\in\Omega\}$
+* $E(f+g) = E(f) + E(g)$
+* and therefore $E(\lambda f) = \lambda E(f)$ for all $\lambda \in\mathbb{R}$
 
 Now, here is the punchline: if we restrict attention to linear previsions of indicator functions, we get exactly the probability functions! (De Finetti didn’t use the “sets of desirable gambles” approach to coherence, but rather something almost equivalent to it, see Quaeghebeur (2014) and Miranda and de Cooman (2014) for details). The same move in the case of lower previsions—restricting attention to indicator functions—yields lower probabilities. As well as Smith, P.M. Williams was another author to consider weakening de Finetti’s requirement in 1975, although the paper was published only in 2007 (Williams 2007; Vicig, Zaffalon, and Cozman 2007). Building on Smith’s and Williams’ insight, Walley (1991) builds a rich and sophisticated theory of statistical inference on lower previsions and lower probabilities. See Augustin et al. (2014) for a modern introduction to IP, and Vicig and Seidenfeld (2012) for a more careful discussion of the history of IP. Because of the conjugacy of the upper and lower probabilities—because $\underline{P}(X) = 1-\overline{P}(\neg X)$—the lower probability tells us all we need to know about your belief state. In fact, coherent $\underline{P}$ and $\overline{P}$ are related as described in Figure F1 (Walley 1991: 84 ff).
 
