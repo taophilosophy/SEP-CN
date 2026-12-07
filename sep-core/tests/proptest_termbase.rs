@@ -7,7 +7,7 @@ use std::hash::{Hash, Hasher};
 use proptest::prelude::*;
 
 use sep_core::termbase::fold::{fold_nfd, norm_key, norm_key_quote};
-use sep_core::termbase::tbx::{self, counts, Kind, Record};
+use sep_core::termbase::tbx::{self, Kind, Record, counts};
 
 fn config() -> ProptestConfig {
     ProptestConfig {
@@ -22,19 +22,17 @@ fn arb_text() -> impl Strategy<Value = String> {
 }
 
 fn arb_record() -> impl Strategy<Value = Record> {
-    (arb_text(), arb_text(), arb_text(), arb_text(), any::<u16>()).prop_map(
-        |(key, source, target, basis, order)| {
-            let mut r = Record::base(Kind::Terms, &key, &source, &target);
-            r.source_ref = basis;
-            r.status = "current".into();
-            r.date = "2026-12-05".into();
-            r.owner = "术语员".into();
-            r.view = "shu-yu".into();
-            r.section = "A".into();
-            r.order = order as usize;
-            r
-        },
-    )
+    (arb_text(), arb_text(), arb_text(), arb_text(), any::<u16>()).prop_map(|(key, source, target, basis, order)| {
+        let mut r = Record::base(Kind::Terms, &key, &source, &target);
+        r.source_ref = basis;
+        r.status = "current".into();
+        r.date = "2026-12-05".into();
+        r.owner = "术语员".into();
+        r.view = "shu-yu".into();
+        r.section = "A".into();
+        r.order = order as usize;
+        r
+    })
 }
 
 fn digest(text: &str) -> u64 {

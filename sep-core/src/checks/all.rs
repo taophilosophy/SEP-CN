@@ -61,29 +61,21 @@ fn jobs() -> Vec<Job> {
         ("junk", |root| crate::checks::junk::run(root)),
         ("clean", |root| crate::checks::clean::run(root, true, true, false)),
         ("images", |root| crate::checks::images::run(root, true, None)),
-        ("terms", |root| {
-            crate::checks::terms::run(root, None, None, &[], None)
-        }),
+        ("terms", |root| crate::checks::terms::run(root, None, None, &[], None)),
         ("quotes", |root| crate::checks::quotes::run(root)),
-        ("academic", |root| {
-            crate::checks::academic::run(root, None, false)
-        }),
+        ("academic", |root| crate::checks::academic::run(root, None, false)),
         ("mathzh", |root| crate::checks::math_zh::run(root, &[], true)),
         ("divergence", divergence_job),
         ("fidelity", |root| {
             crate::checks::fidelity::run(root, None, None, None, false, true, false)
         }),
-        ("en-integrity", |root| {
-            crate::checks::en_integrity::run(root, true, &[])
-        }),
+        ("en-integrity", |root| crate::checks::en_integrity::run(root, true, &[])),
         ("en-patches", |root| {
             crate::yuanwen::patches::check(root, None, None, true, true, false)
         }),
         ("style", |root| crate::checks::pairs::run(root, true, true, &[])),
         ("ledger", |root| crate::checks::taskfile::run(root, true)),
-        ("catalog-net", |root| {
-            crate::checks::catalog_network::run(root, true)
-        }),
+        ("catalog-net", |root| crate::checks::catalog_network::run(root, true)),
         ("standards", |root| crate::checks::standards::run(root)),
         ("standards-table", |root| {
             crate::checks::standards_table::run(root, false)
@@ -92,12 +84,8 @@ fn jobs() -> Vec<Job> {
         ("term-concepts", |root| {
             crate::checks::term_concepts::run(root, None, None, "2026-12-01", false)
         }),
-        ("term-anchor", |root| {
-            crate::checks::term_anchor::run(root, 2.0)
-        }),
-        ("citation-overlap", |root| {
-            crate::checks::citation_overlap::run(root)
-        }),
+        ("term-anchor", |root| crate::checks::term_anchor::run(root, 2.0)),
+        ("citation-overlap", |root| crate::checks::citation_overlap::run(root)),
         ("unittest", unittest_job),
     ]
 }

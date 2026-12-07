@@ -15,8 +15,7 @@ use sha2::{Digest, Sha256};
 use std::path::Path;
 use std::sync::LazyLock;
 
-static PUNCT: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"[*_‘’“”".,;:!?()\[\]…—–-]"#).expect("punct regex"));
+static PUNCT: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"[*_‘’“”".,;:!?()\[\]…—–-]"#).expect("punct regex"));
 static SPACE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").expect("space regex"));
 
 fn sha16(text: &str) -> String {
@@ -33,19 +32,17 @@ fn norm(text: &str) -> String {
 
 fn load_citations(root: &Path) -> std::io::Result<Value> {
     let text = std::fs::read_to_string(root.join("baseline/citations/citations.json"))?;
-    serde_json::from_str(&text)
-        .map_err(|e| std::io::Error::new(std::io::ErrorKind::InvalidData, e))
+    serde_json::from_str(&text).map_err(|e| std::io::Error::new(std::io::ErrorKind::InvalidData, e))
 }
 
 pub fn run(root: &Path) -> Envelope {
     let doc = match load_citations(root) {
         Ok(v) => v,
         Err(e) => {
-            return Envelope::new("check.citation-overlap", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error(
-                    "citation-overlap",
-                    format!("Q 台账缺失或不可解析（先跑 F1 build）: {e}"),
-                )]);
+            return Envelope::new("check.citation-overlap", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "citation-overlap",
+                format!("Q 台账缺失或不可解析（先跑 F1 build）: {e}"),
+            )]);
         }
     };
     let entries = doc["citations"].as_array().cloned().unwrap_or_default();
@@ -68,11 +65,10 @@ pub fn run(root: &Path) -> Envelope {
             if kind == tbx::Kind::Quotations {
                 continue;
             }
-            return Envelope::new("check.citation-overlap", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error(
-                    "citation-overlap",
-                    format!("TBX 缺失: {}", path.display()),
-                )]);
+            return Envelope::new("check.citation-overlap", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "citation-overlap",
+                format!("TBX 缺失: {}", path.display()),
+            )]);
         }
         let parsed = match tbx::parse(&path) {
             Ok(p) => p,
@@ -114,11 +110,7 @@ pub fn run(root: &Path) -> Envelope {
     }
 
     let ok = hits.is_empty();
-    let mut env = Envelope::new(
-        "check.citation-overlap",
-        if ok { EXIT_OK } else { EXIT_VIOLATION },
-    )
-    .with_data(json!({
+    let mut env = Envelope::new("check.citation-overlap", if ok { EXIT_OK } else { EXIT_VIOLATION }).with_data(json!({
         "q_layer": q_layer.len(),
         "tbx_entries": tbx_entries,
         "hits": hits.len(),

@@ -14,6 +14,7 @@ use std::path::{Path, PathBuf};
 
 pub mod assembly;
 mod axis;
+mod backfill;
 mod campaign;
 mod catalog_bundle;
 mod catalog_snapshot;
@@ -34,7 +35,6 @@ pub mod merkle;
 mod parser;
 mod patch_pool;
 mod progress;
-mod backfill;
 mod qa_sample;
 mod qchain;
 mod rebuild_catalog;
@@ -1237,8 +1237,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             };
             match out {
                 Ok(v) => Envelope::new("task", EXIT_OK).with_data(v),
-                Err(e) => Envelope::new("task", e.exit_code())
-                    .with_errors(vec![Diagnostic::error("E_TASK", e.message)]),
+                Err(e) => {
+                    Envelope::new("task", e.exit_code()).with_errors(vec![Diagnostic::error("E_TASK", e.message)])
+                }
             }
         }
         Command::Stage { slug, all, node } => stage_of::run(root, slug.as_deref(), all, node.as_deref()),
@@ -1262,11 +1263,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             channels,
             report,
         } => drift_scan::run(root, limit, only.as_deref(), channels, report),
-        Command::Compare {
-            slugs,
-            html,
-            bundle,
-        } => compare::run(root, &slugs, html.as_deref(), bundle.as_deref()),
+        Command::Compare { slugs, html, bundle } => compare::run(root, &slugs, html.as_deref(), bundle.as_deref()),
         Command::DetectUpdates {
             new_html,
             feed,
@@ -1339,9 +1336,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Render { slug } => yuanwen::render_slug(root, &slug),
             ConvertCommand::Notes { slug } => yuanwen::notes_slug(root, &slug),
             ConvertCommand::Citations { slug } => yuanwen::citations_slug(root, &slug),
-            ConvertCommand::Entry { slug, write, normalize } => {
-                yuanwen::entry_slug(root, &slug, write, normalize)
-            }
+            ConvertCommand::Entry { slug, write, normalize } => yuanwen::entry_slug(root, &slug, write, normalize),
             ConvertCommand::All { write, normalize, from } => {
                 yuanwen::convert_all(root, write, normalize, from.as_deref())
             }
@@ -1350,9 +1345,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         },
         Command::Termbase { command } => termbase::run(root, command),
         Command::Merkle { command } => match command {
-            merkle::MerkleCommand::Build { dir, form, out } => {
-                merkle::build(root, &dir, &form, out.as_deref())
-            }
+            merkle::MerkleCommand::Build { dir, form, out } => merkle::build(root, &dir, &form, out.as_deref()),
             merkle::MerkleCommand::Verify { manifest } => merkle::verify(root, &manifest),
         },
         Command::Registry { command } => match command {

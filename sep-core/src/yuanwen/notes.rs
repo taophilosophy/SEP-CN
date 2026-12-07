@@ -33,12 +33,9 @@ static NM_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r#"(?i)^\s*<a\b[^>]*\bhref="index\.html#(note-[A-Za-z0-9_-]+)"[^>]*>\s*\d*\.?\s*</a>"#).unwrap()
 });
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
-static SUP_A_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?i)^\s*<a\b([^>]*)>\s*\d*\.?\s*</a>"#).unwrap());
-static ATTR_NAME_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?i)\bname="([^"]+)""#).unwrap());
-static ATTR_HREF_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?i)\bhref="([^"]+)""#).unwrap());
+static SUP_A_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)^\s*<a\b([^>]*)>\s*\d*\.?\s*</a>"#).unwrap());
+static ATTR_NAME_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\bname="([^"]+)""#).unwrap());
+static ATTR_HREF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\bhref="([^"]+)""#).unwrap());
 static ATTR_ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\bid="([^"]+)""#).unwrap());
 /// mark 段内出现 supplement 回链块的起点（`<p><a name/id=... href=...>`）。
 static SUP_START_RE: LazyLock<Regex> =
@@ -283,10 +280,7 @@ mod tests {
         let html = r#"<!-- BEGIN ARTICLE HTML --><div id="note-1"><p>main</p></div><p>
 <a href="content-mathematics.html#note-supp4-1" id="supp4-note1">1.</a> Godel note.</p><!-- END ARTICLE HTML -->"#;
         let defs = convert_notes(html, "x");
-        assert!(
-            defs.iter().any(|d| d.starts_with("[^note-supp4-note1]: ")),
-            "{defs:?}"
-        );
+        assert!(defs.iter().any(|d| d.starts_with("[^note-supp4-note1]: ")), "{defs:?}");
     }
 
     #[test]

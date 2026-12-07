@@ -689,7 +689,10 @@ mod tests {
     #[test]
     fn relative_ref_resolves_to_entry() {
         let got = resolve_ref("fig1.png", "abduction").unwrap();
-        assert_eq!((got.0, got.1.as_str(), got.2.as_str()), ("entry", "abduction", "fig1.png"));
+        assert_eq!(
+            (got.0, got.1.as_str(), got.2.as_str()),
+            ("entry", "abduction", "fig1.png")
+        );
     }
 
     #[test]
@@ -731,6 +734,9 @@ mod tests {
     #[test]
     fn double_slash_entry_path_resolves() {
         let got = resolve_ref("/entries/abduction//fig1.png", "abduction").unwrap();
-        assert_eq!((got.0, got.1.as_str(), got.2.as_str()), ("entry", "abduction", "fig1.png"));
+        assert_eq!(
+            (got.0, got.1.as_str(), got.2.as_str()),
+            ("entry", "abduction", "fig1.png")
+        );
     }
 }

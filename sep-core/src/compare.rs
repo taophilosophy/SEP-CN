@@ -524,12 +524,7 @@ fn compare_bundle(slug: &str, rec: &Value, bundle_dir: &Path) -> Vec<Value> {
     out
 }
 
-fn compare_slug(
-    root: &Path,
-    slug: &str,
-    new_html: Option<&str>,
-    bundle_dir: Option<&Path>,
-) -> (Value, i32) {
+fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Option<&Path>) -> (Value, i32) {
     if let Some(dir) = bundle_dir
         && !dir.is_dir()
     {
@@ -583,9 +578,7 @@ fn compare_slug(
     if let Some(pin) = &main
         && sha256_file(&tmp).as_deref() == Some(pin.as_str())
     {
-        let supplement_changes = bundle_dir
-            .map(|dir| compare_bundle(slug, rec, dir))
-            .unwrap_or_default();
+        let supplement_changes = bundle_dir.map(|dir| compare_bundle(slug, rec, dir)).unwrap_or_default();
         if !supplement_changes.is_empty() {
             return (
                 json!({
@@ -613,9 +606,7 @@ fn compare_slug(
     let new_secs = parse_sections(&new_text);
     let mut changes = diff_sections(&old_secs, &new_secs);
     map_zh(root, &mut changes, zh_doc);
-    let supplement_changes = bundle_dir
-        .map(|dir| compare_bundle(slug, rec, dir))
-        .unwrap_or_default();
+    let supplement_changes = bundle_dir.map(|dir| compare_bundle(slug, rec, dir)).unwrap_or_default();
     let main_changed = !changes.is_empty();
     let changed = main_changed || !supplement_changes.is_empty();
     let anchors: std::collections::HashSet<&str> = changes.iter().filter_map(|c| c["anchor"].as_str()).collect();
@@ -642,12 +633,7 @@ fn compare_slug(
 }
 
 /// CLI 入口：`sep compare <slug>... [--html PATH] [--bundle DIR]`。
-pub fn run(
-    root: &Path,
-    slugs: &[String],
-    html_path: Option<&str>,
-    bundle_path: Option<&str>,
-) -> Envelope {
+pub fn run(root: &Path, slugs: &[String], html_path: Option<&str>, bundle_path: Option<&str>) -> Envelope {
     if slugs.is_empty() {
         return Envelope::new("compare", EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_NO_SLUG", "至少给一个 slug")]);
@@ -782,9 +768,11 @@ mod tests {
 
         std::fs::write(dir.join("new-sup.html"), b"new").unwrap();
         let out_add = compare_bundle("goedel-incompleteness", &rec_ref, &dir);
-        assert!(out_add.iter().any(|v| {
-            v["path"] == "html/goedel-incompleteness/new-sup.html" && v["status"] == "added"
-        }));
+        assert!(
+            out_add
+                .iter()
+                .any(|v| { v["path"] == "html/goedel-incompleteness/new-sup.html" && v["status"] == "added" })
+        );
         std::fs::remove_dir_all(&dir).ok();
     }
 

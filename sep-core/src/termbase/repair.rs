@@ -6,7 +6,7 @@ use std::process::Command;
 
 use serde_json::json;
 
-use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 
 use super::extract;
 use super::render;
@@ -57,14 +57,12 @@ pub fn repair(root: &Path, kind_name: &str, dry_run: bool) -> Envelope {
         Ok(o) if o.status.success() => true,
         Ok(o) => {
             let msg = String::from_utf8_lossy(&o.stderr).trim().to_string();
-            return Envelope::new("termbase repair", EXIT_DATA_ERROR).with_errors(vec![
-                Diagnostic::error("E_GIT", format!("git checkout 失败：{msg}")),
-            ]);
+            return Envelope::new("termbase repair", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_GIT", format!("git checkout 失败：{msg}"))]);
         }
         Err(e) => {
-            return Envelope::new("termbase repair", EXIT_DATA_ERROR).with_errors(vec![
-                Diagnostic::error("E_GIT", format!("无法执行 git：{e}")),
-            ]);
+            return Envelope::new("termbase repair", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_GIT", format!("无法执行 git：{e}"))]);
         }
     };
 
@@ -80,10 +78,7 @@ pub fn repair(root: &Path, kind_name: &str, dry_run: bool) -> Envelope {
         "check": check.data,
     }));
     if !check_ok {
-        env = env.with_errors(vec![Diagnostic::error(
-            "E_TBX_INVALID",
-            "git 恢复后 check 仍失败",
-        )]);
+        env = env.with_errors(vec![Diagnostic::error("E_TBX_INVALID", "git 恢复后 check 仍失败")]);
     }
     env
 }
@@ -95,9 +90,10 @@ pub fn rebuild(root: &Path, kind_name: &str, dry_run: bool) -> Envelope {
     let rel = format!("baseline/termbase/{file}");
     let path = root.join(&rel);
     if !path.is_file() {
-        return Envelope::new("termbase rebuild", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_INPUT_MISSING", format!("缺 {}", path.display())),
-        ]);
+        return Envelope::new("termbase rebuild", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_INPUT_MISSING",
+            format!("缺 {}", path.display()),
+        )]);
     }
     if dry_run {
         return Envelope::new("termbase rebuild", EXIT_OK).with_data(json!({

@@ -7,9 +7,7 @@
 //! 幂等：已有 pass 跳过，本批已判 fail 的节点不重判（`--recheck` 显式重判）。
 //! 日期取 UTC（与 070 迁移各报告一致；Python 版取本地日期）。
 
-use crate::{
-    Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope, checks, journal, progress,
-};
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope, checks, journal, progress};
 use rayon::prelude::*;
 use serde_json::{Value, json};
 use std::fs;
@@ -41,29 +39,20 @@ fn eval_node(root: &Path, slug: &str, zh: &str, node: &str) -> (bool, Vec<&'stat
     let slugs = vec![slug.to_string()];
     let runs: Vec<(&str, Envelope)> = match node {
         "ex-04" => vec![
-            (
-                "en_integrity",
-                checks::en_integrity::run(root, false, &slugs),
-            ),
+            ("en_integrity", checks::en_integrity::run(root, false, &slugs)),
             (
                 "en_source_audit",
                 checks::en_source::run(root, false, false, false, &slugs),
             ),
         ],
         "rv-01" => vec![
-            (
-                "check_terms",
-                checks::terms::run(root, None, None, &docs, None),
-            ),
+            ("check_terms", checks::terms::run(root, None, None, &docs, None)),
             ("check_pairs", checks::pairs::run(root, false, true, &docs)),
             ("check_style", checks::style::run(root, &docs, false)),
         ],
         "rv-02" => vec![
             ("check_math_zh", checks::math_zh::run(root, &docs, false)),
-            (
-                "check_academic",
-                checks::academic::run(root, Some(&docs), false),
-            ),
+            ("check_academic", checks::academic::run(root, Some(&docs), false)),
             ("check_style", checks::style::run(root, &docs, false)),
         ],
         _ => vec![],
@@ -76,11 +65,7 @@ fn eval_node(root: &Path, slug: &str, zh: &str, node: &str) -> (bool, Vec<&'stat
                 .map(|d| d.message.clone())
                 .collect::<Vec<_>>()
                 .join("；");
-            return (
-                false,
-                gate,
-                format!("{name} 退出码 {}：{}", env.exit_code, msg),
-            );
+            return (false, gate, format!("{name} 退出码 {}：{}", env.exit_code, msg));
         }
     }
     // 全库判官按件归属（与 Python 的 check_quotes／check_tables_images 同视图）。
@@ -201,11 +186,13 @@ fn process(
     let mut stopped = false;
     for node in NODES {
         if has_pass(&events, node, reg) {
-            rec["nodes"][node] = json!({"status": "already-pass", "detail": "journal 已有该节点 pass（含本批次先行记账）"});
+            rec["nodes"][node] =
+                json!({"status": "already-pass", "detail": "journal 已有该节点 pass（含本批次先行记账）"});
             continue;
         }
         if has_batch_fail(&events, node, reg, &batch.date) && !recheck {
-            rec["nodes"][node] = json!({"status": "already-fail", "detail": "本批次已判 fail（修判官后重判须 --recheck）"});
+            rec["nodes"][node] =
+                json!({"status": "already-fail", "detail": "本批次已判 fail（修判官后重判须 --recheck）"});
             stopped = true;
             continue;
         }
@@ -353,7 +340,10 @@ pub fn run(
     let dir = root.join(LEDGER_DIR);
     let _ = fs::create_dir_all(&dir);
     let rel = format!("{LEDGER_DIR}/{ledger}");
-    let text = format!("{}\n", reindent_one(&serde_json::to_string_pretty(&out).unwrap_or_default()));
+    let text = format!(
+        "{}\n",
+        reindent_one(&serde_json::to_string_pretty(&out).unwrap_or_default())
+    );
     if let Err(err) = fs::write(dir.join(&ledger), &text) {
         return Envelope::new("task.backfill", EXIT_VIOLATION)
             .with_errors(vec![Diagnostic::error("E_LEDGER", err.to_string())]);
@@ -434,11 +424,7 @@ mod tests {
         assert_eq!(first["nodes"]["ex-04"]["status"], "fail");
         assert_eq!(first["nodes"]["rv-01"]["status"], "skipped-after-fail");
         let events = journal::read_events(&root, "a").unwrap();
-        assert!(
-            events
-                .iter()
-                .any(|e| e["type"] == "fail" && e["node"] == "ex-04")
-        );
+        assert!(events.iter().any(|e| e["type"] == "fail" && e["node"] == "ex-04"));
         // 同批次再跑：已判 fail 的节点不重判。
         let second = process(&root, "a", true, false, &batch, reg.as_ref());
         assert_eq!(second["nodes"]["ex-04"]["status"], "already-fail");

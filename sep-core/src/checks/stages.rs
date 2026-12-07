@@ -1314,7 +1314,11 @@ mod tests {
 
     #[test]
     fn repo_registry_validates_empty() {
-        assert!(validate_naming(&real_registry()).is_empty(), "{:?}", validate_naming(&real_registry()));
+        assert!(
+            validate_naming(&real_registry()).is_empty(),
+            "{:?}",
+            validate_naming(&real_registry())
+        );
     }
 
     #[test]

@@ -14,8 +14,7 @@ static CODE_PRE_RE: LazyLock<FancyRegex> =
 static SCRIPT_STYLE_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?is)<script\b[^>]*>.*?</script[^>]*>|<style\b[^>]*>.*?</style[^>]*>").unwrap());
 /// 数学公式（`$…$`／`$$…$$`）：公式里的 `](`、`**` 是 LaTeX 而非 Markdown 残留。
-static MATH_RE: LazyLock<FancyRegex> =
-    LazyLock::new(|| FancyRegex::new(r"(?s)\$\$.*?\$\$|\$[^$\n]+\$").unwrap());
+static MATH_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?s)\$\$.*?\$\$|\$[^$\n]+\$").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 
 fn text_of(path: &Path) -> String {

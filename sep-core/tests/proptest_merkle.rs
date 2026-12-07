@@ -13,8 +13,7 @@ fn config() -> ProptestConfig {
 }
 
 fn arb_hex() -> impl Strategy<Value = String> {
-    proptest::collection::vec(any::<u8>(), 32)
-        .prop_map(|b| b.iter().map(|x| format!("{x:02x}")).collect())
+    proptest::collection::vec(any::<u8>(), 32).prop_map(|b| b.iter().map(|x| format!("{x:02x}")).collect())
 }
 
 fn sha_hex(parts: &[&[u8]]) -> String {

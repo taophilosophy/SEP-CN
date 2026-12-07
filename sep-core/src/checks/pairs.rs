@@ -1075,10 +1075,7 @@ mod tests {
     fn heading_skip_rejected() {
         let mut issues = Vec::new();
         check_heading_number("x.md", "## 1. 一\n\n## 3. 三\n", None, &mut issues);
-        assert!(
-            issues.iter().any(|i| i.detail.contains("跳号")),
-            "{issues:?}"
-        );
+        assert!(issues.iter().any(|i| i.detail.contains("跳号")), "{issues:?}");
     }
 
     #[test]

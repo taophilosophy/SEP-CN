@@ -1019,9 +1019,7 @@ mod tests {
     }
 
     fn fixture(tag: &str) -> PathBuf {
-        let repo = Path::new(env!("CARGO_MANIFEST_DIR"))
-            .parent()
-            .unwrap_or(Path::new("."));
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap_or(Path::new("."));
         let src = repo.join("tools/tests/fixtures/check_academic");
         let root = std::env::temp_dir().join(format!("sep-academic-{}-{tag}", std::process::id()));
         let _ = fs::remove_dir_all(&root);

@@ -352,11 +352,7 @@ fn balanced_subsup(mut s: String, tag: &str) -> String {
     let mp = if tag == "sub" { &*SUB_MAP } else { &*SUP_MAP };
     let html_mode = supsub_html();
     let marker = if html_mode {
-        if tag == "sub" {
-            "\x16A%s\x16B"
-        } else {
-            "\x16C%s\x16D"
-        }
+        if tag == "sub" { "\x16A%s\x16B" } else { "\x16C%s\x16D" }
     } else if tag == "sub" {
         "_{%s}"
     } else {
@@ -531,10 +527,7 @@ fn local_entry_link(slug: &str) -> String {
 }
 
 fn valid_entry_slug(slug: &str) -> bool {
-    !slug.is_empty()
-        && slug
-            .chars()
-            .all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
+    !slug.is_empty() && slug.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
 }
 
 fn entry_slug_from_href(href: &str) -> Option<String> {
@@ -549,9 +542,7 @@ fn entry_slug_from_href(href: &str) -> Option<String> {
 
 fn entry_slug_from_absolute(href: &str) -> Option<String> {
     let no_frag = href.split('#').next().unwrap_or(href);
-    if !(no_frag.starts_with("https://plato.stanford.edu/")
-        || no_frag.starts_with("http://plato.stanford.edu/"))
-    {
+    if !(no_frag.starts_with("https://plato.stanford.edu/") || no_frag.starts_with("http://plato.stanford.edu/")) {
         return None;
     }
     let pos = no_frag.find("/entries/")?;

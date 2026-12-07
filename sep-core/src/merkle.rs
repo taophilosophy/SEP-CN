@@ -12,7 +12,7 @@ use rayon::prelude::*;
 use serde_json::json;
 use sha2::{Digest, Sha256};
 
-use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 
 pub const SCHEMA: &str = "sep-cn-merkle/1";
 
@@ -160,15 +160,16 @@ fn set_root(rows: &[(String, String, u64)]) -> String {
 
 pub fn build(root: &Path, dirs: &[String], form: &str, out: Option<&str>) -> Envelope {
     if !matches!(form, "tree" | "flat" | "set") {
-        return Envelope::new("merkle build", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_FORM", format!("--form 只接受 tree／flat／set，收到 {form}")),
-        ]);
+        return Envelope::new("merkle build", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_FORM",
+            format!("--form 只接受 tree／flat／set，收到 {form}"),
+        )]);
     }
     let files = match collect(root, dirs) {
         Ok(v) => v,
         Err(e) => {
             return Envelope::new("merkle build", EXIT_INPUT_MISSING)
-                .with_errors(vec![Diagnostic::error("E_INPUT_MISSING", e)])
+                .with_errors(vec![Diagnostic::error("E_INPUT_MISSING", e)]);
         }
     };
     let rows: Vec<(String, String, u64)> = files
@@ -184,9 +185,8 @@ pub fn build(root: &Path, dirs: &[String], form: &str, out: Option<&str>) -> Env
             .filter(|(_, sha, _)| sha.starts_with("ERR:"))
             .map(|(p, _, _)| p.clone())
             .collect();
-        return Envelope::new("merkle build", EXIT_DATA_ERROR).with_errors(vec![
-            Diagnostic::error("E_READ", format!("读取失败：{bad:?}")),
-        ]);
+        return Envelope::new("merkle build", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_READ", format!("读取失败：{bad:?}"))]);
     }
     let hashes: Vec<String> = rows.iter().map(|(_, sha, _)| sha.clone()).collect();
     let (root_hash, promoted) = match form {
@@ -210,24 +210,23 @@ pub fn build(root: &Path, dirs: &[String], form: &str, out: Option<&str>) -> Env
     let mut written = String::new();
     if let Some(o) = out {
         if o.contains("..") {
-            return Envelope::new("merkle build", EXIT_INPUT_MISSING).with_errors(vec![
-                Diagnostic::error("E_PATH", "--out 不得含 .."),
-            ]);
+            return Envelope::new("merkle build", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_PATH", "--out 不得含 ..")]);
         }
         let dest = root.join(o);
         if !dest.starts_with(root) {
-            return Envelope::new("merkle build", EXIT_INPUT_MISSING).with_errors(vec![
-                Diagnostic::error("E_PATH", "--out 越出仓库根"),
-            ]);
+            return Envelope::new("merkle build", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_PATH", "--out 越出仓库根")]);
         }
         if let Some(parent) = dest.parent() {
             let _ = fs::create_dir_all(parent);
         }
         let text = serde_json::to_string_pretty(&manifest).unwrap_or_default() + "\n";
         if let Err(e) = fs::write(&dest, text) {
-            return Envelope::new("merkle build", EXIT_DATA_ERROR).with_errors(vec![
-                Diagnostic::error("E_WRITE", format!("写入 {} 失败：{e}", dest.display())),
-            ]);
+            return Envelope::new("merkle build", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("写入 {} 失败：{e}", dest.display()),
+            )]);
         }
         written = o.to_string();
     }
@@ -244,24 +243,24 @@ pub fn build(root: &Path, dirs: &[String], form: &str, out: Option<&str>) -> Env
 
 pub fn verify(root: &Path, manifest_path: &str) -> Envelope {
     if manifest_path.contains("..") {
-        return Envelope::new("merkle verify", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_PATH", "--manifest 不得含 .."),
-        ]);
+        return Envelope::new("merkle verify", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_PATH", "--manifest 不得含 ..")]);
     }
     let path = root.join(manifest_path);
     let text = match fs::read_to_string(&path) {
         Ok(t) => t,
         Err(e) => {
-            return Envelope::new("merkle verify", EXIT_INPUT_MISSING).with_errors(vec![
-                Diagnostic::error("E_INPUT_MISSING", format!("读 {} 失败：{e}", path.display())),
-            ])
+            return Envelope::new("merkle verify", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_INPUT_MISSING",
+                format!("读 {} 失败：{e}", path.display()),
+            )]);
         }
     };
     let v: serde_json::Value = match serde_json::from_str(&text) {
         Ok(v) => v,
         Err(e) => {
             return Envelope::new("merkle verify", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_MANIFEST", format!("manifest 解析失败：{e}"))])
+                .with_errors(vec![Diagnostic::error("E_MANIFEST", format!("manifest 解析失败：{e}"))]);
         }
     };
     let form = v["form"].as_str().unwrap_or("tree");

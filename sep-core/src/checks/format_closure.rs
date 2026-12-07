@@ -12,9 +12,8 @@ static ENTITY_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^&(?:amp|lt|gt|quot|apos|#\d+|#x[0-9A-Fa-f]+);").unwrap());
 // 行内公式里出现 HTML 标签，说明 Markdown 已把 `_`／`*`／`[` 等当强调或链接拆坏公式
 // （2026-12-07 已修构建器；旧 en 镜像重转前仍会命中）。
-static MATH_HTML_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"\$[^$\n]*<(?:sup|sub|em|strong)\b[^$\n]*\$").unwrap()
-});
+static MATH_HTML_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\$[^$\n]*<(?:sup|sub|em|strong)\b[^$\n]*\$").unwrap());
 
 fn issue(path: &str, line: usize, rule: &str, detail: &str) -> Value {
     json!({"path": path, "line": line, "rule": rule, "detail": detail})
@@ -76,7 +75,12 @@ fn check_text(text: &str, path: &str) -> Vec<Value> {
             math_open = !math_open;
         }
         if MATH_HTML_RE.is_match(line) {
-            issues.push(issue(path, i, "math-html", "行内公式含 HTML 标签（Markdown 已拆坏公式）"));
+            issues.push(issue(
+                path,
+                i,
+                "math-html",
+                "行内公式含 HTML 标签（Markdown 已拆坏公式）",
+            ));
         }
         for (pos, _) in line.match_indices('&') {
             if !ENTITY_RE.is_match(&line[pos..]) {

@@ -741,9 +741,7 @@ pub fn advance(
         return Err(TaskError::usage("actor 必填（写入路径追责字段）"));
     }
     if evidence.trim().is_empty() {
-        return Err(TaskError::usage(
-            "evidence 必填（FR-017：哈希/diff/对照记录/检查输出）",
-        ));
+        return Err(TaskError::usage("evidence 必填（FR-017：哈希/diff/对照记录/检查输出）"));
     }
     if unblock {
         task["blockers"] = json!([]);
@@ -1118,11 +1116,7 @@ fn find_zh_doc(ctx: &Ctx, slug: &str, title_en: Option<&str>) -> Option<String> 
     }
     let pattern = format!(
         r"\b{}\b",
-        words
-            .iter()
-            .map(|w| regex::escape(w))
-            .collect::<Vec<_>>()
-            .join(r"\s+")
+        words.iter().map(|w| regex::escape(w)).collect::<Vec<_>>().join(r"\s+")
     );
     let phrase = regex::Regex::new(&pattern).ok()?;
     let mut hits: Vec<String> = Vec::new();

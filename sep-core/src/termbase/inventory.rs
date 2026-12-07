@@ -4,7 +4,7 @@ use std::path::Path;
 
 use serde_json::json;
 
-use crate::{Diagnostic, Envelope, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 
 /// 基线必有的两份 TBX。
 const REQUIRED: [&str; 2] = ["terms.tbx", "persons.tbx"];
@@ -34,10 +34,7 @@ pub fn run(root: &Path, inventory: bool, limits: bool) -> Envelope {
                         .filter_map(|x| x["file"].as_str().map(str::to_string))
                         .collect();
                     if names.is_empty() {
-                        errors.push(Diagnostic::error(
-                            "E_TBX_INVENTORY",
-                            "manifest.json 无 volumes[].file",
-                        ));
+                        errors.push(Diagnostic::error("E_TBX_INVENTORY", "manifest.json 无 volumes[].file"));
                     } else {
                         declared = names.clone();
                         required = names;

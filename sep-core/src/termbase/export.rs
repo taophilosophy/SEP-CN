@@ -9,9 +9,9 @@ use std::path::Path;
 use serde_json::json;
 use sha2::{Digest, Sha256};
 
-use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 
-use super::tbx::{self, descrip_lines, escape, sorted, HeaderCounts, Kind, Record, NS, SORT_PROFILE};
+use super::tbx::{self, HeaderCounts, Kind, NS, Record, SORT_PROFILE, descrip_lines, escape, sorted};
 
 fn dca_text(kind: Kind, records: &[Record], counts: &HeaderCounts) -> String {
     let mut out = String::new();
@@ -29,10 +29,7 @@ fn dca_text(kind: Kind, records: &[Record], counts: &HeaderCounts) -> String {
         "    <encodingDesc><p>{}</p></encodingDesc>\n",
         escape(&counts.line())
     ));
-    out.push_str(&format!(
-        "    <descrip type=\"profile\">{}</descrip>\n",
-        kind.profile()
-    ));
+    out.push_str(&format!("    <descrip type=\"profile\">{}</descrip>\n", kind.profile()));
     out.push_str(&format!(
         "    <descrip type=\"profileVersion\">{}</descrip>\n",
         kind.profile_version()
@@ -84,34 +81,34 @@ fn sha256_hex(text: &str) -> String {
 
 pub fn run(root: &Path, kind_name: &str, style: &str, out: Option<&str>, check: bool) -> Envelope {
     if style != "dca" {
-        return Envelope::new("termbase export", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_STYLE", format!("--style 只接受 dca，收到 {style}")),
-        ]);
+        return Envelope::new("termbase export", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_STYLE",
+            format!("--style 只接受 dca，收到 {style}"),
+        )]);
     }
     let kind = match kind_name {
         "terms" => Kind::Terms,
         "persons" => Kind::Persons,
         "quotations" => Kind::Quotations,
         other => {
-            return Envelope::new("termbase export", EXIT_INPUT_MISSING).with_errors(vec![
-                Diagnostic::error(
-                    "E_KIND",
-                    format!("--kind 只接受 terms／persons／quotations，收到 {other}"),
-                ),
-            ])
+            return Envelope::new("termbase export", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_KIND",
+                format!("--kind 只接受 terms／persons／quotations，收到 {other}"),
+            )]);
         }
     };
     let path = root.join("baseline/termbase").join(kind.file_name());
     if !path.is_file() {
-        return Envelope::new("termbase export", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_INPUT_MISSING", format!("缺 {}", path.display())),
-        ]);
+        return Envelope::new("termbase export", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_INPUT_MISSING",
+            format!("缺 {}", path.display()),
+        )]);
     }
     let parsed = match tbx::parse(&path) {
         Ok(v) => v,
         Err(e) => {
             return Envelope::new("termbase export", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_DATA_ERROR", e)])
+                .with_errors(vec![Diagnostic::error("E_DATA_ERROR", e)]);
         }
     };
 
