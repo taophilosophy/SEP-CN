@@ -16,6 +16,9 @@ import unittest
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SCRIPT = os.path.join(REPO, "tools", "check_summary.py")
+sys.path.insert(0, REPO)
+
+from tools.tests.contained_io import write_text  # noqa: E402
 
 
 def run(root, *args):
@@ -36,8 +39,7 @@ class HeaderConsistencyTest(unittest.TestCase):
     def write(self, rel, text):
         full = os.path.join(self.root, rel)
         os.makedirs(os.path.dirname(full) or self.root, exist_ok=True)
-        with open(full, "w", encoding="utf-8", newline="") as f:
-            f.write(text)
+        write_text(full, text, self.root, newline="")
 
     def summary(self, *lines):
         self.write("zh/SUMMARY.md", "# Table of contents\n\n" + "\n".join(lines) + "\n")
@@ -90,8 +92,11 @@ class AliasFragmentTest(unittest.TestCase):
         os.makedirs(os.path.join(self.root, "tools"))
         shutil.copy(SCRIPT, os.path.join(self.root, "tools", "check_summary.py"))
         os.makedirs(os.path.join(self.root, "baseline"))
-        with open(os.path.join(self.root, "baseline", "entries.json"), "w", encoding="utf-8") as f:
-            json.dump({"entries": [{"slug": "biology-experiment", "title": "Experiment in Biology"}]}, f)
+        write_text(
+            os.path.join(self.root, "baseline", "entries.json"),
+            json.dumps({"entries": [{"slug": "biology-experiment", "title": "Experiment in Biology"}]}),
+            self.root,
+        )
 
     def tearDown(self):
         self._tmp.cleanup()
@@ -99,8 +104,7 @@ class AliasFragmentTest(unittest.TestCase):
     def write(self, rel, text):
         full = os.path.join(self.root, rel)
         os.makedirs(os.path.dirname(full) or self.root, exist_ok=True)
-        with open(full, "w", encoding="utf-8", newline="") as f:
-            f.write(text)
+        write_text(full, text, self.root, newline="")
 
     def test_dangling_fragment_is_hard_error(self):
         # ADR-0060 起别名行是不带链接的标签行；带链接的行按正式条目解析、不进别名门

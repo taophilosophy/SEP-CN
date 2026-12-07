@@ -13,6 +13,7 @@ from contextlib import redirect_stdout
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import term_harvest
+from tools.tests.contained_io import write_text  # noqa: E402
 
 DOC1 = """# Test Entry
 
@@ -37,8 +38,8 @@ class TermHarvestTests(unittest.TestCase):
         self.tmp = tempfile.mkdtemp(prefix="harvest_test_")
         self.corpus = os.path.join(self.tmp, "corpus", "a")
         os.makedirs(self.corpus)
-        open(os.path.join(self.corpus, "doc-one.md"), "w", encoding="utf-8").write(DOC1)
-        open(os.path.join(self.corpus, "doc-two.md"), "w", encoding="utf-8").write(DOC2)
+        write_text(os.path.join(self.corpus, "doc-one.md"), DOC1, self.tmp)
+        write_text(os.path.join(self.corpus, "doc-two.md"), DOC2, self.tmp)
         self.pool = os.path.join(self.tmp, "pool.json")
         self.cache = os.path.join(self.tmp, "cache")
 
@@ -89,11 +90,13 @@ class TermHarvestTests(unittest.TestCase):
     def test_arabic_names_and_folding(self):
         # ADR-0013：阿位专名路由 + 变音符折叠归并（虚构名避开真实登记差集）
         doc = os.path.join(self.corpus, "doc-arabic.md")
-        open(doc, "w", encoding="utf-8").write(
+        write_text(
+            doc,
             "Fakhr al-Qūx al-Zâhir and Ibn Quxâz both wrote on kalam. "
             "Ikhwān al-Quxāʾ compiled the epistles. Al-Qûxbârî met "
             "al-Quxbari in thought. Ibn Quxâz reappears here. "
-            "Abu Nasr al-Quxbari agrees."
+            "Abu Nasr al-Quxbari agrees.",
+            self.tmp,
         )
         code, out = self.run_harvest("--letter", "a")
         self.assertEqual(code, 0)
@@ -118,14 +121,16 @@ class TermHarvestTests(unittest.TestCase):
         doc = os.path.join(self.corpus, "doc-noise.md")
         # 泛词（单字 quoted / 通用搭配 phrase / cjk 虚词 / 结构标题 topic /
         # 数学残渣 / 书目残片）全部不得入池；真术语对照须入池。
-        open(doc, "w", encoding="utf-8").write(
+        write_text(
+            doc,
             "The reader says “good” and “true” and “yes” throughout.\n"
             "It takes place too much; this makes sense in many cases.\n"
             "之乎者也矣焉哉\n"
             "## Introduction\n"
             "## Further Reading\n"
             "$$x \\rightarrow \\cdot$$ inline math\n"
-            "Thābit b. For wrote nothing. Zorpian mereology matters.\n"
+            "Thābit b. For wrote nothing. Zorpian mereology matters.\n",
+            self.tmp,
         )
         code, out = self.run_harvest("--letter", "a")
         self.assertEqual(code, 0)
