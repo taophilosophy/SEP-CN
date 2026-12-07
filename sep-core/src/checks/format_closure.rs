@@ -10,6 +10,11 @@ static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(#{1,6})\s+\
 static TABLE_SEP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^:?-+:?$").unwrap());
 static ENTITY_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^&(?:amp|lt|gt|quot|apos|#\d+|#x[0-9A-Fa-f]+);").unwrap());
+// 行内公式里出现 HTML 标签，说明 Markdown 已把 `_`／`*`／`[` 等当强调或链接拆坏公式
+// （2026-12-07 已修构建器；旧 en 镜像重转前仍会命中）。
+static MATH_HTML_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"\$[^$\n]*<(?:sup|sub|em|strong)\b[^$\n]*\$").unwrap()
+});
 
 fn issue(path: &str, line: usize, rule: &str, detail: &str) -> Value {
     json!({"path": path, "line": line, "rule": rule, "detail": detail})
@@ -70,6 +75,9 @@ fn check_text(text: &str, path: &str) -> Vec<Value> {
         if line.matches('$').count() % 2 == 1 {
             math_open = !math_open;
         }
+        if MATH_HTML_RE.is_match(line) {
+            issues.push(issue(path, i, "math-html", "行内公式含 HTML 标签（Markdown 已拆坏公式）"));
+        }
         for (pos, _) in line.match_indices('&') {
             if !ENTITY_RE.is_match(&line[pos..]) {
                 issues.push(issue(path, i, "html-entity", "未转义 &"));
@@ -82,6 +90,13 @@ fn check_text(text: &str, path: &str) -> Vec<Value> {
     }
     if math_open {
         issues.push(issue(path, lines.len(), "math-delim", "行内 $ 定界符未闭合"));
+    }
+    // `\(`／`\)`、`\[`／`\]` 是 SEP 公式的主要形态，配对数量必须相等。
+    if text.matches("\\(").count() != text.matches("\\)").count() {
+        issues.push(issue(path, lines.len(), "math-paren", "\\( 与 \\) 数量不等"));
+    }
+    if text.matches("\\[").count() != text.matches("\\]").count() {
+        issues.push(issue(path, lines.len(), "math-bracket", "\\[ 与 \\] 数量不等"));
     }
     if !text.is_empty() && !text.ends_with('\n') {
         issues.push(issue(path, lines.len(), "final-newline", "文件末缺换行"));
@@ -155,6 +170,19 @@ mod tests {
     fn unclosed_math() {
         let issues = check_text("$ x\n", "x.md");
         assert!(issues.iter().any(|i| i["rule"] == "math-delim"));
+    }
+
+    #[test]
+    fn math_html_and_delimiters() {
+        let issues = check_text("公式 $x<sup>2</sup>$ 与 \\(y\n", "x.md");
+        assert!(issues.iter().any(|i| i["rule"] == "math-html"), "{issues:?}");
+        assert!(issues.iter().any(|i| i["rule"] == "math-paren"), "{issues:?}");
+    }
+
+    #[test]
+    fn clean_math_passes() {
+        let issues = check_text("公式 $x_{1}$ 与 \\(y^{2}\\) 及 \\[z\\]\n", "x.md");
+        assert!(issues.is_empty(), "{issues:?}");
     }
 
     #[test]
