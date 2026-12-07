@@ -28,6 +28,7 @@ import os
 import re
 import sys
 from datetime import datetime, timezone
+from pathlib import Path
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:
@@ -174,8 +175,8 @@ def ingest(in_path, map_path=None):
     """浏览器批次结果 → 凭证 JSON（按 row_key 归并，覆盖写）。"""
     from tools import cnki_query
 
-    in_path = str(readable_path(in_path))
-    batch = json.load(open(in_path, encoding="utf-8"))
+    in_path = readable_path(in_path)
+    batch = json.loads(in_path.read_text(encoding="utf-8"))
     results = batch.get("results") if isinstance(batch, dict) else batch
     if not isinstance(results, list):
         print("输入须为 {results:[...]} 或 [...]（浏览器批次结果）")
@@ -275,7 +276,9 @@ def main(argv=None):
             unverified = True
         i += 1
     if in_path:
-        return ingest(in_path, map_path)
+        target = Path(in_path).resolve()
+        target.relative_to(Path(ROOT).resolve())
+        return ingest(str(target), map_path)
     if out_path:
         return emit(out_path, pool, letter=letter, table=table, unverified=unverified)
     print(__doc__)
