@@ -2,7 +2,7 @@
 
 > （《japanese-aesthetics》词条补充材料，源：plato.stanford.edu/entries/japanese-aesthetics/tokyo-story.html）
 
-#### 《日本美学》补充材料
+## 《日本美学》补充材料
 
 ## 《东京物语》剧照序列大图
 

@@ -32,25 +32,25 @@ Pratt 最初关于程序的动态逻辑是一种 **一阶** 模态逻辑。**命
 
 命题动态逻辑（PDL）旨在表示并推理程序的命题性质。其语法建立在两组符号之上：原子公式的可数集 $\Phi_0$ 与原子程序的可数集 $\Pi_0$。在此基础上的复合公式与复合程序定义如下。
 
-- 每个原子公式都是公式。
-- $0$（“假”）是公式。
-- 若 $A$ 是公式，则 $\lnot A$（“非 $A$”）是公式。
-- 若 $A$ 与 $B$ 是公式，则 $(A\lor B)$（“$A$ 或 $B$”）是公式。
-- 若 *α* 是程序且 *A* 是公式，则 $[\alpha]A$（“从当前状态出发执行 *α*，每一次都到达 $A$ 为真的状态”）是公式。
-- 每个原子程序都是程序。
-- 若 *α* 与 *β* 是程序，则 $(\alpha;\beta)$（“先做 *α*，再做 *β*”）是程序。
-- 若 *α* 与 *β* 是程序，则 $(\alpha\cup\beta)$（“非确定地做 *α* 或 *β*”）是程序。
-- 若 *α* 是程序，则 $\alpha^*$（“重复 *α* 有限但非确定的次数”）是程序。
-- 若 $A$ 是公式，则 $A?$（“若 $A$ 为真则继续，否则失败”）是程序。
+* 每个原子公式都是公式。
+* $0$（“假”）是公式。
+* 若 $A$ 是公式，则 $\lnot A$（“非 $A$”）是公式。
+* 若 $A$ 与 $B$ 是公式，则 $(A\lor B)$（“$A$ 或 $B$”）是公式。
+* 若 *α* 是程序且 *A* 是公式，则 $[\alpha]A$（“从当前状态出发执行 *α*，每一次都到达 $A$ 为真的状态”）是公式。
+* 每个原子程序都是程序。
+* 若 *α* 与 *β* 是程序，则 $(\alpha;\beta)$（“先做 *α*，再做 *β*”）是程序。
+* 若 *α* 与 *β* 是程序，则 $(\alpha\cup\beta)$（“非确定地做 *α* 或 *β*”）是程序。
+* 若 *α* 是程序，则 $\alpha^*$（“重复 *α* 有限但非确定的次数”）是程序。
+* 若 $A$ 是公式，则 $A?$（“若 $A$ 为真则继续，否则失败”）是程序。
 
 其余布尔联结词 $1$、$\land$、$\to$ 与 $\leftrightarrow$ 按标准方式用作缩写。此外，如同模态逻辑，我们把 $\lnot[\alpha]\lnot A$ 缩写为 $\langle\alpha\rangle A$（“从当前状态出发执行 *α*，某一次会到达 $A$ 为真的状态”）。我们写 $\alpha^n$ 表示 $\alpha;\ldots ;\alpha$，其中 *α* 出现 $n$ 次。更形式地说：
 
-- $\alpha^0 := 1?$
-- $\alpha^{n+1} := \alpha;\alpha^n$
+* $\alpha^0 := 1?$
+* $\alpha^{n+1} := \alpha;\alpha^n$
 
 又有：
 
-- $\alpha^+ := \alpha;\alpha^*$
+* $\alpha^+ := \alpha;\alpha^*$
 
 常用于表示无界但至少发生一次的迭代。最后，我们采用省略括号的标准规则。
 
@@ -58,14 +58,14 @@ Pratt 最初关于程序的动态逻辑是一种 **一阶** 模态逻辑。**命
 
 直观地说，映射 $R$ 给每个原子程序 $\pi\in\Pi_0$ 指派 $W$ 上的某个二元关系 $R(\pi)$，其意图是：$xR(\pi)y$ 当且仅当存在 *π* 从 $x$ 出发、导向 $y$ 的一次执行；而映射 $V$ 给每个原子公式 $p\in\Phi_0$ 指派 $W$ 的某个子集 $V(p)$，其意图是：$x \in V(p)$ 当且仅当 $p$ 在状态 $x$ 中为真。鉴于我们对 $0$、$\lnot A$、$A\lor B$、$[\alpha]A$、$\alpha;\beta$、$\alpha\cup\beta$、$\alpha^*$ 与 $A?$ 的读法，显然 $R$ 与 $V$ 必须按如下方式归纳扩展，以为复合程序与公式提供预期意义：
 
-- $xR(\alpha;\beta)y$ 当且仅当存在世界 $z$，使得 $xR(\alpha)z$ 且 $zR(\beta)y$
-- $xR(\alpha\cup\beta)y$ 当且仅当 $xR(\alpha)y$ 或 $xR(\beta)y$
-- $xR(\alpha^*)y$ 当且仅当存在非负整数 $n$，且存在状态序列 $z_0, \ldots, z_n$，使得 $z_0 = x$、$z_n = y$，并且对所有 $k = 1 \ldots n$ 都有 $z_{k-1}R(\alpha)z_k$
-- $xR(A?)y$ 当且仅当 $x = y$ 且 $y \in V(A)$
-- $V(0) = \emptyset$
-- $V(\lnot A) = W \setminus V(A)$
-- $V(A\lor B) = V(A) \cup V(B)$
-- $V([\alpha]A) = \{x \mid \text{对所有世界 } y，\text{若 } xR(\alpha)y \text{ 则 } y \in V(A)\}$
+* $xR(\alpha;\beta)y$ 当且仅当存在世界 $z$，使得 $xR(\alpha)z$ 且 $zR(\beta)y$
+* $xR(\alpha\cup\beta)y$ 当且仅当 $xR(\alpha)y$ 或 $xR(\beta)y$
+* $xR(\alpha^*)y$ 当且仅当存在非负整数 $n$，且存在状态序列 $z_0, \ldots, z_n$，使得 $z_0 = x$、$z_n = y$，并且对所有 $k = 1 \ldots n$ 都有 $z_{k-1}R(\alpha)z_k$
+* $xR(A?)y$ 当且仅当 $x = y$ 且 $y \in V(A)$
+* $V(0) = \emptyset$
+* $V(\lnot A) = W \setminus V(A)$
+* $V(A\lor B) = V(A) \cup V(B)$
+* $V([\alpha]A) = \{x \mid \text{对所有世界 } y，\text{若 } xR(\alpha)y \text{ 则 } y \in V(A)\}$
 
 若 $x \in V(A)$，则称 $A$ 在 $M$ 中的状态 $x$ 处被满足，或记作 $M, x$ sat $A$。
 
@@ -77,14 +77,14 @@ Pratt 最初关于程序的动态逻辑是一种 **一阶** 模态逻辑。**命
 
 称上图中左侧的标记转移系统为 $M$，右侧的标记转移系统为 $M'$。形式地定义，我们有 $M = (W, R, V)$，其中 $W = \{x_1,x_2\}$、$R(\pi_1) = \{(x_1,x_1)\}$、$R(\pi_2) = \{(x_1,x_2)\}$、$V(p) = \{x_1\}$、$V(q) = \{x_2\}$；并且我们有 $M' = (W',R',V')$，其中 $W' = \{y_1, y_2, y_3, y_4\}$、$R'(\pi_1) = \{(y_1, y_2), (y_2, y_2)\}$、$R'(\pi_2) = \{(y_1, y_3), (y_2, y_4)\}$、$V'(p) = \{y_1, y_2\}$、$V'(q) = \{y_3, y_4\}$。例如，我们有：
 
-- $M,x_1$ sat $p$
-- $M,x_2$ sat $q$
-- $M,x_1$ sat $\langle \pi_1 \rangle p \land \langle \pi_2 \rangle q$
-- $M,x_1$ sat $[\pi_1]p \land [\pi^*_1]p$
-- $M',y_1$ sat $\langle \pi^*_1;\pi_2\rangle q$
-- $M',y_2$ sat $[\pi^*_1] p$
-- $M',y_1$ sat $[\pi_1 \cup \pi_2] (p \lor q)$
-- $M',y_3$ sat $[\pi_1 \cup \pi_2] 0$
+* $M,x_1$ sat $p$
+* $M,x_2$ sat $q$
+* $M,x_1$ sat $\langle \pi_1 \rangle p \land \langle \pi_2 \rangle q$
+* $M,x_1$ sat $[\pi_1]p \land [\pi^*_1]p$
+* $M',y_1$ sat $\langle \pi^*_1;\pi_2\rangle q$
+* $M',y_2$ sat $[\pi^*_1] p$
+* $M',y_1$ sat $[\pi_1 \cup \pi_2] (p \lor q)$
+* $M',y_3$ sat $[\pi_1 \cup \pi_2] 0$
 
 现在考虑一个公式 $A$。若对所有世界 $x$ 都有 $x \in V(A)$，则称 $A$ 在 $M$ 中有效，或称 $M$ 是 $A$ 的模型，或记作“$M \models A$”。若对所有模型 $M$ 都有 $M \models A$，则称 $A$ 有效，或记作“$\models A$”。若存在世界 $x$ 使得 $x \in V(A)$，则称 $A$ 在 $M$ 中可满足，或称 $M$ 满足 $A$，或记作“$M$ sat $A$”。若存在模型 $M$ 使得 $M$ sat $A$，则称 $A$ 可满足，或记作“sat $A$”。特别地，有：
 
@@ -102,16 +102,16 @@ $\langle\alpha ; \beta\rangle A \leftrightarrow \langle\alpha\rangle\langle\beta
 
 给定两个 LTS，人们可以追问它们是否满足相同的公式。互模拟这一概念已成为克里普克模型与标记转移系统之等价性的标准量度。LTS $M = (W,R,V)$ 与 $M' = (W',R',V')$ 之间的 **互模拟** 是它们状态集之间的一个二元关系 $Z$，使得对 $W$ 中的所有世界 $x$ 与 $W'$ 中的所有世界 $x'$，若 $xZx'$，则：
 
-- 对所有原子公式 $p\in \Phi_0$，有 $x\in V(p)$ 当且仅当 $x' \in V'(p)$；
-- 对所有原子程序 $\pi \in \Pi_0$ 与所有世界 $y \in W$，若 $x R(\pi)y$，则存在世界 $y' \in W'$，使得 $yZy'$ 且 $x' R'(\pi)y'$；
-- 对所有原子程序 $\pi \in \Pi_0$ 与所有世界 $y' \in W'$，若 $x' R'(\pi)y'$，则存在世界 $y \in W$，使得 $yZy'$ 且 $x R(\pi)y$。
+* 对所有原子公式 $p\in \Phi_0$，有 $x\in V(p)$ 当且仅当 $x' \in V'(p)$；
+* 对所有原子程序 $\pi \in \Pi_0$ 与所有世界 $y \in W$，若 $x R(\pi)y$，则存在世界 $y' \in W'$，使得 $yZy'$ 且 $x' R'(\pi)y'$；
+* 对所有原子程序 $\pi \in \Pi_0$ 与所有世界 $y' \in W'$，若 $x' R'(\pi)y'$，则存在世界 $y \in W$，使得 $yZy'$ 且 $x R(\pi)y$。
 
 若两个 LTS 之间存在互模拟，则称它们是 **互模拟的**。
 
 事实是：在两个互模拟的 LTS $M = (W,R,V)$ 与 $M' = (W',R',V')$ 中，对 $W$ 中的所有世界 $x$ 与 $W'$ 中的所有世界 $x'$，若 $xZx'$，则对所有 PDL 公式 $A$，有 $x \in V(A)$ 当且仅当 $x' \in V'(A)$。因此，当两个 LTS 按上述互模拟定义互模拟时，若 $xZx'$，则：
 
-- 对所有程序 *α* 与所有世界 $y \in W$，若 $x R(\alpha)y$，则存在世界 $y' \in W'$，使得 $yZy'$ 且 $x' R'(\alpha)y'$；
-- 对所有程序 *α* 与所有世界 $y' \in W'$，若 $x' R'(\alpha)y'$，则存在世界 $y \in W$，使得 $yZy'$ 且 $x R(\alpha)y$。
+* 对所有程序 *α* 与所有世界 $y \in W$，若 $x R(\alpha)y$，则存在世界 $y' \in W'$，使得 $yZy'$ 且 $x' R'(\alpha)y'$；
+* 对所有程序 *α* 与所有世界 $y' \in W'$，若 $x' R'(\alpha)y'$，则存在世界 $y \in W$，使得 $yZy'$ 且 $x R(\alpha)y$。
 
 因此，人们只需考察原子程序，就能比较两个 LTS 的行为，并可靠地推断这些 LTS 即便在复合程序上的比较行为。我们称 PDL 的程序构造 **对互模拟安全**。关于对互模拟安全的程序构造的精确刻画，见 Van Benthem [1998]。
 
@@ -170,7 +170,7 @@ $A \land [\alpha^*](A \rightarrow [\alpha]A) \rightarrow [\alpha^*]A$
 我们首先证明，(I) 是基于 (A1)、(A2)、(A3)、(A4) 与 (A5) 的证明系统的一条派生规则：
 
 | 1. | $A \rightarrow [\alpha]A$ | 前提 |
-| --- | --- | --- |
+| -- | ------------------------- | ---- |
 | 2. | $[\alpha^*](A \rightarrow [\alpha]A)$ | 由 1 用（N） |
 | 3. | $A \land [\alpha^*](A \rightarrow [\alpha]A) \rightarrow [\alpha^*]A$ | 公理图式（A5） |
 | 4. | $[\alpha^*](A \rightarrow [\alpha]A) \rightarrow (A \rightarrow [\alpha^*]A)$ | 由 3 用命题推理 |
@@ -179,7 +179,7 @@ $A \land [\alpha^*](A \rightarrow [\alpha]A) \rightarrow [\alpha^*]A$
 我们接下来证明 (A5) 是 $\vdash$-可推演的：
 
 | 1. | $[\alpha^*](A \rightarrow [\alpha]A)\ \leftrightarrow\ $ $(A \rightarrow [\alpha]A) \land [\alpha][\alpha^*](A \rightarrow [\alpha]A)$ | 公理图式（A3） |
-| --- | --- | --- |
+| -- | -------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
 | 2. | $A \land [\alpha^*](A \rightarrow [\alpha]A)\ \rightarrow\ $ $[\alpha](A \land [\alpha^*](A \rightarrow [\alpha]A))$ | 由 1 用命题推理与 $[\alpha]$ 对 $\land$ 的分配性 |
 | 3. | $A \land [\alpha^*](A \rightarrow [\alpha]A)\ \rightarrow\ $ $[\alpha^*](A \land [\alpha^*](A \rightarrow [\alpha]A))$ | 由 2 用（I） |
 | 4. | $[\alpha^*](A \rightarrow [\alpha]A) \rightarrow (A \rightarrow [\alpha^*]A)$ | 由 3 用命题推理与 $[\alpha^*]$ 对 $\land$ 的分配性 |
@@ -271,29 +271,29 @@ $A \rightarrow [\alpha]B$.
 
 此外，重要的程序构造可以很容易地通过定义性缩写引入 PDL：
 
-- $\mathsf{if}~ A ~\mathsf{then}~ \alpha ~\mathsf{else}~ \beta := ((A?;\alpha) \cup (\lnot A?;\beta))$
-- $\mathsf{while}~ A ~\mathsf{do}~ \alpha := ((A?;\alpha)^*;\lnot A?)$
-- $\mathsf{repeat}~ \alpha ~\mathsf{until}~ A := (\alpha;((\lnot A;\alpha)^*;A?))$
-- $\mathsf{abort} := 0?$
-- $\mathsf{skip} := 1?$
+* $\mathsf{if}~ A ~\mathsf{then}~ \alpha ~\mathsf{else}~ \beta := ((A?;\alpha) \cup (\lnot A?;\beta))$
+* $\mathsf{while}~ A ~\mathsf{do}~ \alpha := ((A?;\alpha)^*;\lnot A?)$
+* $\mathsf{repeat}~ \alpha ~\mathsf{until}~ A := (\alpha;((\lnot A;\alpha)^*;A?))$
+* $\mathsf{abort} := 0?$
+* $\mathsf{skip} := 1?$
 
 由此可见，有了 PDL，我们似乎就具备了逻辑地证明结构化程序正确性的充分工具。但除了 PDL 与霍尔演算之间这种颇为粗略的联系之外，二者在形式上究竟如何关联，或许仍不清楚。事实上，PDL 是霍尔演算的一种推广，其意义在于：霍尔演算的所有规则都能在 PDL 的公理系统中得到证明。（严格说来，霍尔演算还包含一些需要一阶动态逻辑的扩展语言才能表述的公理。）这一点相当值得注意，因此我们将展示这些规则如何推导出来。
 
 证明从假定规则的各前提开始。然后，只使用这些假定以及 PDL 的公理与规则——不用其他任何东西——目标在于确立规则的结论在逻辑上随之成立。因此，对于合成规则，我们先假定 $\{A\}\alpha_1\{B\}$，即其 PDL 表述 $A \rightarrow [\alpha_1]B$，再假定 $\{B\}\alpha_2\{C\}$，即 $B \rightarrow [\alpha_2]C$。目标是证明 $\{A\}\alpha_1;\alpha_2\{C\}$。确切地说，我们要确立 $A \rightarrow [\alpha_1;\alpha_2]C$ 可由公式集 $\{A \rightarrow [\alpha_1]B, B \rightarrow [\alpha_2]C\}$ 进行 $\vdash$-推演。
 
 | 1. | $A \rightarrow [\alpha_1]B$ | 假设 $\{A\}\alpha_1\{B\}$ |
-| --- | --- | --- |
+| -- | --------------------------- | ------------------------- |
 | 2. | $B \rightarrow [\alpha_2]C$ | 假设 $\{B\}\alpha_2\{C\}$ |
 | 3. | $[\alpha_1]B \rightarrow [\alpha_1][\alpha_2]C$ | 由 2 用 $[\alpha_1]$ 的单调性 |
 | 4. | $A \rightarrow [\alpha_1][\alpha_2]C$ | 由 1 与 3 用命题推理 |
 | 5. | $[\alpha_1;\alpha_2]C \leftrightarrow [\alpha_1][\alpha_2]C$ | 公理图式（A1） |
 | 6. | $A \rightarrow [\alpha_1;\alpha_2]C$ | 由 4 与 5 用命题推理 |
-| — | $\{A\}\alpha_1;\alpha_2\{C\}$ |   |
+| — | $\{A\}\alpha_1;\alpha_2\{C\}$ | |
 
 迭代规则的证明稍为复杂。
 
 | 1. | $A\land B \rightarrow [\alpha ]A$ | 假设 $\{A \land B\}\alpha \{A\}$ |
-| --- | --- | --- |
+| -- | --------------------------------- | -------------------------------- |
 | 2. | $A \rightarrow (B \rightarrow [\alpha ]A)$ | 由 1 用命题推理 |
 | 3. | $[B?][\alpha ]A \leftrightarrow (B \rightarrow [\alpha ]A)$ | 公理图式（A4） |
 | 4. | $A \rightarrow [B?][\alpha ]A$ | 由 2 与 3 用命题推理 |
@@ -306,7 +306,7 @@ $A \rightarrow [\alpha]B$.
 | 11. | $A \rightarrow [(B?;\alpha )^*][\lnot B?](\lnot B\land A)$ | 由 9 与 10 用 $[(B?;\alpha )^*]$ 的单调性与命题推理 |
 | 12. | $[(B?;\alpha )^* ; \lnot B?](\lnot B\land A)\ \leftrightarrow\ $ $[(B?;\alpha )^*][\lnot B?](\lnot B\land A)$ | 公理图式（A1） |
 | 13. | $A \rightarrow [(B?;\alpha )^* ; \lnot B?](\lnot B\land A)$ | 由 12 用命题推理 |
-| — | $\{A\}\mathsf{while}~ B ~\mathsf{do}~ \alpha \{\lnot B\land A\}$ |   |
+| — | $\{A\}\mathsf{while}~ B ~\mathsf{do}~ \alpha \{\lnot B\land A\}$ | |
 
 在 PDL 的语境中，两条后承规则实际上是合成规则的特例。要得到第一条规则，把 $\alpha_1$ 替换为 *α*，把 $\alpha_2$ 替换为 $\mathsf{skip}$。要得到第二条规则，把 $\alpha_1$ 替换为 $\mathsf{skip}$，把 $\alpha_2$ 替换为 *α*。只需应用公理图式（A4），并注意到对一切 $A$ 与一切 *α*，$[\alpha;\mathsf{skip}]A \leftrightarrow [\alpha]A$ 与 $[\mathsf{skip};\alpha]A \leftrightarrow [\alpha]A$ 也是 $\vdash$-可推演的。
 
@@ -322,7 +322,7 @@ $A \rightarrow \langle\alpha\rangle B$.
 
 完全正确性问题的一般解决方案存在于 PDL 的领域之中。但我们需要对它稍作扩展。Pratt 已在 Pratt [1980b] 中暗示，PDL 的表达力不足以刻画程序的无限循环。作为回应，Streett [1982] 引入了带重复的 PDL（RPDL）。它对一切程序 *α* 都含有表达式 $\Delta\alpha$，该表达式代表一个新的命题，其语义为：
 
-- $V(\Delta\alpha) = \{x:$ 存在状态的一个无穷序列 $z_0, z_1, \ldots$，使得 $z_0 = x$，且对一切 $n \geq 0, z_n R(\alpha) z_{n+1}\}$。
+* $V(\Delta\alpha) = \{x:$ 存在状态的一个无穷序列 $z_0, z_1, \ldots$，使得 $z_0 = x$，且对一切 $n \geq 0, z_n R(\alpha) z_{n+1}\}$。
 
 Streett [1982] 猜想：在 PDL 的证明系统中恰好加入下述公理图式，就能为 RPDL 提供公理化。
 
@@ -398,10 +398,10 @@ $A \rightarrow [\alpha^{-1}]\langle \alpha \rangle A$
 
 现在可以考察 LTS $M=(W,R,V)$ 的滤化，其中
 
-- $W = \{(i,j) : j \text{ 与 } i \text{ 为整数}, 1 \leq j \leq i\} \cup \{ u \}$
-- $(i,j)R(\pi )(i,j-1)$，当 $1 \leq j \leq i$
-- $uR(\pi )(i,i)$，对每个 $i$
-- $V(p) = \emptyset$，对每个 $p \in \Phi_0$
+* $W = \{(i,j) : j \text{ 与 } i \text{ 为整数}, 1 \leq j \leq i\} \cup \{ u \}$
+* $(i,j)R(\pi )(i,j-1)$，当 $1 \leq j \leq i$
+* $uR(\pi )(i,i)$，对每个 $i$
+* $V(p) = \emptyset$，对每个 $p \in \Phi_0$
 
 一句话，$M$ 中发生的情形是：从世界 $u$ 出发，有无穷多条长度不断增长的、有穷的 *π*-路径。我们既有 $M, u$ 满足 $\lnot\Delta\pi$，也有 $M, u$ 满足 $\lnot\infty(\pi^*)$。然而，对每个 PDL 公式 $A$，在借助 $FL(A)$ 对 $M$ 作滤化所得的模型中，$\Delta\pi$ 与 $\infty(\pi^*)$ 都会在 $u$ 的等价类处得到满足。的确，滤化必定会塌缩 $M$ 的某些状态并制造出若干循环。因此，不存在能表述 $\Delta\pi$ 的 PDL 公式，也不存在能表述 $\infty(\pi^*)$ 的 PDL 公式。
 

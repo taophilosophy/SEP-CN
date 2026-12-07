@@ -2,7 +2,7 @@
 
 > （《japanese-aesthetics》词条补充材料，源：plato.stanford.edu/entries/japanese-aesthetics/late-spring.html）
 
-#### 《日本美学》补充材料
+## 《日本美学》补充材料
 
 ## 《晚春》剧照序列大图
 

@@ -207,8 +207,8 @@ Welchman 的分析有助于把美学与环境保护的讨论置于更广阔的�
 
 ## 其他网络资源
 
-- Semczyszyn, Nola, 2013b, “Visual Media in Environmental Aesthetics”, Unpublished Presentation to the 2013 Annual Meeting of the Canadian Society for Aesthetics, Victoria BC. [[Semczyszyn 2013b available online](https://www.academia.edu/7329800/Visual_media_in_environmental_aesthetics)].
-- Carlson, Allen, “Environmental Aesthetics”, *Stanford Encyclopedia of Philosophy*（2024 年夏季版），Edward N. Zalta、Uri Nodelman 编，URL = <[https://plato.stanford.edu/archives/sum2024/entries/environmental-aesthetics/](https://plato.stanford.edu/archives/sum2024/entries/environmental-aesthetics/)>。[这是本主题在《斯坦福哲学百科全书》中的先前词条——见[版本历史](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=environmental-aesthetics)。]
+* Semczyszyn, Nola, 2013b, “Visual Media in Environmental Aesthetics”, Unpublished Presentation to the 2013 Annual Meeting of the Canadian Society for Aesthetics, Victoria BC. [[Semczyszyn 2013b available online](https://www.academia.edu/7329800/Visual_media_in_environmental_aesthetics)].
+* Carlson, Allen, “Environmental Aesthetics”, *Stanford Encyclopedia of Philosophy*（2024 年夏季版），Edward N. Zalta、Uri Nodelman 编，URL = <[https://plato.stanford.edu/archives/sum2024/entries/environmental-aesthetics/](https://plato.stanford.edu/archives/sum2024/entries/environmental-aesthetics/)>。[这是本主题在《斯坦福哲学百科全书》中的先前词条——见[版本历史](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=environmental-aesthetics)。]
 
 ## 相关词条
 

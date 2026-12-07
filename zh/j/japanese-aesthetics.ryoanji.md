@@ -2,7 +2,7 @@
 
 > （《japanese-aesthetics》词条补充材料，源：plato.stanford.edu/entries/japanese-aesthetics/ryoanji.html）
 
-#### 《日本美学》补充材料
+## 《日本美学》补充材料
 
 ## 龙安寺照片序列大图
 

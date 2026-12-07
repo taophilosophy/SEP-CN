@@ -12,17 +12,17 @@
 
 IP 模型被用于若干领域，包括：
 
-- 统计学（Walley 1991; Ruggeri et al. 2005; Augustin et al. 2014）[^augustin-2014][^ruggeri-2005][^walley-1991]
-- 推理心理学（Pfeifer and Kleiter 2007）[^pfeifer-2007]
-- 不确定性的语言加工（Wallsten and Budescu 1995）[^wallsten-1995]
-- 对歧义与冲突的神经反应（Smithson and Pushkarskaya 2015）[^smithson-2015]
-- 哲学（Levi 1980; Joyce 2011; Sturgeon 2008; Kaplan 1983; Kyburg 1983）[^joyce-2011][^kaplan-1983][^kyburg-1983][^levi-1980][^sturgeon-2008]
-- 行为经济学（Ellsberg 1961; Camerer and Weber 1992; Smithson and Campbell 2009）[^camerer-1992][^ellsberg-1961][^smithson-2009]
-- 数理经济学（Gilboa 1987）[^gilboa-1987]
-- 工程学（Ferson and Ginzburg 1996; Ferson and Hajagos 2004; Oberguggenberger 2014）[^ferson-1996][^ferson-2004][^oberguggenberger-2014]
-- 计算机科学（Cozman 2000; Cozman and Walley 2005）[^cozman-2000][^cozman-2005]
-- 科学计算（Oberkampf and Roy 2010, chapter 13）[^oberkampf-2010]
-- 物理学（Suppes and Zanotti 1991; Hartmann and Suppes 2010; Frigg et al. 2014）[^frigg-2014][^hartmann-2010][^suppes-1991]
+* 统计学（Walley 1991; Ruggeri et al. 2005; Augustin et al. 2014）[^augustin-2014][^ruggeri-2005][^walley-1991]
+* 推理心理学（Pfeifer and Kleiter 2007）[^pfeifer-2007]
+* 不确定性的语言加工（Wallsten and Budescu 1995）[^wallsten-1995]
+* 对歧义与冲突的神经反应（Smithson and Pushkarskaya 2015）[^smithson-2015]
+* 哲学（Levi 1980; Joyce 2011; Sturgeon 2008; Kaplan 1983; Kyburg 1983）[^joyce-2011][^kaplan-1983][^kyburg-1983][^levi-1980][^sturgeon-2008]
+* 行为经济学（Ellsberg 1961; Camerer and Weber 1992; Smithson and Campbell 2009）[^camerer-1992][^ellsberg-1961][^smithson-2009]
+* 数理经济学（Gilboa 1987）[^gilboa-1987]
+* 工程学（Ferson and Ginzburg 1996; Ferson and Hajagos 2004; Oberguggenberger 2014）[^ferson-1996][^ferson-2004][^oberguggenberger-2014]
+* 计算机科学（Cozman 2000; Cozman and Walley 2005）[^cozman-2000][^cozman-2005]
+* 科学计算（Oberkampf and Roy 2010, chapter 13）[^oberkampf-2010]
+* 物理学（Suppes and Zanotti 1991; Hartmann and Suppes 2010; Frigg et al. 2014）[^frigg-2014][^hartmann-2010][^suppes-1991]
 
 本文梳理 IP 模型的多种动机，介绍大体属于这一领域的各种形式模型，并讨论这些框架面临的一些未决问题。重点是信念的形式模型。
 
@@ -34,8 +34,8 @@ IP 模型被用于若干领域，包括：
 
 关于置信度的标准观点是：置信度由实数表征，信念状态由概率函数表征；这是一项规范性要求。概率函数是从信念代数到实数的函数 $p$，且满足：
 
-- $0 = p(\emptyset) \le p(X) \le p(\Omega) = 1$
-- 若 $X\cap Y = \emptyset$，则 $p(X\cup Y) = p(X) + p(Y)$
+* $0 = p(\emptyset) \le p(X) \le p(\Omega) = 1$
+* 若 $X\cap Y = \emptyset$，则 $p(X\cup Y) = p(X) + p(Y)$
 
 因此，若你的信念状态或信度状态由 $p$ 表征，则你对 $X$ 的置信度就是 $p$ 赋予 $X$ 的值，即 $p(X)$。
 
@@ -89,12 +89,14 @@ Isaac Levi（1974, 1985）[^levi-1974][^levi-1985] 区分了“非精确的”�
 
 考虑这一情形中各种事件的指示赌局。考虑在“抽到红色即赢”（I）的赌局与“抽到蓝色即赢”（II）的赌局之间作选择。你可能偏好 I 而非 II，因为 I 涉及 **风险**，而 II 涉及 **歧义**。若一个前景的结果不确定、但各结果以已知概率出现，则该前景是有风险的。若各结果以未知或仅部分已知的概率出现，则该前景是有歧义的。现在考虑在“抽到的不是蓝色即赢”（III）与“抽到的不是红色即赢”（IV）之间作选择。此时 III 才是有歧义的，而 IV 无歧义但有风险；因此，如果你偏好有风险的前景甚于有歧义的前景，IV 可能显得更好。这样的偏好模式（偏好 I 甚于 II，却偏好 IV 甚于 III）无法被合理化为精确期望效用最大化者的选择。这些赌局汇总于表中。
 
-|   | R | B | Y |
-| --- | --- | --- | --- |
+<!-- markdownlint-disable MD060 -->
+| | R | B | Y |
+| - | - | - | - |
 | I | 1 | 0 | 0 |
 | II | 0 | 1 | 0 |
 | III | 1 | 0 | 1 |
 | IV | 0 | 1 | 1 |
+<!-- markdownlint-enable MD060 -->
 
 *表 1：* Ellsberg 赌局。瓮中装有 30 个红色弹珠和 60 个蓝色／黄色弹珠
 
@@ -292,8 +294,8 @@ Joyce（2011）[^joyce-2011] 与 Rinard（2013）[^rinard-2013] 都讨论过这�
 
 该问题的一个版本如下。有人将先后向你提供两个关于偏向未知硬币的赌局 $A$ 与 $B$。赌局支付如下：
 
-- $A$：若硬币落在正面则输 10，否则赢 15
-- $B$：若硬币落在正面则赢 15，否则输 10
+* $A$：若硬币落在正面则输 10，否则赢 15
+* $B$：若硬币落在正面则赢 15，否则输 10
 
 如果我们假定你的信念由 $P(H)=[0,1]$ 表征，那么这两个赌局的期望为 $[-10,15]$。拒绝每个赌局的期望为 0。因此，就你的信念而言，接受还是拒绝 $A$，二者不可比。$B$ 同样如此。问题在于，拒绝 **两个** 赌局似乎不理性，因为接受两个赌局能保证得到 5。Elga 论证，没有任何非精确概率决策规则能排除拒绝两个赌局。他进而论证，这表明非精确概率是糟糕的认识论。两个论证都不成立。Chandler（2014）[^chandler-2014] 与 Sahlin、Weirich（2014）都指出，某类非精确决策规则确实使拒绝两个赌局不被允许；Elga 已在其论文的勘误中承认这一点。Bradley 与 Steele（2014a）主张，使拒绝两个赌局仅为可允许的决策规则，是作非精确决策的合法方式。他们还指出，Chandler 以及 Sahlin、Weirich 所主张的规则在其他决策问题中会有反直觉后果。
 
@@ -311,8 +313,8 @@ Moss（2015）[^moss-2015] 把 Elga 式 IP 决策问题与道德困境联系起�
 
 对置信度最直接的理解之一，是用行动者的极限下注意愿来解释信度。这一观念可追溯到 Ramsey（1926）[^ramsey-1926] 与 de Finetti（1964, 1990 [1974]）。其想法是：你对 $X$ 的信度为 *α*，当且仅当 *α* 是使你在下列赌局之间无差别的值。
 
-- 若 $X$ 则赢 $1-\alpha$，否则输 *α*
-- 若 $X$ 则输 $1-\alpha$，否则赢 *α*
+* 若 $X$ 则赢 $1-\alpha$，否则输 *α*
+* 若 $X$ 则输 $1-\alpha$，否则赢 *α*
 
 这就是“下注解释”。荷兰赌论证背后的解释正是它——这种信念解释使赌商与信念之间的联系足够强，足以支持荷兰赌定理的主张：**信念** 必须是概率性的。事实上，Williamson 因 IP 无法给出这种下注解释而对它提出异议（2010: 68–72）。他主张，尽管有 Smith 与 Walley 的贡献（见[形式附录](imprecise-probabilities.supplement-formal.md)），单值下注解释作为一种信度标准仍有意义，而单边下注解释则不然。其想法是：除非赌局在你看来赔率极有利，否则你可以拒绝所有赌局。这种行为并不说明你的信度。然而，**如果你必须给出一个单一数值**，那么这个数值就告诉我们一些关于你认知状态的东西。这一想法有其道理，但必须与另一忧虑相权衡：**强迫** 行动者持有这样的单一数值，会系统性地错误表征其认知状态。正如 Kaplan 所说
 
@@ -363,10 +365,10 @@ Gärdenfors 与 Sahlin 的 **不可靠概率**（Unreliable Probabilities）模�
 
 ## 其他网络资源
 
-- Bradley, Seamus, 2013, “[Weak rationality and imprecise choice](http://www.lse.ac.uk/CPNSS/research/currentResearchProjects/ChoiceGroup/PDF_files/bradleyS-ImpreciseChoice.pdf)”，LSE 选择小组工作论文。
-- Cozman, Fabio, [An Informal Introduction to the Theory of Sets of Probabilities](http://www.cs.cmu.edu/~qbayes/Tutorial/)
-- [SIPTA: the Society for Imprecise Probability, Theory and Applications](http://www.sipta.org/)
-- [PhilPapers category Imprecise Credences](http://philpapers.org/browse/imprecise-credences)
+* Bradley, Seamus, 2013, “[Weak rationality and imprecise choice](http://www.lse.ac.uk/CPNSS/research/currentResearchProjects/ChoiceGroup/PDF_files/bradleyS-ImpreciseChoice.pdf)”，LSE 选择小组工作论文。
+* Cozman, Fabio, [An Informal Introduction to the Theory of Sets of Probabilities](http://www.cs.cmu.edu/~qbayes/Tutorial/)
+* [SIPTA: the Society for Imprecise Probability, Theory and Applications](http://www.sipta.org/)
+* [PhilPapers category Imprecise Credences](http://philpapers.org/browse/imprecise-credences)
 
 ## 相关词条
 
@@ -755,7 +757,6 @@ Gärdenfors 与 Sahlin 的 **不可靠概率**（Unreliable Probabilities）模�
 [^wilson-2001]: Wilson, Nic, 2001, “Modified upper and lower probabilities based on imprecise likelihoods”, in *Proceedings of the 2nd International Symposium on Imprecise Probabilities and their Applications*.
 
 [^zynda-2000]: Zynda, Lyle, 2000, “Representation Theorems and Realism about Degrees of Belief”, *Philosophy of Science*, 67: 45–69.
-
 
 ## 译者注释
 

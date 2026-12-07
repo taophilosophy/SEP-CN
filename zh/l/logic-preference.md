@@ -58,8 +58,8 @@ $$\begin{align*} \tag*{\(A_1\)} p> q\rightarrow\neg (q > p)&& \textrm{(\(>\)-asy
 
 **理论 B**
 
-- 命题演算的所有定理都是 B 的公设。
-- 理论 A 的推理规则 $R_1, R_2$ 与 $R_3$ 也适用于理论 B。
+* 命题演算的所有定理都是 B 的公设。
+* 理论 A 的推理规则 $R_1, R_2$ 与 $R_3$ 也适用于理论 B。
 
 $$\begin{align*} \tag*{\(B_6\)} p>q \rightarrow\neg q>\neg p&& \textrm{(contraposition)}\\ \tag*{\(B_7\)} p>q \lor p\equiv q \lor q>p && \textrm{ (connected)} \end{align*}$$
 
@@ -87,10 +87,10 @@ $$\begin{align} &p>q\land \neg q> \neg p\land p>\neg p, \\ &p>q\land \neg q> \ne
 
 第二个参照点是冯·赖特（1963）[^wright-1963] 的《偏好逻辑》。在该书中，冯·赖特区分了三组与偏好相关的概念，同时指出它们之间并无截然分界。相关的概念分组是：道义概念（正当、义务、命令、禁令）、价值论概念（善、恶、更好），以及人类学概念（需要、想要、决定、选择）。这些概念在道义逻辑与决策理论中得到探讨，并与偏好逻辑相交；其联系将在第 7 节讨论。冯·赖特还提出若干对偏好逻辑后续发展至关重要的区分：
 
-- 事态之间的偏好 vs. 对手段或方法的偏好；
-- 内在偏好（内在更好）vs. 外在偏好（有理由的偏好）；
-- 定性偏好 vs. 可测量的价值（如效用）；
-- 无风险偏好 vs. 不确定性下的偏好。
+* 事态之间的偏好 vs. 对手段或方法的偏好；
+* 内在偏好（内在更好）vs. 外在偏好（有理由的偏好）；
+* 定性偏好 vs. 可测量的价值（如效用）；
+* 无风险偏好 vs. 不确定性下的偏好。
 
 更具体地说，冯·赖特采用的形式语言同样是哈勒登 A-公式的片段，只包含那些不含 $>$ 与 $\equiv$ 嵌套出现的句子。然而，与理论 B 的语言不同，若 $\varphi>\psi$ 或 $\varphi\equiv\psi$ 出现在公式中，则 *φ* 与 *ψ* 可以含有合取或析取符号。
 
@@ -180,8 +180,8 @@ $$\begin{align*} A, m, v \models p &\quad \textrm{ 当且仅当}\quad v(p) = 1 \
 
 范达伦的偏好理论 **PREFIR**、**PREF**、**PREFL** 与 **PREFR**
 
-- 经典命题逻辑的所有重言式都是公理。
-- 肯定前件与替换（见哈勒登的理论 A）。
+* 经典命题逻辑的所有重言式都是公理。
+* 肯定前件与替换（见哈勒登的理论 A）。
 
 $$\begin{align*} \tag*{P1} \neg (\varphi> \varphi) \\ \tag*{P2} \varphi>\psi \land \psi >\chi \rightarrow \varphi> \chi\\ \tag*{P3} \varphi>\psi \land \psi \equiv\chi \rightarrow \varphi> \chi\\ \tag*{P4} \varphi>\psi \rightarrow \neg \psi > \neg \varphi\\ \end{align*}$$
 
@@ -231,14 +231,14 @@ $\mathcal{M}, w \models E\varphi$ 当且仅当 存在 $v, \mathcal{M}, v \models
 
 **模态偏好逻辑**
 
-- 对 $\lozenge^{\geq}$ 取 S4，对 *E* 取 S5，对 $\lozenge^{>}$ 取 K。
-- 包含公理：
-- $\lozenge^{>} \varphi\rightarrow\lozenge^{\geq} \varphi$
-- $\lozenge^{\geq} \varphi\rightarrow\lozenge E\varphi$
-- $\lozenge^{\geq}\varphi$ 与 $\lozenge^{>} \varphi$ 之间的交互公理：
-- $\lozenge^{>}\lozenge^{\geq} \varphi\rightarrow\lozenge^{>} \varphi$
-- $\lozenge^{\geq}\lozenge^{>} \varphi\rightarrow\lozenge^{>} \varphi$
-- $\psi\land \lozenge^{\geq}\varphi\rightarrow\lozenge^{>}\varphi\lor \lozenge^{\geq}(\varphi\land \lozenge^{\geq}\psi)$
+* 对 $\lozenge^{\geq}$ 取 S4，对 *E* 取 S5，对 $\lozenge^{>}$ 取 K。
+* 包含公理：
+* $\lozenge^{>} \varphi\rightarrow\lozenge^{\geq} \varphi$
+* $\lozenge^{\geq} \varphi\rightarrow\lozenge E\varphi$
+* $\lozenge^{\geq}\varphi$ 与 $\lozenge^{>} \varphi$ 之间的交互公理：
+* $\lozenge^{>}\lozenge^{\geq} \varphi\rightarrow\lozenge^{>} \varphi$
+* $\lozenge^{\geq}\lozenge^{>} \varphi\rightarrow\lozenge^{>} \varphi$
+* $\psi\land \lozenge^{\geq}\varphi\rightarrow\lozenge^{>}\varphi\lor \lozenge^{\geq}(\varphi\land \lozenge^{\geq}\psi)$
 
 *图 6.*
 
@@ -348,9 +348,9 @@ $$C(x) \gg Q(x) \gg N(x),$$
 
 为处理不同动机状态下的偏好变化，Dietrich 与 List（2013a,b）在 **属性组合** 上引入 **权衡关系** $\geq$：
 
-- 每个备选项 *x* 都可由其具有的属性集 $S_x$ 描述。
-- 对任意两个属性集，$S_x \geq S_y$ 表示 $S_x$ 中的属性偏好于 $S_y$ 中的属性。
-- 因此，权衡关系充当稳定的底层结构，支撑行动者在不同动机状态下的偏好序。
+* 每个备选项 *x* 都可由其具有的属性集 $S_x$ 描述。
+* 对任意两个属性集，$S_x \geq S_y$ 表示 $S_x$ 中的属性偏好于 $S_y$ 中的属性。
+* 因此，权衡关系充当稳定的底层结构，支撑行动者在不同动机状态下的偏好序。
 
 形式上，若 *x* 与 *y* 是备选项，则行动者在状态 *M* 中的偏好 $x \succeq_M y$ 可表示如下：
 
@@ -374,8 +374,8 @@ $$u: W \times S \rightarrow \mathbb{R}$$
 
 为评价是否安装火灾报警器之类的选择，模型使用 **选取函数** *s* 找出与真实世界最接近的备选世界，以供比较。例如，它比较：
 
-- 世界 $w_1$：安装了火灾报警器（更安全的世界）；
-- 世界 $w_2$：未安装火灾报警器（当前、较不安全的世界）。
+* 世界 $w_1$：安装了火灾报警器（更安全的世界）；
+* 世界 $w_2$：未安装火灾报警器（当前、较不安全的世界）。
 
 形式上，**选取函数** $s(w, A)$ 根据与当前世界 *w* 的相似性，从集合 *A* 中选出一个代表世界：
 
@@ -401,10 +401,10 @@ Osherson 与 Weinstein 探讨可判定性问题以及模型子类的各种条件
 
 Sven Ove Hansson（1995）[^hansson-1995] 对偏好改变作了细致分析，在 AGM 框架内区分出四种不同类型：
 
-- **修正**：以修正语句“*φ* 优于 *ψ*”获得对 *φ* 而非 *ψ* 的偏好。
-- **收缩**：移除“*φ* 优于 *ψ*”这一偏好。
-- **增加**：向所考虑选项集中加入一个新选项。
-- **删减**：从所考虑选项集中移除一个选项。
+* **修正**：以修正语句“*φ* 优于 *ψ*”获得对 *φ* 而非 *ψ* 的偏好。
+* **收缩**：移除“*φ* 优于 *ψ*”这一偏好。
+* **增加**：向所考虑选项集中加入一个新选项。
+* **删减**：从所考虑选项集中移除一个选项。
 
 信念修正会分配优先级以尽量减少对先前信念的改动，而 Hansson 主张优先级并不适用于偏好修正。在偏好修正中，接纳诸如 $\varphi\succeq \psi$ 的新语句，可能涉及调整 *φ* 或 *ψ* 的位置。他还提出一种相似性度量，使修正后的偏好模型尽可能接近原模型，并为这些算子给出 AGM 式公设。
 
@@ -460,9 +460,9 @@ $$\tag{P5} P\alpha \land N\beta \rightarrow [*\beta]P\alpha$$
 
 假设有一个优先基，记作 $\mathscr{B}$，它是一组带优先级的命题。当加入新命题 *A* 时，有几种直接的纳入方式：
 
-- **赋予 *A* 最高优先级**：可将 *A* 置于优先基顶端，使其成为最重要的命题。
-- **赋予 *A* 最低优先级**：可将 *A* 加到底部，使其优先级最低。
-- **并置**：可将 *A* 与 $\mathscr{B}$ 并排放置，而不在 *A* 与其他优先项之间建立次序。
+* **赋予 *A* 最高优先级**：可将 *A* 置于优先基顶端，使其成为最重要的命题。
+* **赋予 *A* 最低优先级**：可将 *A* 加到底部，使其优先级最低。
+* **并置**：可将 *A* 与 $\mathscr{B}$ 并排放置，而不在 *A* 与其他优先项之间建立次序。
 
 基本图更新的集合 $\alpha(\mathscr{B}, A)$ 以能够刻画这些可能变化的方式定义：
 
@@ -536,15 +536,15 @@ $$p\mid \neg \varphi\mid \varphi\land \psi \mid\langle \Gamma \rangle^{>}\varphi
 
 一个 **其他条件不变** 偏好模型是四元组 $\mathcal{M}$= $(W, \succeq, \trianglerighteq_{\Gamma}, V)$，其中：
 
-- *W* 是状态集，$\succeq$ 是二元偏好关系，*V* 是赋值
-- $\trianglerighteq_{\Gamma}$ 是由 $w\trianglerighteq_{\Gamma}v$ 当且仅当 $w\succeq v$ 且 $w \approx_{\Gamma} v$ 给出的二元关系
-- 严格子关系 $\vartriangleright_{\Gamma}$ 由 $w\succ v$ 且 $w \approx_{\Gamma} v$ 定义。②
+* *W* 是状态集，$\succeq$ 是二元偏好关系，*V* 是赋值
+* $\trianglerighteq_{\Gamma}$ 是由 $w\trianglerighteq_{\Gamma}v$ 当且仅当 $w\succeq v$ 且 $w \approx_{\Gamma} v$ 给出的二元关系
+* 严格子关系 $\vartriangleright_{\Gamma}$ 由 $w\succ v$ 且 $w \approx_{\Gamma} v$ 定义。②
 
 关系 $\trianglerighteq_{\Gamma}$ 本质上是两个世界间关系的交集：基本偏好关系，以及相对于 *Γ* 中公式的真值等价。涉及等价类的新公式的真值条件为：
 
-- $\mathcal{M}, w \models \langle \Gamma \rangle^{\geq}\varphi$ 当且仅当 $\exists v$ 使得 $v \trianglerighteq_{\Gamma} w$ 且 $\mathcal{M}, v\models \varphi$
-- $\mathcal{M}, w \models \langle \Gamma \rangle^{>}\varphi$ 当且仅当 $\exists v$ 使得 $v \vartriangleright_{\Gamma} w$ 且 $\mathcal{M}, v\models \varphi$
-- $\mathcal{M}, w \models \langle \Gamma \rangle\varphi$ 当且仅当 $\exists v$ 使得 $v \approx_{\Gamma} w$ 且 $\mathcal{M}, v\models \varphi$
+* $\mathcal{M}, w \models \langle \Gamma \rangle^{\geq}\varphi$ 当且仅当 $\exists v$ 使得 $v \trianglerighteq_{\Gamma} w$ 且 $\mathcal{M}, v\models \varphi$
+* $\mathcal{M}, w \models \langle \Gamma \rangle^{>}\varphi$ 当且仅当 $\exists v$ 使得 $v \vartriangleright_{\Gamma} w$ 且 $\mathcal{M}, v\models \varphi$
+* $\mathcal{M}, w \models \langle \Gamma \rangle\varphi$ 当且仅当 $\exists v$ 使得 $v \approx_{\Gamma} w$ 且 $\mathcal{M}, v\models \varphi$
 
 对于 *Γ* 有限的情形，Van Benthem、Girard 与 Roy（2009）给出了完全公理化。就 **其他条件不变** 的特征而言，新的公理集见图 8。
 
@@ -577,8 +577,8 @@ CP 网（CP-net）是“条件偏好网络”的简称，它本质上体现了 *
 
 设 $V = \{X_1, X_2, \ldots, X_n\}$ 是变量集，其中每个 $X_i$ 都有可能取值的有限域 $\text{Dom}(X_i)$。有一个有向图 *G*，其中：
 
-- 每个变量 $X_i$ 对应一个节点。
-- $X_i$ 的父节点记作 $\text{Pa}(X_i)$，是那些有边指向 $X_i$ 的节点。这些父节点表示影响对 $X_i$ 偏好的变量。从 $X_i$ 到 $X_j$ 的边意味着对 $X_j$ 的偏好取决于 $X_i$ 的取值。
+* 每个变量 $X_i$ 对应一个节点。
+* $X_i$ 的父节点记作 $\text{Pa}(X_i)$，是那些有边指向 $X_i$ 的节点。这些父节点表示影响对 $X_i$ 偏好的变量。从 $X_i$ 到 $X_j$ 的边意味着对 $X_j$ 的偏好取决于 $X_i$ 的取值。
 
 CP 网不列出所有可能结果的偏好（那会随变量数目指数增长），而是使用条件偏好表（CPT）只刻画相关依赖（即偏好所依赖的要素）。每个节点 $X_i$ 标注一个 CPT，为 $\text{Pa}(X_i)$ 的每一种可能实例化 *u* 指定 $\text{Dom}(X_i)$ 上的全序 $\succ_{u}$。例如：
 

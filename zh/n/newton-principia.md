@@ -331,9 +331,9 @@ Q 所需时间 *t* 的平方之积成正比，因此力按 QR/t² 变化。但�
 
 ## 其他网络资源
 
-- [MacTutor 数学史档案](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/)
-- [牛顿项目](http://www.newtonproject.sussex.ac.uk)
-- [牛顿项目—加拿大](http://www.isaacnewton.ca)
+* [MacTutor 数学史档案](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/)
+* [牛顿项目](http://www.newtonproject.sussex.ac.uk)
+* [牛顿项目—加拿大](http://www.isaacnewton.ca)
 
 ## 相关词条
 

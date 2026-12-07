@@ -453,10 +453,10 @@ Canela（一只狗）想要你给她一块饼干——这就是她一直跟着�
 
 ## 其他网络资源
 
-- Wilson, George, and Samuel Shpall, “Action”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/action/](https://plato.stanford.edu/archives/win2022/entries/action/)>。[这是 *Stanford Encyclopedia of Philosophy* 中关于本主题的先前词条——参见[版本历史](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=action)。]
-- Wasserman, Ryan, 2004, “[Is Causation Extensional?](https://www.academia.edu/27802061/Is_Causation_Extensional)”，未刊论文。
-- [Action Theory](http://www.angelfire.com/ab3/freewill/ActionTheory.html), Andrei Buckareff，罗切斯特大学
-- [Action Theory](http://actiontheory.free.fr/), Élisabeth Pacherie，让-尼科德研究所（Institut Jean-Nicod），法国国家科学研究中心（CNRS）
+* Wilson, George, and Samuel Shpall, “Action”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/action/](https://plato.stanford.edu/archives/win2022/entries/action/)>。[这是 *Stanford Encyclopedia of Philosophy* 中关于本主题的先前词条——参见[版本历史](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=action)。]
+* Wasserman, Ryan, 2004, “[Is Causation Extensional?](https://www.academia.edu/27802061/Is_Causation_Extensional)”，未刊论文。
+* [Action Theory](http://www.angelfire.com/ab3/freewill/ActionTheory.html), Andrei Buckareff，罗切斯特大学
+* [Action Theory](http://actiontheory.free.fr/), Élisabeth Pacherie，让-尼科德研究所（Institut Jean-Nicod），法国国家科学研究中心（CNRS）
 
 ## 相关词条
 
