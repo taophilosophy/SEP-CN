@@ -235,3 +235,36 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
   目标进入视口。builder `cargo test` 7 项绿；`zola build` 4,329 页、0 错误。
 - **未做**：中文译文的参考文献仍无气泡（按本次范围只改英文）；气泡触发沿用小脚注
   数字上标，未做“作者-年份”整段可点。
+
+## 2026-12-07 已译中文条目渲染复核
+
+用户指令：“复核已经翻译的中文条目的样式渲染情况”。
+
+- **范围**：`zh/` 下 25 个有实质正文的文件——11 个 `state=done` 词条（habermas、
+  environmental-aesthetics、action、imprecise-probabilities、newton-principia、
+  logic-preference、axiom-choice、digital-art、logic-dynamic、japanese-aesthetics、
+  kokugaku-school）、6 个 japanese-aesthetics 补充材料、6 个“关于”页、方法论 README。
+- **方法**：本地 `bun run build:content` + `zola build`（本地 base URL）；Chrome CDP
+  在 1280 与 390 两档量测结构/样式（字数、标题、表格溢出、图片、上下标、MathJax、
+  脚注按钮、目录、横向溢出、字体与行高、标记泄漏）；代表性页面截图人工核对。
+- **通过项**：25 个文件全部无横向溢出、表格无横向溢出、图片（japanese-aesthetics 33 张等）
+  无 404、脚注气泡可用且回链 aria 为“返回正文”、目录与侧栏高亮正常、无 `[^`／“原文脚注”
+  等标记泄漏；正文 16.32px／行高 29.7px，中文字体 LXGW WenKai Screen 生效。
+- **发现并修复的渲染缺陷（构建器）**：
+  1. `transform_segment` 不识数学区，把公式里的 `^{}`／`_{}` 转成 `<sup>`／`<sub>`，
+     破坏 MathJax 输入（如 axiom-choice 表格 `${^{1}\unicode{x2044}_{2}}$`）。改为
+     `$…$`、`$$…$$`、`\(…\)`、`\[…\]` 内原样透传（`math_mode_tests` 3 项）。
+  2. pulldown-cmark 仍会把公式里的 `_`、`*`、`[` 当强调／链接，拆坏公式。新增
+     `wrap_math`：只对含敏感字符的公式插入 `sep-math` 容器，并把敏感字符转成数字
+     实体（浏览器解码后 MathJax 读到原字符）；fenced code 与行内代码不碰。
+  3. `\unicode{xNNNN}` 依赖 MathJax unicode 扩展，单文件 `tex-svg.js` 未带该扩展。
+     `replace_unicode_macros` 在暂存层把 4 处码位（U+2040／U+2044，3 个文件）直接
+     换成字符；主题侧撤销无效的 `packages` 配置（`ee48a90`）。
+- **验收**：builder `cargo test` 13 项绿；`zola build` 4,329 页 0 错误。渲染后残留 `$`
+  统计：imprecise-probabilities 8→0、axiom-choice 28→0、logic-dynamic 46→2；剩余 1 处为
+  上游原文的跨公式未闭合大括号（`\(V(\Delta\alpha) = \{x: \) … \}`，见 `html/logic-dynamic`），
+  属 SEP 写法，不在渲染层改。英文抽验 3 页（AIXI 49 式、belief-merging 239 式、
+  newton 65 式）无残留、无溢出、气泡正常。
+- **观察项（非渲染缺陷，未改）**：中文段落 `text-indent: 0`（主题采用段间距式 Web 体例）；
+  habermas 中文正文首句与题区“首发”信息重复（内容层）；补充材料标题为
+  `japanese-aesthetics — ryoanji（补充材料）`（标题语言混杂，属内容层）。
