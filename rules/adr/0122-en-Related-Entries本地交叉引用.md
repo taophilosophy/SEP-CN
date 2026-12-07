@@ -12,7 +12,7 @@ accepted | 2026-12-07（用户 2026-12-07 裁定）
 * 共 **21,169 条条目链接**，指向 1,938 个不同 slug；
 * 绝大多数是相对链接 `../<slug>/`（约 21,122 条），另有 47 条绝对链接 `https://plato.stanford.edu/entries/<slug>/`（含 1 条归档版 `/archives/.../entries/`）；
 * 转换器 `link_replace` 只处理锚点、脚注、图片、相对 `.html` 补充材料和 `http(s)`；**对 `../<slug>/` 没有分支，直接返回纯文本**，所以约 2.1 万条交叉引用被静默降级为无链接文字；少数绝对链接落进 `http(s)` 分支被保留成外链，造成同一节“有的外链、有的裸文字”的不一致。
-* 本地目标核查：**263 处链接指向 133 个 `en/` 中不存在的 slug，分布在 191 个源词条**。清单见 `specs/070-full-rust-migration/results/en-related-links-missing-2026-12-07.tsv`。
+* 本地目标核查：**262 处链接指向 132 个 `en/` 中不存在的 slug，分布在 190 个源词条**。清单见 `specs/070-full-rust-migration/results/en-related-links-missing-2026-12-07.tsv`（`atonement&page=index.html` 误报已剔除）。
 
 用户裁定：
 
@@ -39,9 +39,28 @@ accepted | 2026-12-07（用户 2026-12-07 裁定）
 ## 后果
 
 * **正面**：Related Entries 从 2.1 万条裸文字变为可导航的本地 markdown 链接；相对／绝对／归档三种上游形态统一；断链不再被外链或纯文本掩盖，全部可计数、可复核。
-* **代价**：263 处本地目标缺失会暂时成为本地死链，等待用户裁定补抓或别名；全量重转后需跑链接审计。
+* **代价**：262 处本地目标缺失会暂时成为本地死链，等待用户裁定补抓或别名；全量重转后需跑链接审计。
 * **不改变**：`html/` 绝对冻结、`en/` 文字忠实、I2／I3、补丁准入、提交即推。
-* **已验证**：21 件已译条目写盘后 markdownlint 0 issue；11 个主条目 I2 gate 与 I3 deep 均 0；`action` 的 Related Entries 已输出 `../s/shared-agency.md` 等本地链接。
+* **已验证**：23 件已译条目写盘后 markdownlint 0 issue；11 个主条目 I2 gate 与 I3 deep 均 0；`action` 的 Related Entries 已输出 `../s/shared-agency.md` 等本地链接。
+
+## 补记（2026-12-07 上游状态 triage）
+
+对 132 个缺失 slug 做 SEP 官方 HEAD／GET 只读核查：
+
+| 分类 | 数量 | 说明 |
+| ---- | ----: | ---- |
+| 404 | 75 | 旧 slug，上游无页面 |
+| HTTP 200 但 `Not Yet Available` | 54 | SEP 占位页，尚无正文 |
+| HTTP 200 但 `Document Not Found` | 3 | 软 404 |
+| 实际可补抓的已发布词条 | **0** | 无 |
+
+因此“先补抓”实际不可行；只剩“旧 slug → 本地现行词条”的别名映射。按 Related Entries 链接文字与本地标题精确匹配：**9 个唯一候选、4 个歧义、119 个无本地对应**。唯一候选也须人工复核（如 `confucianism` 精确匹配到 `korean-confucianism` 属语义错配，不得自动采用）。清单：
+
+* `specs/070-full-rust-migration/results/en-related-links-upstream-2026-12-07.tsv`
+* `specs/070-full-rust-migration/results/en-related-links-canonical-2026-12-07.tsv`
+* `specs/070-full-rust-migration/results/en-related-links-alias-candidates-2026-12-07.tsv`
+
+在用户裁定 262 处缺口的处置前，全量重转暂停。
 
 ## 落点
 
