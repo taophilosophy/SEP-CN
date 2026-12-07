@@ -38,6 +38,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 from tools import term_harvest as th  # noqa: E402
+from tools.common import writable_path  # noqa: E402
 
 POOL = os.path.join(ROOT, "tasks", "term-pool.json")
 OUT = os.path.join(ROOT, "specs", "008-terminology-campaign", "results")
@@ -131,8 +132,9 @@ def main(argv=None):
     }
     os.makedirs(out_dir, exist_ok=True)
     jp = os.path.join(out_dir, "grade-%s.json" % today)
-    tmp = jp + ".tmp"
-    json.dump(manifest, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    tmp = writable_path(jp + ".tmp")
+    with tmp.open("w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=1)
     os.replace(tmp, jp)
     # 人读摘要
     lines = [
@@ -154,8 +156,8 @@ def main(argv=None):
             lines.append("* [%s|%s] %s" % (r["type"], r["freq"], r["en"]))
     md = "\n".join(lines) + "\n"
     mp = os.path.join(out_dir, "grade-%s.md" % today)
-    tmp2 = mp + ".tmp"
-    with open(tmp2, "w", encoding="utf-8", newline="\n") as f:
+    tmp2 = writable_path(mp + ".tmp")
+    with tmp2.open("w", encoding="utf-8", newline="\n") as f:
         f.write(md)
     os.replace(tmp2, mp)
     print("  → %s" % jp)

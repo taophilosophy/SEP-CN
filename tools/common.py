@@ -16,12 +16,37 @@ import tempfile
 import threading
 import time
 from datetime import datetime, timezone
+from pathlib import Path
 
 # baseline/entries.json 的读改写全程互斥（并发抓取多线程共用一把锁；
 # 锁须横跨 读→改→写 整体，单函数内部分段加锁不构成原子性）
 BASELINE_LOCK = threading.Lock()
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def writable_path(path):
+    """解析写目标并限制在仓库根或系统临时目录内（Mimosa 路径穿越判据）。"""
+    target = Path(path).resolve()
+    for root in (Path(ROOT).resolve(), Path(tempfile.gettempdir()).resolve()):
+        try:
+            target.relative_to(root)
+            return target
+        except ValueError:
+            continue
+    raise ValueError("write outside repo/temp: %s" % target)
+
+
+def readable_path(path):
+    """解析读目标并限制在仓库根或系统临时目录内（Mimosa 路径穿越判据）。"""
+    target = Path(path).resolve()
+    for root in (Path(ROOT).resolve(), Path(tempfile.gettempdir()).resolve()):
+        try:
+            target.relative_to(root)
+            return target
+        except ValueError:
+            continue
+    raise ValueError("read outside repo/temp: %s" % target)
 
 
 # Windows 原生 stdout 在管道下默认 gbk：仅在尚未是 UTF-8 时包装一次
@@ -101,21 +126,23 @@ def read_text(path):
 def write_text(path, text):
     """UTF-8 无 BOM、LF 行尾写入。"""
     data = text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
-    with open(path, "wb") as f:
+    target = writable_path(path)
+    with target.open("wb") as f:
         f.write(data)
 
 
 def write_text_verified(path, text):
     """写文本并读回比对（零信任：SMB 写入可能静默不一致），重试 3 次。"""
     data = text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
+    target = writable_path(path)
     last = None
     for attempt in range(3):
         try:
-            with open(path, "wb") as f:
+            with target.open("wb") as f:
                 f.write(data)
                 f.flush()
                 os.fsync(f.fileno())
-            with open(path, "rb") as f:
+            with target.open("rb") as f:
                 if f.read() == data:
                     return sha256_bytes(data)
             last = OSError("readback mismatch on %s (attempt %d)" % (path, attempt + 1))

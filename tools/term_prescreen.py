@@ -30,6 +30,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 from tools import term_harvest as th  # noqa: E402
+from tools.common import writable_path  # noqa: E402
 
 POOL = os.path.join(ROOT, "tasks", "term-pool.json")
 OUT = os.path.join(ROOT, "specs", "008-terminology-campaign", "results")
@@ -180,13 +181,13 @@ def main(argv=None):
                 manifest["touched"] = max(old.get("touched", 0), touched)
             except (ValueError, OSError):
                 pass
-        tmp = mpath + ".tmp"
-        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        tmp = writable_path(mpath + ".tmp")
+        with tmp.open("w", encoding="utf-8", newline="\n") as f:
             json.dump(manifest, f, ensure_ascii=False, indent=1)
         os.replace(tmp, mpath)
         # 原子写回候选池
-        tmp2 = pool_path + ".tmp"
-        with open(tmp2, "w", encoding="utf-8", newline="\n") as f:
+        tmp2 = writable_path(pool_path + ".tmp")
+        with tmp2.open("w", encoding="utf-8", newline="\n") as f:
             json.dump(pool, f, ensure_ascii=False, indent=1)
         os.replace(tmp2, pool_path)
         print("  manifest → %s" % mpath)

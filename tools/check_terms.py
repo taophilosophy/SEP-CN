@@ -48,6 +48,7 @@ import sys
 import time
 from collections import defaultdict
 from datetime import datetime, timezone
+from pathlib import Path
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:
@@ -60,6 +61,7 @@ if ROOT not in sys.path:
 # 解析/折叠原语唯一实现（specs/033）：norm_key 仍是 A 引号折叠键口径
 # （= register_lib.norm_key_quote），比对语义不变；B/C 口径见 register_lib。
 from tools import term_pairing  # noqa: E402  ADR-0088 配对判据共享实现
+from tools.common import readable_path, writable_path  # noqa: E402
 from tools.register_lib import (  # noqa: E402
     HEADER_WORDS,  # noqa: F401  对外再导出（term_audit 等消费）
     is_data_row,  # noqa: E402,F401
@@ -426,8 +428,8 @@ def _atomic_write(path, text):
     d = os.path.dirname(path)
     if d:
         os.makedirs(d, exist_ok=True)
-    tmp = "%s.%d.tmp" % (path, os.getpid())
-    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+    tmp = writable_path("%s.%d.tmp" % (path, os.getpid()))
+    with tmp.open("w", encoding="utf-8", newline="\n") as f:
         f.write(text)
     last = None
     for _ in range(60):
@@ -690,7 +692,8 @@ def write_ledger(path, rows, docs):
     parent = os.path.dirname(os.path.abspath(path))
     if parent:
         os.makedirs(parent, exist_ok=True)
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
+    target = writable_path(path)
+    with target.open("w", encoding="utf-8", newline="\n") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
         f.write("\n")
 
@@ -700,8 +703,9 @@ def check_ledger(path):
 
     只校验台账自身，不读登记册、不跑正文核销；闭合返回 0，违例返回 1。
     """
+    target = readable_path(path) if path else Path(path)
     try:
-        with open(path, encoding="utf-8") as f:
+        with target.open(encoding="utf-8") as f:
             data = json.load(f)
     except (OSError, ValueError) as e:
         print("台账不可读: %s（%s）" % (path, e))
@@ -763,6 +767,8 @@ def gate_json(argv=None):
         i += 1
     if injected and "--registry2" not in argv:
         reg2 = ""
+    reg = str(readable_path(reg)) if reg else reg
+    reg2 = str(readable_path(reg2)) if reg2 else reg2
     tables = [("登记册", reg, True)]
     if reg2:
         tables.append(("人名表", reg2, False))
@@ -817,15 +823,15 @@ def main(argv=None):
         if argv[i] == "--check-ledger":
             return check_ledger(argv[i + 1] if i + 1 < len(argv) else "")
         if argv[i] == "--registry":
-            reg_path, i, injected = argv[i + 1], i + 1, True
+            reg_path, i, injected = str(readable_path(argv[i + 1])), i + 1, True
         elif argv[i] == "--registry2":
-            reg2_path, i = argv[i + 1], i + 1
+            reg2_path, i = str(readable_path(argv[i + 1])), i + 1
         elif argv[i] == "--ledger":
-            ledger_path, i = argv[i + 1], i + 1
+            ledger_path, i = str(readable_path(argv[i + 1])), i + 1
         elif argv[i] == "--pair-index":
-            pair_index_path, i = argv[i + 1], i + 1
+            pair_index_path, i = str(readable_path(argv[i + 1])), i + 1
         elif argv[i] == "--std-index":
-            std_index_path, i = argv[i + 1], i + 1
+            std_index_path, i = str(readable_path(argv[i + 1])), i + 1
         i += 1
     if ledger_path and not docs:
         print("--ledger 仅在 --docs 模式可用（先给台账路径，再给 --docs <词条>…）")

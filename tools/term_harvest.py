@@ -33,6 +33,7 @@ except (AttributeError, ValueError, OSError):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)  # 脚本直跑时保证 from tools import 可用
+from tools.common import writable_path  # noqa: E402
 from tools.register_lib import norm_key, norm_key_quote, person_path, term_path  # noqa: E402
 
 CORPUS = os.path.join(ROOT, "en")
@@ -813,8 +814,8 @@ def main(argv=None):
         if refresh or not os.path.exists(cache_path):
             counter, forms, types = extract_slug(path)
             data = {"counts": dict(counter), "forms": forms, "types": types}
-            tmp = cache_path + ".tmp"
-            with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+            tmp = writable_path(cache_path + ".tmp")
+            with tmp.open("w", encoding="utf-8", newline="\n") as f:
                 json.dump(data, f, ensure_ascii=False, sort_keys=True)
             os.replace(tmp, cache_path)
         else:
@@ -886,8 +887,8 @@ def main(argv=None):
         "低频尾部留存单篇缓存（results/harvest-cache/，本地）；" % (PHRASE_MIN_FREQ, OTHER_MIN_FREQ),
         "usage": "status 状态机（沿袭原 term-candidates.json 先例，已并入本池）：new→published@日期|held:理由|rejected:理由",  # noqa: E501
     }
-    tmp = pool_path + ".tmp"
-    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+    tmp = writable_path(pool_path + ".tmp")
+    with tmp.open("w", encoding="utf-8", newline="\n") as f:
         json.dump(pool, f, ensure_ascii=False, indent=1, sort_keys=False)
     os.replace(tmp, pool_path)
     print(

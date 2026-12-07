@@ -32,6 +32,7 @@ from tools.common import (
     sha256_bytes,
     sha256_file,
     utcnow_iso,
+    writable_path,
     write_json_verified,
 )
 from tools.divergence import load_divergences
@@ -110,7 +111,8 @@ def fetch_one(slug, force, archive_edition=None):
             "先 compare.py 差异裁定，divergence.py carry <path> --new <快照> 随迁，再重抓",
         }
     if force or not os.path.exists(idx_path) or not index_same:
-        with open(idx_path, "wb") as f:
+        target = writable_path(idx_path)
+        with target.open("wb") as f:
             f.write(data)
     entry = parser.parse_entry(open(idx_path, "rb").read().decode("utf-8", "replace"))
     pub = next((b for b in entry["blocks"] if b["type"] == "pubinfo"), None)
@@ -128,7 +130,8 @@ def fetch_one(slug, force, archive_edition=None):
         path = contained_path(edir, relpath.replace("/", os.sep), root=REPO_ROOT)
         same = os.path.exists(path) and sha256_file(path) == sha256_bytes(payload)
         if force or not same:
-            with open(path, "wb") as f:
+            target = writable_path(path)
+            with target.open("wb") as f:
                 f.write(payload)
         return {"path": "html/%s/%s" % (slug, relpath), "sha256": sha256_file(path), "bytes": os.path.getsize(path)}
 
