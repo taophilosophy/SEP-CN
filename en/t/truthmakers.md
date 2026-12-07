@@ -1,4 +1,5 @@
 # Truthmakers
+
 **First published Sat Feb 23, 2013; substantive revision Mon Sep 23, 2024**
 
 *MacBride, Fraser, Daly, Christopher*
@@ -401,11 +402,7 @@ Asay draws another connection with minimalism or deflationary theories of truth.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truthmakers). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/truthmakers/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=truthmakers&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/truthmakers/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truthmakers" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truthmakers/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truthmakers&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truthmakers/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -413,7 +410,7 @@ Asay draws another connection with minimalism or deflationary theories of truth.
 
 ## Related Entries
 
-dependence, ontological | facts | grounding, metaphysical | Lewis, David | logical atomism: Russell’s | properties | propositions | relations | states of affairs | truth | Wittgenstein, Ludwig: logical atomism
+[dependence, ontological](../d/dependence-ontological.md) | [facts](../f/facts.md) | [grounding, metaphysical](../g/grounding.md) | [Lewis, David](../d/david-lewis.md) | [logical atomism: Russell’s](../l/logical-atomism.md) | [properties](../p/properties.md) | [propositions](../p/propositions.md) | [relations](../r/relations.md) | [states of affairs](../s/states-of-affairs.md) | [truth](../t/truth.md) | [Wittgenstein, Ludwig: logical atomism](../w/wittgenstein-atomism.md)
 
 ### Acknowledgments
 

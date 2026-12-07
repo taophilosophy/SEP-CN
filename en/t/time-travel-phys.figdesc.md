@@ -2,7 +2,7 @@
 
 > （《time-travel-phys》词条补充材料，源：plato.stanford.edu/entries/time-travel-phys/figdesc.html）
 
-#### Supplement to Time Travel and Modern Physics
+## Supplement to Time Travel and Modern Physics
 
 ## Long descriptions for some figures in Time Travel and Modern Physics
 
@@ -34,24 +34,24 @@ Figure 6 shares similarities with figure 3, figure 4, and figure 5. Each has at 
 
 A graph of nine nodes labeled *a* though *i* with three per row. Arrows go from:
 
-- *a* to *d* and *e*
-- *b* to *e* and *f*
-- *c* to *f*
-- *d* to *g*
-- *e* to *g* and *h*
-- *f* to *h* and *i*
+* *a* to *d* and *e*
+* *b* to *e* and *f*
+* *c* to *f*
+* *d* to *g*
+* *e* to *g* and *h*
+* *f* to *h* and *i*
 
 ### Figure 8 description
 
 A graph of six nodes with the first row having *v*, *z*, *w*; the second row *x*, *y*; and the last row *z* (again). Arrows go from:
 
-- nowhere to *v* (twice) and *w* (twice)
-- *v* to nowhere and *x*
-- *z* (first row) to *x* and *y*
-- *w* to *y* and nowhere
-- *x* to nowhere and *z* (last row)
-- *y* to *z* (last row) and nowhere
-- the word “identify” to both *z* nodes
+* nowhere to *v* (twice) and *w* (twice)
+* *v* to nowhere and *x*
+* *z* (first row) to *x* and *y*
+* *w* to *y* and nowhere
+* *x* to nowhere and *z* (last row)
+* *y* to *z* (last row) and nowhere
+* the word “identify” to both *z* nodes
 
 ### Figure 9 description
 
@@ -61,11 +61,11 @@ A sphere on blue arrows heads towards mouth 1 but is hit by another sphere comin
 
 A 2 by 2 grid of boxes labeled on the bottom row as $S_1$ and $S_3$ and on the top row as $S_2$ and $S_4$. Arrows:
 
-- from below to $S_1$
-- from $S_1$ to $S_2$
-- from $S_2$ to $S_3$
-- from $S_3$ to $S_4$
-- from $S_4$ upwards
+* from below to $S_1$
+* from $S_1$ to $S_2$
+* from $S_2$ to $S_3$
+* from $S_3$ to $S_4$
+* from $S_4$ upwards
 
 A left-right arrow points to the arrows going from $S_1$ to $S_2$ and $S_3$ to $S_4$
 

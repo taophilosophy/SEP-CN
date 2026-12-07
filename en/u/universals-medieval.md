@@ -1,4 +1,5 @@
 # The Medieval Problem of Universals
+
 **First published Sun Sep 10, 2000; substantive revision Sun Feb 27, 2022**
 
 *Klima, Gyula*
@@ -349,24 +350,20 @@ These developments, therefore, also put an end to the specifically *medieval* pr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=universals-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/universals-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=universals-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/universals-medieval/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=universals-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/universals-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=universals-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/universals-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Klima, G., 1997, [Comments](https://faculty.fordham.edu/klima/King.htm) on Peter King, “[The Failure of Ockham’s Nominalism](https://faculty.fordham.edu/klima/pking.htm)”, (Paper read at the Central Division Meeting of the American Philosophical Association, Pittsburgh, PA, April 26, 1997.)
-- Klima, G., 1996b “[*Nulla virtus cognoscitiva circa proprium obiectum decipitur*](https://faculty.fordham.edu/klima/APA.htm)” comments on Robert Pasnau, “[The Identity of Knower and Known](https://faculty.fordham.edu/klima/APAPasnau.htm)”. (Paper read at the Central Division Meetings of the American Philosophical Association, Chicago, April 25, 1996.)
-- [Paul Spade’s Medieval Logic and Philosophy site](http://www.pvspade.com/Logic/index.html)
-- Spade, P. V., 1996a, [*Thoughts, Words and Things: An Introduction to Late Mediaeval Logic and Semantic Theory,*](http://www.pvspade.com/Logic/docs/thoughts.pdf) Version 1.0, 1996. (PDF file)
-- Spade, P. V., 1996b, “[Boethius against Universals: The Arguments in the Second Commentary on Porphyry](http://www.pvspade.com/Logic/docs/boethius.pdf)” (PDF file)
-- Spade, P. V., 1985, [*A Survey of Medieval Philosophy*](http://www.pvspade.com/Logic/docs/Survey%202%20Interim.pdf), Version 2.0, 1985. (PDF file)
+* Klima, G., 1997, [Comments](https://faculty.fordham.edu/klima/King.htm) on Peter King, “[The Failure of Ockham’s Nominalism](https://faculty.fordham.edu/klima/pking.htm)”, (Paper read at the Central Division Meeting of the American Philosophical Association, Pittsburgh, PA, April 26, 1997.)
+* Klima, G., 1996b “[*Nulla virtus cognoscitiva circa proprium obiectum decipitur*](https://faculty.fordham.edu/klima/APA.htm)” comments on Robert Pasnau, “[The Identity of Knower and Known](https://faculty.fordham.edu/klima/APAPasnau.htm)”. (Paper read at the Central Division Meetings of the American Philosophical Association, Chicago, April 25, 1996.)
+* [Paul Spade’s Medieval Logic and Philosophy site](http://www.pvspade.com/Logic/index.html)
+* Spade, P. V., 1996a, [*Thoughts, Words and Things: An Introduction to Late Mediaeval Logic and Semantic Theory,*](http://www.pvspade.com/Logic/docs/thoughts.pdf) Version 1.0, 1996. (PDF file)
+* Spade, P. V., 1996b, “[Boethius against Universals: The Arguments in the Second Commentary on Porphyry](http://www.pvspade.com/Logic/docs/boethius.pdf)” (PDF file)
+* Spade, P. V., 1985, [*A Survey of Medieval Philosophy*](http://www.pvspade.com/Logic/docs/Survey%202%20Interim.pdf), Version 2.0, 1985. (PDF file)
 
 ## Related Entries
 
-language of thought hypothesis | mental representation | mental representation: in medieval philosophy | properties | relations: medieval theories of | tropes
+[language of thought hypothesis](../l/language-thought.md) | [mental representation](../m/mental-representation.md) | [mental representation: in medieval philosophy](../r/representation-medieval.md) | [properties](../p/properties.md) | [relations: medieval theories of](../r/relations-medieval.md) | [tropes](../t/tropes.md)
 
 ## Notes（原文脚注）
 
@@ -552,7 +549,7 @@ Cf. Suarez, F., *Disputaciones Metafisicas*, pp. 360-361. For a somewhat differe
 
 [^callus-1967]: Callus, D. A., 1967, “Unicity and Plurality of Forms”, in *New Catholic Encyclopedia*, New York: McGraw-Hill, 1967–79.
 
-[^cross-2014]: Cross, R., 2014, “Medieval Theories of Haecceity”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/medieval-haecceity/](https://plato.stanford.edu/archives/sum2014/entries/medieval-haecceity/)>.
+[^cross-2014]: Cross, R., 2014, “Medieval Theories of Haecceity”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/medieval-haecceity/](../m/medieval-haecceity.md)>.
 
 [^gracia-1994]: Gracia, J., 1994, *Individuation in Scholasticism: The Later Middle Ages and the Counter Reformation* (1150–1650), Albany, NY: SUNY Press.
 
@@ -590,15 +587,15 @@ Cf. Suarez, F., *Disputaciones Metafisicas*, pp. 360-361. For a somewhat differe
 
 [^pasnau-2002]: Pasnau, R., 2002, *Thomas Aquinas on Human Nature: A Philosophical Study of Summa Theologiae 1a 75–89*, Cambridge: Cambridge University Press.
 
-[^pasnau-1999a]: –––, 1999a, “Peter John Olivi”, in *The Stanford Encyclopedia of Philosophy.* (Winter 1999 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win1999/entries/olivi/](https://plato.stanford.edu/archives/win1999/entries/olivi/)>
+[^pasnau-1999a]: –––, 1999a, “[Peter John Olivi](../o/olivi.md)”, in *The Stanford Encyclopedia of Philosophy.* (Winter 1999 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win1999/entries/olivi/](../o/olivi.md)>
 
-[^pasnau-1999b]: –––, 1999b, “Divine Illumination”, in *The Stanford Encyclopedia of Philosophy.* (Winter 1999 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win1999/entries/illumination/](https://plato.stanford.edu/archives/win1999/entries/illumination/)>
+[^pasnau-1999b]: –––, 1999b, “[Divine Illumination](../i/illumination.md)”, in *The Stanford Encyclopedia of Philosophy.* (Winter 1999 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win1999/entries/illumination/](../i/illumination.md)>
 
 [^pasnau-1997]: –––, 1997, *Theories of Cognition in the Later Middle Ages*, Cambridge: Cambridge University Press.
 
 [^read-1977]: Read, S. L., 1977, “The Objective Being of Ockham’s Ficta”, *The Philosophical Quarterly*, 27: 14–31.
 
-[^read-2015]: –––, 2015, “Medieval Theories: Properties of Terms”, in *The Stanford Encyclopedia of Philosophy.* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/medieval-terms/](https://plato.stanford.edu/archives/spr2015/entries/medieval-terms/)>
+[^read-2015]: –––, 2015, “Medieval Theories: Properties of Terms”, in *The Stanford Encyclopedia of Philosophy.* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/medieval-terms/](../m/medieval-terms.md)>
 
 [^schmidt-1966]: Schmidt, R. W., 1966, *The Domain of Logic according to Saint Thomas Aquinas*, The Hague: Martinus Nijhoff.
 

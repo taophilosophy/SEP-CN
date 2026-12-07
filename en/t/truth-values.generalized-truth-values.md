@@ -2,7 +2,7 @@
 
 > （《truth-values》词条补充材料，源：plato.stanford.edu/entries/truth-values/generalized-truth-values.html）
 
-#### Supplement to Truth Values
+## Supplement to Truth Values
 
 ## Generalized Truth Values and Multilattices
 

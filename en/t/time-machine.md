@@ -1,4 +1,5 @@
 # Time Machines
+
 **First published Thu Nov 25, 2004; substantive revision Wed May 22, 2024**
 
 *Earman, John, Wüthrich, Christian, Manchak, JB*
@@ -107,21 +108,17 @@ Time machines may never see daylight, and perhaps so for principled reasons that
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-machine). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/time-machine/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=time-machine&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/time-machine/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-machine" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/time-machine/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=time-machine&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/time-machine/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Krasnikov, S., 2003, “[Time Machine (1988–2001)](http://www.arxiv.org/abs/gr-qc/0305070/),” a brief account of the time machine problem; talk given at 11th U.K. Conference on the Foundations of Physics, Oxford, England, 9–13, Sept. 2002.
-- Norton, John, 2023, “[A Simple Minkowskian Time-Travel Spacetime](https://sites.pitt.edu/~jdnorton/papers/Minkowski_time_travel.pdf),” manuscript available online.
-- Rovelli, C., 2008, “[Loop Quantum Gravity](https://link.springer.com/article/10.12942/lrr-2008-5)”, in *Living Reviews in Relativity*.
+* Krasnikov, S., 2003, “[Time Machine (1988–2001)](http://www.arxiv.org/abs/gr-qc/0305070/),” a brief account of the time machine problem; talk given at 11th U.K. Conference on the Foundations of Physics, Oxford, England, 9–13, Sept. 2002.
+* Norton, John, 2023, “[A Simple Minkowskian Time-Travel Spacetime](https://sites.pitt.edu/~jdnorton/papers/Minkowski_time_travel.pdf),” manuscript available online.
+* Rovelli, C., 2008, “[Loop Quantum Gravity](https://link.springer.com/article/10.12942/lrr-2008-5)”, in *Living Reviews in Relativity*.
 
 ## Related Entries
 
-determinism: causal | space and time: the hole argument | time: thermodynamic asymmetry in | time travel | time travel: and modern physics
+[determinism: causal](../d/determinism-causal.md) | [space and time: the hole argument](../s/spacetime-holearg.md) | [time: thermodynamic asymmetry in](../t/time-thermo.md) | [time travel](../t/time-travel.md) | [time travel: and modern physics](../t/time-travel-phys.md)
 
 ### Acknowledgments
 
@@ -195,11 +192,11 @@ We thank Carlo Rovelli for discussions and John Norton for comments on an earlie
 
 [^andréka-2008]: Andréka, H., I. Németi, and C. Wüthrich, 2008, “A twist in the geometry of rotating black holes: seeking the cause of acausality,” *General Relativity and Gravitation*, 40: 1809–1823.
 
-[^arntzenius-2009]: Arntzenius, F. and T. Maudlin, 2009, “Time Travel and Modern Physics,” in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), URL = <[https://plato.stanford.edu/archives/spr2009/entries/time-travel-phys/](https://plato.stanford.edu/archives/spr2009/entries/time-travel-phys/)>.
+[^arntzenius-2009]: Arntzenius, F. and T. Maudlin, 2009, “Time Travel and Modern Physics,” in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), URL = <[https://plato.stanford.edu/archives/spr2009/entries/time-travel-phys/](../t/time-travel-phys.md)>.
 
 [^brightwell-2003]: Brightwell, G., H.F. Dowker, R.S. Garcia, J. Henson, and R.D. Sorkin, 2003, “‘Observables’ in causal set cosmology,” *Physical Review D*, 67: 08403. [[Preprint available online](http://www.arXiv.org/abs/gr-qc/0210061/).]
 
-[^callender-2001]: Callender, C., 2001, “Thermodynamic Asymmetry in Time,” in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2001 Edition), URL = <[https://plato.stanford.edu/archives/win2001/entries/time-thermo/](https://plato.stanford.edu/archives/win2001/entries/time-thermo/)>.
+[^callender-2001]: Callender, C., 2001, “Thermodynamic Asymmetry in Time,” in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2001 Edition), URL = <[https://plato.stanford.edu/archives/win2001/entries/time-thermo/](../t/time-thermo.md)>.
 
 [^callender-2017]: –––, 2017, *What Makes Time Special?*, Oxford: Oxford University Press.
 
@@ -239,7 +236,7 @@ We thank Carlo Rovelli for discussions and John Norton for comments on an earlie
 
 [^hawking-1970]: Hawking, S.W. and R. Penrose, 1970, “The Singularities of Gravitational Collapse and Cosmology,” *Proceedings of the Royal Society of London* A, 314: 529–548.
 
-[^hoefer-2003]: Hoefer, C., 2003, “Causal Determinism,” in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2003 Edition), URL = <[https://plato.stanford.edu/archives/spr2003/entries/determinism-causal/](https://plato.stanford.edu/archives/spr2003/entries/determinism-causal/)>.
+[^hoefer-2003]: Hoefer, C., 2003, “Causal Determinism,” in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2003 Edition), URL = <[https://plato.stanford.edu/archives/spr2003/entries/determinism-causal/](../d/determinism-causal.md)>.
 
 [^hounnonkpe-2019]: Hounnonkpe, R.A. and E. Minguzzi, 2019, “Globally Hyperbolic Spacetimes Can Be Defined Without the ‘Causal’ Condition,” *Classical and Quantum Gravity*, 36: 197001.
 
@@ -291,7 +288,7 @@ We thank Carlo Rovelli for discussions and John Norton for comments on an earlie
 
 [^nahin-1999]: Nahin, P.J., 1999, *Time Machines: Time Travel in Physics, Metaphysics, and Science Fiction*, New York: AIP Press, Springer.
 
-[^norton-2008]: Norton, J., 2008, “The Hole Argument,” in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2008 Edition), URL = <[https://plato.stanford.edu/archives/spr2008/entries/spacetime-holearg/](https://plato.stanford.edu/archives/spr2008/entries/spacetime-holearg/)>.
+[^norton-2008]: Norton, J., 2008, “The Hole Argument,” in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2008 Edition), URL = <[https://plato.stanford.edu/archives/spr2008/entries/spacetime-holearg/](../s/spacetime-holearg.md)>.
 
 [^ori-1993]: Ori, A., 1993, “Must Time-Machine Construction Violate the Weak Energy Condition?” *Physical Review Letters*, 71: 2517–2520.
 

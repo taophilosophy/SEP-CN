@@ -1,4 +1,5 @@
 # Transcendentalism
+
 **First published Thu Feb 6, 2003; substantive revision Tue Sep 12, 2023**
 
 *Goodman, Russell*
@@ -88,7 +89,7 @@ Although Thoreau advocated nonviolent action in “Resistance to Civil Governmen
 ### Primary Sources
 
 | **A** | *Emerson’s Antislavery Writings*, Joel Myerson and Len Gougeon (eds.), New Haven: Yale University Press, 1995. |
-| --- | --- |
+| ----- | -------------------------------------------------------------------------------------------------------------- |
 | **F** | Fuller, Margaret, *Woman in the Nineteenth Century*, Larry J. Reynolds (ed.), New York: W. W. Norton and Co., 1998 [Anthology with commentary] |
 | **J** | *A Year in Thoreau’s Journal: 1851*, H. Daniel Peck (ed.), New York: Penguin Classics, 1993. |
 | **JMN** | Emerson, Ralph Waldo. *The Journals and Miscellaneous Notebooks of Ralph Waldo Emerson*, William H. Gilman, et al. (eds.), Cambridge, MA: Harvard University Press, 1960– |
@@ -103,19 +104,15 @@ Although Thoreau advocated nonviolent action in “Resistance to Civil Governmen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=transcendentalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/transcendentalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=transcendentalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/transcendentalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=transcendentalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/transcendentalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=transcendentalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/transcendentalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Transcendentalists](https://web.archive.org/web/20180113194644/http://www.transcendentalists.com/) website by Jone Johnson Lewis (M. Div.), available at the Internet Archive.
+* [Transcendentalists](https://web.archive.org/web/20180113194644/http://www.transcendentalists.com/) website by Jone Johnson Lewis (M. Div.), available at the Internet Archive.
 
 ## Related Entries
 
-civil disobedience | Emerson, Ralph Waldo | Hume, David: on religion | Kant, Immanuel | Kant, Immanuel: transcendental arguments | Thoreau, Henry David
+[civil disobedience](../c/civil-disobedience.md) | [Emerson, Ralph Waldo](../e/emerson.md) | [Hume, David: on religion](../h/hume-religion.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: transcendental arguments](../k/kant-transcendental.md) | [Thoreau, Henry David](../t/thoreau.md)
 
 [^buell-2006]: Buell, Lawrence. *The American Transcendentalists: Essential Writings*, New York: Modern Library, 2006. [Anthology with commentary]
 

@@ -1,9 +1,10 @@
 # Types and Tokens
+
 **First published Fri May 1, 2026**
 
 *Liebesman, David*
 
-[*Editor’s Note: The following new entry by David Liebesman replaces the [former entry](https://plato.stanford.edu/archives/spr2026/entries/types-tokens/) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by David Liebesman replaces the [former entry](../t/types-tokens.md) on this topic by the previous author.*]
 
 I leave a note for my daughter: ‘Remember: homework, homework, homework!’. How many words are in the note? On the one hand, there are only two: ‘remember’ and ‘homework’. On the other hand, there are four: three inscriptions of ‘homework’ and one of ‘remember’. Both answers are correct. When we count word types, the answer is two. When we count word tokens, the answer is four. A similar distinction can be made in a variety of cases. Given three orange tabby cats, we can distinguish between the number of token cats (three) and the number of cat types (one). Given three Honda Civic cars, we can distinguish between the number of token cars (three) and the number of car types (one). The type/token distinction is a general metaphysical distinction thought to underlie the aforementioned cases.
 
@@ -315,7 +316,7 @@ Perhaps the most commonly held assumption about types is that if they exist, the
 
 The first reason to doubt that types are abstract is that they do seem to differ from paradigmatic abstracta. Focussing on word types and repeatable artworks, it certainly seems as if they are non-eternal and have contingent intrinsic properties. For instance, the word ‘the’ didn’t seem to exist before Middle English, and Hey Jude didn’t seem to exist before it was composed. And words may have been spelled differently than they actually are while musical works may have had different sonic profiles. In fact, some actual words have shifted their spelling over time: ‘doubt’ used to be spelled ‘dout’. Taking numbers to be paradigmatic abstracta, they seem to differ in both of these respects.
 
-There’s a familiar response to this worry: to take there to be abstract entities that differ from paradigmatic abstracta like numbers but are nonetheless still abstract. Artifacts like fictional works and characters are perhaps the most familiar sorts of entities people take to have this profile, but some have taken words to as well.[^note-25] Of course, such a view comes with a burden. Given the disanalogy between numbers and abstract artifacts, why think that abstract artifacts are genuinely abstract? Seriously examining this question would take us too far afield, see the entry on Abstract Objects for an inventory of views on what makes an object abstract. It is perhaps worth mentioning the most straightforward view: what makes abstract artifacts genuinely abstract is their lack of spatial properties. At least at first glance, this does seem to cohere with the way we talk about word types and repeatable artworks. There’s something tempting about the thought that the word ‘the’ itself lacks a spatial location, even if its tokens are located in many places, and *mutatis mutandis* for repeatable artworks like The Moonlight Sonata. This is not uncontroversial, however, and we’ll mention shortly.[^note-26]
+There’s a familiar response to this worry: to take there to be abstract entities that differ from paradigmatic abstracta like numbers but are nonetheless still abstract. Artifacts like fictional works and characters are perhaps the most familiar sorts of entities people take to have this profile, but some have taken words to as well.[^note-25] Of course, such a view comes with a burden. Given the disanalogy between numbers and abstract artifacts, why think that abstract artifacts are genuinely abstract? Seriously examining this question would take us too far afield, see the entry on [Abstract Objects](../a/abstract-objects.md) for an inventory of views on what makes an object abstract. It is perhaps worth mentioning the most straightforward view: what makes abstract artifacts genuinely abstract is their lack of spatial properties. At least at first glance, this does seem to cohere with the way we talk about word types and repeatable artworks. There’s something tempting about the thought that the word ‘the’ itself lacks a spatial location, even if its tokens are located in many places, and *mutatis mutandis* for repeatable artworks like The Moonlight Sonata. This is not uncontroversial, however, and we’ll mention shortly.[^note-26]
 
 The second reason to doubt that types are abstract is that in many cases we seem to speak is if types share properties with their instances, and these properties may conflict with being abstract. Here, for instance, is Wollheim (1968, 50–51)[^wollheim-1968] reflecting on the relationship between types and tokens in a discussion of the nature of artworks:
 
@@ -439,19 +440,15 @@ And finally, the very topic of §5 was left open. Until we have a better underst
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=types-tokens). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/types-tokens/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=types-tokens&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/types-tokens/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=types-tokens" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/types-tokens/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=types-tokens&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/types-tokens/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Wetzel, Linda, “Types and Tokens”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/types-tokens/](https://plato.stanford.edu/archives/spr2026/entries/types-tokens/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=types-tokens).]
+* Wetzel, Linda, “Types and Tokens”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/types-tokens/](../t/types-tokens.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=types-tokens).]
 
 ## Related Entries
 
-abstract objects | dualism | generic generalizations | mind/brain identity theory | multiple realizability | nominalism: in metaphysics | Peirce, Charles Sanders | Peirce, Charles Sanders: theory of signs | properties
+[abstract objects](../a/abstract-objects.md) | [dualism](../d/dualism.md) | [generic generalizations](../g/generics.md) | [mind/brain identity theory](../m/mind-identity.md) | [multiple realizability](../m/multiple-realizability.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Peirce, Charles Sanders: theory of signs](../p/peirce-semiotics.md) | [properties](../p/properties.md)
 
 ## Notes（原文脚注）
 
@@ -459,7 +456,7 @@ abstract objects | dualism | generic generalizations | mind/brain identity theor
 
 [^note-2]: See Lane 2024: §3 on the Peirce’s distinction between reality and existence. Peirce in addition holds that God does not exist, though God is real. See Gilmore 2006 for a detailed discussion.
 
-[^note-3]: See the entries on dualism and the mind/brain identity theory for discussion and references.
+[^note-3]: See the entries on [dualism](../d/dualism.md) and [the mind/brain identity theory](../m/mind-identity.md) for discussion and references.
 
 [^note-4]: See Lewis and Lewis 1970 for a discussion of holes and views on which they may be ordinary concrete things.
 
@@ -487,7 +484,7 @@ abstract objects | dualism | generic generalizations | mind/brain identity theor
 
 [^note-16]: Wetzel 2002 (247) emphasizes this problem.
 
-[^note-17]: See the entry on generic generalizations for an overview.
+[^note-17]: See the entry on [generic generalizations](../g/generics.md) for an overview.
 
 [^note-18]: See, e.g. Krifka et. al. 1995.
 
@@ -567,7 +564,7 @@ abstract objects | dualism | generic generalizations | mind/brain identity theor
 
 [^leech-2001]: Leech, Geoffrey, Paul Rayson, and Andrew Wilson, 2001, *Word Frequencies in Written and Spoken English*, London: Routledge.
 
-[^leslie-2022]: Leslie, Sarah-Jane and Adam Lerner, 2022, “Generic Generalizations”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/generics/](https://plato.stanford.edu/archives/fall2022/entries/generics/)>.
+[^leslie-2022]: Leslie, Sarah-Jane and Adam Lerner, 2022, “Generic Generalizations”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/generics/](../g/generics.md)>.
 
 [^lewis-1970]: Lewis, David K. and Stephanie Lewis, 1970, “Holes”, *Australasian Journal of Philosophy*, 48(2): 206–212.
 
@@ -589,7 +586,7 @@ abstract objects | dualism | generic generalizations | mind/brain identity theor
 
 [^quine-1987]: Quine, W.V.O., 1987, *Quiddities: An Intermittently Philosophical Dictionary*, Cambridge, MA: Harvard University Press, pp. 216–219
 
-[^robinson-2025]: Robinson, Howard and Ralph Weir, 2025, “Dualism”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/dualism/](https://plato.stanford.edu/archives/win2025/entries/dualism/)>.
+[^robinson-2025]: Robinson, Howard and Ralph Weir, 2025, “Dualism”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/dualism/](../d/dualism.md)>.
 
 [^rothstein-2017]: Rothstein, Susan, 2017, *Semantics for Counting and Measuring*, Cambridge: Cambridge University Press.
 
@@ -599,7 +596,7 @@ abstract objects | dualism | generic generalizations | mind/brain identity theor
 
 [^smart-1959]: Smart, J.J.C., 1959, “Sensations and Brain Processes”, *Philosophical Review*, 68: 141–56.
 
-[^smart-2022]: –––, 2022, “The Mind/Brain Identity Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/mind-identity/](https://plato.stanford.edu/archives/win2022/entries/mind-identity/)>.
+[^smart-2022]: –––, 2022, “The Mind/Brain Identity Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/mind-identity/](../m/mind-identity.md)>.
 
 [^stebbing-1935]: Stebbing, Susan, 1935, “Sounds, Shapes and Words”, *Proceedings of the Aristotelian Society*, (Supplementary Volume), 14: 1–21.
 
@@ -615,7 +612,7 @@ abstract objects | dualism | generic generalizations | mind/brain identity theor
 
 [^wetzel-2009]: Wetzel, Linda, 2009, *Types and Tokens: On Abstract Objects*, Cambridge, MA: MIT Press.
 
-[^wetzel-2018]: Wetzel, Linda, 2018, “Types and Tokens”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/types-tokens/](https://plato.stanford.edu/archives/fall2018/entries/types-tokens/)>.
+[^wetzel-2018]: Wetzel, Linda, 2018, “Types and Tokens”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/types-tokens/](../t/types-tokens.md)>.
 
 [^wilkinson-1995]: Wilkinson, Karina, 1995, “The Semantics of the Common Noun ‘Kind’”, in Gregory N. Carlson and Francis Jeffry Pelletier (eds.), *The Generic Book*, Chicago: University of Chicago Press, pp. 383–397.
 

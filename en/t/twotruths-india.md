@@ -1,4 +1,5 @@
 # The Theory of Two Truths in India
+
 **First published Thu Feb 17, 2011; substantive revision Mon May 16, 2022**
 
 *Thakchoe, Sonam*
@@ -206,10 +207,10 @@ All these arguments based on the facts of experience show that objects do not ex
 
 After the Buddha the philosopher who broke new ground on the theory of the two truths in the Madhyamaka system is a South Indian monk, Nāgārjuna (ca. 100 BCE–100 CE). Amongst his seminal philosophical works delineating the theory are Nāgārjuna’s
 
-- *Fundamental Verses on the Middle Way* (*Mūlamadhyamakakārikā* [MMK],
-- *Seventy Verses on Emptiness* (*Śunyatāsaptati*),
-- *Rebutting the Disputes* (*Vigrahvyāvartanī*[^note-9] and
-- *Sixty Verses on Logical Reasoning* (*Yuktiṣaṣṭikā*).
+* *Fundamental Verses on the Middle Way* (*Mūlamadhyamakakārikā* [MMK],
+* *Seventy Verses on Emptiness* (*Śunyatāsaptati*),
+* *Rebutting the Disputes* (*Vigrahvyāvartanī*[^note-9] and
+* *Sixty Verses on Logical Reasoning* (*Yuktiṣaṣṭikā*).
 
 Āryadeva’s work *Catuḥśatakaṣāstrakārikā* (*Four Hundred Verses*) is also considered as one of the foundational texts delineating Madhyamaka’s theory of the two truths.
 
@@ -233,9 +234,9 @@ According to this view the philosophical differentiations between the Svātantri
 
 Bhāvaviveka wrote some of the major Madhyamaka treatises including
 
-- *Lamp of Wisdom (Prajñāpradīpamūlamadhyamakavṛtti [PPMV], Dbu ma* tsha 45b–259b),
-- *Verses on the Heart of the Middle Way (Madhyamakahṛdayakārikā* [MadhHK],
-- *Blazes of Reasoning: A Commentary on Verses of the Heart of the Middle Way* (*Tarkajvālā*).
+* *Lamp of Wisdom (Prajñāpradīpamūlamadhyamakavṛtti [PPMV], Dbu ma* tsha 45b–259b),
+* *Verses on the Heart of the Middle Way (Madhyamakahṛdayakārikā* [MadhHK],
+* *Blazes of Reasoning: A Commentary on Verses of the Heart of the Middle Way* (*Tarkajvālā*).
 
 In these texts Bhāvavevika rejects the Brahmanical systems of Nyāya-Vaiśeṣika, Sāṃkhya-Yoga, Mīmāṃsā-Vedānta on both metaphysical and epistemological grounds. All the theories of truth and knowledge advanced in these systems from his Madhyamaka point of view are too rigid to be of any significant use. Bhāvavevika’s critiques of Ābhidharmikas—Vaibhāṣika and Sautrāntika—and Yogācāra predominantly target the ontological foundationalism which underpins their theories of the ultimate truth. He rejects them on the ground that from an analytic cognitive perspective, which scrutinises the nature of reality, nothing—subject and object—is found to be ultimately real since all things are rationally reduced to spatial parts or temporal moments. Thus he proposes the view that both the subject and the object are *conventionally* intrinsically real as both are conventional truths, where as both are *ultimately* intrinsically unreal as both are empty of ultimate reality, hence emptiness alone is the ultimate reality.
 
@@ -293,16 +294,16 @@ In conclusion: mirroring these two critically important philosophical positions 
 
 In the early eighth century Bhāvavevika and Jñānagarbha’s theory of the two truths was adopted and elucidated in the works of the latter’s student[^note-12] Śāntarakṣita (705–762) and his student Kamalaśīla (ca. 725–788). Śāntarakṣita wrote:
 
-- *Verses on the Ornament of the Middle Way (Madhyamakālaṁkārakārikā* [MAK], *Dbu ma* sa 53a–56b),
-- *Commentary on the Verses of the Ornament of the Middle Way (Madhyamakālaṁkāravṛtti,* [MAV], *Dbu ma* sa 56b–84a).
+* *Verses on the Ornament of the Middle Way (Madhyamakālaṁkārakārikā* [MAK], *Dbu ma* sa 53a–56b),
+* *Commentary on the Verses of the Ornament of the Middle Way (Madhyamakālaṁkāravṛtti,* [MAV], *Dbu ma* sa 56b–84a).
 
 In these works he argues for the synthesis of Madhyamaka and Yogācāra’s theories of the two truths which resulted in the formation of the Yogacārā-Svātantrika Madhyamaka—a subschool within the Svātantrika Madhyamaka. Kamalaśīla, who is a student of Śāntarakṣita, held the same conception of the two truths in his works:
 
-- *Subcommentary on the Ornament of the Middle Way* (*Madhyamakālaṁkārapañjikā*, Dbu ma sa 84a–133b),
-- *Light of the Middle Way* (*Madhyamakālokaḥ* [MA], *Dbu ma* sa 133b–244a),
-- *Discussion on the Light of Reality* (*Tattvāloka-nama-prakaraṇa*, *Dbu ma* sa 244b–273a),
-- *Establishing the Non-intrinsic Reality of All Phenomena* (*Sarvadharmāsvabhāvasiddhi*, Dbu ma sa 273a–291a),
-- *Stages of Meditation* (*Bhāvanākrama*, Dbu ma ki 22a–68b).
+* *Subcommentary on the Ornament of the Middle Way* (*Madhyamakālaṁkārapañjikā*, Dbu ma sa 84a–133b),
+* *Light of the Middle Way* (*Madhyamakālokaḥ* [MA], *Dbu ma* sa 133b–244a),
+* *Discussion on the Light of Reality* (*Tattvāloka-nama-prakaraṇa*, *Dbu ma* sa 244b–273a),
+* *Establishing the Non-intrinsic Reality of All Phenomena* (*Sarvadharmāsvabhāvasiddhi*, Dbu ma sa 273a–291a),
+* *Stages of Meditation* (*Bhāvanākrama*, Dbu ma ki 22a–68b).
 
 Unlike Jñānagarbha and Bhāvavevika’s realistic Sautrāntika Svātantrika Madhyamaka which presents conventional truth in agreement with the epistemological realism of the Sautrāntika and ultimate truth in agreement with non-foundationalist ontology of the Madhyamaka, Śāntarakṣita and Kamalaśīla advocate the Yogācāra Svātantrika Madhyamaka. They each maintain a basic presentation of conventional truth in agreement with the epistemological idealism of Yogācāra and the presentation of ultimate truth in agreement with the ontological non-foundationalism of the Madhyamaka. Therefore Śāntarakṣita concludes: “By relying on the Mind Only (cittamatra / sems tsam) one understands that external phenomena do not exist. And by relying on this [i.e., Madhyamaka] one understands that even [the mind] is thoroughly nonself.” ([MAK] 23 Dbu ma sa 56a) “Therefore, one attains a Mahāyāna [path] when one is able to ride the chariots of the two systems by holding to the reigns of logic.” ([MAK] 24 Dbu ma sa 56a) By “the two systems” Śāntarakṣita meant, Yogācāra’s account of the conventional truth with Madhyamaka’s account of the ultimate truth.[^note-13]
 
@@ -331,11 +332,11 @@ Both Śāntarakṣita and Kamalaśīla maintains that the emptiness of intrinsic
 
 The most well-known of Śāntarakśita’s arguments is the neither-one-nor many argument,[^note-14] which seeks to examine the final (or ultimate) identity (*ngo bo la dpyod pa*) of all phenomena. In his [MAK] and [MAV] Śāntarakṣita develops this argument in a great detail. The essential feature of the argument is as follows: “The entities that are proclaimed by our own [Buddhist] schools and the other [non-Buddhist] schools, lack intrinsic identity because in reality their identity is neither a (1) singular nor a (2) plural—like a reflection.” ([MAK] 1, *Dbu ma* sa 53a) In this argument:
 
-- The subject (*rtsod gzhi cos can*): the entities that are proclaimed by our own Buddhist schools and the other non-Buddhist schools (from here on ‘all entities.)
-- The property to be proved (*sādhyadharma* / *sgrub bya’i chos*) : the lack of intrinsic identity.
-- What is being proved (*sādhya* / *sgrub bya*) : all entities lack the intrinsic identity.
-- The reason (hetu / rtags) or means of proof (*sādhana* / *sgrub byed*) : in reality their identity is neither a singular nor a plural.
-- Example: like a reflection.
+* The subject (*rtsod gzhi cos can*): the entities that are proclaimed by our own Buddhist schools and the other non-Buddhist schools (from here on ‘all entities.)
+* The property to be proved (*sādhyadharma* / *sgrub bya’i chos*) : the lack of intrinsic identity.
+* What is being proved (*sādhya* / *sgrub bya*) : all entities lack the intrinsic identity.
+* The reason (hetu / rtags) or means of proof (*sādhana* / *sgrub byed*) : in reality their identity is neither a singular nor a plural.
+* Example: like a reflection.
 
 According to Śāntarakṣita the validity of the neither-one-nor many argument depends on whether or not it satisfies the triple criteria (*trirūpaliṅga / tshul gsum*) of formal probative reasoning. The first criterion (*pakṣadharmatā / phyogs chos*) shows that the reason qualifies the subject (*phyogs / pakṣa or chos can / dharmin*), i.e., that the subject must be proven to have the property of the reason. That is, all entities must be shown, in reality, as neither singular nor plural. And therefore this argument consists of two premises:
 
@@ -376,13 +377,13 @@ Briefly, then, it is clear the two Svātantriak schools—Sautrāntika-Svātantr
 
 Bhāvaviveka’s Svātantrika Madhyamaka theory of the two truths soon came under attack from Candrakīrti (ca. 600–650) who, among other works, wrote the following:
 
-- *Clear-word Commentary on the Fundamental Verses of the Middle Way* (*Mūlamadhyamakavṛttiprasannapadā* [PP], known simply as *Prasannapadā*, *Dbu ma* ‘a 1b–200a),
-- *An Introduction on Madhyamaka* (*Madhyamakāvatāra* [M], *Dbu ma* ‘a 201b–219a),
-- *Commentary on Introduction on Madhyamaka* (*Madhyamakāvatārabhāśya* [MBh], *Dbu ma* ‘a 220b–348a),
-- *Commentary on Four Hundred Verses* (*Catuúṣatakaṭika*, *Dbu ma* ya 30b–239a),
-- *Commentary on Seventy Verses on Emptiness* (*Śūnayatāsaptativṛtti*, *Dbu ma* tsa 110a–121a),
-- *Commentary on Sixty Verses on Reasoning* (*Yuktiṣaṣṭhikavṛtii*, *Dbu ma* ya 1b–30b), and
-- *Discussion on the Five Aggregates* (*Pañcaskandhaprakaraṇa*, *Dbu ma* ya 239b–266b)
+* *Clear-word Commentary on the Fundamental Verses of the Middle Way* (*Mūlamadhyamakavṛttiprasannapadā* [PP], known simply as *Prasannapadā*, *Dbu ma* ‘a 1b–200a),
+* *An Introduction on Madhyamaka* (*Madhyamakāvatāra* [M], *Dbu ma* ‘a 201b–219a),
+* *Commentary on Introduction on Madhyamaka* (*Madhyamakāvatārabhāśya* [MBh], *Dbu ma* ‘a 220b–348a),
+* *Commentary on Four Hundred Verses* (*Catuúṣatakaṭika*, *Dbu ma* ya 30b–239a),
+* *Commentary on Seventy Verses on Emptiness* (*Śūnayatāsaptativṛtti*, *Dbu ma* tsa 110a–121a),
+* *Commentary on Sixty Verses on Reasoning* (*Yuktiṣaṣṭhikavṛtii*, *Dbu ma* ya 1b–30b), and
+* *Discussion on the Five Aggregates* (*Pañcaskandhaprakaraṇa*, *Dbu ma* ya 239b–266b)
 
 In these philosophical works, Candrakīrti rejects the theories of the two truths in both Brahmanical and the Buddhist schools of Vaibhāṣika, Sautrāntika, Yogācāra and Svātantrika Madhyamaka. His chief reason for doing this is his deep mistrust of the varying degrees of metaphysical and epistemological foundationalism that these theories are committed to. For example Candrakīrti rejects Bhāvavevika’s reading of Nāgārjuna’s theory of the two truths and explicitly vindicates Buddhapālita’s Prāsaṅgika approach to understanding Nāgārjuna’s Madhyamaka. He does this by demonstrating the groundlessness of the fallacies Bhāvavevika attributed to Buddhapālita, and thereby rejecting Bhāvavevika’s admission and imposition upon Nāgārjuna’s non-foundationalist ontology of a kind of independent formal svātantra argument, which Candrakīrti saw as one encumbered by foundationalist metaphysics, and is incompatible with Nāgārjuna’s ontology. Instead of relying on the two truths theories of other schools, Candrakīrti proposes a distinctive non-foundationalist theory of the two truths in the Madhyamaka, and he defends it against his foundationalist opponents. This school later came to be known as the Prāsaṅgika Madhyamaka.
 
@@ -477,9 +478,9 @@ As we shall see Candrakīrti’s arguments come from two domains of analysis whi
 
 Let us begin with the first. The not-self argumnent demonstrates, as we shall see, unreality of conventionally real person. We shall develop this argument of Candrakīrti progressively in three steps:
 
-- correlation between personal self and the five aggregates;
-- arguments against personal self; and
-- reasons for positing personal self as merely dependently designated.
+* correlation between personal self and the five aggregates;
+* arguments against personal self; and
+* reasons for positing personal self as merely dependently designated.
 
 In order to appreciate Candrakīrti’s not-self argument, or the argument that shows unreality of conventionally real person, we need to understand Candrakīrti’s purpose of refuting personal self. According to Candrakīrti it is important that we look into the question: from where does the assumption of self arise before we go any further. He argues, like all the Buddhist philosophers do, the notion of self or the assumption of self arises in relation to personhood. After all it is a personal identity issue. To analyse the self therefore requires us to look closely among the parts that constitute a person, and given that the conception of self is embedded in personhood which is constituted by the five aggregates, we need to examine its relation to our conception of self.
 
@@ -491,14 +492,14 @@ Candrakīrti develops his arguments against personal self in a great detail in [
 
 So the structure of the nonself “chariot” argument that demonstrates unreality of a conventionally real person can be briefly stated as follows:
 
-- P1  Self is not distinct from the aggregates.
-- P2  Self is not identical to the aggregates.
-- P3  Self and the aggregates are not codependent upon each other.
-- P4  Self and the aggregates do not own each other.
-- P5  Self is not the shape of the aggregates.
-- P6  Self is not the collection of the aggregates.
-- P7  There is nothing more to a person than the five aggregates.
-- C  Therefore a real personal self does not exist.
+* P1  Self is not distinct from the aggregates.
+* P2  Self is not identical to the aggregates.
+* P3  Self and the aggregates are not codependent upon each other.
+* P4  Self and the aggregates do not own each other.
+* P5  Self is not the shape of the aggregates.
+* P6  Self is not the collection of the aggregates.
+* P7  There is nothing more to a person than the five aggregates.
+* C  Therefore a real personal self does not exist.
 
 There is no ultimately real self that can be logically proven to exist. If it did exist it has to be found when it is subjected to these sevenfold analyses. But the self is not found either to be different from the aggregates, nor identical to the aggregates, nor to be in possession of them, nor is the self *in* the aggregates, nor are the aggregates *in* the self, nor is the self the mere composite of the aggregates; nor is the self the shape or sizes of the aggregates. Since there is no more to a person any more than dependently designated self upon basis of the five aggregates, they exhaust all that there is in a person, Candrakīrti therefore concludes that there is no real self anywhere whatsoever to be found in the five aggregates.
 
@@ -549,7 +550,7 @@ To sum up, though this entry provides just an overview of the theory of the two 
 ### List of Abbreviations
 
 | [AK] | *Abhidharmakośakārikā* |
-| --- | --- |
+| ---- | ---------------------- |
 | [AKB] | *Abhidharmakośabhāṣya* |
 | [ĀlamPV] | *Ālambanaparīkṣāvṛtti* |
 | [M] | *Madhyamakāvatāra* |
@@ -575,11 +576,7 @@ Note: In the citations like *Mngon pa* khu 166b–167a), *Tshad ma* che 108b–1
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=twotruths-india). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/twotruths-india/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=twotruths-india&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/twotruths-india/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=twotruths-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/twotruths-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=twotruths-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/twotruths-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -587,7 +584,7 @@ Note: In the citations like *Mngon pa* khu 166b–167a), *Tshad ma* che 108b–1
 
 ## Related Entries
 
-Indian Philosophy (Classical): perceptual experience and concepts | Madhyamaka | nominalism: in metaphysics | properties | Śāntarakṣita | two truths in Tibet, theory of | Vasubandhu | Yogācāra
+[Indian Philosophy (Classical): perceptual experience and concepts](../p/perception-india.md) | [Madhyamaka](../m/madhyamaka.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | [properties](../p/properties.md) | [Śāntarakṣita](../s/saantarak-sita.md) | [two truths in Tibet, theory of](../t/twotruths-tibet.md) | [Vasubandhu](../v/vasubandhu.md) | [Yogācāra](../y/yogacara.md)
 
 ## Notes（原文脚注）
 

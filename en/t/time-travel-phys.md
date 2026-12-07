@@ -1,4 +1,5 @@
 # Time Travel and Modern Physics
+
 **First published Thu Feb 17, 2000; substantive revision Mon Mar 6, 2023**
 
 *Smeenk, Christopher, Arntzenius, Frank, Maudlin, Tim*
@@ -11,9 +12,9 @@ Modern physics strips away many aspects of the manifest image of time. Time as i
 
 Yet circular time generates paradoxes, familiar from science fiction stories featuring time travel:[^note-1]
 
-- *Consistency:* Kurt plans to murder his own grandfather Adolph, by traveling along a CTC to an appropriate moment in the past. He is an able marksman, and waits until he has a clear shot at grandpa. Normally he would not miss. Yet if he succeeds, there is no way that he will then exist to plan and carry out the mission. Kurt pulls the trigger: what can happen?
-- *Underdetermination:* Suppose that Kurt first travels back in order to give his earlier self a copy of *How to Build a Time Machine.* This is the same book that allows him to build a time machine, which he then carries with him on his journey to the past. Who wrote the book?
-- *Easy Knowledge:* A fan of classical music enhances their computer with a circuit that exploits a CTC. This machine efficiently solves problems at a higher level of computational complexity than conventional computers, leading (among other things) to finding the smallest circuits that can generate Bach’s oeuvre—and to compose new pieces in the same style. Such easy knowledge is at odds with our understanding of our epistemic predicament. (This third paradox has not drawn as much attention.)
+* *Consistency:* Kurt plans to murder his own grandfather Adolph, by traveling along a CTC to an appropriate moment in the past. He is an able marksman, and waits until he has a clear shot at grandpa. Normally he would not miss. Yet if he succeeds, there is no way that he will then exist to plan and carry out the mission. Kurt pulls the trigger: what can happen?
+* *Underdetermination:* Suppose that Kurt first travels back in order to give his earlier self a copy of *How to Build a Time Machine.* This is the same book that allows him to build a time machine, which he then carries with him on his journey to the past. Who wrote the book?
+* *Easy Knowledge:* A fan of classical music enhances their computer with a circuit that exploits a CTC. This machine efficiently solves problems at a higher level of computational complexity than conventional computers, leading (among other things) to finding the smallest circuits that can generate Bach’s oeuvre—and to compose new pieces in the same style. Such easy knowledge is at odds with our understanding of our epistemic predicament. (This third paradox has not drawn as much attention.)
 
 The first two paradoxes were once routinely taken to show that solutions with CTCs should be rejected—with charges varying from violating logic, to being “physically unreasonable”, to undermining the notion of free will. Closer analysis of the paradoxes has largely reversed this consensus. Physicists have discovered many solutions with CTCs and have explored their properties in pursuing foundational questions, such as whether physics is compatible with the idea of objective temporal passage (starting with Gödel 1949)[^gödel-1949]. Philosophers have also used time travel scenarios to probe questions about, among other things, causation, modality, free will, and identity (see, e.g., Earman 1972 and Lewis’s seminal 1976 paper)[^earman-1972][^lewis-1976].
 
@@ -323,24 +324,20 @@ Similarly, even if all of our consistency conditions can be met, it does not fol
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-travel-phys). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/time-travel-phys/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=time-travel-phys&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/time-travel-phys/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-travel-phys" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/time-travel-phys/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=time-travel-phys&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/time-travel-phys/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Adlam, Emily, unpublished, “[Is There Causation in Fundamental Physics? New Insights from Process Matrices and Quantum Causal Modelling](https://arxiv.org/abs/2208.02721)”, 2022, arXiv: 2208.02721. doi:10.48550/ARXIV.2208.02721
-- Rovelli, Carlo, unpublished, “[Can We Travel to the Past? Irreversible Physics along Closed Timelike Curves](https://arxiv.org/abs/1912.04702)”, arXiv: 1912.04702. doi:10.48550/ARXIV.1912.04702
+* Adlam, Emily, unpublished, “[Is There Causation in Fundamental Physics? New Insights from Process Matrices and Quantum Causal Modelling](https://arxiv.org/abs/2208.02721)”, 2022, arXiv: 2208.02721. doi:10.48550/ARXIV.2208.02721
+* Rovelli, Carlo, unpublished, “[Can We Travel to the Past? Irreversible Physics along Closed Timelike Curves](https://arxiv.org/abs/1912.04702)”, arXiv: 1912.04702. doi:10.48550/ARXIV.1912.04702
 
 ## Related Entries
 
-causation: backward | determinism: causal | quantum mechanics | quantum mechanics: retrocausality | space and time: being and becoming in modern physics | time machines | time travel
+[causation: backward](../c/causation-backwards.md) | [determinism: causal](../d/determinism-causal.md) | [quantum mechanics](../q/qm.md) | [quantum mechanics: retrocausality](../q/qm-retrocausality.md) | [space and time: being and becoming in modern physics](../s/spacetime-bebecome.md) | [time machines](../t/time-machine.md) | [time travel](../t/time-travel.md)
 
 ## Notes（原文脚注）
 
-[^note-1]: There is a large philosophical literature on the first two paradoxes (and others), see, e.g., the entry on time travel, Wasserman (2018)[^wasserman-2018], and Effingham (2020)[^effingham-2020], but very little on the easy knowledge paradox (emphasized by Deutsch 1991, discussed further below)[^deutsch-1991]. Our approach differs from the literature surveyed in these two books by focusing on the physical—rather than metaphysical—possibility of time travel.
+[^note-1]: There is a large philosophical literature on the first two paradoxes (and others), see, e.g., the entry on [time travel](../t/time-travel.md), Wasserman (2018)[^wasserman-2018], and Effingham (2020)[^effingham-2020], but very little on the easy knowledge paradox (emphasized by Deutsch 1991, discussed further below)[^deutsch-1991]. Our approach differs from the literature surveyed in these two books by focusing on the physical—rather than metaphysical—possibility of time travel.
 
 [^note-2]: Multiple collisions are handled in the obvious way by continuity considerations: just continue straight lines through the collision point and identify which particle is which by their ordering in space.
 
@@ -352,7 +349,7 @@ causation: backward | determinism: causal | quantum mechanics | quantum mechanic
 
 [^note-6]: Recently physicists have developed a similar computational approach (called the process matrix formalism) to describe interactions among systems with indefinite causal structure. See Adlam (unpublished) for a philosophical discussion and references to the physics literature.
 
-[^note-7]: In this section we will presume familiarity with quantum mechanics. See, for example, the entry on quantum mechanics, and its extremely useful guide to further reading, for an entry point to this subject.
+[^note-7]: In this section we will presume familiarity with quantum mechanics. See, for example, the entry on [quantum mechanics](../q/qm.md), and its extremely useful guide to further reading, for an entry point to this subject.
 
 [^aaronson-2013]: Aaronson, Scott, 2013, *Quantum Computing since Democritus*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511979309
 

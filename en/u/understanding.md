@@ -1,4 +1,5 @@
 # Understanding
+
 **First published Thu May 6, 2021**
 
 *Grimm, Stephen*
@@ -313,19 +314,15 @@ A further question is why, on the Heideggerian framework, the state of projectin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=understanding). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/understanding/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=understanding&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/understanding/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=understanding" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/understanding/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=understanding&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/understanding/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Gordon, Emma C., 2017, “[Understanding in Epistemology](https://iep.utm.edu/understa/)”, *The Internet Encyclopedia of Philosophy*.
+* Gordon, Emma C., 2017, “[Understanding in Epistemology](https://iep.utm.edu/understa/)”, *The Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Collingwood, Robin George | Dilthey, Wilhelm | *episteme* and *techne* [= scientific knowledge and expertise] | epistemology | epistemology: virtue | Gadamer, Hans-Georg | Herder, Johann Gottfried von | hermeneutics | knowledge, value of | scientific explanation: 20th century theories | testimony: epistemological problems of | Vico, Giambattista
+[Collingwood, Robin George](../c/collingwood.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [*episteme* and *techne* \[= scientific knowledge and expertise\]](../e/episteme-techne.md) | [epistemology](../e/epistemology.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [Gadamer, Hans-Georg](../g/gadamer.md) | [Herder, Johann Gottfried von](../h/herder.md) | [hermeneutics](../h/hermeneutics.md) | [knowledge, value of](../k/knowledge-value.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [testimony: epistemological problems of](../t/testimony-episprob.md) | [Vico, Giambattista](../v/vico.md)
 
 ### Acknowledgments
 
@@ -577,7 +574,7 @@ I am grateful to the following for helpful comments and conversations regarding 
 
 [^nozick-1981]: Nozick, Robert, 1981, *Philosophical Explanations*, Cambridge, MA: Harvard University Press.
 
-[^parry-2003]: Parry, Richard, 2003 [2020], “*Episteme* and *Techne*”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/episteme-techne/](https://plato.stanford.edu/archives/sum2020/entries/episteme-techne/)>.
+[^parry-2003]: Parry, Richard, 2003 [2020], “*Episteme* and *Techne*”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/episteme-techne/](../e/episteme-techne.md)>.
 
 [^pasnau-2010]: Pasnau, Robert, 2010, “Medieval Social Epistemology: Scientia for Mere Mortals”, *Episteme*, 7(1): 23–41. doi:10.3366/E1742360009000793
 

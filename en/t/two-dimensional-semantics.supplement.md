@@ -2,7 +2,7 @@
 
 > （《two-dimensional-semantics》词条补充材料，源：plato.stanford.edu/entries/two-dimensional-semantics/supplement.html）
 
-#### Supplement to Two-Dimensional Semantics
+## Supplement to Two-Dimensional Semantics
 
 ## The 2D Argument Against Materialism
 
@@ -10,20 +10,7 @@ The most famous application of Chalmers’ 2D semantics is his argument against 
 
 Let ‘$P$’ to stand for an exhaustive microphysical description of the real world together with an indication of your current location within it. And let ‘$Q$’ stand for some phenomenal truth. For concreteness, let’s take $Q$ be the claim *that someone has phenomenal experiences*. If $(P \amp \neg Q)$ is true, then the world is such that human beings physically exactly like us are all “zombies”: they have no pains or any other phenomenal experiences. Chalmers’ 2D argument against materialism can now be formulated as follows (Chalmers 2009):
 
-| 1. | $Q$ is true. | [Empirical observation] |
-| --- | --- | --- |
-| 2. | $(P \amp \neg Q)$ is apriori coherent. | [Apriori reflection] |
-| 3. | If $(P \amp \neg Q)$ is apriori coherent, then there are epistemically possible scenarios relative to which the epistemic 1-intension of $(P \amp \neg Q)$ yields the value True (i.e., there are apriori coherent scenarios which, if actual, would make the target sentence true). |   |
-|   |   | [Epistemic 2D framework] |
-| 4. | For any such epistemically possible scenario, there is a corresponding metaphysically possible (centered) world. |   |
-|   |   | [Modal rationalism] |
-| 5. | The epistemic 1-intension and the subjunctive 2-intension of $(P \amp \neg Q)$ are the same: if the 1-intension of $(P \amp \neg Q)$ yields the value True for a scenario, then there is a corresponding possible world for which the 2-intension of $(P \amp \neg Q)$ yields the value True. |   |
-|   |   | [Semantic stability of ‘$P$’ and ‘$Q$’] |
-| 6. | If $(P \amp \neg Q)$ is apriori coherent, then $(P \amp \neg Q)$ is metaphysically possible: there is a possible world at which its subjunctive 2-intension is true. |   |
-|   |   | [3,4,5] |
-| 7. | If $(P \amp \neg Q)$ is metaphysically possible in this sense, then materialism is false. |   |
-|   |   | [Definition of ‘materialism’, 1] |
-| 8. | So materialism is false. | [2,6,7] |
+<table> <tbody> <tr> <td>1.</td> <td>$Q$ is true.</td> <td class="right">[Empirical observation]</td> </tr> <tr> <td>2.</td> <td>$(P \amp \neg Q)$ is apriori coherent.</td> <td class="right">[Apriori reflection]</td> </tr> <tr> <td>3.</td> <td colspan="2">If $(P \amp \neg Q)$ is apriori coherent, then there are epistemically possible scenarios relative to which the epistemic 1-intension of $(P \amp \neg Q)$ yields the value True (i.e., there are apriori coherent scenarios which, if actual, would make the target sentence true).</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td class="right">[Epistemic 2D framework]</td> </tr> <tr> <td>4.</td> <td colspan="2">For any such epistemically possible scenario, there is a corresponding metaphysically possible (centered) world.</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td class="right">[Modal rationalism]</td> </tr> <tr> <td>5.</td> <td colspan="2">The epistemic 1-intension and the subjunctive 2-intension of $(P \amp \neg Q)$ are the same: if the 1-intension of $(P \amp \neg Q)$ yields the value True for a scenario, then there is a corresponding possible world for which the 2-intension of $(P \amp \neg Q)$ yields the value True.</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td class="right">[Semantic stability of &lsquo;$P$&rsquo; and &lsquo;$Q$&rsquo;]</td> </tr> <tr> <td>6.</td> <td colspan="2">If $(P \amp \neg Q)$ is apriori coherent, then $(P \amp \neg Q)$ is metaphysically possible: there is a possible world at which its subjunctive 2-intension is true.</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td class="right">[3,4,5]</td> </tr> <tr> <td>7.</td> <td colspan="2">If $(P \amp \neg Q)$ is metaphysically possible in this sense, then materialism is false.</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td class="right">[Definition of &lsquo;materialism&rsquo;, 1]</td> </tr> <tr> <td>8.</td> <td>So materialism is false.</td> <td class="right">[2,6,7]</td> </tr> </tbody> </table>
 
 Premise 1 is largely uncontroversial: it simply states someone has a phenomenal experience. Premise 2 makes a claim about what would seem coherent after ideal apriori reflection. Everyone agrees that there is no *obvious* contradiction in the idea that certain physiological processes (those actually correlated with human pains) might not give rise to vivid burning or stabbing sensations. Premise 2 says that this initial appearance of coherence will survive all further rational reflection, no matter how many details you add about the physiological processes or your own relation to them. Premise 3 merely reformulates this ideal apriori coherence claim within the formal framework of epistemic 2D semantics. So the transition from 2 to 3 is quasi-stipulative.
 
@@ -47,8 +34,7 @@ It’s also possible challenge premise 5, which asserts the *semantic stability*
 
 Instead of challenging its premises, one might object to the form of Chalmers’ argument. Some critics argue that while premises 1 and 2 are acceptable when considered individually, the combination of the two is question-begging (Braddon-Mitchell 2003; Hawthorne 2002; Stalnaker 2002). Roughly, the worry is that the zombie hypothesis, $(P \amp \neg Q)$, is apriori coherent only if we assume that phenomenal properties satisfy certain abstract theoretical presuppositions. So the acceptability of premise 2 requires a theoretical conception of phenomenal terms like ‘pain’. But if one accepts this understanding of phenomenal terms, it’s no longer empirically obvious that any phenomenal properties are actually instantiated in our world. So our empirical justification for premise 1 is compromised. By treating both premises as certain, critics claim, Chalmers’ argument implicitly presupposes that our world is not a purely physical world.[^note-27]
 
-See (Chalmers 2009) for further elaboration of his 2D argument, extensive discussion of objections to it, and comparison with related conceivability arguments against materialism. See also the entries on zombies and rigid designators.
-
+See (Chalmers 2009) for further elaboration of his 2D argument, extensive discussion of objections to it, and comparison with related conceivability arguments against materialism. See also the entries on [zombies](../z/zombies.md) and [rigid designators](../r/rigid-designators.md).
 
 ## Notes（原文脚注，引自主文）
 

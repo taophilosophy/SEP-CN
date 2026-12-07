@@ -1,4 +1,5 @@
 # Primitivist Theories of Truth
+
 **First published Thu Oct 23, 2025**
 
 *Wyatt, Jeremy*
@@ -15,7 +16,7 @@ Philosophers have thought about the nature of the concept truth (and concepts in
 
 The property *truth* is meant to be the property that is possessed by all and only the true truth-bearers. For instance, suppose that propositions (somehow construed) are the bearers of truth. The proposition that Morocco is north of Liberia is true, so this proposition possesses the property *truth*. By contrast, the proposition that Zambia is north of Chad is not true, so this proposition fails to possess the property *truth*.
 
-Philosophers who have developed metaphysics of truth standardly aim to identify the nature of the property *truth*. That said, in some instances, it may be more helpful to describe a theory of the metaphysics of truth as investigating the nature of a relation, rather than a property. A well-known example is correspondence theories of truth, which take truth to consist in some particular relation of correspondence between a truth-bearer such as a belief or a proposition and portion of reality such as a fact. Another sensible way of describing correspondence theories, however, is to take them to investigate the nature of the property *truth,* where *truth* is meant to be a *relational property* (see, e.g., the introduction to the entry on the correspondence theory of truth and Edwards 2021)[^edwards-2021]. In what follows, we will set this issue to one side and refer to *truth* simply as a ‘property’. (For further discussion of the concept-property distinction in work on truth, see Alston 2002; Asay 2013c: ch. 1, 2020: §6.1, 2021a, b; Edwards 2018: ch. 2, 2021; Eklund 2021: §2; Lynch 2009: ch. 1; Nulty 2008; Scharp 2021; Wyatt 2018, 2021; and the references therein.)[^alston-2002][^asay-2013c][^asay-2020][^asay-2021a][^edwards-2018][^edwards-2021][^eklund-2021][^lynch-2009][^nulty-2008][^scharp-2021][^wyatt-2018][^wyatt-2021]
+Philosophers who have developed metaphysics of truth standardly aim to identify the nature of the property *truth*. That said, in some instances, it may be more helpful to describe a theory of the metaphysics of truth as investigating the nature of a relation, rather than a property. A well-known example is [correspondence theories](../t/truth-correspondence.md) of truth, which take truth to consist in some particular relation of correspondence between a truth-bearer such as a belief or a proposition and portion of reality such as a fact. Another sensible way of describing correspondence theories, however, is to take them to investigate the nature of the property *truth,* where *truth* is meant to be a *relational property* (see, e.g., the introduction to the entry on [the correspondence theory of truth](../t/truth-correspondence.md) and Edwards 2021). In what follows, we will set this issue to one side and refer to *truth* simply as a ‘property’. (For further discussion of the concept-property distinction in work on truth, see Alston 2002; Asay 2013c: ch. 1, 2020: §6.1, 2021a, b; Edwards 2018: ch. 2, 2021; Eklund 2021: §2; Lynch 2009: ch. 1; Nulty 2008; Scharp 2021; Wyatt 2018, 2021; and the references therein.)[^alston-2002][^asay-2013c][^asay-2020][^asay-2021a][^edwards-2018][^edwards-2021][^eklund-2021][^lynch-2009][^nulty-2008][^scharp-2021][^wyatt-2018][^wyatt-2021]
 
 Truth terms are, in essence, the linguistic expressions that enable us to speak about truth. In English, truth terms include the familiar ‘true’ and ‘truth’. They also include ‘correct’, ‘incorrect’, ‘right’, and ‘wrong’, when the latter are used in certain sentences, such as ‘Harold believes that vaccines cause autism, but his belief is wrong/incorrect, since vaccines don’t cause autism’. Other natural languages come with their own stocks of truth terms. (For discussions of truth terms in various languages and references to further resources, see, e.g., Mizumoto 2022, 2024; Reuter 2024; and Wyatt & Ulatowski 2024.)[^mizumoto-2022][^mizumoto-2024][^reuter-2024][^wyatt-2024]
 
@@ -61,9 +62,9 @@ In later postscript, Brons grants that we lack sufficient reasons for taking Wan
 
 ### 2.2 G.E. Moore’s primitivism about *truth*
 
-Having discussed Brons’ primitivist interpretation of Wang Chong, we can move forward many years in the history of philosophy to the period when primitivist theories of truth first garnered sustained interest as such. At the advent of the analytic tradition, we find several of the tradition’s leading lights—G.E. Moore, Bertrand Russell, and Gottlob Frege—developing distinctive primitivist theories of truth.
+Having discussed Brons’ primitivist interpretation of Wang Chong, we can move forward many years in the history of philosophy to the period when primitivist theories of truth first garnered sustained interest as such. At the advent of the analytic tradition, we find several of the tradition’s leading lights—[G.E. Moore](../m/moore.md), [Bertrand Russell](../r/russell.md), and [Gottlob Frege](../f/frege.md)—developing distinctive primitivist theories of truth.
 
-In his classic essay “The nature of judgment” (1899), Moore aims to show that contra F.H. Bradley, the truth or falsity of a proposition cannot depend upon the proposition’s relation to (non-propositional) reality. (This essay was largely extracted from Moore’s 1898 dissertation “The metaphysical basis of ethics”, for which see Moore 2011.)[^moore-2011] Moore takes propositions to be composed of what he calls ‘concepts’. The notion of a concept which Moore uses in this essay is notably different from the notion that we briefly detailed in §1, according to which concepts are mental entities of some sort. Moore explicitly denies that concepts, in his sense, are mental, saying that “[t]he concept is not a mental fact, nor any part of a mental fact” (1899: 179). Instead, Moore takes concepts to be immutable, extramental entities which are the constituents of propositions and are also what we mean in speaking and thinking (1899: 178, 180). He also insists that we cannot explain the nature of concepts in terms of entities of some other kind, describing concepts as a “*genus per se*, irreducible to anything else” (1899: 178–179). Interestingly, then, the early Moore favors a primitivist view of concepts as well as a primitivist view of truth. (For further discussion of Moore’s early work in metaphysics, see Baldwin 1990: chs. 1–2.)[^baldwin-1990]
+In his classic essay “The nature of judgment” (1899), Moore aims to show that contra [F.H. Bradley](../b/bradley.md), the truth or falsity of a proposition cannot depend upon the proposition’s relation to (non-propositional) reality. (This essay was largely extracted from Moore’s 1898 dissertation “The metaphysical basis of ethics”, for which see Moore 2011.)[^moore-2011] Moore takes propositions to be composed of what he calls ‘concepts’. The notion of a concept which Moore uses in this essay is notably different from the notion that we briefly detailed in §1, according to which concepts are mental entities of some sort. Moore explicitly denies that concepts, in his sense, are mental, saying that “[t]he concept is not a mental fact, nor any part of a mental fact” (1899: 179). Instead, Moore takes concepts to be immutable, extramental entities which are the constituents of propositions and are also what we mean in speaking and thinking (1899: 178, 180). He also insists that we cannot explain the nature of concepts in terms of entities of some other kind, describing concepts as a “*genus per se*, irreducible to anything else” (1899: 178–179). Interestingly, then, the early Moore favors a primitivist view of concepts as well as a primitivist view of truth. (For further discussion of Moore’s early work in metaphysics, see Baldwin 1990: chs. 1–2.)[^baldwin-1990]
 
 Moore argues (1899: 180) that if the truth of a proposition consisted in its relation to reality, then it would follow that, contrary to fact, concepts can be true or false. For instance, Moore contends that this view of truth entails that the concept red is true and the concept chimera is false, since there are real things (viz. red things) to which red is related, though there are no real things to which chimera is related.
 
@@ -73,17 +74,17 @@ Additionally, Moore suggests that there are in fact true propositions that stand
 
 Here, we see Moore advancing the view that *truth* and *falsity* are primitive properties/relations. In what follows, we will call the view that *truth* is a primitive property *metaphysical primitivism*.[^note-2]
 
-In lectures that were delivered in 1910–1911 and published later as *Some Main Problems of Philosophy*, Moore went on to reject metaphysical primitivism in favor of a correspondence theory of truth (see the entry on the correspondence theory). Here, Moore develops two concerns for metaphysical primitivism which respectively concern his account of the facts to which true beliefs refer and the analysis of belief on which he takes metaphysical primitivism to rest (1953: 262–263). Wyatt (2022: 3)[^wyatt-2022] details some additional concerns that affect Moore’s argument for metaphysical primitivism.
+In lectures that were delivered in 1910–1911 and published later as *Some Main Problems of Philosophy*, Moore went on to reject metaphysical primitivism in favor of a correspondence theory of truth (see the entry on [the correspondence theory](../t/truth-correspondence.md)). Here, Moore develops two concerns for metaphysical primitivism which respectively concern his account of the facts to which true beliefs refer and the analysis of belief on which he takes metaphysical primitivism to rest (1953: 262–263). Wyatt (2022: 3)[^wyatt-2022] details some additional concerns that affect Moore’s argument for metaphysical primitivism.
 
 ### 2.3 Bertrand Russell’s primitivism about *truth*
 
-During the period in which Moore endorsed and later abandoned metaphysical primitivism, Bertrand Russell’s views on truth followed much the same trajectory. In Russell (1904)[^russell-1904], the third in a trio of papers prompted by the work of Alexius Meinong, Russell’s main aim is to defend the view that all judgments have “transcendent” objects, which Russell calls “propositions”. This view carries a commitment to both true and false propositions, and Russell worries about whether the latter in fact exist. After wrestling with this and numerous nearby issues, Russell ultimately forwards an arresting proposal that would fit perfectly in the early work of Moore:
+During the period in which Moore endorsed and later abandoned metaphysical primitivism, Bertrand Russell’s views on truth followed much the same trajectory. In Russell (1904)[^russell-1904], the third in a trio of papers prompted by the work of [Alexius Meinong](../m/meinong.md), Russell’s main aim is to defend the view that all judgments have “transcendent” objects, which Russell calls “propositions”. This view carries a commitment to both true and false propositions, and Russell worries about whether the latter in fact exist. After wrestling with this and numerous nearby issues, Russell ultimately forwards an arresting proposal that would fit perfectly in the early work of Moore:
 
 > there is no problem at all in truth and falsehood…some propositions are true and some false, just as some roses are red and some white…[w]hat is truth, and what falsehood, we must merely apprehend, for both seem incapable of analysis. (1904: 523–524)
 
 In a paper that he appears to have read to the Jowett Society in 1905, Russell is mainly concerned to argue that propositions are the bearers of truth and falsity and that true propositions are facts. Along the way, he twice (1905 [1994: 493–494, 504]) maintains that *truth* is undefinable, offering an argument that is strikingly similar to Frege’s treadmill argument (§2.4).
 
-A pivotal juncture in Russell’s thought about truth is his 1906/7 paper ‘On the nature of truth’. This paper consists mostly of a critical discussion of the ‘monistic theory of truth’, which Russell attributes to the British idealist Harold Joachim. Having thoroughly criticized the monistic theory, Russell aims in the paper’s final section to offer some positive remarks about the nature of *truth*. Here, his mind is clearly divided between two views. The first is a primitivist theory according to which
+A pivotal juncture in Russell’s thought about truth is his 1906/7 paper ‘On the nature of truth’. This paper consists mostly of a critical discussion of the ‘monistic theory of truth’, which Russell attributes to the [British idealist](../i/idealism.md) Harold Joachim. Having thoroughly criticized the monistic theory, Russell aims in the paper’s final section to offer some positive remarks about the nature of *truth*. Here, his mind is clearly divided between two views. The first is a primitivist theory according to which
 
 1. the bearers of *truth* are complex, non-mental entities, which Russell calls ‘propositions’;
 2. *facts* are true propositions and *fictions*/*objective falsehoods* false propositions; and
@@ -103,7 +104,7 @@ Russell’s second concern for metaphysical primitivism, which he takes to be �
 
 Russell’s third concern is also meant to be fatal for metaphysical primitivism, and it centers on the metaphysical primitivist’s contention that *truth* and *falsity* are primitive properties. Insofar as it entails that *truth* and *falsity* are primitive, Russell argues, metaphysical primitivism renders the distinction between *truth* and *falsity* highly mysterious, whereas the correspondence theory that Russell has in mind can arguably shed a great deal of light on this distinction (1907 [1910: 176]). Russell’s third concern continues to trouble philosophers considering metaphysical primitivism; for further discussion, see Wyatt (2022: §3.1).
 
-This shift in Russell’s thinking about truth away from primitivism and towards correspondence proved to be permanent. Russell’s endorsement of the view that *truth*—or more specifically, the truth of empirical beliefs and sentences—consists in correspondence persisted for the remainder of his life, though he articulated this view in various importantly different ways (see the entry on the correspondence theory, as well as Russell 1912: ch. XII, 1914: 54, 1919a, 1919b: §VI, 1921: ch. XIII, 1927: ch. 24, 1940: chs. XVI, XVII, and XXI, 1946: 849–850, 852, 853–854, 856, 1948: Part II, chs. 8–11, 1959: 63–64, 132, 151, 157, 213, 220, ch. XV.)[^russell-1912][^russell-1914][^russell-1919a][^russell-1919b][^russell-1921]
+This shift in Russell’s thinking about truth away from primitivism and towards correspondence proved to be permanent. Russell’s endorsement of the view that *truth*—or more specifically, the truth of empirical beliefs and sentences—consists in correspondence persisted for the remainder of his life, though he articulated this view in various importantly different ways (see the entry on [the correspondence theory](../t/truth-correspondence.md), as well as Russell 1912: ch. XII, 1914: 54, 1919a, 1919b: §VI, 1921: ch. XIII, 1927: ch. 24, 1940: chs. XVI, XVII, and XXI, 1946: 849–850, 852, 853–854, 856, 1948: Part II, chs. 8–11, 1959: 63–64, 132, 151, 157, 213, 220, ch. XV.)
 
 ### 2.4 Gottlob Frege’s primitivism about truth
 
@@ -125,75 +126,75 @@ There has been substantial scholarly disagreement about how, exactly, the treadm
 
 According to the regress interpretation, the treadmill’s structure is essentially this (cp. Künne 2003: 130–131)[^künne-2003]:
 
-**(1_{R})**
+**(1<sub>R</sub>)**
 
 If truth is defined in terms of some characteristic *C*, then to determine whether an entity *x* is true, one must first determine whether *x* has *C* [Premise]
 
-**(2_{R})**
+**(2<sub>R</sub>)**
 
 For any entity *x* and characteristic *Y*: to determine whether *x* has *Y*, one must first determine whether the proposition that *x* has *Y* is true [Premise]
 
-**(3_{R})**
+**(3<sub>R</sub>)**
 
-If truth is defined in terms of some characteristic *C*, then to determine whether an entity *x* is true, one must first determine whether *x* has *C*, which requires one to previously determine whether the proposition that *x* has *C* is true [(1_{R}), (2_{R})]
+If truth is defined in terms of some characteristic *C*, then to determine whether an entity *x* is true, one must first determine whether *x* has *C*, which requires one to previously determine whether the proposition that *x* has *C* is true [(1<sub>R</sub>), (2<sub>R</sub>)]
 
-**(4_{R})**
+**(4<sub>R</sub>)**
 
-If truth is defined in terms of some characteristic *C*, then to determine whether the proposition that *x* has *C* is true, one must first determine whether the proposition that *x* has *C* has *C* [(1_{R})]
+If truth is defined in terms of some characteristic *C*, then to determine whether the proposition that *x* has *C* is true, one must first determine whether the proposition that *x* has *C* has *C* [(1<sub>R</sub>)]
 
-**(5_{R})**
+**(5<sub>R</sub>)**
 
-To determine whether the proposition that *x* has *C* has *C*, one must first determine whether the proposition that (the proposition that *x* has *C* has *C*) is true [(2_{R})]
+To determine whether the proposition that *x* has *C* has *C*, one must first determine whether the proposition that (the proposition that *x* has *C* has *C*) is true [(2<sub>R</sub>)]
 
-**(6_{R})**
+**(6<sub>R</sub>)**
 
-If truth is defined in terms of some characteristic *C*, then to determine whether an entity *x* is true, one must first determine whether *x* has *C*, which requires one to previously determine whether the proposition that *x* has *C* is true, which requires one to previously determine whether the proposition that *x* has *C* has *C*, which requires one to previously determine whether the proposition that (the proposition that *x* has *C* has *C*) is true, and so on *ad infinitum* [(3_{R})-(5_{R})]
+If truth is defined in terms of some characteristic *C*, then to determine whether an entity *x* is true, one must first determine whether *x* has *C*, which requires one to previously determine whether the proposition that *x* has *C* is true, which requires one to previously determine whether the proposition that *x* has *C* has *C*, which requires one to previously determine whether the proposition that (the proposition that *x* has *C* has *C*) is true, and so on *ad infinitum* [(3<sub>R</sub>)-(5<sub>R</sub>)]
 
-**(7_{R})**
+**(7<sub>R</sub>)**
 
-If truth is defined in terms of some characteristic *C*, then to determine whether an entity *x* is true, one must separately determine whether an infinite number of propositions are true/have *C* [(6_{R})]
+If truth is defined in terms of some characteristic *C*, then to determine whether an entity *x* is true, one must separately determine whether an infinite number of propositions are true/have *C* [(6<sub>R</sub>)]
 
-**(8_{R})**
+**(8<sub>R</sub>)**
 
 It is not possible for any person to separately determine whether an infinite number of propositions are true/have *C* [Premise]
 
-**(9_{R})**
+**(9<sub>R</sub>)**
 
 It is possible for some persons to determine whether some entities are true [Premise]
 
-**(10_{R})**
+**(10<sub>R</sub>)**
 
-It is not the case that truth is defined in terms of some characteristic *C* [(7_{R})–(9_{R})].
+It is not the case that truth is defined in terms of some characteristic *C* [(7<sub>R</sub>)–(9<sub>R</sub>)].
 
 By contrast, according to the circularity interpretation, the treadmill has the following structure (cp. Asay 2013c: 140–141)[^asay-2013c]:
 
-**(1_{C})**
+**(1<sub>C</sub>)**
 
 If truth is defined in terms of some characteristic *C*, then to determine whether an entity *x* is true, one must first determine whether *x* has *C* [Premise]
 
-**(2_{C})**
+**(2<sub>C</sub>)**
 
 For any entity *x* and characteristic *Y*: to determine whether *x* has *Y*, one must first determine whether the proposition that *x* has *Y* is true [Premise]
 
-**(3_{C})**
+**(3<sub>C</sub>)**
 
 If one determines whether the proposition that *x* has *C* is true, then in doing so, one uses truth [Premise]
 
-**(4_{C})**
+**(4<sub>C</sub>)**
 
-For any entity *x*: to determine whether *x* has *C*, one must use truth [(2_{C}), (3_{C})]
+For any entity *x*: to determine whether *x* has *C*, one must use truth [(2<sub>C</sub>), (3<sub>C</sub>)]
 
-**(5_{C})**
+**(5<sub>C</sub>)**
 
-If truth is defined in terms of some characteristic *C*, then for any entity *x*, it is impossible to determine in an epistemically non-circular way whether *x* is true [(1_{C})–(4_{C})]
+If truth is defined in terms of some characteristic *C*, then for any entity *x*, it is impossible to determine in an epistemically non-circular way whether *x* is true [(1<sub>C</sub>)–(4<sub>C</sub>)]
 
-**(6_{C})**
+**(6<sub>C</sub>)**
 
 For some entity *x*: it is possible to determine in an epistemically non-circular way whether *x* is true [Premise]
 
-**(7_{C})**
+**(7<sub>C</sub>)**
 
-It is not the case that truth is defined in terms of some characteristic *C* [(5_{C}), (6_{C})]
+It is not the case that truth is defined in terms of some characteristic *C* [(5<sub>C</sub>), (6<sub>C</sub>)]
 
 Selecting one of these interpretations of the treadmill is a delicate matter to be sure. Whichever way the treadmill is interpreted, though, it faces some significant concerns. To illustrate, suppose that I offer the following simple definition of truth**:**
 
@@ -201,14 +202,14 @@ Selecting one of these interpretations of the treadmill is a delicate matter to 
 
 For all $x$: truth applies to $x =_{\textrm{df}} x$ corresponds to a fact.
 
-If I want to know whether a particular entity *a* is true, then (Corr) suggests that I should ask whether *a* corresponds to a fact. Frege will claim (recall (2_{R})/(2_{C}) above) that to determine whether *a* corresponds to a fact, I must *first* determine whether the proposition that *a* corresponds to a fact is true. However, this claim is certainly debatable. To know whether *a* corresponds to a fact, it would seem that I need to know only the following things:
+If I want to know whether a particular entity *a* is true, then (Corr) suggests that I should ask whether *a* corresponds to a fact. Frege will claim (recall (2<sub>R</sub>)/(2<sub>C</sub>) above) that to determine whether *a* corresponds to a fact, I must *first* determine whether the proposition that *a* corresponds to a fact is true. However, this claim is certainly debatable. To know whether *a* corresponds to a fact, it would seem that I need to know only the following things:
 
 1. which entity *a* is;
 2. what the correspondence relation *C* is;
 3. what facts are; and
 4. whether there exists a fact *f* to which *a* stands in *C*.
 
-This isn’t to deny, of course, that the proposition that *a* corresponds to a fact is logically equivalent to the proposition that (the proposition that *a* corresponds to a fact) is true. Yet even if these propositions are logically equivalent, that doesn’t show that the latter is epistemically prior to the former. If it isn’t, then the treadmill looks to falter at (2_{R})/(2_{C}). (For an especially nice articulation of this concern, see Asay 2013c: §5.1. For a related discussion of Frege’s conception of judgment and the role that it is meant to play in the treadmill, see Kim 2021.)[^asay-2013c][^kim-2021]
+This isn’t to deny, of course, that the proposition that *a* corresponds to a fact is logically equivalent to the proposition that (the proposition that *a* corresponds to a fact) is true. Yet even if these propositions are logically equivalent, that doesn’t show that the latter is epistemically prior to the former. If it isn’t, then the treadmill looks to falter at (2<sub>R</sub>)/(2<sub>C</sub>). (For an especially nice articulation of this concern, see Asay 2013c: §5.1. For a related discussion of Frege’s conception of judgment and the role that it is meant to play in the treadmill, see Kim 2021.)[^asay-2013c][^kim-2021]
 
 ## 3. Contemporary primitivist theories
 
@@ -216,12 +217,12 @@ This isn’t to deny, of course, that the proposition that *a* corresponds to a 
 
 Debates about truth continued to be very lively throughout the twentieth century and have maintained a great deal of momentum during the twenty-first century. In the twentieth century, the most visible advocates of primitivism were Donald Davidson (1983, 1990a, b, 1995, 1996, 1998, 2000, 2004, 2020) and Ernest Sosa (1993a, b, 2001), who both defended versions of conceptual primitivism. (See also Rorty 2000: 126, Savery 1955: 514, and Strawson 1992: 24, as well as Sluga 1999’s discussion of Carnap’s views about truth.)[^rorty-2000][^savery-1955][^sluga-1999][^strawson-1992]
 
-Davidson’s advocacy of primitivism was heavily informed by his admiration for the work of Alfred Tarski and his sense that Tarski had proved that the concept truth is undefinable. Davidson (1990b: 285–286)[^davidson-1990b] observes that in developing his theory of truth, Tarski defines various truth predicates each of which is meant to apply to sentences from a particular language *L*. By contrast, Tarski doesn’t attempt to define a *fully general* truth predicate which is meant to apply to sentences from any arbitrary language whatsoever. The explanation for this, Davidson contends, is that Tarski proved that no such predicate can be defined. Davidson takes this Tarskian proof to show by extension that our concept truth, which is meant to be fully general in the above sense, is also undefinable.
+Davidson’s advocacy of primitivism was heavily informed by his admiration for the work of [Alfred Tarski](../t/tarski.md) and his sense that Tarski had proved that the concept truth is undefinable. Davidson (1990b: 285–286)[^davidson-1990b] observes that in developing his theory of truth, Tarski defines various truth predicates each of which is meant to apply to sentences from a particular language *L*. By contrast, Tarski doesn’t attempt to define a *fully general* truth predicate which is meant to apply to sentences from any arbitrary language whatsoever. The explanation for this, Davidson contends, is that Tarski proved that no such predicate can be defined. Davidson takes this Tarskian proof to show by extension that our concept truth, which is meant to be fully general in the above sense, is also undefinable.
 
 In a much-cited passage, Davidson (1996 [2005: 20–21]) summarizes the central lesson that he takes from Tarski’s work as follows (see also Davidson 1977 [1984: 216], 1983 [2001: 139])[^davidson-1977]:
 
 > For the most part, the concepts philosophers single out for attention, like truth, knowledge, belief, action, cause, the good and the right, are the most elementary concepts we have…Why then should we expect to be able to reduce these concepts definitionally to other concepts that are simpler, clearer, and more basic? We should accept the fact that what makes these concepts so important must also foreclose on the possibility of finding a foundation for them which reaches deeper into bedrock.
-
+>
 > We should apply this obvious observation to the concept of truth: we cannot hope to underpin it with something more transparent or easier to grasp. Truth is, as G. E. Moore, Bertrand Russell and Frege maintained, and Tarski proved, an indefinable concept.
 
 Using a primitive concept truth, Davidson went on to develop a program in semantics whose influence cannot be overstated. A central idea of this program is that the meaning of a linguistic expression consists in its contribution to the truth-conditions of the sentences in which it occurs. This idea is also based on the work of Tarski, who explored definitions of truth based on biconditionals such as:
@@ -232,11 +233,11 @@ Using a primitive concept truth, Davidson went on to develop a program in semant
 
 Davidson’s approach is to treat a Tarskian theory of truth as being a theory of what the sentences that are used by a particular speaker mean. If (1) is entailed by such a theory, which is attributed to a particular speaker *A*, then the theory also entails that when *A* uses the sentence ‘Morocco is north of Liberia’, *A* means that Morocco is north of Liberia (see, e.g., Davidson 1977, and cp. Davidson 2020)[^davidson-1977][^davidson-2020].
 
-This proposal regarding the relationship between truth and meaning illustrates a more general feature of the methodology for investigating truth that Davidson ultimately came to endorse. This method has it that instead of trying to analyze truth in terms of more basic concepts, we should instead attempt to identify significant connections between truth and other concepts that we use. One such connection is that between truth and meaning, which Davidson takes his application of Tarski’s ideas to reveal. P.F. Strawson (1992: ch. 2) helpfully describes this approach as the *connective model* of conceptual analysis. For further discussion of Davidson’s methodology and the ways in which he applies it, see the entry on Donald Davidson and Glanzberg (2013)[^glanzberg-2013].
+This proposal regarding the relationship between truth and meaning illustrates a more general feature of the methodology for investigating truth that Davidson ultimately came to endorse. This method has it that instead of trying to analyze truth in terms of more basic concepts, we should instead attempt to identify significant connections between truth and other concepts that we use. One such connection is that between truth and meaning, which Davidson takes his application of Tarski’s ideas to reveal. P.F. Strawson (1992: ch. 2) helpfully describes this approach as the *connective model* of conceptual analysis. For further discussion of Davidson’s methodology and the ways in which he applies it, see the entry on [Donald Davidson](../d/davidson.md) and Glanzberg (2013)[^glanzberg-2013].
 
 A significant concern for Davidson is that while Tarski’s work on truth undoubtedly marks a watershed moment in the history of philosophy, it is not at all clear that Tarski proved that truth is a primitive concept. The theorem concerning truth that Tarski proved concerns specific formal languages. Described in rudimentary terms, the theorem has it that if a formal language *L* has a particular degree of expressive power, then truth for the sentences of *L* cannot be defined in *L*. This theorem is about truth predicates for specific kinds of formal languages, rather than truth, which is meant to be a concept that is possessed by speakers of a highly diverse range of natural languages. For this reason, Tarski’s undefinability theorem doesn’t provide clear support for conceptual primitivism.[^note-4]
 
-Yet even if this is so, Davidson’s understanding of the import of Tarski’s work may still point us in the right direction. A notable view in the vicinity of Davidson’s is that while Tarski didn’t exactly prove that truth is primitive, Tarski’s views about truth fit more naturally with conceptual primitivism than with other theories of truth, such as correspondence or deflationary theories. (For a defense of this view and the above criticism of Davidson, see Asay 2013b, 2013c: ch. 7. For further discussion of Tarski’s thought about truth, see Halbach 2011: chs. 1, 3; Horsten 2011: chs. 2–4; Patterson 2012: 144–160; and the entry on Tarski’s truth definitions.)[^asay-2013b][^asay-2013c][^halbach-2011][^horsten-2011][^patterson-2012]
+Yet even if this is so, Davidson’s understanding of the import of Tarski’s work may still point us in the right direction. A notable view in the vicinity of Davidson’s is that while Tarski didn’t exactly prove that truth is primitive, Tarski’s views about truth fit more naturally with conceptual primitivism than with other theories of truth, such as correspondence or [deflationary](../t/truth-deflationary.md) theories. (For a defense of this view and the above criticism of Davidson, see Asay 2013b, 2013c: ch. 7. For further discussion of Tarski’s thought about truth, see Halbach 2011: chs. 1, 3; Horsten 2011: chs. 2–4; Patterson 2012: 144–160; and the entry on [Tarski’s truth definitions](../t/tarski-truth.md).)
 
 ### 3.2 Truth, epistemology, and external realism
 
@@ -244,9 +245,9 @@ Ernest Sosa (2001: 659)[^sosa-2001] has sided with Davidson in holding that “[
 
 > external reality…is not dependent on human thought, and might have been just as it is now even in our absence, and even in the absence of any contingent thinkers whatever. (2001: 643)
 
-Sosa argues for conceptual primitivism by elimination, offering various concerns for competing accounts of truth, including noncognitivist, pragmatist, and correspondence theories. The noncognitivist account that Sosa discusses is based in the work of Richard Rorty, who maintained that the word ‘true’ is “merely an expression of commendation” (Rorty 1991: 23)[^rorty-1991]. The corresponding account of the concept truth has it that the sole function of truth is to commend beliefs, theories, assertions, etc. with which one agrees. Against this account, Sosa points out that it seems to succumb to the embedding problem that is standardly raised against noncognitivist theories. For instance, consider the belief that if what Barry said about Susan is true, then Susan will come to the dinner party. In forming this belief, I deploy truth. However, it would seem that in doing so, I don’t commend what Barry said, or anything else for that matter (see also Sosa 2001: 649, and see Schroeder 2010 for further discussion of expressivism about truth)[^schroeder-2010][^sosa-2001].
+Sosa argues for conceptual primitivism by elimination, offering various concerns for competing accounts of truth, including noncognitivist, pragmatist, and correspondence theories. The noncognitivist account that Sosa discusses is based in the work of [Richard Rorty](../r/rorty.md), who maintained that the word ‘true’ is “merely an expression of commendation” (Rorty 1991: 23)[^rorty-1991]. The corresponding account of the concept truth has it that the sole function of truth is to commend beliefs, theories, assertions, etc. with which one agrees. Against this account, Sosa points out that it seems to succumb to the [embedding problem](../m/moral-cognitivism.md) that is standardly raised against noncognitivist theories. For instance, consider the belief that if what Barry said about Susan is true, then Susan will come to the dinner party. In forming this belief, I deploy truth. However, it would seem that in doing so, I don’t commend what Barry said, or anything else for that matter (see also Sosa 2001: 649, and see Schroeder 2010 for further discussion of expressivism about truth)[^schroeder-2010][^sosa-2001].
 
-The pragmatist account of truth that Sosa considers is based in the thought of C.S. Peirce. A proponent of this account aims to explicate truth by proposing that
+The pragmatist account of truth that Sosa considers is based in the thought of [C.S. Peirce](../p/peirce.md). A proponent of this account aims to explicate truth by proposing that
 
 > a true belief [is] one that would be accepted rationally and justifiably by ideal inquirers in an ideal epistemic situation for that belief and its subject matter. (Sosa 2001: 642)[^sosa-2001]
 
@@ -280,7 +281,7 @@ Both truth and *truth* are non-circularly definable.
 
 ‘Morocco is north of Liberia’.
 
-However, McGinn’s favored truth-bearers are propositions, rather than sentences. As a result, the principle on which he draws is in fact Paul Horwich’s Equivalence Schema (for further discussion of Horwich’s views, see §4.2 and the entry on deflationism about truth). The Equivalence Schema has it that:
+However, McGinn’s favored truth-bearers are propositions, rather than sentences. As a result, the principle on which he draws is in fact Paul Horwich’s Equivalence Schema (for further discussion of Horwich’s views, see §4.2 and the entry on [deflationism about truth](../t/truth-deflationary.md)). The Equivalence Schema has it that:
 
 **(ES)**
 
@@ -306,7 +307,7 @@ Turning to McGinn’s argument for the non-circular definability of truth, the d
 
 Taking truth to be defined by (ES) in this way looks to be compatible with the view that it is not possible to decompose truth into simpler concepts. For this reason, McGinn takes truth’s primitiveness to also be compatible with its non-circular definability.
 
-Wrenn (2004: §VII) points to a significant question that can be raised for McGinn’s argument for the non-circular definability of truth. The question is whether schemas such as (ES) can be properly regarded as *definitions*. If schemas shouldn’t be regarded as definitions, then McGinn’s argument for truth’s non-circular definability seems to be seriously flawed, which calls (TD₃) into question. Notably, though, this potential flaw doesn’t put pressure on McGinn’s conceptual primitivism. This is because it doesn’t call into question the idea that truth cannot be decomposed into simpler concepts, i.e. (TD₁). For further discussion of related issues, see §4.2 and the entry on definitions.
+Wrenn (2004: §VII) points to a significant question that can be raised for McGinn’s argument for the non-circular definability of truth. The question is whether schemas such as (ES) can be properly regarded as *definitions*. If schemas shouldn’t be regarded as definitions, then McGinn’s argument for truth’s non-circular definability seems to be seriously flawed, which calls (TD₃) into question. Notably, though, this potential flaw doesn’t put pressure on McGinn’s conceptual primitivism. This is because it doesn’t call into question the idea that truth cannot be decomposed into simpler concepts, i.e. (TD₁). For further discussion of related issues, see §4.2 and the entry on [definitions](../d/definitions.md).
 
 ### 3.4 *Truth* as a monadic, non-intrinsic property
 
@@ -328,7 +329,7 @@ These remarks show that Merricks sees metaphysical primitivism, in contrast to t
 
 ### 3.5 Primitive disclosive alethism
 
-Timothy Nulty has defended a variety of conceptual primitivism that he calls *primitive disclosive alethism*. In defending primitive disclosive alethism, Nulty offers three main reasons for taking truth to be primitive which are based on ideas from Davidson and Martin Heidegger.
+Timothy Nulty has defended a variety of conceptual primitivism that he calls *primitive disclosive alethism*. In defending primitive disclosive alethism, Nulty offers three main reasons for taking truth to be primitive which are based on ideas from Davidson and [Martin Heidegger](../h/heidegger.md).
 
 The first reason involves the Heideggerian idea that we don’t take true assertions to agree with things that they represent but instead take true assertions to ‘point to’ or ‘reveal’ particular parts of reality (see Heidegger 1927 [1962: 260–261])[^heidegger-1927]. Nulty (2006: 191, 2007: 13) endorses this idea, proposing as well that the relation of pointing to/revealing isn’t analyzable in more fundamental terms. This is meant to show that truth is not analyzable in more fundamental terms.
 
@@ -336,7 +337,7 @@ This argument doesn’t clearly provide a reason for taking truth to be primitiv
 
 Nulty’s second reason (2006: 191, 2007: 14) for taking truth to be primitive specifically concerns purported definitions of truth in terms of correspondence. These definitions, he suggests, will define truth in terms of a correspondence between truth-bearers and certain parts of reality—e.g., facts—that are meant to exist independently of human thought and language. Nulty argues, however, that when we carve reality up into parts such as facts, this carving is ineliminably informed by human biology and human social practices, including our linguistic practices (2006: 179–181, 2007: §3). For this reason, he finds the idea that there is a privileged carving of reality which is correct independent of human thought and language to be suspect. On this basis, Nulty contends that truth cannot be defined in correspondence-theoretic terms.
 
-One limitation of this argument is that it seems possible to offer a correspondence-theoretic definition of truth which doesn’t fit the mold that Nulty has detailed. One might define truth in terms of a correspondence between truth-bearers (e.g., beliefs) and facts, while also taking the existence of facts to be somehow constrained by human thought and/or language. In effect, this would amount to a combination of a correspondence theory of truth with a variety of anti-realism about facts. While such a combination would be atypical, it nevertheless appears to be internally consistent. (For an observation along the same lines, see §9.2 of the entry on the correspondence theory of truth. Note also that McTaggart held a nearby view, which combines a correspondence theory of truth with a form of ontological idealism; see §5 of the entry on John M.E. McTaggart.)
+One limitation of this argument is that it seems possible to offer a correspondence-theoretic definition of truth which doesn’t fit the mold that Nulty has detailed. One might define truth in terms of a correspondence between truth-bearers (e.g., beliefs) and facts, while also taking the existence of facts to be somehow constrained by human thought and/or language. In effect, this would amount to a combination of a correspondence theory of truth with a variety of anti-realism about facts. While such a combination would be atypical, it nevertheless appears to be internally consistent. (For an observation along the same lines, see §9.2 of the entry on [the correspondence theory of truth](../t/truth-correspondence.md). Note also that McTaggart held a nearby view, which combines a correspondence theory of truth with a form of ontological idealism; see §5 of the entry on [John M.E. McTaggart](../m/mctaggart.md).)
 
 Nulty’s third reason for taking truth to be primitive (2006: 191, 2007: 14) is that as Davidson and Heidegger emphasized, for something to be a thinking subject, it must possess truth. This means that one must possess truth to possess any other concepts, which indicates that truth is primitive. §5 of this entry will discuss evidence from developmental and comparative psychology that bears on this line of argument.
 
@@ -350,7 +351,7 @@ Patterson provides two main reasons for taking truth’s conception to be circul
 
 Upon reflection, it should be clear that Patterson is putting forward an empirical conjecture here that should in turn be evaluated empirically. To date, the only extant empirical data which bear directly on Patterson’s conjecture are the qualitative data that were reported by Arne Næss (1938a, b). Further work would be needed to determine whether Næss’ data confirm or disconfirm Patterson’s conjecture. (Other relevant data include those of Barnard & Ulatowski 2013, 2021; Kölbel 2008; Mizumoto 2022, 2024; Reuter 2024; and Reuter & Brun 2021.)[^barnard-2013][^barnard-2021][^kölbel-2008][^mizumoto-2022][^mizumoto-2024][^reuter-2024]
 
-Patterson’s second motivation for his conceptual primitivism is that every extant theory according to which truth has a non-circular conception is highly problematic (2010: §2). Summarizing briefly, Patterson takes *deflationary* theories of truth to be unsatisfactory insofar as they invite either the *problem of necessity* or the *problem of paradox* (2010: 14–16)*.* The problem of necessity is meant to have two aspects: (i) that deflationary theories misidentify the set of claims that are conceptually analytic for truth and (ii) that deflationary theories implausibly entail that anyone who possesses truth must know the meaning of every English expression. The problem of paradox is meant to be that we can derive logical falsehoods from deflationary theories of truth given the familiar suite of semantic paradoxes such as the Liar paradox.
+Patterson’s second motivation for his conceptual primitivism is that every extant theory according to which truth has a non-circular conception is highly problematic (2010: §2). Summarizing briefly, Patterson takes *deflationary* theories of truth to be unsatisfactory insofar as they invite either the *problem of necessity* or the *problem of paradox* (2010: 14–16)*.* The problem of necessity is meant to have two aspects: (i) that deflationary theories misidentify the set of claims that are conceptually analytic for truth and (ii) that deflationary theories implausibly entail that anyone who possesses truth must know the meaning of every English expression. The problem of paradox is meant to be that we can derive logical falsehoods from deflationary theories of truth given the familiar suite of semantic paradoxes such as the [Liar paradox](../l/liar-paradox.md).
 
 Patterson takes minimalist theories of truth such as that of Horwich (1998)[^horwich-1998] (which he regards as being distinct from deflationary theories) to be unsatisfactory as they cannot deliver a satisfying account of what it is for a sentence or an utterance to ‘express’ a proposition (Patterson 2010: 18)[^patterson-2010]. He takes traditional *substantivist* theories of truth—e.g., correspondence, coherence, or pragmatist theories—to be problematic because they either turn out to be circular or to misidentify the intension, and in some cases the extension, of truth (2010: 18–19). Finally, Patterson takes pluralist theories of truth to be inadequate as they either inherit the problems with deflationary theories or misidentify truth’s intension (2010: 20–21).
 
@@ -358,16 +359,16 @@ Patterson’s criticisms here are all highly nuanced, and they deserve extended 
 
 ### 3.7 Primitivist deflationism
 
-Lastly, over an extensive body of work, Jamin Asay (2013a, b, c, 2014, 2018, 2021a, b) has developed the most thorough and nuanced defense of primitivism to date. Primitivism is standardly viewed as a rival to deflationism, which has been one of the most popular approaches to truth (see, e.g., Burgess & Burgess 2011: 87; Künne 2003: Figs. 1.2 and 1.3, 317; Lynch, Wyatt, Kim, and Kellen 2021: 506–507; and Wright 1998: 33)[^burgess-2011][^kim-2021][^künne-2003][^lynch-2021][^wright-1998][^wyatt-2021]. A core thesis of deflationary theories of truth is that truth is *insubstantial* in that (i) we can’t say anything very interesting about its nature and (ii) it lacks explanatory power (for further discussion, see §4.2 of this entry, the entry on deflationism about truth, as well as Edwards 2013, 2018: ch. 2; Eklund 2021; Scharp 2021: §10; Wyatt 2016, 2021, 2023a; and the references therein)[^edwards-2013][^edwards-2018][^eklund-2021][^scharp-2021][^wyatt-2016][^wyatt-2021][^wyatt-2023a]. With the concept-property distinction in view (§1), it is easy to see that there are at least two levels, so to speak, at which one might be a deflationist: one might be a deflationist about truth, or one might be a deflationist about *truth* (or both).[^note-6]
+Lastly, over an extensive body of work, Jamin Asay (2013a, b, c, 2014, 2018, 2021a, b) has developed the most thorough and nuanced defense of primitivism to date. Primitivism is standardly viewed as a rival to deflationism, which has been one of the most popular approaches to truth (see, e.g., Burgess & Burgess 2011: 87; Künne 2003: Figs. 1.2 and 1.3, 317; Lynch, Wyatt, Kim, and Kellen 2021: 506–507; and Wright 1998: 33)[^burgess-2011][^kim-2021][^künne-2003][^lynch-2021][^wright-1998][^wyatt-2021]. A core thesis of deflationary theories of truth is that truth is *insubstantial* in that (i) we can’t say anything very interesting about its nature and (ii) it lacks explanatory power (for further discussion, see §4.2 of this entry, the entry on [deflationism about truth](../t/truth-deflationary.md), as well as Edwards 2013, 2018: ch. 2; Eklund 2021; Scharp 2021: §10; Wyatt 2016, 2021, 2023a; and the references therein). With the concept-property distinction in view (§1), it is easy to see that there are at least two levels, so to speak, at which one might be a deflationist: one might be a deflationist about truth, or one might be a deflationist about *truth* (or both).[^note-6]
 
 For his part, Asay argues that we should accept a version of deflationism about *truth* while firmly rejecting deflationism about truth, opting instead for primitivism about truth. Asay, then, is a conceptual primitivist and a metaphysical deflationist, so it is useful to call his theory of truth *primitivist deflationism*. (For a different case for combining deflationism with primitivism, see Greimann 2000.)[^greimann-2000]
 
 Primitivist deflationism consists of four core theses:[^note-7]
 
-- *Fundamentality:* truth is *fundamental*—it cannot be analyzed in terms of more fundamental concepts
-- *Explanatory Indispensability:* truth is *explanatorily indispensable*—we must use truth to explain certain phenomena
-- *Omnipresence:* truth is a structural component of every propositional thought
-- *Insubstantiality:* The property *truth* is a non-primitive, but nevertheless insubstantial, property.
+* *Fundamentality:* truth is *fundamental*—it cannot be analyzed in terms of more fundamental concepts
+* *Explanatory Indispensability:* truth is *explanatorily indispensable*—we must use truth to explain certain phenomena
+* *Omnipresence:* truth is a structural component of every propositional thought
+* *Insubstantiality:* The property *truth* is a non-primitive, but nevertheless insubstantial, property.
 
 With regard to Fundamentality, the initial idea is that we can think of our concepts as being arranged in a *dependence structure*. To possess a concept that is higher up in this structure, one must possess one or more concepts that are lower down, though not vice versa. To say that truth is fundamental, then, is to say that truth resides at the ground level of this structure—that there is no concept *C* such that to possess truth, one must possess *C* but not vice versa.
 
@@ -386,18 +387,18 @@ Table 1 provides a brief overview of the major primitivist theories of truth. An
 *Table 1: Primitivist theories of truth*
 
 | Philosopher | Conceptual primitivism | Metaphysical primitivism |
-| --- | --- | --- |
-| Wang Chong | ✓\* |   |
-| Early Moore |   | ✓ |
-| Early Russell |   | ✓ |
-| Frege | ✓ |   |
-| Davidson | ✓ |   |
-| Sosa | ✓ |   |
+| ----------- | ---------------------- | ------------------------ |
+| Wang Chong | ✓\* | |
+| Early Moore | | ✓ |
+| Early Russell | | ✓ |
+| Frege | ✓ | |
+| Davidson | ✓ | |
+| Sosa | ✓ | |
 | McGinn | ✓ | ✓ |
-| Merricks |   | ✓ |
-| Nulty | ✓ |   |
-| Patterson | ✓ |   |
-| Asay | ✓ |   |
+| Merricks | | ✓ |
+| Nulty | ✓ | |
+| Patterson | ✓ | |
+| Asay | ✓ | |
 
 ## 4. Connections to other theories of truth
 
@@ -405,9 +406,9 @@ There are a number of multifaceted connections between primitivist truth theorie
 
 ### 4.1 Primitivism and identity theories of truth
 
-According to identity theories of truth, a proposition *p* is true iff *p* is identical to a fact. In the literature on identity theories, the following question has loomed large: should an identity theorist be a primitivist about the property *truth*? There is a fair amount of consensus that the answer to this question is ‘Yes’.
+According to [identity theories of truth](../t/truth-identity.md), a proposition *p* is true iff *p* is identical to a fact. In the literature on identity theories, the following question has loomed large: should an identity theorist be a primitivist about the property *truth*? There is a fair amount of consensus that the answer to this question is ‘Yes’.
 
-It is standardly held that in the period in which Moore and Russell took *truth* to be primitive, they also endorsed identity theories of truth (see the entry on the identity theory of truth and Cartwright 1987)[^cartwright-1987]. In a similar fashion, Frege remarks near the end of ‘The thought’:
+It is standardly held that in the period in which Moore and Russell took *truth* to be primitive, they also endorsed identity theories of truth (see the entry on [the identity theory of truth](../t/truth-identity.md) and Cartwright 1987). In a similar fashion, Frege remarks near the end of ‘The thought’:
 
 > “Facts, facts, facts” cries the scientist if he wants to emphasize the necessity of a firm foundation for science. What is a fact? A fact is a thought that is true. (1918–1919 [1956, 307])
 
@@ -425,7 +426,7 @@ Given that he takes sentences of the form ‘Proposition *p* is true’ and ‘P
 
 Instead, Gaskin’s proposal is that true propositions are identical to obtaining states of affairs and false propositions are identical to non-obtaining states of affairs. This identity theory is meant to better reflect the lack of linguistic distance between our ways of talking about propositions and states of affairs. Moreover, Gaskin argues, this theory entails that *truth* is undefinable. According to the theory, the proposition *p* is true iff it is identical to an obtaining state of affairs/fact. Remarking on this general statement, Gaskin urges that “it is hard to see that much of substance has thereby been said about truth” (2021: 180). That is, Gaskin takes this general statement about truth to fall short of a definition of *truth*, insofar as it fails to illuminate *truth*’s underlying nature. His reason appears to again be that the left- and right-hand sides of this biconditional have the same content (see 2021: 181, 183).
 
-Gaskin also argues that his identity theory takes *truth* to be an intrinsic property, insofar as it entails that the truth of an atomic proposition does not consist in that proposition’s standing in a relation to some distinct entity *x* (2021: 182; see also §5.6 of his entry on the identity theory of truth). In this respect, Gaskin’s variety of metaphysical primitivism is notably distinct from the variety that is defended by Merricks (§3.4).
+Gaskin also argues that his identity theory takes *truth* to be an intrinsic property, insofar as it entails that the truth of an atomic proposition does not consist in that proposition’s standing in a relation to some distinct entity *x* (2021: 182; see also §5.6 of his entry on [the identity theory of truth](../t/truth-identity.md)). In this respect, Gaskin’s variety of metaphysical primitivism is notably distinct from the variety that is defended by Merricks (§3.4).
 
 ### 4.2 Primitivism and deflationary theories of truth
 
@@ -474,7 +475,7 @@ By contrast, the motivations for primitivist theories of *truth* are quite diffe
 
 ### 4.3 Primitivism and axiomatic theories of truth
 
-A final connection to explore is that between primitivist and axiomatic theories of truth. (For discussion of the motivations for and details of various axiomatic theories of truth, see Fujimoto & Halbach 2018; Halbach 2011; and Horsten 2011.)[^fujimoto-2018][^halbach-2011][^horsten-2011] Axiomatic theories of truth concern truth predicates that are meant to apply to sentences of particular formal languages. Unlike traditional theories of truth such as correspondence, coherence, or pragmatic theories, axiomatic theories aren’t founded on the presupposition that these truth predicates are definable. Advocates of axiomatic theories wish to avoid this presupposition in light of Tarski’s theorem concerning the undefinability of truth for certain formal languages (§3.1).
+A final connection to explore is that between primitivist and [axiomatic theories of truth](../t/truth-axiomatic.md). (For discussion of the motivations for and details of various axiomatic theories of truth, see Fujimoto & Halbach 2018; Halbach 2011; and Horsten 2011.)[^fujimoto-2018][^halbach-2011][^horsten-2011] Axiomatic theories of truth concern truth predicates that are meant to apply to sentences of particular formal languages. Unlike traditional theories of truth such as correspondence, coherence, or pragmatic theories, axiomatic theories aren’t founded on the presupposition that these truth predicates are definable. Advocates of axiomatic theories wish to avoid this presupposition in light of Tarski’s theorem concerning the undefinability of truth for certain formal languages (§3.1).
 
 Rather than attempting to define the truth predicates with which they are concerned, advocates of axiomatic theories propose axioms that govern the behavior of these predicates. For instance, suppose that we are interested in offering a theory of truth for an object language *L* which does not contain any semantic vocabulary. Using corner quotes as a naming device, a particularly straightforward axiom for a truth predicate *T* that applies only to *L*­-sentences would be (for discussion of axiomatic theories of truth which follow along these basic lines, see Fujimoto & Halbach 2018: §27.4.1; Halbach 2011: ch. 7; and Horsten 2011: ch. 4)[^fujimoto-2018][^halbach-2011][^horsten-2011]:
 
@@ -518,20 +519,16 @@ Another relevant issue is whether, as Peter Carruthers (2020: §4) has argued, i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-primitivist). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/truth-primitivist/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=truth-primitivist&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/truth-primitivist/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-primitivist" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truth-primitivist/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truth-primitivist&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truth-primitivist/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Wang Chong (Wang Ch’ung) (25–100 C.E.)](https://iep.utm.edu/wangchon/), *Internet Encyclopedia of Philosophy*
-- [Theory of Mind](https://iep.utm.edu/theomind/), *Internet Encyclopedia of Philosophy*
+* [Wang Chong (Wang Ch’ung) (25–100 C.E.)](https://iep.utm.edu/wangchon/), *Internet Encyclopedia of Philosophy*
+* [Theory of Mind](https://iep.utm.edu/theomind/), *Internet Encyclopedia of Philosophy*
 
 ## Related Entries
 
-Bradley, Francis Herbert | Davidson, Donald | definitions | Frege, Gottlob | Heidegger, Martin | liar paradox | Meinong, Alexius | Moore, George Edward | Peirce, Charles Sanders | Rorty, Richard | Russell, Bertrand | Tarski, Alfred | Tarski, Alfred: truth definitions | truth | truth: axiomatic theories of | truth: correspondence theory of | truth: deflationism about | truth: identity theory of
+[Bradley, Francis Herbert](../b/bradley.md) | [Davidson, Donald](../d/davidson.md) | [definitions](../d/definitions.md) | [Frege, Gottlob](../f/frege.md) | [Heidegger, Martin](../h/heidegger.md) | [liar paradox](../l/liar-paradox.md) | [Meinong, Alexius](../m/meinong.md) | [Moore, George Edward](../m/moore.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Rorty, Richard](../r/rorty.md) | [Russell, Bertrand](../r/russell.md) | [Tarski, Alfred](../t/tarski.md) | [Tarski, Alfred: truth definitions](../t/tarski-truth.md) | [truth](../t/truth.md) | [truth: axiomatic theories of](../t/truth-axiomatic.md) | [truth: correspondence theory of](../t/truth-correspondence.md) | [truth: deflationism about](../t/truth-deflationary.md) | [truth: identity theory of](../t/truth-identity.md)
 
 ## Notes（原文脚注）
 
@@ -545,7 +542,7 @@ Bradley, Francis Herbert | Davidson, Donald | definitions | Frege, Gottlob | Hei
 
 > *[t]he problem of the definition of truth obtains a precise meaning and can be solved in a rigorous way only for those languages whose structure has been exactly specified*. For other languages—thus, for all natural, ‘spoken’ languages—the meaning of the problem is more or less vague, and its solution can have only an approximate character. (1944: 347)
 
-[^note-5]: (4) is presumably meant to be an implicit definition of *truth*. For more on implicit definitions, see §2.6 of the entry on definitions. Also, I have slightly modified McGinn’s proposed definition to ensure that it is grammatical.
+[^note-5]: (4) is presumably meant to be an implicit definition of *truth*. For more on implicit definitions, see §2.6 of the entry on [definitions](../d/definitions.md). Also, I have slightly modified McGinn’s proposed definition to ensure that it is grammatical.
 
 [^note-6]: One might also be a deflationist about truth terms; §4.2 discusses this sort of deflationism.
 

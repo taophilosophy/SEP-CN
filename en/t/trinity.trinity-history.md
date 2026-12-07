@@ -2,28 +2,28 @@
 
 > （《trinity》词条补充材料，源：plato.stanford.edu/entries/trinity/trinity-history.html）
 
-#### Supplement to Trinity
+## Supplement to Trinity
 
 ## History of Trinitarian Doctrines
 
-- 1. Introduction
-- 2. The Christian Bible
-- 2.1 The Old Testament
-- 2.2 The New Testament
-- 3. Development of Creeds
-- 3.1 Up to 325 CE
-- 3.1.1 The One God in the Trinity
-- 3.1.2 Tertullian
-- 3.2 325–381: The “Arian” Controversy
-- 3.3 The pro-Nicene Consensus
-- 3.3.1 Gregory of Nyssa
-- 3.3.2 Augustine
-- 3.3.3 The “Athanasian” Creed
-- 3.4 Later Patristic Developments
-- 4. Medieval Theories
-- 4.1 Thomas Aquinas
-- 4.2 John Duns Scotus
-- 5. Post–Medieval Developments
+* 1\. Introduction
+* 2\. The Christian Bible
+* 2.1 The Old Testament
+* 2.2 The New Testament
+* 3\. Development of Creeds
+* 3.1 Up to 325 CE
+* 3.1.1 The One God in the Trinity
+* 3.1.2 Tertullian
+* 3.2 325–381: The “Arian” Controversy
+* 3.3 The pro-Nicene Consensus
+* 3.3.1 Gregory of Nyssa
+* 3.3.2 Augustine
+* 3.3.3 The “Athanasian” Creed
+* 3.4 Later Patristic Developments
+* 4\. Medieval Theories
+* 4.1 Thomas Aquinas
+* 4.2 John Duns Scotus
+* 5\. Post–Medieval Developments
 
 ### 1. Introduction
 
@@ -31,9 +31,9 @@ This supplementary document discusses the history of Trinity theories. Although 
 
 Sometimes popular antitrinitarian literature paints “the” doctrine as strongly influenced by, or even illicitly poached from some non-Christian religious or philosophical tradition. Divine threesomes abound in the religious writings and art of ancient Europe, Egypt, the near east, and Asia. These include various threesomes of male deities, of female deities, of Father-Mother-Son groups, or of one body with three heads, or three faces on one head (Griffiths 1996). However, similarity alone doesn’t prove Christian copying or even indirect influence, and many of these examples are, because of their time and place, unlikely to have influenced the development of Christian views.
 
-A direct influence on second century Christian theology is the Jewish philosopher and theologian Philo of Alexandria (a.k.a. Philo Judaeus) (ca. 20 BCE–ca. 50 CE), the product of Alexandrian Middle Platonism (with elements of Stoicism and Pythagoreanism). Inspired by the *Timaeus* of Plato, Philo read the Jewish Bible as teaching that God created the cosmos by his Word (*logos*), the first-born son of God. Alternately, or via further emanation from this Word, God creates by means of his creative power and his royal power, conceived of both as his powers, and yet as agents distinct from him, giving him, as it were, metaphysical distance from the material world (Philo *Works*; Dillon 1996, 139–83; Morgan 1853, 63–148; Norton 1859, 332–74; Wolfson 1973, 60–97).
+A direct influence on second century Christian theology is the Jewish philosopher and theologian [Philo of Alexandria](../p/philo.md) (a.k.a. Philo Judaeus) (ca. 20 BCE–ca. 50 CE), the product of Alexandrian Middle Platonism (with elements of Stoicism and Pythagoreanism). Inspired by the *Timaeus* of [Plato](../p/plato.md), Philo read the Jewish Bible as teaching that God created the cosmos by his Word (*logos*), the first-born son of God. Alternately, or via further emanation from this Word, God creates by means of his creative power and his royal power, conceived of both as his powers, and yet as agents distinct from him, giving him, as it were, metaphysical distance from the material world (Philo *Works*; Dillon 1996, 139–83; Morgan 1853, 63–148; Norton 1859, 332–74; Wolfson 1973, 60–97).
 
-Another influence may have been the Neopythagorean Middle Platonist Numenius (fl. 150), who posited a triad of gods, calling them, alternately, “Father, creator and creature; fore-father, offspring and descendant; and Father, maker and made” (Guthrie 1917, 125), or on one ancient report, Grandfather, Father, and Son (Dillon 1996, 367). Moderatus taught a similar triad somewhat earlier (Stead 1985, 583).
+Another influence may have been the Neopythagorean Middle Platonist [Numenius](../n/numenius.md) (fl. 150), who posited a triad of gods, calling them, alternately, “Father, creator and creature; fore-father, offspring and descendant; and Father, maker and made” (Guthrie 1917, 125), or on one ancient report, Grandfather, Father, and Son (Dillon 1996, 367). Moderatus taught a similar triad somewhat earlier (Stead 1985, 583).
 
 Justin Martyr (d. ca. 165) describes the origin of the *logos* (= the pre-human Jesus) from God using three metaphors (light from the sun, fire from fire, speaker and his speech), each of which is found in either Philo or Numenius (Gaston 2007, 53). Accepting the Philonic thesis that Plato and other Greek philosophers received their wisdom from Moses, he holds that Plato in his dialogue *Timaeus* discussed the Son (*logos*), as, Justin says, “the power next to the first God”. And in Plato’s second letter, Justin finds a mention of a third, the Holy Spirit (Justin, *First Apology*, 60). As with the Middle Platonists, Justin’s triad is hierarchical or ordered. And Justin’s scheme is not, properly, trinitarian. The one God is not the three, but rather one of them and the primary one, the ultimate source of the second and third.
 
@@ -43,7 +43,7 @@ Justin and later second century Christians influenced by Platonism take over a c
 
 Consequently, any biblical theophany (appearance of a god) on earth, as well as the actual labor of creation, can’t have been the action of the highest god, God, but must instead have been done by another one called “God” and “Lord”, namely the *logos*, the pre-human Jesus, also called “the angel of the Lord”.
 
-Another influence may have been the Neoplatonist Plotinus’ (204–70 CE) triad of the One, Intellect, and Soul, in which the latter two mysteriously emanate from the One, and “are the One and not the One; they are the one because they are from it; they are not the One, because it endowed them with what they have while remaining by itself” (Plotinus *Enneads*, 85). Plotinus even describes them as three *hypostaseis*; see the entry on Plotinus. Augustine tells us that he and other Christian intellectuals of his day believed that the Neoplatonists had some awareness of the persons of the Trinity (*Confessions* VIII.3; *City* X.23).
+Another influence may have been the Neoplatonist Plotinus’ (204–70 CE) triad of the One, Intellect, and Soul, in which the latter two mysteriously emanate from the One, and “are the One and not the One; they are the one because they are from it; they are not the One, because it endowed them with what they have while remaining by itself” (Plotinus *Enneads*, 85). Plotinus even describes them as three *hypostaseis*; see the entry on [Plotinus](../p/plotinus.md). Augustine tells us that he and other Christian intellectuals of his day believed that the Neoplatonists had some awareness of the persons of the Trinity (*Confessions* VIII.3; *City* X.23).
 
 Many thinkers influential in the development of trinitarian doctrines were steeped in the thought not only of Middle Platonism and Neoplatonism, but also the Stoics, Aristotle, and other currents in Greek philosophy (Hanson 1988, 856–69). Whether one sees this background as a providentially supplied and useful tool, or as an unavoidably distorting influence, those developing the doctrine saw themselves as trying to build a systematic Christian theology on the Bible while remaining faithful to earlier post-biblical tradition. Many also had the aim of showing Christianity to be consistent with the best of Greek philosophy. But even if the doctrine had a non-Christian origin, it would not follow that it is false or unjustified; it could be, that through Philo (or whomever), God revealed the doctrine to the Christian church. Still, it is contested issue whether or not the doctrine can be deduced or otherwise inferred from the Christian Bible, so we must turn to it.
 
@@ -207,12 +207,12 @@ Augustine suggests that the standard creedal term “Person” (Greek: *hypostas
 
 *On the Trinity* is famous for what later authors call its “psychological analogies” of the Trinity. Augustine reasons that if we can’t catch intellectual sight of the Trinity directly, at least we can see reflections, images, or indications of the Trinity in the created realm, above all in the highest part of human beings (the mind), who are made “in the image and likeness of God” (Augustine *Trinity*, 231 [VII.4.12]; Genesis 1:26). In the human mind we may encounter several “trinities”, given here in the order that they somehow correspond to the Father, Son, and Holy Spirit:
 
-- lover, loved object, the lover’s love for that object (255 [VIII.5.13])
-- the mind, its knowledge, its love (272–75 [IX.1])
-- the mind’s remembering itself, understanding itself, and willing itself (298–89 [X.4])
-- memory, understanding, and will (374–82 [XIV.2–3)
-- the mind’s remembering God, understanding God, and willing God (383–92 [XIV.4–5])
-- existing, knowing that one exists, loving the fact that one exists (Augustine *City*, 483–84 [XI.26];cf. *Confessions* 264–65 [XIII.11])
+* lover, loved object, the lover’s love for that object (255 [VIII.5.13])
+* the mind, its knowledge, its love (272–75 [IX.1])
+* the mind’s remembering itself, understanding itself, and willing itself (298–89 [X.4])
+* memory, understanding, and will (374–82 [XIV.2–3)
+* the mind’s remembering God, understanding God, and willing God (383–92 [XIV.4–5])
+* existing, knowing that one exists, loving the fact that one exists (Augustine *City*, 483–84 [XI.26];cf. *Confessions* 264–65 [XIII.11])
 
 These are taken to be “images” of the Trinity, with the final three being in some sense the most accurate. (He also discusses a few “trinities” or threefold processes which he doesn’t hold to be images of the Trinity.) Although he apparently considers the contemplation of these to be helpful in the pursuit of God, in the last section (Book XV) of *On the Trinity*, Augustine emphasizes that even these are “immeasurably inadequate” to represent God (428 [XV.6.43]). The main reason is that these three are activities which a person does or faculties a person has, whereas God “just is” his memory, understanding, and will; the doctrine of divine simplicity thus renders the mental analogies *at best* minimally informative. Further, temporal processes seem ill-suited to represent the nature of an essentially immutable God.
 
@@ -240,7 +240,7 @@ Showing where the above argument for inconsistency goes wrong is a major motivat
 
 #### 3.4 Later Patristic Developments
 
-Johannes Zachhuber observes that there was a “mismatch between the terms and concepts central to the classical theory initiated by the Cappadocians [to understand the Trinity, i.e. distinguishing between *ousia* and *hypostasis*] and the conceptual demands of the Christological controversy” (2020, 311). After the Trinity controversy was forcibly ended in 381, attention shifted to understanding how Christ could be fully divine and yet truly human as well. Further councils in 431 and 451 only added fuel to the fire and caused long-lasting divisions. Both defenders of Chalcedon and their Miaphysite opponents theorized about how, metaphysically, to interpret *ousia* and *hypostasis*. The Miaphysite Alexandrian philosopher John Philoponus (ca. 490–570) understood them in an Aristotelian way, where the former is something existing only in the mind, and the latter is a concrete individual (Zachhuber 2022, ch. 5; see also the section on Tritheism in the entry on John Philoponus). Chalcedonians rejected this as tritheistic.
+Johannes Zachhuber observes that there was a “mismatch between the terms and concepts central to the classical theory initiated by the Cappadocians [to understand the Trinity, i.e. distinguishing between *ousia* and *hypostasis*] and the conceptual demands of the Christological controversy” (2020, 311). After the Trinity controversy was forcibly ended in 381, attention shifted to understanding how Christ could be fully divine and yet truly human as well. Further councils in 431 and 451 only added fuel to the fire and caused long-lasting divisions. Both defenders of Chalcedon and their Miaphysite opponents theorized about how, metaphysically, to interpret *ousia* and *hypostasis*. The Miaphysite Alexandrian philosopher John Philoponus (ca. 490–570) understood them in an Aristotelian way, where the former is something existing only in the mind, and the latter is a concrete individual (Zachhuber 2022, ch. 5; see also the section on Tritheism in the entry on [John Philoponus](../p/philoponus.md)). Chalcedonians rejected this as tritheistic.
 
 In order to avoid implying Nestorianism (two selves in Christ), Chalcedonians now claimed that Christ’s divine nature is a *hypostasis*, but his human nature somehow gets its *hypostasis* (i.e. individual existence) from the divine nature (Zachhuber 2020, 196–201, 257–73). In the seventh century there were controversies about how many wills the incarnate Christ has (Davis 1983, 260–79). The council at Constantinople in 680–81 answered that in Christ there are two wills, one per nature, a divine will and a human will. As these wills are considered to be the sources of actions, they also “glorify two natural operations . . . We recognize the miracles and the sufferings as of one and the same [Person], but of one or of the other nature of which he is and in which he exists” (*Definition of Faith*, 345).
 

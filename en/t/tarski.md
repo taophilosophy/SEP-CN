@@ -1,4 +1,5 @@
 # Alfred Tarski
+
 **First published Mon Oct 30, 2006; substantive revision Sat Jan 28, 2023**
 
 *Gómez-Torrente, Mario*
@@ -33,8 +34,8 @@ Languages, both object languages and metalanguages, are in the monograph not jus
 
 Tarski doesn’t give a general formulation of his method. Such a general formulation would not be too illuminating. Instead he helpfully chooses to illustrate his method as it would work for a few languages. The most basic example he uses, to which about half of his monograph is devoted, is what he calls “the language of the calculus of classes” (LCC). Here is a quick description in more current notation (Tarski uses Łukasiewicz’s Polish notation):
 
-1. primitive signs of LCC: ∀, ∨, ¬, (, ), I (a binary predicate), *x*, _{_{′}} (a subindex accent to generate variables by suffixing to “*x*”; let’s use the notation *x*_{*n*} for the *x* followed by *n* accents).
-2. grammar of LCC: Atomic formulae are of the form I*x*_{*k*}*x*_{*l*}. Complex formulae are obtained by negation, disjunction and universal quantification.
+1. primitive signs of LCC: ∀, ∨, ¬, (, ), I (a binary predicate), *x*, <sub><sub>′</sub></sub> (a subindex accent to generate variables by suffixing to “*x*”; let’s use the notation *x*<sub>*n*</sub> for the *x* followed by *n* accents).
+2. grammar of LCC: Atomic formulae are of the form I*x*<sub>*k*</sub>*x*<sub>*l*</sub>. Complex formulae are obtained by negation, disjunction and universal quantification.
 3. interpretation of LCC: The range of the variables is the class of all subclasses of individuals (of the universe). I stands for the relation of inclusion among these subclasses. The other signs mean what you would expect.
 
 Besides all this, Tarski gives a deductive system for LCC, as required of every language.
@@ -54,19 +55,19 @@ That a definition is “formally correct” means, roughly, that it will be cons
 
 Tarski defines truth in terms of the notion of the satisfaction of a formula of LCC by an infinite sequence of assignments (of appropriate objects: subclasses of the universe of individuals in the case of LCC). He gives first a recursive definition and immediately indicates how to transform it into a normal or explicit definition. The recursive definition is this: an infinite sequence of classes *f* satisfies formula *F* if and only if *f* and *F* are such that
 
-1. there are natural numbers *k* and *l* such that *F* = I*x*_{*k*}*x*_{*l*} and *f*(*k*)⊆*f*(*l*); or
+1. there are natural numbers *k* and *l* such that *F* = I*x*<sub>*k*</sub>*x*<sub>*l*</sub> and *f*(*k*)⊆*f*(*l*); or
 2. there is a formula *G* such that *F*=¬*G* and *f* does not satisfy *G*; or
 3. there are formulae *G* and *H* such that *F*=(*G*∨*H*) and *f* satisfies *G* or *f* satisfies *H*; or finally,
-4. there is a natural number *k* and a formula *G* such that *F*=∀*x*_{*k*}*G* and every infinite sequence of subclasses that differs from *f* at most in the *k*th place satisfies *G* (cf. Tarski 1983b, p. 193)[^tarski-1983b].
+4. there is a natural number *k* and a formula *G* such that *F*=∀*x*<sub>*k*</sub>*G* and every infinite sequence of subclasses that differs from *f* at most in the *k*th place satisfies *G* (cf. Tarski 1983b, p. 193)[^tarski-1983b].
 
 The normal definition is this:
 
 An infinite sequence of subclasses *f* satisfies a formula *F* if and only if *f* and *F* stand in every relation *R* among sequences and formulae such that, for any *g* and *G*, *g* and *G* stand in *R* if and only if *g* is an infinite sequence of subclasses, *F* is a formula and either
 
-1. there are natural numbers *k* and *l* such that *G* = I*x*_{*k*}*x*_{*l*} and *g*(*k*)⊆*g*(*l*); or
+1. there are natural numbers *k* and *l* such that *G* = I*x*<sub>*k*</sub>*x*<sub>*l*</sub> and *g*(*k*)⊆*g*(*l*); or
 2. there is a formula *H* such that *G* is ¬*H* and *g* and *H* don’t stand in *R*; or
 3. there are formulae *H* and *I* such that *G* is (*H*∨*I*) and *g* and *H* stand in *R* or *g* and *I* stand in *R*; or
-4. there is a natural number *k* and a formula *H* such that *G* is ∀*x*_{*k*}*H* and, for every infinite sequence of subclasses *h* that differs from *g* at most in the *k*th place, *h* and *H* stand in *R* (cf. Tarski 1983b, p. 193, n. 1)[^tarski-1983b].
+4. there is a natural number *k* and a formula *H* such that *G* is ∀*x*<sub>*k*</sub>*H* and, for every infinite sequence of subclasses *h* that differs from *g* at most in the *k*th place, *h* and *H* stand in *R* (cf. Tarski 1983b, p. 193, n. 1)[^tarski-1983b].
 
 Tarski then defines the truth predicate as follows:
 
@@ -96,9 +97,9 @@ LCC has the property of being what Tarski calls a “language of finite order”
 
 But there are also languages of infinite order. In these the order of the available variables is not bounded above. Tarski gives an example, which he calls “the language of the general theory of classes” (LGTC). Here again is a quick description in more current notation:
 
-1. primitive signs of LGTC: ∀, ∨, ¬, (, ), X, _{_{′}}, ′ (The last two are a subindex accent and a superindex accent to generate variables by suffixing to “*X*”; let’s use the notation *X*_{*n*}^{*m*} for the *X* followed by *n* subindex accents and *m* superindex accents. The superindex must be positive.)
-2. grammar of LGTC: Atomic formulae are of the form *X*_{*n*}^{*m*+1}*X*_{*p*}^{*m*}. Complex formulae are obtained by negation, disjunction and universal quantification with respect to the variables of all orders.
-3. interpretation of LGTC: A variable of the form *X*_{*n*}¹ takes as values individuals, a variable of the form *X*_{*n*}² takes as values classes of individuals, a variable of the form *X*_{*n*}³ takes as values classes of classes of individuals, etc. *X*_{*n*}^{*m*+1}*X*_{*p*}^{*m*} “means” that the object assigned to *X*_{*n*}^{*m*+1} “contains” the object assigned to *X*_{*p*}^{*m*}. The other signs mean what you would expect.
+1. primitive signs of LGTC: ∀, ∨, ¬, (, ), X, <sub><sub>′</sub></sub>, ′ (The last two are a subindex accent and a superindex accent to generate variables by suffixing to “*X*”; let’s use the notation *X*<sub>*n*</sub><sup>*m*</sup> for the *X* followed by *n* subindex accents and *m* superindex accents. The superindex must be positive.)
+2. grammar of LGTC: Atomic formulae are of the form *X*<sub>*n*</sub><sup>*m*+1</sup>*X*<sub>*p*</sub><sup>*m*</sup>. Complex formulae are obtained by negation, disjunction and universal quantification with respect to the variables of all orders.
+3. interpretation of LGTC: A variable of the form *X*<sub>*n*</sub>¹ takes as values individuals, a variable of the form *X*<sub>*n*</sub>² takes as values classes of individuals, a variable of the form *X*<sub>*n*</sub>³ takes as values classes of classes of individuals, etc. *X*<sub>*n*</sub><sup>*m*+1</sup>*X*<sub>*p*</sub><sup>*m*</sup> “means” that the object assigned to *X*<sub>*n*</sub><sup>*m*+1</sup> “contains” the object assigned to *X*<sub>*p*</sub><sup>*m*</sup>. The other signs mean what you would expect.
 
 Besides all this, Tarski gives a deductive system for LGTC, as required of every language. Suffice it to say that it is a version of a typical simple theory of finite types, with axioms and rules for the connectives and quantifiers, axioms of comprehension and extensionality for all orders, and an axiom of infinity. Tarski observes that LGTC suffices, with the help of some tricks, to develop all the mathematics that can be developed in the simple theory of finite types, even though it has formally fewer types of variables.
 
@@ -142,17 +143,17 @@ But Tarski goes on to claim that that belief of the logicians was wrong. There a
 
 *A*₁. 1 possesses the given property *P*,
 
-and, in general, all sentences of the form *A*_{*n*} can be proved, but the universal sentence
+and, in general, all sentences of the form *A*<sub>*n*</sub> can be proved, but the universal sentence
 
 *A*. Every natural number possesses the given property *P*,
 
-cannot be proved on the basis of the accepted axioms and rules of inference. (LGTC provides an example of such a theory.) “Yet intuitively it seems certain that the universal sentence *A* follows in the usual sense from the totality of particular sentences *A*₀, *A*₁, …, *A*_{*n*}, …. Provided all these sentences are true, the sentence *A* must also be true” (Tarski 1983c, p. 411)[^tarski-1983c].
+cannot be proved on the basis of the accepted axioms and rules of inference. (LGTC provides an example of such a theory.) “Yet intuitively it seems certain that the universal sentence *A* follows in the usual sense from the totality of particular sentences *A*₀, *A*₁, …, *A*<sub>*n*</sub>, …. Provided all these sentences are true, the sentence *A* must also be true” (Tarski 1983c, p. 411)[^tarski-1983c].
 
 Tarski considers the possibility of adding an ω-rule to the accepted rules of inference, that is, a rule which allows us to deduce a universal sentence of the form of *A* from the set of sentences *A*₀, *A*₁, etc. However, he says that such a rule would differ in very essential respects from the old rules: it is not a finitary rule, while all the accepted rules in common deductive systems are finitary. Also, Tarski immediately takes importance away from the further suggestion of supplementing the old system of rules by means of a formalized finitary ω-rule. He points out that in view of Gödel’s incompleteness results, no matter how many new finitary rules or axioms we add to certain higher-order theories, they will still remain incomplete theories, in fact ω-incomplete theories. This discussion is enough to show that “in order to obtain the proper concept of consequence, which is close in essentials to the common concept, we must resort to quite different methods and apply quite different conceptual apparatus in defining it” (Tarski 1983c, p. 413)[^tarski-1983c]. The different methods and the different conceptual apparatus that Tarski has in mind are going to be “the methods which have been developed in recent years for the establishment of scientific semantics, and the concepts defined with their aid” (Tarski 1983c, p. 414; a footnote refers us to Tarski’s monograph on truth)[^tarski-1983c].
 
 The best way of appreciating the nature of Tarski’s theory of logical consequence and how it constitutes an application of the methods of Tarskian semantics is to see how it applies to a particular formal language of a simple structure, of a kind that Tarski seems to have primarily in mind in his paper of 1936. We will choose a simple language of this kind for a fragment of elementary arithmetic. This language, LAr, can be given this quick description:
 
-1. primitive signs of LAr: ∀, →, ¬, (, ), x, _{_{′}} (a subindex accent to generate variables by suffixing to “*x*”; let’s use again the notation *x*_{*n*} for the *x* followed by *n* accents), 0 (an individual constant), N (a monadic predicate), M (a dyadic predicate).
+1. primitive signs of LAr: ∀, →, ¬, (, ), x, <sub><sub>′</sub></sub> (a subindex accent to generate variables by suffixing to “*x*”; let’s use again the notation *x*<sub>*n*</sub> for the *x* followed by *n* accents), 0 (an individual constant), N (a monadic predicate), M (a dyadic predicate).
 2. grammar of LAr: Atomic formulae are of the forms N*t*₁ and M*t*₁*t*₂, where *t*₁ and *t*₂ are either variables or the constant 0. Complex formulae are obtained by negation, conditionalization and universal quantification relativized to “N”.
 3. interpretation of LAr: The range of the variables is the set of all natural numbers. N stands for the set of natural numbers and M for the relation of being less than among natural numbers. The other signs mean what you would expect.
 
@@ -182,10 +183,10 @@ Tarski introduces the notion of a *sentential function*. A sentential function *
 
 The concept of satisfaction of a sentential function by an interpretation can be defined using the Tarskian method for defining satisfaction. Say that *an interpretation <A, a, R> of LAr satisfies the formula function X with respect to a sequence f* (that assigns values from *A* to the original variables of LAr) if and only if:
 
-1. (i) *X* is *Px*_{*n*} (for some *n*); or *X* is *Py*; or (ii) *X* is *Yx*_{*n*}*x*_{*m*} (for some *m* and *n*) and <*f*(*x*_{*n*}),*f*(*x*_{*m*})>∈*R*; or *X* is *Yyx*_{*n*} (for some *n*) and <*a*,*f*(*x*_{*n*})>∈*R*; or *X* is *Yx*_{*n*}*y* (for some *n*) and <*f*(*x*_{*n*}),*a*>∈*R*; or *X* is *Yyy* and <*a*,*a*>∈*R*; or
+1. (i) *X* is *Px*<sub>*n*</sub> (for some *n*); or *X* is *Py*; or (ii) *X* is *Yx*<sub>*n*</sub>*x*<sub>*m*</sub> (for some *m* and *n*) and <*f*(*x*<sub>*n*</sub>),*f*(*x*<sub>*m*</sub>)>∈*R*; or *X* is *Yyx*<sub>*n*</sub> (for some *n*) and <*a*,*f*(*x*<sub>*n*</sub>)>∈*R*; or *X* is *Yx*<sub>*n*</sub>*y* (for some *n*) and <*f*(*x*<sub>*n*</sub>),*a*>∈*R*; or *X* is *Yyy* and <*a*,*a*>∈*R*; or
 2. there is a formula function *Y* such that *X* is ¬*Y* and <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f*; or
 3. there are formula functions *Y* and *Z* such that *X* is (*Y*→*Z*) and either <*A*, *a*, *R*> does not satisfy *Y* with respect to sequence *f* or <*A*, *a*, *R*> satisfies *Z* with respect to sequence *f*; or, finally,
-4. there is a formula function *Z* and a number *n* such that *X* is ∀*x*_{*n*}(*Px*_{*n*}→*Z*) and every sequence *g* that assigns values from *A* to the (original) variables of LAr and that differs from *f* at most in what it assigns to *x*_{*n*} is such that <*A*, *a*, *R*> satisfies *Z* with respect to *g*.[^note-3]
+4. there is a formula function *Z* and a number *n* such that *X* is ∀*x*<sub>*n*</sub>(*Px*<sub>*n*</sub>→*Z*) and every sequence *g* that assigns values from *A* to the (original) variables of LAr and that differs from *f* at most in what it assigns to *x*<sub>*n*</sub> is such that <*A*, *a*, *R*> satisfies *Z* with respect to *g*.[^note-3]
 
 This is a recursive definition, entirely parallel to the definition of satisfaction of formulae by sequences in the definition of satisfaction for LCC in Tarski’s monograph on truth, that we saw in section 1 above. In the same way that that definition, the one just given can be turned into an explicit one by the same method.
 
@@ -227,7 +228,7 @@ He then proposes to define logical notions as those notions invariant under all 
 
 > consider the class of *all* one-one transformations of the space, or universe of discourse, or “world”, onto itself. What will be the science which deals with the notions invariant under this widest class of transformations? Here we will have very few notions, all of a very general character. I suggest that they are the logical notions, that we call a notion “logical” if it is invariant under all possible one-one transformations of the world onto itself (Tarski 1986a, p. 149)[^tarski-1986a].
 
-A one-one transformation of a class onto itself, also called a permutation, induces permutations of all the types in the hierarchy of types of “notions” determined by the class. Thus, a permutation *P* of a domain of individuals *D* induces a permutation of the class of *n*-ary relations of elements of *D*, a permutation of the class of functions with n arguments with domain *D*^{*n*} and range included in *D*, a permutation of the class of *n*-ary relations among relations of elements of *D*, etc. A notion or object *O* of a certain type *t* is invariant under all permutations of the universe of discourse if, for every permutation *P* of this universe, the permutation *P̃* induced by *P* in the class of notions of type *t* is such that *P̃*(*O*)=*O*.
+A one-one transformation of a class onto itself, also called a permutation, induces permutations of all the types in the hierarchy of types of “notions” determined by the class. Thus, a permutation *P* of a domain of individuals *D* induces a permutation of the class of *n*-ary relations of elements of *D*, a permutation of the class of functions with n arguments with domain *D*<sup>*n*</sup> and range included in *D*, a permutation of the class of *n*-ary relations among relations of elements of *D*, etc. A notion or object *O* of a certain type *t* is invariant under all permutations of the universe of discourse if, for every permutation *P* of this universe, the permutation *P̃* induced by *P* in the class of notions of type *t* is such that *P̃*(*O*)=*O*.
 
 There is no straightforward way in which the truth-functions and the quantifiers (over any type of objects) are identifiable with notions in the sense of Tarski. According to John Corcoran (see footnote 6 in Tarski 1986a, p. 150)[^tarski-1986a], in one version of the lecture Tarski indicated that the truth-functions and classical quantifiers can be constructed as certain objects in the type hierarchy that are invariant under all permutations, and, in this sense, are logical notions. (Clearly, Tarski took the logicality of these notions almost for granted, and was concerned with a definition which gave some account of the status of other more substantive notions in various mathematical languages.) For example, the truth-values “true” and “false” can be identified with the universe of individuals and the null set, respectively, and the truth-functions in turn with functions having (tuples of) these classes as arguments and values; and the classical universal and existential quantifiers over a type of objects *t* can be identified with certain functions from the class of sets of objects of type *t* into the class of truth-values—identifying “true” with the universal set of objects of type *t* and “false” with the empty set of that type. (A universal quantifier will assign “true” to the set of all objects of type *t*, and “false” to all other subsets of *t*; and the existential quantifier will assign “true” to the non-empty subsets, and “false” to the empty subset.)
 
@@ -258,11 +259,11 @@ Tarski’s papers are reprinted and collected in Tarski 1986b. The volume Tarski
 
 Collections of articles devoted to (parts of) Tarski’s work include: vols. 51 (1986) and 53 (1988) of the *Journal of Symbolic Logic*; Woleński and Köhler (1999); vols. 126 (2001) and 142 (2004) of *Synthese*; vols. 126 and 127 of the *Annals of Pure and Applied Logic* (2004); Patterson 2008a; and Sagi and Woods 2021. Patterson 2012 is a book-length historical and philosophical study of many of Tarski’s philosophical ideas, focusing on truth and logical consequence. Gruber 2016 is a book-length commentary of Tarski’s monograph on truth, “The Concept of Truth in Formalized Languages”, which compares the Polish original version, the German translation, and the English version of the German text.
 
-There is a considerable bibliography on critical and exegetical aspects of Tarski’s philosophical work. The bibliography on truth is especially extensive. It includes the chapters on Tarski’s theory of truth in Coffa 1991; Kirkham 1992; Soames 1999, 2010, and 2018; Künne 2003; Burgess and Burgess 2011; and Blackburn 2018; many chapters of Woleński 1999 and 2019; the papers Field 1972; Davidson 1973, 1990; Kripke 1975, 2019; Church 1976; Soames 1984; Putnam 1985; Hodges 1985/6, 2004, and 2008; McGee 1993; García-Carpintero 1996; Heck 1997; Murawski 1998; DeVidi and Solomon 1999; Ketland 1999; Milne 1999; Sher 1999; Gómez-Torrente 2001, 2004, and 2019; Eklund 2002; Gupta 2002; Rojszczak 2002; Raatikainen 2003, 2008; Ray 2003, 2005, 2018; Sundholm 2003; Feferman 2004a; Frost-Arnold 2004; Hintikka 2004; Patterson 2004, 2008b; Azzouni 2005, 2008; Horwich 2005; Burgess 2008; David 2008; Mancosu 2008; Simons 2008; Asay 2013; Schiemer and Reck 2013; Loeb 2014; Barnard and Ulatowski 2016; Smith 2017; Simchen 2020; and the entries on the liar paradox, model theory, Tarski: truth definitions, and truth.
+There is a considerable bibliography on critical and exegetical aspects of Tarski’s philosophical work. The bibliography on truth is especially extensive. It includes the chapters on Tarski’s theory of truth in Coffa 1991; Kirkham 1992; Soames 1999, 2010, and 2018; Künne 2003; Burgess and Burgess 2011; and Blackburn 2018; many chapters of Woleński 1999 and 2019; the papers Field 1972; Davidson 1973, 1990; Kripke 1975, 2019; Church 1976; Soames 1984; Putnam 1985; Hodges 1985/6, 2004, and 2008; McGee 1993; García-Carpintero 1996; Heck 1997; Murawski 1998; DeVidi and Solomon 1999; Ketland 1999; Milne 1999; Sher 1999; Gómez-Torrente 2001, 2004, and 2019; Eklund 2002; Gupta 2002; Rojszczak 2002; Raatikainen 2003, 2008; Ray 2003, 2005, 2018; Sundholm 2003; Feferman 2004a; Frost-Arnold 2004; Hintikka 2004; Patterson 2004, 2008b; Azzouni 2005, 2008; Horwich 2005; Burgess 2008; David 2008; Mancosu 2008; Simons 2008; Asay 2013; Schiemer and Reck 2013; Loeb 2014; Barnard and Ulatowski 2016; Smith 2017; Simchen 2020; and the entries on the [liar paradox](../l/liar-paradox.md), [model theory](../m/model-theory.md), [Tarski: truth definitions](../t/tarski-truth.md), and [truth](../t/truth.md).
 
-The critical and exegetical bibliography on Tarski on logical consequence includes Kneale and Kneale 1962; Etchemendy 1988, 1990, and 2008; McGee 1992, 2004; Gómez-Torrente 1996, 1998/9, 2008, and 2009; Ray 1996;, Sher 1996, 2022; Hanson 1997; Sagüillo 1997; Chihara 1998; Shapiro 1998; Schurz 1999; Blanchette 2000; Bays 2001; Edwards 2003; Jané 2006; Mancosu 2006, 2010; Park 2018; Zinke 2018; Griffiths and Paseau 2022; and the entries on logical consequence and logical truth.
+The critical and exegetical bibliography on Tarski on logical consequence includes Kneale and Kneale 1962; Etchemendy 1988, 1990, and 2008; McGee 1992, 2004; Gómez-Torrente 1996, 1998/9, 2008, and 2009; Ray 1996;, Sher 1996, 2022; Hanson 1997; Sagüillo 1997; Chihara 1998; Shapiro 1998; Schurz 1999; Blanchette 2000; Bays 2001; Edwards 2003; Jané 2006; Mancosu 2006, 2010; Park 2018; Zinke 2018; Griffiths and Paseau 2022; and the entries on [logical consequence](../l/logical-consequence.md) and [logical truth](../l/logical-truth.md).
 
-The Tarskian ideas on logical constants are discussed, among other places, in Simons 1987; Sher 1991, 2008, and 2021; Feferman 1999; Gómez-Torrente 2002, 2021; Bellotti 2003; Casanovas 2007; Bonnay 2008, 2014; Dutilh Novaes 2014; Sagi 2015, 2018, and 2021; Bonnay and Speitel 2021; Kennedy 2021; Kennedy and Väänänen 2021; and the entry on logical constants.
+The Tarskian ideas on logical constants are discussed, among other places, in Simons 1987; Sher 1991, 2008, and 2021; Feferman 1999; Gómez-Torrente 2002, 2021; Bellotti 2003; Casanovas 2007; Bonnay 2008, 2014; Dutilh Novaes 2014; Sagi 2015, 2018, and 2021; Bonnay and Speitel 2021; Kennedy 2021; Kennedy and Väänänen 2021; and the entry on [logical constants](../l/logical-constants.md).
 
 The literature on general philosophical aspects of Tarski’s work and opinions includes Suppes 1988; Woleński 1993; Sinaceur 2001; Feferman 2004b; Mycielski 2004; Mancosu 2005, 2009; Betti 2008; and Frost-Arnold 2008, 2013.
 
@@ -276,21 +277,17 @@ The literature on general philosophical aspects of Tarski’s work and opinions 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tarski). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/tarski/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=tarski&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/tarski/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tarski" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/tarski/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=tarski&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/tarski/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Tarski, Alfred](https://mathshistory.st-andrews.ac.uk/Biographies/Tarski/). (Entry in the MacTutor History of Mathematics archive.)
-- [Tarski’s Revolution: A New History](http://www.axiom.humanities.uva.nl/content.html). (A research project at the Vrije Universiteit Amsterdam.)
-- [Finding Aid to the Alfred Tarski papers](http://www.oac.cdlib.org/findaid/ark:/13030/c8cr5txf/). (A guide to the Tarski papers archived at the Bancroft Library of the University of California at Berkeley.)
+* [Tarski, Alfred](https://mathshistory.st-andrews.ac.uk/Biographies/Tarski/). (Entry in the MacTutor History of Mathematics archive.)
+* [Tarski’s Revolution: A New History](http://www.axiom.humanities.uva.nl/content.html). (A research project at the Vrije Universiteit Amsterdam.)
+* [Finding Aid to the Alfred Tarski papers](http://www.oac.cdlib.org/findaid/ark:/13030/c8cr5txf/). (A guide to the Tarski papers archived at the Bancroft Library of the University of California at Berkeley.)
 
 ## Related Entries
 
-algebra | Carnap, Rudolf | Gödel, Kurt | Leśniewski, Stanisław | liar paradox | logic: classical | logic: second-order and higher-order | logical consequence | logical constants | logical truth | Lvov-Warsaw School | model theory | reference | Russell, Bertrand | set theory | Tarski, Alfred: truth definitions | truth | type theory | Vienna Circle | Whitehead, Alfred North
+[algebra](../a/algebra.md) | [Carnap, Rudolf](../c/carnap.md) | [Gödel, Kurt](../g/goedel.md) | [Leśniewski, Stanisław](../l/lesniewski.md) | [liar paradox](../l/liar-paradox.md) | [logic: classical](../l/logic-classical.md) | [logic: second-order and higher-order](../l/logic-higher-order.md) | [logical consequence](../l/logical-consequence.md) | [logical constants](../l/logical-constants.md) | [logical truth](../l/logical-truth.md) | [Lvov-Warsaw School](../l/lvov-warsaw.md) | [model theory](../m/model-theory.md) | [reference](../r/reference.md) | [Russell, Bertrand](../r/russell.md) | [set theory](../s/set-theory.md) | [Tarski, Alfred: truth definitions](../t/tarski-truth.md) | [truth](../t/truth.md) | [type theory](../t/type-theory.md) | [Vienna Circle](../v/vienna-circle.md) | [Whitehead, Alfred North](../w/whitehead.md)
 
 ### Acknowledgments
 

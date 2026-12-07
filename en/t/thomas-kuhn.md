@@ -1,4 +1,5 @@
 # Thomas Kuhn
+
 **First published Fri Aug 13, 2004; substantive revision Tue Sep 2, 2025**
 
 *Bird, Alexander*
@@ -189,25 +190,21 @@ The explanation of scientific development in terms of paradigms was not only nov
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thomas-kuhn). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/thomas-kuhn/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=thomas-kuhn&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/thomas-kuhn/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thomas-kuhn" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/thomas-kuhn/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=thomas-kuhn&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/thomas-kuhn/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Thomas Kuhn—A Snapshot by Frank Pajares](https://archive.philosophersmag.com/thomas-kuhn-a-snapshot/)
-- [The Structure of Scientific Revolutions—An Outline and Study Guide by Frank Pajares](https://web.archive.org/web/20210314193251/http://www.uky.edu/~eushe2/Pajares/Kuhn.html)
-- [Guide to Thomas Kuhn’s *The Structure of Scientific Revolutions* by Malcolm R. Forster, 1998.](https://web.archive.org/web/20160308044452/http://philosophy.wisc.edu/forster/220/kuhn.htm)
-- [Thomas Kuhn](https://iep.utm.edu/kuhn-ts/), entry by James A. Marcum, *Internet Encyclopedia of Philosophy*.
-- [Thomas Kuhn (Wikipedia)](http://en.wikipedia.org/wiki/Thomas_Kuhn)
-- [*The Structure of Scientific Revolutions* (Wikipedia)](http://en.wikipedia.org/wiki/The_Structure_of_Scientific_Revolutions)
-- [Obituary in *The New York Times* by Lawrence Van Gelder](http://www.nytimes.com/1996/06/19/us/thomas-kuhn-73-devised-science-paradigm.html)
+* [Thomas Kuhn—A Snapshot by Frank Pajares](https://archive.philosophersmag.com/thomas-kuhn-a-snapshot/)
+* [The Structure of Scientific Revolutions—An Outline and Study Guide by Frank Pajares](https://web.archive.org/web/20210314193251/http://www.uky.edu/~eushe2/Pajares/Kuhn.html)
+* [Guide to Thomas Kuhn’s *The Structure of Scientific Revolutions* by Malcolm R. Forster, 1998.](https://web.archive.org/web/20160308044452/http://philosophy.wisc.edu/forster/220/kuhn.htm)
+* [Thomas Kuhn](https://iep.utm.edu/kuhn-ts/), entry by James A. Marcum, *Internet Encyclopedia of Philosophy*.
+* [Thomas Kuhn (Wikipedia)](http://en.wikipedia.org/wiki/Thomas_Kuhn)
+* [*The Structure of Scientific Revolutions* (Wikipedia)](http://en.wikipedia.org/wiki/The_Structure_of_Scientific_Revolutions)
+* [Obituary in *The New York Times* by Lawrence Van Gelder](http://www.nytimes.com/1996/06/19/us/thomas-kuhn-73-devised-science-paradigm.html)
 
 ## Related Entries
 
-epistemology: evolutionary | epistemology: social | feminist philosophy, interventions: epistemology and philosophy of science | Feyerabend, Paul | incommensurability: of scientific theories | Lakatos, Imre | Popper, Karl | Quine, Willard Van Orman | rationality: historicist theories of | reference | relativism | scientific knowledge: social dimensions of | scientific realism | scientific revolutions | Wittgenstein, Ludwig
+[epistemology: evolutionary](../e/epistemology-evolutionary.md) | [epistemology: social](../e/epistemology-social.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [Feyerabend, Paul](../f/feyerabend.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [Lakatos, Imre](../l/lakatos.md) | [Popper, Karl](../p/popper.md) | [Quine, Willard Van Orman](../q/quine.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [reference](../r/reference.md) | [relativism](../r/relativism.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md) | [scientific realism](../s/scientific-realism.md) | [scientific revolutions](../s/scientific-revolutions.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 [^thomas-kuhn-1957]: 1957, *The Copernican Revolution: Planetary Astronomy in the Development of Western Thought*, Cambridge Mass: Harvard University Press.
 

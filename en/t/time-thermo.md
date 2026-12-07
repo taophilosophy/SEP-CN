@@ -1,4 +1,5 @@
 # Thermodynamic Asymmetry in Time
+
 **First published Thu Nov 15, 2001; substantive revision Fri Jun 12, 2026**
 
 *Callender, Craig*
@@ -45,7 +46,7 @@ The above sketch represents the conventional way of describing thermodynamics an
 
 Many interesting philosophical questions arise about the Second Law.
 
-First, what is its scope? There are two issues here. First, does it apply to the universe as a whole, so that we can say the universe’s entropy is increasing, or does it only apply to select sub-systems of the universe? Many philosophers and physicists have balked at the idea that the universe itself has an entropy. As one might expect, those in the grip of operationalist or strongly empircist philosophies may be especially prone to deny that the universe as a whole has an entropy. See Uffink 2001. Second, what sub-systems of the universe does it govern? Are the principles of thermodynamics responsible for generalizations about black holes? The field of black hole thermodynamics assumes it is (see singularities and black holes), although not all are convinced. See Dougherty and Callender 2026, Prunkl and Timpson 2019, and Wallace 2018 for discussion. Does the Second Law cover systems who primarily interact via gravitational self-interaction, such as stars, galaxies, and clusters? See Callender 2010, 2011a, Lorenzetti 2025, Robertson 2019, Wallace 2010.
+First, what is its scope? There are two issues here. First, does it apply to the universe as a whole, so that we can say the universe’s entropy is increasing, or does it only apply to select sub-systems of the universe? Many philosophers and physicists have balked at the idea that the universe itself has an entropy. As one might expect, those in the grip of operationalist or strongly empircist philosophies may be especially prone to deny that the universe as a whole has an entropy. See Uffink 2001. Second, what sub-systems of the universe does it govern? Are the principles of thermodynamics responsible for generalizations about black holes? The field of black hole thermodynamics assumes it is (see [singularities and black holes](../s/spacetime-singularities.md)), although not all are convinced. See Dougherty and Callender 2026, Prunkl and Timpson 2019, and Wallace 2018 for discussion. Does the Second Law cover systems who primarily interact via gravitational self-interaction, such as stars, galaxies, and clusters? See Callender 2010, 2011a, Lorenzetti 2025, Robertson 2019, Wallace 2010.
 
 Second, how are these laws framed in a quantum and relativistic universe? They were developed in the nineteenth century with a classical spacetime background in mind. How do we write the theory in a modern formulation? Surprisingly, the issue is as much conceptual as technical. The correct (special) relativistic transformation rules for thermodynamic quantities are controversial. Do Lorentz boosted gases appear hotter or colder in the new inertial frame? Albert Einstein himself answered the question about the gas differently throughout his life! With so much activity in physics focused on the thermodynamics of black holes in general relativity and quantum gravity, it is amusing to note that special relativistic thermodynamics is still a field with many open questions, both physically and philosophically (see Earman 1981, Liu 1994, Chua 2023, Wallace 2025a)[^chua-2023][^liu-1994][^wallace-2025a]. A separate issue arises in general relativity when one tries to accomodate the Tolman-Ehrenfest effect into the usual laws of thermodynamics. See Chua and Callender (2026) and Santago and Visser (2019). As one might expect, understanding the laws quantum mechanically is also challenging (see, e.g. Chua 2026)[^chua-2026][^chua-2026-2].
 
@@ -276,21 +277,17 @@ Long ago Boltzmann (e.g., 1895) suggested that the temporal asymmetries discusse
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-thermo). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/time-thermo/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=time-thermo&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/time-thermo/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-thermo" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/time-thermo/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=time-thermo&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/time-thermo/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Carroll, Sean M. and Jennifer Chen, 2004. “[Spontaneous Inflation and the Origin of the Arrow of Time](http://arxiv.org/abs/hep-th/0410270)”, manuscript at arVix.org. ArXiv: 0410270 [hep-th].
-- Prunkl, Carina E. A., and Christopher G. Timpson, 2019, “[Black hole Entropy is Thermodynamic Entropy](https://arxiv.org/abs/1903.06276)”, arXiv preprint arXiv:1903.06276.
-- [PhilSci Archive](http://philsci-archive.pitt.edu/) (University of Pittsburgh); contains a section containing papers in the foundations of thermodynamics and statistical mechanics. Many papers relevant to this entry are available.
+* Carroll, Sean M. and Jennifer Chen, 2004. “[Spontaneous Inflation and the Origin of the Arrow of Time](http://arxiv.org/abs/hep-th/0410270)”, manuscript at arVix.org. ArXiv: 0410270 [hep-th].
+* Prunkl, Carina E. A., and Christopher G. Timpson, 2019, “[Black hole Entropy is Thermodynamic Entropy](https://arxiv.org/abs/1903.06276)”, arXiv preprint arXiv:1903.06276.
+* [PhilSci Archive](http://philsci-archive.pitt.edu/) (University of Pittsburgh); contains a section containing papers in the foundations of thermodynamics and statistical mechanics. Many papers relevant to this entry are available.
 
 ## Related Entries
 
-causation: probabilistic | consciousness: temporal | laws of nature | physics: intertheory relations in | probability, interpretations of | Reichenbach, Hans: common cause principle | statistical physics: Boltzmann’s work in | statistical physics: philosophy of statistical mechanics
+[causation: probabilistic](../c/causation-probabilistic.md) | [consciousness: temporal](../c/consciousness-temporal.md) | [laws of nature](../l/laws-of-nature.md) | [physics: intertheory relations in](../p/physics-interrelate.md) | [probability, interpretations of](../p/probability-interpret.md) | [Reichenbach, Hans: common cause principle](../p/physics-Rpcc.md) | [statistical physics: Boltzmann’s work in](../s/statphys-Boltzmann.md) | [statistical physics: philosophy of statistical mechanics](../s/statphys-statmech.md)
 
 [^albert-1992]: Albert, David Z., 1992, *Quantum Mechanics and Experience*, Cambridge, MA: Harvard University Press.
 

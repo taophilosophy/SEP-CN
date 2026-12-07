@@ -1,4 +1,5 @@
 # Epistemological Problems of Testimony
+
 **First published Thu Apr 1, 2021**
 
 *Leonard, Nick*
@@ -442,20 +443,16 @@ Regardless of how testimony itself should be understood, all of these authors ag
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=testimony-episprob). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/testimony-episprob/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=testimony-episprob&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/testimony-episprob/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=testimony-episprob" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/testimony-episprob/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=testimony-episprob&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/testimony-episprob/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Adler, Jonathan, “Epistemological Problems of Testimony,” *Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/testimony-episprob/](https://plato.stanford.edu/archives/spr2021/entries/testimony-episprob/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=testimony-episprob).]
-- [The Epistemology of Testimony](https://iep.utm.edu/ep-testi/), entry by Christopher Green in the *Internet Encyclopedia of Philosophy*.
+* Adler, Jonathan, “Epistemological Problems of Testimony,” *Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/testimony-episprob/](../t/testimony-episprob.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=testimony-episprob).]
+* [The Epistemology of Testimony](https://iep.utm.edu/ep-testi/), entry by Christopher Green in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-abduction | assertion | authority | Bayes’ Theorem | epistemology: social | Hume, David | Reid, Thomas | trust
+[abduction](../a/abduction.md) | [assertion](../a/assertion.md) | [authority](../a/authority.md) | [Bayes’ Theorem](../b/bayes-theorem.md) | [epistemology: social](../e/epistemology-social.md) | [Hume, David](../h/hume.md) | [Reid, Thomas](../r/reid.md) | [trust](../t/trust.md)
 
 ### Acknowledgments
 
@@ -463,7 +460,7 @@ I am grateful to Jennifer Lackey and Sandy Goldberg for some *very* helpful feed
 
 ## Notes（原文脚注）
 
-[^note-1]: See the entry on feminist social epistemology for an extended discussion of this debate.
+[^note-1]: See the entry on [feminist social epistemology](../f/feminist-social-epistemology.md) for an extended discussion of this debate.
 
 [^note-2]: The status of moral testimony, or testimony with moral content, has gained considerable attention in the recent literature. Authors working in this area tend to fall into one of two camps: *Pessimists* and *Optimists*. On the one hand, Pessimists argue that there is something problematic about relying on the say-so of others when it comes to moral issues, e.g., it is impossible to acquire moral knowledge via testimony, there something rationally unacceptable about relying on moral testimony, etc. On the other hand, Optimists argue that insofar as non-moral testimony is unproblematic, moral testimony is unproblematic too. See K. Jones (1999)[^jones-1999], Driver (2006)[^driver-2006], Nickel (2001)[^nickel-2001], Cholbi (2007)[^cholbi-2007], Hopkins (2007)[^hopkins-2007], McGrath (2009, 2011)[^mcgrath-2009][^mcgrath-2011], Hills (2009, 2013)[^hills-2009][^hills-2013], Markovits (2012)[^markovits-2012], Sliwa (2012)[^sliwa-2012], Crisp (2014)[^crisp-2014], Enoch (2014)[^enoch-2014], Groll and Decker (2014), Howell (2014)[^howell-2014], Wiland (2017)[^wiland-2017], and McShane (2018a, 2018b, forthcoming) for more on the different versions of Pessimism and Optimism about moral testimony, as well as related issues pertaining to moral expertise and morally worthy action.
 
@@ -795,7 +792,7 @@ Second, all of these school teacher cases involve a speaker who is being insince
 
 [^owens-2006]: –––, 2006, “Testimony and Assertion”, *Philosophical Studies*, 130(1): 105–129. doi:10.1007/s11098-005-3237-x
 
-[^pagin-2007]: Pagin, Peter, 2007 [2016], “Assertion”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (Ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/assertion/](https://plato.stanford.edu/archives/win2016/entries/assertion/)>
+[^pagin-2007]: Pagin, Peter, 2007 [2016], “Assertion”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (Ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/assertion/](../a/assertion.md)>
 
 [^palermos-2020]: Palermos, Spyridon Orestis, forthcoming, “Epistemic Collaborations: Distributed Cognition and Virtue Reliabilism”, *Erkenntnis*, first online: 21 April 2020. doi:10.1007/s10670-020-00258-9
 

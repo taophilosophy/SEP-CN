@@ -2,7 +2,7 @@
 
 > （《time-travel-phys》词条补充材料，源：plato.stanford.edu/entries/time-travel-phys/toy-models.html）
 
-#### Supplement to Time Travel and Modern Physics
+## Supplement to Time Travel and Modern Physics
 
 ## Remarks and Limitations on the Toy Models
 

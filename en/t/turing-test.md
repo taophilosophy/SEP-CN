@@ -1,4 +1,5 @@
 # The Turing Test
+
 **First published Wed Apr 9, 2003; substantive revision Mon Oct 4, 2021**
 
 *Oppy, Graham, Dowe, David*
@@ -55,7 +56,7 @@ As it stands, what we have here is not an argument against the claim that machin
 
 ### 2.3 The Mathematical Objection
 
-Some people have supposed that certain fundamental results in mathematical logic that were discovered during the 1930s—by Gödel (first incompleteness theorem) and Turing (the halting problem)—have important consequences for questions about digital computation and intelligent thought. (See, for example, Lucas (1961)[^lucas-1961] and Penrose (1989)[^penrose-1989]; see, too, Hodges (1983:414)[^hodges-1983] who mentions Polanyi’s discussions with Turing on this matter.) Essentially, these results show that within a formal system that is strong enough, there are a class of true statements that can be expressed but not proven within the system (see the entry on Gödel’s incompleteness theorems). Let us say that such a system is “subject to the Lucas-Penrose constraint” because it is constrained from being able to prove a class of true statements expressible within the system.
+Some people have supposed that certain fundamental results in mathematical logic that were discovered during the 1930s—by Gödel (first incompleteness theorem) and Turing (the halting problem)—have important consequences for questions about digital computation and intelligent thought. (See, for example, Lucas (1961)[^lucas-1961] and Penrose (1989)[^penrose-1989]; see, too, Hodges (1983:414)[^hodges-1983] who mentions Polanyi’s discussions with Turing on this matter.) Essentially, these results show that within a formal system that is strong enough, there are a class of true statements that can be expressed but not proven within the system (see the entry on [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md)). Let us say that such a system is “subject to the Lucas-Penrose constraint” because it is constrained from being able to prove a class of true statements expressible within the system.
 
 Turing (1950:444)[^turing-1950] himself observes that these results from mathematical logic might have implications for the Turing test:
 
@@ -80,7 +81,7 @@ If humans are subject to the Lucas-Penrose constraint then the constraint does n
 
 However, there remains a question as to whether being free from the constraint is necessary for the capacity to think. It may be that the Turing test is too strict. Since, by hypothesis, we are free from the Lucas-Penrose constraint, we are, in some sense, too good at asking and answering questions. Suppose there is a thinking entity that is subject to the Lucas-Penrose constraint. By an argument analogous to the one above, it can fail the Turing test. Thus, an entity which can think would fail the Turing test.
 
-We can respond to this concern by noting that the construction of questions suggested by the results from mathematical logic—Gödel, Turing, etc.—are extremely complicated, and require extremely detailed information about the language and internal programming of the digital computer (which, of course, is not available to the interrogators in the Imitation Game). At the very least, much more argument is required to overthrow the view that the Turing Test could remain a very high quality statistical test for the presence of mind and intelligence even if digital computers differ from human beings in being subject to the Lucas-Penrose constraint. (See Bowie 1982, Dietrich 1994, Feferman 1996, Abramson 2008, and Section 6.3 of the entry on Gödel’s incompleteness theorems, for further discussion.)[^abramson-2008][^bowie-1982][^dietrich-1994][^feferman-1996]
+We can respond to this concern by noting that the construction of questions suggested by the results from mathematical logic—Gödel, Turing, etc.—are extremely complicated, and require extremely detailed information about the language and internal programming of the digital computer (which, of course, is not available to the interrogators in the Imitation Game). At the very least, much more argument is required to overthrow the view that the Turing Test could remain a very high quality statistical test for the presence of mind and intelligence even if digital computers differ from human beings in being subject to the Lucas-Penrose constraint. (See Bowie 1982, Dietrich 1994, Feferman 1996, Abramson 2008, and Section 6.3 of the entry on [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md), for further discussion.)
 
 ### 2.4 The Argument from Consciousness
 
@@ -319,27 +320,23 @@ And there are radically different views about the most likely paths to building 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=turing-test). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/turing-test/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=turing-test&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/turing-test/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=turing-test" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/turing-test/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=turing-test&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/turing-test/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Brown, T., et al., 2020, [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165), description of GPT-3 at archive.org.
-- Chalmers, D., 2020, “[GPT-3 and General Intelligence](https://dailynous.com/2020/07/30/philosophers-gpt-3/#chalmers),” blog post a dailynous.com.
-- [Philosophers on GPT-3](http://dailynous.com/2020/07/30/philosophers-gpt-3/), at dailynous.com.
-- [Alan Turing Home Page](http://www.turing.org.uk/turing/Turing.html) (Andrew Hodges, Wadham College, Oxford).
-- “[Computing machinery and intelligence](https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/t_article.pdf)” by Alan Turing (1950)[^turing-1950].
-- [The Loebner Prize](https://www.ocf.berkeley.edu/~arihuang/academic/research/loebner.html).
-- [Machine Intelligence Part 1: The Turing Test and Loebner Prize](http://www.rci.rutgers.edu/~cfs/472_html/Intro/NYT_Intro/History/MachineIntelligence1.html) (Ashley Dunn).
-- [Why CAPTCHAS Have Gotten So Difficult](https://www.theverge.com/2019/2/1/18205610/google-captcha-ai-robot-human-difficult-artificial-intelligence)(Josh Dzieza).
-- [There is no General AI: Why Turing Machines Cannot Pass the Turing Test](https://arxiv.org/pdf/1906.05833.pdf) (Jobst Landgrebe and Barry Smith).
+* Brown, T., et al., 2020, [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165), description of GPT-3 at archive.org.
+* Chalmers, D., 2020, “[GPT-3 and General Intelligence](https://dailynous.com/2020/07/30/philosophers-gpt-3/#chalmers),” blog post a dailynous.com.
+* [Philosophers on GPT-3](http://dailynous.com/2020/07/30/philosophers-gpt-3/), at dailynous.com.
+* [Alan Turing Home Page](http://www.turing.org.uk/turing/Turing.html) (Andrew Hodges, Wadham College, Oxford).
+* “[Computing machinery and intelligence](https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/t_article.pdf)” by Alan Turing (1950)[^turing-1950].
+* [The Loebner Prize](https://www.ocf.berkeley.edu/~arihuang/academic/research/loebner.html).
+* [Machine Intelligence Part 1: The Turing Test and Loebner Prize](http://www.rci.rutgers.edu/~cfs/472_html/Intro/NYT_Intro/History/MachineIntelligence1.html) (Ashley Dunn).
+* [Why CAPTCHAS Have Gotten So Difficult](https://www.theverge.com/2019/2/1/18205610/google-captcha-ai-robot-human-difficult-artificial-intelligence)(Josh Dzieza).
+* [There is no General AI: Why Turing Machines Cannot Pass the Turing Test](https://arxiv.org/pdf/1906.05833.pdf) (Jobst Landgrebe and Barry Smith).
 
 ## Related Entries
 
-artificial intelligence | Chinese room argument | functionalism | Gödel, Kurt: incompleteness theorems | logic: provability | Turing, Alan
+[artificial intelligence](../a/artificial-intelligence.md) | [Chinese room argument](../c/chinese-room.md) | [functionalism](../f/functionalism.md) | [Gödel, Kurt: incompleteness theorems](../g/goedel-incompleteness.md) | [logic: provability](../l/logic-provability.md) | [Turing, Alan](../t/turing.md)
 
 ### Acknowledgments
 

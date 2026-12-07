@@ -1,4 +1,5 @@
 # Henry David Thoreau
+
 **First published Thu Jun 30, 2005; substantive revision Thu Mar 2, 2023**
 
 *Furtak, Rick Anthony*
@@ -69,21 +70,17 @@ Contemporary philosophers are increasingly discovering how much Thoreau has to t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thoreau). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/thoreau/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=thoreau&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/thoreau/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thoreau" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/thoreau/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=thoreau&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/thoreau/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Writings of Henry D. Thoreau](https://www.library.ucsb.edu/thoreau/)
-- [The Thoreau Society](https://www.thoreausociety.org/)
-- [Thoreau Online](https://www.thoreau-online.org/)
+* [The Writings of Henry D. Thoreau](https://www.library.ucsb.edu/thoreau/)
+* [The Thoreau Society](https://www.thoreausociety.org/)
+* [Thoreau Online](https://www.thoreau-online.org/)
 
 ## Related Entries
 
-Augustine of Hippo | Cambridge Platonists | character, moral | civil rights | Confucius | Daoism | Darwinism | Emerson, Ralph Waldo | epistemology: virtue | ethics: environmental | existentialism | friendship | hedonism | integrity | James, William | Kierkegaard, Søren | liberalism | life | Merleau-Ponty, Maurice | mysticism | naturalism | Nietzsche, Friedrich | pantheism | Peirce, Charles Sanders | Plotinus | process philosophy | Schelling, Friedrich Wilhelm Joseph von | Schopenhauer, Arthur | Stoicism | transcendentalism | wisdom
+[Augustine of Hippo](../a/augustine.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [character, moral](../m/moral-character.md) | [civil rights](../c/civil-rights.md) | [Confucius](../c/confucius.md) | [Daoism](../d/daoism.md) | [Darwinism](../d/darwinism.md) | [Emerson, Ralph Waldo](../e/emerson.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [ethics: environmental](../e/ethics-environmental.md) | [existentialism](../e/existentialism.md) | [friendship](../f/friendship.md) | [hedonism](../h/hedonism.md) | [integrity](../i/integrity.md) | [James, William](../j/james.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [liberalism](../l/liberalism.md) | [life](../l/life.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [mysticism](../m/mysticism.md) | [naturalism](../n/naturalism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [pantheism](../p/pantheism.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Plotinus](../p/plotinus.md) | [process philosophy](../p/process-philosophy.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Stoicism](../s/stoicism.md) | [transcendentalism](../t/transcendentalism.md) | wisdom
 
 [^walden-2004]: *Walden; or, Life in the Woods*, ed. Jeffrey Cramer, New Haven: Yale University Press, 2004. Originally published in 1854. Parenthetical citations indicate with roman numerals which of *Walden*’s 18 chapters is the source of each quotation.
 

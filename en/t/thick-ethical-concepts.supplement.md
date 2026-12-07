@@ -2,14 +2,14 @@
 
 > （《thick-ethical-concepts》词条补充材料，源：plato.stanford.edu/entries/thick-ethical-concepts/supplement.html）
 
-#### Supplement to Thick Ethical Concepts
+## Supplement to Thick Ethical Concepts
 
 ## Additional Debates about Thick Concepts and Their Significance
 
-- 1. Further Questions about the Significance of Thick Concepts
-- 2. Three Further Inseparabilist Proposals
-- 3. Further Comparisons between Semantic and Pragmatic Views
-- 4. Thick Terms and Slurs
+* 1\. Further Questions about the Significance of Thick Concepts
+* 2\. Three Further Inseparabilist Proposals
+* 3\. Further Comparisons between Semantic and Pragmatic Views
+* 4\. Thick Terms and Slurs
 
 ### 1. Further Questions about the Significance of Thick Concepts
 
@@ -43,12 +43,12 @@ Thick terms are sometimes said to be similar also to certain derogatory terms th
 
 Slurs are like thick terms in that their derogatory content tends to project out of embeddings under negation or modals and in conditionals (see e.g. Jorgensen 2017). But the projective behavior of slurs is stronger than that of thick terms. One example are indirect attitude reports:
 
-- (14) Pam believes/said that Madonna’s show is lewd. (But I think it isn’t bad in any way for being sexually explicit.)
-- (15) Pam believes/said that Hans is a kraut. (? I think Hans is a fine person.)
+* (14) Pam believes/said that Madonna’s show is lewd. (But I think it isn’t bad in any way for being sexually explicit.)
+* (15) Pam believes/said that Hans is a kraut. (? I think Hans is a fine person.)
 
 A speaker of (14) doesn’t convey a negative evaluation of sexual display, but a negative attitude seeps through the operator in (15). Slurs may be offensive even when quoted. So even in indirect reports slurs create a kind of discomfort which thick terms one regards as objectionable don’t. (You can verify this by considering more explosive slurs than *kraut*.) A more significant difference may concern defeasibility. Compare example (6) from the main text, which at least some judge to be felicitous, with (16), which sounds notably worse:
 
-- (6) Whether or not this is a good thing, Isolde can be truthfully and neutrally described as being chaste.
-- (16) # Whether or not it’s a bad thing, Hans can be truthfully and neutrally described as a kraut.
+* (6) Whether or not this is a good thing, Isolde can be truthfully and neutrally described as being chaste.
+* (16) # Whether or not it’s a bad thing, Hans can be truthfully and neutrally described as a kraut.
 
 If differences such as these mean that the relationship between slurs and derogation is tighter than the relationship between thick terms and evaluation, then it is no objection to a theory if it treats thick terms differently from slurs (Väyrynen 2013: 149–56). A different way that slurs might turn out to be significantly similar to thick terms would be if some Pragmatic View were correct for thick terms and the derogatory content of slurs were also best explained in the pragmatics. A further puzzle is how to understand terms whose metaphorical application to people seems both to be pejorative and convey moral evaluation, such as *pig* and *snake*, as well as rude gestures that seem to express thick concepts, such as raising one’s middle finger (see the vastly entertaining Zangwill 2013).

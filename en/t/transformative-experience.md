@@ -1,4 +1,5 @@
 # Transformative Experience
+
 **First published Thu Jun 1, 2023**
 
 *Chan, Rebecca*
@@ -193,22 +194,18 @@ Finally, we’ve structured our society in many unfortunate ways. This goes beyo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=transformative-experience). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/transformative-experience/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=transformative-experience&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/transformative-experience/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=transformative-experience" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/transformative-experience/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=transformative-experience&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/transformative-experience/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Chung, Ken, 2017, “[Is Dying a Transformative Experience?](https://professorkenchung.wordpress.com/2017/08/23/is-dying-a-transformative-experience/)”, Ken Chung’s blog, 23 August 2017,
-- Paul, L.A., “[Teaching Guide for Transformative Experience](https://lapaul.org/papers/teaching-guide-for-transformative-experience.pdf)”
-- “[L.A. Paul on Transformative Experience](https://philosophybites.libsyn.com/la-paul-on-transformative-experience)”, *Philosophy Bites Podcast*, 8 October, 2022
-- “[Transformative Experiences](https://www.philosophytalk.org/shows/transformative-experiences)”, *Philosophy Talk Podcast*, 16 November 2014
+* Chung, Ken, 2017, “[Is Dying a Transformative Experience?](https://professorkenchung.wordpress.com/2017/08/23/is-dying-a-transformative-experience/)”, Ken Chung’s blog, 23 August 2017,
+* Paul, L.A., “[Teaching Guide for Transformative Experience](https://lapaul.org/papers/teaching-guide-for-transformative-experience.pdf)”
+* “[L.A. Paul on Transformative Experience](https://philosophybites.libsyn.com/la-paul-on-transformative-experience)”, *Philosophy Bites Podcast*, 8 October, 2022
+* “[Transformative Experiences](https://www.philosophytalk.org/shows/transformative-experiences)”, *Philosophy Talk Podcast*, 16 November 2014
 
 ## Related Entries
 
-authenticity | decision theory | existentialism | imagination | parenthood and procreation | personal identity | preferences | rational choice, normative: expected utility
+[authenticity](../a/authenticity.md) | [decision theory](../d/decision-theory.md) | [existentialism](../e/existentialism.md) | [imagination](../i/imagination.md) | [parenthood and procreation](../p/parenthood.md) | [personal identity](../i/identity-personal.md) | [preferences](../p/preferences.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md)
 
 [^akhlaghi-2022]: Akhlaghi, Farbod, 2022, “Transformative Experience and the Right to Revelatory Autonomy”, *Analysis*, first online: 31 December 2022. doi:10.1093/analys/anac084
 

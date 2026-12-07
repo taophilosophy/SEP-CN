@@ -1,4 +1,5 @@
 # Nicolaus Taurellus
+
 **First published Tue Sep 6, 2016; substantive revision Mon Oct 21, 2024**
 
 *Blank, Andreas*
@@ -163,19 +164,15 @@ Although there are only some very few explicit references to Taurellus in Leibni
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=taurellus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/taurellus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=taurellus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/taurellus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=taurellus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/taurellus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=taurellus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/taurellus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Groos, Karl, “[Taurellus, Nicolaus](https://www.deutsche-biographie.de/gnd118801430.html#adbcontent)” in: Allgemeine Deutsche Biographie 37 (1894), S. 467–471. [German]
+* Groos, Karl, “[Taurellus, Nicolaus](https://www.deutsche-biographie.de/gnd118801430.html#adbcontent)” in: Allgemeine Deutsche Biographie 37 (1894), S. 467–471. [German]
 
 ## Related Entries
 
-Aristotelianism: in the Renaissance | emergent properties | Feuerbach, Ludwig Andreas | idealism | Leibniz, Gottfried Wilhelm | Leibniz, Gottfried Wilhelm: on causation | monism | natural philosophy: in the Renaissance
+[Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [emergent properties](../p/properties-emergent.md) | [Feuerbach, Ludwig Andreas](../l/ludwig-feuerbach.md) | [idealism](../i/idealism.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leibniz, Gottfried Wilhelm: on causation](../l/leibniz-causation.md) | [monism](../m/monism.md) | [natural philosophy: in the Renaissance](../n/natphil-ren.md)
 
 [^taurellus-1611]: [Anonymous], 1611, *Bedenckingen. Over de Beroepinghe D.D. Conradi Vorstii tot de Professie der H. Theologie in de Universiteyt tot Leyden*, [no place].
 

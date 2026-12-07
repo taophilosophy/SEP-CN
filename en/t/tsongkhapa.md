@@ -1,4 +1,5 @@
 # Tsongkhapa
+
 **First published Mon Jul 18, 2011; substantive revision Wed Apr 17, 2024**
 
 *Sparham, Gareth, Ehm, Chandra Chiara*
@@ -210,24 +211,20 @@ Collected Works
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tsongkhapa). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/tsongkhapa/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=tsongkhapa&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/tsongkhapa/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tsongkhapa" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/tsongkhapa/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=tsongkhapa&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/tsongkhapa/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Buddhist Digital Archives](https://library.bdrc.io/?uilang=en). A repository of digitally preserved works in Tibetan, including a number or editions of Tsongkhapa’s collected works.
-- [Tibetan and Himalayan Library](https://www.thlib.org/), University of Virginia. A hub resource for Tibetan studies in universities worldwide.
-- [Asian Classics Input Project](http://ace.asianclassics.org/). The ACE tool allows readers to browse and search a number of Tsongkhapa’s texts.
-- [The Tibet Album](https://web.prm.ox.ac.uk/tibet/), Collections of photographs of Tibet (British photography in Central Tibet 1920–1950). Excellent record of pre-1959 *dGe lugs* monasteries and other institutions influenced by Tsongkhapa.
-- [UMA Institute for Tibetan Studies](https://uma-tibet.org/). UMA = Union of the Modern and the Ancient Institute for Tibetan Studies. Contains audio-files of explanations of works of Tsongkhapa by traditional Tibetan teachers, translated by Jeffrey Hopkins.
-- [The Berzin Archives](https://studybuddhism.com/). The Buddhist Archives of Dr. Alexander Berzin. A non-academic, but sometimes informative site for *dGe lugs pa* explanations of Tsongkhapa’s ideas maintained by Alexander Berzin.
+* [Buddhist Digital Archives](https://library.bdrc.io/?uilang=en). A repository of digitally preserved works in Tibetan, including a number or editions of Tsongkhapa’s collected works.
+* [Tibetan and Himalayan Library](https://www.thlib.org/), University of Virginia. A hub resource for Tibetan studies in universities worldwide.
+* [Asian Classics Input Project](http://ace.asianclassics.org/). The ACE tool allows readers to browse and search a number of Tsongkhapa’s texts.
+* [The Tibet Album](https://web.prm.ox.ac.uk/tibet/), Collections of photographs of Tibet (British photography in Central Tibet 1920–1950). Excellent record of pre-1959 *dGe lugs* monasteries and other institutions influenced by Tsongkhapa.
+* [UMA Institute for Tibetan Studies](https://uma-tibet.org/). UMA = Union of the Modern and the Ancient Institute for Tibetan Studies. Contains audio-files of explanations of works of Tsongkhapa by traditional Tibetan teachers, translated by Jeffrey Hopkins.
+* [The Berzin Archives](https://studybuddhism.com/). The Buddhist Archives of Dr. Alexander Berzin. A non-academic, but sometimes informative site for *dGe lugs pa* explanations of Tsongkhapa’s ideas maintained by Alexander Berzin.
 
 ## Related Entries
 
-Gelukpa [dge lugs pa] | Nāgārjuna | Śāntarakṣita | Tibetan epistemology and philosophy of language | Tibetan hermeneutics | two truths in Tibet, theory of
+[Gelukpa \[dge lugs pa\]](../g/gelukpa.md) | [Nāgārjuna](../n/nagarjuna.md) | [Śāntarakṣita](../s/saantarak-sita.md) | [Tibetan epistemology and philosophy of language](../e/epistemology-language-tibetan.md) | Tibetan hermeneutics | [two truths in Tibet, theory of](../t/twotruths-tibet.md)
 
 ## Notes（原文脚注）
 

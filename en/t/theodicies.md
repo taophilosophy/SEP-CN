@@ -1,4 +1,5 @@
 # Theodicies
+
 **First published Thu Aug 8, 2024**
 
 *Ekstrom, Laura W.*
@@ -149,20 +150,16 @@ Some philosophers and theologians have urged that the project of theodicy itself
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theodicies). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/theodicies/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=theodicies&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/theodicies/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theodicies" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/theodicies/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=theodicies&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/theodicies/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Problem of Evil in Modern and Contemporary Thought (2010–2014)](https://philreligion.nd.edu/research-initiatives/the-problem-of-evil-in-modern-and-contemporary-thought/), Center for Philosophy of Religion, University of Notre Dame.
-- [The Evidential Problem of Evil, Nick Trakakis, Internet Encyclopedia of Philosophy](https://iep.utm.edu/evil-evi/)
+* [The Problem of Evil in Modern and Contemporary Thought (2010–2014)](https://philreligion.nd.edu/research-initiatives/the-problem-of-evil-in-modern-and-contemporary-thought/), Center for Philosophy of Religion, University of Notre Dame.
+* [The Evidential Problem of Evil, Nick Trakakis, Internet Encyclopedia of Philosophy](https://iep.utm.edu/evil-evi/)
 
 ## Related Entries
 
-atheism and agnosticism | Augustine of Hippo | evil: problem of | free will | heaven and hell in Christian thought | incompatibilism: (nondeterministic) theories of free will | Leibniz, Gottfried Wilhelm: on the problem of evil | monotheism | religion: philosophy of
+[atheism and agnosticism](../a/atheism-agnosticism.md) | [Augustine of Hippo](../a/augustine.md) | [evil: problem of](../e/evil.md) | [free will](../f/freewill.md) | [heaven and hell in Christian thought](../h/heaven-hell.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [Leibniz, Gottfried Wilhelm: on the problem of evil](../l/leibniz-evil.md) | [monotheism](../m/monotheism.md) | [religion: philosophy of](../p/philosophy-religion.md)
 
 [^adams-1986]: Adams, Marilyn McCord, 1986, “Redemptive Suffering: A Christian Solution to the Problem of Evil”, in *Rationality, Religious Belief, and Moral Commitment: New Essays in the Philosophy of Religion*, Robert Audi and William J. Wainwright (eds), Ithaca, NY: Cornell University Press, 248–267.
 

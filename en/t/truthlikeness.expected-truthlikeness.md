@@ -2,7 +2,7 @@
 
 > （《truthlikeness》词条补充材料，源：plato.stanford.edu/entries/truthlikeness/expected-truthlikeness.html）
 
-#### Supplement to Truthlikeness
+## Supplement to Truthlikeness
 
 ## Expected Truthlikeness
 

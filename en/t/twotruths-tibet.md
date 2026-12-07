@@ -1,16 +1,17 @@
 # The Theory of Two Truths in Tibet
+
 **First published Thu Feb 17, 2011; substantive revision Sat May 28, 2022**
 
 *Thakchoe, Sonam*
 
-Tibetan philosophers argue that the two truths theory is not only core ontological doctrine as it is understood within the Indian Buddhist thought, it also makes the central theory behind epistemology and soteriology. The Indian Buddhist schools are named after the theories of the two truths they each upheld as in the entry on the theory of the two truths in India. The same cannot be said about the schools of thought in Tibet. All Tibetan philosophers and the schools[^note-1]—Nyingma, Kagyü, Sakya, and Gelug—they established are self-confessed followers of the Prāsaṅgika Madhyamaka school of thought, and follow Candrakīrti closely. Tibetans agree that Candrakīrti is the undisputed authority in commenting and interpreting Nāgārjuna’s Madhyamaka theory of the two truths. The Tibetan Prāsaṅgikas however disagreed, debated and fought fiercely amongst themselves concerning many philosophical questions. Who is the Prāsaṅgika? Does the Prāsaṅgika hold any position? What is it that constitutes the Prāsaṅgika’s core philosophical position? How should Candrakīrti’s hermeneutic approach towards Nāgārjuna be assessed, evaluated and interpreted? The debate amongst the Tibetan philosophers stems on a large part from the way in which they each differently interpreted and understood Candrakīrti’s theory of the two truths and its philosophical implications. The parameters within which this debate is conducted either in the monastic debate courtyards or in their philosophical writings, took a form around certain philosophical themes. Those themes later became the standard paradigmatic focus of any discussion on the subject of the two truths.
+Tibetan philosophers argue that the two truths theory is not only core ontological doctrine as it is understood within the Indian Buddhist thought, it also makes the central theory behind epistemology and soteriology. The Indian Buddhist schools are named after the theories of the two truths they each upheld as in the entry on the [theory of the two truths in India](../t/twotruths-india.md). The same cannot be said about the schools of thought in Tibet. All Tibetan philosophers and the schools[^note-1]—Nyingma, Kagyü, Sakya, and Gelug—they established are self-confessed followers of the Prāsaṅgika Madhyamaka school of thought, and follow Candrakīrti closely. Tibetans agree that Candrakīrti is the undisputed authority in commenting and interpreting Nāgārjuna’s Madhyamaka theory of the two truths. The Tibetan Prāsaṅgikas however disagreed, debated and fought fiercely amongst themselves concerning many philosophical questions. Who is the Prāsaṅgika? Does the Prāsaṅgika hold any position? What is it that constitutes the Prāsaṅgika’s core philosophical position? How should Candrakīrti’s hermeneutic approach towards Nāgārjuna be assessed, evaluated and interpreted? The debate amongst the Tibetan philosophers stems on a large part from the way in which they each differently interpreted and understood Candrakīrti’s theory of the two truths and its philosophical implications. The parameters within which this debate is conducted either in the monastic debate courtyards or in their philosophical writings, took a form around certain philosophical themes. Those themes later became the standard paradigmatic focus of any discussion on the subject of the two truths.
 
-- Basis of the division: What is divided into the two truths?
-- Etymological analysis (sgra bshad) of the two truths
-- Definition (mtshan nyid / nges tshig) of the two truths: Subjective or objective?
-- Enumeration (grangs nges): Is there one or two truths?
-- Classification (rab dbye): Are there many types of conventional truth or one?
-- Relation: Are the two truths distinct or identical?
+* Basis of the division: What is divided into the two truths?
+* Etymological analysis (sgra bshad) of the two truths
+* Definition (mtshan nyid / nges tshig) of the two truths: Subjective or objective?
+* Enumeration (grangs nges): Is there one or two truths?
+* Classification (rab dbye): Are there many types of conventional truth or one?
+* Relation: Are the two truths distinct or identical?
 
 Keeping with the Tibetan Madhyamaka traditions, the present essay on the theory of the two truths in Tibet focuses on the philosophical issues arising from and associated with these themes. Therefore our concern in this article is not historical evolution of the schools, or the philosophers and the ideas to which they each are associated, our concern is rather, first and foremost philosophical.
 
@@ -148,11 +149,7 @@ According to Gelug, the agent who cognizes the two truths may be one and the sam
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=twotruths-tibet). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/twotruths-tibet/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=twotruths-tibet&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/twotruths-tibet/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=twotruths-tibet" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/twotruths-tibet/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=twotruths-tibet&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/twotruths-tibet/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -160,7 +157,7 @@ According to Gelug, the agent who cognizes the two truths may be one and the sam
 
 ## Related Entries
 
-Madhyamaka | Nāgārjuna | two truths in India, theory of
+[Madhyamaka](../m/madhyamaka.md) | [Nāgārjuna](../n/nagarjuna.md) | [two truths in India, theory of](../t/twotruths-india.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Transmission of Justification and Warrant
+
 **First published Tue Nov 19, 2013; substantive revision Sat May 6, 2023**
 
 *Moretti, Luca, Piazza, Tommaso*
@@ -103,7 +104,7 @@ Condition (C3) is crucial for distinguishing *transmission* of justification acr
 >
 > $s$ has justification for believing $q$.
 
-One can coherently accept the above principle—known as the *principle of epistemic closure*—but deny a corresponding *principle of epistemic transmission*, cashed out in terms of the conditions outlined above:
+One can coherently accept the above principle—known as the [*principle of epistemic closure*](../c/closure-epistemic.md)—but deny a corresponding *principle of epistemic transmission*, cashed out in terms of the conditions outlined above:
 
 > If
 >
@@ -291,7 +292,7 @@ $s$ has justification for each of the $n$ premises stating that a ticket won’t
 
 $s$ knows that it follows from these premises that none of the $n$ tickets will win,
 
-$s$ has no justification—and, therefore, no justification in virtue of the satisfaction of (C1$^{*}$) and (C2$^{*}$)—for believing that none of the $n$ tickets will win. In these cases, transmission failure appears to be a consequence of closure failure, and it is therefore natural to treat the former simply as a symptomatic manifestation of the latter. For this reason, we will follow the current literature on transmission failure in not discussing these cases. (For an analysis of closure failure, see the entry on epistemic closure, especially section 6.)
+$s$ has no justification—and, therefore, no justification in virtue of the satisfaction of (C1$^{*}$) and (C2$^{*}$)—for believing that none of the $n$ tickets will win. In these cases, transmission failure appears to be a consequence of closure failure, and it is therefore natural to treat the former simply as a symptomatic manifestation of the latter. For this reason, we will follow the current literature on transmission failure in not discussing these cases. (For an analysis of closure failure, see the entry on [epistemic closure](../c/closure-epistemic.md), especially section 6.)
 
 The current literature treats transmission failure as a self-standing phenomenon, in the sense that it focuses on cases in which transmission failure is not imputed—and thus not considered reducible—to an underlying failure of closure. For the rest of this entry, we shall follow suit and investigate transmission failure in this pure or genuine form.
 
@@ -695,22 +696,18 @@ Even if *Water* doesn’t instantiate the *disjunctive template*, a new diagnosi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=transmission-justification-warrant). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/transmission-justification-warrant/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=transmission-justification-warrant&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/transmission-justification-warrant/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=transmission-justification-warrant" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/transmission-justification-warrant/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=transmission-justification-warrant&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/transmission-justification-warrant/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Pryor, James, 2007, [Uncertainty and undermining](http://www.jimpryor.net/research/papers/Uncertainty.pdf), paper manuscript, 19 February 2007.
-- Tucker, Chris, 2010b, “[Transmission and Transmission Failure in Epistemology](https://www.iep.utm.edu/transmis/)”, in the *Internet Encyclopedia of Philosophy*.
-- [Transmission of Warrant](https://philpapers.org/browse/transmission-of-warrant), PhilPapers online research in philosophy.
-- [Systematic Models of Transmission-Failure](http://www.jimpryor.net/research/transmission.html), list of papers maintained by Jim Pryor
+* Pryor, James, 2007, [Uncertainty and undermining](http://www.jimpryor.net/research/papers/Uncertainty.pdf), paper manuscript, 19 February 2007.
+* Tucker, Chris, 2010b, “[Transmission and Transmission Failure in Epistemology](https://www.iep.utm.edu/transmis/)”, in the *Internet Encyclopedia of Philosophy*.
+* [Transmission of Warrant](https://philpapers.org/browse/transmission-of-warrant), PhilPapers online research in philosophy.
+* [Systematic Models of Transmission-Failure](http://www.jimpryor.net/research/transmission.html), list of papers maintained by Jim Pryor
 
 ## Related Entries
 
-epistemic closure | evidence | externalism: and self-knowledge | Moore, George Edward | skepticism | skepticism: and content externalism | testimony: epistemological problems of
+[epistemic closure](../c/closure-epistemic.md) | [evidence](../e/evidence.md) | [externalism: and self-knowledge](../s/self-knowledge-externalism.md) | [Moore, George Edward](../m/moore.md) | [skepticism](../s/skepticism.md) | [skepticism: and content externalism](../s/skepticism-content-externalism.md) | [testimony: epistemological problems of](../t/testimony-episprob.md)
 
 ## Notes（原文脚注）
 

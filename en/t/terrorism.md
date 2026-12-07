@@ -1,4 +1,5 @@
 # Terrorism
+
 **First published Mon Oct 22, 2007; substantive revision Wed Nov 2, 2022**
 
 *Primoratz, Igor*
@@ -185,19 +186,15 @@ However, one can adopt rule-consequentialism as one’s ethical theory and yet v
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=terrorism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/terrorism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=terrorism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/terrorism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=terrorism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/terrorism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=terrorism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/terrorism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Just War Theory](https://web.archive.org/web/20240326154716/http://www.justwartheory.com/): annotated aid to research and instruction in philosophical studies of warfare, by Mark Rigstad (Philosophy, Oakland University), but no longer maintained.
+* [Just War Theory](https://web.archive.org/web/20240326154716/http://www.justwartheory.com/): annotated aid to research and instruction in philosophical studies of warfare, by Mark Rigstad (Philosophy, Oakland University), but no longer maintained.
 
 ## Related Entries
 
-coercion | consequentialism | dirty hands, the problem of | ethics: deontological | responsibility: collective | war
+[coercion](../c/coercion.md) | [consequentialism](../c/consequentialism.md) | [dirty hands, the problem of](../d/dirty-hands.md) | [ethics: deontological](../e/ethics-deontological.md) | [responsibility: collective](../c/collective-responsibility.md) | [war](../w/war.md)
 
 ### Acknowledgments
 

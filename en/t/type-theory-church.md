@@ -1,4 +1,5 @@
 # Church’s Type Theory
+
 **First published Fri Aug 25, 2006; substantive revision Tue Jan 16, 2024**
 
 *Benzmüller, Christoph, Andrews, Peter*
@@ -17,7 +18,7 @@ Church’s type theory is a formulation of type theory that was introduced by Al
 
 We start with an informal description of the fundamental ideas underlying the syntax of Church’s formulation of type theory.
 
-All entities have types, and if α and β are types, the type of functions from elements of type β to elements of type α is written as $(\alpha \beta)$. (This notation was introduced by Church, but some authors write $(\beta \rightarrow \alpha)$ instead of $(\alpha \beta)$. See, for example, Section 2 of the entry on type theory.)
+All entities have types, and if α and β are types, the type of functions from elements of type β to elements of type α is written as $(\alpha \beta)$. (This notation was introduced by Church, but some authors write $(\beta \rightarrow \alpha)$ instead of $(\alpha \beta)$. See, for example, Section 2 of the entry on [type theory](../t/type-theory.md).)
 
 As noted by Schönfinkel (1924)[^schönfinkel-1924], functions of more than one argument can be represented in terms of functions of one argument when the values of these functions can themselves be functions. For example, if $F$ is a function of two arguments, for each element $x$ of the left domain of $F$ there is a function $g$ (depending on $x$) such that $gy=Fxy$ for each element $y$ of the right domain of $F$. While we may thus regard $F$ as a function of a single argument $x$ that returns a function $g(y)$, we should (more accurately) view $g$ as the value of a new function $f$ (related to $F$) such that $g=fx$. The new $f$ is a function of a single argument, whose value for any argument $x$ in its domain is a function $fx$, whose value (in turn) for any argument $y$ in its domain is $Fxy$.
 
@@ -69,33 +70,33 @@ Before we state the definition of a “formula”, a word of caution is in order
 
 *Type symbols* are defined inductively as follows:
 
-- $\imath$ is a type symbol (denoting the type of individuals). There may also be additional primitive type symbols which are used in formalizing disciplines where it is natural to have several sorts of individuals.
-- ${o}$ is a type symbol (denoting the type of truth values).
-- If α and β are type symbols, then $(\alpha \beta)$ is a type symbol (denoting the type of functions from elements of type β to elements of type α).
+* $\imath$ is a type symbol (denoting the type of individuals). There may also be additional primitive type symbols which are used in formalizing disciplines where it is natural to have several sorts of individuals.
+* ${o}$ is a type symbol (denoting the type of truth values).
+* If α and β are type symbols, then $(\alpha \beta)$ is a type symbol (denoting the type of functions from elements of type β to elements of type α).
 
 The *primitive symbols* are the following:
 
-- Improper symbols: [, ], *λ*
-- For each type symbol α, a denumerable list of *variables* of type $\alpha : a_{\alpha}, b_{\alpha}, c_{\alpha}\ldots$
-- Logical constants: $\nsim_{({o}{o})}$, $\lor_{(({o}{o}){o})}$, $\Pi_{({o}({o}\alpha))}$ and $\iota_{(\alpha({o}\alpha))}$ (for each type symbol α). The types of these constants are indicated by their subscripts. The symbol $\nsim_{({o}{o})}$ denotes negation, $\lor_{(({o}{o}){o})}$ denotes disjunction, and $\Pi_{({o}({o}\alpha))}$ is used in defining the universal quantifier as discussed above. $\iota_{(\alpha({o}\alpha))}$ serves either as a description or selection operator as discussed in Section 1.3.4 and Section 1.3.5 below.
-- In addition, there may be other constants of various types, which will be called *nonlogical constants* or *parameters*. Each choice of parameters determines a particular formulation of the system of type theory. Parameters are typically used as names for particular entities in the discipline being formalized.
+* Improper symbols: [, ], *λ*
+* For each type symbol α, a denumerable list of *variables* of type $\alpha : a_{\alpha}, b_{\alpha}, c_{\alpha}\ldots$
+* Logical constants: $\nsim_{({o}{o})}$, $\lor_{(({o}{o}){o})}$, $\Pi_{({o}({o}\alpha))}$ and $\iota_{(\alpha({o}\alpha))}$ (for each type symbol α). The types of these constants are indicated by their subscripts. The symbol $\nsim_{({o}{o})}$ denotes negation, $\lor_{(({o}{o}){o})}$ denotes disjunction, and $\Pi_{({o}({o}\alpha))}$ is used in defining the universal quantifier as discussed above. $\iota_{(\alpha({o}\alpha))}$ serves either as a description or selection operator as discussed in Section 1.3.4 and Section 1.3.5 below.
+* In addition, there may be other constants of various types, which will be called *nonlogical constants* or *parameters*. Each choice of parameters determines a particular formulation of the system of type theory. Parameters are typically used as names for particular entities in the discipline being formalized.
 
 A *formula* is a finite sequence of primitive symbols. Certain formulas are called *well-formed formulas* (*wff*s). We write $\textrm{wff}_{\alpha}$ as an abbreviation for *wff of type* α, and define this concept inductively as follows:
 
-- A primitive variable or constant of type α is a wff$_{\alpha}$.
-- If $\bA_{\alpha \beta}$ and $\bB_{\beta}$ are wffs of the indicated types, then $[\bA_{\alpha \beta}\bB_{\beta}]$ is a wff$_{\alpha}$.
-- If $\bx_{\beta}$ is a variable of type β and $\bA_{\alpha}$ is a wff, then $[\lambda \bx_{\beta}\bA_{\alpha}]$ is a wff$_{(\alpha \beta)}$.
+* A primitive variable or constant of type α is a wff$_{\alpha}$.
+* If $\bA_{\alpha \beta}$ and $\bB_{\beta}$ are wffs of the indicated types, then $[\bA_{\alpha \beta}\bB_{\beta}]$ is a wff$_{\alpha}$.
+* If $\bx_{\beta}$ is a variable of type β and $\bA_{\alpha}$ is a wff, then $[\lambda \bx_{\beta}\bA_{\alpha}]$ is a wff$_{(\alpha \beta)}$.
 
 Note, for example, that by (a) $\nsim_{({o}{o})}$ is a wff$_{({o}{o})}$, so by (b) if $\bA_{{o}}$ is a wff$_{{o}}$, then $[\nsim_{({o}{o})}\bA_{{o}}]$ is a wff$_{{o}}$. Usually, the latter wff will simply be written as $\nsim \bA$. It is often convenient to avoid parentheses, brackets and type symbols, and use conventions for omitting them. For formulas we use the convention of association to the right, and we may write $\lor_{((oo)o)}\bA_{{o}} \bB_{{o}}$ instead of $[[\lor_{((oo)o)}\bA_{{o}}] \bB_{{o}}]$. For types the corresponding convention is analogous.
 
 ##### Abbreviations:
 
-- $\bA_{{o}} \lor \bB_{{o}}$ stands for $\lor_{ooo}\bA_{{o}} \bB_{{o}}$.
-- $\bA_{{o}} \supset \bB_{{o}}$ stands for $[\nsim_{{o}{o}}\bA_{{o}}] \lor \bB_{{o}}$.
-- $\forall \bx_{\alpha}\bA_{{o}}$ stands for $\Pi_{{o}({o}\alpha)} [\lambda \bx_{\alpha}\bA_{{o}}]$.
-- Other propositional connectives, and the existential quantifier, are defined in familiar ways. In particular, $$ {\bA_{{o}} \equiv \bB_{{o}} \quad \text{stands for} \quad [\bA_{{o}} \supset \bB_{{o}}] \land [\bB_{{o}} \supset \bA_{{o}}]} $$
-- $\sfQ_{{o}\alpha \alpha}$ stands for $\lambda $x$_{\alpha}\lambda $y$_{\alpha}\forall f_{{o}\alpha}{[}f_{{o}\alpha} x_{\alpha} \supset f_{{o}\alpha}y_{\alpha}{]}$.
-- $\bA_{\alpha} = \bB_{\alpha}$ stands for $\sfQ_{{o}\alpha \alpha}\bA_{\alpha}\bB_{\alpha}$.
+* $\bA_{{o}} \lor \bB_{{o}}$ stands for $\lor_{ooo}\bA_{{o}} \bB_{{o}}$.
+* $\bA_{{o}} \supset \bB_{{o}}$ stands for $[\nsim_{{o}{o}}\bA_{{o}}] \lor \bB_{{o}}$.
+* $\forall \bx_{\alpha}\bA_{{o}}$ stands for $\Pi_{{o}({o}\alpha)} [\lambda \bx_{\alpha}\bA_{{o}}]$.
+* Other propositional connectives, and the existential quantifier, are defined in familiar ways. In particular, $$ {\bA_{{o}} \equiv \bB_{{o}} \quad \text{stands for} \quad [\bA_{{o}} \supset \bB_{{o}}] \land [\bB_{{o}} \supset \bA_{{o}}]} $$
+* $\sfQ_{{o}\alpha \alpha}$ stands for $\lambda $x$_{\alpha}\lambda $y$_{\alpha}\forall f_{{o}\alpha}{[}f_{{o}\alpha} x_{\alpha} \supset f_{{o}\alpha}y_{\alpha}{]}$.
+* $\bA_{\alpha} = \bB_{\alpha}$ stands for $\sfQ_{{o}\alpha \alpha}\bA_{\alpha}\bB_{\alpha}$.
 
 The last definition is known as the Leibnizian definition of equality. It asserts that $x$ and $y$ are the same if $y$ has every property that $x$ has. Actually, Leibniz called his definition “the identity of indiscernibles” and gave it in the form of a biconditional: $x$ and $y$ are the same if $x$ and $y$ have exactly the same properties. It is not difficult to show that these two forms of the definition are logically equivalent.
 
@@ -155,8 +156,8 @@ See Andrews et al. 1996, for a discussion of how this theorem, which is called T
 
 **Example 4** An example from philosophy is Gödel’s variant of the ontological argument for the existence of God. This example illustrates two interesting aspects:
 
-- Church’s type theory can be employed as a meta-logic to concisely embed expressive other logics such as the higher-order modal logic assumed by Gödel. By exploiting the possible world semantics of this target logic, its syntactic elements are defined in such a way that the infrastructure of the meta-logic are reused as much as possible. In this technique, called *shallow semantical embedding*, the modal operator $\Box$, for example, is simply identified with (taken as syntactic sugar for) the λ-formula $$\lambda \varphi_{{o}\imath} \lambda w_{\imath} \forall v_{\imath} [R_{{o}\imath\imath} w_{\imath} v_{\imath} \supset \varphi_{{o}\imath} v_{\imath}]$$ where $R_{{o}\imath\imath}$ denotes the accessibility relation associated with $\Box$ and type ${\imath}$ is identified with possible worlds. Moreover, since $\forall x_{\alpha} [\bA_{{o}\alpha} x_{\alpha}]$ is shorthand in Church’s type theory for $\Pi_{{o}({o}\alpha)} [\lambda x_{\alpha} [\bA_{{o}\alpha} x_{\alpha}]]$, the modal formula $$\Box \forall x \bP x$$ is represented as $$\Box \Pi' [\lambda x_{\alpha} \lambda w_{\imath} [\bP_{{o}\imath\alpha} x_{\alpha} w_{\imath}]]$$ where $\Pi'$ stands for the λ-term $$\lambda \Phi_{{o}\imath\alpha} \lambda w_{\imath} \forall x_{\alpha} [\Phi_{{o}\imath\alpha} x_{\alpha} w_{\imath}]$$ and the $\Box$ gets resolved as described above. The above choice of $\Pi'$ realizes a possibilist notion of quantification. By introducing a binary “existence” predicate in the metalogic and by utilizing this predicate as an additional guard in the definition of $\Pi'$ an actualist notion of quantification can be obtained. Expressing that an embedded modal formula $\varphi_{{o}\imath}$ is globally valid is captured by the formula $\forall x_{\imath} [\varphi_{{o}\imath} x_{\imath}]$. Local validity (and also actuality) can be modeled as $\varphi_{{o}\imath} n_{\imath}$, where $n_{\imath}$ is a nominal (constant symbol in the meta-logic) denoting a particular possible world.
-- The above technique can be exploited for a natural encoding and automated assessment of Gödel’s ontological argument in higher-order modal logic, which unfolds into formulas in Church’s type theory such that higher-order theorem provers can be applied. Further details are presented in Section 6 (Logic and Philosophy) of the SEP entry on automated reasoning and also in Section 5.2; moreover, see Benzmüller & Woltzenlogel-Paleo 2014 and Benzmüller 2019.
+* Church’s type theory can be employed as a meta-logic to concisely embed expressive other logics such as the higher-order modal logic assumed by Gödel. By exploiting the possible world semantics of this target logic, its syntactic elements are defined in such a way that the infrastructure of the meta-logic are reused as much as possible. In this technique, called *shallow semantical embedding*, the modal operator $\Box$, for example, is simply identified with (taken as syntactic sugar for) the λ-formula $$\lambda \varphi_{{o}\imath} \lambda w_{\imath} \forall v_{\imath} [R_{{o}\imath\imath} w_{\imath} v_{\imath} \supset \varphi_{{o}\imath} v_{\imath}]$$ where $R_{{o}\imath\imath}$ denotes the accessibility relation associated with $\Box$ and type ${\imath}$ is identified with possible worlds. Moreover, since $\forall x_{\alpha} [\bA_{{o}\alpha} x_{\alpha}]$ is shorthand in Church’s type theory for $\Pi_{{o}({o}\alpha)} [\lambda x_{\alpha} [\bA_{{o}\alpha} x_{\alpha}]]$, the modal formula $$\Box \forall x \bP x$$ is represented as $$\Box \Pi' [\lambda x_{\alpha} \lambda w_{\imath} [\bP_{{o}\imath\alpha} x_{\alpha} w_{\imath}]]$$ where $\Pi'$ stands for the λ-term $$\lambda \Phi_{{o}\imath\alpha} \lambda w_{\imath} \forall x_{\alpha} [\Phi_{{o}\imath\alpha} x_{\alpha} w_{\imath}]$$ and the $\Box$ gets resolved as described above. The above choice of $\Pi'$ realizes a possibilist notion of quantification. By introducing a binary “existence” predicate in the metalogic and by utilizing this predicate as an additional guard in the definition of $\Pi'$ an actualist notion of quantification can be obtained. Expressing that an embedded modal formula $\varphi_{{o}\imath}$ is globally valid is captured by the formula $\forall x_{\imath} [\varphi_{{o}\imath} x_{\imath}]$. Local validity (and also actuality) can be modeled as $\varphi_{{o}\imath} n_{\imath}$, where $n_{\imath}$ is a nominal (constant symbol in the meta-logic) denoting a particular possible world.
+* The above technique can be exploited for a natural encoding and automated assessment of Gödel’s ontological argument in higher-order modal logic, which unfolds into formulas in Church’s type theory such that higher-order theorem provers can be applied. Further details are presented in Section 6 (Logic and Philosophy) of the SEP entry on [automated reasoning](../r/reasoning-automated.md) and also in Section 5.2; moreover, see Benzmüller & Woltzenlogel-Paleo 2014 and Benzmüller 2019.
 
 **Example 5** Suppose we omit the use of type symbols in the definitions of wffs. Then we can write the formula $\lambda x\nsim[xx]$, which we shall call $\textrm{R}$. It can be regarded as denoting the set of all sets $x$ such that $x$ is not in $x$. We may then consider the formula $[\textrm{R R}]$, which expresses the assertion that $\textrm{R}$ is in itself. We can clearly prove $[\textrm{R R}] \equiv [[\lambda x\nsim [xx]] \textrm{R}]$, so by λ-conversion we can derive $[\textrm{R R}] \equiv\, \nsim[\textrm{R R}]$, which is a contradiction. This is Russell’s paradox. Russell’s discovery of this paradox (Russell 1903, 101-107)[^russell-1903] played a crucial role in the development of type theory. Of course, when type symbols are present, $\textrm{R}$ is not well-formed, and the contradiction cannot be derived.
 
@@ -283,8 +284,8 @@ Before proceeding, we need to introduce some terminology. $\cQ_0$ is an alternat
 
 Yasuhara (1975)[^yasuhara-1975] defined the relation “$\ge$” between types as the reflexive transitive closure of the minimal relation such that $(\alpha \beta) \ge \alpha$ and $(\alpha \beta) \ge \beta$. He established that:
 
-- If $\alpha \ge \beta$, then $\cQ_0 \vdash$ AC$^{\alpha} \supset$ AC$^{\beta}$.
-- Given a set *S* of types, none of which is propositional, there is a model of $\cQ_0$ in which AC$^{\alpha}$ fails if and only if $\alpha \ge \beta$ for some β in *S*.
+* If $\alpha \ge \beta$, then $\cQ_0 \vdash$ AC$^{\alpha} \supset$ AC$^{\beta}$.
+* Given a set *S* of types, none of which is propositional, there is a model of $\cQ_0$ in which AC$^{\alpha}$ fails if and only if $\alpha \ge \beta$ for some β in *S*.
 
 The existence of a choice functions for “higher” types thus entails the existence of choice functions for “lower” types, the opposite is generally not the case though.
 
@@ -304,21 +305,21 @@ $\cQ_0$ is based on these ideas, and can be shown to be equivalent to a formulat
 
 #### 1.4.1 Definitions
 
-- Type symbols, improper symbols, and variables of $\cQ_0$ are defined as in Section 1.2.1.
-- The logical constants of $\cQ_0$ are $\sfQ_{(({o}\alpha)\alpha)}$ and $\iota_{(\imath({o}\imath))}$ (for each type symbol α).
-- Wffs of $\cQ_0$ are defined as in Section 1.2.1.
+* Type symbols, improper symbols, and variables of $\cQ_0$ are defined as in Section 1.2.1.
+* The logical constants of $\cQ_0$ are $\sfQ_{(({o}\alpha)\alpha)}$ and $\iota_{(\imath({o}\imath))}$ (for each type symbol α).
+* Wffs of $\cQ_0$ are defined as in Section 1.2.1.
 
 ##### Abbreviations:
 
-- $\bA_{\alpha} = \bB_{\alpha}$ stands for $\sfQ_{{o}\alpha \alpha}\bA_{\alpha}\bB_{\alpha}$
-- $\bA_{{o}} \equiv \bB_{{o}}$ stands for $\sfQ_{{o}{o}{o}}$**A$_{{o}}$B**$_{{o}}$
-- $T_{{o}}$ stands for $\sfQ_{{o}{o}{o}} = \sfQ_{{o}{o}{o}}$
-- $F_{{o}}$ stands for $[\lambda x_{{o}}T_{{o}}] = [\lambda x_{{o}}x_{{o}}]$
-- $\Pi_{{o}({o}\alpha)}$ stands for $\sfQ_{{o}({o}\alpha)({o}\alpha)}[\lambda x_{\alpha}T_{{o}}]$
-- $\forall \bx_{\alpha}\bA$ stands for $\Pi_{{o}({o}\alpha)}[\lambda \bx_{\alpha}\bA]$
-- $\land_{{o}{o}{o}}$ stands for $\lambda x_{{o}}\lambda y_{{o}}[[\lambda g_{{o}{o}{o}}[g_{{o}{o}{o}}T_{{o}}T_{{o}}]] = [\lambda g_{{o}{o}{o}}[g_{{o}{o}{o}}x_{{o}}y_{{o}}]]]$
-- $\bA_{{o}} \land \bB_{{o}}$ stands for $\land_{{o}{o}{o}} \bA_{{o}} \bB_{{o}}$
-- $\nsim_{{o}{o}}$ stands for $\sfQ_{{o}{o}{o}}F_{{o}}$
+* $\bA_{\alpha} = \bB_{\alpha}$ stands for $\sfQ_{{o}\alpha \alpha}\bA_{\alpha}\bB_{\alpha}$
+* $\bA_{{o}} \equiv \bB_{{o}}$ stands for $\sfQ_{{o}{o}{o}}$**A$_{{o}}$B**$_{{o}}$
+* $T_{{o}}$ stands for $\sfQ_{{o}{o}{o}} = \sfQ_{{o}{o}{o}}$
+* $F_{{o}}$ stands for $[\lambda x_{{o}}T_{{o}}] = [\lambda x_{{o}}x_{{o}}]$
+* $\Pi_{{o}({o}\alpha)}$ stands for $\sfQ_{{o}({o}\alpha)({o}\alpha)}[\lambda x_{\alpha}T_{{o}}]$
+* $\forall \bx_{\alpha}\bA$ stands for $\Pi_{{o}({o}\alpha)}[\lambda \bx_{\alpha}\bA]$
+* $\land_{{o}{o}{o}}$ stands for $\lambda x_{{o}}\lambda y_{{o}}[[\lambda g_{{o}{o}{o}}[g_{{o}{o}{o}}T_{{o}}T_{{o}}]] = [\lambda g_{{o}{o}{o}}[g_{{o}{o}{o}}x_{{o}}y_{{o}}]]]$
+* $\bA_{{o}} \land \bB_{{o}}$ stands for $\land_{{o}{o}{o}} \bA_{{o}} \bB_{{o}}$
+* $\nsim_{{o}{o}}$ stands for $\sfQ_{{o}{o}{o}}F_{{o}}$
 
 $T_{{o}}$ denotes truth. The meaning of $\Pi_{{o}({o}\alpha)}$ was discussed in Section 1.1. To see that this definition of $\Pi_{{o}({o}\alpha)}$ is appropriate, note that $\lambda x_{\alpha}T$ denotes the set of all elements of type α, and that $\Pi_{{o}({o}\alpha)}s_{{o}\alpha}$ stands for $\sfQ_{{o}({o}\alpha)({o}\alpha)}[\lambda x_{\alpha}T] s_{{o}\alpha}$, respectively for $[\lambda x_{\alpha}T] = s_{{o}\alpha}$. Therefore $\Pi_{{o}({o}\alpha)}s_{{o}\alpha}$ asserts that $s_{{o}\alpha}$ is the set of all elements of type α, so $s_{{o}\alpha}$ contains all elements of type α. It can be seen that $F_{{o}}$ can also be written as $\forall x_{{o}}x_{{o}}$, which asserts that everything is true. This is false, so $F_{{o}}$ denotes falsehood. The expression $\lambda g_{{o}{o}{o}}[g_{{o}{o}{o}}x_{{o}}y_{{o}}]$ can be used to represent the ordered pair $\langle x_{{o}},y_{{o}}\rangle$, and the conjunction $x_{{o}} \land y_{{o}}$ is true iff $x_{{o}}$ and $y_{{o}}$ are both true, i.e., iff $\langle T_{{o}},T_{{o}}\rangle = \langle x_{{o}},y_{{o}}\rangle$. Hence $x_{{o}} \land y_{{o}}$ can be expressed by the formula $[\lambda g_{{o}{o}{o}}[g_{{o}{o}{o}}T_{{o}}T_{{o}}]] = [\lambda g_{{o}{o}{o}}[g_{{o}{o}{o}}x_{{o}}y_{{o}}]]$.
 
@@ -346,27 +347,27 @@ An *assignment* of values in the frame $\{\cD_{\alpha}\}_{\alpha}$ to variables 
 
 An interpretation $\cM = \langle \{\cD_{\alpha}\}_{\alpha}, \frI\rangle$ is a *general model* (aka *Henkin model*) iff there is a binary function $\cV$ such that $\cV_{\phi}\bA_{\alpha} \in \cD_{\alpha}$ for each assignment *φ* and wff $\bA_{\alpha}$, and the following conditions are satisfied for all assignments and all wffs:
 
-- $\cV_{\phi}\bx_{\alpha} = \phi \bx_{\alpha}$ for each variable $\bx_{\alpha}$.
-- $\cV_{\phi}A_{\alpha} = \frI A_{\alpha}$ if $A_{\alpha}$ is a primitive constant.
-- $\cV_{\phi}[\bA_{\alpha \beta}\bB_{\beta}] = (\cV_{\phi}\bA_{\alpha \beta})(\cV_{\phi}\bB_{\beta})$ (the value of a function $\cV_{\phi}\bA_{\alpha \beta}$ at the argument $\cV_{\phi}\bB_{\beta})$.
-- $\cV_{\phi}[\lambda \bx_{\alpha}\bB_{\beta}] =$ that function from $\cD_{\alpha}$ into $\cD_{\beta}$ whose value for each argument $z \in \cD_{\alpha}$ is $\cV_{\psi}\bB_{\beta}$, where *ψ* is that assignment such that $\psi \bx_{\alpha} = z$ and $\psi \by_{\beta} = \phi \by_{\beta}$ if $\by_{\beta} \ne \bx_{\alpha}$.
+* $\cV_{\phi}\bx_{\alpha} = \phi \bx_{\alpha}$ for each variable $\bx_{\alpha}$.
+* $\cV_{\phi}A_{\alpha} = \frI A_{\alpha}$ if $A_{\alpha}$ is a primitive constant.
+* $\cV_{\phi}[\bA_{\alpha \beta}\bB_{\beta}] = (\cV_{\phi}\bA_{\alpha \beta})(\cV_{\phi}\bB_{\beta})$ (the value of a function $\cV_{\phi}\bA_{\alpha \beta}$ at the argument $\cV_{\phi}\bB_{\beta})$.
+* $\cV_{\phi}[\lambda \bx_{\alpha}\bB_{\beta}] =$ that function from $\cD_{\alpha}$ into $\cD_{\beta}$ whose value for each argument $z \in \cD_{\alpha}$ is $\cV_{\psi}\bB_{\beta}$, where *ψ* is that assignment such that $\psi \bx_{\alpha} = z$ and $\psi \by_{\beta} = \phi \by_{\beta}$ if $\by_{\beta} \ne \bx_{\alpha}$.
 
 If an interpretation $\cM$ is a general model, the function $\cV$ is uniquely determined. $\cV_{\phi}\bA_{\alpha}$ is called the *value* of $\bA_{\alpha}$ in $\cM$ with respect to *φ*.
 
 One can easily show that the following statements hold in all general models $\cM$ for all assignments *φ* and all wffs $\bA$ and $\bB$:
 
-- $\cV_{\phi} T_{{o}} = \sfT$ and $\cV_{\phi} F_{{o}} = \sfF$
-- $\cV_{\phi} [\nsim_{{o}{o}} \bA_{{o}}] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \sfF$
-- $\cV_{\phi} [ \bA_{{o}} \lor \bB_{{o}} ] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \sfT$ or $\cV_{\phi} \bB_{{o}} = \sfT$
-- $\cV_{\phi} [ \bA_{{o}} \land \bB_{{o}} ] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \sfT$ and $\cV_{\phi} \bB_{{o}} = \sfT$
-- $\cV_{\phi} [ \bA_{{o}} \supset \bB_{{o}} ] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \sfF$ or $\cV_{\phi} \bB_{{o}} = \sfT$
-- $\cV_{\phi} [ \bA_{{o}} \equiv \bB_{{o}} ] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \cV_{\phi} \bB_{{o}}$
-- $\cV_{\phi} [\forall \bx_{\alpha}\bA] = \sfT$ iff $\cV_{\phi[a/x]} \bA= \sfT$ for all $a \in \cD_{\alpha}$
-- $\cV_{\phi} [\exists \bx_{\alpha}\bA] = \sfT$ iff there exists an $a \in \cD_{\alpha}$ such that $\cV_{\phi[a/x]} \bA= \sfT$
+* $\cV_{\phi} T_{{o}} = \sfT$ and $\cV_{\phi} F_{{o}} = \sfF$
+* $\cV_{\phi} [\nsim_{{o}{o}} \bA_{{o}}] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \sfF$
+* $\cV_{\phi} [ \bA_{{o}} \lor \bB_{{o}} ] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \sfT$ or $\cV_{\phi} \bB_{{o}} = \sfT$
+* $\cV_{\phi} [ \bA_{{o}} \land \bB_{{o}} ] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \sfT$ and $\cV_{\phi} \bB_{{o}} = \sfT$
+* $\cV_{\phi} [ \bA_{{o}} \supset \bB_{{o}} ] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \sfF$ or $\cV_{\phi} \bB_{{o}} = \sfT$
+* $\cV_{\phi} [ \bA_{{o}} \equiv \bB_{{o}} ] = \sfT$ iff $\cV_{\phi} \bA_{{o}} = \cV_{\phi} \bB_{{o}}$
+* $\cV_{\phi} [\forall \bx_{\alpha}\bA] = \sfT$ iff $\cV_{\phi[a/x]} \bA= \sfT$ for all $a \in \cD_{\alpha}$
+* $\cV_{\phi} [\exists \bx_{\alpha}\bA] = \sfT$ iff there exists an $a \in \cD_{\alpha}$ such that $\cV_{\phi[a/x]} \bA= \sfT$
 
 The semantics of general models is thus as expected. However, there is a subtlety to note regarding the following condition for arbitrary types α:
 
-- [equality] $\cV_{\phi} [ \bA_{\alpha} = \bB_{\alpha} ] = \sfT$ iff $\cV_{\phi} \bA_{\alpha} = \cV_{\phi} \bB_{\alpha}$
+* [equality] $\cV_{\phi} [ \bA_{\alpha} = \bB_{\alpha} ] = \sfT$ iff $\cV_{\phi} \bA_{\alpha} = \cV_{\phi} \bB_{\alpha}$
 
 When the definitions of Section 1.2.1 are employed, where equality has been defined in terms of Leibniz’ principle, then this statement is not implied for all types α. It only holds if we additionally require that the domains $\cD_{{o}\alpha}$ contain all the unit sets of objects of type α, or, alternatively, that the domains $\cD_{{o}\alpha\alpha}$ contain the respective identity relations on objects of type α (which entails the former). The need for this additional requirement, which is not included in the original work of Henkin (1950)[^henkin-1950], has been demonstrated in Andrews 1972a.
 
@@ -449,24 +450,24 @@ Extensions of the above Unifying principle towards Church’s type theory with g
 
 A first attempt towards a Unifying Principle for extensional type theory with primitive equality is presented in Kohlhase 1993. The conditions given there, which are still incomplete[^note-1], were subsequently modified and complemented as follows:
 
-- To obtain a Unifying Principle for extensional type theory with defined equality, Benzmüller & Kohlhase 1997 added the following conditions for boolean extensionality, functional extensionality and saturation to the above conditions 1.-7. for $\cT$ (their presentation has been adapted here; for technical reasons, they also employ a slightly stronger variant for condition 2. based on β-conversion rather than β-normalization):
-- If $\Gamma(\cS \cup \{ \bA_{{o}} = \bB_{{o}} \})$, then $\Gamma(\cS \cup \{ \bA_{{o}}, \bB_{{o}} \})$ or $\Gamma(\cS \cup \{ \nsim \bA_{{o}}, \nsim \bB_{{o}} \})$
-- If $\Gamma(\cS \cup \{ \bA_{\alpha\beta} = \bB_{\alpha\beta} \})$, then $\Gamma(\cS \cup \{ \bA_{\alpha\beta} \bc_\beta = \bB_{\alpha\beta} \bc_\beta \})$ for any parameter $\bc_{\beta}$ which does not occur free in $\cS$.
-- $\Gamma(\cS \cup \{ \bA_{{o}} \})$ or $\Gamma(\cS \cup \{ \nsim \bA_{{o}} \})$ The saturation condition 10. was required to properly establish the principle. However, since this condition is related to the proof theoretic notion of cut-elimination, it limits the utility of the principle in completeness proofs for machine-oriented calculi. The principle was nevertheless used in Benzmüller & Kohlhase 1998a and Benzmüller 1999a,b to obtain a completeness proof for a system of extensional higher-order resolution. The principle was also applied in Kohlhase 1998 to study completeness for a related extensional higher-order tableau calculus,[^note-2] in which the extensionality rules for Leibniz equality were adapted from Benzmüller & Kohlhase 1998a, respectively Benzmüller 1997.
-- Different options for achieving a Unifying Principle for extensional type theory with primitive equality are presented in Benzmüller 1999a (in this work primitive logical constants $=_{{o}\alpha\alpha}$ were used in addition to $\nsim_{({o}{o})}, \lor_{(({o}{o}){o})}$, and the $\Pi_{({o}({o}\alpha))}$’s; such a redundant choice of logical constants is not rare in higher-order theorem provers). One option is to introduce a reflexivity and substitutivity condition. An alternative is to combine a reflexivity condition with a condition connecting primitive with defined equality, so that the substitutivity condition follows. Note that introducing a defined notion of equality based on the Leibniz principle is, of course, still possible in this context (defined equality is denoted in the remainder of this section by $\doteq$ to properly distinguish it from primitive equality $=$):
-- Not $\Gamma(\cS \cup \{ \nsim [\bA_{\alpha} = \bA_{\alpha}] \})$
-- If $\Gamma(\cS \cup \{ \bA_{\alpha} = \bA_{\alpha} \})$, then $\Gamma(\cS \cup \{ \bA_{\alpha} \doteq \bA_{\alpha} \})$
-- $\Gamma(\cS \cup \{ \bA_{{o}} \})$ or $\Gamma(\cS \cup \{ \nsim \bA_{{o}} \})$ The saturation condition 10. still has to be added independent of which option is considered. The principle was applied in Benzmüller 1999a,b to prove completeness for the extensional higher-order RUE-resolution[^note-3] calculus underlying the higher-order automated theorem prover LEO and its successor LEO-II.
-- In Benzmüller et al. 2004 the principle is presented in a very general way which allows for various possibilities concerning the treatment of extensionality and equality in the range between elementary type theory and extensional type theory. The principle is applied to obtain completeness proofs for an associated range of natural deduction calculi. The saturation condition is still used in this work.
-- Based on insights from Brown’s (2004, 2007)[^brown-2004][^brown-2007] thesis, a solution for replacing the undesirable saturation condition by two weaker conditions is presented in Benzmüller, Brown, and Kohlhase 2009; this work also further studies the relation between saturation and cut-elimination. The two weaker conditions, termed mating and decomposition, are easier to demonstrate than saturation in completeness proofs for machine-oriented calculi. They are (omitting some type information in the second one and abusing notation):
-- If $\Gamma(\cS \cup \{ \nsim \bA_{{o}}, \bB_{{o}} \})$ for atoms $\bA_{{o}}$ and $\bB_{{o}}$, then $\Gamma(\cS \cup \{ \nsim [\bA_{{o}} \doteq \bB_{{o}}] \})$
-- If $\Gamma(\cS \cup \{ \nsim [h \overline{\bA^n_{\alpha^n}} \doteq h \overline{\bB^n_{\alpha^n}} ] \})$, where head symbol $h_{\beta\overline{\alpha^n}}$ is a parameter, then there is an $i\ (1 \leq i \leq n)$ such that $\Gamma(\cS \cup \{ \nsim [\bA^i_{\alpha^i} \doteq \bB^i_{\alpha^i}] \})$. The modified principle is applied in Benzmüller et al. 2009 to show completeness for a sequent calculus for extensional type theory with defined equality.
-- A further extended Unifying Principle for extensional type theory with primitive equality is presented and used in Backes & Brown 2011 to prove the completeness of a tableau calculus for type theory which incorporates the axiom of choice.
-- A closely related and further simplified principle has also been presented and studied in Steen 2018, where it was applied for showing completeness of the paramodulation calculus that is underlying the theorem prover Leo-III (Steen & Benzmüller 2018, 2021)[^steen-2018][^steen-2018-2][^steen-2021].
+* To obtain a Unifying Principle for extensional type theory with defined equality, Benzmüller & Kohlhase 1997 added the following conditions for boolean extensionality, functional extensionality and saturation to the above conditions 1.-7. for $\cT$ (their presentation has been adapted here; for technical reasons, they also employ a slightly stronger variant for condition 2. based on β-conversion rather than β-normalization):
+* If $\Gamma(\cS \cup \{ \bA_{{o}} = \bB_{{o}} \})$, then $\Gamma(\cS \cup \{ \bA_{{o}}, \bB_{{o}} \})$ or $\Gamma(\cS \cup \{ \nsim \bA_{{o}}, \nsim \bB_{{o}} \})$
+* If $\Gamma(\cS \cup \{ \bA_{\alpha\beta} = \bB_{\alpha\beta} \})$, then $\Gamma(\cS \cup \{ \bA_{\alpha\beta} \bc_\beta = \bB_{\alpha\beta} \bc_\beta \})$ for any parameter $\bc_{\beta}$ which does not occur free in $\cS$.
+* $\Gamma(\cS \cup \{ \bA_{{o}} \})$ or $\Gamma(\cS \cup \{ \nsim \bA_{{o}} \})$ The saturation condition 10. was required to properly establish the principle. However, since this condition is related to the proof theoretic notion of cut-elimination, it limits the utility of the principle in completeness proofs for machine-oriented calculi. The principle was nevertheless used in Benzmüller & Kohlhase 1998a and Benzmüller 1999a,b to obtain a completeness proof for a system of extensional higher-order resolution. The principle was also applied in Kohlhase 1998 to study completeness for a related extensional higher-order tableau calculus,[^note-2] in which the extensionality rules for Leibniz equality were adapted from Benzmüller & Kohlhase 1998a, respectively Benzmüller 1997.
+* Different options for achieving a Unifying Principle for extensional type theory with primitive equality are presented in Benzmüller 1999a (in this work primitive logical constants $=_{{o}\alpha\alpha}$ were used in addition to $\nsim_{({o}{o})}, \lor_{(({o}{o}){o})}$, and the $\Pi_{({o}({o}\alpha))}$’s; such a redundant choice of logical constants is not rare in higher-order theorem provers). One option is to introduce a reflexivity and substitutivity condition. An alternative is to combine a reflexivity condition with a condition connecting primitive with defined equality, so that the substitutivity condition follows. Note that introducing a defined notion of equality based on the Leibniz principle is, of course, still possible in this context (defined equality is denoted in the remainder of this section by $\doteq$ to properly distinguish it from primitive equality $=$):
+* Not $\Gamma(\cS \cup \{ \nsim [\bA_{\alpha} = \bA_{\alpha}] \})$
+* If $\Gamma(\cS \cup \{ \bA_{\alpha} = \bA_{\alpha} \})$, then $\Gamma(\cS \cup \{ \bA_{\alpha} \doteq \bA_{\alpha} \})$
+* $\Gamma(\cS \cup \{ \bA_{{o}} \})$ or $\Gamma(\cS \cup \{ \nsim \bA_{{o}} \})$ The saturation condition 10. still has to be added independent of which option is considered. The principle was applied in Benzmüller 1999a,b to prove completeness for the extensional higher-order RUE-resolution[^note-3] calculus underlying the higher-order automated theorem prover LEO and its successor LEO-II.
+* In Benzmüller et al. 2004 the principle is presented in a very general way which allows for various possibilities concerning the treatment of extensionality and equality in the range between elementary type theory and extensional type theory. The principle is applied to obtain completeness proofs for an associated range of natural deduction calculi. The saturation condition is still used in this work.
+* Based on insights from Brown’s (2004, 2007)[^brown-2004][^brown-2007] thesis, a solution for replacing the undesirable saturation condition by two weaker conditions is presented in Benzmüller, Brown, and Kohlhase 2009; this work also further studies the relation between saturation and cut-elimination. The two weaker conditions, termed mating and decomposition, are easier to demonstrate than saturation in completeness proofs for machine-oriented calculi. They are (omitting some type information in the second one and abusing notation):
+* If $\Gamma(\cS \cup \{ \nsim \bA_{{o}}, \bB_{{o}} \})$ for atoms $\bA_{{o}}$ and $\bB_{{o}}$, then $\Gamma(\cS \cup \{ \nsim [\bA_{{o}} \doteq \bB_{{o}}] \})$
+* If $\Gamma(\cS \cup \{ \nsim [h \overline{\bA^n_{\alpha^n}} \doteq h \overline{\bB^n_{\alpha^n}} ] \})$, where head symbol $h_{\beta\overline{\alpha^n}}$ is a parameter, then there is an $i\ (1 \leq i \leq n)$ such that $\Gamma(\cS \cup \{ \nsim [\bA^i_{\alpha^i} \doteq \bB^i_{\alpha^i}] \})$. The modified principle is applied in Benzmüller et al. 2009 to show completeness for a sequent calculus for extensional type theory with defined equality.
+* A further extended Unifying Principle for extensional type theory with primitive equality is presented and used in Backes & Brown 2011 to prove the completeness of a tableau calculus for type theory which incorporates the axiom of choice.
+* A closely related and further simplified principle has also been presented and studied in Steen 2018, where it was applied for showing completeness of the paramodulation calculus that is underlying the theorem prover Leo-III (Steen & Benzmüller 2018, 2021)[^steen-2018][^steen-2018-2][^steen-2021].
 
 ### 3.4 Cut-Elimination and Cut-Simulation
 
-Cut-elimination proofs (see also the SEP entry on proof theory) for Church’s type theory, which are often closely related to such proofs (Takahashi 1967, 1970; Prawitz 1968; Mints 1999)[^mints-1999][^prawitz-1968][^takahashi-1967][^takahashi-1970] for other formulations of type theory, may be found in Andrews 1971, Dowek & Werner 2003, and Brown 2004. In Benzmüller et al. 2009 it is shown how certain wffs$_{{o}}$, such as axioms of extensionality, descriptions, choice (see Sections 1.3.3 to 1.3.5), and induction, can be used to justify cuts in cut-free sequent calculi for elementary type theory. Moreover, the notions of *cut-simulation* and *cut-strong axioms* are introduced in this work, and the need for omitting defined equality and for eliminating *cut-strong axioms* such as extensionality, description, choice and induction in machine-oriented calculi (e.g., by replacing them with more constrained, goal-directed rules) in order to reduce *cut-simulation* effects are discussed as a major challenge for higher-order automated theorem proving. In other words, including cut-strong axioms in a machine-oriented proof calculus for Church’s type theory is essentially as bad as including a cut rule, since the cut rule can be mimicked by them.
+Cut-elimination proofs (see also the SEP entry on [proof theory](../p/proof-theory.md)) for Church’s type theory, which are often closely related to such proofs (Takahashi 1967, 1970; Prawitz 1968; Mints 1999)[^mints-1999][^prawitz-1968][^takahashi-1967][^takahashi-1970] for other formulations of type theory, may be found in Andrews 1971, Dowek & Werner 2003, and Brown 2004. In Benzmüller et al. 2009 it is shown how certain wffs$_{{o}}$, such as axioms of extensionality, descriptions, choice (see Sections 1.3.3 to 1.3.5), and induction, can be used to justify cuts in cut-free sequent calculi for elementary type theory. Moreover, the notions of *cut-simulation* and *cut-strong axioms* are introduced in this work, and the need for omitting defined equality and for eliminating *cut-strong axioms* such as extensionality, description, choice and induction in machine-oriented calculi (e.g., by replacing them with more constrained, goal-directed rules) in order to reduce *cut-simulation* effects are discussed as a major challenge for higher-order automated theorem proving. In other words, including cut-strong axioms in a machine-oriented proof calculus for Church’s type theory is essentially as bad as including a cut rule, since the cut rule can be mimicked by them.
 
 ### 3.5 Expansion Proofs
 
@@ -492,22 +493,22 @@ The development, respectively improvement, of machine-oriented proof calculi for
 
 Clearly, further progress is needed to further leverage the practical relevance of existing calculi for Church’s type theory and their implementations (see Section 4.3). The challenges include
 
-- an appropriate handling of the impredicative nature of Church’s type theory (some form of blind guessing cannot generally be avoided in a complete proof procedure, but must be intelligently guided),
-- the elimination/reduction of cut-simulation effects (see Section 3.4) caused by defined equality or cut-strong axioms (e.g., extensionality, description, choice, induction) in the search space,
-- the general undecidability of unification, rendering it a rather problematic filter mechanism for controlling proof search,
-- the invention of suitable heuristics for traversing the search space,
-- the provision of suitable term-orderings and their effective exploitation in term rewriting procedures,
-- and efficient data structures in combination with strong technical support for essential operations such λ-conversion, substitution and rewriting.
+* an appropriate handling of the impredicative nature of Church’s type theory (some form of blind guessing cannot generally be avoided in a complete proof procedure, but must be intelligently guided),
+* the elimination/reduction of cut-simulation effects (see Section 3.4) caused by defined equality or cut-strong axioms (e.g., extensionality, description, choice, induction) in the search space,
+* the general undecidability of unification, rendering it a rather problematic filter mechanism for controlling proof search,
+* the invention of suitable heuristics for traversing the search space,
+* the provision of suitable term-orderings and their effective exploitation in term rewriting procedures,
+* and efficient data structures in combination with strong technical support for essential operations such λ-conversion, substitution and rewriting.
 
 It is planned that future editions of this article further elaborate on machine-oriented proof calculi for Church’s type theory. For the time being, however, we provide only a selection of historical and more recent references for the interested reader (see also Section 5 below):
 
-- **Sequent calculi:** Schütte 1960; Takahashi 1970; Takeuti 1987; Mints 1999; Brown 2004, 2007; Benzmüller et al. 2009.
-- **Mating method:** Andrews 1981; Bibel 1981; Bishop 1999.
-- **Resolution calculi:** Andrews 1971; Huet 1973a; Jensen & Pietrzykowski 1976; Benzmüller 1997, 1999a; Benzmüller & Kohlhase 1998a.
-- **Tableau method:** Kohlhase[^note-4] 1995, 1998; Brown & Smolka 2010; Backes & Brown 2011.
-- **Paramodulation calculi:** Benzmüller 1999a,b; Steen 2018, Steen & Benzmüller 2018, 2021.
-- **Superposition calculi:** Bentkamp et al. 2018, Bentkamp et al. 2021, Bentkamp et al. 2023a,c
-- **Combinator-based superposition calculi:** Bhayat & Reger 2020
+* **Sequent calculi:** Schütte 1960; Takahashi 1970; Takeuti 1987; Mints 1999; Brown 2004, 2007; Benzmüller et al. 2009.
+* **Mating method:** Andrews 1981; Bibel 1981; Bishop 1999.
+* **Resolution calculi:** Andrews 1971; Huet 1973a; Jensen & Pietrzykowski 1976; Benzmüller 1997, 1999a; Benzmüller & Kohlhase 1998a.
+* **Tableau method:** Kohlhase[^note-4] 1995, 1998; Brown & Smolka 2010; Backes & Brown 2011.
+* **Paramodulation calculi:** Benzmüller 1999a,b; Steen 2018, Steen & Benzmüller 2018, 2021.
+* **Superposition calculi:** Bentkamp et al. 2018, Bentkamp et al. 2021, Bentkamp et al. 2023a,c
+* **Combinator-based superposition calculi:** Bhayat & Reger 2020
 
 ### 4.2 Proof Assistants
 
@@ -575,7 +576,7 @@ Further improving proof automation within these proof assistants—based on proo
 
 ### 5.3 Computational Metaphysics and Artificial Intelligence
 
-Church’s type theory is a classical logic, but topical applications in philosophy and artificial intelligence often require expressive non-classical logics. In order to support such applications with reasoning tools for Church’s type theory, the shallow semantical embedding technique (see also Section 1.2.2) has been developed that generalizes and extends the ideas underlying the well known standard translation of modal logics to first-order logic. The technique was applied for the assessment of modern variants of the ontological argument with a range of higher-order theorem provers, including LEO-II, Satallax, Nitpick and Isabelle/HOL. In the course of experiments, LEO-II detected an inconsistency in the premises of Gödel’s argument, while the provers succeeded in automatically proving Scott’s emendation of it and to confirm the consistency of the emended premises. More details on this work are presented in a related SEP entry on automated reasoning (see Section 4.6 on Logic and Philosophy). The semantical embedding approach has been adapted and further extended for a range of other non-classical logics and related applications. In philosophy this includes the encoding and formal assessment of ambitious ethical and metaphysical theories, and in artificial intelligence this includes the mechanization of deontic logics and normative reasoning to control AI systems (Benzmüller et al. 2020)[^benzmüller-2020] as well as an automatic proof of the muddy children puzzle (see Appendix B of dynamic epistemic logic), which is a famous puzzle in epistemic reasoning, respectively dynamic epistemic reasoning.
+Church’s type theory is a classical logic, but topical applications in philosophy and artificial intelligence often require expressive non-classical logics. In order to support such applications with reasoning tools for Church’s type theory, the shallow semantical embedding technique (see also Section 1.2.2) has been developed that generalizes and extends the ideas underlying the well known standard translation of modal logics to first-order logic. The technique was applied for the assessment of modern variants of the ontological argument with a range of higher-order theorem provers, including LEO-II, Satallax, Nitpick and Isabelle/HOL. In the course of experiments, LEO-II detected an inconsistency in the premises of Gödel’s argument, while the provers succeeded in automatically proving Scott’s emendation of it and to confirm the consistency of the emended premises. More details on this work are presented in a related SEP entry on [automated reasoning](../r/reasoning-automated.md) (see Section 4.6 on Logic and Philosophy). The semantical embedding approach has been adapted and further extended for a range of other non-classical logics and related applications. In philosophy this includes the encoding and formal assessment of ambitious ethical and metaphysical theories, and in artificial intelligence this includes the mechanization of deontic logics and normative reasoning to control AI systems (Benzmüller et al. 2020)[^benzmüller-2020] as well as an automatic proof of the muddy children puzzle (see Appendix B of dynamic epistemic logic), which is a famous puzzle in epistemic reasoning, respectively dynamic epistemic reasoning.
 
 ### 5.4. Metalogical Studies
 
@@ -587,60 +588,56 @@ Church’s type theory is also well suited to support metalogical studies, inclu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=type-theory-church). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/type-theory-church/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=type-theory-church&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/type-theory-church/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=type-theory-church" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/type-theory-church/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=type-theory-church&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/type-theory-church/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 Since several sections in the main text mention software projects, we provide links to these projects below; some are duplicated because they are cited in multiple sections of the main text.
 
-- 4.2 Proof Assistants
-- [HOL](http://www.cl.cam.ac.uk/Research/HVG/HOL/)
-- [TPS](http://gtps.math.cmu.edu/tps.html)
-- [Isabelle/HOL](https://isabelle.in.tum.de)
-- [PVS](http://www.csl.sri.com/projects/pvs/)
-- [IMPS](https://github.com/theoremprover-museum/imps)
-- [OMEGA](https://github.com/theoremprover-museum/OMEGA/blob/master/prog/top/omega-top.lisp)
-- [λClam](http://dream.inf.ed.ac.uk/software/lambda-clam/)
-- [HOL light](https://www.cl.cam.ac.uk/~jrh13/hol-light/)
-- [Coq](https://coq.inria.fr)
-- [Lean](https://lean-lang.org/)
-- [Agda](http://hackage.haskell.org/package/Agda)
-- [Sledgehammer](https://isabelle.in.tum.de/website-Isabelle2009-1/sledgehammer.html)
-- [HOL(y)Hammer](http://cl-informatik.uibk.ac.at/software/hh/)
-- [SystemOnTPTP](http://www.tptp.org/cgi-bin/SystemOnTPTP) (system platform)
-- [TPTP TSTP](http://www.tptp.org/TSTP/) (proof format)
-- 4.3 Automated Theorem Provers and Related Tools
-- [TPTP CASC](http://www.tptp.org/CASC/) (competition)
-- [TPS](http://gtps.math.cmu.edu/tps.html)
-- [LEO-II](http://www.leoprover.org/)
-- [Satallax](http://www.ps.uni-saarland.de/~cebrown/satallax/)
-- [Isabelle/HOL](https://isabelle.in.tum.de)
-- [agsyHOL](https://github.com/frelindb/agsyHOL)
-- [Leo-III](http://github.com/leoprover/Leo-III)
-- [CVC4](https://cvc4.github.io/)
-- [CVC5](https://cvc5.github.io)
-- [Zipperposition](https://github.com/c-cube/zipperposition)
-- [Vampire](https://vprover.github.io/)
-- [E](https://wwwlehre.dhbw-stuttgart.de/~sschulz/E/E.html)
-- [Lash](http://grid01.ciirc.cvut.cz/~chad/lash/)
-- [Duper](https://github.com/leanprover-community/duper)
-- 4.4 (Counter-)Model Finding
-- [Nitpick](https://isabelle.in.tum.de/doc/nitpick.pdf)
-- [Nunchaku](https://github.com/nunchaku-inria)
-- 5.2 Mathematics and Computer Science
-- [sel4](https://sel4.systems/)
-- [Flyspeck](https://github.com/flyspeck/flyspeck)
-- [Archive of Formal Proofs](https://www.isa-afp.org)
-- [Journal of Formalized Reasoning](https://jfr.unibo.it/issue/view/615)
-- [TPTP problem library](http://tptp.org)
+* 4.2 Proof Assistants
+* [HOL](http://www.cl.cam.ac.uk/Research/HVG/HOL/)
+* [TPS](http://gtps.math.cmu.edu/tps.html)
+* [Isabelle/HOL](https://isabelle.in.tum.de)
+* [PVS](http://www.csl.sri.com/projects/pvs/)
+* [IMPS](https://github.com/theoremprover-museum/imps)
+* [OMEGA](https://github.com/theoremprover-museum/OMEGA/blob/master/prog/top/omega-top.lisp)
+* [λClam](http://dream.inf.ed.ac.uk/software/lambda-clam/)
+* [HOL light](https://www.cl.cam.ac.uk/~jrh13/hol-light/)
+* [Coq](https://coq.inria.fr)
+* [Lean](https://lean-lang.org/)
+* [Agda](http://hackage.haskell.org/package/Agda)
+* [Sledgehammer](https://isabelle.in.tum.de/website-Isabelle2009-1/sledgehammer.html)
+* [HOL(y)Hammer](http://cl-informatik.uibk.ac.at/software/hh/)
+* [SystemOnTPTP](http://www.tptp.org/cgi-bin/SystemOnTPTP) (system platform)
+* [TPTP TSTP](http://www.tptp.org/TSTP/) (proof format)
+* 4.3 Automated Theorem Provers and Related Tools
+* [TPTP CASC](http://www.tptp.org/CASC/) (competition)
+* [TPS](http://gtps.math.cmu.edu/tps.html)
+* [LEO-II](http://www.leoprover.org/)
+* [Satallax](http://www.ps.uni-saarland.de/~cebrown/satallax/)
+* [Isabelle/HOL](https://isabelle.in.tum.de)
+* [agsyHOL](https://github.com/frelindb/agsyHOL)
+* [Leo-III](http://github.com/leoprover/Leo-III)
+* [CVC4](https://cvc4.github.io/)
+* [CVC5](https://cvc5.github.io)
+* [Zipperposition](https://github.com/c-cube/zipperposition)
+* [Vampire](https://vprover.github.io/)
+* [E](https://wwwlehre.dhbw-stuttgart.de/~sschulz/E/E.html)
+* [Lash](http://grid01.ciirc.cvut.cz/~chad/lash/)
+* [Duper](https://github.com/leanprover-community/duper)
+* 4.4 (Counter-)Model Finding
+* [Nitpick](https://isabelle.in.tum.de/doc/nitpick.pdf)
+* [Nunchaku](https://github.com/nunchaku-inria)
+* 5.2 Mathematics and Computer Science
+* [sel4](https://sel4.systems/)
+* [Flyspeck](https://github.com/flyspeck/flyspeck)
+* [Archive of Formal Proofs](https://www.isa-afp.org)
+* [Journal of Formalized Reasoning](https://jfr.unibo.it/issue/view/615)
+* [TPTP problem library](http://tptp.org)
 
 ## Related Entries
 
-artificial intelligence: logic-based | category theory | choice, axiom of | descriptions | epsilon calculus | Frege, Gottlob | Gödel, Kurt: incompleteness theorems | grammar: typelogical | lambda calculus, the | logic, history of: first-order logic | logic: classical | logic: deontic | logic: dynamic epistemic | logic: modal | logic: second-order and higher-order | metaphysics | ontological arguments | paradox: Skolem’s | paradoxes: and contemporary logic | possibilism-actualism debate | possible worlds | *Principia Mathematica* | proof theory | quantifiers and quantification | Quine, Willard Van Orman | rational choice, normative: expected utility | reasoning: automated | Russell, Bertrand | semantics: Montague | Tarski, Alfred | type theory
+[artificial intelligence: logic-based](../l/logic-ai.md) | [category theory](../c/category-theory.md) | [choice, axiom of](../a/axiom-choice.md) | [descriptions](../d/descriptions.md) | [epsilon calculus](../e/epsilon-calculus.md) | [Frege, Gottlob](../f/frege.md) | [Gödel, Kurt: incompleteness theorems](../g/goedel-incompleteness.md) | [grammar: typelogical](../t/typelogical-grammar.md) | [lambda calculus, the](../l/lambda-calculus.md) | [logic, history of: first-order logic](../l/logic-firstorder-emergence.md) | [logic: classical](../l/logic-classical.md) | [logic: deontic](../l/logic-deontic.md) | [logic: dynamic epistemic](../d/dynamic-epistemic.md) | [logic: modal](../l/logic-modal.md) | [logic: second-order and higher-order](../l/logic-higher-order.md) | [metaphysics](../m/metaphysics.md) | [ontological arguments](../o/ontological-arguments.md) | [paradox: Skolem’s](../p/paradox-skolem.md) | [paradoxes: and contemporary logic](../p/paradoxes-contemporary-logic.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible worlds](../p/possible-worlds.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [proof theory](../p/proof-theory.md) | [quantifiers and quantification](../q/quantification.md) | [Quine, Willard Van Orman](../q/quine.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md) | [reasoning: automated](../r/reasoning-automated.md) | [Russell, Bertrand](../r/russell.md) | [semantics: Montague](../m/montague-semantics.md) | [Tarski, Alfred](../t/tarski.md) | [type theory](../t/type-theory.md)
 
 ### Acknowledgments
 

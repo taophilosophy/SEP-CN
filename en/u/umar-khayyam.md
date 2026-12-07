@@ -1,4 +1,5 @@
 # Umar Khayyam
+
 **First published Tue Sep 6, 2011; substantive revision Tue Apr 18, 2023**
 
 *Mousavian, Seyed N., Sumner, Suzanne, Aminrazavi, Mehdi, Van Brummelen, Glen*
@@ -463,20 +464,16 @@ For Khayyam, there are two discourses, each of which pertains to one dimension o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=umar-khayyam). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/umar-khayyam/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=umar-khayyam&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/umar-khayyam/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=umar-khayyam" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/umar-khayyam/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=umar-khayyam&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/umar-khayyam/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Omar Khayyam](https://referenceworks.brillonline.com/entries/encyclopaedia-iranica-online/\*-COM_12113)”, *Encyclopaedia Iranica Online*. By Ḥosayn Maʿṣumi Hamadāni, EIr., Sayyed ʿAli Mirafżali, Jos Biegstraaten, Austin O’Malley, William H. Martin, Sandra Mason, Agnès Lenepveu-Hotz, Hamid Tafazoli, Mario Casari et al. © Trustees of Columbia University in the City of New York.
-- [The Project Gutenberg eBook of Rubaiyat of Omar Khayyam](https://www.gutenberg.org/files/35260/35260-h/35260-h.htm) (FitzGerald’s translation).
+* “[Omar Khayyam](https://referenceworks.brillonline.com/entries/encyclopaedia-iranica-online/\*-COM_12113)”, *Encyclopaedia Iranica Online*. By Ḥosayn Maʿṣumi Hamadāni, EIr., Sayyed ʿAli Mirafżali, Jos Biegstraaten, Austin O’Malley, William H. Martin, Sandra Mason, Agnès Lenepveu-Hotz, Hamid Tafazoli, Mario Casari et al. © Trustees of Columbia University in the City of New York.
+* [The Project Gutenberg eBook of Rubaiyat of Omar Khayyam](https://www.gutenberg.org/files/35260/35260-h/35260-h.htm) (FitzGerald’s translation).
 
 ## Related Entries
 
-al-Farabi | Arabic and Islamic Philosophy, special topics in: essence and existence | atheism and agnosticism | Emerson, Ralph Waldo | Epicureanism | epistemology | existence | free will | Ibn Sina [Avicenna] | individuals and individuation | Neoplatonism | Plato | properties | Stoicism | Thoreau, Henry David
+[al-Farabi](../a/al-farabi.md) | [Arabic and Islamic Philosophy, special topics in: essence and existence](../a/arabic-islamic-essence.md) | [atheism and agnosticism](../a/atheism-agnosticism.md) | [Emerson, Ralph Waldo](../e/emerson.md) | Epicureanism | [epistemology](../e/epistemology.md) | [existence](../e/existence.md) | [free will](../f/freewill.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | individuals and individuation | [Neoplatonism](../n/neoplatonism.md) | [Plato](../p/plato.md) | [properties](../p/properties.md) | [Stoicism](../s/stoicism.md) | [Thoreau, Henry David](../t/thoreau.md)
 
 ## Notes（原文脚注）
 

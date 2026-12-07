@@ -1,4 +1,5 @@
 # Tropes
+
 **First published Mon Sep 9, 2013; substantive revision Thu Mar 16, 2023**
 
 *Maurin, Anna-Sofia*
@@ -53,7 +54,7 @@ According to Garcia (2015*a*, 2016), this is why we ought to frame our discussio
 
 ### 2.2 Complex or Simple?
 
-According to most trope-theorists, tropes are ontologically simple. Here this should be taken to mean that tropes have no constituents, in the sense that they are not ‘made up’ or ‘built’ from entities *belonging to some other category*. Simple tropes, thus understood, can still have parts—even necessarily so—as long as those parts are also tropes (*cf.* e.g., Giberman 2022; Robb 2005: 469)[^giberman-2022][^robb-2005].[^note-8]^{,}[^note-9]
+According to most trope-theorists, tropes are ontologically simple. Here this should be taken to mean that tropes have no constituents, in the sense that they are not ‘made up’ or ‘built’ from entities *belonging to some other category*. Simple tropes, thus understood, can still have parts—even necessarily so—as long as those parts are also tropes (*cf.* e.g., Giberman 2022; Robb 2005: 469)[^giberman-2022][^robb-2005].[^note-8]<sup>,</sup>[^note-9]
 
 That tropes are ontologically simple arguably provides the trope theorist with a tie-breaker vis-à-vis states of affairs (if states of affairs are understood as substrates instantiating universals). *Prima facie* a theory positing states of affairs has the same explanatory power as a theory positing tropes. But a theory of states of affairs posits—apart from the state of affairs itself—at least two (fundamental) sorts of things (universals and substrates), whereas a theory of tropes (at least a theory of tropes according to which tropes are simple and objects are bundles of tropes) posits only one (tropes). From the point of view of ontological parsimony, therefore, the trope view ought to be preferred.[^note-10]
 
@@ -109,7 +110,7 @@ According to what is probably the most influential argument in favor of PI over 
 
 A common argument *in favor* of SI is that it allows its proponents to rule out what most agree *are* empty possibilities: swapping and piling.
 
-*Swapping*: According to the so-called ‘swapping argument’ (first formulated in Armstrong 1989: 131–132; *cf.* also Schaffer 2001: 250f; Ehring 2011: 78f.)[^armstrong-1989][^ehring-2011][^schaffer-2001],[^note-17]^{,} [^note-18] if properties are tropes, and individuation is primitive, two distinct yet exactly similar tropes might swap places (this redness *here* might have been *there*, and vice versa). The result, post-swap, is a situation that is ontologically distinct from that pre-swap. However, empirically/causally the pre- and post-swap situations are the same (*cf.* LaBossiere 1993: 262 and Denkel 1996: 173f. for reasons to doubt that they *are* the same)[^denkel-1996][^labossiere-1993]. That is, given the natural laws as we know them, that this red-trope *here* swaps places with that red-trope *there* makes no difference to the future evolution of things. Which means that, not only would the world look, feel and smell exactly the same to us pre- and post-swap, it would be in principle impossible to construct a device able to distinguish the two situations from one another. For any device able to detect the (primitive) difference between the two situations would also have to be a device able to communicate this difference (by making a sound, by turning a handle, etc…) yet this is precisely what the fact that swapping makes no difference to the future evolution of things prevents (*cf.* Dasgupta 2009)[^dasgupta-2009]. This makes admitting the possibility of swapping seem unnecessary. If we also accept the (arguably reasonable) Eleatic principle according to which only changes that matter empirically/causally should count as genuine, we can draw the even stronger conclusion that swapping is not genuinely possible, and, hence, that any account of individuation from which it follows that it is, should be abandoned.[^note-19]
+*Swapping*: According to the so-called ‘swapping argument’ (first formulated in Armstrong 1989: 131–132; *cf.* also Schaffer 2001: 250f; Ehring 2011: 78f.)[^armstrong-1989][^ehring-2011][^schaffer-2001],[^note-17]<sup>,</sup> [^note-18] if properties are tropes, and individuation is primitive, two distinct yet exactly similar tropes might swap places (this redness *here* might have been *there*, and vice versa). The result, post-swap, is a situation that is ontologically distinct from that pre-swap. However, empirically/causally the pre- and post-swap situations are the same (*cf.* LaBossiere 1993: 262 and Denkel 1996: 173f. for reasons to doubt that they *are* the same)[^denkel-1996][^labossiere-1993]. That is, given the natural laws as we know them, that this red-trope *here* swaps places with that red-trope *there* makes no difference to the future evolution of things. Which means that, not only would the world look, feel and smell exactly the same to us pre- and post-swap, it would be in principle impossible to construct a device able to distinguish the two situations from one another. For any device able to detect the (primitive) difference between the two situations would also have to be a device able to communicate this difference (by making a sound, by turning a handle, etc…) yet this is precisely what the fact that swapping makes no difference to the future evolution of things prevents (*cf.* Dasgupta 2009)[^dasgupta-2009]. This makes admitting the possibility of swapping seem unnecessary. If we also accept the (arguably reasonable) Eleatic principle according to which only changes that matter empirically/causally should count as genuine, we can draw the even stronger conclusion that swapping is not genuinely possible, and, hence, that any account of individuation from which it follows that it is, should be abandoned.[^note-19]
 
 To accept SI does not immediately block swapping (Schaffer 2001: 250)[^schaffer-2001]. For, SI (just like OI and PI) is a principle about trope individuation that holds *intra*-worldly. In this case: within any given world, no two exactly similar tropes are at zero distance from each other. Swapping, on the other hand, concerns what is possibly true (or not) of exactly similar tropes considered *inter*-worldly. But this means that, although SI does not declare swapping possible, it doesn’t rule it out either. According to the proponent of SI, this is actually a good thing. For there is one possibility that it would be unfortunate if one’s principle of individuation *did* block, namely the possibility—called *sliding*—that this red-trope *here* could have been *there* had the wind blown differently (Schaffer 2001: 251)[^schaffer-2001]. To get the desired result (i.e., to block swapping while allowing for sliding), Schaffer suggests we combine trope theory with SI *and* a Lewisian counterpart theory of transworld identity (Lewis 1986)[^lewis-1986]. The result is an account according to which exactly resembling tropes are *intra*-worldly identical if they inhabit the same position in space-time. And according to which they are *inter*-worldly counterparts, if they are distinct, yet stand in sufficiently similar distance- and other types of relations to their respective (intra-worldly) neighbors. With this addition in place, Schaffer claims, a trope theory which individuates its posits with reference to their spatiotemporal position *will* make room for the possibility of sliding, because (2001: 253):
 
@@ -205,8 +206,8 @@ Suppose Lisa burns herself on the hot stove. One of the causal transactions that
 
 If properties are tropes, some trope theorists have proposed, this conclusion can be resisted (*cf.* Robb 1997; Martin and Heil 1999; Heil and Robb 2003; for a hybrid version *cf.* Nanay 2009; *cf.* also Gozzano and Orilia 2008)[^gozzano-2008][^heil-2003][^heil-2003-2][^martin-1999][^nanay-2009][^robb-1997]. To see this, we need first to disambiguate our notion of a property. This notion, it is argued, is really *two* notions, namely:
 
-- Property₁ = that which imparts on an individual thing its particular nature (property as *token*), and
-- Property₂ = that which makes distinct things the same (property as *type*).
+* Property₁ = that which imparts on an individual thing its particular nature (property as *token*), and
+* Property₂ = that which makes distinct things the same (property as *type*).
 
 Once ‘property’ has been disambiguated, we can see how mental properties can be causally relevant after all. For now, if mental properties₁ are tropes, they can be identified with physical properties₁. Mental properties₂ can still be distinguished from physical properties₂, for properties considered as *types* are—in line with the standard view of tropes—identified with *similarity classes of tropes*. When Lisa removes her hand from the stove because she feels pain, therefore, she removes her hand *in virtue of* something that is partly characterized by a trope which is such that it belongs to a class of mentally similar tropes. This trope is identical with a physical trope—it is *both* mental and physical—because it *also* belongs to a (distinct) similarity class of physically similar tropes. Therefore, mental properties can be causally relevant in spite of the fact that the mental is multiply realizable by the physical, and in spite of the fact that we live in a physically closed and non-overdetermined universe.
 
@@ -258,19 +259,15 @@ Non-naturalists, next, are often charged with not being able to explain what app
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tropes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/tropes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=tropes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/tropes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tropes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/tropes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=tropes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/tropes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bacon, John, “Tropes”, *Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/tropes/](https://plato.stanford.edu/archives/win2011/entries/tropes/)>. [This was the previous entry on tropes in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tropes).]
+* Bacon, John, “Tropes”, *Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/tropes/](../t/tropes.md)>. [This was the previous entry on tropes in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tropes).]
 
 ## Related Entries
 
-Bolzano, Bernard | Bradley, Francis Herbert: Regress | categories | causation: the metaphysics of | dependence, ontological | events | Husserl, Edmund | infinite regress arguments | Ingarden, Roman | location and mereology | mental causation | moral non-naturalism | nominalism: in metaphysics | object | ontology, natural language | properties | properties: natural | quantum theory: quantum field theory | relations | simplicity: divine | states of affairs | substance | truthmakers | value: intrinsic vs. extrinsic | Williams, Donald Cary
+[Bolzano, Bernard](../b/bolzano.md) | [Bradley, Francis Herbert: Regress](../b/bradley-regress.md) | [categories](../c/categories.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [dependence, ontological](../d/dependence-ontological.md) | [events](../e/events.md) | [Husserl, Edmund](../h/husserl.md) | [infinite regress arguments](../i/infinite-regress.md) | [Ingarden, Roman](../i/ingarden.md) | [location and mereology](../l/location-mereology.md) | [mental causation](../m/mental-causation.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | [object](../o/object.md) | [ontology, natural language](../n/natural-language-ontology.md) | [properties](../p/properties.md) | [properties: natural](../n/natural-properties.md) | [quantum theory: quantum field theory](../q/quantum-field-theory.md) | [relations](../r/relations.md) | [simplicity: divine](../d/divine-simplicity.md) | [states of affairs](../s/states-of-affairs.md) | [substance](../s/substance.md) | [truthmakers](../t/truthmakers.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md) | [Williams, Donald Cary](../w/williams-dc.md)
 
 ### Acknowledgments
 
@@ -376,13 +373,13 @@ By ‘arbitrarily different relations’ Ehring means relations such that realiz
 
 [^bacon-1995]: Bacon, J., 1995, *Universals and Property Instances—The Alphabet of Being*, Oxford: Blackwell.
 
-[^bacon-2011]: –––, 2011, “Tropes,” *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/tropes/](https://plato.stanford.edu/archives/win2011/entries/tropes/)>.
+[^bacon-2011]: –––, 2011, “Tropes,” *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/tropes/](../t/tropes.md)>.
 
 [^bennett-2002]: Bennett, J., 2002, “What Events Are,” in *The Blackwell Guide to Metaphysics*, R. M. Gale (ed.), Oxford: Blackwell, pp. 43–65.
 
 [^benovsky-2013]: Benovsky, J. 2013, “New Reasons to Motivate Trope Theory: Endurantism and Perdurantism,” *Acta Analytica*, 28(2): 223–227.
 
-[^beyer-2016]: Beyer, C., 2016, “Edmund Husserl,” *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/husserl/](https://plato.stanford.edu/archives/win2016/entries/husserl/)>.
+[^beyer-2016]: Beyer, C., 2016, “Edmund Husserl,” *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/husserl/](../h/husserl.md)>.
 
 [^bolzano-1950]: Bolzano, B., 1950 [1851], *Paradoxes of the Infinite*, D. A. Steele (ed.), London: Routledge and Kegan Paul and New Haven: Yale University Press.
 
@@ -402,7 +399,7 @@ By ‘arbitrarily different relations’ Ehring means relations such that realiz
 
 [^campbell-1990]: –––, 1990, *Abstract Particulars*, Oxford: Basil Blackwell Ltd.
 
-[^campbell-2015]: Campbell, K., J. Franklin, and D. Ehring, 2015, “Donald Cary Williams,” *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/williams-dc/](https://plato.stanford.edu/archives/sum2015/entries/williams-dc/)>.
+[^campbell-2015]: Campbell, K., J. Franklin, and D. Ehring, 2015, “Donald Cary Williams,” *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/williams-dc/](../w/williams-dc.md)>.
 
 [^chrudzimski-2002]: Chrudzimski, A., 2002, “Two Concepts of Trope,” *Grazer Philosophische Studien*, 64: 137–155.
 
@@ -596,7 +593,7 @@ By ‘arbitrarily different relations’ Ehring means relations such that realiz
 
 [^orilia-2009]: Orilia, F., 2009, “Bradley’s Regress and Ungrounded Dependence Chains: A Reply to Cameron,” *dialectica*, 3(3): 333–41.
 
-[^orilia-2017]: Orilia, F. and Swoyer, C., 2017, “Properties,” *The Stanford Encyclopedia of Philosophy* (Winter 2017 ed.), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/properties/](https://plato.stanford.edu/archives/win2017/entries/properties/)>.
+[^orilia-2017]: Orilia, F. and Swoyer, C., 2017, “Properties,” *The Stanford Encyclopedia of Philosophy* (Winter 2017 ed.), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/properties/](../p/properties.md)>.
 
 [^owen-1965]: Owen. G. E. L., 1965, “Inherence,” *Phronesis*, 10: 97–105.
 
@@ -612,7 +609,7 @@ By ‘arbitrarily different relations’ Ehring means relations such that realiz
 
 [^ridge-2007]: Ridge, M., 2007, “Anti-Reductionism and Supervenience,” *Journal of Moral Philosophy*, 4(3): 330–348.
 
-[^ridge-2018]: –––, 2018, “Moral Non-Naturalism,” *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/moral-non-naturalism/](https://plato.stanford.edu/archives/spr2018/entries/moral-non-naturalism/)>.
+[^ridge-2018]: –––, 2018, “Moral Non-Naturalism,” *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/moral-non-naturalism/](../m/moral-non-naturalism.md)>.
 
 [^robb-1997]: Robb, D., 1997, “The Properties of Mental Causation,” *The Philosophical Quarterly*, 47(187): 178–194.
 

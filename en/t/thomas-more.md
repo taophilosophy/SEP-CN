@@ -1,4 +1,5 @@
 # Thomas More
+
 **First published Wed Nov 15, 2023**
 
 *Wegemer, Gerard B.*
@@ -282,24 +283,20 @@ Abbreviated citations used in the entry are given below.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thomas-more). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/thomas-more/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=thomas-more&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/thomas-more/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thomas-more" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/thomas-more/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=thomas-more&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/thomas-more/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Baker-Smith, Dominic, “Thomas More”, *Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/thomas-more/](https://plato.stanford.edu/archives/fall2023/entries/thomas-more/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thomas-more).]
-- [Center for Thomas More Studies at the University of Dallas](https://thomasmorestudies.org/). This site includes online texts, documents, and concordances to More’s writings.
-- [*Concordances* of Thomas More's works](https://thomasmorestudies.org/concordance/).
-- [Bibliography of Thomas More's works](https://essentialmore.org/bibliographies/), annually updated, comprehensive bibliography.
-- Lakowski, R.I. “[A Bibliography of Thomas More’s *Utopia*](http://purl.oclc.org/emls/01-2/lakomore.html)”, *Early Modern Literary Studies*, 1.2 (1995)
-- National Portrait Gallery, London, [Portraits of Thomas More](https://www.npg.org.uk/collections/search/person.php?LinkID=mp06288)
+* Baker-Smith, Dominic, “Thomas More”, *Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/thomas-more/](../t/thomas-more.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thomas-more).]
+* [Center for Thomas More Studies at the University of Dallas](https://thomasmorestudies.org/). This site includes online texts, documents, and concordances to More’s writings.
+* [*Concordances* of Thomas More's works](https://thomasmorestudies.org/concordance/).
+* [Bibliography of Thomas More's works](https://essentialmore.org/bibliographies/), annually updated, comprehensive bibliography.
+* Lakowski, R.I. “[A Bibliography of Thomas More’s *Utopia*](http://purl.oclc.org/emls/01-2/lakomore.html)”, *Early Modern Literary Studies*, 1.2 (1995)
+* National Portrait Gallery, London, [Portraits of Thomas More](https://www.npg.org.uk/collections/search/person.php?LinkID=mp06288)
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle, General Topics: rhetoric | Augustine of Hippo | Cicero | civic humanism | Epictetus | Erasmus, Desiderius | ethics: ancient | free will | Pico della Mirandola, Giovanni | Plato: ethics and politics in *The Republic* | pleasure | Seneca
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle, General Topics: rhetoric](../a/aristotle-rhetoric.md) | [Augustine of Hippo](../a/augustine.md) | [Cicero](../c/cicero.md) | [civic humanism](../h/humanism-civic.md) | [Epictetus](../e/epictetus.md) | [Erasmus, Desiderius](../e/erasmus.md) | [ethics: ancient](../e/ethics-ancient.md) | [free will](../f/freewill.md) | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md) | [pleasure](../p/pleasure.md) | [Seneca](../s/seneca.md)
 
 ## Notes（原文脚注）
 

@@ -2,7 +2,7 @@
 
 > （《truthlikeness》词条补充材料，源：plato.stanford.edu/entries/truthlikeness/tichy-miller.html）
 
-#### Supplement to Truthlikeness
+## Supplement to Truthlikeness
 
 ## Why Popper’s definition of truthlikeness fails: the Tichý-Miller theorem
 

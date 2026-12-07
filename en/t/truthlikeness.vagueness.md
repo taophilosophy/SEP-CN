@@ -2,7 +2,7 @@
 
 > （《truthlikeness》词条补充材料，源：plato.stanford.edu/entries/truthlikeness/vagueness.html）
 
-#### Supplement to Truthlikeness
+## Supplement to Truthlikeness
 
 ## Why truthlikeness is not probability or vagueness
 

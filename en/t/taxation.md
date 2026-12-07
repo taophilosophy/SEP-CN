@@ -1,4 +1,5 @@
 # Taxation
+
 **First published Thu Dec 3, 2026**
 
 *Kern, Adam*
@@ -25,11 +26,7 @@ Suppose that a small society has three members—A, B, and C—who earn pre-tax 
 
 Suppose, for simplicity, that neither tax affects labor supply or any other choice. Then the following table shows what each person pays under each plan, and what each person ends up with after paying taxes and receiving the demogrant:
 
-|   | **Pre-Tax Income** | **Tax (Flat)** | **Tax (Prog.)** | **Take-Home (Flat)** | **Take-Home (Prog.)** |
-| --- | --- | --- | --- | --- | --- |
-| A | \$100,000 | \$25,000 | \$20,000 | \$125,000 | \$130,000 |
-| B | \$200,000 | \$50,000 | \$40,000 | \$200,000 | \$210,000 |
-| C | \$300,000 | \$75,000 | \$90,000 | \$275,000 | \$260,000 |
+<table> <tbody> <tr> <td>&nbsp;</td> <td><strong>Pre-Tax <br /> Income</strong></td> <td><strong>Tax (Flat)</strong></td> <td><strong>Tax (Prog.)</strong></td> <td><strong>Take-Home <br /> (Flat)</strong></td> <td><strong>Take-Home <br /> (Prog.)</strong></td> </tr> <tr> <td>A</td> <td>$100,000</td> <td>$25,000</td> <td>$20,000</td> <td>$125,000</td> <td>$130,000</td> </tr> <tr> <td>B</td> <td>$200,000</td> <td>$50,000</td> <td>$40,000</td> <td>$200,000</td> <td>$210,000</td> </tr> <tr> <td>C</td> <td>$300,000</td> <td>$75,000</td> <td>$90,000</td> <td>$275,000</td> <td>$260,000</td> </tr> </tbody> </table>
 
 How should the society choose between the tax schedules?
 
@@ -143,9 +140,9 @@ Kaplow’s taxonomy illustrates a feature of welfarism that strikes some as appe
 
 To see this worry, compare two people. The first has an idiosyncratic anxiety about bureaucratic paperwork. Each spring, the ordinary process of filing her taxes imposes on her an especially pronounced welfare loss. The second person must file through a demeaning separate procedure reserved for members of her race. The procedure is no more expensive, no more time-consuming, and no less accurate than ordinary filing, but it publicly marks her as inferior. Stipulate that the two cases are identical in every welfarist respect. At every level of consumption, each taxpayer’s welfare is lower by the same amount; neither condition affects their marginal utility of consumption; and the two filing regimes raise the same revenue at the same administrative cost. Welfarism therefore implies equally weighty reasons to eliminate the burdens placed on each person or to compensate them for their losses. But many philosophers will resist that conclusion and welfarism’s diagnosis of each case. In their view, the second taxpayer’s complaint is not merely that she has less welfare but that the state has made social participation conditional on submitting to a humiliating ritual.
 
-Welfarists have responses to cases like this one (see section 5 of the entry on [distributive justice](https://plato.stanford.edu/entries/justice-distributive/#Welfare)). They need not deny that race-based tax classification is especially bad in the real world, since real systems of racial subordination impose more than a fixed psychic cost; they also produce patterns of fear, shame, distrust, exclusion, and impaired opportunities. The hypothetical asks us to hold fixed, and then subtract away, precisely these welfare effects that typically make racial subordination so grave. Once those effects are stipulated away, the residual intuition that the cases remain morally different may not be evidence that welfarism is false, but rather that we have difficulty keeping the stipulated case distinct from the real-world practices that give the example its force. At that point, the welfarist may simply accept the implication.
+Welfarists have responses to cases like this one (see section 5 of the entry on [distributive justice](../j/justice-distributive.md)). They need not deny that race-based tax classification is especially bad in the real world, since real systems of racial subordination impose more than a fixed psychic cost; they also produce patterns of fear, shame, distrust, exclusion, and impaired opportunities. The hypothetical asks us to hold fixed, and then subtract away, precisely these welfare effects that typically make racial subordination so grave. Once those effects are stipulated away, the residual intuition that the cases remain morally different may not be evidence that welfarism is false, but rather that we have difficulty keeping the stipulated case distinct from the real-world practices that give the example its force. At that point, the welfarist may simply accept the implication.
 
-Yet many philosophers are unpersuaded. They believe that welfarism does not provide a correct account of the social objectives that tax policy should pursue. Section 1.3 discusses two of the most prominent alternatives to welfarism, focusing on their implications for taxation rather than their philosophical underpinnings (which are discussed in the entry on egalitarianism).[^note-11]
+Yet many philosophers are unpersuaded. They believe that welfarism does not provide a correct account of the social objectives that tax policy should pursue. Section 1.3 discusses two of the most prominent alternatives to welfarism, focusing on their implications for taxation rather than their philosophical underpinnings (which are discussed in the entry on [egalitarianism](../e/egalitarianism.md)).[^note-11]
 
 ### 1.3 Alternative Social Objectives
 
@@ -205,7 +202,7 @@ A final response is to accept the conclusion that the endowment tax is ideal (Sh
 
 ### 2.3 Self-Ownership and Property Rights
 
-A second potential constraint on permissible taxation is imposed by ownership, whether of oneself or of external resources. Many libertarians assert that people have stringent moral rights in their own bodies and labor and that these rights can extend to external resources that are justly acquired (for further discussion, see the entry on libertarianism).[^note-16] If such rights exist, they constrain taxation.
+A second potential constraint on permissible taxation is imposed by ownership, whether of oneself or of external resources. Many libertarians assert that people have stringent moral rights in their own bodies and labor and that these rights can extend to external resources that are justly acquired (for further discussion, see the entry on [libertarianism](../l/libertarianism.md)).[^note-16] If such rights exist, they constrain taxation.
 
 It is worth distinguishing two levels at which libertarian constraints might operate. At one level, a theory might identify what is morally *available* for taxation. It might do so by specifying which resources lack the protection of full private property rights, or by specifying which ends—such as compensation, rectification, or the provision of public goods—can override property rights that would otherwise prohibit taxation. At a second level, a theory might specify which tax *instruments* must not be used to collect what is available, ruling out a particular tax base or rate structure even when the resources it would reach are concededly unprotected. These levels are logically independent. For example, a theory might hold that natural resource rents are morally available for redistribution without settling whether they should be collected through a land-value tax, an income tax, or something else. Libertarian philosophers often assert conclusions about the second level—think, for example, of Robert Nozick’s famous comparison of income taxes to slavery—but their arguments principally concern the first level (see, e.g., Nozick 1974, p. 169)[^nozick-1974].
 
@@ -239,24 +236,20 @@ A final possibility is to explore philosophical issues about taxation that arise
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=taxation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/taxation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=taxation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/taxation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=taxation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/taxation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=taxation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/taxation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Batchelder, Lily L., 2020, “[Optimal Tax Theory as a Theory of Distributive Justice](https://doi.org/10.2139/ssrn.3724691),” unpublished manuscript, New York University School of Law. doi:10.2139/ssrn.3724691
-- Saez, Emmanuel, [Undergraduate Public Economics](https://eml.berkeley.edu/~saez/course131/course131.html) and [Graduate Public Economics](https://eml.berkeley.edu/~saez/course/course.html), lecture slides, University of California, Berkeley.
-- [The Mirrlees Review](https://ifs.org.uk/mirrlees-review), Institute for Fiscal Studies. Both volumes, *Dimensions of Tax Design* (2010) and *Tax by Design* (2011), are free to download.
-- [The IFS Deaton Review of Inequalities](https://ifs.org.uk/inequality), Institute for Fiscal Studies. The [evidence volume](https://ifs.org.uk/inequality/evidence-volume) includes “What Is Wrong with Inequality?” by Debra Satz and Stuart White, and chapters on top incomes and tax policy.
-- Zwolinski, Matt, “[Libertarianism](https://iep.utm.edu/libertar/),” *Internet Encyclopedia of Philosophy*.
-- Murphy, Liam, 2013, “[Law and Social Illusion](https://podcasts.ox.ac.uk/annual-lecture-law-and-society-law-and-social-illusion),” Annual Lecture in Law and Society, Foundation for Law, Justice and Society, University of Oxford (video and audio recording).
+* Batchelder, Lily L., 2020, “[Optimal Tax Theory as a Theory of Distributive Justice](https://doi.org/10.2139/ssrn.3724691),” unpublished manuscript, New York University School of Law. doi:10.2139/ssrn.3724691
+* Saez, Emmanuel, [Undergraduate Public Economics](https://eml.berkeley.edu/~saez/course131/course131.html) and [Graduate Public Economics](https://eml.berkeley.edu/~saez/course/course.html), lecture slides, University of California, Berkeley.
+* [The Mirrlees Review](https://ifs.org.uk/mirrlees-review), Institute for Fiscal Studies. Both volumes, *Dimensions of Tax Design* (2010) and *Tax by Design* (2011), are free to download.
+* [The IFS Deaton Review of Inequalities](https://ifs.org.uk/inequality), Institute for Fiscal Studies. The [evidence volume](https://ifs.org.uk/inequality/evidence-volume) includes “What Is Wrong with Inequality?” by Debra Satz and Stuart White, and chapters on top incomes and tax policy.
+* Zwolinski, Matt, “[Libertarianism](https://iep.utm.edu/libertar/),” *Internet Encyclopedia of Philosophy*.
+* Murphy, Liam, 2013, “[Law and Social Illusion](https://podcasts.ox.ac.uk/annual-lecture-law-and-society-law-and-social-illusion),” Annual Lecture in Law and Society, Foundation for Law, Justice and Society, University of Oxford (video and audio recording).
 
 ## Related Entries
 
-economics: philosophy of | economics [normative] and economic justice | egalitarianism | equality | justice: distributive | libertarianism | property and ownership | redistribution | social minimum [basic income]
+[economics: philosophy of](../e/economics.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [egalitarianism](../e/egalitarianism.md) | [equality](../e/equality.md) | [justice: distributive](../j/justice-distributive.md) | [libertarianism](../l/libertarianism.md) | [property and ownership](../p/property.md) | [redistribution](../r/redistribution.md) | [social minimum \[basic income\]](../s/social-minimum.md)
 
 ## Notes（原文脚注）
 
@@ -584,7 +577,7 @@ economics: philosophy of | economics [normative] and economic justice | egalitar
 
 [^vallentyne-2005]: Vallentyne, Peter, Hillel Steiner, and Michael Otsuka, 2005, “Why Left-Libertarianism Is Not Incoherent, Indeterminate, or Irrelevant: A Reply to Fried,” *Philosophy & Public Affairs*, 33(2): 201–215.
 
-[^vossen-2018]: van der Vossen, Bas, and Peter Vallentyne, 2018, “Libertarianism,” in *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/libertarianism/](https://plato.stanford.edu/archives/fall2018/entries/libertarianism/)>.
+[^vossen-2018]: van der Vossen, Bas, and Peter Vallentyne, 2018, “Libertarianism,” in *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/libertarianism/](../l/libertarianism.md)>.
 
 [^veblen-1899]: Veblen, Thorstein, 1899 [1999], *The Theory of the Leisure Class*, London: Macmillan; reprinted, Oxford: Oxford University Press, 1999.
 

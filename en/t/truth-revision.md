@@ -1,4 +1,5 @@
 # The Revision Theory of Truth
+
 **First published Fri Dec 15, 1995; substantive revision Tue Jun 6, 2023**
 
 *Kremer, Philip, Rivello, Edoardo*
@@ -64,7 +65,7 @@ The RTT is not designed to block reasoning of the above kind, but to model it �
 Consider the reasoning regarding the liar sentence, (1) above. Suppose that we *hypothesize* that (1) is not true. Then, with an application of the relevant T-biconditional, we might revise our hypothesis as follows:
 
 | Hypothesis: | (1) is not true. |
-| --- | --- |
+| ----------- | ---------------- |
 | T-biconditional: | ‘(1) is not true’ is true iff (1) is not true. |
 | Therefore: | ‘(1) is not true’ is true. |
 | Known identity: | (1) = ‘(1) is not true’. |
@@ -74,7 +75,7 @@ Consider the reasoning regarding the liar sentence, (1) above. Suppose that we *
 We could continue the revision process, by revising our hypothesis once again, as follows:
 
 | New hypothesis: | (1) is true. |
-| --- | --- |
+| --------------- | ------------ |
 | T-biconditional: | ‘(1) is not true’ is true iff (1) is not true. |
 | Therefore: | ‘(1) is not true’ is not true. |
 | Known identity: | (1) = ‘(1) is not true’. |
@@ -276,7 +277,7 @@ Let’s pick up Example 3.1 and see what happens when we iterate the application
 The following table indicates what happens with repeated applications of the revision rule $\tau_M$ to the hypothesis $h_0$ from Example 3.1. In this table, we will write *τ* instead of $\tau_M$:
 
 | $S$ | $h_0 (S)$ | $\tau(h_0)(S)^{}$ | $\tau^2 (h_0)(S)$ | $\tau^3 (h_0)(S)$ | $\tau^4 (h_0)(S)$ | $\cdots$ |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --------- | ----------------- | ----------------- | ----------------- | ----------------- | -------- |
 | $A$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
 | $B$ | $\mathbf{t}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
 | $C$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\cdots$ |
@@ -299,7 +300,7 @@ $$ h(A_n) = h(B) = \mathbf{f}. $$
 The following table indicates what happens with repeated applications of the revision rule $\tau_M$ to the hypothesis $h$. In this table, we will write *τ* instead of $\tau_M$:
 
 | $S$ | $h(S)$ | $t(h)(S)$ | $\tau^2 (h)(S)$ | $\tau^3 (h)(S)$ | $\tau^4 (h)(S)$ | $\cdots$ |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | ------ | --------- | --------------- | --------------- | --------------- | -------- |
 | $A_0$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
 | $A_1$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
 | $A_2$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
@@ -311,7 +312,7 @@ The following table indicates what happens with repeated applications of the rev
 At the $0^{\text{th}}$ stage, each $A_n$ is outside the hypothesized extension of $\boldsymbol{T}$. But from the $n{+}1^{\text{th}}$ stage onwards, $A_n$ is $in$ the hypothesized extension of $\boldsymbol{T}$. So, for each $n$, the sentence $A_n$ is eventually stably hypothesized to be true. Despite this, there is no *finite* stage at which all the $A_n$’s are hypothesized to be true: as a result the sentence $B = \forall x(Gx \supset \boldsymbol{T}x)$ remains false at each finite stage. This suggests extending the process as follows:
 
 | $S$ | $h(S)$ | $\tau(h)(S)$ | $\tau^2 (h)(S)$ | $\tau^3 (h)(S)$ | $\cdots$ | *ω* | $\omega +1$ | $\omega +2$ | $\cdots$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | ------ | ------------ | --------------- | --------------- | -------- | --- | ----------- | ----------- | -------- |
 | $A_0$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
 | $A_1$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
 | $A_2$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
@@ -355,7 +356,7 @@ $$\begin{align} D &= \textit{Sent}_L \\ I(\alpha) &= A = \boldsymbol{T}\beta \ve
 The following table indicates what happens with repeated applications of the revision rule $\tau_M$ to the hypothesis $h_0$ from Example 3.3. For each ordinal *η*, we will indicate the $\eta^{\text{th}}$ hypothesis by $S_{\eta}$ (suppressing the index $M$ on $\tau)$. Thus $S_0 = h_0,$ $S_1 = \tau(h_0),$ $S_2 = \tau^2 (h_0),$ $S_3 = \tau^3 (h_0),$ and $S_{\omega},$ the $\omega^{\text{th}}$ hypothesis, is determined in some way from the hypotheses leading up to it. So, starting with $h_0$ from Example 3.3, our revision sequence begins as follows:
 
 | $S$ | $S_0 (S)$ | $S_1 (S)$ | $S_2 (S)$ | $S_3 (S)$ | $S_4 (S)$ | $\cdots$ |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --------- | --------- | --------- | --------- | --------- | -------- |
 | $A$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
 | $B$ | $\mathbf{t}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
 | $C$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\cdots$ |
@@ -364,7 +365,7 @@ The following table indicates what happens with repeated applications of the rev
 What happens at the $\omega^{\text{th}}$ stage? $A$ and $B$ are stably true *up to* the $\omega^{\text{th}}$ stage, and $C$ is stably false *up to* the $\omega^{\text{th}}$ stage. So $at$ the $\omega^{\text{th}}$ stage, we must have the following:
 
 | $S$ | $S_0 (S)$ | $S_1 (S)$ | $S_2 (S)$ | $S_3 (S)$ | $S_4 (S)$ | $\cdots$ | $S_{\omega}(S)$ |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --------- | --------- | --------- | --------- | --------- | -------- | --------------- |
 | $A$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ |
 | $B$ | $\mathbf{t}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ |
 | $C$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\cdots$ | $\mathbf{f}$ |
@@ -400,15 +401,7 @@ $$ h(A_n) = \mathbf{f}. $$
 
 And let $S$ be a revision sequence whose initial hypothesis is $h$, i.e., $S_0 = h$. The following table indicates some of the values of $S_{\gamma}(C)$, for sentences $C \in \{B, A_0, A_1, A_2, A_3 , \ldots \}$. In the top row, we indicate only the ordinal number representing the stage in the revision process.
 
-|   | 0 | 1 | 2 | 3 | $\cdots$ | *ω* | $\omega{+}1$ | $\omega{+}2$ | $\omega{+}3$ | $\cdots$ | $\omega{\times}2$ | $(\omega{\times}2){+}1$ | $(\omega{\times}2){+}2$ | $\cdots$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $B$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\cdots$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
-| $A_0$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\cdots$ |
-| $A_1$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{f}$ | $\cdots$ |
-| $A_2$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{f}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
-| $A_3$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
-| $A_4$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\mathbf{f}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ | $\mathbf{t}$ | $\mathbf{t}$ | $\mathbf{t}$ | $\cdots$ |
-| $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\ddots$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>0</td> <td>1</td> <td>2</td> <td>3</td> <td>$\cdots$</td> <td>$\omega$</td> <td>$\omega{+}1$</td> <td>$\omega{+}2$</td> <td>$\omega{+}3$</td> <td>$\cdots$</td> <td>$\omega{\times}2$</td> <td>$(\omega{\times}2){+}1$</td> <td>$(\omega{\times}2){+}2$</td> <td>$\cdots$</td> </tr> <tr> <td>$B$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\cdots$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> </tr> <tr> <td>$A_0$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> </tr> <tr> <td>$A_1$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{f}$</td> <td>$\cdots$</td> </tr> <tr> <td>$A_2$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{f}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> </tr> <tr> <td>$A_3$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> </tr> <tr> <td>$A_4$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\mathbf{f}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\mathbf{t}$</td> <td>$\cdots$</td> </tr> <tr> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\vdots$</td> <td>$\ddots$</td> </tr> </tbody> </table>
 
 It is worth contrasting the behaviour of the sentence B and the sentence $A_0$. From the $\omega{+}1^{\text{th}}$ stage on, $B$ stabilizes as true. In fact, $B$ is stably true in every revision sequence for $M$. Thus, $B$ is categorically true in $M$. The sentence $A_0$, however, never quite stabilizes: it is usually true, but within a few finite stages of a limit ordinal, the sentence $A_0$ can be false. In these circumstances, we say that $A_0$ is *nearly stably true* (See Definition 3.10, below.) In fact, $A_0$ is nearly stably true in every revision sequence for $M. \Box$
 
@@ -517,7 +510,7 @@ We have given only the barest exposition of the three-valued semantics, in our d
 Suppose, on the other hand, that, for each ground model $M$, we can isolate a privileged acceptable interpretation as *the* correct interpretation of $\boldsymbol{T}$. Gupta and Belnap present a number of considerations against the three-valued semantics, so conceived. (See Gupta & Belnap 1993, Chapter 3.)[^gupta-1993] One principal argument is that the central theorem, i.e., that for each ground model there is an acceptable interpretation, only holds when the underlying language is expressively impoverished in certain ways: for example, the three-valued approach fails if the language has a connective ${\sim}$ with the following truth table:
 
 | $A$ | ${\sim}A$ |
-| --- | --- |
+| --- | --------- |
 | $\mathbf{t}$ | $\mathbf{f}$ |
 | $\mathbf{f}$ | $\mathbf{t}$ |
 | $\mathbf{n}$ | $\mathbf{t}$ |
@@ -525,7 +518,7 @@ Suppose, on the other hand, that, for each ground model $M$, we can isolate a pr
 The only negation operator that the three-valued approach can handle has the following truth table:
 
 | $A$ | $\neg A$ |
-| --- | --- |
+| --- | -------- |
 | $\mathbf{t}$ | $\mathbf{f}$ |
 | $\mathbf{f}$ | $\mathbf{t}$ |
 | $\mathbf{n}$ | $\mathbf{n}$ |
@@ -609,19 +602,15 @@ We close with an open question about $\mathbf{T}^*$ and $\mathbf{T}^{\#}$. Recal
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-revision). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/truth-revision/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=truth-revision&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/truth-revision/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-revision" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truth-revision/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truth-revision&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truth-revision/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hammer, E., 2003, “The Revision Theory of Truth”, *The Stanford Encyclopedia of Philosophy* (Spring 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2003/entries/truth-revision/](https://plato.stanford.edu/archives/spr2003/entries/truth-revision/)>. (This was the entry on the revision theory of truth which appeared in the active portion of the SEP from 1997–2006.)
+* Hammer, E., 2003, “The Revision Theory of Truth”, *The Stanford Encyclopedia of Philosophy* (Spring 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2003/entries/truth-revision/](../t/truth-revision.md)>. (This was the entry on the revision theory of truth which appeared in the active portion of the SEP from 1997–2006.)
 
 ## Related Entries
 
-Curry’s paradox | definitions | liar paradox | Tarski, Alfred: truth definitions | truth | truth: axiomatic theories of
+[Curry’s paradox](../c/curry-paradox.md) | [definitions](../d/definitions.md) | [liar paradox](../l/liar-paradox.md) | [Tarski, Alfred: truth definitions](../t/tarski-truth.md) | [truth](../t/truth.md) | [truth: axiomatic theories of](../t/truth-axiomatic.md)
 
 ## Notes（原文脚注）
 
@@ -695,7 +684,7 @@ Curry’s paradox | definitions | liar paradox | Tarski, Alfred: truth definitio
 
 [^halbach-2011]: Halbach, V., 2011, *Axiomatic Theories of Truth*, Cambridge: Cambridge University Press.
 
-[^hammer-2003]: Hammer, E., 2003, “The Revision Theory of Truth”, *The Stanford Encyclopedia of Philosophy* (Spring 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2003/entries/truth-revision/](https://plato.stanford.edu/archives/spr2003/entries/truth-revision/)>.
+[^hammer-2003]: Hammer, E., 2003, “The Revision Theory of Truth”, *The Stanford Encyclopedia of Philosophy* (Spring 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2003/entries/truth-revision/](../t/truth-revision.md)>.
 
 [^herzberger-1982]: Herzberger, H.G., 1982, “Notes on naive semantics”, *Journal of Philosophical Logic*, 11: 61–102.
 

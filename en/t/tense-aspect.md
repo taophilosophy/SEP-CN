@@ -1,4 +1,5 @@
 # Tense and Aspect
+
 **First published Tue Jan 7, 2014; substantive revision Fri Feb 9, 2024**
 
 *Hamm, Friedrich, Bott, Oliver*
@@ -63,12 +64,12 @@ We will not go into further details concerning the linguistic realization of ten
 
 ## 2. Temporal Logic
 
-Temporal logic was introduced by Arthur Prior (see for instance Prior 1967)[^prior-1967]. Here we will sketch only propositional temporal logic (for a more thorough introduction the reader is advised to consult Gamut 1991: chapters 2 and 3)[^gamut-1991] and the entry on temporal logic. Temporal logic introduces operators $\bG$, $\bH$, $\bF$ and $\bP$, which are similar to the modal operators $\Box$ and $\Diamond$. We summarize the intuitive meaning of these operators in Table 1.
+Temporal logic was introduced by Arthur Prior (see for instance Prior 1967)[^prior-1967]. Here we will sketch only propositional temporal logic (for a more thorough introduction the reader is advised to consult Gamut 1991: chapters 2 and 3)[^gamut-1991] and the entry on [temporal logic.](../l/logic-temporal.md) Temporal logic introduces operators $\bG$, $\bH$, $\bF$ and $\bP$, which are similar to the modal operators $\Box$ and $\Diamond$. We summarize the intuitive meaning of these operators in Table 1.
 
 *Table 1.*
 
 | $\bG\phi$ | it is always going to be the case that *φ* |
-| --- | --- |
+| --------- | ------------------------------------------ |
 | $\bH\phi$ | it always has been the case that *φ* |
 | $\bF\phi$ | it will at some stage in the future be the case that *φ* |
 | $\bP\phi$ | it was at some stage in the past that *φ* |
@@ -141,7 +142,7 @@ Yesterday, I lost my watch.
 It has often been observed that the present perfect in English has present relevance. For instance the continuation of (7a) with *but I have found it again* is infelicitous in English; the German translation of this sequence is acceptable, showing that the German perfect is more like a past tense (but see Kamp et al. 2015 for an extensive discussion, in Other Internet Resources). The same continuation is fine for sentence (7b). In this sense the perfect is a relative tense and the past an absolute tense in English. Let $E$ be short for event time and let $S, R$ stand for speech time and reference time respectively.
 
 | Simple Past | Present Perfect |
-| --- | --- |
+| ----------- | --------------- |
 | *I saw John* | *I have seen John* |
 | ![a long right arrow over E,R space S](../assets/tense-aspect/fig1.png) | ![a long right arrow over E space R,S](../assets/tense-aspect/fig2.png) |
 
@@ -164,7 +165,7 @@ The following table summarizes the positions of event time, reference time and s
 *Table 2.*
 
 | E, R, S | Sam is working. |
-| --- | --- |
+| ------- | --------------- |
 | S — E, R | Sam will work. |
 | E, R — S | Sam worked. |
 | E — R — S | Sam had worked. |
@@ -216,12 +217,12 @@ We cannot give further details here, but refer the interested reader to Thomason
 
 ## 5. Lexical and Grammatical Aspect
 
-Linguists distinguish four or five lexical aspectual classes or *Aktionsarten.* The following four were introduced by the philosopher Zeno Vendler (1967: chapter four) on the basis of earlier work by philosophers such as Kenny, Ryle and Aristotle (see also the entry on events). For a formal definition of *Aktionsart* the reader is referred to van Lambalgen and Hamm (2005: 85 ff).
+Linguists distinguish four or five lexical aspectual classes or *Aktionsarten.* The following four were introduced by the philosopher Zeno Vendler (1967: chapter four) on the basis of earlier work by philosophers such as Kenny, Ryle and Aristotle (see also the entry on [events](../e/events.md)). For a formal definition of *Aktionsart* the reader is referred to van Lambalgen and Hamm (2005: 85 ff).
 
 *Table 3.*
 
 | *States* | *Activities* | *Accomplishments* | *Achievements* |
-| --- | --- | --- | --- |
+| -------- | ------------ | ----------------- | -------------- |
 | know | run | cross the street | recognize |
 | be beautiful | swim | draw a circle | reach |
 | believe | walk | paint a picture | find |
@@ -448,10 +449,10 @@ drink a bottle of wine
 
 Whenever there are two entities to which *wine* applies, this predicate applies to their collection as well. The predicate *a bottle of wine* does not have this property. Whenever there are two different entities to which *a bottle of wine* applies, this predicate does not apply to their collection. The first predicate is *cumulative* (see Definition 4) the second is *quantized* (see Definition 5). A similar argumentation applies to the difference between the activity *drink wine* and the accomplishment *drink a bottle of wine*. It was observed by many linguists that the combination of a verb like *drink* with a cumulative predicate like *wine* yields an atelic predicate like (29-a), whereas its combination with a quantized predicate yields a telic predicate like in (29-b).
 
-In order to account for these intuitions in a precise way Krifka assumes that the parts of the structure $\mathcal{M} = (\mathfrak{O}, \mathfrak{E}, \mathfrak{T})$ consisting of objects $\mathfrak{O}$, events $\mathfrak{E}$ and times $\mathfrak{T}$ are each structured as complete join semi-lattices without a bottom element (see Grätzer, 1978)[^grätzer-1978]. This means that we have a two place relation $\sqcup$ (join) and relations $\sqsubseteq$, $\sqsubset$, and $\bigcirc$ (part, proper part and overlap) that impose part-whole relations (mereologies, see the entry mereology) on the sets of objects, events and times. We cannot list all the properties that must hold for these structures to serve as admissible interpretations of natural language but we illustrate these properties by giving two examples.
+In order to account for these intuitions in a precise way Krifka assumes that the parts of the structure $\mathcal{M} = (\mathfrak{O}, \mathfrak{E}, \mathfrak{T})$ consisting of objects $\mathfrak{O}$, events $\mathfrak{E}$ and times $\mathfrak{T}$ are each structured as complete join semi-lattices without a bottom element (see Grätzer, 1978)[^grätzer-1978]. This means that we have a two place relation $\sqcup$ (join) and relations $\sqsubseteq$, $\sqsubset$, and $\bigcirc$ (part, proper part and overlap) that impose part-whole relations (mereologies, see the entry [mereology](../m/mereology.md)) on the sets of objects, events and times. We cannot list all the properties that must hold for these structures to serve as admissible interpretations of natural language but we illustrate these properties by giving two examples.
 
-- $\forall x, y \exists z(x \sqcup y = z)$ (completeness)
-- $\forall x, y (x \bigcirc y \leftrightarrow \exists z (z \sqsubseteq x \wedge z \sqsubseteq y))$ (overlap)
+* $\forall x, y \exists z(x \sqcup y = z)$ (completeness)
+* $\forall x, y (x \bigcirc y \leftrightarrow \exists z (z \sqsubseteq x \wedge z \sqsubseteq y))$ (overlap)
 
 Given this algebraic background it is possible to state precise definitions of cumulative and quantized predicates $P$.
 
@@ -637,7 +638,7 @@ Every student read a book.
 
 as well as to negation, conjunction and adverbial modification (see Champollion 2015; and Coppock and Champollion 2022)[^champollion-2015]. These results clearly demonstrate that there is no conflict between standard compositional semantics and event semantics.
 
-This concludes our glimpse of events in linguistic semantics; Readers interested in a more comprehensive treatment of these issues may find Champollion (2014, see *Other Internet Resources*) and Champollion (2015)[^champollion-2015] useful sources. For a more philosophical discussion of various forms of compositionality the reader is advised to consult Pagin and Westerståhl (2010a), Pagin and Westerståhl (2010b), Peters and Westerståhl (2006, especially Chapter 11) and the Encyclopedia’s entry on [compositionality](https://plato.stanford.edu/entries/compositionality/).
+This concludes our glimpse of events in linguistic semantics; Readers interested in a more comprehensive treatment of these issues may find Champollion (2014, see *Other Internet Resources*) and Champollion (2015)[^champollion-2015] useful sources. For a more philosophical discussion of various forms of compositionality the reader is advised to consult Pagin and Westerståhl (2010a), Pagin and Westerståhl (2010b), Peters and Westerståhl (2006, especially Chapter 11) and the Encyclopedia’s entry on [compositionality](../c/compositionality.md).
 
 We now come back to the imperfective paradox and turn to an event calculus that was developed in artificial intelligence.
 
@@ -655,10 +656,10 @@ Assuming that shooting at somebody with a loaded gun will lead to the death of t
 
 ### 7.1 The Yale Shooting Scenario
 
-Suppose we have three kinds of actions/events—*Load*, *Smoke* and *Shoot*—and three time dependent properties, the fluents *Alive*, *Loaded* and *Dead*.^{[[^note-6]],[[^note-7]]} Besides actions and fluents we will also need instants of time in our basic ontology. The predicates listed in Table 4 are used to express actions and their effects and to locate them in time.
+Suppose we have three kinds of actions/events—*Load*, *Smoke* and *Shoot*—and three time dependent properties, the fluents *Alive*, *Loaded* and *Dead*.<sup>[[^note-6]],[[^note-7]]</sup> Besides actions and fluents we will also need instants of time in our basic ontology. The predicates listed in Table 4 are used to express actions and their effects and to locate them in time.
 
 | *Formula* | *Meaning* |
-| --- | --- |
+| --------- | --------- |
 | *Initiates*$(\alpha , \beta , \tau)$ | Fluent *β* starts to hold after action *α* at time *τ* |
 | *Terminates*$(\alpha , \beta , \tau)$ | Fluent *β* ceases to hold after action *α* at time *τ* |
 | *Initially*$(\beta)$ | Fluent *β* holds from time 0 |
@@ -727,7 +728,7 @@ $T_1 \lt T_2 \lt T_3 \lt T_4$
 
 From this little theory we want to derive *HoldsAt*(*Dead*, $T_4)$. Unfortunately, this sequent is not valid in the classical sense of being true in all models which satisfy the theory. Think for example of a situation in which the gun obscurely becomes unloaded while Vincent is smoking. In such a model, the precondition of the shooting action is clearly not met and thus the action will lack any effects. Note that nothing rules out such a model since it is entirely consistent with our theory. We thus have to further constrain the models under consideration. Crucially, we have to find a way to deal with the non-effects of actions; this is the famous *frame problem*.
 
-How to proceed? From the fact that no terminating action was mentioned, we want to conclude that no terminating event occurred. To do so, we have to strengthen the assumptions of the theory in a way that only those events are assumed to occur which have been explicitly stated in the discourse. The discourse model should be minimal, linking discourse understanding intimately to *closed world reasoning*. It is important to note that this strategy forces reasoning to be non-monotonic: adding further premises to a theory can make inferences invalid that were valid before (see the entry on non-monotonic logic).
+How to proceed? From the fact that no terminating action was mentioned, we want to conclude that no terminating event occurred. To do so, we have to strengthen the assumptions of the theory in a way that only those events are assumed to occur which have been explicitly stated in the discourse. The discourse model should be minimal, linking discourse understanding intimately to *closed world reasoning*. It is important to note that this strategy forces reasoning to be non-monotonic: adding further premises to a theory can make inferences invalid that were valid before (see the entry on [non-monotonic logic](../l/logic-nonmonotonic.md)).
 
 ### 7.2 The Completion of a Program
 
@@ -763,7 +764,7 @@ If we want to use these ideas to model natural language discourse, we need to in
 
 Recall that above, when we translated discourse (52) into Shanahan’s Event Calculus, we arbitrarily chose instants of time $T_1 ,\ldots ,T_4$ to locate actions in time. This is not how it is done in natural language discourse. The first sentence (*Yesterday morning Vincent loaded the gun*) states that within some time interval $(=$ reference time) before now $(=$ speech time) there was a time $t'$ at which a loading event happened $(=$ event time). The second sentence (*Then he smoked a cigarette*) is linked to this event by the connective *then*, stating that at some later time $t''$ a smoking event happened with $t''$ also being temporally located before *now*. Analogously for the third sentence: there is an event time $t'''$ at which *Shoot* happens and $t'' \lt t''' \lt$ *now*. Note that when locating events in time it is always done by existential statements of the form *there is a time*. So far, however, we have only been dealing with universally quantified variables. Clearly, a formula like $\forall t$.*Happens*(*Load*, $t) \wedge t \lt$ *now* cannot be used to represent tense since it would state that *Load* happens at all times in the past. We have to find a way to introduce existentially quantified information.
 
-Intuitively, it suffices to introduce new entities into the domain of discourse. This approach lies at the heart of dynamic semantic theories such as Discourse Representation Theory (Kamp and Reyle 1993, and see also the entry on Discourse Representation Theory)[^kamp-1993] or File Change Semantics (Heim 1982)[^heim-1982]. We will need an update procedure that introduces new actions/events into the discourse model but is compatible with the non-monotonic semantics introduced so far. Following van Lambalgen and Hamm (2005) we will use *integrity constraints*—a device from database theory (for a more complete and formal treatment the reader is referred to Kowalski 1995 and van Lambalgen and Hamm 2005: ch. 8)[^kowalski-1995][^lambalgen-2005]—to implement the notion of a minimal update of a discourse model. Consider discourse (69).
+Intuitively, it suffices to introduce new entities into the domain of discourse. This approach lies at the heart of dynamic semantic theories such as Discourse Representation Theory (Kamp and Reyle 1993, and see also the entry on [Discourse Representation Theory](../d/discourse-representation-theory.md)) or File Change Semantics (Heim 1982)[^heim-1982]. We will need an update procedure that introduces new actions/events into the discourse model but is compatible with the non-monotonic semantics introduced so far. Following van Lambalgen and Hamm (2005) we will use *integrity constraints*—a device from database theory (for a more complete and formal treatment the reader is referred to Kowalski 1995 and van Lambalgen and Hamm 2005: ch. 8)[^kowalski-1995][^lambalgen-2005]—to implement the notion of a minimal update of a discourse model. Consider discourse (69).
 
 **69.**
 
@@ -794,7 +795,7 @@ Since the theory doesn’t contain the statement *Initially*(*Loaded*), closed w
 In the following, we will analyze the imperfective paradox as an instance of the frame problem (cf. Stenning and van Lambalgen 2005; van Lambalgen and Hamm 2005; Stenning and van Lambalgen 2008; Baggio and van Lambalgen 2007; Baggio et al. 2008)[^baggio-2008][^baggio-2007][^stenning-2005][^stenning-2008][^lambalgen-2005]. Both activities and accomplishments involve continuous change and we therefore have to add additional predicates and axioms to properly deal with gradually changing objects which are under the influence of an external force. Table 5 introduces two new predicates; axioms A1–A5 provide a general theory of instantaneous and continuous change (from van Lambalgen and Hamm 2005: 40)[^lambalgen-2005]. As can be easily seen, the axiom system extends that of Shanahan (1997)[^shanahan-1997].
 
 | *Formula* | *Meaning* |
-| --- | --- |
+| --------- | --------- |
 | *Releases*$(e, f, t)$ | Fluent $f$ starts to change due to event $e$ at time $t$ |
 | *Trajectory*$(f_1, t, f_2, d)$ | If fluent $f_1$ holds from t until $t + d$, then $f_2$ holds at $t + d$ |
 
@@ -862,7 +863,7 @@ The solution to the imperfective paradox just outlined makes reference to the in
 
 ## 8. Cognitive Aspects
 
-Due to limitations of space, we will not discuss psychological and psycholinguistic studies of tense but will focus solely on processing studies of aspect. Moreover, within this topic we limit ourselves to a selection of studies of the adult system. The interested reader is referred to Dickey (2001)[^dickey-2001] and the references therein for psycholinguistic work on tense as well as to the entry on temporal consciousness and the contributions in Grondin (2008)[^grondin-2008] for psychology of time in general.
+Due to limitations of space, we will not discuss psychological and psycholinguistic studies of tense but will focus solely on processing studies of aspect. Moreover, within this topic we limit ourselves to a selection of studies of the adult system. The interested reader is referred to Dickey (2001)[^dickey-2001] and the references therein for psycholinguistic work on tense as well as to the entry on [temporal consciousness](../c/consciousness-temporal.md) and the contributions in Grondin (2008)[^grondin-2008] for psychology of time in general.
 
 Psychologists have extensively studied event perception and event memory as well as their neural basis (e.g., Zacks and Tversky 2001; Zacks, Tversky, and Iyer 2001; Zacks et al. 2006; see Zacks 2020 for a review)[^zacks-2020][^zacks-2006][^zacks-2001][^zacks-2001-2]. The underlying question behind this line of research is whether events play a role in how we cognitively structure and remember changing states of affairs and how they are represented. Zacks, Tversky, and Iyer (2001) use an analogy from the domain of objects to the domain of events to define an event as a “segment in time at a given location that is conceived by an observer to have a beginning and an end” (p.30). They claim that “the ability to identify the parts of events and their relationships constitutes a distinct perceptual process” (p.30) which they call *event structure perception*. Just as an object is an ontological primitive in the spatial domain, so an event is an ontological primitive in the spatio-temporal domain.[^note-10] Objects are recognized by shape, color etc. and have boundaries in space. Analogously, events have boundaries in time, but are also bounded in space. An event of buttering toast, for instance, happens at a particular time, but also in a particular location in space and is therefore spatially bounded. Continuing the analogy, both objects and events can be identified and categorized using hierarchical relations.
 
@@ -912,7 +913,7 @@ In the German experiments, condition (77-a) was read as fast as a non-coercing c
 
 The time course of incremental aspectual interpretation has also been crosslinguistically studied in a visual-world eyetracking study by Minor et al. (2023) comparing English, Russian and Spanish perfective and imperfective sentences. Participants heard these sentences while inspecting a display showing one picture with an ongoing accomplishment event and another one showing the accomplishment’s consequent state. In Russian and Spanish, comprehenders immediately started to fixate on the ongoing event for imperfective verbs and on the completed event after perfective verbs providing further evidence for incremental aspectual interpretation in aspect languages. For English, however, they only found incremental effects for progressive sentences. Sentences with simple past forms, however, turned out to be compatible with both ongoing and complete event interpretations. This finding contrasts with the results reported in Bott and Hamm (2014) and there seems to be more interpretational leeway for English accomplishments in the simple past than previously assumed.
 
-In an eyetracking during reading study, Bott and Gattnar (2015) followed up on the observed cross-linguistic variation in the processing of grammatical aspect comparing an aspect language, Russian, with the non-aspect language German. They investigated whether the differences in the aspectual systems of the two languages affected the time course of mismatch detection in the case of lexical aspectual mismatch. All test sentences contained clear instances of (in Russian always perfective) transitive achievement verbs such as *win*, *find*, *reach*, *notice*, etc. which were modified by a semantically mismatching *for*-adverbial (e.g., *for three hours*) or a semantically fitting *ago*-adverbial (e.g., *three hours ago*) in aspectual control conditions. Crucially, both Russian and German have relatively free word order making it possible to test for effects of mismatching vs. matchingadverbials in the word order *subject verb object adverbial* but also in the order *adverbial verb subject object*. The results show that Russian readers immediately detect the aspectual mismatch irrespective of whether they have seen the subject or the object argument yet. This is different in German where aspectual mismatch detection only started after the verb plus all its obligary arguments had been encountered. This result was modeled by Bott and Sternefeld (2017) in an incremental event semantics drawing on insights from mereological semantics as proposed by Krifka (1989, 1992)[^krifka-1989][^krifka-1992] and building on the compositional event semantics of Champollion (2015)[^champollion-2015]; see also section 6.1 (and the entry mereology). The incremental semantic derivations show that in a non-aspect language like German, lexical aspect really is a property of whole sentences and strongly depends on the compositional interpretation of the verb, its arguments, and their thematic roles. In an aspect language like Russian, on the other hand, the grammatical aspect imposes itself strong constraints on lexical aspectual interpretation. These psycholinguistic results thus nicely fit semantic proposals for grammatical aspect that have been proposed in the framework of mereological semantics (see, e.g., Filip 2008, a.o.)[^filip-2008]. The results of Bott and Gattnar’s study may, however, be restricted to achievement predicates and perfective aspect since an ERP study by Klimek-Jankowska and Błaszczak (2020) did not reveal any effects on Polish accomplishment verbs marked for aspect. For perfective verbs, mismatch effects were only evident on the following object marking the incremental theme while imperfective accomplishments were compatible with both *for-* and *in-*adverbials. Employing self-paced reading and eyetracking during reading, Klimek-Jankowska et al. (2018) provided further evidence for underspecification of imperfective aspect marking in Polish. Last but not least, Lukassek et al. (2017) investigated adverbial modification of ambiguous German motion verb phrases such as *über die Nordsee segeln* (*sail over the North Sea*) with German *in-* and *for-*adverbials. Both types of modification turned out to be comparable in processing load suggesting underspecification of motion verbs with respect to telicity. Additional evidence, however, for the highly incremental interpretation of aspectual operators in Russian and their relevance for language comprehension comes from a comparison of aspect marking by means of aspect marking via verbal suffixes vs. prefixes (Minor et al. 2022). The comparison involved a visual-world eyetracking study employing the same methods as in Minor et al. (2023). The study revealed a significant difference in the onset of looks to the target with earlier looks to the target for aspect marking with a prefix relative to marking with a suffix. Thus, comprehenders seem in fact to interpret aspectual operators right away as soon as they are encountered.
+In an eyetracking during reading study, Bott and Gattnar (2015) followed up on the observed cross-linguistic variation in the processing of grammatical aspect comparing an aspect language, Russian, with the non-aspect language German. They investigated whether the differences in the aspectual systems of the two languages affected the time course of mismatch detection in the case of lexical aspectual mismatch. All test sentences contained clear instances of (in Russian always perfective) transitive achievement verbs such as *win*, *find*, *reach*, *notice*, etc. which were modified by a semantically mismatching *for*-adverbial (e.g., *for three hours*) or a semantically fitting *ago*-adverbial (e.g., *three hours ago*) in aspectual control conditions. Crucially, both Russian and German have relatively free word order making it possible to test for effects of mismatching vs. matchingadverbials in the word order *subject verb object adverbial* but also in the order *adverbial verb subject object*. The results show that Russian readers immediately detect the aspectual mismatch irrespective of whether they have seen the subject or the object argument yet. This is different in German where aspectual mismatch detection only started after the verb plus all its obligary arguments had been encountered. This result was modeled by Bott and Sternefeld (2017) in an incremental event semantics drawing on insights from mereological semantics as proposed by Krifka (1989, 1992)[^krifka-1989][^krifka-1992] and building on the compositional event semantics of Champollion (2015)[^champollion-2015]; see also section 6.1 (and the entry [mereology](../m/mereology.md)). The incremental semantic derivations show that in a non-aspect language like German, lexical aspect really is a property of whole sentences and strongly depends on the compositional interpretation of the verb, its arguments, and their thematic roles. In an aspect language like Russian, on the other hand, the grammatical aspect imposes itself strong constraints on lexical aspectual interpretation. These psycholinguistic results thus nicely fit semantic proposals for grammatical aspect that have been proposed in the framework of mereological semantics (see, e.g., Filip 2008, a.o.)[^filip-2008]. The results of Bott and Gattnar’s study may, however, be restricted to achievement predicates and perfective aspect since an ERP study by Klimek-Jankowska and Błaszczak (2020) did not reveal any effects on Polish accomplishment verbs marked for aspect. For perfective verbs, mismatch effects were only evident on the following object marking the incremental theme while imperfective accomplishments were compatible with both *for-* and *in-*adverbials. Employing self-paced reading and eyetracking during reading, Klimek-Jankowska et al. (2018) provided further evidence for underspecification of imperfective aspect marking in Polish. Last but not least, Lukassek et al. (2017) investigated adverbial modification of ambiguous German motion verb phrases such as *über die Nordsee segeln* (*sail over the North Sea*) with German *in-* and *for-*adverbials. Both types of modification turned out to be comparable in processing load suggesting underspecification of motion verbs with respect to telicity. Additional evidence, however, for the highly incremental interpretation of aspectual operators in Russian and their relevance for language comprehension comes from a comparison of aspect marking by means of aspect marking via verbal suffixes vs. prefixes (Minor et al. 2022). The comparison involved a visual-world eyetracking study employing the same methods as in Minor et al. (2023). The study revealed a significant difference in the onset of looks to the target with earlier looks to the target for aspect marking with a prefix relative to marking with a suffix. Thus, comprehenders seem in fact to interpret aspectual operators right away as soon as they are encountered.
 
 To summarize, the existing studies largely lend empirical support to the aspectual distinctions made in the semantic and philosophic literature, even though the experimental findings provide us with a complex picture. While some parts of aspectual interpretation proceed incrementally and automatically, other parts seem to call for underspecification. Moreover, the grammatical system of a language influences the way language is processed and may even influence the way we experience the world.
 
@@ -1014,27 +1015,23 @@ This short note on discourse structure completes our article on tense and aspect
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tense-aspect). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/tense-aspect/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=tense-aspect&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/tense-aspect/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tense-aspect" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/tense-aspect/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=tense-aspect&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/tense-aspect/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Champollion, L., 2014, [*Integrating Montague semantics and event semantics*](http://ling.auf.net/lingbuzz/002143), ESSLLI Lecture Notes.
-- Kamp, H., U. Reyle, and A. Rossdeutscher, 2015, [*Perfects as feature shifting operators*](http://www.ims.uni-stuttgart.de/institut/mitarbeiter/hans/Papers/Kamp-Perfects-Draft.pdf), unpublished manuscript, Institut für maschinelle Sprachverarbeitung, Universität Stuttgart.
-- Steedman, Mark, 2005, [*The Productions of Time*](http://homepages.inf.ed.ac.uk/steedman/papers/temporality/temporality2.pdf), draft tutorial notes about temporal semantics.
-- [Grammatical Aspect](https://en.wikipedia.org/w/index.php?title=Grammatical_aspect&oldid=854228559), entry in *Wikipedia*.
-- [Tense, Mood and Aspect](https://en.wikipedia.org/w/index.php?title=Tense-aspect-mood&oldid=832387039), entry in *Wikipedia*.
-- Chapter on [*Tense and Aspect*](http://wals.info/chapter/s7), in the World Atlas of Language Structures Online.
-- [*A Bibliography of Tense, Verbal Aspect, Aktionsart, and Related Areas*](https://www.yumpu.com/en/document/view/6507315/a-bibliography-of-tense-verbal-aspect-aktionsart-and-related-), by Robert I. Binnick.
-- [*Tenses, Moods and Aspects*](http://www.eva.mpg.de/lingua/tools-at-lingboard/questionnaire/tma_description.php), Questionnaire by the Max Planck Institute for Evolutionary Anthropology.
-- [Special issue “Tense and Aspect across Languages”](https://www.mdpi.com/journal/languages/special_issues/Tense_Aspect_Languages) (special issue of *languages* edited by H. de Swart and B. Le Bruyn with articles dating from 2022 and 2023)
+* Champollion, L., 2014, [*Integrating Montague semantics and event semantics*](http://ling.auf.net/lingbuzz/002143), ESSLLI Lecture Notes.
+* Kamp, H., U. Reyle, and A. Rossdeutscher, 2015, [*Perfects as feature shifting operators*](http://www.ims.uni-stuttgart.de/institut/mitarbeiter/hans/Papers/Kamp-Perfects-Draft.pdf), unpublished manuscript, Institut für maschinelle Sprachverarbeitung, Universität Stuttgart.
+* Steedman, Mark, 2005, [*The Productions of Time*](http://homepages.inf.ed.ac.uk/steedman/papers/temporality/temporality2.pdf), draft tutorial notes about temporal semantics.
+* [Grammatical Aspect](https://en.wikipedia.org/w/index.php?title=Grammatical_aspect&oldid=854228559), entry in *Wikipedia*.
+* [Tense, Mood and Aspect](https://en.wikipedia.org/w/index.php?title=Tense-aspect-mood&oldid=832387039), entry in *Wikipedia*.
+* Chapter on [*Tense and Aspect*](http://wals.info/chapter/s7), in the World Atlas of Language Structures Online.
+* [*A Bibliography of Tense, Verbal Aspect, Aktionsart, and Related Areas*](https://www.yumpu.com/en/document/view/6507315/a-bibliography-of-tense-verbal-aspect-aktionsart-and-related-), by Robert I. Binnick.
+* [*Tenses, Moods and Aspects*](http://www.eva.mpg.de/lingua/tools-at-lingboard/questionnaire/tma_description.php), Questionnaire by the Max Planck Institute for Evolutionary Anthropology.
+* [Special issue “Tense and Aspect across Languages”](https://www.mdpi.com/journal/languages/special_issues/Tense_Aspect_Languages) (special issue of *languages* edited by H. de Swart and B. Le Bruyn with articles dating from 2022 and 2023)
 
 ## Related Entries
 
-consciousness: temporal | discourse representation theory | events | logic: non-monotonic | logic: temporal | mereology
+[consciousness: temporal](../c/consciousness-temporal.md) | [discourse representation theory](../d/discourse-representation-theory.md) | [events](../e/events.md) | [logic: non-monotonic](../l/logic-nonmonotonic.md) | [logic: temporal](../l/logic-temporal.md) | [mereology](../m/mereology.md)
 
 ## Notes（原文脚注）
 

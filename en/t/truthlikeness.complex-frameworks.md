@@ -2,7 +2,7 @@
 
 > （《truthlikeness》词条补充材料，源：plato.stanford.edu/entries/truthlikeness/complex-frameworks.html）
 
-#### Supplement to Truthlikeness
+## Supplement to Truthlikeness
 
 ## Extending the likeness approach to first-order and higher-order frameworks
 

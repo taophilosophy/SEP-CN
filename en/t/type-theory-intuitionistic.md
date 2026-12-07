@@ -1,9 +1,10 @@
 # Intuitionistic Type Theory
+
 **First published Fri Feb 12, 2016; substantive revision Mon Sep 23, 2024**
 
 *Dybjer, Peter, Palmgren, Erik*
 
-Intuitionistic type theory (also constructive type theory or Martin-Löf type theory) is a formal logical system and philosophical foundation for *constructive mathematics*. It is a full-scale system which aims to play a similar role for constructive mathematics as *Zermelo-Fraenkel Set Theory* does for classical mathematics. It is based on the propositions-as-types principle and clarifies the Brouwer-Heyting-Kolmogorov interpretation of intuitionistic logic. It extends this interpretation to the more general setting of intuitionistic type theory and thus provides a general conception not only of what a constructive proof is, but also of what a constructive mathematical object is. The main idea is that mathematical concepts such as elements, sets and functions are explained in terms of concepts from programming such as data structures, data types and programs. We quote the article “Constructive Mathematics and Computer Programming” (Martin-Löf 1982)[^martin-löf-1982]:
+Intuitionistic type theory (also constructive type theory or Martin-Löf type theory) is a formal logical system and philosophical foundation for [*constructive mathematics*](../m/mathematics-constructive.md). It is a full-scale system which aims to play a similar role for constructive mathematics as [*Zermelo-Fraenkel Set Theory*](../z/zermelo-set-theory.md) does for classical mathematics. It is based on the propositions-as-types principle and clarifies the Brouwer-Heyting-Kolmogorov interpretation of intuitionistic logic. It extends this interpretation to the more general setting of intuitionistic type theory and thus provides a general conception not only of what a constructive proof is, but also of what a constructive mathematical object is. The main idea is that mathematical concepts such as elements, sets and functions are explained in terms of concepts from programming such as data structures, data types and programs. We quote the article “Constructive Mathematics and Computer Programming” (Martin-Löf 1982)[^martin-löf-1982]:
 
 > Now, it is the contention of the intuitionists (or constructivists, I shall use these terms synonymously) that the basic mathematical notions, above all the notion of function, ought to be interpreted in such a way that the cleavage between mathematics, classical mathematics, that is, and programming that we are witnessing at present disappears.
 
@@ -15,9 +16,9 @@ In this entry, we first give an overview of the most important aspects of intuit
 
 We begin with a bird’s eye view of some important aspects of intuitionistic type theory. Readers who are unfamiliar with the theory may prefer to skip it on a first reading.
 
-The origins of intuitionistic type theory are Brouwer’s intuitionism and Russell’s type theory. Like Church’s classical simple theory of types it is based on a lambda calculus with types, but differs from it in that it uses the propositions-as-types principle, discovered by Curry (1958)[^curry-1958] for propositional logic and extended to predicate logic by Howard (1980)[^howard-1980] and de Bruijn (1970)[^bruijn-1970]. This extension was made possible by the introduction of indexed families of types (dependent types) for representing the predicates of predicate logic. In this way all logical connectives and quantifiers can be interpreted by type formers. In intuitionistic type theory further types are added, such as a type of natural numbers, a type of small types (a universe) and a type of well-founded trees. The resulting theory contains intuitionistic number theory (Heyting arithmetic) and much more.
+The origins of intuitionistic type theory are Brouwer’s intuitionism and Russell’s type theory. Like [Church’s classical simple theory of types](../t/type-theory-church.md) it is based on a lambda calculus with types, but differs from it in that it uses the propositions-as-types principle, discovered by Curry (1958)[^curry-1958] for propositional logic and extended to predicate logic by Howard (1980)[^howard-1980] and de Bruijn (1970)[^bruijn-1970]. This extension was made possible by the introduction of indexed families of types (dependent types) for representing the predicates of predicate logic. In this way all logical connectives and quantifiers can be interpreted by type formers. In intuitionistic type theory further types are added, such as a type of natural numbers, a type of small types (a universe) and a type of well-founded trees. The resulting theory contains intuitionistic number theory (Heyting arithmetic) and much more.
 
-The theory is formulated in natural deduction where the rules for each type former are classified as formation, introduction, elimination, and equality rules. These rules exhibit certain symmerties between the introduction and elimination rules following Gentzen’s and Prawitz’ treatment of natural deduction, as explained in the entry on proof-theoretic semantics.
+The theory is formulated in natural deduction where the rules for each type former are classified as formation, introduction, elimination, and equality rules. These rules exhibit certain symmerties between the introduction and elimination rules following Gentzen’s and Prawitz’ treatment of natural deduction, as explained in the entry on [proof-theoretic semantics](../p/proof-theoretic-semantics.md).
 
 The elements of propositions, when interpreted as types, are called *proof-objects*. When proof-objects are added to the natural deduction calculus it becomes a typed lambda calculus with dependent types, which extends Church’s original typed lambda calculus. The equality rules are computation rules for the terms of this calculus. Each function definable in the theory is total and computable. Intuitionistic type theory is thus a typed functional programming language with the unusual property that all programs terminate.
 
@@ -25,7 +26,7 @@ Intuitionistic type theory is not only a formal logical system but also provides
 
 This meaning theory also justifies a variety of inductive, recursive, and inductive-recursive definitions. Although proof-theoretically strong notions, such as analogues of certain large cardinals, can be justified, the system is considered predicative. Impredicative definitions of the kind found in higher-order logic, intuitionistic set theory, and topos theory are not part of the theory. Neither is Markov’s principle, and thus the theory is distinct from Russian constructivism.
 
-An alternative formal logical system for predicative constructive mathematics is Myhill and Aczel’s constructive Zermelo-Fraenkel set theory (CZF). This theory, which is based on intuitionistic first-order predicate logic and weakens some of the axioms of classical Zermelo-Fraenkel Set Theory, has a natural interpretation in intuitionistic type theory. Martin-Löf’s meaning explanations thus also indirectly form a basis for CZF.
+An alternative formal logical system for predicative constructive mathematics is Myhill and Aczel’s [constructive Zermelo-Fraenkel set theory](../s/set-theory-constructive.md) (CZF). This theory, which is based on intuitionistic first-order predicate logic and weakens some of the axioms of classical Zermelo-Fraenkel Set Theory, has a natural interpretation in intuitionistic type theory. Martin-Löf’s meaning explanations thus also indirectly form a basis for CZF.
 
 Variants of intuitionistic type theory underlie several widely used proof assistants, including NuPRL, Coq, and Agda. These proof assistants are computer systems that have been used for formalizing large and complex proofs of mathematical theorems, such as the Four Colour Theorem in graph theory and the Feit-Thompson Theorem in finite group theory. They have also been used to prove the correctness of a realistic C compiler (Leroy 2009)[^leroy-2009] and other computer software.
 
@@ -41,13 +42,13 @@ Intuitionistic type theory offers a new way of analyzing logic, mainly through i
 
 #### 2.1.1 A Type Theory
 
-Russell developed type theory in response to his discovery of a paradox in naive set theory. In his ramified type theory mathematical objects are classified according to their *types*: the type of propositions, the type of objects, the type of properties of objects, etc. When Church developed his simple theory of types on the basis of the typed lambda calculus he added the rule that there is a type of functions between any two types of the theory. Intuitionistic type theory further extends the simply typed lambda calculus with dependent types, that is, indexed families of types. An example is the family of types of $n$-tuples indexed by $n$.
+Russell developed [type theory](../t/type-theory.md) in response to his discovery of a paradox in naive set theory. In his ramified type theory mathematical objects are classified according to their *types*: the type of propositions, the type of objects, the type of properties of objects, etc. When Church developed his [simple theory of types](../t/type-theory-church.md) on the basis of the typed lambda calculus he added the rule that there is a type of functions between any two types of the theory. Intuitionistic type theory further extends the simply typed lambda calculus with dependent types, that is, indexed families of types. An example is the family of types of $n$-tuples indexed by $n$.
 
 Types have been widely used in programming for a long time. Early high-level programming languages introduced types of integers and floating point numbers. Modern programming languages often have rich type systems with many constructs for forming new types. Intuitionistic type theory is a functional programming language where the type system is so rich that practically any conceivable property of a program can be expressed as a type. Types can thus be used as specifications of the task of a program.
 
 #### 2.1.2 An intuitionstic logic with proof-objects
 
-Brouwer’s analysis of logic led him to an intuitionistic logic which rejects the law of excluded middle and the law of double negation. These laws are not valid in intuitionistic type theory. Thus it does not contain classical (Peano) arithmetic but only intuitionistic (Heyting) arithmetic. (It is another matter that Peano arithmetic can be interpreted in Heyting arithmetic by the double negation interpretation, see the entry on intuitionistic logic.)
+Brouwer’s analysis of logic led him to an intuitionistic logic which rejects the law of excluded middle and the law of double negation. These laws are not valid in intuitionistic type theory. Thus it does not contain classical (Peano) arithmetic but only intuitionistic (Heyting) arithmetic. (It is another matter that Peano arithmetic can be interpreted in Heyting arithmetic by the double negation interpretation, see the entry on [intuitionistic logic](../l/logic-intuitionistic.md).)
 
 Consider a theorem of intuitionistic arithmetic, such as the division theorem
 
@@ -87,7 +88,7 @@ Now clearly $B_{x,y}$ is nonempty if and only if $R(x,y)$ holds. (We could have 
 
 The interpretation of relations as families allows for keeping track of proofs or evidence that $R(x,y)$ holds, but we may also chose to ignore it.
 
-In Montague semantics, higher order logic is used to give semantics of natural language (and examples as above). Ranta (1994)[^ranta-1994] introduced the idea to instead employ intuitionistic type theory to better capture sentence structure with the help of dependent types.
+In [Montague semantics](../m/montague-semantics.md), higher order logic is used to give semantics of natural language (and examples as above). Ranta (1994)[^ranta-1994] introduced the idea to instead employ intuitionistic type theory to better capture sentence structure with the help of dependent types.
 
 In contrast, how would the mathematical relation $>$ between natural numbers be handled in intuitionistic type theory? First of all we need a type of numbers $\N$. We could in principle introduce an unspecified individual domain $\N$, and then add axioms just as we do in first-order logic when we set up the axiom system for Peano arithmetic. However this would not give us the desirable computational interpretation. So as explained below we lay down introduction rules for constructing new natural numbers in $\N$ and elimination and computation rules for defining functions on $\N$ (by recursion). The standard order relation $>$ should satisfy
 
@@ -191,17 +192,17 @@ Martin-Löf type theory has four basic forms of judgments and is a considerably 
 
 The four forms of *categorical* judgment are
 
-- $\vdash A \; {\rm type}$, meaning that $A$ is a well-formed type,
-- $\vdash a {:} A$, meaning that $a$ has type $A$,
-- $\vdash A = A'$, meaning that $A$ and $A'$ are equal types,
-- $\vdash a = a' {:} A$, meaning that $a$ and $a'$ are equal elements of type $A$.
+* $\vdash A \; {\rm type}$, meaning that $A$ is a well-formed type,
+* $\vdash a {:} A$, meaning that $a$ has type $A$,
+* $\vdash A = A'$, meaning that $A$ and $A'$ are equal types,
+* $\vdash a = a' {:} A$, meaning that $a$ and $a'$ are equal elements of type $A$.
 
 In general, a judgment is *hypothetical*, that is, it is made in a context *Γ*, that is, a list $x_1 {:} A_1, \ldots, x_n {:} A_n$ of variables which may occur free in the judgment together with their respective types. Note that the types in a context can depend on variables of earlier types. For example, $A_n$ can depend on $x_1 {:} A_1, \ldots, x_{n-1} {:} A_{n-1}$. The four forms of hypothetical judgments are
 
-- $\Gamma \vdash A \; {\rm type}$, meaning that $A$ is a well-formed type in the context *Γ*,
-- $\Gamma \vdash a {:} A$, meaning that $a$ has type $A$ in context *Γ*,
-- $\Gamma \vdash A = A'$, meaning that $A$ and $A'$ are equal types in the context *Γ*,
-- $\Gamma \vdash a = a' {:} A$, meaning that $a$ and $a'$ are equal elements of type $A$ in the context *Γ*.
+* $\Gamma \vdash A \; {\rm type}$, meaning that $A$ is a well-formed type in the context *Γ*,
+* $\Gamma \vdash a {:} A$, meaning that $a$ has type $A$ in context *Γ*,
+* $\Gamma \vdash A = A'$, meaning that $A$ and $A'$ are equal types in the context *Γ*,
+* $\Gamma \vdash a = a' {:} A$, meaning that $a$ and $a'$ are equal elements of type $A$ in the context *Γ*.
 
 Under the proposition as types interpretation
 
@@ -219,8 +220,8 @@ The decidability of the two analytic judgments ($\vdash a{:}A$ and $\vdash a=b{:
 
 Sometimes also the following forms are explicitly considered to be judgments of the theory:
 
-- $\Gamma \; {\rm context}$, meaning that *Γ* is a well-formed context.
-- $\Gamma = \Gamma'$, meaning that *Γ* and $\Gamma'$ are equal contexts.
+* $\Gamma \; {\rm context}$, meaning that *Γ* is a well-formed context.
+* $\Gamma = \Gamma'$, meaning that *Γ* and $\Gamma'$ are equal contexts.
 
 Below we shall abbreviate the judgment $\Gamma \vdash A \; {\rm type}$ as $\Gamma \vdash A$ and $\Gamma \; {\rm context}$ as $\Gamma \vdash.$
 
@@ -328,8 +329,8 @@ The above completes the description of a core version of intuitionistic type the
 
 In 1986 Martin-Löf proposed a reformulation of intuitionistic type theory; see Nordström, Peterson and Smith (1990) for an exposition. The purpose was to give a more compact formulation, where *λ* and *Π* are the only variable binding operations. It is nowadays considered the main version of the theory. It is also the basis for the Agda proof assistant. The 1986 theory has two parts:
 
-- the theory of types (the logical framework);
-- the theory of sets (small types).
+* the theory of types (the logical framework);
+* the theory of sets (small types).
 
 Remark 4.1. Note that the word “set” is used in several different senses in the type theory community. In the logical framework it means “small type”. In Bishop’s constructive mathematics it means a type with an equivalence relations. To avoid confusion the latter are often called “setoids” or “extensional sets” in type. A third use of the word “set” is in homotopy type theory is as “h-set” meaning a type the identity type of which is a proposition. See below.
 
@@ -393,7 +394,7 @@ $$\V = \W x {:} \U. x.$$
 
 Let $A {:} \U$ be a small type, and $x {:} A\vdash M$ be an indexed family of iterative sets. Then $\sup(A,x.M)$, or with a more suggestive notation $\{ M\mid x {:} A\}$, is an iterative set. To paraphrase: an iterative set is a family of iterative sets indexed by a small type.
 
-Note that an iterative set is a data-structure in the sense of functional programming: a possibly infinitely branching well-founded tree. Different trees may represent the same set. We therefore need to define a notion of extensional equality between iterative sets which disregards repetition and order of elements. This definition is formally similar to the definition of bisimulation of processes in process algebra. The type $\V$ up to extensional equality can be viewed as a constructive type-theoretic model of the cumulative hierarchy, see the entry on set theory: constructive and intuitionistic ZF for further information about CZF.
+Note that an iterative set is a data-structure in the sense of functional programming: a possibly infinitely branching well-founded tree. Different trees may represent the same set. We therefore need to define a notion of extensional equality between iterative sets which disregards repetition and order of elements. This definition is formally similar to the definition of bisimulation of processes in process algebra. The type $\V$ up to extensional equality can be viewed as a constructive type-theoretic model of the cumulative hierarchy, see the entry on [set theory: constructive and intuitionistic ZF](../s/set-theory-constructive.md) for further information about CZF.
 
 ### 4.5 Inductive Definitions
 
@@ -497,21 +498,21 @@ A categorical judgment is a judgment where the context is empty and there are no
 
 The meaning of the categorical judgment $\vdash A$ is that $A$ has a canonical type as value. In our fragment this means that either of the following holds:
 
-- $A \Rightarrow \N$,
-- $A \Rightarrow \U$,
-- $A \Rightarrow \Pi x {:} B. C$ and furthermore that $\vdash B$ and $x {:} B \vdash C$.
+* $A \Rightarrow \N$,
+* $A \Rightarrow \U$,
+* $A \Rightarrow \Pi x {:} B. C$ and furthermore that $\vdash B$ and $x {:} B \vdash C$.
 
 The meaning of the categorical judgment $\vdash a {:} A$ is that $a$ has a canonical term of the canonical type of $A$ as value. In our fragment this means that either of the following holds:
 
-- $A \Rightarrow \N$ and either $a \Rightarrow 0$ or $a \Rightarrow \s(b)$ and $\vdash b {:} \N$,
-- $A \Rightarrow \U$ and either $a \Rightarrow \N$ or $a \Rightarrow \Pi x {:} b. c$ where furthermore $\vdash b {:} \U$ and $x {:} b \vdash c {:} \U$,
-- $A \Rightarrow \Pi x {:} B. C$ and $a \Rightarrow \lambda x.c$ and $x {:} B \vdash c {:} C$.
+* $A \Rightarrow \N$ and either $a \Rightarrow 0$ or $a \Rightarrow \s(b)$ and $\vdash b {:} \N$,
+* $A \Rightarrow \U$ and either $a \Rightarrow \N$ or $a \Rightarrow \Pi x {:} b. c$ where furthermore $\vdash b {:} \U$ and $x {:} b \vdash c {:} \U$,
+* $A \Rightarrow \Pi x {:} B. C$ and $a \Rightarrow \lambda x.c$ and $x {:} B \vdash c {:} C$.
 
 The meaning of the categorical judgment $\vdash A = A'$ is that $A$ and $A'$ have the same canonical types as values. In our fragment this means that either of the following holds:
 
-- $A \Rightarrow \N$ and $A' \Rightarrow \N$,
-- $A \Rightarrow \U$ and $A' \Rightarrow \U$,
-- $A \Rightarrow \Pi x {:} B. C$ and $A' \Rightarrow \Pi x {:} B'. C'$ and furthermore that $\vdash B = B'$ and $x {:} B \vdash C = C'$.
+* $A \Rightarrow \N$ and $A' \Rightarrow \N$,
+* $A \Rightarrow \U$ and $A' \Rightarrow \U$,
+* $A \Rightarrow \Pi x {:} B. C$ and $A' \Rightarrow \Pi x {:} B'. C'$ and furthermore that $\vdash B = B'$ and $x {:} B \vdash C = C'$.
 
 The meaning of the categorical judgment $\vdash a = a' {:} A$ is explained in a similar way.
 
@@ -579,7 +580,7 @@ The correctness of the normal form property can be expressed as a model of norma
 
 #### 6.5.1 Setoid model
 
-As explained in the entry on *constructive mathematics*, when doing mathematics in type theory, one often needs to equip types with an equivalence relation, the combination being known as a setoid. Mappings are then functions that respect those equivalence relations. For example, we can define the real numbers as the setoid of Cauchy sequences with equi-convergence as the equivalence relation. However, developing mathematics using explicit setoids is inconvenient, since one must always check that equivalence relations are preserved by functions. It is therefore desirable to introduce a quotient type former, which maps a setoid to a type in such a way that equivalent elements are identified and functions automatically preserve the equivalence relation. Now, quotienting is not among the basic type formers of intuitionistic type theory, the rules of which are justified by the meaning explanations above. Instead we rely on the fact that setoids form a model of intuitionistic type theory with quotient formation (Hofmann 1995, Altenkirch et al 2019, Palmgren 2022)[^altenkirch-2019][^hofmann-1995][^palmgren-2022]. In this model, functions are required to preserve equivalence relations.
+As explained in the entry on [*constructive mathematics*](../m/mathematics-constructive.md), when doing mathematics in type theory, one often needs to equip types with an equivalence relation, the combination being known as a setoid. Mappings are then functions that respect those equivalence relations. For example, we can define the real numbers as the setoid of Cauchy sequences with equi-convergence as the equivalence relation. However, developing mathematics using explicit setoids is inconvenient, since one must always check that equivalence relations are preserved by functions. It is therefore desirable to introduce a quotient type former, which maps a setoid to a type in such a way that equivalent elements are identified and functions automatically preserve the equivalence relation. Now, quotienting is not among the basic type formers of intuitionistic type theory, the rules of which are justified by the meaning explanations above. Instead we rely on the fact that setoids form a model of intuitionistic type theory with quotient formation (Hofmann 1995, Altenkirch et al 2019, Palmgren 2022)[^altenkirch-2019][^hofmann-1995][^palmgren-2022]. In this model, functions are required to preserve equivalence relations.
 
 **6.5.2 Groupoid model**
 
@@ -627,7 +628,7 @@ Another example is that $\W$-types can be used for encoding other inductively de
 
 ### 7.2 Univalent Foundations and Homotopy Type Theory
 
-Univalent foundations refer to Voevodsky’s programme for a new foundation of mathematics based on intuitionistic type theory with the univalence axiom as explained in section 6.5.3 about infinity groupoids. Voevodsky introduced the notion of h-level of a type. One defines an h-proposition as a type where all elements (proofs) are identified. Furthermore, one defines an h-set as a type A where the identity type $\I(A,a,b)$ is a proposition. An h-set is said to have h-level 0, and in general one defines a type A to have h-level $n+1$ provided $\I(A,a,b)$ has h-level $n$. Although univalent foundations concern preservation of mathematical structure in general, applications within homotopy theory are particularly actively investigated. Intensional type theory extended with the univalence axiom and so called higher inductive types is therefore also called “homotopy type theory”. We refer to the entry on type theory and the book on Homotopy type theory (The Univalent Foundations Program, 2013*)[^univalent-2013]* for details.
+Univalent foundations refer to Voevodsky’s programme for a new foundation of mathematics based on intuitionistic type theory with the univalence axiom as explained in section 6.5.3 about infinity groupoids. Voevodsky introduced the notion of h-level of a type. One defines an h-proposition as a type where all elements (proofs) are identified. Furthermore, one defines an h-set as a type A where the identity type $\I(A,a,b)$ is a proposition. An h-set is said to have h-level 0, and in general one defines a type A to have h-level $n+1$ provided $\I(A,a,b)$ has h-level $n$. Although univalent foundations concern preservation of mathematical structure in general, applications within homotopy theory are particularly actively investigated. Intensional type theory extended with the univalence axiom and so called higher inductive types is therefore also called “homotopy type theory”. We refer to the entry on [type theory](../t/type-theory.md) and the book on Homotopy type theory (The Univalent Foundations Program, 2013*)[^univalent-2013]* for details.
 
 ### 7.3 Partial and Non-Standard Type Theory
 
@@ -671,21 +672,17 @@ There are several other systems based either on the calculus of constructions (L
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=type-theory-intuitionistic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/type-theory-intuitionistic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=type-theory-intuitionistic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/type-theory-intuitionistic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=type-theory-intuitionistic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/type-theory-intuitionistic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=type-theory-intuitionistic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/type-theory-intuitionistic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Constructive Mathematics](http://www.iep.utm.edu/con-math/),” entry in the *Internet Encyclopedia of Philosophy*.
-- “[Computational Type Theory](http://www.scholarpedia.org/article/Computational_type_theory),” entry in *Scholarpedia*.
-- “[Type Theory](https://ncatlab.org/nlab/show/type+theory),” in nLab, a wiki for collaborative work on mathematics, physics, and philosophy.
+* “[Constructive Mathematics](http://www.iep.utm.edu/con-math/),” entry in the *Internet Encyclopedia of Philosophy*.
+* “[Computational Type Theory](http://www.scholarpedia.org/article/Computational_type_theory),” entry in *Scholarpedia*.
+* “[Type Theory](https://ncatlab.org/nlab/show/type+theory),” in nLab, a wiki for collaborative work on mathematics, physics, and philosophy.
 
 ## Related Entries
 
-logic, history of: intuitionistic logic | logic: intuitionistic | mathematics, philosophy of: intuitionism | mathematics: constructive | proof theory: development of | semantics: Montague | semantics: proof-theoretic | set theory | set theory: constructive and intuitionistic ZF | set theory: Zermelo’s axiomatization of | type theory | type theory: Church’s type theory
+[logic, history of: intuitionistic logic](../i/intuitionistic-logic-development.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [proof theory: development of](../p/proof-theory-development.md) | [semantics: Montague](../m/montague-semantics.md) | [semantics: proof-theoretic](../p/proof-theoretic-semantics.md) | [set theory](../s/set-theory.md) | [set theory: constructive and intuitionistic ZF](../s/set-theory-constructive.md) | [set theory: Zermelo’s axiomatization of](../z/zermelo-set-theory.md) | [type theory](../t/type-theory.md) | [type theory: Church’s type theory](../t/type-theory-church.md)
 
 [^aczel-1978]: Aczel, Peter, 1978 [1977], “The type theoretic interpretation of constructive set theory”, in *Logic Colloquium ’77*, A. Macintyre, L. Pacholski, J. Paris (eds), Amsterdam-New York: North-Holland, pp. 55–66.
 

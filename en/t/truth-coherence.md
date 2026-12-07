@@ -1,4 +1,5 @@
 # The Coherence Theory of Truth
+
 **First published Tue Sep 3, 1996; substantive revision Sat Dec 27, 2025**
 
 *Young, James O.*
@@ -103,19 +104,15 @@ The suggestion that coherentism is the correct theory of truth for moral stateme
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-coherence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/truth-coherence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=truth-coherence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/truth-coherence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-coherence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truth-coherence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truth-coherence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truth-coherence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- The section Coherence Theories, in the entry on [Truth](https://www.iep.utm.edu/truth/#H5), by Bradley Dowden, in the *Internet Encyclopedia of Philosophy*.
+* The section Coherence Theories, in the entry on [Truth](https://www.iep.utm.edu/truth/#H5), by Bradley Dowden, in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-knowledge: analysis of | realism: challenges to metaphysical | Russell, Bertrand | truth: correspondence theory of | truth: deflationism about | truth: identity theory of | truth: revision theory of
+[knowledge: analysis of](../k/knowledge-analysis.md) | [realism: challenges to metaphysical](../r/realism-sem-challenge.md) | [Russell, Bertrand](../r/russell.md) | [truth: correspondence theory of](../t/truth-correspondence.md) | [truth: deflationism about](../t/truth-deflationary.md) | [truth: identity theory of](../t/truth-identity.md) | [truth: revision theory of](../t/truth-revision.md)
 
 [^blanshard-1939]: Blanshard, B., 1939, *The Nature of Thought*, London: George Allen and Unwin.
 

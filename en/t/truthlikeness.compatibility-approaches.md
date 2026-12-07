@@ -2,7 +2,7 @@
 
 > （《truthlikeness》词条补充材料，源：plato.stanford.edu/entries/truthlikeness/compatibility-approaches.html）
 
-#### Supplement to Truthlikeness
+## Supplement to Truthlikeness
 
 ## The compatibility of the approaches
 

@@ -1,4 +1,5 @@
 # The Theology of Aristotle
+
 **First published Thu Jun 5, 2008; substantive revision Wed May 14, 2025**
 
 *Adamson, Peter*
@@ -109,19 +110,15 @@ Finally, we can mention the influence of the *Theology* in the Safavid period. M
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theology-aristotle). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/theology-aristotle/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=theology-aristotle&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/theology-aristotle/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theology-aristotle" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/theology-aristotle/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=theology-aristotle&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/theology-aristotle/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Greek into Arabic into Syriac](http://www.historyofphilosophy.net/translation-movement/), a short podcast by Peter Adamson (Philosophy, Kings College London).
+* [Greek into Arabic into Syriac](http://www.historyofphilosophy.net/translation-movement/), a short podcast by Peter Adamson (Philosophy, Kings College London).
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought | Aristotle | Israeli, Isaac | Plotinus | Porphyry | Pseudo-Dionysius the Areopagite
+[Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought](../a/arabic-islamic-judaic.md) | [Aristotle](../a/aristotle.md) | [Israeli, Isaac](../i/israeli.md) | [Plotinus](../p/plotinus.md) | [Porphyry](../p/porphyry.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md)
 
 [^adamson-2002]: Adamson, P., 2002, *The Arabic Plotinus: a Philosophical Study of the “Theology of Aristotle”*, London: Duckworth.
 

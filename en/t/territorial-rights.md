@@ -1,4 +1,5 @@
 # Territorial Rights and Territorial Justice
+
 **First published Tue Mar 24, 2020; substantive revision Wed Oct 23, 2024**
 
 *Moore, Margaret*
@@ -181,22 +182,18 @@ Historical political theorists are cited in a way that is accessible regardless 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=territorial-rights). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/territorial-rights/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=territorial-rights&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/territorial-rights/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=territorial-rights" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/territorial-rights/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=territorial-rights&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/territorial-rights/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- On territory: [Territory and Justice: a research network (University of Bristol)](https://seis.bristol.ac.uk/~plcdib/territory.html)
-- On secession: [Liechtenstein Institute of Self-Determination (Princeton)](https://lisd.princeton.edu/)
-- On internal land/territory disputes: [Native Land Digital](https://native-land.ca/)
-- On migration: [Migration Data Portal](https://migrationdataportal.org/?i=stock_abs_&t=2019)
+* On territory: [Territory and Justice: a research network (University of Bristol)](https://seis.bristol.ac.uk/~plcdib/territory.html)
+* On secession: [Liechtenstein Institute of Self-Determination (Princeton)](https://lisd.princeton.edu/)
+* On internal land/territory disputes: [Native Land Digital](https://native-land.ca/)
+* On migration: [Migration Data Portal](https://migrationdataportal.org/?i=stock_abs_&t=2019)
 
 ## Related Entries
 
-Grotius, Hugo | justice: global | justice: international distributive | Kant, Immanuel: social and political philosophy | Locke, John: political philosophy | nationalism | property and ownership | Pufendorf, Samuel Freiherr von | rights: group | secession | sovereignty
+[Grotius, Hugo](../g/grotius.md) | [justice: global](../j/justice-global.md) | [justice: international distributive](../i/international-justice.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [Locke, John: political philosophy](../l/locke-political.md) | [nationalism](../n/nationalism.md) | [property and ownership](../p/property.md) | [Pufendorf, Samuel Freiherr von](../p/pufendorf.md) | [rights: group](../r/rights-group.md) | [secession](../s/secession.md) | [sovereignty](../s/sovereignty.md)
 
 [^grotius-1609]: Grotius, [*ML*], *Mare Liberum*, 1609.
 

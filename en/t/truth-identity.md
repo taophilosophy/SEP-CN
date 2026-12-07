@@ -1,4 +1,5 @@
 # The Identity Theory of Truth
+
 **First published Fri May 1, 2015; substantive revision Tue Dec 29, 2020**
 
 *Gaskin, Richard*
@@ -281,21 +282,17 @@ Candlish (1999b: 208)[^candlish-1999b] thinks that intrinsicism and the identity
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-identity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/truth-identity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=truth-identity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/truth-identity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-identity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truth-identity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truth-identity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truth-identity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Candlish, Stewart and Damnjanovic, Nic, “The Identity Theory of Truth”, *The Stanford Encyclopedia of Philosophy* (Spring 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2011/entries/truth-identity/](https://plato.stanford.edu/archives/spr2011/entries/truth-identity/)>. [This was the previous entry on the identity theory of truth in the *Stanford Encyclopedia of Philosophy*—see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-identity).]
-- [Pluralist Theories of Truth](https://iep.utm.edu/plur-tru/), by Douglas Edwards, entry in the *Internet Encyclopedia of Philosophy*.
-- [George Edward Moore (1873–1958)](https://iep.utm.edu/moore/), by Aaron Preston, entry in the *Internet Encyclopedia of Philosophy*.
+* Candlish, Stewart and Damnjanovic, Nic, “The Identity Theory of Truth”, *The Stanford Encyclopedia of Philosophy* (Spring 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2011/entries/truth-identity/](../t/truth-identity.md)>. [This was the previous entry on the identity theory of truth in the *Stanford Encyclopedia of Philosophy*—see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-identity).]
+* [Pluralist Theories of Truth](https://iep.utm.edu/plur-tru/), by Douglas Edwards, entry in the *Internet Encyclopedia of Philosophy*.
+* [George Edward Moore (1873–1958)](https://iep.utm.edu/moore/), by Aaron Preston, entry in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Bradley, Francis Herbert | facts | Frege, Gottlob | Meinong, Alexius | Moore, George Edward | propositions | propositions: structured | Russell, Bertrand | truth: coherence theory of | truth: correspondence theory of | truth: deflationism about | truth: revision theory of | truthmakers | Wittgenstein, Ludwig
+[Bradley, Francis Herbert](../b/bradley.md) | [facts](../f/facts.md) | [Frege, Gottlob](../f/frege.md) | [Meinong, Alexius](../m/meinong.md) | [Moore, George Edward](../m/moore.md) | [propositions](../p/propositions.md) | [propositions: structured](../p/propositions-structured.md) | [Russell, Bertrand](../r/russell.md) | [truth: coherence theory of](../t/truth-coherence.md) | [truth: correspondence theory of](../t/truth-correspondence.md) | [truth: deflationism about](../t/truth-deflationary.md) | [truth: revision theory of](../t/truth-revision.md) | [truthmakers](../t/truthmakers.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ## Notes（原文脚注）
 
@@ -329,7 +326,7 @@ Bradley, Francis Herbert | facts | Frege, Gottlob | Meinong, Alexius | Moore, Ge
 
 Beall in effect gives the answer that we are here considering: “It is identical with the fact *that* *p*” (2000: 129). However, since he thinks he has “dissolved” Candlish’s problem by appeal to the indiscernibility of identicals, Beall is inclined to regard the question as a spurious one and the answer as unnecessary.
 
-[^note-14]: See supplement on the slingshot argument to the entry on facts for discussion and references.
+[^note-14]: See supplement on the slingshot argument to the entry on [facts](../f/facts.md) for discussion and references.
 
 [^note-15]: In defense of a pluralistic approach to propositional individuation, with full discussion and references, see Gaskin 2020: ch. 5.
 

@@ -1,4 +1,5 @@
 # Truthlikeness
+
 **First published Wed Jul 11, 2001; substantive revision Mon Nov 21, 2022**
 
 *Oddie, Graham, Cevolani, Gustavo*
@@ -37,11 +38,11 @@ But it is by no means obvious that all truths about fundamental particles are cl
 
 If this is right, certain falsehoods are closer to the truth than some truths.
 
-Investigations into the concept of truthlikeness only began in earnest in the early nineteen sixties. Why was *truthlikeness* such a latecomer to the philosophical scene? It wasn’t until the latter half of the twentieth century that mainstream philosophers gave up on the Cartesian goal of infallible knowledge. The idea that we are quite possibly, even probably, mistaken in our most cherished beliefs, that they might well be just *false*, was mostly considered tantamount to capitulation to the skeptic. By the middle of the twentieth century, however, it was clear that many of our commonsense beliefs, as well as previous scientific theories, are strictly speaking, false. Further, the increasingly rapid turnover of scientific theories suggested that, far from being certain, they are ever vulnerable to refutation, and typically are eventually refuted and replaced by some new theory. The history of inquiry is one of a parade of refuted theories, replaced by other theories awaiting their turn at the guillotine. (This is the “dismal induction”, see also the entry on realism and theory change in science.)
+Investigations into the concept of truthlikeness only began in earnest in the early nineteen sixties. Why was *truthlikeness* such a latecomer to the philosophical scene? It wasn’t until the latter half of the twentieth century that mainstream philosophers gave up on the Cartesian goal of infallible knowledge. The idea that we are quite possibly, even probably, mistaken in our most cherished beliefs, that they might well be just *false*, was mostly considered tantamount to capitulation to the skeptic. By the middle of the twentieth century, however, it was clear that many of our commonsense beliefs, as well as previous scientific theories, are strictly speaking, false. Further, the increasingly rapid turnover of scientific theories suggested that, far from being certain, they are ever vulnerable to refutation, and typically are eventually refuted and replaced by some new theory. The history of inquiry is one of a parade of refuted theories, replaced by other theories awaiting their turn at the guillotine. (This is the “dismal induction”, see also the entry on [realism and theory change in science](../r/realism-theory-change.md).)
 
 *Realism* holds that the constitutive aim of inquiry is the truth of some matter. *Optimism* holds that the history of inquiry is one of progress with respect to its constitutive aim. But *fallibilism* holds that our theories are false or very likely to be false, and to be replaced by other false theories. To combine these three ideas, we must affirm that some false propositions better realize the goal of truth – are closer to the truth – than others. We are thus stuck with the logical problem of truthlikeness.
 
-While a multitude of apparently different solutions to the problem have been proposed, they can be classified into three main approaches, each with its own heuristic – the *content* approach, the *consequence* approach and the *likeness* approach. Before exploring these possible solutions to the logical problem, it could be useful to dispel a couple of common confusions, since truthlikeness should not be conflated with either epistemic probability or with vagueness. We discuss this latter notion in the supplement [Why truthlikeness is not probability or vagueness](truthlikeness.vagueness.md) (see also the entry on vagueness); as for the former, we shall discuss the difference between (expected) truthlikeness and probability when discussing the epistemological problem (§2).
+While a multitude of apparently different solutions to the problem have been proposed, they can be classified into three main approaches, each with its own heuristic – the *content* approach, the *consequence* approach and the *likeness* approach. Before exploring these possible solutions to the logical problem, it could be useful to dispel a couple of common confusions, since truthlikeness should not be conflated with either epistemic probability or with vagueness. We discuss this latter notion in the supplement [Why truthlikeness is not probability or vagueness](truthlikeness.vagueness.md) (see also the entry on [vagueness](../v/vagueness.md)); as for the former, we shall discuss the difference between (expected) truthlikeness and probability when discussing the epistemological problem (§2).
 
 ### 1.2 The content approach
 
@@ -181,11 +182,7 @@ One objection to Hilpinen’s proposal (like Lewis’s proposal for counterfactu
 
 Examples and counterexamples in Tichý 1974 are exceedingly simple, utilizing the little propositional framework introduced above, with three primitives – $h$ (for the state *hot*), $r$ (for *rainy*) and $w$ (for *windy*). Corresponding to the eight-members of the logical space generated by distributions of truth values through the three basic conditions, there are eight maximal conjunctions (or constituents):
 
-| $w_1$ | $h \amp r \amp w$ |   | $w_5$ | ${\sim}h \amp r \amp w$ |
-| --- | --- | --- | --- | --- |
-| $w_2$ | $h \amp r \amp{\sim}w$ |   | $w_6$ | ${\sim}h \amp r \amp{\sim}w$ |
-| $w_3$ | $h \amp{\sim}r \amp w$ |   | $w_7$ | ${\sim}h \amp{\sim}r \amp w$ |
-| $w_4$ | $h \amp{\sim}r \amp{\sim}w$ |   | $w_8$ | ${\sim}h \amp{\sim}r \amp{\sim}w$ |
+<table> <tbody> <tr> <td>$w_1$</td> <td>$h \amp r \amp w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_5$</td> <td>${\sim}h \amp r \amp w$</td> </tr> <tr> <td>$w_2$</td> <td>$h \amp r \amp{\sim}w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_6$</td> <td>${\sim}h \amp r \amp{\sim}w$</td> </tr> <tr> <td>$w_3$</td> <td>$h \amp{\sim}r \amp w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_7$</td> <td>${\sim}h \amp{\sim}r \amp w$</td> </tr> <tr> <td>$w_4$</td> <td>$h \amp{\sim}r \amp{\sim}w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_8$</td> <td>${\sim}h \amp{\sim}r \amp{\sim}w$</td> </tr> </tbody> </table>
 
 Worlds differ in the distributions of these traits, and a natural, albeit simple, suggestion is to measure the likeness between two worlds by the number of agreements on traits. This is tantamount to taking distance to be measured by the size of the symmetric difference of generating states – the so-called city-block measure. As is well known, this will generate a genuine metric, in particular satisfying the triangular inequality. If $w_1$ is the actual world this immediately induces a system of nested spheres, but one in which the spheres come with numbers attached:
 
@@ -210,7 +207,7 @@ Now that we have numerical distances between worlds, numerical measures of propo
 Suppose that $h \amp r \amp w$ is the whole truth about the weather. Following Hilpinen, we might consider overall distance of a propositions from the truth to be some function of the distances from actuality of two extreme worlds. Let *truth*$(A)$ be the truth value of $A$ in the actual world. Let *min*$(A)$ be the distance from actuality of that world in $A$ closest to the actual world, and *max*$(A)$ be the distance from actuality of that world in $A$ furthest from the actual world. Table 1 display the values of the *min* and *max* functions for some representative propositions.
 
 | $\boldsymbol{A}$ | ***truth*$(\boldsymbol{A})$** | ***min*$(\boldsymbol{A})$** | ***max*$(\boldsymbol{A})$** |
-| --- | --- | --- | --- |
+| ---------------- | ----------------------------- | --------------------------- | --------------------------- |
 | $h \amp r \amp w$ | true | 0 | 0 |
 | $h \amp r$ | true | 0 | 1 |
 | $h \amp r \amp{\sim}$w | false | 1 | 1 |
@@ -230,7 +227,7 @@ But now that we have distances between all worlds, why take only the extreme wor
 A simple measure which does count all worlds is average distance from the actual world. *Average* delivers all of the particular judgements we used above to motivate Hilpinen’s proposal in the first place, and in conjunction with the simple metric on worlds it delivers the following ordering of propositions in our simple framework:
 
 | $\boldsymbol{A}$ | ***truth*$(\boldsymbol{A})$** | ***average*$(\boldsymbol{A})$** |
-| --- | --- | --- |
+| ---------------- | ----------------------------- | ------------------------------- |
 | $h \amp r \amp w$ | true | 0 |
 | $h \amp r$ | true | 0.5 |
 | $h \amp r \amp{\sim}$w | false | 1.0 |
@@ -250,7 +247,7 @@ These judgments may be sufficient to show that *average* is superior to *min-max
 Furthermore *average* has not found universal favor. Notably, there are pairs of true propositions such that *average* deems the stronger of the two to be the further from the truth. According to *average*, the tautology is not the true proposition furthest from the truth. Averaging thus violates the Popperian principle of the value of content for truths, see Table 3 for an example.
 
 | $\boldsymbol{A}$ | ***truth*$(\boldsymbol{A})$** | ***average*$(\boldsymbol{A})$** |
-| --- | --- | --- |
+| ---------------- | ----------------------------- | ------------------------------- |
 | $h \vee{\sim}r \vee w$ | true | 1.4 |
 | $h \vee{\sim}r$ | true | 1.5 |
 | $h \vee{\sim}h$ | true | 1.5 |
@@ -260,7 +257,7 @@ Furthermore *average* has not found universal favor. Notably, there are pairs of
 Let’s then consider other measures, like the *sum* function – the sum of the distances of worlds in the range of a proposition from the actual world (Table 4).
 
 | $\boldsymbol{A}$ | ***truth*$(\boldsymbol{A})$** | ***sum*$(\boldsymbol{A})$** |
-| --- | --- | --- |
+| ---------------- | ----------------------------- | --------------------------- |
 | $h \amp r \amp w$ | true | 0 |
 | $h \amp r$ | true | 1 |
 | $h \amp r \amp{\sim}$w | false | 1 |
@@ -278,7 +275,7 @@ The *sum* function is an interesting measure in its own right. While, like *aver
 Niiniluoto thus proposes, as a measure of distance from the truth, the average of this information factor and Hilpinen’s truth factor: *min-sum-average*. Averaging the more sensitive information factor (*sum*) and the closeness-to-being-true factor (*min*) yields some interesting results (see Table 5).
 
 | $\boldsymbol{A}$ | ***truth*$(\boldsymbol{A})$** | ***min-sum-average*$(\boldsymbol{A})$** |
-| --- | --- | --- |
+| ---------------- | ----------------------------- | --------------------------------------- |
 | $h \amp r \amp w$ | true | 0 |
 | $h \amp r$ | true | 0.5 |
 | $h \amp r \amp{\sim}$w | false | 1 |
@@ -298,7 +295,7 @@ In deciding how to proceed here we confront a methodological problem. The method
 How might reflective equilibrium be employed to help resolve the current dispute? Consider a different space of possibilities, generated by a single magnitude like the number of the planets $(N).$ Suppose that $N$ is in fact 8 and that the further $n$ is from 8, the further the proposition that $N=n$ from the Truth. Consider the three sets of propositions in Table 6. In the left-hand column we have a sequence of false propositions which, intuitively, decrease in truthlikeness while increasing in strength. In the middle column we have a sequence of corresponding true propositions, in each case the strongest true consequence of its false counterpart on the left (Popper’s “truth content”). Again members of this sequence steadily increase in strength. Finally on the right we have another column of falsehoods. These are also steadily increasing in strength, and like the left-hand falsehoods, seem (intuitively) to be decreasing in truthlikeness as well.
 
 | **Falsehood (1)** | **Strongest True Consequence** | **Falsehood (2)** |
-| --- | --- | --- |
+| ----------------- | ------------------------------ | ----------------- |
 | $10 \le N \le 20$ | $N=8$ or $10 \le N \le 20$ | $N=9$ or $10 \le N \le 20$ |
 | $11 \le N \le 20$ | $N=8$ or $11 \le N \le 20$ | $N=9$ or $11 \le N \le 20$ |
 | …… | …… | …… |
@@ -333,12 +330,7 @@ Take our simple weather-framework above. This trafficks in three primitives – 
 
 Now it appears as though we can describe the same sets of weather states in the new $h$-$m$-$a$-ese language based on the above conditions. Table 7 shows the translations of four representative theories between the two languages.
 
-|   | *$h$-$r$-$w$-ese* | *$h$-$m$-$a$-ese* |
-| --- | --- | --- |
-| $T$ | $h \amp r \amp w$ | $h \amp m \amp a$ |
-| $A$ | ${\sim}h \amp r \amp w$ | ${\sim}h \amp{\sim}m \amp{\sim}a$ |
-| $B$ | ${\sim}h \amp{\sim}r \amp w$ | ${\sim}h \amp m \amp{\sim}a$ |
-| $C$ | ${\sim}h \amp{\sim}r \amp{\sim}w$ | ${\sim}h \amp m \amp a$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td><em>$h$-$r$-$w$-ese</em></td> <td><em>$h$-$m$-$a$-ese</em></td> </tr> <tr> <td>$T$</td> <td>$h \amp r \amp w$</td> <td>$h \amp m \amp a$</td> </tr> <tr> <td>$A$</td> <td>${\sim}h \amp r \amp w$</td> <td>${\sim}h \amp{\sim}m \amp{\sim}a$</td> </tr> <tr> <td>$B$</td> <td>${\sim}h \amp{\sim}r \amp w$</td> <td>${\sim}h \amp m \amp{\sim}a$</td> </tr> <tr> <td>$C$</td> <td>${\sim}h \amp{\sim}r \amp{\sim}w$</td> <td>${\sim}h \amp m \amp a$</td> </tr> </tbody> </table>
 
 *Table 7*.
 
@@ -365,10 +357,10 @@ At first blush this response seems somewhat desperate. Haven’t the respective 
 
 Evidently we have two spaces of possibilities, S1 and S2, and the question now arises whether a sentence interpreted over one of these spaces expresses the very same thing as any sentence interpreted over the other. Does $h \amp r \amp w$ express the same thing as $h \amp m \amp a$? $h \amp r \amp w$ expresses (the singleton of) $u_1$ (which is the entity $\langle 1,1,1\rangle$ in S1 or $\langle 1,1,1\rangle_{S1})$ and $h \amp m \amp a$ expresses $v_1$ (the entity $\langle 1,1,1\rangle_{S2}). {\sim}h \amp r \amp w$ expresses $u_2 (\langle 0,1,1\rangle_{S1})$, a point adjacent to that expressed by $h \amp r \amp w$. However ${\sim}h \amp{\sim}m \amp{\sim}a$ expresses $v_8 (\langle 0,0,0\rangle_{S2})$, which is not adjacent to $v_1 (\langle 1,1,1\rangle_{S2})$. So now we can construct a simple proof that the two sentences do not express the same thing.
 
-- $u_1$ is adjacent to $u_2$.
-- $v_1$ is not adjacent to $v_8$.
-- *Therefore*, either $u_1$ is not identical to $v_1$, or $u_2$ is not identical $v_8$.
-- *Therefore*, either $h \amp r \amp w$ and $h \amp m \amp a$ do not express the same proposition, or ${\sim}h \amp r \amp w$ and ${\sim}h \amp{\sim}m \amp{\sim}a$ do not express the same proposition.
+* $u_1$ is adjacent to $u_2$.
+* $v_1$ is not adjacent to $v_8$.
+* *Therefore*, either $u_1$ is not identical to $v_1$, or $u_2$ is not identical $v_8$.
+* *Therefore*, either $h \amp r \amp w$ and $h \amp m \amp a$ do not express the same proposition, or ${\sim}h \amp r \amp w$ and ${\sim}h \amp{\sim}m \amp{\sim}a$ do not express the same proposition.
 
 Thus at least one of the two required intertranslatability claims fails, and $h$-$r$-$w$-ese is not intertranslatable with $h$-$m$-$a$-ese. The important point here is that a space of possibilities already comes with a structure and the points in such a space cannot be individuated without reference to rest of the space and its structure. The identity of a possibility is bound up with its geometrical relations to other possibilities. Different relations, different possibilities. This kind of response has also been endorsed in the very different truth-maker proposal put forward in Fine (2021, 2022)[^fine-2021][^fine-2022].
 
@@ -382,11 +374,11 @@ This may not be an explicit contradiction, but it should be worrying all the sam
 
 ## 2. The Epistemological Problem
 
-The quest to nail down a viable concept of truthlikeness is motivated, at least in part, by fallibilism (§1.1). It is certainly true that a viable notion of distance from the truth renders progress in an inquiry through a succession of false theories at least possible. It is also true that if there is no such viable notion, then truth can be retained as the goal of inquiry only at the cost of making partial progress towards it virtually impossible. But does the mere *possibility* of making progress towards the truth improve our epistemic lot? Some have argued that it doesn’t (see for example Laudan 1977, Cohen 1980, Newton-Smith 1981)[^cohen-1980][^laudan-1977][^newton-smith-1981]. One common argument can be recast in the form of a simple dilemma. Either we can ascertain the truth, or we can’t. If we can ascertain the truth then we do not need a concept of truthlikeness – it is an entirely useless addition to our intellectual repertoire. But if we cannot ascertain the truth, then we cannot ascertain the degree of truthlikeness of our theories either. So again, the concept is useless for all practical purposes. (See the entry on scientific progress, especially §2.4.)
+The quest to nail down a viable concept of truthlikeness is motivated, at least in part, by fallibilism (§1.1). It is certainly true that a viable notion of distance from the truth renders progress in an inquiry through a succession of false theories at least possible. It is also true that if there is no such viable notion, then truth can be retained as the goal of inquiry only at the cost of making partial progress towards it virtually impossible. But does the mere *possibility* of making progress towards the truth improve our epistemic lot? Some have argued that it doesn’t (see for example Laudan 1977, Cohen 1980, Newton-Smith 1981)[^cohen-1980][^laudan-1977][^newton-smith-1981]. One common argument can be recast in the form of a simple dilemma. Either we can ascertain the truth, or we can’t. If we can ascertain the truth then we do not need a concept of truthlikeness – it is an entirely useless addition to our intellectual repertoire. But if we cannot ascertain the truth, then we cannot ascertain the degree of truthlikeness of our theories either. So again, the concept is useless for all practical purposes. (See the entry on [scientific progress](../s/scientific-progress.md), especially §2.4.)
 
 Consider the second horn of this dilemma. Is it true that if we can’t know what the (whole) truth of some matter is, we also cannot ascertain whether or not we are making progress towards it? Suppose you are interested in the truth about the weather tomorrow. Suppose you learn (from a highly reliable source) that it will be hot. Even though you don’t know the *whole* truth about the weather tomorrow, you do know that you have added a truth to your existing corpus of weather beliefs. One does not need to be able to ascertain the whole truth to ascertain some less-encompassing truths. And it seems to follow that you can also know you have made at least some progress towards the whole weather truth.
 
-This rebuttal is too swift. It presupposes that the addition of a new truth $A$ to an existing corpus $K$ guarantees that your revised belief $K$\*$A$ constitutes progress towards the truth. But whether or not $K$\*$A$ is closer to the truth than $K$ depends not only on a theory of truthlikeness but also on a theory of belief revision. (See also the entry on the logic of belief revision.)
+This rebuttal is too swift. It presupposes that the addition of a new truth $A$ to an existing corpus $K$ guarantees that your revised belief $K$\*$A$ constitutes progress towards the truth. But whether or not $K$\*$A$ is closer to the truth than $K$ depends not only on a theory of truthlikeness but also on a theory of belief revision. (See also the entry on the [logic of belief revision](../l/logic-belief-revision.md).)
 
 Let’s consider a simple case. Suppose $A$ is some newly discovered truth, and that $A$ is compatible with $K$. Assume that belief revision in such cases is simply a matter of so-called *expansion* – i.e., conjoining $A$ to $K$. Consider the case in which $K$ also happens to be true. Then any account of truthlikeness that endorses the value of content for truths (e.g. Niiniluoto’s *min-sum-average*) guarantees that $K$\*$A$ is closer to the truth than $K$. That’s a welcome result, but it has rather limited application. Typically one doesn’t know that $K$ is true: so even if one knows that $A$ is true, one cannot use this fact to celebrate progress.
 
@@ -402,7 +394,7 @@ Similarly, suppose we don’t and perhaps cannot know which constituent is in fa
 
 $$ \mathbf{E}TL(A\mid e) = \sum_i TL(A\mid C_i)\times P(C_i \mid e). $$
 
-Clearly, the expected degree of truthlikeness of a proposition $is$ epistemically accessible, and it can serve as our best empirical estimate of the objective degree of truthlikeness. Progress occurs in an inquiry when actual truthlikeness increases. And apparent progress occurs when the expected degree of truthlikeness increases. (See the entry on scientific progress, §2.5.) This notion of expected truthlikeness is comparable to, but sharply different from, that of epistemic probability: the supplement on [Expected Truthlikeness](truthlikeness.expected-truthlikeness.md) discusses some instructive differences between the two concepts.
+Clearly, the expected degree of truthlikeness of a proposition $is$ epistemically accessible, and it can serve as our best empirical estimate of the objective degree of truthlikeness. Progress occurs in an inquiry when actual truthlikeness increases. And apparent progress occurs when the expected degree of truthlikeness increases. (See the entry on [scientific progress](../s/scientific-progress.md), §2.5.) This notion of expected truthlikeness is comparable to, but sharply different from, that of epistemic probability: the supplement on [Expected Truthlikeness](truthlikeness.expected-truthlikeness.md) discusses some instructive differences between the two concepts.
 
 With this proposal, Niiniluoto also made a connection with the application of decision theory to epistemology. Decision theory is an account of what it is rational to do in light of one’s beliefs and desires. One’s goal, it is assumed, is to maximize utility. But given that one does not have perfect information about the state of the world, one cannot know for sure how to accomplish that. Given uncertainty, the rule to maximize utility or value cannot be applied in normal circumstances. So under conditions of uncertainty, what it is rational to do, according to the theory, is to maximize *subjective expected utility*. Starting with Hempel’s classic 1960 essay, epistemologists conjectured that decision-theoretic tools might be applied to the problem of theory *acceptance* – which hypothesis it is rational to accept on the basis of the total available evidence to hand. But, as Hempel argued, the values or utilities involved in a decision to accept a hypothesis cannot be simply regular practical values. These are typically thought to be generated by one’s desires for various states of affairs to obtain in the world. But the fact that one would very much like a certain favored hypothesis to be true does not increase the cognitive value of accepting that hypothesis.
 
@@ -430,12 +422,12 @@ David Miller notes the following serious limitation of the Ramsey-Good value-of-
 
 There are some things that we think are worth knowing about, the knowledge of which would not change the expected value of any action that one might be contemplating performing. We spent billions of dollars conducting an elaborate experiment to determine whether the Higgs boson exists, and the results were promising enough that Higgs was awarded the Nobel Prize for his prediction. The discovery may also yield practical benefits, but it is the *cognitive* change it induces that makes it worthwhile. It is valuable simply for what it did to our credal state – not just our credence in the existence of the Higgs, but our overall credal state. We may of course be wrong about the Higgs – the results might be misleading – but from our new epistemic viewpoint it certainly appears to us that we have made cognitive gains. We have a little bit more evidence for the truth, or at least the truthlikeness, of the standard model.
 
-What we need, it seems, is an account of pure cognitive value, one that embodies the idea that getting at the truth is itself valuable whatever its practical benefits. As noted this possibility was first explicitly raised by Hempel, and developed in various difference ways in the 1960s and 1970s by Levi (1967)[^levi-1967] and Hilpinen (1968)[^hilpinen-1968], amongst others. (For recent developments see the entry epistemic utility arguments for probabilism, §6.)
+What we need, it seems, is an account of pure cognitive value, one that embodies the idea that getting at the truth is itself valuable whatever its practical benefits. As noted this possibility was first explicitly raised by Hempel, and developed in various difference ways in the 1960s and 1970s by Levi (1967)[^levi-1967] and Hilpinen (1968)[^hilpinen-1968], amongst others. (For recent developments see the entry [epistemic utility arguments for probabilism](../e/epistemic-utility.md), §6.)
 
 We could take the cognitive value of believing a single proposition $A$ to be positive when $A$ is true and negative when $A$ is false. But acknowledging that belief comes in degrees, the idea might be that the stronger one’s belief in a truth (or of one’s disbelief in a falsehood), the greater the cognitive value. Let $V$ be the characteristic function of answers, both complete and partial, to the question $\{C_1, C_2 , \ldots ,C_n , \ldots \}$. That is to say, where $A$ is equivalent to some disjunction of complete answers:
 
-- $V_i (A) = 1$ if $A$ is entailed by the complete answer $C_i$ (i.e $A$ is true according to $C_i)$;
-- $V_i (A) = 0$ if the negation of $A$ is entailed by the complete answer $C_i$ (i.e., $A$ is false according to $C_i)$.
+* $V_i (A) = 1$ if $A$ is entailed by the complete answer $C_i$ (i.e $A$ is true according to $C_i)$;
+* $V_i (A) = 0$ if the negation of $A$ is entailed by the complete answer $C_i$ (i.e., $A$ is false according to $C_i)$.
 
 Then the simple view is that the cognitive value of believing $A$ to degree $P(A)$ (where $C_i$ is the complete true answer) is greater the closer $P(A)$ is to the actual value of $V_i (A)$– that is, the smaller $|V_i (A)-P(A)|$ is. Variants of this idea have been endorsed, for example by Horwich (1982, 127–9)[^horwich-1982], and Goldman (1999)[^goldman-1999], who calls this “veristic value”.
 
@@ -461,7 +453,7 @@ Since there are many different measures that reflect the basic idea of the value
 
 $$ CV_i(P) = \sum_A -\lambda_A [(V_i (A) - P(A))^2]. $$
 
-Giving equal weight to all propositions $(\lambda_A =$ some non-zero constant $c$ for all $A)$, this is equivalent to the *Brier* measure (see the entry on epistemic utility arguments for probabilism, §6). Given the *λ*–weightings can vary, there is considerable flexibility in the family of admissible measures.
+Giving equal weight to all propositions $(\lambda_A =$ some non-zero constant $c$ for all $A)$, this is equivalent to the *Brier* measure (see the entry on [epistemic utility arguments for probabilism](../e/epistemic-utility.md), §6). Given the *λ*–weightings can vary, there is considerable flexibility in the family of admissible measures.
 
 Our main interest here is whether any of these so-called *scoring rules* (rules which score the overall accuracy of a credal state) might constitute an acceptable measure of the cognitive value of a credal state.
 
@@ -509,11 +501,7 @@ There are a number of approaches to the logical problem of truthlikeness but, un
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truthlikeness). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/truthlikeness/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=truthlikeness&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/truthlikeness/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truthlikeness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truthlikeness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truthlikeness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truthlikeness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -521,7 +509,7 @@ There are a number of approaches to the logical problem of truthlikeness but, un
 
 ## Related Entries
 
-epistemic utility arguments for epistemic norms | logic: of belief revision | Popper, Karl | properties | realism: and theory change in science | scientific progress | truth
+[epistemic utility arguments for epistemic norms](../e/epistemic-utility.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [Popper, Karl](../p/popper.md) | [properties](../p/properties.md) | [realism: and theory change in science](../r/realism-theory-change.md) | [scientific progress](../s/scientific-progress.md) | [truth](../t/truth.md)
 
 [^aronson-1995]: Aronson, J., Harré, R., and Way, E.C., 1995, *Realism Rescued: How Scientific Progress is Possible*, Chicago: Open Court.
 

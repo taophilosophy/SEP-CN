@@ -1,4 +1,5 @@
 # Bernardino Telesio
+
 **First published Mon Aug 30, 2004; substantive revision Wed Jan 4, 2023**
 
 *Boenke, Michaela*
@@ -79,20 +80,16 @@ Nonetheless, the few pages which Telesio dedicated to the immortal soul do not o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=telesio). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/telesio/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=telesio&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/telesio/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=telesio" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/telesio/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=telesio&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/telesio/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Telesio](http://galileo.rice.edu/Catalog/NewFiles/telesio.html), in the Catalog of the Scientific Community, Galileo project, maintained by Albert Van Helden and Elizabeth Burr (Rice University)
-- [Bernardino Telesio](https://iep.utm.edu/telesio/) (1509–1588), entry by Emilio Sergio in *The Internet Encyclopedia of Philosophy*.
+* [Telesio](http://galileo.rice.edu/Catalog/NewFiles/telesio.html), in the Catalog of the Scientific Community, Galileo project, maintained by Albert Van Helden and Elizabeth Burr (Rice University)
+* [Bernardino Telesio](https://iep.utm.edu/telesio/) (1509–1588), entry by Emilio Sergio in *The Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Aristotle, General Topics: metaphysics | Aristotle, General Topics: psychology | Bacon, Francis | Bruno, Giordano | Campanella, Tommaso | Cardano, Girolamo [Geronimo] | Descartes, René | Galen | Gassendi, Pierre | Patrizi, Francesco | Plato: ethics | soul, ancient theories of | Stoicism
+[Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Bacon, Francis](../f/francis-bacon.md) | [Bruno, Giordano](../b/bruno.md) | [Campanella, Tommaso](../c/campanella.md) | [Cardano, Girolamo \[Geronimo\]](../c/cardano.md) | [Descartes, René](../d/descartes.md) | [Galen](../g/galen.md) | [Gassendi, Pierre](../g/gassendi.md) | [Patrizi, Francesco](../p/patrizi.md) | [Plato: ethics](../p/plato-ethics.md) | [soul, ancient theories of](../a/ancient-soul.md) | [Stoicism](../s/stoicism.md)
 
 [^de-nd]: *De natura iuxta propria principia liber primus et secundus*. Romae, apud Antonium Bladum, 1565.
 
@@ -202,7 +199,7 @@ Aristotle, General Topics: metaphysics | Aristotle, General Topics: psychology |
 
 [^ebbersmeyer-2013]: –––, 2013, “Do Humans Feel Differently”, in *The Animal Soul and the Human Mind*, Cecilia Muratori (ed.), Pisa-Roma: Fabrizio Serra Editore, pp. 97–111.
 
-[^ernst-2014]: Ernst, Germana, 2014, “Tommaso Campanella”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/campanella/](https://plato.stanford.edu/archives/fall2014/entries/campanella/)>.
+[^ernst-2014]: Ernst, Germana, 2014, “Tommaso Campanella”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/campanella/](../c/campanella.md)>.
 
 [^fiorentino-1872]: Fiorentino, Francesco, 1872–74, *Bernardino Telesio, ossia studi su l’idea della natura nel Risorgimento italiano*, 2 vols, Firenze: Successori le Monnier; reprinted with an introduction and bibliographic notes in Roberto Bondí (ed.), Cosenza: Pellegrini, 2018.
 

@@ -1,4 +1,5 @@
 # Time
+
 **First published Mon Nov 25, 2002; substantive revision Thu Dec 4, 2025**
 
 *Emery, Nina, Markosian, Ned, Sullivan, Meghan*
@@ -53,7 +54,7 @@ The tensed proposition will no longer be true when Sullivan finishes her lunch. 
 
 Some philosophers argue that only the latter, eternally true kind of proposition could make sense of how we use propositions to reason over time. We need propositions to have stable truth values if we are to use them as the contents of thoughts and communication. Other philosophers—particularly those who believe that reality itself changes over time—think that tensed propositions are needed to accurately reason about the world. We’ll return to these issues in Section 4 and Section 5.
 
-**Suggestions for Further Reading:** Aristotle, *De Interpretatione*, Ch. 9; Barnes and Cameron 2009; Boethius, *The Consolation of Philosophy*, Book V; Briggs and Forbes 2012; Crisp 2007; Evans 1985; Lewis 1986; MacFarlane 2003; Markosian 1995; McCall 1994; Miller 2005; Richard 1981; Sullivan 2014; Taylor 1992; Todd 2021; Torre 2011; Van Inwagen 1983. This encyclopedia also contains entries on fatalism, on foreknowledge and free will, on future contingents, and on Medieval theories of future contingents.
+**Suggestions for Further Reading:** Aristotle, *De Interpretatione*, Ch. 9; Barnes and Cameron 2009; Boethius, *The Consolation of Philosophy*, Book V; Briggs and Forbes 2012; Crisp 2007; Evans 1985; Lewis 1986; MacFarlane 2003; Markosian 1995; McCall 1994; Miller 2005; Richard 1981; Sullivan 2014; Taylor 1992; Todd 2021; Torre 2011; Van Inwagen 1983. This encyclopedia also contains entries on [fatalism](../f/fatalism.md), on [foreknowledge and free will](../f/free-will-foreknowledge.md), on [future contingents](../f/future-contingents.md), and on [Medieval theories of future contingents](../m/medieval-futcont.md).
 
 ## 2. Reductionism and Platonism with Respect to Time
 
@@ -67,13 +68,13 @@ Another way to present this distinction is to say that those like Plato and Newt
 
 These views about time are closely connected to views about space and about motion. Most obviously, these views about time have straightforward spatial analogues—one may be a substantivalist about space (and thus endorse the existence of absolute space in addition to spatial relations between things), or one may be a relationist about space (and thus deny the existence of absolute space). Substantivalism and relationism about time have traditionally been taken to stand or fall with their spatial counterparts. In addition, the choice between substantivalism and relationism about space and time has consequences for your theory of motion. If you are a relationist about space and time then you must also be a relationist about motion: all motion is motion relative to something. If you are a substantivalist about space and time, you will endorse, in addition to relative motion, the notion of absolute motion, where absolute motion is motion relative to absolute space and time. If you are a substantivalist, in addition to facts about whether and how fast a train car is moving relative to the track, whether and how fast it is moving relative to the cars, and so on, there will also be a fact about whether and how fast the train car is really moving—whether and how fast it is moving relative to absolute space and time.
 
-Why would someone endorse the existence of absolute time? One reason is that the empty container metaphor has a lot of intuitive appeal. Another reason is that some philosophers have thought that there must be such a thing as absolute motion—as opposed to merely relative motion—in order to explain certain physical phenomena, like the forces felt during acceleration. Newton had an especially famous argument along these lines involving a spinning bucket of water—the entry on Newton’s views on space, time, and motion has a careful discussion of this argument. (The status of substantivalism in more contemporary physics is nuanced, with some philosophers of physics thinking that general relativity requires a clear commitment to substantivalism, and others arguing, via what is sometimes called “the hole argument” that such a commitment leads to unpalatable consequences. Why would someone deny the existence of absolute time? Some relationists have put forward arguments that are supposed to show that absolute space and time are philosophically problematic in some important way. Perhaps most famously, Leibniz argued that the existence of absolute space or time would lead to violations of the principle of sufficient reason and violations of the identity of indiscernibles.
+Why would someone endorse the existence of absolute time? One reason is that the empty container metaphor has a lot of intuitive appeal. Another reason is that some philosophers have thought that there must be such a thing as absolute motion—as opposed to merely relative motion—in order to explain certain physical phenomena, like the forces felt during acceleration. Newton had an especially famous argument along these lines involving a spinning bucket of water—the entry on Newton’s views on space, time[, and motion](../n/newton-stm.md) has a careful discussion of this argument. (The status of substantivalism in more contemporary physics is nuanced, with some philosophers of physics thinking that general relativity requires a clear commitment to substantivalism, and others arguing, via what is sometimes called “the hole argument” that such a commitment leads to unpalatable consequences. Why would someone deny the existence of absolute time? Some relationists have put forward arguments that are supposed to show that absolute space and time are philosophically problematic in some important way. Perhaps most famously, Leibniz argued that the existence of absolute space or time would lead to violations of the principle of sufficient reason and violations of the identity of indiscernibles.
 
 In order to see why, consider two ways of describing the way things could be. On the one hand, everything is as it actually is. On the other, every event happens one second later than it actually does, but is otherwise exactly the same. If there is such a thing as absolute time then these two descriptions would pick out distinct possible worlds. But this, Leibniz claimed, would violate the principle of sufficient reason. Given that the actual world and the one-second-late world are exactly the same except for where things are located in absolute time, there could not (at least according to Leibniz) be any reason why one exists rather than the other. Moreover, Leibniz claimed, the actual world and the one-second-late world are indistinguishable; so if they were in fact distinct possible worlds, that would violate the principle that if two things are indistinguishable, then they are identical.
 
 Leibniz’s arguments are examples of arguments that attempt to identify something philosophically problematic with absolute time and space. Perhaps more generally, many philosophers have been moved by the idea that even if absolute time and space are not problematic in a way that makes them unacceptable, they are still the kinds of things that we should do without if we can. This kind of attitude can be motivated by a straightforward kind of parsimony—we should always make do with the fewest types of entities possible. Or it can be motivated by a more specific worry about the nature of absolute space and time. You might, for instance, be especially loath to admit unobservable entities into your ontology—you are willing to admit them if you must, but you would rather eliminate them wherever possible. As absolute space and time are unobservable, someone who endorses this attitude will be inclined to think there are no such things.
 
-**Suggestions for Further Reading**: Alexander 1956; Ariew 2000; Arntzenius 2012; Coope 2001; Dasgupta 2015; Mitchell 1993; Newton, *Philosophical Writings*; Newton-Smith 1980; Pooley 2013; Shoemaker 1969, Teitel 2022. See the above-mentioned entry on Newton’s view of space, time, and motion as well as the entries on Leibniz’s philosophy of physics, classical theories of absolute and relational space and motion, post-Newtonian theories of absolute and relational space and motion, and the hole argument.
+**Suggestions for Further Reading**: Alexander 1956; Ariew 2000; Arntzenius 2012; Coope 2001; Dasgupta 2015; Mitchell 1993; Newton, *Philosophical Writings*; Newton-Smith 1980; Pooley 2013; Shoemaker 1969, Teitel 2022. See the above-mentioned entry on [Newton’s view of space, time, and motion](../n/newton-stm.md) as well as the entries on [Leibniz’s philosophy of physics](../l/leibniz-physics.md), [classical theories of absolute and relational space and motion](../s/spacetime-theories-classical.md), [post-Newtonian theories of absolute and relational space and motion](../s/spacetime-theories.md), and the [hole argument.](../s/spacetime-holearg.md)
 
 ## 3. The Topology of Time
 
@@ -91,7 +92,7 @@ It is also worth asking whether time must be represented by a single line. Perha
 
 Finally, we can also wonder whether one of the two directions of time is in some way privileged, in a way that makes time itself asymmetrical. Perhaps most obviously, we can wonder whether the distinction between earlier and later events is fundamental, giving rise to a so-called arrow of time that points from past to the future. This question interacts in important ways with physics, since the most obvious way to avoid a fundamental arrow of time is to reduce earlier and later relations to relations between states of lower and higher entropy. We say more about this last option in particular in the section on time and physics.
 
-**Suggestions for Further Reading:** (1) On the beginning and end of time: Aristotle, *Physics*, Bk. VIII; Kant, *The Critique of Pure Reason* (especially pp. 75ff); Newton-Smith 1980, Ch. V. (2) On the linearity of time: Newton-Smith 1980, Ch. III; Swinburne 1966, 1968. And a more nuanced cultural and historical understanding thereof: Burkhart 2025, Gorham 2012, Thomas 2023 and 2025, and Whyte 2021. (3) On the direction of time: Farr 2020, Fernandes 2022, Price 1994, 1996; Savitt 1995; and Sklar 1974. (4) On all of these topics: Newton-Smith 1980. This encyclopedia contains an article on branching time.
+**Suggestions for Further Reading:** (1) On the beginning and end of time: Aristotle, *Physics*, Bk. VIII; Kant, *The Critique of Pure Reason* (especially pp. 75ff); Newton-Smith 1980, Ch. V. (2) On the linearity of time: Newton-Smith 1980, Ch. III; Swinburne 1966, 1968. And a more nuanced cultural and historical understanding thereof: Burkhart 2025, Gorham 2012, Thomas 2023 and 2025, and Whyte 2021. (3) On the direction of time: Farr 2020, Fernandes 2022, Price 1994, 1996; Savitt 1995; and Sklar 1974. (4) On all of these topics: Newton-Smith 1980. This encyclopedia contains an article on [branching time.](../b/branching-time.md)
 
 ## 4. McTaggart’s Argument
 
@@ -107,7 +108,7 @@ One response to this argument that McTaggart anticipates involves claiming that 
 
 McTaggart’s argument has had staying power because it organizes crucial debates about the metaphysics of temporal passage, because it hints at how those debates connect to further debates about where evidence for the time series and the nature of change come from, and because the difference between A-theoretic and B-theoretic approaches to the debate has continued in the intervening century.
 
-**Suggestions for Further Reading:** Bradley 1893; Dyke 2002; Ingthorsson 2016; McTaggart 1908; Mellor 1998; Oakeley 1930; Prior 1967, 1968, Thomas 2015. See also the entry on McTaggart.
+**Suggestions for Further Reading:** Bradley 1893; Dyke 2002; Ingthorsson 2016; McTaggart 1908; Mellor 1998; Oakeley 1930; Prior 1967, 1968, Thomas 2015. See also the entry on [McTaggart](../m/mctaggart.md).
 
 ## 5. The A-Theory and the B-Theory
 
@@ -147,7 +148,7 @@ A third problem for the presentist has to do with the very plausible principle t
 
 Finally, the presentist, in virtue of being an A-theorist, must deal with the arguments against the A-theory that were mentioned above, including especially the worry that the A-theory is incompatible with special relativity. We will discuss these physics-based objections below.
 
-**Suggestions for Further Reading:** Adams 1986; Bourne 2006; Bigelow 1996; Correia and Rosenkrantz 2018; Emery 2020; Hinchliff 1996; Ingram 2016 and 2018 Keller and Nelson 2001; Markosian 2004, 2013; McCall 1994; Rini and Cresswell 2012; Sider 1999, 2001; Sullivan 2012b; Tooley 1997; Zimmerman 1996, 1998. See also the entry on presentism.
+**Suggestions for Further Reading:** Adams 1986; Bourne 2006; Bigelow 1996; Correia and Rosenkrantz 2018; Emery 2020; Hinchliff 1996; Ingram 2016 and 2018 Keller and Nelson 2001; Markosian 2004, 2013; McCall 1994; Rini and Cresswell 2012; Sider 1999, 2001; Sullivan 2012b; Tooley 1997; Zimmerman 1996, 1998. See also the entry on [presentism](../p/presentism.md).
 
 ## 7. Three-Dimensionalism and Four-Dimensionalism
 
@@ -187,7 +188,7 @@ The alternative to the tensed conception of semantics is *the tenseless concepti
 
 Consideration of Lewis’s argument from temporary intrinsics has shown that a three-dimensionalist should probably endorse the tensed conception of semantics, in order to account for changing truths about the world and its objects. And once we have seen this, it also becomes clear that A-theorists, presentists, and proponents of the growing block theory all have similar reasons for adopting the tensed conception of semantics. For the A-theorist is committed to there being changing truths about which times and events are future, which are present, and which are past; and presentists and growing block theorists are both committed to there being changing truths about what exists.
 
-**Suggestions for Further Reading:** Baron et. al. 2024; Hawley 2004 [2020]; Lewis 1986; Sider 2001; Thomson 1983; van Inwagen 1990. See also the entry on temporal parts.
+**Suggestions for Further Reading:** Baron et. al. 2024; Hawley 2004 [2020]; Lewis 1986; Sider 2001; Thomson 1983; van Inwagen 1990. See also the entry on [temporal parts](../t/temporal-parts.md).
 
 ## 8. The Dynamic and the Static Theory
 
@@ -310,21 +311,21 @@ The philosophy of time is an expansive topic that includes many historical philo
 
 ### 13.1 The History of Philosophy of Time
 
-Significant figures in the history of philosophy of time that were not discussed at length above include Parmenides, Zeno, Plato, Sextus Empiricus, Augustine of Hippo, Avicenna, Kant, Husserl, Heidegger, Whitehead and Henri Bergson.
+Significant figures in the history of philosophy of time that were not discussed at length above include Parmenides, Zeno, Plato, Sextus Empiricus, Augustine of Hippo, Avicenna, Kant, Husserl, Heidegger, Whitehead and [Henri Bergson](../b/bergson.md).
 
-Recent work on the history of philosophy has uncovered a range of female philosophers who were important in their own time but have been largely forgotten from the contemporary canon. Among these figures are several who worked on philosophy of time, including Émilie du Châtelet, Anne Conway, Margaret Cavendish and Hilda Oakeley (whose work is included in the suggested readings on McTaggart’s argument). We expect ongoing work in the area to reveal additional important figures who belong on this list.
+Recent work on the history of philosophy has uncovered a range of female philosophers who were important in their own time but have been largely forgotten from the contemporary canon. Among these figures are several who worked on philosophy of time, including [Émilie du Châtelet](../e/emilie-du-chatelet.md), [Anne Conway](../c/conway.md), [Margaret Cavendish](../m/margaret-cavendish.md) and Hilda Oakeley (whose work is included in the suggested readings on McTaggart’s argument). We expect ongoing work in the area to reveal additional important figures who belong on this list.
 
 ### 13.2 Non-Western Philosophy of Time
 
-This entry largely focuses on time as discussed in the Western philosophical tradition. There are numerous important, alternative ways of approaching questions about time. There is already a robust connected literature on Mahāyāna Buddhism, especially the work of Nagarjuna, and the Japanese Zen Buddhist tradition, wherein the work of Dōgen is particularly prominent. This is another area where the reader should expect ongoing work to change the field significantly in years to come.
+This entry largely focuses on time as discussed in the Western philosophical tradition. There are numerous important, alternative ways of approaching questions about time. There is already a robust connected literature on Mahāyāna Buddhism, especially the work of [Nagarjuna](../n/nagarjuna.md), and the [Japanese Zen Buddhist tradition](../j/japanese-zen.md), wherein the work of Dōgen is particularly prominent. This is another area where the reader should expect ongoing work to change the field significantly in years to come.
 
 ### 13.3 Temporal Experience
 
-This entry does not discuss the consciousness, perception, experience, or phenomenology of time. A historical overview and general presentation of the various views is available in the entry on temporal consciousness. For those interested specifically in phenomenological views, see the entries on Husserl (Section 6), and Heidegger (Section 2: Being and Time).
+This entry does not discuss the consciousness, perception, experience, or phenomenology of time. A historical overview and general presentation of the various views is available in the entry on [temporal consciousness](../c/consciousness-temporal.md). For those interested specifically in phenomenological views, see the entries on [Husserl](../h/husserl.md) (Section 6), and [Heidegger](../h/heidegger.md) (Section 2: Being and Time).
 
 ### 13.4 Temporal Logic
 
-Finally this entry does not discuss temporal logic in any detail. Interested readers should investigate both the entry just linked as well as the entry on A. N. Prior.
+Finally this entry does not discuss [temporal logic](../l/logic-temporal.md) in any detail. Interested readers should investigate both the entry just linked as well as the entry on [A. N. Prior](../p/prior.md).
 
 ## References（引用注释）
 
@@ -332,25 +333,21 @@ Finally this entry does not discuss temporal logic in any detail. Interested rea
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/time/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=time&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/time/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/time/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=time&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/time/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [A.N. Prior: The Founding Father of Temporal Logic](https://www.prior.aau.dk/), a web site devoted to the study of Arthur Norman Prior (the founder of tense logic), at the Danish Centre for Philosophy and Science Studies
-- [The Centre for Time](https://www.sydney.edu.au/arts/our-research/centres-institutes-and-groups/centre-for-time.html) at the Department of Philosophy, University of Sydney.
-- [Eternalism](https://en.wikipedia.org/wiki/Eternalism_%28philosophy_of_time%29), entry in *Wikipedia*
-- [Philosophy of space and time](https://en.wikipedia.org/wiki/Philosophy_of_space_and_time), entry in *Wikipedia*
-- [Philosophical presentism](https://en.wikipedia.org/wiki/Presentism_%28philosophy_of_time%29), entry in *Wikipedia*
-- [Time](https://en.wikipedia.org/wiki/Time), entry in *Wikipedia*
-- [Time Travel](https://www.iep.utm.edu/t/timetrav.htm), entry in the *Internet Encyclopedia of Philosophy*
+* [A.N. Prior: The Founding Father of Temporal Logic](https://www.prior.aau.dk/), a web site devoted to the study of Arthur Norman Prior (the founder of tense logic), at the Danish Centre for Philosophy and Science Studies
+* [The Centre for Time](https://www.sydney.edu.au/arts/our-research/centres-institutes-and-groups/centre-for-time.html) at the Department of Philosophy, University of Sydney.
+* [Eternalism](https://en.wikipedia.org/wiki/Eternalism_%28philosophy_of_time%29), entry in *Wikipedia*
+* [Philosophy of space and time](https://en.wikipedia.org/wiki/Philosophy_of_space_and_time), entry in *Wikipedia*
+* [Philosophical presentism](https://en.wikipedia.org/wiki/Presentism_%28philosophy_of_time%29), entry in *Wikipedia*
+* [Time](https://en.wikipedia.org/wiki/Time), entry in *Wikipedia*
+* [Time Travel](https://www.iep.utm.edu/t/timetrav.htm), entry in the *Internet Encyclopedia of Philosophy*
 
 ## Related Entries
 
-causation: backward | consciousness: temporal | fatalism | future contingents: medieval theories of | Heidegger, Martin | Husserl, Edmund | indexicals | logic: temporal | McTaggart, John M. E. | Newton, Isaac: views on space, time, and motion | presentism | Prior, Arthur | propositions: singular | quantum theory: quantum gravity | space and time: absolute and relational space and motion, post-Newtonian theories | space and time: being and becoming in modern physics | space and time: conventionality of simultaneity | temporal parts | time: thermodynamic asymmetry in | time travel | time travel: and modern physics | Zeno of Elea: Zeno’s paradoxes
+[causation: backward](../c/causation-backwards.md) | [consciousness: temporal](../c/consciousness-temporal.md) | [fatalism](../f/fatalism.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [Heidegger, Martin](../h/heidegger.md) | [Husserl, Edmund](../h/husserl.md) | [indexicals](../i/indexicals.md) | [logic: temporal](../l/logic-temporal.md) | [McTaggart, John M. E.](../m/mctaggart.md) | [Newton, Isaac: views on space, time, and motion](../n/newton-stm.md) | [presentism](../p/presentism.md) | [Prior, Arthur](../p/prior.md) | [propositions: singular](../p/propositions-singular.md) | [quantum theory: quantum gravity](../q/quantum-gravity.md) | [space and time: absolute and relational space and motion, post-Newtonian theories](../s/spacetime-theories.md) | [space and time: being and becoming in modern physics](../s/spacetime-bebecome.md) | [space and time: conventionality of simultaneity](../s/spacetime-convensimul.md) | [temporal parts](../t/temporal-parts.md) | [time: thermodynamic asymmetry in](../t/time-thermo.md) | [time travel](../t/time-travel.md) | [time travel: and modern physics](../t/time-travel-phys.md) | [Zeno of Elea: Zeno’s paradoxes](../p/paradox-zeno.md)
 
 [^adams-1986]: Adams, Robert Merrihew, 1986, “Time and Thisness”, *Midwest Studies in Philosophy*, 11: 315–329. doi:10.1111/j.1475-4975.1986.tb00501.x
 
@@ -366,7 +363,7 @@ causation: backward | consciousness: temporal | fatalism | future contingents: m
 
 [^arntzenius-2012]: Arntzenius, Frank, 2012, *Space, Time, and Stuff*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199696604.001.0001
 
-[^baker-2004]: Baker, Alan, 2004 [2016], “Simplicity”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/simplicity/](https://plato.stanford.edu/archives/win2016/entries/simplicity/)>.
+[^baker-2004]: Baker, Alan, 2004 [2016], “Simplicity”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/simplicity/](../s/simplicity.md)>.
 
 [^baron-2024]: Baron, Samuel and Andrew J. Latham, Jordan Veng Oh & Kristie Miller, 2024, “Is Endurantism the Folk Friendly View of Persistence?” *Philosophical Studies,* 181: 2605–2638.
 
@@ -376,7 +373,7 @@ causation: backward | consciousness: temporal | fatalism | future contingents: m
 
 [^bernstein-2017]: –––, 2017, “Time Travel and the Movable Present”, in *Being, Freedom, and Method*, John A. Keller (ed.), Oxford: Oxford University Press, 80–92. doi:10.1093/acprof:oso/9780198715702.003.0005
 
-[^beyer-2003]: Beyer, Christian, 2003 [2018] “Edmund Husserl”, *The Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/husserl/](https://plato.stanford.edu/archives/sum2018/entries/husserl/)>.
+[^beyer-2003]: Beyer, Christian, 2003 [2018] “Edmund Husserl”, *The Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/husserl/](../h/husserl.md)>.
 
 [^bigelow-1996]: Bigelow, John, 1996, “Presentism and Properties”, *Philosophical Perspectives*, 10: 35–52. doi:10.2307/2216235
 
@@ -400,7 +397,7 @@ causation: backward | consciousness: temporal | fatalism | future contingents: m
 
 [^crisp-2007]: Crisp, Thomas M., 2007, “Presentism and The Grounding Objection”, *Noûs*, 41(1): 90–109. doi:10.1111/j.1468-0068.2007.00639.x
 
-[^dainton-2010]: Dainton, Barry, 2010 [2018], “Temporal Consciousness”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/win2018/entries/consciousness-temporal/](https://plato.stanford.edu/archives/win2018/entries/consciousness-temporal/)>.
+[^dainton-2010]: Dainton, Barry, 2010 [2018], “Temporal Consciousness”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/win2018/entries/consciousness-temporal/](../c/consciousness-temporal.md)>.
 
 [^dasgupta-2015]: Dasgupta, Shamik, 2015, “Substantivalism vs Relationalism About Space in Classical Physics”, *Philosophy Compass*, 10 (9): 601–624.
 
@@ -440,7 +437,7 @@ causation: backward | consciousness: temporal | fatalism | future contingents: m
 
 [^hawley-2001]: Hawley, Katherine, 2001, *How Things Persist*, Oxford: Oxford University Press.
 
-[^hawley-2004]: –––, 2004 [2020], “Temporal Parts”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/temporal-parts/](https://plato.stanford.edu/archives/sum2020/entries/temporal-parts/)>.
+[^hawley-2004]: –––, 2004 [2020], “Temporal Parts”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/temporal-parts/](../t/temporal-parts.md)>.
 
 [^healey-2002]: Healey, Richard, 2002, “Can Physics Coherently Deny the Reality of Time?”, *Royal Institute of Philosophy Supplement*, 50: 293–316. doi:10.1017/S1358246100010614
 
@@ -462,7 +459,7 @@ causation: backward | consciousness: temporal | fatalism | future contingents: m
 
 [^le-1998]: Le Poidevin, Robin (ed.), 1998, *Questions of Time and Tense*, Oxford: Oxford University Press.
 
-[^le-2000]: –––, 2000 [2019], “The Experience and Perception of Time”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/time-experience/](https://plato.stanford.edu/archives/sum2019/entries/time-experience/)>.
+[^le-2000]: –––, 2000 [2019], “The Experience and Perception of Time”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/time-experience/](../t/time-experience.md)>.
 
 [^le-1993]: Le Poidevin, Robin and Murray McBeath (eds.), 1993, *The Philosophy of Time*, Oxford: Oxford University Press.
 
@@ -544,7 +541,7 @@ causation: backward | consciousness: temporal | fatalism | future contingents: m
 
 [^rovelli-2017]: Rovelli, Carlo, 2017, *Reality is Not What It Seems: The Journey to Quantum Gravity*, New York: Riverhead Books.
 
-[^rynasiewicz-2004]: Rynasiewicz, Robert, 2004 [2014], “Newton’s Views on Space, Time, and Motion”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/newton-stm/](https://plato.stanford.edu/archives/sum2014/entries/newton-stm/)>.
+[^rynasiewicz-2004]: Rynasiewicz, Robert, 2004 [2014], “Newton’s Views on Space, Time, and Motion”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/newton-stm/](../n/newton-stm.md)>.
 
 [^savitt-1995]: Savitt, Steven F. (ed.), 1995, *Time’s Arrows Today: Recent Physical and Philosophical Work on the Direction of Time*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511622861
 
@@ -614,7 +611,7 @@ causation: backward | consciousness: temporal | fatalism | future contingents: m
 
 [^weingard-1972]: Weingard, Robert, 1972, “Relativity and the Reality of Past and Future Events”, *The British Journal for the Philosophy of Science*, 23(2): 119–121. doi:10.1093/bjps/23.2.119
 
-[^wheeler-2011]: Wheeler, Michael, 2011 [2018], “Martin Heidegger”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/heidegger/](https://plato.stanford.edu/archives/win2018/entries/heidegger/)>.
+[^wheeler-2011]: Wheeler, Michael, 2011 [2018], “Martin Heidegger”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/heidegger/](../h/heidegger.md)>.
 
 [^williams-1951]: Williams, Donald C., 1951, “The Myth of Passage”:, *Journal of Philosophy*, 48(15): 457–472. doi:10.2307/2021694
 

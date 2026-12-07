@@ -1,4 +1,5 @@
 # Theophrastus
+
 **First published Tue May 31, 2016; substantive revision Thu Sep 24, 2020**
 
 *Ierodiakonou, Katerina*
@@ -33,10 +34,10 @@ Unfortunately, only a few Theophrastean works are extant, mainly because they se
 
 Apart from these extant works, we know that Theophrastus wrote treatises on many more subjects in all areas of philosophy, but of those we have only their titles, some fragments, and few reports and paraphrases. The ancient authors who refer to Theophrastus’ writings are diverse and vary greatly in their reliability. For instance, traces of Theophrastus’ doctrines can be found in the works of Plutarch, Alexander of Aphrodisias, Galen, Sextus Empiricus, Diogenes Laertius, Pliny the Elder, Priscian, Simplicius, Themistius, Photius as well as in Arabic authors (Averroes, al-Fārābī, Ibn-an-Nadīm) and Latin sources (Albert the Great, Thomas Aquinas). The following list of titles of Theophrastus’ writings gives an idea of his prolific philosophical production:
 
-- On logic: *On Affirmation and Denial*, *Prior and Posterior Analytics*, *On the Analysis of Syllogisms, Definitions, Topics, The Reduction of Topics*, *Preliminaries to the Topics*, *Dialectical Arguments*, *Objections*, *Sophisms*, *On the Liar*.
-- On physics and psychology: *Physics*, *Opinions of the Natural Philosophers* or *Opinions in Natural Philosophy*, *On Nature*, *On the Heavens*, *Meteorology*, *On the Soul*, *On Vision*, *On Experience*.
-- On ethics and politics: *On Emotions*, *On the Voluntary*, *On Virtue, On Happiness*, *On Marriage, On Wealth, On Retribution*, *On Friendship*, *On Pleasure*, *On Drunkenness, Politics*, *Political Customs*, *On Kingship*, *On the Education of a King, Laws.*
-- Finally, on rhetoric, poetics and music: *On the Art of Rhetoric, Rhetorical Precepts, On Enthymemes, Introductions, On Judicial Speeches, On Style, On Meters, On Delivery, On Music, On the Musicians, Harmonics.*
+* On logic: *On Affirmation and Denial*, *Prior and Posterior Analytics*, *On the Analysis of Syllogisms, Definitions, Topics, The Reduction of Topics*, *Preliminaries to the Topics*, *Dialectical Arguments*, *Objections*, *Sophisms*, *On the Liar*.
+* On physics and psychology: *Physics*, *Opinions of the Natural Philosophers* or *Opinions in Natural Philosophy*, *On Nature*, *On the Heavens*, *Meteorology*, *On the Soul*, *On Vision*, *On Experience*.
+* On ethics and politics: *On Emotions*, *On the Voluntary*, *On Virtue, On Happiness*, *On Marriage, On Wealth, On Retribution*, *On Friendship*, *On Pleasure*, *On Drunkenness, Politics*, *Political Customs*, *On Kingship*, *On the Education of a King, Laws.*
+* Finally, on rhetoric, poetics and music: *On the Art of Rhetoric, Rhetorical Precepts, On Enthymemes, Introductions, On Judicial Speeches, On Style, On Meters, On Delivery, On Music, On the Musicians, Harmonics.*
 
 Due to the scattered character of our evidence, it remains a challenge to reconstruct Theophrastus’ views and to piece together his philosophical preoccupations. The central question which has puzzled scholars is, understandably, his relation to Aristotle; that is to say, the question whether he should be treated as a loyal follower of Aristotle or as an original thinker who was prepared to diverge considerably from him. Boethius (fr. 72A FHS&G) and Simplicius (fr. 151B FHS&G) describe him as someone who systematized Aristotle’s doctrines, by ordering them and filling their real or apparent gaps, whereas Quintillian (fr. 694 FHS&G) reports that Theophrastus was accustomed to dissent from Aristotle. It seems, however, that neither the portrait of Theophrastus as a disciple who simply added footnotes to Aristotle’s work without making any original contribution of his own, nor the image of him as an innovator who introduced radical changes in the Aristotelian system can be upheld. It is true that Theophrastus pointed out difficulties and obscurities with regard to some of Aristotle’s theories, but he did not explicitly abandon them or put anything different in their place; his modifications were most likely intended as suggestions within the Aristotelian framework, and his efforts seem to have been directed at developing the Aristotelian system as well as at meeting various objections against it. After all, Theophrastus did not adopt the same approach in all of his works and in all subjects. It is probably safe to say that he always began where Aristotle left off, but sometimes his treatment of particular issues did not only expand Aristotle’s thought but also presented a challenge to it. Even in such cases, though, the problems raised by him should not be seen as a rejection of the general Aristotelian context, but as specimens of a philosophical inquiry that is in line with Aristotle’s teaching (see Sharples 1988; Gottschalk 1998; Sorabji 1998)[^gottschalk-1998][^sharples-1988][^sorabji-1998].
 
@@ -54,9 +55,9 @@ Theophrastus is reported to have added to the four syllogisms of the first figur
 
 More interestingly, Theophrastus introduced the so-called “prosleptic” (*kata proslēpsin*) syllogisms that have prosleptic premises, i.e., propositions with three terms of which two are definite and the other indefinite (frs. 110A–D FHS&G). The following are prosleptic premises:
 
-- Whatever holds of all *A*, of all of that *B* holds.
-- Whatever holds of all *A*, that holds of all *B*.
-- *A* holds of all of that of all of which *B* holds.
+* Whatever holds of all *A*, of all of that *B* holds.
+* Whatever holds of all *A*, that holds of all *B*.
+* *A* holds of all of that of all of which *B* holds.
 
 In fact, these three types of prosleptic premises are used in constructing three figures of prosleptic syllogisms, which are composed of one prosleptic and one categorical premise; for instance, the following is a first figure prosleptic syllogism:
 
@@ -70,10 +71,10 @@ Theophrastus claimed that certain prosleptic premises were equivalent to categor
 
 There has been a scholarly debate about whether Theophrastus recognized arguments in *modus ponens*, *modus tollens*, *modus ponendo tollens* and *modus tollendo ponens*:
 
-- If *p*, then *q*; but *p*; therefore *q*.
-- If *p*, then *q*; but not-*q*; therefore not-*p*.
-- Either *p* or *q*; but *p*; therefore not-*q*.
-- Either *p* or *q*; but not-*q*; therefore *p*.
+* If *p*, then *q*; but *p*; therefore *q*.
+* If *p*, then *q*; but not-*q*; therefore not-*p*.
+* Either *p* or *q*; but *p*; therefore not-*q*.
+* Either *p* or *q*; but not-*q*; therefore *p*.
 
 While earlier commentators doubted that Theophrastus ever considered anything of the sort (see Bocheński 1947)[^bocheński-1947], recent scholars have maintained that he studied such arguments, or at least that he studied arguments which can be regarded as their forerunners (see Barnes 1985; Mignucci 1998; Bobzien 2002, 2004)[^barnes-1985][^bobzien-2002][^bobzien-2004][^mignucci-1998]. More specifically, our sources report that Theophrastus and Eudemus, being inspired by Aristotle’s syllogisms “from a hypothesis” (*ex hupotheseōs*: *Prior Analytics* 1.44), discussed “hypothetical” (*hupothetikoi*) syllogisms, i.e., arguments at least one of whose premises is hypothetical, that is a proposition compounded of at least two propositions. Theophrastus’ hypothetical propositions mark either a connectedness or a separateness, i.e., they are either conditional or disjunctive propositions (with exclusive “or”), and his hypothetical syllogisms have the following forms (frs. 111–112 FHS&G):
 
@@ -225,11 +226,7 @@ We use [FHS&G] to refer to:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theophrastus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/theophrastus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=theophrastus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/theophrastus/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theophrastus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/theophrastus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=theophrastus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/theophrastus/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -237,7 +234,7 @@ We use [FHS&G] to refer to:
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | doxography of ancient philosophy | logic: ancient | Presocratic Philosophy
+[Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [logic: ancient](../l/logic-ancient.md) | [Presocratic Philosophy](../p/presocratics.md)
 
 [^battegazzore-2006]: Battegazzore, A.M., 2006, *Teofrasto. Il fuoco*, Sassari: Edizioni Gallizzi.
 

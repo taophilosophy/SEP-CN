@@ -1,4 +1,5 @@
 # Theoretical Terms in Science
+
 **First published Mon Feb 25, 2013; substantive revision Fri May 22, 2026**
 
 *Andreas, Holger*
@@ -293,11 +294,7 @@ The theory-observation distinction has been attacked heavily and is presumably d
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theoretical-terms-science). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/theoretical-terms-science/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=theoretical-terms-science&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/theoretical-terms-science/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theoretical-terms-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/theoretical-terms-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=theoretical-terms-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/theoretical-terms-science/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -305,7 +302,7 @@ The theory-observation distinction has been attacked heavily and is presumably d
 
 ## Related Entries
 
-analytic/synthetic distinction | Carnap, Rudolf | definitions | empiricism: logical | epsilon calculus | incommensurability: of scientific theories | natural kinds | physics: structuralism in | reference | science: theory and observation in | scientific realism | structural realism | Vienna Circle
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [Carnap, Rudolf](../c/carnap.md) | [definitions](../d/definitions.md) | [empiricism: logical](../l/logical-empiricism.md) | [epsilon calculus](../e/epsilon-calculus.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [natural kinds](../n/natural-kinds.md) | [physics: structuralism in](../p/physics-structuralism.md) | [reference](../r/reference.md) | [science: theory and observation in](../s/science-theory-observation.md) | [scientific realism](../s/scientific-realism.md) | [structural realism](../s/structural-realism.md) | [Vienna Circle](../v/vienna-circle.md)
 
 ## Notes（原文脚注）
 
@@ -321,7 +318,7 @@ analytic/synthetic distinction | Carnap, Rudolf | definitions | empiricism: logi
 
 [^andreas-2018]: –––, 2018, “Modular Semantics for Theories: An Approach to Paraconsistent Reasoning”, *Journal of Philosophical Logic*, 47(5): 877–912.
 
-[^avigad-2002]: Avigad, Jeremy, and Richard Zach, 2002, “The Epsilon-Calculus”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/epsilon-calculus/](https://plato.stanford.edu/archives/win2012/entries/epsilon-calculus/)>.
+[^avigad-2002]: Avigad, Jeremy, and Richard Zach, 2002, “The Epsilon-Calculus”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/epsilon-calculus/](../e/epsilon-calculus.md)>.
 
 [^balcarras-2026]: Balcarras, David, 2026, “Defining Theoretical Terms”, *Synthese*, 207(127), first online 12 March 2026. doi:10.1007/s11229-025-05381-0
 
@@ -339,9 +336,9 @@ analytic/synthetic distinction | Carnap, Rudolf | definitions | empiricism: logi
 
 [^benacerraf-1973]: Benacerraf, Paul, 1973, “Mathematical Truth”, *Journal of Philosophy*, 70(19): 661–679. doi:10.2307/2025075
 
-[^bird-2004]: Bird, Alexander, 2004, “Thomas Kuhn”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/thomas-kuhn/](https://plato.stanford.edu/archives/win2012/entries/thomas-kuhn/)>.
+[^bird-2004]: Bird, Alexander, 2004, “Thomas Kuhn”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/thomas-kuhn/](../t/thomas-kuhn.md)>.
 
-[^bogen-2012]: Bogen, Jim, 2012, “Theory and Observation in Science”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/science-theory-observation/](https://plato.stanford.edu/archives/win2012/entries/science-theory-observation/)>.
+[^bogen-2012]: Bogen, Jim, 2012, “Theory and Observation in Science”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/science-theory-observation/](../s/science-theory-observation.md)>.
 
 [^carnap-1936]: Carnap, Rudolf, 1936/37, “Testability and Meaning”, *Philosophy of Science*, 3(4): 419–471. doi:10.1086/286432
 
@@ -373,7 +370,7 @@ analytic/synthetic distinction | Carnap, Rudolf | definitions | empiricism: logi
 
 [^friedman-2011]: Friedman, Michael, 2011, “Carnap on Theoretical Terms: Structuralism Without Metaphysics”, *Synthese*, 180(2): 249–263. doi:10.1007/s11229-009-9604-y
 
-[^gupta-2009]: Gupta, Anil, 2009, “Definitions”, *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2009/entries/definitions/](https://plato.stanford.edu/archives/sum2009/entries/definitions/)>.
+[^gupta-2009]: Gupta, Anil, 2009, “Definitions”, *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2009/entries/definitions/](../d/definitions.md)>.
 
 [^hanson-1958]: Hanson, Norwood Russell, 1958, *Patterns of Discovery*, Cambridge: Cambridge University Press.
 
@@ -389,7 +386,7 @@ analytic/synthetic distinction | Carnap, Rudolf | definitions | empiricism: logi
 
 [^kuhn-1976]: –––, 1976, “Theory-Change as Structure-Change: Comments on the Sneed Formalism”, *Erkenntnis*, 10(2): 179–199. doi:10.1007/BF00204969
 
-[^ladyman-2009]: Ladyman, James, 2009, “Structural Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2009/entries/structural-realism/](https://plato.stanford.edu/archives/sum2009/entries/structural-realism/)>.
+[^ladyman-2009]: Ladyman, James, 2009, “Structural Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2009/entries/structural-realism/](../s/structural-realism.md)>.
 
 [^lewis-1970]: Lewis, David, 1970, “How to Define Theoretical Terms”, *Journal of Philosophy*, 67(13): 427–446. doi:10.2307/2023861
 
@@ -403,7 +400,7 @@ analytic/synthetic distinction | Carnap, Rudolf | definitions | empiricism: logi
 
 [^meheus-2016]: Meheus, Joke, Christian Straßer, and Peter Verdée, 2016, “Which Style of Reasoning to Choose in the Face of Conflicting Information?”, *Journal of Logic and Computation*, 26(1): 361–380.
 
-[^oberheim-2009]: Oberheim, Eric, and Paul Hoyningen-Huene, 2009, “The Incommensurability of Scientific Theories”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/incommensurability/](https://plato.stanford.edu/archives/win2012/entries/incommensurability/)>.
+[^oberheim-2009]: Oberheim, Eric, and Paul Hoyningen-Huene, 2009, “The Incommensurability of Scientific Theories”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/incommensurability/](../i/incommensurability.md)>.
 
 [^papineau-1996]: Papineau, David, 1996, “Theory-Dependent Terms”, *Philosophy of Science*, 63(1): 1–20. doi:10.1086/289890
 
@@ -429,7 +426,7 @@ analytic/synthetic distinction | Carnap, Rudolf | definitions | empiricism: logi
 
 [^ramsey-1929]: Ramsey, Frank P., 1929 [1931], “Theories”, in *The Foundations of Mathematics and Other Logical Essays*, R. B. Braithwaite (ed.), London: Routledge, pp. 212–236.
 
-[^reimer-2010]: Reimer, Marga, 2010, “Reference”, *The Stanford Encyclopedia of Philosophy* (Spring 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/reference/](https://plato.stanford.edu/archives/spr2010/entries/reference/)>.
+[^reimer-2010]: Reimer, Marga, 2010, “Reference”, *The Stanford Encyclopedia of Philosophy* (Spring 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/reference/](../r/reference.md)>.
 
 [^russell-1905]: Russell, Bertrand, 1905, “On Denoting”, *Mind*, 14(4): 479–493. doi:10.1093/mind/XIV.4.479
 

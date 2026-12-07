@@ -1,4 +1,5 @@
 # Torture
+
 **First published Tue Feb 7, 2006; substantive revision Fri Jun 28, 2024**
 
 *Miller, Seumas*
@@ -249,22 +250,18 @@ One final matter. What should be done to the military officer, police officer, o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=torture). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/torture/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=torture&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/torture/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=torture" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/torture/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=torture&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/torture/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- U.N., 1984, [U.N. Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment](http://www.ohchr.org/EN/ProfessionalInterest/Pages/CAT.aspx).
-- [Final Report of the Independent Panel to Review DoD Detention Operations](http://www.npr.org/documents/2004/abuse/schlesinger_report.pdf) [PDF]
-- [Stanford Prison Experiment](http://www.prisonexp.org/)
-- [Fay-Jones Report on Abu Ghraib Abuses](http://news.findlaw.com/hdocs/docs/dod/fay82504rpt.pdf) [PDF]
+* U.N., 1984, [U.N. Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment](http://www.ohchr.org/EN/ProfessionalInterest/Pages/CAT.aspx).
+* [Final Report of the Independent Panel to Review DoD Detention Operations](http://www.npr.org/documents/2004/abuse/schlesinger_report.pdf) [PDF]
+* [Stanford Prison Experiment](http://www.prisonexp.org/)
+* [Fay-Jones Report on Abu Ghraib Abuses](http://news.findlaw.com/hdocs/docs/dod/fay82504rpt.pdf) [PDF]
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | autonomy: personal | dirty hands, the problem of | doing vs. allowing harm | evil: concept of | pain | rights: human | war
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [dirty hands, the problem of](../d/dirty-hands.md) | [doing vs. allowing harm](../d/doing-allowing.md) | [evil: concept of](../c/concept-evil.md) | [pain](../p/pain.md) | [rights: human](../r/rights-human.md) | [war](../w/war.md)
 
 ## Notes（原文脚注）
 

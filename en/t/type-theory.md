@@ -1,4 +1,5 @@
 # Type Theory
+
 **First published Wed Feb 8, 2006; substantive revision Fri Nov 20, 2026**
 
 *Coquand, Thierry*
@@ -48,10 +49,10 @@ First-order logic considers only types of the form $$\begin{align*} &i,\dots,i \
 
 For the terms of this logic, we shall not follow Church’s account but a slight variation of it, due to Curry (who had similar ideas before Church’s paper appeared) and which is presented in detail in R. Hindley’s book on type theory. Like Church, we use *λ*-calculus, which provides a general notation for functions $$M ::= x \mid M\,M \mid \lambda x.\,M$$ Here we have used the so-called BNF notation, very convenient in computing science. This gives a syntactic specification of the *λ*-terms which, when expanded, means:
 
-- every variable is a function symbol;
-- every juxtaposition of two function symbols is a function symbol;
-- every $\lambda x.\,M$ is a function symbol;
-- there are no other function symbols.
+* every variable is a function symbol;
+* every juxtaposition of two function symbols is a function symbol;
+* every $\lambda x.\,M$ is a function symbol;
+* there are no other function symbols.
 
 The notation for function application $M\,N$ is a little different than the mathematical notation, which would be $M(N)$. In general, $$M_1\,M_2\,M_3$$ stands for $$(M_1\,M_2)\,M_3$$ (association to the left). The term $\lambda x.\,M$ represents the function which to $N$ associates $M[x:=N]$. This notation is so convenient that one wonders why it is not widely used in mathematics. The main equation of *λ*-calculus is then (*β*-conversion) $$(\lambda x.\,M)\,N = M[x:=N]$$ which expresses the meaning of $\lambda x.\,M$ as a function. We have used $M[x:=N]$ as a notation for the value of the expression that results when $N$ is substituted for the variable $x$ in the matrix $M$. One usually sees this equation as a rewrite rule (*β*-reduction) $$(\lambda x.\,M)\,N \to M[x:=N]$$ In untyped lambda calculus, it may be that such rewriting does not terminate. The canonical example is given by the term $\Delta = \lambda x.\,x\,x$ and the application $$\Delta\,\Delta \to \Delta\,\Delta$$ (Notice the similarity with Russell’s paradox.) The idea of Curry is then to look at types as predicates over lambda terms, writing $M : A$ to express that $M$ satisfies the predicate/type $A$. The meaning of $$N : A \to B$$ is then $$\forall M,\ \text{if } M : A \text{ then } N\,M : B$$ which justifies the following rules $$\dfrac{N : A \to B \qquad M : A}{N\,M : B} \qquad\qquad \dfrac{M : B\ [x:A]}{\lambda x.\,M : A \to B}$$ In general one works with judgements of the form $$x_1 : A_1, \dots, x_n : A_n \vdash M : A$$ where $x_1,\dots,x_n$ are distinct variables, and $M$ is a term having all free variables among $x_1,\dots,x_n$. In order to be able to get Church’s system, one adds some constants in order to form propositions. Typically $$\begin{align*} \mathsf{not}&: o \to o\\ \mathsf{imply}&: o \to o \to o\\ \mathsf{and}&: o \to o \to o\\ \mathsf{forall}&: (A \to o) \to o \end{align*}$$ The term $$\lambda x.\,\neg(x\,x)$$ represents the predicate of predicates that do not apply to themselves. This term does not have a type however, that is, it is not possible to find $A$ such that $$\lambda x.\,\neg(x\,x) : (A \to o) \to o$$ which is the formal expression of the fact that Russell’s paradox cannot be expressed. Leibniz equality $$Q : i \to i \to o$$ will be defined as $$Q = \lambda x.\,\lambda y.\,\forall(\lambda P.\,\mathsf{imply}(P\,x)(P\,y))$$ One usually writes $\forall x[M]$ instead of $\forall(\lambda x.\,M)$, and the definition of $Q$ can then be rewritten as $$Q = \lambda x.\,\lambda y.\,\forall P[\mathsf{imply}(P\,x)(P\,y)]$$ This example again illustrates that we can formulate impredicative definitions in simple type theory.
 
@@ -185,20 +186,16 @@ Both Russell 1919 and Russell 1959 stress the importance of the notion of struct
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=type-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/type-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=type-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/type-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=type-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/type-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=type-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/type-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Kubota, K., 2018, “[Foundations of Mathematics. Genealogy and Overview](https://www.owlofminerva.net/files/fom.pdf)”, manuscript, draft of March 27, 2018.
-- [HoTT 2013], [*Homotopy Type Theory: Univalent Foundations of Mathematics*](https://homotopytypetheory.org/book/), Institute for Advanced Study.
+* Kubota, K., 2018, “[Foundations of Mathematics. Genealogy and Overview](https://www.owlofminerva.net/files/fom.pdf)”, manuscript, draft of March 27, 2018.
+* [HoTT 2013], [*Homotopy Type Theory: Univalent Foundations of Mathematics*](https://homotopytypetheory.org/book/), Institute for Advanced Study.
 
 ## Related Entries
 
-Russell, Bertrand | category theory | Frege, Gottlob | Frege, Gottlob: theorem and foundations for arithmetic | logic: paraconsistent | mathematics: inconsistent | *Principia Mathematica* | type theory: Church’s type theory | type theory: intuitionistic
+Russell, Bertrand | [category theory](../c/category-theory.md) | [Frege, Gottlob](../f/frege.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [mathematics: inconsistent](../m/mathematics-inconsistent.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [type theory: Church’s type theory](../t/type-theory-church.md) | [type theory: intuitionistic](../t/type-theory-intuitionistic.md)
 
 [^aczel-1978]: Aczel, P., 1978, “The type theoretic interpretation of constructive set theory”, *Logic Colloquium ’77*, Amsterdam: North-Holland, 55–66.
 

@@ -1,4 +1,5 @@
 # Samuel Ibn Tibbon
+
 **First published Mon Feb 6, 2006; substantive revision Wed Mar 6, 2024**
 
 *Robinson, James T.*
@@ -47,9 +48,9 @@ These translations, therefore, like the *Meteorology*, had strong exegetical sig
 
 8\. Other translations Ibn Tibbon incorporated translations and summaries of Arabic texts into his original writings as well. This is true in the glossary attached to the *Guide* (*Perush ha-Millot ha-Zarot*), his commentary on Ecclesiastes, and *Ma’amar Yiqqawu ha-Mayim*. Three of the most important examples are the following:
 
-- Al-Farabi, Short Summary of Porphyry’s *Isagoge* and Aristotle’s *Categories* The first entry in Ibn Tibbon’s glossary is the definition of the ten categories and five predicables. Most of the text presented there is a word-for-word translation from al-Farabi.
-- Al-Bitruji, *Principles of Astronomy* In the glossary, commentary on Ecclesiastes, and *Ma’amar Yiqqawu ha-Mayim*, Ibn Tibbon presents a brief summary of al-Bitruji’s astronomy; these were the first appearances of Bitruji’s novel theories in Hebrew. In the following generation, the entire text of al-Bitruji was translated by Samuel’s son Moses.
-- Avicenna, *Kitab al-Shifa’*, *Meteorology* In the third chapter of *Ma’amar Yiqqawu ha-Mayim*, Ibn Tibbon presents a partial translation of a section from Avicenna’s *Shifa’* on mountain formation. The theory of Avicenna—that erosion is prevented by the mixture of mud with fatty oils—contributed to Ibn Tibbon’s discussion there of eternity of the world and the possibility of spontaneous generation.
+* Al-Farabi, Short Summary of Porphyry’s *Isagoge* and Aristotle’s *Categories* The first entry in Ibn Tibbon’s glossary is the definition of the ten categories and five predicables. Most of the text presented there is a word-for-word translation from al-Farabi.
+* Al-Bitruji, *Principles of Astronomy* In the glossary, commentary on Ecclesiastes, and *Ma’amar Yiqqawu ha-Mayim*, Ibn Tibbon presents a brief summary of al-Bitruji’s astronomy; these were the first appearances of Bitruji’s novel theories in Hebrew. In the following generation, the entire text of al-Bitruji was translated by Samuel’s son Moses.
+* Avicenna, *Kitab al-Shifa’*, *Meteorology* In the third chapter of *Ma’amar Yiqqawu ha-Mayim*, Ibn Tibbon presents a partial translation of a section from Avicenna’s *Shifa’* on mountain formation. The theory of Avicenna—that erosion is prevented by the mixture of mud with fatty oils—contributed to Ibn Tibbon’s discussion there of eternity of the world and the possibility of spontaneous generation.
 
 9\. Spurious and doubtful translations Many other translations are attributed to Ibn Tibbon in manuscripts, manuscript catalogues, and later sources. Most are clearly spurious; but two are worth mentioning. Isaac Abarbanel refers to a translation by Ibn Tibbon of Maimonides’ introduction to chapter ten of Mishnah Sanhedrin, but this translation does not survive. An anonymous translation of the text, published by Kupfer, is clearly not his work. The second is a translation of ‘Ali b. Ridwan’s commentary on Galen’s *Ars parva*. According to the colophon, this translation was completed by Ibn Tibbon in Béziers in 1199. If this attribution were correct, it would contribute important information to Ibn Tibbon’s biography. It would also establish the very early existence of an Arabic medical text in Hebrew. The translation itself, however, uses terms such as *nirdaf* for synonym that were not part of Ibn Tibbon’s translation lexicon. If it is his work it was done much later or revised by a later hand (cf. Freudenthal and Fontaine).
 
@@ -193,11 +194,7 @@ In all three of these examples, Ibn Tibbon emphasizes the contemplative over the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tibbon). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/tibbon/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=tibbon&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/tibbon/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tibbon" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/tibbon/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=tibbon&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/tibbon/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -205,7 +202,7 @@ In all three of these examples, Ibn Tibbon emphasizes the contemplative over the
 
 ## Related Entries
 
-afterlife | al-Farabi | al-Kindi | Alexander of Aphrodisias | Aristotle | Crescas, Hasdai | Falaquera, Shem Tov Ibn | Gersonides | Halevi, Judah | Ibn Gabirol, Solomon [Avicebron] | Ibn Paquda, Bahya | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Israeli, Isaac | Maimonides | medieval philosophy: literary forms of | Saadya [Saadiah] | soul, ancient theories of
+[afterlife](../a/afterlife.md) | [al-Farabi](../a/al-farabi.md) | [al-Kindi](../a/al-kindi.md) | [Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Aristotle](../a/aristotle.md) | [Crescas, Hasdai](../c/crescas.md) | [Falaquera, Shem Tov Ibn](../f/falaquera.md) | [Gersonides](../g/gersonides.md) | [Halevi, Judah](../h/halevi.md) | [Ibn Gabirol, Solomon \[Avicebron\]](../i/ibn-gabirol.md) | Ibn Paquda, Bahya | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Israeli, Isaac](../i/israeli.md) | [Maimonides](../m/maimonides.md) | [medieval philosophy: literary forms of](../m/medieval-literary.md) | [Saadya \[Saadiah\]](../s/saadya.md) | [soul, ancient theories of](../a/ancient-soul.md)
 
 [^sonne-1939]: Sonne, Isaiah, “Maimonides’ Letter to Samuel b. Tibbon according to an Unknown Text in the Archives of the Jewish Community of Verona,” [Hebrew], *Tarbiz*, 10 (1939): 135–54, 309–32.
 

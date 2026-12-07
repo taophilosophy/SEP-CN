@@ -2,7 +2,7 @@
 
 > （《turing-machine》词条补充材料，源：plato.stanford.edu/entries/turing-machine/figdesc.html）
 
-#### Supplement to Turing Machines
+## Supplement to Turing Machines
 
 ## Long descriptions for some figures in Turing Machines
 

@@ -1,4 +1,5 @@
 # The Pragmatic Theory of Truth
+
 **First published Thu Mar 21, 2019; substantive revision Mon May 22, 2023**
 
 *Capps, John*
@@ -215,11 +216,7 @@ If that is so, then pragmatic theories have the advantage of preserving the poss
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-pragmatic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/truth-pragmatic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=truth-pragmatic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/truth-pragmatic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-pragmatic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truth-pragmatic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truth-pragmatic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truth-pragmatic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -227,7 +224,7 @@ If that is so, then pragmatic theories have the advantage of preserving the poss
 
 ## Related Entries
 
-cognitivism vs. non-cognitivism, moral | Peirce, Charles Sanders | pragmatism | realism: challenges to metaphysical | Rorty, Richard | truth | truth: coherence theory of | truth: correspondence theory of | truth: deflationism about | truth: pluralist theories of | truthmakers
+[cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [Peirce, Charles Sanders](../p/peirce.md) | [pragmatism](../p/pragmatism.md) | [realism: challenges to metaphysical](../r/realism-sem-challenge.md) | [Rorty, Richard](../r/rorty.md) | [truth](../t/truth.md) | [truth: coherence theory of](../t/truth-coherence.md) | [truth: correspondence theory of](../t/truth-correspondence.md) | [truth: deflationism about](../t/truth-deflationary.md) | [truth: pluralist theories of](../t/truth-pluralist.md) | [truthmakers](../t/truthmakers.md)
 
 ### Acknowledgments
 
@@ -275,7 +272,7 @@ I would like to thank David Hildebrand, Cheryl Misak, Sami Pihlström, and an an
 
 [^da-2003]: Da Costa, Newton C. A. and Steven French, 2003, *Science and Partial Truth: A Unitary Approach to Models and Scientific Reasoning*, New York: Oxford University Press. doi:10.1093/019515651X.001.0001
 
-[^david-2022]: David, Marian, 2022, “The Correspondence Theory of Truth”, The Stanford Encyclopedia of Philosophy (Summer 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/truth-correspondence/](https://plato.stanford.edu/archives/sum2022/entries/truth-correspondence/)>.
+[^david-2022]: David, Marian, 2022, “The Correspondence Theory of Truth”, The Stanford Encyclopedia of Philosophy (Summer 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/truth-correspondence/](../t/truth-correspondence.md)>.
 
 [^waal-1999]: de Waal, Cornelis, 1999, “Eleven Challenges to the Pragmatic Theory of Truth”, *Transactions of the Charles S. Peirce Society*, 35(4): 748–766.
 
@@ -331,7 +328,7 @@ I would like to thank David Hildebrand, Cheryl Misak, Sami Pihlström, and an an
 
 [^james-1909]: –––, 1909 [1975], *The Meaning of Truth: A Sequel to “Pragmatism”*, New York and London: Longmans, Green & Co.; reprinted Cambridge, MA: Harvard University Press, 1975.
 
-[^khlentzos-2016]: Khlentzos, Drew, 2016, “Challenges to Metaphysical Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/realism-sem-challenge/](https://plato.stanford.edu/archives/win2016/entries/realism-sem-challenge/)>.
+[^khlentzos-2016]: Khlentzos, Drew, 2016, “Challenges to Metaphysical Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/realism-sem-challenge/](../r/realism-sem-challenge.md)>.
 
 [^kirkham-1992]: Kirkham, Richard, 1992, *Theories of Truth: A Critical Introduction*, Cambridge, MA: MIT Press.
 
@@ -339,7 +336,7 @@ I would like to thank David Hildebrand, Cheryl Misak, Sami Pihlström, and an an
 
 [^legg-2014]: Legg, Catherine, 2014, “Charles Peirce’s Limit Concept of Truth: Peirce’s Limit Concept of Truth”, *Philosophy Compass*, 9(3): 204–213. doi:10.1111/phc3.12114
 
-[^legg-2021]: Legg, Catherine and Christopher Hookway, 2021, “Pragmatism”, The Stanford Encyclopedia of Philosophy (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/pragmatism/](https://plato.stanford.edu/archives/sum2021/entries/pragmatism/)>.
+[^legg-2021]: Legg, Catherine and Christopher Hookway, 2021, “Pragmatism”, The Stanford Encyclopedia of Philosophy (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/pragmatism/](../p/pragmatism.md)>.
 
 [^lovejoy-1908a]: Lovejoy, Arthur O., 1908a, “The Thirteen Pragmatisms. I”, *The Journal of Philosophy, Psychology and Scientific Methods*, 5(1): 5–12. doi:10.2307/2012277
 
@@ -353,7 +350,7 @@ I would like to thank David Hildebrand, Cheryl Misak, Sami Pihlström, and an an
 
 [^lynch-2015]: –––, 2015, *“*Pragmatism and the Price of Truth”, in Gross, Tebben, and Williams 2015: 245–261. doi:10.1093/acprof:oso/9780198722199.003.0012
 
-[^macbride-2022]: MacBride, Fraser, 2022, “Truthmakers”, The Stanford Encyclopedia of Philosophy (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/truthmakers/](https://plato.stanford.edu/archives/fall2022/entries/truthmakers/)>.
+[^macbride-2022]: MacBride, Fraser, 2022, “Truthmakers”, The Stanford Encyclopedia of Philosophy (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/truthmakers/](../t/truthmakers.md)>.
 
 [^misak-1998]: Misak, Cheryl, 1998, “Deflating Truth: Pragmatism vs. Minimalism”, *Monist*, 81(3): 407–425. doi:10.5840/monist199881322
 

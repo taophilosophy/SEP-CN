@@ -1,4 +1,5 @@
 # Trust
+
 **First published Mon Feb 20, 2006; substantive revision Mon Aug 10, 2020**
 
 *McLeod, Carolyn*
@@ -305,24 +306,20 @@ Since one can respond to the question, “When is trust warranted?” by referri
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=trust). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/trust/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=trust&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/trust/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=trust" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/trust/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=trust&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/trust/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[A Question of Trust](https://www.bbc.co.uk/programmes/p00ghvd8)”, 2002 BBC Reith Lecture by Onora O’Neill.
-- [Russell Sage Foundation Program on Trust](https://www.russellsage.org/research/trust).
-- “[Building Trust](https://oecdobserver.org/news/archivestory.php/aid/1151/Building_trust.html)”, by Donald J. Johnston, *OECD Observer*, December 2003, 240/241.
-- “[Trust and Mistrust](https://www.philosophytalk.org/shows/trust-and-mistrust)”, with Jorah Dannenberg, *Philosophy Talk*, 29 December 2013.
-- “[On Trust and Philosophy](https://www.open.edu/openlearn/history-the-arts/culture/philosophy/on-trust-and-philosophy)”, OpenLearn, The Open University.
-- “[The Philosophy of Trust: Key Findings](https://www.kellogg.northwestern.edu/trust-project/videos/goldberg-ep-2.aspx)”, The Trust Project at Northwestern University.
+* “[A Question of Trust](https://www.bbc.co.uk/programmes/p00ghvd8)”, 2002 BBC Reith Lecture by Onora O’Neill.
+* [Russell Sage Foundation Program on Trust](https://www.russellsage.org/research/trust).
+* “[Building Trust](https://oecdobserver.org/news/archivestory.php/aid/1151/Building_trust.html)”, by Donald J. Johnston, *OECD Observer*, December 2003, 240/241.
+* “[Trust and Mistrust](https://www.philosophytalk.org/shows/trust-and-mistrust)”, with Jorah Dannenberg, *Philosophy Talk*, 29 December 2013.
+* “[On Trust and Philosophy](https://www.open.edu/openlearn/history-the-arts/culture/philosophy/on-trust-and-philosophy)”, OpenLearn, The Open University.
+* “[The Philosophy of Trust: Key Findings](https://www.kellogg.northwestern.edu/trust-project/videos/goldberg-ep-2.aspx)”, The Trust Project at Northwestern University.
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | autonomy: in moral and political philosophy | autonomy: personal | emotion | epistemology: social | faith | feminist philosophy, interventions: social epistemology | feminist philosophy, topics: perspectives on autonomy | feminist philosophy, topics: perspectives on the self | friendship | justification, epistemic: internalist vs. externalist conceptions of | reliabilist epistemology | rights: of children | scientific knowledge: social dimensions of | testimony: epistemological problems of
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [emotion](../e/emotion.md) | [epistemology: social](../e/epistemology-social.md) | [faith](../f/faith.md) | [feminist philosophy, interventions: social epistemology](../f/feminist-social-epistemology.md) | [feminist philosophy, topics: perspectives on autonomy](../f/feminism-autonomy.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [friendship](../f/friendship.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [reliabilist epistemology](../r/reliabilism.md) | [rights: of children](../r/rights-children.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md) | [testimony: epistemological problems of](../t/testimony-episprob.md)
 
 ### Acknowledgments
 
@@ -368,7 +365,7 @@ Thanks to Julie Ponesse, Ken Chung, and Hale Doguoglu for their research assista
 
 [^note-19]: For other criticisms of doxastic theories, see Keren 2020.
 
-[^adler-2006]: Adler, Jonathan, 2006 [2017], “Epistemological Problems of Testimony”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/testimony-episprob/](https://plato.stanford.edu/archives/win2017/entries/testimony-episprob/)>.
+[^adler-2006]: Adler, Jonathan, 2006 [2017], “Epistemological Problems of Testimony”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/testimony-episprob/](../t/testimony-episprob.md)>.
 
 [^ainsworth-1969]: Ainsworth, Mary D. Salter, 1969, “Object Relations, Dependency, and Attachment: A Theoretical Review of the Infant-Mother Relationship”, *Child Development*, 40(4): 969–1025.
 
@@ -466,7 +463,7 @@ Thanks to Julie Ponesse, Ken Chung, and Hale Doguoglu for their research assista
 
 [^goldman-1999]: –––, 1999, “Internalism Exposed”:, *Journal of Philosophy*, 96(6): 271–293. doi:10.2307/2564679
 
-[^goldman-2015]: Goldman, Alvin and Bob Beddor, 2015 [2016], “Reliabilist Epistemology”, *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/win2016/entries/reliabilism/](https://plato.stanford.edu/archives/win2016/entries/reliabilism/)>.
+[^goldman-2015]: Goldman, Alvin and Bob Beddor, 2015 [2016], “Reliabilist Epistemology”, *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/win2016/entries/reliabilism/](../r/reliabilism.md)>.
 
 [^govier-1992a]: Govier, Trudy, 1992a, “Trust, Distrust, and Feminist Theory”, *Hypatia*, 7(1): 16–33. doi:10.1111/j.1527-2001.1992.tb00695.x
 

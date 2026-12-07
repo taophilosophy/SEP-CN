@@ -1,4 +1,5 @@
 # Thought Experiments
+
 **First published Sat Dec 28, 1996; substantive revision Tue Nov 28, 2023**
 
 *Brown, James Robert, Fehige, Yiftach*
@@ -181,24 +182,20 @@ Related to this is the question of the difference, if any, between thought exper
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thought-experiment). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/thought-experiment/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=thought-experiment&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/thought-experiment/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=thought-experiment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/thought-experiment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=thought-experiment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/thought-experiment/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Thought Experiments](https://www.oxfordbibliographies.com/abstract/document/obo-9780195396577/obo-9780195396577-0143.xml?rskey=wuYhXP&result=1&q=Thought+Experiments#firstMatch/), entry in the *Oxford Bibliographies*, by James R. Brown and Michael T. Stuart.
-- [Thought Experiments and Religion](https://oxfordre.com/religion/display/10.1093/acrefore/9780199340378.001.0001/acrefore-9780199340378-e-24?mediaType=Article), entry in the *Oxford Encyclopedia of Religion*, by Yiftach Fehige.
-- [Goodies](http://www.pitt.edu/~jdnorton/Goodies/), a collection of intriguing questions in the philosophy of science, some about thought experiments, by John Norton.
-- [An Interactive Version of Thomson’s violin thought experiment](http://www.philosophyexperiments.com/whosebody/Default.aspx).
-- [Six famous thought Experiments Explained Quickly](http://www.wimp.com/thoughtexperiments/), a video tutorial.
-- [Ethical Thought Experiments Like the Trolley Dilemma](https://www.youtube.com/watch?v=5PpOehMLtT4/), a video tutorial.
+* [Thought Experiments](https://www.oxfordbibliographies.com/abstract/document/obo-9780195396577/obo-9780195396577-0143.xml?rskey=wuYhXP&result=1&q=Thought+Experiments#firstMatch/), entry in the *Oxford Bibliographies*, by James R. Brown and Michael T. Stuart.
+* [Thought Experiments and Religion](https://oxfordre.com/religion/display/10.1093/acrefore/9780199340378.001.0001/acrefore-9780199340378-e-24?mediaType=Article), entry in the *Oxford Encyclopedia of Religion*, by Yiftach Fehige.
+* [Goodies](http://www.pitt.edu/~jdnorton/Goodies/), a collection of intriguing questions in the philosophy of science, some about thought experiments, by John Norton.
+* [An Interactive Version of Thomson’s violin thought experiment](http://www.philosophyexperiments.com/whosebody/Default.aspx).
+* [Six famous thought Experiments Explained Quickly](http://www.wimp.com/thoughtexperiments/), a video tutorial.
+* [Ethical Thought Experiments Like the Trolley Dilemma](https://www.youtube.com/watch?v=5PpOehMLtT4/), a video tutorial.
 
 ## Related Entries
 
-Descartes, René | Galileo Galilei | intuition | Leibniz, Gottfried Wilhelm | Mach, Ernst | moral psychology: empirical approaches | Platonism: in metaphysics | rationalism vs. empiricism
+[Descartes, René](../d/descartes.md) | [Galileo Galilei](../g/galileo.md) | [intuition](../i/intuition.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Mach, Ernst](../e/ernst-mach.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [Platonism: in metaphysics](../p/platonism.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md)
 
 [^it-2006]: The number of papers, anthologies, and monographs has been growing immensely since the beginning of the 1990s. It might be useful to highlight that in existing literature, Kühne (2006) remains the most substantial historical study on the philosophical exploration of thought experiments. And Sorensen (1992) remains the most comprehensive philosophical study of thought experiments. More than other monographs both of these studies well exceed the author’s own systematic contribution to what is widely considered the primary epistemological challenge presented by thought experiments. Also, this bibliography does not include the many (we count about eight) popular books on thought experiments (like *Wittgenstein’s Beetle and Other Classical Thought Experiments* by Martin Cohen); nor do we list fiction that is related to the subject (like *The End of Mr. Y* by Scarlett Thomas, or *God’s Debris* by Scott Adams). Further, for undergraduate teaching purposes one might want to consider *Doing Philosophy: An Introduction Through Thought Experiments* (edited by Theodore Schick, Jr. and Lewis Vaughn, fifth edition, 2012, Boston: McGraw Hill Higher Education), and chapter 5 of Timothy Williamson’s short introduction to philosophical method (Oxford University Press, 2020). Moreover, a number of philosophical journals have dedicated part or all of an issue to the topic of thought experiments, including the *Croatian Journal of Philosophy* (19/VII, 2007), *Deutsche Zeitschrift für Philosophie* (1/59, 2011), *Informal Logic* (3/17, 1995), *Philosophica* (1/72, 2003), *Perspectives on Science* (2/22, 2014), *Berichte zur Wissenschaftsgeschichte* (1/38, 2015)), as well as *TOPOI* (4/38, 2019), *HOPOS* (1/11, 2021), and *Epistemologia* (12/2022). Furthermore, a companion to thought experiments exists now: *The Routledge Companion to Thought Experiments* was published in 2017. Each includes substantial state of the art reports. The bibliography that follows aims to list only publications that address thought experiments as such. Not included are the many specialized papers that discuss a particular thought experiment in its systematic contribution to the discussion of a particular issue (such as Putnam’s twin earth scenario to support semantic externalism). An exception is made, of course, when such work is cited. Unlike in previous versions of this entry, we no longer aim for comprehensiveness in the bibliography that follows.
 

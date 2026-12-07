@@ -1,4 +1,5 @@
 # The History of Utilitarianism
+
 **First published Fri Mar 27, 2009; substantive revision Thu Jul 31, 2025**
 
 *Driver, Julia*
@@ -181,19 +182,15 @@ Since the early 20th Century utilitarianism has undergone a variety of refinemen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=utilitarianism-history). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/utilitarianism-history/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=utilitarianism-history&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/utilitarianism-history/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=utilitarianism-history" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/utilitarianism-history/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=utilitarianism-history&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/utilitarianism-history/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Bentham Project](https://www.ucl.ac.uk/bentham-project/)
+* [The Bentham Project](https://www.ucl.ac.uk/bentham-project/)
 
 ## Related Entries
 
-Bentham, Jeremy | consequentialism | hedonism | Hume, David | Mill, John Stuart | Moore, George Edward | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of] | Sidgwick, Henry | well-being
+[Bentham, Jeremy](../b/bentham.md) | [consequentialism](../c/consequentialism.md) | [hedonism](../h/hedonism.md) | [Hume, David](../h/hume.md) | [Mill, John Stuart](../m/mill.md) | [Moore, George Edward](../m/moore.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md) | [Sidgwick, Henry](../s/sidgwick.md) | [well-being](../w/well-being.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Truth
+
 **First published Tue Jun 13, 2006; substantive revision Fri Jun 27, 2025**
 
 *Glanzberg, Michael*
@@ -29,7 +30,7 @@ Let us pick up the thread of this story in the years between 1898 and about 1910
 
 In this period, Moore and Russell hold a version of the *identity theory of truth*. They say comparatively little about it, but it is stated briefly in Moore (1899; 1902)[^moore-1899][^moore-1902] and Russell (1904)[^russell-1904]. According to the identity theory, a true proposition is *identical* to a fact. Specifically, in Moore and Russell’s hands, the theory begins with propositions, understood as the objects of beliefs and other propositional attitudes. Propositions are what are believed, and give the contents of beliefs. They are also, according to this theory, the primary bearers of truth. When a proposition is true, it is identical to a fact, and a belief in that proposition is correct. (Related ideas about the identity theory and idealism are discussed by McDowell [1994] and further developed by Hornsby [2001].)
 
-The identity theory Moore and Russell espoused takes truth to be a property of propositions. Furthermore, taking up an idea familiar to readers of Moore, the property of truth is a simple unanalyzable property. Facts are understood as simply those propositions which are true. There are true propositions and false ones, and facts just are true propositions. There is thus no “difference between truth and the reality to which it is supposed to correspond” (Moore, 1902, p. 21)[^moore-1902]. (For further discussion of the identity theory of truth, see Baldwin 1991, Candlish 1999, Candlish and Damnjanovic 2018, Cartwright 1987, Dodd 2000, Johnston 2018, and the entry on the identity theory of truth.)[^baldwin-1991][^baldwin-2018][^candlish-1999][^candlish-2018][^cartwright-1987][^dodd-2000][^johnston-2018]
+The identity theory Moore and Russell espoused takes truth to be a property of propositions. Furthermore, taking up an idea familiar to readers of Moore, the property of truth is a simple unanalyzable property. Facts are understood as simply those propositions which are true. There are true propositions and false ones, and facts just are true propositions. There is thus no “difference between truth and the reality to which it is supposed to correspond” (Moore, 1902, p. 21)[^moore-1902]. (For further discussion of the identity theory of truth, see Baldwin 1991, Candlish 1999, Candlish and Damnjanovic 2018, Cartwright 1987, Dodd 2000, Johnston 2018, and the entry on the [identity theory of truth](../t/truth-identity.md).)
 
 Moore and Russell came to reject the identity theory of truth in favor of a correspondence theory, sometime around 1910 (as we see in Moore 1953, which reports lectures he gave in 1910–1911, and Russell 1910b)[^moore-1953][^russell-1910b]. They do so because they came to reject the existence of propositions. Why? Among reasons, they came to doubt that there could be any such things as false propositions, and then concluded that there are no such things as propositions at all.
 
@@ -69,7 +70,7 @@ The leading idea of the correspondence theory is familiar. It is a form of the o
 
 In this theory, it is the way the world provides us with appropriately structured entities that explains truth. Our metaphysics thus explains the nature of truth, by providing the entities needed to enter into correspondence relations.
 
-For more on the correspondence theory, see David 1994, 2018, and the entry on the correspondence theory of truth.
+For more on the correspondence theory, see David 1994, 2018, and the entry on the [correspondence theory of truth](../t/truth-correspondence.md).
 
 ### 1.2 The coherence theory
 
@@ -103,7 +104,7 @@ It is possible to be an idealist without adopting a coherence theory. (For insta
 
 The neo-classical correspondence theory seeks to capture the intuition that truth is a content-to-world relation. It captures this in the most straightforward way, by asking for an object in the world to pair up with a true proposition. The neo-classical coherence theory, in contrast, insists that truth is not a content-to-world relation at all; rather, it is a content-to-content, or belief-to-belief, relation. The coherence theory requires some metaphysics which can make the world somehow reflect this, and idealism appears to be it. (A distant descendant of the neo-classical coherence theory that does not require idealism will be discussed in section 6.5 below.)
 
-For more on the coherence theory, see Walker 2018 and the entry on the coherence theory of truth.
+For more on the coherence theory, see Walker 2018 and the entry on the [coherence theory of truth](../t/truth-coherence.md).
 
 ### 1.3 Pragmatist theories
 
@@ -121,7 +122,7 @@ In her reconstruction (upon which we have relied heavily), Haack (1976)[^haack-1
 
 This marks an important difference between the pragmatist theories and the coherence theory we just considered. Even so, pragmatist theories also have an affinity with coherence theories, insofar as we expect the end of inquiry to be a coherent system of beliefs. As Haack also notes, James maintains an important verificationist idea: truth is what is verifiable. We will see this idea re-appear in section 4.
 
-For more on pragmatist theories of truth, see Misak 2018 and the entry on the pragmatic theory of truth. James’ views are discussed further in the entry on William James. Peirce’s views are discussed further in the entry on Charles Sanders Peirce.
+For more on pragmatist theories of truth, see Misak 2018 and the entry on the [pragmatic theory of truth](../t/truth-pragmatic.md). James’ views are discussed further in the entry on [William James](../j/james.md). Peirce’s views are discussed further in the entry on [Charles Sanders Peirce](../p/peirce.md).
 
 ## 2. Tarski’s theory of truth
 
@@ -146,7 +147,7 @@ In some places (e.g., 1944), Tarski refers to his view as the ‘semantic concep
 Let us suppose we have a fixed language $\mathbf{L}$ whose sentences are fully interpreted. The basic question Tarski poses is what an adequate *theory of truth for* $\mathbf{L}$ would be. Tarski’s answer is embodied in what he calls *Convention T*:
 
 > An adequate theory of truth for $\mathbf{L}$ must imply, for each sentence $\ulcorner \phi \urcorner$ of $\mathbf{L}$:
-
+>
 > $\ulcorner \phi \urcorner$ is true if and only if *φ*.
 
 (We have simplified Tarski’s presentation somewhat. It is important that this is a schema, capturing all the instances for well-formed sentences of $\mathbf{L}$. We are hence using the technical device of quasi-quotation, as in ‘$\ulcorner \phi \urcorner$’, that allows us to see through a schematic letter to its instances. For a more thorough explanation of quasi-quotation, see Quine 1940, but it simply gives us quotation that gets the right results for schematic letters.) This is an adequacy condition for theories, not a theory itself. Given the assumption that $\mathbf{L}$ is fully interpreted, we may assume that each sentence $\ulcorner \phi \urcorner$ in fact has a truth value. In light of this, Convention T guarantees that the truth predicate given by the theory will be *extensionally correct*, i.e., have as its extension all and only the true sentences of $\mathbf{L}$.
@@ -191,7 +192,7 @@ One of Tarski’s key insights is that the apparatus of satisfaction allows for 
 
 Let us say that a Tarskian theory of truth is a recursive theory, built up in ways similar to the theory of truth for $\mathbf{L}'$. Tarski goes on to demonstrate some key applications of such a theory of truth. A Tarskian theory of truth for a language $\mathbf{L}$ can be used to show that theories in $\mathbf{L}$ are consistent. This was especially important to Tarski, who was concerned the Liar paradox would make theories in languages containing a truth predicate inconsistent.
 
-For more, see Ray 2018 and the entries on axiomatic theories of truth, the Liar paradox, and Tarski’s truth definitions.
+For more, see Ray 2018 and the entries on [axiomatic theories of truth](../t/truth-axiomatic.md), the [Liar paradox](../l/liar-paradox.md), and [Tarski’s truth definitions](../t/tarski-truth.md).
 
 ## 3. Correspondence revisited
 
@@ -222,7 +223,7 @@ For more discussion, see Sher 1999.
 
 Much of the subsequent discussion of Field-style approaches to correspondence has focused on the role of representation in these views. Field’s own (1972) discussion relies on a causal relation between terms and their referents, and a similar relation for satisfaction. These are instances of representation relations. According to representational views, meaningful items, like perhaps thoughts or sentences or their constituents, have their contents in virtue of standing in the right relation to the *things* they represent. On many views, including Field’s, a name stands in such a relation to its bearer, and the relation is a causal one.
 
-The project of developing a naturalist account of the representation relation has been an important one in the philosophy of mind and language. (See the entry on mental representation.) But, it has implications for the theory of truth. Representational views of content lead naturally to correspondence theories of truth. To make this vivid, suppose you hold that sentences or beliefs stand in a representation relation to some objects. It is natural to suppose that for true beliefs or sentences, those objects would be facts. We then have a correspondence theory, with the correspondence relation explicated as a representation relation: a truth bearer is true if it represents a fact.
+The project of developing a naturalist account of the representation relation has been an important one in the philosophy of mind and language. (See the entry on [mental representation](../m/mental-representation.md).) But, it has implications for the theory of truth. Representational views of content lead naturally to correspondence theories of truth. To make this vivid, suppose you hold that sentences or beliefs stand in a representation relation to some objects. It is natural to suppose that for true beliefs or sentences, those objects would be facts. We then have a correspondence theory, with the correspondence relation explicated as a representation relation: a truth bearer is true if it represents a fact.
 
 As we have discussed, many contemporary views reject facts, but one can hold a representational view of content without them. One interpretation of Field’s theory is just that. The relations of reference and satisfaction are representation relations, and truth for sentences is determined compositionally in terms of those representation relations, and the nature of the objects they represent. If we have such relations, we have the building blocks for a correspondence theory without facts. Field (1972)[^field-1972] anticipated a naturalist reduction of the representation via a causal theory, but any view that accepts representation relations for truth bearers or their constituents can provide a similar theory of truth. (See Jackson 2006 and Lynch 2009 for further discussion.)[^jackson-2006][^lynch-2009]
 
@@ -240,7 +241,7 @@ Armstrong’s primary argument is what he calls the ‘truthmaker argument’. I
 
 In contrast to the approach to correspondence discussed in section 3.1, which offered correspondence with minimal ontological implications, this view returns to the ontological basis of correspondence that was characteristic of the neo-classical theory.
 
-For more on facts, see the entry on facts.
+For more on facts, see the entry on [facts](../f/facts.md).
 
 ### 3.4 Truthmakers
 
@@ -256,7 +257,7 @@ The neo-classical correspondence theory, and Armstrong, cast facts as the approp
 
 As we saw in discussing the neo-classical correspondence theory, truthmaker theories, and fact-like theories in particular, raise a number of issues. One which has been discussed at length, for instance, is whether there are *negative facts*. Negative facts would be the truthmakers for negated sentences. Russell (1956)[^russell-1956] notoriously expresses ambivalence about whether there are negative facts. Armstrong (1997)[^armstrong-1997] rejects them, while Beall (2000)[^beall-2000], Cameron (2008)[^cameron-2008], and Jago (2018)[^jago-2018] defend them.
 
-Truthmaker theory has been the subject of a great deal of recent discussion. See, for instance, the overview in Asay 2023, Cameron 2018, the papers in Beebee and Dodd 2005, and the entry on truthmakers.
+Truthmaker theory has been the subject of a great deal of recent discussion. See, for instance, the overview in Asay 2023, Cameron 2018, the papers in Beebee and Dodd 2005, and the entry on [truthmakers](../t/truthmakers.md).
 
 Another recent focus of attention has been on truthmaker semantics. This area explores how fact-like truthmakers (and falsitymakers) can provide a framework for hyperintensional semantics. This has applications in logic, as perhaps first noted by van Fraassen (1969)[^fraassen-1969] and extensively developed by Fine (e.g., 2017) and Yablo (2014)[^yablo-2014]. For an overview of applications to linguistics, see Champollion 2024. Views here can be quite subtle. For instance, in a great deal of work (reviewed in Fine 2017)[^fine-2017], Fine has expressed skepticism about truthmaking as a guide to metaphysics. His focus, along with collaborators (e.g., Fine & Jago 2019), is on the semantics of hyperintensionality, and the logics that go with it.
 
@@ -287,7 +288,7 @@ We have thus turned on its head the relation of truth to metaphysics we saw in o
 
 In light of our discussion in section 1.1.1, we should pause to note that the connection between realism and the correspondence theory of truth is not absolute. When Moore and Russell held the identity theory of truth, they were most certainly realists. The right kind of metaphysics of propositions can support a realist view, as can a metaphysics of facts. The modern form of realism we have been discussing here seeks to avoid basing itself on such particular ontological commitments, and so prefers to rely on the kind of correspondence-without-facts approach discussed in section 3.1. This is not to say that realism will be devoid of ontological commitments, but the commitments will flow from whichever specific claims about some subject-matter are taken to be true.
 
-For more on realism and truth, see Fumerton 2002 and the entry on realism.
+For more on realism and truth, see Fumerton 2002 and the entry on [realism](../r/realism.md).
 
 ### 4.2 Anti-realism and truth
 
@@ -305,7 +306,7 @@ Anti-realism of the Dummettian sort is not a descendant of the coherence theory 
 
 Anti-realist theories of truth, like the realist ones we discussed in section 4.1, can generally make use of the Tarskian apparatus. Convention T, in particular, does not discriminate between realist and anti-realist notions of truth. Likewise, the base clauses of a Tarskian recursive theory are given as disquotation principles, which are neutral between realist and anti-realist understandings of notions like reference. As we saw with the correspondence theory, giving a full account of the nature of truth will generally require more than the Tarskian apparatus itself. How an anti-realist is to explain the basic concepts that go into a Tarskian theory is a delicate matter. As Dummett and Wright have investigated in great detail, it appears that the background logic in which the theory is developed will have to be non-classical.
 
-For more on anti-realism and truth, see Shieh 2018, the papers in Greenough and Lynch 2006, and the entry on realism.
+For more on anti-realism and truth, see Shieh 2018, the papers in Greenough and Lynch 2006, and the entry on [realism](../r/realism.md).
 
 ### 4.3 Anti-realism and pragmatism
 
@@ -325,7 +326,7 @@ Such a proposal might suggest there are multiple concepts of truth, or that the 
 
 Like all functional role concepts, truth must be realized, and according to Lynch it may be realized in different ways in different settings. Such multiple realizability has been one of the hallmarks of functional role concepts discussed in the philosophy of mind. For instance, Lynch suggests that for ordinary claims about material objects, truth might be realized by a correspondence property (which he links to representational views), while for moral claims truth might be manifest by an assertibility property along more anti-realist lines.
 
-For more on pluralism about truth, see Pedersen and Lynch 2018, Pedersen & Wright 2013, and the entry on pluralist theories of truth.
+For more on pluralism about truth, see Pedersen and Lynch 2018, Pedersen & Wright 2013, and the entry on [pluralist theories of truth](../t/truth-pluralist.md).
 
 ## 5. Deflationism
 
@@ -376,17 +377,17 @@ Thus, according to disquotationalists, truth is really a purely logical device, 
 
 ### 5.4 The logical status of the Tarski biconditionals
 
-Looking at the disquotationalist claim that truth is somehow a logical device, and other deflationist views that hold that the Tarski biconditionals are somehow vacuous or constitute a definition, we might ask if the Tarski biconditionals are simply logical truths. The truth predicate would then be a kind of vacuous logical operator, rendering the biconditionals themselves logical truths. For instance, Priest (2007)[^priest-2007] suggests that the Tarski biconditionals are logical truths. To pursue this idea, we might take inspiration from the many combinatory logics that include an identity combinator, or the horizontal stroke in Frege’s logic. (See the entries on on combinatory logic and Frege’s logic.)
+Looking at the disquotationalist claim that truth is somehow a logical device, and other deflationist views that hold that the Tarski biconditionals are somehow vacuous or constitute a definition, we might ask if the Tarski biconditionals are simply logical truths. The truth predicate would then be a kind of vacuous logical operator, rendering the biconditionals themselves logical truths. For instance, Priest (2007)[^priest-2007] suggests that the Tarski biconditionals are logical truths. To pursue this idea, we might take inspiration from the many combinatory logics that include an identity combinator, or the horizontal stroke in Frege’s logic. (See the entries on on [combinatory logic](../l/logic-combinatory.md) and [Frege’s logic](../f/frege-logic.md).)
 
 An especially well-developed version of this idea comes from Zalta (2014)[^zalta-2014], who argues that the Tarski biconditionals are not only logical truths, but they are even tautologies. It takes some set-up to make this claim. In brief, one role of truth is to allow sentences to also function as terms, which can be arguments of predicates. In ordinary language, we see this with the operator ‘that’, which turns the sentence $\ulcorner \phi \urcorner$ into the term $\ulcorner \textrm{that-}\phi \urcorner $, which then combines with the truth predicate to make a sentence that is equivalent to $\ulcorner \phi \urcorner$. If we assume our logic includes lambda-binders (*λ*), we can see these functions as being carried out by a zero-place *λ*-binder, which in effect allows sentences to simultaneously function as terms. But conversely, these terms are themselves zero-place, and so can function as sentences. The result, according to Zalta, is that we can reformulate the Tarski biconditionals as having the form $\ulcorner [\lambda \: \phi] \iff \phi \urcorner$. Here, the truth predicate is replaces by a logical operator *λ*. Zalta then argues in detail that the resulting biconditionals are not only logical truths in familiar higher-order logics including *λ*-abstraction, but that they are tautologies according to the standards of higher order logic.
 
-Amongst those broadly sympathetic to deflationism, there is substantial debate over the logical status of the Tarski biconditionals. (Those sympathetic to varieties of the correspondence theory will generally not see the biconditionals as logical truths.) As we have noted, Priest (2007)[^priest-2007] and Zalta (2014)[^zalta-2014] argue in different ways that they are logical truths. In contrast, Cook (2012)[^cook-2012] argues that instances of the Tarski biconditionals cannot all be logical truths, based on some widely accepted ideas about what counts as a logical truth. Though Cook’s argument does not depend on the Liar paradox, some theories surrounding the paradox have to accept that there are false instances of the Tarski biconditionals. (See McGee 1992, and for more background, the entry on the Liar paradox.)[^mcgee-1992] Beall (2021)[^beall-2021] takes a very nuanced view, describing truth as an ‘emergent logical property’. There are a great many issues about logic at play here, including how the Tarski biconditionals are to be formulated, and what the standards for logicality are. For a careful discussion of these matters, see Wyatt 2016.
+Amongst those broadly sympathetic to deflationism, there is substantial debate over the logical status of the Tarski biconditionals. (Those sympathetic to varieties of the correspondence theory will generally not see the biconditionals as logical truths.) As we have noted, Priest (2007)[^priest-2007] and Zalta (2014)[^zalta-2014] argue in different ways that they are logical truths. In contrast, Cook (2012)[^cook-2012] argues that instances of the Tarski biconditionals cannot all be logical truths, based on some widely accepted ideas about what counts as a logical truth. Though Cook’s argument does not depend on the Liar paradox, some theories surrounding the paradox have to accept that there are false instances of the Tarski biconditionals. (See McGee 1992, and for more background, the entry on the [Liar paradox](../l/liar-paradox.md).) Beall (2021)[^beall-2021] takes a very nuanced view, describing truth as an ‘emergent logical property’. There are a great many issues about logic at play here, including how the Tarski biconditionals are to be formulated, and what the standards for logicality are. For a careful discussion of these matters, see Wyatt 2016.
 
-For more on deflationism, see Azzouni 2018 and the entry on the deflationary theory of truth.
+For more on deflationism, see Azzouni 2018 and the entry on the [deflationary theory of truth](../t/truth-deflationary.md).
 
 ### 5.5 Critical response
 
-The critical discussion of deflationism is vast. We refer readers to the entry on the deflationary theory of truth and the overview in Azzouni 2018. A seminal contribution is Gupta 1993. Other noteworthy contributions among many include Halbach 1999, Heck 2004, Ketland 1999, and Shapiro 1998.
+The critical discussion of deflationism is vast. We refer readers to the entry on the [deflationary theory of truth](../t/truth-deflationary.md) and the overview in Azzouni 2018. A seminal contribution is Gupta 1993. Other noteworthy contributions among many include Halbach 1999, Heck 2004, Ketland 1999, and Shapiro 1998.
 
 ## 6. Truth and language
 
@@ -448,7 +449,7 @@ Davidson (1986)[^davidson-1986] thought his view of truth had enough affinity wi
 
 In later work, however, Davidson reconsidered this position. In fact, already in Davidson 1977, he had expressed doubt about any understanding of the role of Tarski’s theory in radical interpretation that involves the kind of representational apparatus relied on by Field (1972)[^field-1972], as we discussed in sections 3.1 and 3.2. In the “Afterthoughts” to Davidson 1986, he also concluded that his view departs too far from the neo-classical coherence theory to be named one. What is important is rather the role of radical interpretation in the theory of content, and its leading to the idea that belief is veridical. These are indeed points connected to coherence, but not to the coherence theory of truth per se. They also comprise a strong form of anti-representationalism. Thus, though he does not advance a coherence theory of truth, he does advance a theory that stands in opposition to the representational variants of the correspondence theory we discussed in section 3.2.
 
-For more on Davidson, see Glanzberg 2013 and the entry on Donald Davidson.
+For more on Davidson, see Glanzberg 2013 and the entry on [Donald Davidson](../d/davidson.md).
 
 ### 6.6 Truth and assertion
 
@@ -466,7 +467,7 @@ Dummett’s original discussion of this idea was partially a criticism of deflat
 
 Whether or not assertion has such constitutive rules is, of course, controversial. But among those who accept that it does, the place of truth in the constitutive rules is itself controversial. The leading alternative, defended by Williamson (1996)[^williamson-1996], is that knowledge, not truth, is fundamental to the constitutive rules of assertion. Williamson defends an account of assertion based on the rule that one must assert only what one knows.
 
-For more on truth and assertion, see the papers in Brown & Cappelen 2011 and the entry on assertion.
+For more on truth and assertion, see the papers in Brown & Cappelen 2011 and the entry on [assertion](../a/assertion.md).
 
 ## References（引用注释）
 
@@ -474,11 +475,7 @@ For more on truth and assertion, see the papers in Brown & Cappelen 2011 and the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/truth/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=truth&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/truth/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truth/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truth&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truth/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -486,7 +483,7 @@ For more on truth and assertion, see the papers in Brown & Cappelen 2011 and the
 
 ## Related Entries
 
-assertion | Davidson, Donald | facts | James, William | liar paradox | logical truth | Peirce, Charles Sanders | realism | Tarski, Alfred: truth definitions | truth: axiomatic theories of | truth: coherence theory of | truth: correspondence theory of | truth: deflationism about | truth: identity theory of | truth: pluralist theories of | truthmakers | truth values
+[assertion](../a/assertion.md) | [Davidson, Donald](../d/davidson.md) | [facts](../f/facts.md) | [James, William](../j/james.md) | [liar paradox](../l/liar-paradox.md) | [logical truth](../l/logical-truth.md) | [Peirce, Charles Sanders](../p/peirce.md) | [realism](../r/realism.md) | [Tarski, Alfred: truth definitions](../t/tarski-truth.md) | [truth: axiomatic theories of](../t/truth-axiomatic.md) | [truth: coherence theory of](../t/truth-coherence.md) | [truth: correspondence theory of](../t/truth-correspondence.md) | [truth: deflationism about](../t/truth-deflationary.md) | [truth: identity theory of](../t/truth-identity.md) | [truth: pluralist theories of](../t/truth-pluralist.md) | [truthmakers](../t/truthmakers.md) | [truth values](../t/truth-values.md)
 
 ### Acknowledgments
 

@@ -1,9 +1,10 @@
 # Time Travel
+
 **First published Thu Nov 14, 2013; substantive revision Fri Mar 22, 2024**
 
 *Smith, Nicholas J.J.*
 
-There is an extensive literature on time travel in both philosophy and physics. Part of the great interest of the topic stems from the fact that reasons have been given both for thinking that time travel is physically possible—and for thinking that it is logically impossible! This entry deals primarily with philosophical issues; issues related to the physics of time travel are covered in the separate entries on time travel and modern physics and time machines. We begin with the definitional question: what is time travel? We then turn to the major objection to the possibility of backwards time travel: the Grandfather paradox. Next, issues concerning causation are discussed—and then, issues in the metaphysics of time and change. We end with a discussion of the question why, if backwards time travel will ever occur, we have not been visited by time travellers from the future.
+There is an extensive literature on time travel in both philosophy and physics. Part of the great interest of the topic stems from the fact that reasons have been given both for thinking that time travel is physically possible—and for thinking that it is logically impossible! This entry deals primarily with philosophical issues; issues related to the physics of time travel are covered in the separate entries on [time travel and modern physics](../t/time-travel-phys.md) and [time machines](../t/time-machine.md). We begin with the definitional question: what is time travel? We then turn to the major objection to the possibility of backwards time travel: the Grandfather paradox. Next, issues concerning causation are discussed—and then, issues in the metaphysics of time and change. We end with a discussion of the question why, if backwards time travel will ever occur, we have not been visited by time travellers from the future.
 
 ## 1. What is Time Travel?
 
@@ -142,10 +143,10 @@ The first thing that we need to do is set up the various metaphysical positions 
 
 We can label some views on the first question as follows. *Eternalism* is the view that past and future times, objects and events are just as real as the present time and present events and objects. *Nowism* is the view that only the present time and present events and objects exist. *Now-and-then-ism* is the view that the past and present exist but the future does not. We can also label some views on the second question. The *A-theory* answers in the affirmative: the flow of time and division of events into past (before now), present (now) and future (after now) are objective features of reality (as opposed to mere features of our experience). Furthermore, they are linked: the objective flow of time arises from the movement, through time, of the objective now (from the past towards the future). The *B-theory* answers in the negative: while we certainly experience now as special, and time as flowing, the B-theory denies that what is going on here is that we are detecting objective features of reality in a way that corresponds transparently to how those features are in themselves. The flow of time and the now are not objective features of reality; they are merely features of our experience. By combining answers to our first and second questions we arrive at positions on the metaphysics of time such as:[^note-26]
 
-- the *block universe* view: eternalism + B-theory
-- the *moving spotlight* view: eternalism + A-theory
-- the *presentist* view: nowism + A-theory
-- the *growing block* view: now-and-then-ism + A-theory.
+* the *block universe* view: eternalism + B-theory
+* the *moving spotlight* view: eternalism + A-theory
+* the *presentist* view: nowism + A-theory
+* the *growing block* view: now-and-then-ism + A-theory.
 
 So much for positions on time itself. Now for some views on temporal objects: objects that exist in (and, in general, change over) time. *Three-dimensionalism* is the view that persons, tables and other temporal objects are three-dimensional entities. On this view, what you see in the mirror is a whole person.[^note-27] Tomorrow, when you look again, you will see the whole person again. On this view, persons and other temporal objects are *wholly present* at every time at which they exist. *Four-dimensionalism* is the view that persons, tables and other temporal objects are four-dimensional entities, extending through three dimensions of space and one dimension of time. On this view, what you see in the mirror is not a whole person: it is just a three-dimensional temporal part of a person. Tomorrow, when you look again, you will see a different such temporal part. Say that an object *persists* through time if it is around at some time and still around at a later time. Three- and four-dimensionalists agree that (some) objects persist, but they differ over how objects persist. According to three-dimensionalists, objects persist by *enduring*: an object persists from *t*₁ to *t*₂ by being wholly present at *t*₁ and *t*₂ and every instant in between. According to four-dimensionalists, objects persist by *perduring*: an object persists from *t*₁ to *t*₂ by having temporal parts at *t*₁ and *t*₂ and every instant in between. Perduring can be usefully compared with being extended in space: a road extends from Melbourne to Sydney not by being wholly located at every point in between, but by having a spatial part at every point in between.
 
@@ -186,19 +187,15 @@ We have seen arguments to the conclusions that time travel is impossible, improb
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-travel). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/time-travel/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=time-travel&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/time-travel/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-travel" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/time-travel/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=time-travel&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/time-travel/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Time Travel](http://www.iep.utm.edu/timetrav/), entry by Joel Hunter (Truckee Meadows Community College) in the *Internet Encyclopedia of Philosophy*.
+* [Time Travel](http://www.iep.utm.edu/timetrav/), entry by Joel Hunter (Truckee Meadows Community College) in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-causation: backward | free will: divine foreknowledge and | identity: over time | location and mereology | temporal parts | time | time machines | time travel: and modern physics
+[causation: backward](../c/causation-backwards.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [identity: over time](../i/identity-time.md) | [location and mereology](../l/location-mereology.md) | [temporal parts](../t/temporal-parts.md) | [time](../t/time.md) | [time machines](../t/time-machine.md) | [time travel: and modern physics](../t/time-travel-phys.md)
 
 ## Notes（原文脚注）
 

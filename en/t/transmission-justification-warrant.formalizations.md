@@ -2,7 +2,7 @@
 
 > （《transmission-justification-warrant》词条补充材料，源：plato.stanford.edu/entries/transmission-justification-warrant/formalizations.html）
 
-#### Supplement to Transmission of Justification and Warrant
+## Supplement to Transmission of Justification and Warrant
 
 ## Bayesian Formalizations of the *Information-Dependence Template*
 

@@ -1,9 +1,10 @@
 # Turing Machines
+
 **First published Mon Sep 24, 2018; substantive revision Wed May 21, 2025**
 
 *De Mol, Liesbeth*
 
-Turing machines, first described by Alan Turing in Turing 1936–7, are simple abstract computational devices intended to help investigate the extent and limitations of what can be computed. Turing’s ‘automatic machines’, as he termed them in 1936, were specifically devised for the computation of real numbers. They were first named ‘Turing machines’ by Alonzo Church in a review of Turing’s paper (Church 1937)[^church-1937]. Today, they are considered to be one of the foundational models of computability and (theoretical) computer science.[^note-1]
+Turing machines, first described by [Alan Turing](../t/turing.md) in Turing 1936–7, are simple abstract computational devices intended to help investigate the extent and limitations of what can be computed. Turing’s ‘automatic machines’, as he termed them in 1936, were specifically devised for the computation of real numbers. They were first named ‘Turing machines’ by Alonzo Church in a review of Turing’s paper (Church 1937)[^church-1937]. Today, they are considered to be one of the foundational models of computability and (theoretical) computer science.[^note-1]
 
 ## 1. Definitions of the Turing Machine
 
@@ -11,7 +12,7 @@ Turing machines, first described by Alan Turing in Turing 1936–7, are simple a
 
 Turing introduced Turing machines in the context of research into the foundations of mathematics. More particularly, he used these abstract devices to prove that there is no effective general method or procedure to solve, calculate or compute every instance of the following problem:
 
-> ***Entscheidungsproblem*** The problem to decide for every statement in first-order logic (the so-called restricted functional calculus, see the entry on classical logic for an introduction) whether or not it is derivable in that logic.
+> ***Entscheidungsproblem*** The problem to decide for every statement in first-order logic (the so-called restricted functional calculus, see the entry on [classical logic](../l/logic-classical.md) for an introduction) whether or not it is derivable in that logic.
 
 Note that in its original form (Hilbert & Ackermann 1928)[^hilbert-1928], the problem was stated in terms of validity rather than derivability. Given Gödel’s completeness theorem (Gödel 1929)[^gödel-1929] proving that there is an effective procedure (or not) for derivability is also a solution to the problem in its validity form. In order to tackle this problem, one needs a formalized notion of “effective procedure” and Turing’s machines were intended to do exactly that.
 
@@ -37,10 +38,7 @@ Note that $T_{\textrm{Simple}}$ will never enter a configuration where it is sca
 
 *Table 2:* Transition table for $T_{\textrm{Simple}}$
 
-|   | $S_0$ | $S_1$ |
-| --- | --- | --- |
-| $q_1$ | $S_{0}\opR q_{2}$ | $S_{0}\opR q_{2}$ |
-| $q_2$ | $S_{1}\opR q_{1}$ | $S_{1}\opR q_{1}$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$S_0$</td> <td>$S_1$</td> </tr> <tr> <td>$q_1$</td> <td>$S_{0}\opR q_{2}$</td> <td>$S_{0}\opR q_{2}$</td> </tr> <tr> <td>$q_2$</td> <td>$S_{1}\opR q_{1}$</td> <td>$S_{1}\opR q_{1}$</td> </tr> </tbody> </table>
 
 Where current definitions of Turing machines usually have only one type of symbols (usually just 0 and 1; it was proven by Shannon that any Turing machine can be reduced to a binary Turing machine (Shannon 1956)[^shannon-1956][^shannon-1956-2]) Turing also considered *computing machines* that use two kinds of symbols: the *figures* which consist entirely of 0s and 1s and the so-called *symbols of the second kind*. These are differentiated on the Turing machine tape by using a system of alternating squares of figures and symbols of the second kind. One sequence of alternating squares contains the figures and is called the sequence of *F*-squares. It contains the *sequence computed by the machine*; the other is called the sequence of *E*-squares. The latter are used to mark *F*-squares and are there to “assist the memory” (Turing 1936–7: 232)[^turing-1936]. The content of the *E*-squares is liable to change. *F*-squares however cannot be changed which means that one cannot implement algorithms whereby earlier computed digits need to be changed. Moreover, the machine will never print a symbol on an *F*-square if the *F*-square preceding it has not been computed yet. This usage of *F* and *E*-squares can be quite useful (see Sec. 2.3) but, as was shown by Emil L. Post, it results in a number of complications (see Sec. 1.2).
 
@@ -71,10 +69,10 @@ Note that Post’s reformulation of the Turing machine is much rooted in (Post 1
 
 Talk of “tape” and a “read-write head” is intended to aid the intuition (and reveals something of the time in which Turing was writing) but plays no important role in the definition of Turing machines. In situations where a formal analysis of Turing machines is required, it is appropriate to spell out the definition of the machinery and program in more mathematical terms. Purely formally a Turing machine can be specified as a quadruple $T = (Q,\Sigma, s, \delta)$ where:
 
-- *Q* is a finite set of states *q*
-- $\Sigma$ is a finite set of symbols
-- *s* is the initial state $s \in Q$
-- *δ* is a transition function determining the next move: $$\delta : (Q \times \Sigma) \rightarrow (\Sigma \times \{L,R\} \times Q)$$
+* *Q* is a finite set of states *q*
+* $\Sigma$ is a finite set of symbols
+* *s* is the initial state $s \in Q$
+* *δ* is a transition function determining the next move: $$\delta : (Q \times \Sigma) \rightarrow (\Sigma \times \{L,R\} \times Q)$$
 
 The transition function for the machine *T* is a function from computation states to computation states. If $\delta(q_i,S_j) = (S_{i,j},D,q_{i,j})$, then when the machine’s state is $q_j$, reading the symbol $S_j$, $T$ replaces $S_j$ by $S_{i,j}$, moves in direction $D \in \{L,R\}$ and goes to state $q_{i,j}$.
 
@@ -82,9 +80,9 @@ The transition function for the machine *T* is a function from computation state
 
 We introduce a representation which allows us to describe the behavior or dynamics of a Turing machine $T_n$, relying on the notation of the *complete configuration* (Turing 1936–7: 232)[^turing-1936] also known today as *instantaneous description* (ID) (Davis 1982: 6)[^davis-1982]. At any stage of the computation of $T_{i}$ its ID is given by:
 
-- (1)the content of the tape, that is, its data word
-- (2)the location of the reading head
-- (3)the machine’s internal state
+* (1)the content of the tape, that is, its data word
+* (2)the location of the reading head
+* (3)the machine’s internal state
 
 So, given some Turing machine *T* which is in state $q_{i}$ scanning the symbol $S_{j}$, its ID is given by $Pq_{i}S_{j}Q$ where *P* and *Q* are the finite words to the left and right hand side of the square containing the symbol $S_{j}$. Figure 1 gives a visual representation of an ID of some Turing machine *T* in state $q_i$ scanning the tape.
 
@@ -104,12 +102,12 @@ $$\begin{matrix} \overline{0}q_1{\bf 0}\overline{0}\\ \overline{0}{\color{blue} 
 
 ## 2. Computing with Turing Machines
 
-As explained in Sec. 1.1, Turing machines were originally intended to formalize the notion of computability in order to tackle a fundamental problem of mathematics. Independently of Turing, Emil Post (Post 1936)[^post-1936] and Alonzo Church (Church 1936) gave a different but logically equivalent formulation (see Sec. 4). Today, most computer scientists agree that Turing’s, or any other logically equivalent, formal notion captures *all* computable problems, viz. it is assumed that for any computable problem, there exists a Turing machine which computes it. This is known as the *Church-Turing thesis*, *Turing’s thesis* (when the reference is only to Turing’s work) or *Church’s thesis* (when the reference is only to Church’s work). Note that this does not say anything about the many basic intensional differences between the broad variety of computationally equivalent formal devices that have been developed since Turing’s time. That is, computability here is interpreted extensionally (what can be computed) and not in an operational manner (how it is being computed) (Martini 2020)[^martini-2020].
+As explained in Sec. 1.1, Turing machines were originally intended to formalize the notion of computability in order to tackle a fundamental problem of mathematics. Independently of Turing, Emil Post (Post 1936)[^post-1936] and [Alonzo Church](../c/church.md) (Church 1936) gave a different but logically equivalent formulation (see Sec. 4). Today, most computer scientists agree that Turing’s, or any other logically equivalent, formal notion captures *all* computable problems, viz. it is assumed that for any computable problem, there exists a Turing machine which computes it. This is known as the *Church-Turing thesis*, *Turing’s thesis* (when the reference is only to Turing’s work) or *Church’s thesis* (when the reference is only to Church’s work). Note that this does not say anything about the many basic [intensional differences](../l/logic-intensional.md) between the broad variety of computationally equivalent formal devices that have been developed since Turing’s time. That is, computability here is interpreted extensionally (what can be computed) and not in an operational manner (how it is being computed) (Martini 2020)[^martini-2020].
 
 The thesis implies that, if accepted, any problem not computable by a Turing machine is not computable by any finite means whatsoever. Indeed, since it was Turing’s ambition to capture “[all] the possible processes which can be carried out in computing a number” (Turing 1936–7: 249)[^turing-1936], it follows that, if we accept Turing’s analysis:
 
-- Any problem not computable by a Turing machine is not “computable” in the absolute sense (at least, absolute relative to humans, see Section 3).
-- For any problem that we believe is computable, we should be able to construct a Turing machine which computes it. To put it in Turing’s wording: It is my contention that [the] operations [of a computing machine] include all those which are used in the computation of a number. (Turing 1936–7: 231)[^turing-1936]
+* Any problem not computable by a Turing machine is not “computable” in the absolute sense (at least, absolute relative to humans, see Section 3).
+* For any problem that we believe is computable, we should be able to construct a Turing machine which computes it. To put it in Turing’s wording: It is my contention that [the] operations [of a computing machine] include all those which are used in the computation of a number. (Turing 1936–7: 231)[^turing-1936]
 
 In this section, examples will be given which illustrate the computational power and boundaries of the Turing machine model. Section 3 then discusses some philosophical implications related to Turing’s thesis with respect to the Turing machine model.
 
@@ -129,18 +127,13 @@ Here the supposed addition machine takes two arguments representing the numbers 
 
 A machine must finish in standard configuration too. There must be a single block of symbols (a sequence of 1s representing some number or a symbol representing another kind of output) and the machine must be scanning the leftmost symbol of that sequence. If the machine correctly computes the function then this block must represent the correct answer.
 
-##### Addition of two numbers *n* and *m*
+#### Addition of two numbers *n* and *m*
 
 Table 4 gives the transition table of a Turing machine $T_{\textrm{Add}_2}$ which adds two natural numbers *n* and *m*. We assume the machine starts in state $q_1$ scanning the leftmost 1 of the $n+1$ 1s representing *n*.
 
 *Table 4:* Transition table for $T_{\textrm{Add}_2}$
 
-|   | 0 | 1 |
-| --- | --- | --- |
-| $q_1$ | / | $0\opR q_2$ |
-| $q_2$ | $1\opR q_3$ | $1\opR q_2$ |
-| $q_3$ | $0\opR q_{4}$ | $1\opL q_3$ |
-| $q_4$ | $/$ | $0\opR q_{\textrm{halt}}$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td style="text-align:center">0</td> <td style="text-align:center">1</td> </tr> <tr> <td>$q_1$</td> <td>/</td> <td>$0\opR q_2$</td> </tr> <tr> <td>$q_2$</td> <td>$1\opR q_3$</td> <td>$1\opR q_2$</td> </tr> <tr> <td>$q_3$</td> <td>$0\opR q_{4}$</td> <td>$1\opL q_3$</td> </tr> <tr> <td>$q_4$</td> <td>$/$</td> <td>$0\opR q_{\textrm{halt}}$</td> </tr> </tbody> </table>
 
 The idea of doing an addition with Turing machines when using unary representation is to shift the leftmost number *n* one square to the right. This is achieved by erasing the leftmost 1 of the $n +1$ 1s (this is done in state $q_1$) and then setting the 0 between the $n+1$ and $m+1$ 1s to 1 (state $q_2$). We then have $n + m + 2$ 1s on the tape and so we still need to erase one additional 1. This is done by erasing the leftmost 1 (states $q_3$ and $q_4$). Figure 4 shows this computation for $3 + 4$.
 
@@ -154,14 +147,7 @@ We can generalize $T_{\textrm{Add}_2}$ to a Turing machine $T_{\textrm{Add}_i}$ 
 
 *Table 5:* Transition table for $T_{\textrm{Add}_i}$
 
-|   | 0 | 1 |
-| --- | --- | --- |
-| $q_1$ | / | $0\opR q_2$ |
-| $q_2$ | $1\opR q_3$ | $1\opR q_2$ |
-| $q_3$ | $0\opL q_{6}$ | $1\opL q_4$ |
-| $q_4$ | $0\opR q_5$ | $1\opL q_4$ |
-| $q_5$ | / | $0\opR q_1$ |
-| $q_6$ | $0\opR q_{\textrm{halt}}$ | $1\opL q_6$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td style="text-align:center">0</td> <td style="text-align:center">1</td> </tr> <tr> <td>$q_1$</td> <td>/</td> <td>$0\opR q_2$</td> </tr> <tr> <td>$q_2$</td> <td>$1\opR q_3$</td> <td>$1\opR q_2$</td> </tr> <tr> <td>$q_3$</td> <td>$0\opL q_{6}$</td> <td>$1\opL q_4$</td> </tr> <tr> <td>$q_4$</td> <td>$0\opR q_5$</td> <td>$1\opL q_4$</td> </tr> <tr> <td>$q_5$</td> <td>/</td> <td>$0\opR q_1$</td> </tr> <tr> <td>$q_6$</td> <td>$0\opR q_{\textrm{halt}}$</td> <td>$1\opL q_6$</td> </tr> </tbody> </table>
 
 The machine $T_{\textrm{Add}_i}$ uses the principle of shifting the addends to the right which was also used for $T_{\textrm{Add}_2}$. More particularly, $T_{add_i}$ computes the sum of $n_1 + 1$, $n_2 + 1$,… $n_i+1$ from left to right, viz. it computes this sum as follows:
 
@@ -175,16 +161,16 @@ Turing’s original paper is concerned with *computable (real) numbers*. A (real
 
 One might wonder however in what sense computation with numbers, viz. calculation, captures *non-numerical* but computable problems and so how Turing machines are supposed to capture *all* general and effective procedures which determine whether something is the case or not. Examples of such problems are:
 
-- “decide for any given *x* whether or not *x* denotes a prime”
-- “decide for any given *x* whether or not *x* is the description of a Turing machine”.
+* “decide for any given *x* whether or not *x* denotes a prime”
+* “decide for any given *x* whether or not *x* is the description of a Turing machine”.
 
 In general, these problems are of the form:
 
-- “decide for any given *x* whether or not *x* has property *X*”
+* “decide for any given *x* whether or not *x* has property *X*”
 
 An important challenge of both theoretical and concrete advances in computing (often at the interface with other disciplines) has become the problem of providing an interpretation of *X* such that it can be tackled computationally. To give just one concrete example, in daily computational practices it might be important to have a method to decide for any digital “source” whether or not it can be trusted and so one needs a computational interpretation of trust.
 
-The *characteristic function* of a predicate is a function which has the value TRUE or FALSE when given appropriate arguments. In order for such functions to be computable, Turing relied on Gödel’s insight that these kind of problems can be encoded as a problem about numbers (See Gödel’s incompleteness theorem and the next Sec. 2.3) In Turing’s wording:
+The *characteristic function* of a predicate is a function which has the value TRUE or FALSE when given appropriate arguments. In order for such functions to be computable, Turing relied on Gödel’s insight that these kind of problems can be encoded as a problem about numbers (See [Gödel’s incompleteness theorem](../g/goedel-incompleteness.md) and the next Sec. 2.3) In Turing’s wording:
 
 > The expression “there is a general process for determining …” has been used [here] […] as equivalent to “there is a machine which will determine …”. This usage can be justified if and only if we can justify our definition of “computable”. For each of these “general process” problems can be expressed as a problem concerning a general process for determining whether a given integer *n* has a property $G(n)$ [e.g. $G(n)$ might mean “*n* is satisfactory” or “*n* is the Gödel representation of a provable formula”], and this is equivalent to computing a number whose *n*-th figure is 1 if $G(n)$ is true and 0 if it is false. (1936–7: 248)
 
@@ -206,15 +192,15 @@ Given some machine $T_n$, Turing’s basic idea is to construct a machine $T_n'$
 
 In other words, $T_n'$ prints out the successive complete configurations of $T_n$ by having the program of $T_n$ written on its tape. Thus, Turing needs a notational method which makes it possible to ‘capture’ two different aspects of a Turing machine on one and the same tape in such a way they can be treated *by the same machine*, viz.:
 
-- (1) its description in terms of *what it should do*—the quintuple notation
-- (2) its description in terms of *what it is doing*—the complete configuration notation
+* (1) its description in terms of *what it should do*—the quintuple notation
+* (2) its description in terms of *what it is doing*—the complete configuration notation
 
 Thus, a first and perhaps most essential step, in the construction of *U* are the quintuple and complete configuration notation and the idea of putting them on the same tape. More particularly, the tape is divided into two regions which we will call the *A* and *B* region here. The *A* region contains a notation of the ‘program’ of $T_n$ and the *B* region a notation for the successive complete configurations of $T_n$. In Turing’s paper they are separated by an additional symbol “::”.
 
 To simplify the construction of *U* and in order to encode any Turing machine as a unique number, Turing develops a third notation which permits to express the quintuples and complete configurations with letters only. This is determined by [Note that we use Turing’s original encoding. Of course, there is a broad variety of possible encodings, including binary encodings]:
 
-- Replacing each state $q_i$ in a quintuple of $T_n$ by $$D\underbrace{A\ldots A}_i,$$ so, for instance $q_3$ becomes $DAAA$.
-- Replacing each symbol $S_{j}$ in a quintuple of $T_n$ by $$D\underbrace{C\ldots C}_j,$$ so, for instance, $S_1$ becomes $DC$.
+* Replacing each state $q_i$ in a quintuple of $T_n$ by $$D\underbrace{A\ldots A}_i,$$ so, for instance $q_3$ becomes $DAAA$.
+* Replacing each symbol $S_{j}$ in a quintuple of $T_n$ by $$D\underbrace{C\ldots C}_j,$$ so, for instance, $S_1$ becomes $DC$.
 
 Using this method, each quintuple of some Turing machine $T_n$ can be expressed in terms of a sequence of capital letters and so the ‘program’ of any machine $T_{n}$ can be expressed by the set of symbols *A, C, D, R, L, N* and ;. This is the so-called *Standard Description* (S.D.) of a Turing machine. Thus, for instance, the S.D. of $T_{\textrm{Simple}}$ is:
 
@@ -222,13 +208,13 @@ Using this method, each quintuple of some Turing machine $T_n$ can be expressed 
 
 This is, essentially, Turing’s version of [Gödel numbering](https://plato.stanford.edu/entries/goedel-incompleteness/sup1.html). Indeed, as Turing shows, one can easily get a numerical description representation or *Description Number* (D.N.) of a Turing machine $T_{n}$ by replacing:
 
-- “A” by “1”
-- “C” by “2”
-- “D” by “3”
-- “L” by “4”
-- “R” by “5”
-- “N” by “6”
-- “;” by “7”
+* “A” by “1”
+* “C” by “2”
+* “D” by “3”
+* “L” by “4”
+* “R” by “5”
+* “N” by “6”
+* “;” by “7”
 
 Thus, the D.N. of $T_{\textrm{Simple}}$ is:
 
@@ -246,34 +232,34 @@ Having a notational method to write the program and successive complete configur
 
 This is achieved by Turing through the construction of a sequence of Turing computable problems such as:
 
-- Finding the leftmost or rightmost occurrence of a sequence of symbols
-- Marking a sequence of symbols by some symbol $a$ (remember that Turing uses two kinds of alternating squares)
-- Comparing two symbol sequences
-- Copying a symbol sequence
+* Finding the leftmost or rightmost occurrence of a sequence of symbols
+* Marking a sequence of symbols by some symbol $a$ (remember that Turing uses two kinds of alternating squares)
+* Comparing two symbol sequences
+* Copying a symbol sequence
 
-Turing develops a notational technique, called *skeleton tables*, for these functions which serves as a kind of shorthand notation for a complete Turing machine table but can be easily used to construct more complicated machines from previous ones. The technique is quite reminiscent of the recursive technique of composition (see: recursive functions).
+Turing develops a notational technique, called *skeleton tables*, for these functions which serves as a kind of shorthand notation for a complete Turing machine table but can be easily used to construct more complicated machines from previous ones. The technique is quite reminiscent of the recursive technique of composition (see: [recursive functions](../r/recursive-functions.md)).
 
 To illustrate how such functions are Turing computable, we discuss one such function in more detail, viz. the compare function. It is constructed on the basis of a number of other Turing computable functions which are built on top of one another. In order to understand how these functions work, remember that Turing used a system of alternating *F* and *E*-squares where the *F*-squares contain the actual quintuples and complete configurations and the *E*-squares are used to mark off certain parts of the machine tape. For the comparing then of two sequences of symbols $W_1$ and $W_2$, each symbol of $W_1$ will be marked by some symbol $a$ and each symbol of $W_2$ will be marked by some symbol *b*.
 
 Turing defined nine different functions to show how the compare function can be computed with Turing machines:
 
-- FIND$(q_{i}, q_{j},a)$: this machine function searches for the leftmost occurrence of $a$. If $a$ is found, the machine moves to state $q_{i}$ else it moves to state $q_{j}$. This is achieved by having the machine first move to the beginning of the tape (indicated by a special mark) and then to have it move right until it finds $a$ or reaches the rightmost symbol on the tape.
-- FINDL$(q_{i}, q_{j},a)$: the same as FIND but after $a$ has been found, the machine moves one square to the left. This is used in functions which need to compute on the symbols in *F*-squares which are marked by symbols $a$ in the *E*-squares.
-- ERASE$(q_{i},q_{j},a)$: the machine computes FIND. If $a$ is found, it erases $a$ and goes to state $q_{i}$ else it goes to state $q_{j}.$
-- ERASE_ALL$(q_j,a) = \textrm{ERASE}(\textrm{ERASE}\_\textrm{ALL}, q_j,a)$: the machines computes ERASE on $a$ repeatedly until all $a$’s have been erased. Then it moves to $q_{j}.$
-- EQUAL$(q_i,q_j,a)$: the machine checks whether or not the current symbol is $a$. If yes, it moves to state $q_i$ else it moves to state $q_j.$
-- CMP_XY$(q_i,q_j,b) = \textrm{FINDL(EQUAL}(q_i,q_j,x), q_j, b)$: whatever the current symbol *x*, the machine computes FINDL on *b* (and so looks for the symbol marked by *b*). If there is a symbol *y* marked with *b*, the machine computes $\textrm{EQUAL}$ on *x* and *y*, else, the machine goes to state $q_j$. In other words, CMP_XY$(q_i,q_j,b)$ compares whether the current symbol is the same as the leftmost symbol marked *b*.
-- COMPARE_MARKED$(q_i,q_j,q_n,a,b)$: the machine checks whether the leftmost symbols marked $a$ and *b* respectively are the same. If there is no symbol marked $a$ nor *b*, the machine goes to state $q_{n}$; if there is a symbol marked $a$ and one marked *b* and they are the same, the machine goes to state $q_i$, else the machine goes to state $q_j$. The function is computed as $\textrm{FINDL(CMP}\_XY(q_i,q_j,b), \textrm{FIND}(q_j,q_n,b),a).$
-- $\textrm{COMPARE}\_\textrm{ERASE}(q_iq_j,q_n,a,b)$: the same as COMPARE_MARKED but when the symbols marked $a$ and *b* are the same, the marks $a$ and *b* are erased. This is achieved by computing $\textrm{ERASE}$ first on $a$ and then on *b*.
-- $\textrm{COMPARE}\_\textrm{ALL}(q_j,q_n,a,b)$ The machine compares the sequences *A* and *B* marked with $a$ and *b* respectively. This is done by repeatedly computing COMPARE_ERASE on $a$ and *b*. If *A* and *B* are equal, all $a$’s and *b*’s will have been erased and the machine moves to state $q_j$, else, it will move to state $q_n$. It is computed by $$\textrm{COMPARE}\_\textrm{ERASE}(\textrm{COMPARE}\_\textrm{ALL}(q_j,q_n,a,b),q_j,q_n,a,b)$$ and so by recursively calling $\textrm{COMPARE}\_\textrm{ALL}$.
+* FIND$(q_{i}, q_{j},a)$: this machine function searches for the leftmost occurrence of $a$. If $a$ is found, the machine moves to state $q_{i}$ else it moves to state $q_{j}$. This is achieved by having the machine first move to the beginning of the tape (indicated by a special mark) and then to have it move right until it finds $a$ or reaches the rightmost symbol on the tape.
+* FINDL$(q_{i}, q_{j},a)$: the same as FIND but after $a$ has been found, the machine moves one square to the left. This is used in functions which need to compute on the symbols in *F*-squares which are marked by symbols $a$ in the *E*-squares.
+* ERASE$(q_{i},q_{j},a)$: the machine computes FIND. If $a$ is found, it erases $a$ and goes to state $q_{i}$ else it goes to state $q_{j}.$
+* ERASE_ALL$(q_j,a) = \textrm{ERASE}(\textrm{ERASE}\_\textrm{ALL}, q_j,a)$: the machines computes ERASE on $a$ repeatedly until all $a$’s have been erased. Then it moves to $q_{j}.$
+* EQUAL$(q_i,q_j,a)$: the machine checks whether or not the current symbol is $a$. If yes, it moves to state $q_i$ else it moves to state $q_j.$
+* CMP_XY$(q_i,q_j,b) = \textrm{FINDL(EQUAL}(q_i,q_j,x), q_j, b)$: whatever the current symbol *x*, the machine computes FINDL on *b* (and so looks for the symbol marked by *b*). If there is a symbol *y* marked with *b*, the machine computes $\textrm{EQUAL}$ on *x* and *y*, else, the machine goes to state $q_j$. In other words, CMP_XY$(q_i,q_j,b)$ compares whether the current symbol is the same as the leftmost symbol marked *b*.
+* COMPARE_MARKED$(q_i,q_j,q_n,a,b)$: the machine checks whether the leftmost symbols marked $a$ and *b* respectively are the same. If there is no symbol marked $a$ nor *b*, the machine goes to state $q_{n}$; if there is a symbol marked $a$ and one marked *b* and they are the same, the machine goes to state $q_i$, else the machine goes to state $q_j$. The function is computed as $\textrm{FINDL(CMP}\_XY(q_i,q_j,b), \textrm{FIND}(q_j,q_n,b),a).$
+* $\textrm{COMPARE}\_\textrm{ERASE}(q_iq_j,q_n,a,b)$: the same as COMPARE_MARKED but when the symbols marked $a$ and *b* are the same, the marks $a$ and *b* are erased. This is achieved by computing $\textrm{ERASE}$ first on $a$ and then on *b*.
+* $\textrm{COMPARE}\_\textrm{ALL}(q_j,q_n,a,b)$ The machine compares the sequences *A* and *B* marked with $a$ and *b* respectively. This is done by repeatedly computing COMPARE_ERASE on $a$ and *b*. If *A* and *B* are equal, all $a$’s and *b*’s will have been erased and the machine moves to state $q_j$, else, it will move to state $q_n$. It is computed by $$\textrm{COMPARE}\_\textrm{ERASE}(\textrm{COMPARE}\_\textrm{ALL}(q_j,q_n,a,b),q_j,q_n,a,b)$$ and so by recursively calling $\textrm{COMPARE}\_\textrm{ALL}$.
 
 In a similar manner, Turing defines the following functions:
 
-- $\textrm{COPY}(q_i,a)$: copy the sequence of symbols marked with $a$’s to the right of the last complete configuration and erase the marks.
-- $\textrm{COPY}_{n}(q_i, a_1,a_2,\ldots ,a_n)$: copy down the sequences marked $a_1$ to $a_n$ to the right of the last complete configuration and erase all marks $a_i.$
-- $\textrm{REPLACE}(q_i, a,b)$: replace all letters $a$ by $b.$
-- $\textrm{MARK}\_\textrm{NEXT}\_\textrm{CONFIG}(q_i,a) $: mark the first configuration $q_iS_j$ to the right of the machine’s head with the letter $a.$
-- $\textrm{FIND}\_\textrm{RIGHT}(q_i,a)$: find the rightmost symbol $a.$
+* $\textrm{COPY}(q_i,a)$: copy the sequence of symbols marked with $a$’s to the right of the last complete configuration and erase the marks.
+* $\textrm{COPY}_{n}(q_i, a_1,a_2,\ldots ,a_n)$: copy down the sequences marked $a_1$ to $a_n$ to the right of the last complete configuration and erase all marks $a_i.$
+* $\textrm{REPLACE}(q_i, a,b)$: replace all letters $a$ by $b.$
+* $\textrm{MARK}\_\textrm{NEXT}\_\textrm{CONFIG}(q_i,a) $: mark the first configuration $q_iS_j$ to the right of the machine’s head with the letter $a.$
+* $\textrm{FIND}\_\textrm{RIGHT}(q_i,a)$: find the rightmost symbol $a.$
 
 Using the basic functions COPY, REPLACE and COMPARE, Turing constructs a universal Turing machine.
 
@@ -283,12 +269,12 @@ Below is an outline of the universal Turing machine indicating how these basic f
 
 where “_” indicates an unmarked *E*-square.
 
-- INIT: To the right of the rightmost quintuple of *T*_*n*, *U* prints ::_:_*D*_*A*_, where _ indicates an unmarked *E*-square.
-- FIND_NEXT_STATE: The machine first marks (1) with *y* the configuration $q_{CC,i}S_{CC,j}$ of the rightmost (and so last) complete configuration computed by *U* in the *B* part of the tape and (2) with *x* the configuration $q_{q,m}S_{q,n}$ of the leftmost quintuple which is not preceded by a marked (with the letter *z*) semicolon in the *A* part of the tape. The two configurations are compared. If they are identical, the machine moves to MARK_OPERATIONS, if not, it marks the semicolon preceding $q_{q,m}S_{q,n}$ with *z* and goes to FIND_NEXT_STATE. This is easily achieved using the function COMPARE_ALL which means that, whatever the outcome of the comparison, the marks *x* and *y* will be erased. For instance, suppose that $T_n = T_{\textrm{Simple}}$ and that the last complete configuration of $T_{\textrm{Simple}}$ as computed by *U* is: $$\tag{1} \label{CC_univ} :\_\underbrace{D\_}_{S_0}\underbrace{D\_C\_}_{S_1}\underbrace{D\_}_{S_0}\textcolor{Sienna}{\underbrace{D\_A\_A\_}_{q_{2}}\underbrace{D\_}_{S_0}} $$ Then *U* will move to region *A* and determine that the corresponding quintuple is: $$\tag{2}\label{quint_univ} \textcolor{Sienna}{\underbrace{D\_A\_A\_}_{q_{2}}\underbrace{D\_}_{S_{0}}}\underbrace{D\_C\_}_{S_1}\underbrace{R\_}\underbrace{D\_A\_}_{q_1}$$
-- MARK_OPERATIONS: The machine *U* marks the operations that it needs to execute in order to compute the next complete configuration of $T_n$. The printing and move (L,R, N) operations are marked with *u* and the next state with *y*. All marks *z* are erased. Continuing with our example, *U* will mark (2) as follows: $$D\_A\_A\_D\_\textcolor{DarkOrchid}{DuCuRu}\textcolor{green}{DyAy}$$
-- MARK_COMPCONFIG: The last complete configuration of $T_n$ as computed by *U* is marked into four regions: the configuration $q_{CC,i}S_{CC,j}$ itself is left unmarked; the symbol just preceding it is marked with an *x* and the remaining symbols to the left or marked with *v*. Finally, all symbols to the right, if any, are marked with *w* and a “:” is printed to the right of the rightmost symbol in order to indicate the beginning of the next complete configuration of $T_n$ to be computed by *U*. Continuing with our example, (1) will be marked as follows by *U*: $$\textcolor{Crimson}{\underbrace{Dv}_{S_0}\underbrace{DvCv}_{S_1}}\textcolor{blue}{\underbrace{Dx}_{S_0}}\underbrace{D\_A\_A\_}_{q_2}\underbrace{D\_}_{S_0}:\_$$ *U* then goes to PRINT
-- PRINT. It is determined if, in the instructions that have been marked in MARK_OPERATIONS, there is an operation Print 0 or Print 1. If that is the case, $0:$ respectively $1:$ is printed to the right of the last complete configuration. This is not a necessary function but Turing insisted on having *U* print out not just the (coded) complete configurations computed by $T_n$ but also the actual (binary) real number computed by $T_n$.
-- PRINT_COMPLETE_CONFIGURATION. *U* prints the next complete configuration and erases all marks *u, v, w, x, y*. It then returns to FIND_NEXT_STATE. *U* first searches for the rightmost letter *u*, to check which move is needed (*R, L, N*) and erases the mark *u* for *R, L, N*. Depending on the value *L, R* or *N* will then write down the next complete configuration by applying COPY$_5$ to *u, v, w, x, y*. The move operation (*L, R, N*) is accounted for by the particular combination of *u, v, w, x, y*: $$\begin{array}{ll} \textrm{When ~} L: & \textrm{COPY}_5(\textrm{FIND}\_\textrm{NEXT}\_\textrm{STATE}, \textcolor{crimson}{v},\textcolor{green}{y},\textcolor{blue}{x},\textcolor{DarkOrchid}{u},\textcolor{RawSienna}{w})\\ \textrm{When ~} R: & \textrm{COPY}_5(\textrm{FIND}\_\textrm{NEXT}\_\textrm{STATE}, \textcolor{crimson}{v},\textcolor{blue}{x},\textcolor{DarkOrchid}{u},\textcolor{green}{y},\textcolor{RawSienna}{w})\\ \textrm{When ~} N: & \textrm{COPY}_5(\textrm{FIND}\_\textrm{NEXT}\_\textrm{STATE}, \textcolor{crimson}{v},\textcolor{blue}{x},\textcolor{green}{y},\textcolor{DarkOrchid}{u},\textcolor{RawSienna}{w}) \end{array}$$ Following our example, since $T_{\textrm{Simple}}$ needs to move right, the new rightmost complete configursiation of $T_{\textrm{Simple}}$ written on the tape of *U* is: $$\textcolor{crimson}{\underbrace{D\_}_{S_0}\underbrace{D\_C\_}_{S_1}}\textcolor{blue}{\underbrace{D\_}_{S_0}}\textcolor{DarkOrchid}{\underbrace{D\_C\_}_{S_1}}\textcolor{green}{\underbrace{D\_A\_}_{q_1}} $$ Since we have that for this complete configuration the square being scanned by $T_{\textrm{Simple}}$ is one that was not included in the previous complete configuration (viz. $T_{\textrm{Simple}}$ has reached beyond the rightmost previous point) the complete configuration as written out by *U* is in fact incomplete. This small defect was corrected by Post (Post 1947)[^post-1947] by including an additional instruction in the function used to mark the complete configuration in the next round.
+* INIT: To the right of the rightmost quintuple of *T*_*n*, *U* prints ::_:_*D*_*A*_, where _ indicates an unmarked *E*-square.
+* FIND_NEXT_STATE: The machine first marks (1) with *y* the configuration $q_{CC,i}S_{CC,j}$ of the rightmost (and so last) complete configuration computed by *U* in the *B* part of the tape and (2) with *x* the configuration $q_{q,m}S_{q,n}$ of the leftmost quintuple which is not preceded by a marked (with the letter *z*) semicolon in the *A* part of the tape. The two configurations are compared. If they are identical, the machine moves to MARK_OPERATIONS, if not, it marks the semicolon preceding $q_{q,m}S_{q,n}$ with *z* and goes to FIND_NEXT_STATE. This is easily achieved using the function COMPARE_ALL which means that, whatever the outcome of the comparison, the marks *x* and *y* will be erased. For instance, suppose that $T_n = T_{\textrm{Simple}}$ and that the last complete configuration of $T_{\textrm{Simple}}$ as computed by *U* is: $$\tag{1} \label{CC_univ} :\_\underbrace{D\_}_{S_0}\underbrace{D\_C\_}_{S_1}\underbrace{D\_}_{S_0}\textcolor{Sienna}{\underbrace{D\_A\_A\_}_{q_{2}}\underbrace{D\_}_{S_0}} $$ Then *U* will move to region *A* and determine that the corresponding quintuple is: $$\tag{2}\label{quint_univ} \textcolor{Sienna}{\underbrace{D\_A\_A\_}_{q_{2}}\underbrace{D\_}_{S_{0}}}\underbrace{D\_C\_}_{S_1}\underbrace{R\_}\underbrace{D\_A\_}_{q_1}$$
+* MARK_OPERATIONS: The machine *U* marks the operations that it needs to execute in order to compute the next complete configuration of $T_n$. The printing and move (L,R, N) operations are marked with *u* and the next state with *y*. All marks *z* are erased. Continuing with our example, *U* will mark (2) as follows: $$D\_A\_A\_D\_\textcolor{DarkOrchid}{DuCuRu}\textcolor{green}{DyAy}$$
+* MARK_COMPCONFIG: The last complete configuration of $T_n$ as computed by *U* is marked into four regions: the configuration $q_{CC,i}S_{CC,j}$ itself is left unmarked; the symbol just preceding it is marked with an *x* and the remaining symbols to the left or marked with *v*. Finally, all symbols to the right, if any, are marked with *w* and a “:” is printed to the right of the rightmost symbol in order to indicate the beginning of the next complete configuration of $T_n$ to be computed by *U*. Continuing with our example, (1) will be marked as follows by *U*: $$\textcolor{Crimson}{\underbrace{Dv}_{S_0}\underbrace{DvCv}_{S_1}}\textcolor{blue}{\underbrace{Dx}_{S_0}}\underbrace{D\_A\_A\_}_{q_2}\underbrace{D\_}_{S_0}:\_$$ *U* then goes to PRINT
+* PRINT. It is determined if, in the instructions that have been marked in MARK_OPERATIONS, there is an operation Print 0 or Print 1. If that is the case, $0:$ respectively $1:$ is printed to the right of the last complete configuration. This is not a necessary function but Turing insisted on having *U* print out not just the (coded) complete configurations computed by $T_n$ but also the actual (binary) real number computed by $T_n$.
+* PRINT_COMPLETE_CONFIGURATION. *U* prints the next complete configuration and erases all marks *u, v, w, x, y*. It then returns to FIND_NEXT_STATE. *U* first searches for the rightmost letter *u*, to check which move is needed (*R, L, N*) and erases the mark *u* for *R, L, N*. Depending on the value *L, R* or *N* will then write down the next complete configuration by applying COPY$_5$ to *u, v, w, x, y*. The move operation (*L, R, N*) is accounted for by the particular combination of *u, v, w, x, y*: $$\begin{array}{ll} \textrm{When ~} L: & \textrm{COPY}_5(\textrm{FIND}\_\textrm{NEXT}\_\textrm{STATE}, \textcolor{crimson}{v},\textcolor{green}{y},\textcolor{blue}{x},\textcolor{DarkOrchid}{u},\textcolor{RawSienna}{w})\\ \textrm{When ~} R: & \textrm{COPY}_5(\textrm{FIND}\_\textrm{NEXT}\_\textrm{STATE}, \textcolor{crimson}{v},\textcolor{blue}{x},\textcolor{DarkOrchid}{u},\textcolor{green}{y},\textcolor{RawSienna}{w})\\ \textrm{When ~} N: & \textrm{COPY}_5(\textrm{FIND}\_\textrm{NEXT}\_\textrm{STATE}, \textcolor{crimson}{v},\textcolor{blue}{x},\textcolor{green}{y},\textcolor{DarkOrchid}{u},\textcolor{RawSienna}{w}) \end{array}$$ Following our example, since $T_{\textrm{Simple}}$ needs to move right, the new rightmost complete configursiation of $T_{\textrm{Simple}}$ written on the tape of *U* is: $$\textcolor{crimson}{\underbrace{D\_}_{S_0}\underbrace{D\_C\_}_{S_1}}\textcolor{blue}{\underbrace{D\_}_{S_0}}\textcolor{DarkOrchid}{\underbrace{D\_C\_}_{S_1}}\textcolor{green}{\underbrace{D\_A\_}_{q_1}} $$ Since we have that for this complete configuration the square being scanned by $T_{\textrm{Simple}}$ is one that was not included in the previous complete configuration (viz. $T_{\textrm{Simple}}$ has reached beyond the rightmost previous point) the complete configuration as written out by *U* is in fact incomplete. This small defect was corrected by Post (Post 1947)[^post-1947] by including an additional instruction in the function used to mark the complete configuration in the next round.
 
 As is clear, Turing’s universal machine indeed requires that program and ‘data’ produced by that program are manipulated interchangeably, viz. the program and its productions are put next to each other and treated in the same manner, as sequences of letters to be copied, marked, erased and compared. Therein lies the combinatorial and textual character of computability as defined by Turing and others (Lassègue and Longo 2012)[^lassègue-2012]. There is nothing magical or mysterious about its computation.
 
@@ -306,8 +292,8 @@ Note that the solvability Hilbert is referring to here concerns solvability of m
 
 So, how can one show, for a particular decision problem $\textrm{D}_i$, that it is not computable? There are two main methods:
 
-- **Indirect proof:** take some problem $\textrm{D}_{\textrm{uncomp}}$ which is already known to be uncomputable and show that the problem “reduces” to $\textrm{D}_{i}$.
-- **Direct proof:** prove the uncomputability of $\textrm{D}_{i}$ directly by assuming some version of the Church-Turing thesis.
+* **Indirect proof:** take some problem $\textrm{D}_{\textrm{uncomp}}$ which is already known to be uncomputable and show that the problem “reduces” to $\textrm{D}_{i}$.
+* **Direct proof:** prove the uncomputability of $\textrm{D}_{i}$ directly by assuming some version of the Church-Turing thesis.
 
 Today, one usually relies on the first method while it is evident that in the absence of a problem $\textrm{D}_{\textrm{uncomp}}$, Turing but also Church and Post (see Sec. 4) had to rely on the direct approach.
 
@@ -338,7 +324,7 @@ It thus follows from the uncomputability of **PRINT?**, that the Entscheidungspr
 
 Given Turing’s focus on computable real numbers, his base decision problem is about determining whether or not some Turing machine will *not* halt and so is not quite the same as the more well-known halting problem:
 
-- **HALT?** The problem to decide for every Turing machine *T* whether or not *T* will halt.
+* **HALT?** The problem to decide for every Turing machine *T* whether or not *T* will halt.
 
 Note that Turing’s problem **PRINT?** is very close to **HALT?** (see Davis 1958: Chapter 5, Theorem 2.3)[^davis-1958].
 
@@ -356,7 +342,7 @@ If we now set $T_i$ to $T_D$ we end up with a contradiction: if $T_D$ halts it m
 
 As is clear from Sections 1.1 and 1.2, there is a variety of definitions of the Turing machine. One can use a quintuple or quadruple notation; one can have different types of symbols or just one; one can have a two-way infinite or a one-way infinite tape; etc. Several other less obvious modifications have been considered and used in the past. These modifications can be of two kinds: generalizations or restrictions. These do not result in “stronger” or “weaker” models. Viz. these modified machines compute no more and no less than the Turing computable functions. This adds to the robustness of the Turing machine definition.
 
-##### Binary machines
+#### Binary machines
 
 In his short 1936 note Post considers machines that either mark or unmark a square which means we have only two symbols $S_0$ and $S_1$ but he did not prove that this formulation captures exactly the Turing computable functions. It was Shannon who proved that for any Turing machine *T* with *n* symbols there is a Turing machine with two symbols that simulates *T* (Shannon 1956)[^shannon-1956][^shannon-1956-2]. He also showed that for any Turing machine with *m* states, there is a Turing machine with only two states that simulates it.
 
@@ -378,27 +364,27 @@ Another variant is to consider Turing machines where the tape is not one-dimensi
 
 ##### Non-deterministic machines
 
-An apparently more radical reformulation of the notion of Turing machine is that of non-deterministic Turing machines. As explained in 1.1, one fundamental condition of Turing’s machines is the so-called determinacy condition, viz. the idea that at any given moment, the machine’s behavior is completely determined by the configuration or state it is in and the symbol it is scanning. Next to these, Turing also mentions the idea of choice machines for which the next state is not completely determined by the state and symbol pair. Instead, some external device makes a random choice of what to do next. Non-deterministic Turing machines are a kind of choice machines: for each state and symbol pair, the non-deterministic machine makes an arbitrary choice between a finite (possibly zero) number of states. Thus, unlike the computation of a deterministic Turing machine, the computation of a non-deterministic machine is a tree of possible configuration paths. One way to visualize the computation of a non-deterministic Turing machine is that the machine spawns an exact copy of itself and the tape for each alternative available transition, and each machine continues the computation. If any of the machines terminates successfully, then the entire computation terminates and inherits that machine’s resulting tape. Notice the word successfully in the preceding sentence. In this formulation, some states are designated as *accepting states* and when the machine terminates in one of these states, then the computation is successful, otherwise the computation is unsuccessful and any other machines continue in their search for a successful outcome. The addition of non-determinism to Turing machines does not alter the extent of Turing-computability. Non-determinism was introduced for finite automata in the paper, Rabin & Scott 1959, where it is also shown that adding non-determinism does not result in more powerful automata. Non-deterministic Turing machines are an important model in the context of computational complexity theory.
+An apparently more radical reformulation of the notion of Turing machine is that of non-deterministic Turing machines. As explained in 1.1, one fundamental condition of Turing’s machines is the so-called determinacy condition, viz. the idea that at any given moment, the machine’s behavior is completely determined by the configuration or state it is in and the symbol it is scanning. Next to these, Turing also mentions the idea of choice machines for which the next state is not completely determined by the state and symbol pair. Instead, some external device makes a random choice of what to do next. Non-deterministic Turing machines are a kind of choice machines: for each state and symbol pair, the non-deterministic machine makes an arbitrary choice between a finite (possibly zero) number of states. Thus, unlike the computation of a deterministic Turing machine, the computation of a non-deterministic machine is a tree of possible configuration paths. One way to visualize the computation of a non-deterministic Turing machine is that the machine spawns an exact copy of itself and the tape for each alternative available transition, and each machine continues the computation. If any of the machines terminates successfully, then the entire computation terminates and inherits that machine’s resulting tape. Notice the word successfully in the preceding sentence. In this formulation, some states are designated as *accepting states* and when the machine terminates in one of these states, then the computation is successful, otherwise the computation is unsuccessful and any other machines continue in their search for a successful outcome. The addition of non-determinism to Turing machines does not alter the extent of Turing-computability. Non-determinism was introduced for finite automata in the paper, Rabin & Scott 1959, where it is also shown that adding non-determinism does not result in more powerful automata. Non-deterministic Turing machines are an important model in the context of [computational complexity theory](../c/computational-complexity.md).
 
 ##### Weak and semi-weak machines
 
 Weak Turing machines are machines where some word over the alphabet is repeated infinitely often to the left and right of the input. Semi-weak machines are machines where some word is repeated infinitely often either to the left or right of the input. These machines are generalizations of the standard model in which the initial tape contains some finite word (possibly nil). They were introduced to determine smaller universal machines. Watanabe was the first to define a universal semi-weak machine with six states and five symbols (Watanabe 1961)[^watanabe-1961]. Recently, a number of researchers have determined several small weak and semi-weak universal Turing machines (e.g., Woods & Neary 2007; Cook 2004)[^cook-2004][^woods-2007]
 
-Besides these variants on the Turing machine model, there are variants that result in models which capture, in some well-defined sense, more than the (Turing)-computable functions. Examples of such models are oracle machines (Turing 1939)[^turing-1939], trial-and-error machines (Putnam 1965)[^putnam-1965], infinite-time Turing machines (Hamkins & Lewis 2008) and accelerating Turing machines (Copeland 2002)[^copeland-2002]. There are various reasons for introducing such “stronger” models. Some are well-known models of computability and recursion theory and are used in the theory of higher-order recursion and relative computability (oracle machines); others, like the accelerating machines, were introduced in the context of supertasks and the idea of providing physical models that “compute” functions which are not Turing-computable. Note however that such models do not provide an *effective* method to solve incomputable problems such as the halting problem. Still others were introduced to offer elaborations to the notion of computation (think of trial-and-error computation) or to provide models that are “closer” to actual computational practices. See also Sec. 3.1.
+Besides these variants on the Turing machine model, there are variants that result in models which capture, in some well-defined sense, more than the (Turing)-computable functions. Examples of such models are oracle machines (Turing 1939)[^turing-1939], trial-and-error machines (Putnam 1965)[^putnam-1965], infinite-time Turing machines (Hamkins & Lewis 2008) and accelerating Turing machines (Copeland 2002)[^copeland-2002]. There are various reasons for introducing such “stronger” models. Some are well-known models of computability and recursion theory and are used in the theory of higher-order recursion and relative computability (oracle machines); others, like the accelerating machines, were introduced in the context of [supertasks](../s/spacetime-supertasks.md) and the idea of providing physical models that “compute” functions which are not Turing-computable. Note however that such models do not provide an *effective* method to solve incomputable problems such as the halting problem. Still others were introduced to offer elaborations to the notion of computation (think of trial-and-error computation) or to provide models that are “closer” to actual computational practices. See also Sec. 3.1.
 
 ## 3. Philosophical Issues Related to Turing Machines
 
 ### 3.1 Human and Machine Computations
 
-In its original context, Turing’s identification between the computable numbers and Turing machines was aimed at proving that the Entscheidungsproblem is *not* a computable problem and so is not a so-called “general process” problem (Turing 1936–7: 248)[^turing-1936]. The basic assumption to be made for this result to be valid is that our “intuitive” notion of computability can be formally defined as Turing computability and so that there are no “computable” problems that are not Turing computable. But what was Turing’s “intuitive” notion of computability and how can we be sure that it really covers all computable problems, and, more generally, all kinds of computations? This is a very basic question in the philosophy of computer science.
+In its original context, Turing’s identification between the computable numbers and Turing machines was aimed at proving that the Entscheidungsproblem is *not* a computable problem and so is not a so-called “general process” problem (Turing 1936–7: 248)[^turing-1936]. The basic assumption to be made for this result to be valid is that our “intuitive” notion of computability can be formally defined as Turing computability and so that there are no “computable” problems that are not Turing computable. But what was Turing’s “intuitive” notion of computability and how can we be sure that it really covers all computable problems, and, more generally, all kinds of computations? This is a very basic question in the [philosophy of computer science](../c/computer-science.md).
 
 At the time Turing was writing his paper, the modern computer was not developed yet and so rephrasings of Turing’s thesis which identify Turing computability with computability by a modern computer are interpretations rather than historically correct statements of Turing’s thesis. The existing computing machines at the time Turing wrote his paper, such as the differential analyzer or desk calculators, were quite restricted in what they could compute and were used in a context of human computational practices (Grier 2007)[^grier-2007]. It is thus not surprising that Turing did not attempt to formalize machine computation but rather human computation and so computable problems in Turing’s paper become computable by human means. This is very explicit in Section 9 of Turing 1936–7 where he shows that Turing machines are a ‘natural’ model of (human) computation by analyzing the process of human computation. The analysis results in a kind of abstract human ‘computor’ who fulfills a set of different conditions that are rooted in Turing’s recognition of a set of human limitations which restrict what we can compute (of our sensory apparatus but also of our mental apparatus). This ‘computor’ computes (real) numbers on an infinite one-dimensional tape divided into squares [Note: Turing assumed that the reduction of the 2-dimensional character of the paper a human mathematician usually works on “is not essential of computation” (Turing 1936–7: 249)[^turing-1936]]. It has the following restrictions (Gandy 1988; Sieg 1994)[^gandy-1988][^sieg-1994]:
 
-- **Determinacy condition D** “The behaviour of the computer at any moment is determined by the symbols which they are observing and his ‘state of mind’ at that moment.” (Turing 1936–7: 250)[^turing-1936]
-- **Boundedness condition B1** “there is a bound B to the number of symbols or squares which the computer can observe at one moment. If they wish to observe more, they must use successive observations.” (Turing 1936–7: 250)[^turing-1936]
-- **Boundedness condition B2** “the number of states of mind which need be taken into account is finite” (Turing 1936–7: 250)[^turing-1936]
-- **Locality condition L1** “We may […] assume that the squares whose symbols are changed are always ‘observed’ squares.” (Turing 1936–7: 250)[^turing-1936]
-- **Locality condition L2** “each of the new observed squares is within *L* squares of an immediately previously observed square.” (Turing 1936–7: 250)[^turing-1936]
+* **Determinacy condition D** “The behaviour of the computer at any moment is determined by the symbols which they are observing and his ‘state of mind’ at that moment.” (Turing 1936–7: 250)[^turing-1936]
+* **Boundedness condition B1** “there is a bound B to the number of symbols or squares which the computer can observe at one moment. If they wish to observe more, they must use successive observations.” (Turing 1936–7: 250)[^turing-1936]
+* **Boundedness condition B2** “the number of states of mind which need be taken into account is finite” (Turing 1936–7: 250)[^turing-1936]
+* **Locality condition L1** “We may […] assume that the squares whose symbols are changed are always ‘observed’ squares.” (Turing 1936–7: 250)[^turing-1936]
+* **Locality condition L2** “each of the new observed squares is within *L* squares of an immediately previously observed square.” (Turing 1936–7: 250)[^turing-1936]
 
 It is this so-called “direct appeal to intuition” (1936–7: 249) of Turing’s analysis and resulting model that explain why the Turing machine is today considered by many as the best standard model of computability (for a strong statement of this point of view, see Soare 1996)[^soare-1996]. Indeed, from the above set of conditions one can quite easily derive Turing’s machines. This is achieved basically by analyzing the restrictive conditions into “‘simple operations’ which are so elementary that it is not easy to imagine them further divided” (Turing 1936–7: 250)[^turing-1936].
 
@@ -408,7 +394,7 @@ The focus on human computation in Turing’s analysis of computation, has led re
 
 Strictly speaking, Turing’s thesis is not provable, since it states an identification between a vague and intuitive concept (computability) and a formal definition (Turing machines). By consequence, many have interpreted it as a thesis or as a definition. Alonzo Church very clearly insisted that any such identification should be understood as a definition. Emil Post, in contrast, spoke of a hypothesis and, ultimately, a natural law. Stephen C. Kleene then was the first to use the notion of thesis to accommodate both Church’s and Post’s interpretations (Kleene 1943)[^kleene-1943].
 
-Clearly, the thesis would be refuted if one would be able to provide an intuitively acceptable effective procedure for a task that is not Turing-computable. This far, no such counterexample has been found. Other independently defined notions of computability based on alternative foundations, such as recursive functions have also been shown to be extensionally equivalent to Turing computability. These equivalences between quite different formulations indicate that there is a natural and robust notion of computability underlying our understanding. Given this apparent robustness of our notion of computability, some have proposed to avoid the notion of a thesis altogether and instead propose a set of axioms used to sharpen the informal notion. There are several approaches, most notably, an approach of structural axiomatization where computability itself is axiomatized (Sieg 2008)[^sieg-2008] and one whereby an axiomatization is given from which the Church-Turing thesis can be derived (Dershowitz & Gurevich 2008)[^dershowitz-2008].
+Clearly, the thesis would be refuted if one would be able to provide an intuitively acceptable effective procedure for a task that is not Turing-computable. This far, no such counterexample has been found. Other independently defined notions of computability based on alternative foundations, such as [recursive functions](../r/recursive-functions.md) have also been shown to be extensionally equivalent to Turing computability. These equivalences between quite different formulations indicate that there is a natural and robust notion of computability underlying our understanding. Given this apparent robustness of our notion of computability, some have proposed to avoid the notion of a thesis altogether and instead propose a set of axioms used to sharpen the informal notion. There are several approaches, most notably, an approach of structural axiomatization where computability itself is axiomatized (Sieg 2008)[^sieg-2008] and one whereby an axiomatization is given from which the Church-Turing thesis can be derived (Dershowitz & Gurevich 2008)[^dershowitz-2008].
 
 ## 4. Alternative Historical Models of Computability
 
@@ -416,7 +402,7 @@ Besides the Turing machine, several other models were introduced independently o
 
 ### 4.1 General Recursive Functions
 
-The original formulation of general recursive functions can be found in Gödel 1934, which built on a suggestion by Herbrand. In Kleene 1936 a simpler definition was given and in Kleene 1943 the standard form which uses the so-called minimization or $\mu$-operator was introduced. For more information, see the entry on recursive functions.
+The original formulation of general [recursive functions](../r/recursive-functions.md) can be found in Gödel 1934, which built on a suggestion by Herbrand. In Kleene 1936 a simpler definition was given and in Kleene 1943 the standard form which uses the so-called minimization or $\mu$-operator was introduced. For more information, see the entry on [recursive functions](../r/recursive-functions.md).
 
 Church used the definition of general recursive functions to state his thesis:
 
@@ -426,7 +412,7 @@ In the context of recursive function one uses the notion of recursive solvabilit
 
 ### 4.2 λ-Definability
 
-Church’s λ-calculus has its origin in the papers (Church 1932, 1933)[^church-1932][^church-1933] where he aimed for a logical foundation of mathematics. It was Church’s conviction at that time that this different formal approach might avoid Gödel incompleteness (Sieg 1997: 177)[^sieg-1997]. However, the logical system proposed by Church was proven inconsistent by his two PhD students Stephen C. Kleene and Barkley Rosser and so they started to focus on a subpart of that logic which was basically the λ-calculus. Church, Kleene and Rosser started to λ-define any calculable function they could think of and quite soon Church proposed to define effective calculability in terms of λ-definability. However, it was only after Church, Kleene and Rosser had established that general recursiveness and λ-definability are equivalent that Church announced his thesis publicly and in terms of general recursive functions rather than λ-definability (Davis 1982; Sieg 1997)[^davis-1982][^sieg-1997]. See the supplement on The λ-Calculus and Type Theory to the entry on Alonzo Church.
+Church’s λ-calculus has its origin in the papers (Church 1932, 1933)[^church-1932][^church-1933] where he aimed for a logical foundation of mathematics. It was Church’s conviction at that time that this different formal approach might avoid Gödel incompleteness (Sieg 1997: 177)[^sieg-1997]. However, the logical system proposed by Church was proven inconsistent by his two PhD students Stephen C. Kleene and Barkley Rosser and so they started to focus on a subpart of that logic which was basically the λ-calculus. Church, Kleene and Rosser started to λ-define any calculable function they could think of and quite soon Church proposed to define effective calculability in terms of λ-definability. However, it was only after Church, Kleene and Rosser had established that general recursiveness and λ-definability are equivalent that Church announced his thesis publicly and in terms of general recursive functions rather than λ-definability (Davis 1982; Sieg 1997)[^davis-1982][^sieg-1997]. See the supplement on The λ-Calculus and Type Theory to the entry on [Alonzo Church](../c/church.md).
 
 Today, λ-calculus is considered to be a basic model in the theory of programming.
 
@@ -482,17 +468,17 @@ Turing is today one of the most celebrated figures of computer science. Many con
 
 Today, the Turing machine and its theory are part of the theoretical foundations of computer science. It is a standard reference in research on foundational questions such as:
 
-- What is an algorithm?
-- What is a computation?
-- What is a physical computation?
-- What is an efficient computation?
-- etc.
+* What is an algorithm?
+* What is a computation?
+* What is a physical computation?
+* What is an efficient computation?
+* etc.
 
-It is also one of the main models for research into a broad range of subdisciplines in theoretical computer science such as: variant and minimal models of computability, higher-order computability, computational complexity theory, algorithmic information theory, etc. This significance of the Turing machine model for theoretical computer science has at least two historical roots.
+It is also one of the main models for research into a broad range of subdisciplines in theoretical computer science such as: variant and minimal models of computability, higher-order computability, [computational complexity theory](../c/computational-complexity.md), algorithmic information theory, etc. This significance of the Turing machine model for theoretical computer science has at least two historical roots.
 
 First of all, there is the continuation of the work in mathematical logic from the 1920s and 1930s by people like Martin Davis—who was a student of Post and Church—and Kleene. Within that tradition, Turing’s work was of course well-known and the Turing machine was considered as the best model of computability given. Both Davis and Kleene published a book in the 1950s on these topics (Kleene 1952; Davis 1958)[^davis-1958][^kleene-1952] which soon became standard references not just for early computability theory but also for more theoretical reflections in the late 1950s and 1960s on computing.
 
-Secondly, one sees that in the 1950s there is a need for theoretical models to reflect on the new computing machines, their abilities and limitations and this in a more systematic manner. It is in that context that the theoretical work already done was picked up. One important development is automata theory in which one can situate, amongst others, the development of other machine models like the register machine model or the Wang *B* machine model which are, ultimately, rooted in Turing’s and Post’s machines; there are the minimal machine designs discussed in Section 5.2; and there is the use of Turing machines in the context of what would become the origins of formal language theory, viz the study of different classes of machines with respect to the different “languages” they can recognize and so also their limitations and strengths. It are these more theoretical developments that contributed to the establishment of computational complexity theory in the 1960s. Of course, besides Turing machines, other models also played and play an important role in these developments. Still, within theoretical computer science it is mostly the Turing machine which remains thé model, even today. Indeed, when in 1965 one of the founding papers of computational complexity theory (Hartmanis & Stearns 1965)[^hartmanis-1965] is published, it is the multitape Turing machine which was introduced as the standard model for the computer.
+Secondly, one sees that in the 1950s there is a need for theoretical models to reflect on the new computing machines, their abilities and limitations and this in a more systematic manner. It is in that context that the theoretical work already done was picked up. One important development is automata theory in which one can situate, amongst others, the development of other machine models like the register machine model or the Wang *B* machine model which are, ultimately, rooted in Turing’s and Post’s machines; there are the minimal machine designs discussed in Section 5.2; and there is the use of Turing machines in the context of what would become the origins of formal language theory, viz the study of different classes of machines with respect to the different “languages” they can recognize and so also their limitations and strengths. It are these more theoretical developments that contributed to the establishment of [computational complexity theory](../c/computational-complexity.md) in the 1960s. Of course, besides Turing machines, other models also played and play an important role in these developments. Still, within theoretical computer science it is mostly the Turing machine which remains thé model, even today. Indeed, when in 1965 one of the founding papers of computational complexity theory (Hartmanis & Stearns 1965)[^hartmanis-1965] is published, it is the multitape Turing machine which was introduced as the standard model for the computer.
 
 ### 5.2 Turing Machines and the Modern Computer
 
@@ -534,33 +520,29 @@ Thus one sees that the role of the Turing machine for computer science should be
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=turing-machine). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/turing-machine/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=turing-machine&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/turing-machine/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=turing-machine" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/turing-machine/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=turing-machine&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/turing-machine/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Aaronson, Scott, Mohammad Bavarian, Toby Cubitt, Sabee Grewal, Giulio Gueltrini, Ryan O’Donnell, Marien Raat, 2024, “[Computability Theory of Closed Timelike Curves](https://arxiv.org/abs/1609.05507)”, manuscript available at arXiv.org.
-- “Turing Machines”, *Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/fall2018/entries/turing-machine/](http://plato.stanford.edu/archives/fall2018/entries/turing-machine/)>. [This was the previous entry on Turing Machines in the SEP, written by David Barker-Plummer.].
-- [The Alan Turing Home Page](https://www.turing.org.uk/turing/), maintained by Andrew Hodges
-- [Bletchley Park](https://www.bletchleypark.org.uk/), in the U.K., where, during the Second World War, Alan Turing was involved in code breaking activities at Station X.
+* Aaronson, Scott, Mohammad Bavarian, Toby Cubitt, Sabee Grewal, Giulio Gueltrini, Ryan O’Donnell, Marien Raat, 2024, “[Computability Theory of Closed Timelike Curves](https://arxiv.org/abs/1609.05507)”, manuscript available at arXiv.org.
+* “Turing Machines”, *Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/fall2018/entries/turing-machine/](../t/turing-machine.md)>. [This was the previous entry on Turing Machines in the SEP, written by David Barker-Plummer.].
+* [The Alan Turing Home Page](https://www.turing.org.uk/turing/), maintained by Andrew Hodges
+* [Bletchley Park](https://www.bletchleypark.org.uk/), in the U.K., where, during the Second World War, Alan Turing was involved in code breaking activities at Station X.
 
 ### Busy Beaver
 
-- [Collaborative project on Busy Beavers led by Tristan Stérin.](https://bbchallenge.org/story)
-- [Michael Somos’ page of Busy Beaver references (from archive.org).](https://web.archive.org/web/20161105013714/http://somos.crg4.com:80/bb.html)
+* [Collaborative project on Busy Beavers led by Tristan Stérin.](https://bbchallenge.org/story)
+* [Michael Somos’ page of Busy Beaver references (from archive.org).](https://web.archive.org/web/20161105013714/http://somos.crg4.com:80/bb.html)
 
 ### Artistic projects
 
-- [A poetic proof of the halting problem by Geoff Pullum](http://www.lel.ed.ac.uk/~gpullum/loopsnoop.html)
-- [Illuminated universal Turing machines,](https://www.verostko.com/manchester/manchester.html) an art project by Roman Verostko, a digital art pioneer.
-- [Turing drawings,](https://maximecb.github.io/Turing-Drawings/#) an art project by Maxime Chevalier-Boisvert.
+* [A poetic proof of the halting problem by Geoff Pullum](http://www.lel.ed.ac.uk/~gpullum/loopsnoop.html)
+* [Illuminated universal Turing machines,](https://www.verostko.com/manchester/manchester.html) an art project by Roman Verostko, a digital art pioneer.
+* [Turing drawings,](https://maximecb.github.io/Turing-Drawings/#) an art project by Maxime Chevalier-Boisvert.
 
 ### The Halting Problem
 
-- [Halting problem is solvable (funny)](https://web.archive.org/web/20240523061414/https://www.netfunny.com/rhf/jokes/89q4/halting.760.html)
+* [Halting problem is solvable (funny)](https://web.archive.org/web/20240523061414/https://www.netfunny.com/rhf/jokes/89q4/halting.760.html)
 
 ### Online Turing Machine Simulators
 
@@ -570,18 +552,18 @@ Abstractly speaking, Turing machines are more powerful than any device that can 
 
 There are many Turing machine simulators available online. Here are two browser-based simulators that allow you to play around, built your own machine and store it.
 
-- [Turing machine simulator by Andy Li](https://turingmachine.io/)
-- [Turing machine simulator by Martin Ugarte](https://turingmachinesimulator.com/)
+* [Turing machine simulator by Andy Li](https://turingmachine.io/)
+* [Turing machine simulator by Martin Ugarte](https://turingmachinesimulator.com/)
 
 #### Hardware simulators
 
-- [Turing Machine in the Classic Style](http://aturingmachine.com/), Mike Davey’s physical Turing machine simulator.
-- [Lego of Doom](http://legoofdoom.blogspot.com/), Turing machine simulator using Lego™.
-- [An analysis of the computational complexity of Gisbert Hasenjaeger’s electromechanical Turing machine](https://mural.maynoothuniversity.ie/id/eprint/12409/1/Woods_Wang_2014.pdf). The machine was built in 1963.
+* [Turing Machine in the Classic Style](http://aturingmachine.com/), Mike Davey’s physical Turing machine simulator.
+* [Lego of Doom](http://legoofdoom.blogspot.com/), Turing machine simulator using Lego™.
+* [An analysis of the computational complexity of Gisbert Hasenjaeger’s electromechanical Turing machine](https://mural.maynoothuniversity.ie/id/eprint/12409/1/Woods_Wang_2014.pdf). The machine was built in 1963.
 
 ## Related Entries
 
-Church, Alonzo | Church-Turing Thesis | computability and complexity | computational complexity theory | recursive functions | Turing, Alan
+[Church, Alonzo](../c/church.md) | [Church-Turing Thesis](../c/church-turing.md) | [computability and complexity](../c/computability.md) | [computational complexity theory](../c/computational-complexity.md) | [recursive functions](../r/recursive-functions.md) | [Turing, Alan](../t/turing.md)
 
 ### Acknowledgments
 

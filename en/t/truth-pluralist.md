@@ -1,4 +1,5 @@
 # Pluralist Theories of Truth
+
 **First published Mon Mar 5, 2012; substantive revision Fri Oct 19, 2018**
 
 *Pedersen, Nikolaj Jang Lee Linding, Wright, Cory*
@@ -11,23 +12,23 @@ The plausibility of theories of truth has often been observed to vary, sometimes
 
 The pluralist’s thesis that there are many ways of being true is typically construed as being tantamount to the claim that the number of truth properties is greater than one. However, this basic interpretation,
 
-- (1) there is more than one truth property.
+* (1) there is more than one truth property.
 
 is compatible with both moderate as well as more radical precisifications. According to moderate pluralism, at least one way of being true among the multitude of others is universally shared:
 
-- (2) there is more than one truth property, some of which are had by all true sentences.
+* (2) there is more than one truth property, some of which are had by all true sentences.
 
 According to strong pluralism, however, there is no such universal or common way of being true:
 
-- (3) there is more than one truth property, none of which is had by all true sentences.
+* (3) there is more than one truth property, none of which is had by all true sentences.
 
 Precisifying pluralism about truth in these two ways brings several consequences to the fore. Firstly, both versions of pluralism conflict with strong monism about truth:
 
-- (4) there is exactly one truth property, which is had by all true sentences.
+* (4) there is exactly one truth property, which is had by all true sentences.
 
 Secondly, moderate—but not strong—pluralism is compatible with a moderate version of monism about truth:
 
-- (5) there is one truth property, which is had by all true sentences.
+* (5) there is one truth property, which is had by all true sentences.
 
 (2) and (5) are compatible because (5) does not rule out the possibility that the truth property had by all true sentences might be one among the multitude of truth properties endorsed by the moderate pluralist (i.e., by someone who endorses (2)). Only strong pluralism in (3) entails the denial of the claim that all true sentences are true in the same way. Thus, moderate pluralists and moderate monists can in principle find common ground.
 
@@ -47,19 +48,19 @@ A property is substantive just in case there is more to its nature than what is 
 
 The issue of substantiveness connects with one of the major issues in the truth debate: the rift between deflationary theories of truth and their inflationary counterparts (Horwich 1990; Edwards 2013b; Künne 2003; Sher 2016b; Wyatt 2016; Wyatt & Lynch 2016)[^edwards-2013b][^horwich-1990][^künne-2003][^sher-2016b][^wyatt-2016][^wyatt-2016-2]. A common way to understand the divide between deflationists and inflationists is in terms of the question whether or not truth is a substantive property. Inflationists endorse this idea, while deflationists reject it. More specifically, deflationists and inflationists can be seen as disagreeing over the following claim:
 
-- (6) there exists some property $F$ (coherence, correspondence, etc.) such that any sentence, if true, is so in virtue of being $F$—and this is a fact that is not transparent in the concept of truth.
+* (6) there exists some property $F$ (coherence, correspondence, etc.) such that any sentence, if true, is so in virtue of being $F$—and this is a fact that is not transparent in the concept of truth.
 
 The inflationist accepts (6). According to her, it is not transparent in the concept of truth that being true is a matter of possessing some further property (cohering, corresponding, etc.). This makes truth a substantive property. The deflationist, on the other hand, rejects (6) because she is committed to the idea that everything there is to know about truth is transparent in the concept—which, on the deflationist’s view, is exhausted by the disquotational schema (‘$p$’ is true if, and only if, $p)$, or some principle like it.
 
 Deflationists also tend to reject a further claim about truth’s explanatory role:
 
-- (7) $F$ is necessary and sufficient for explaining the truth of any true sentence $p$.
+* (7) $F$ is necessary and sufficient for explaining the truth of any true sentence $p$.
 
 Inflationists, on the other hand, typically accept both (6) and (7).
 
 Strong and moderate versions of pluralism are perhaps best understood as versions of a non-traditional inflationary theory (for an exception, see Beall 2013; for refinements, see Edwards 2012b and Ferrari & Moruzzi forthcoming)[^beall-2013][^edwards-2012b]. Pluralists side with inflationists on (6) and (7), and so, their views count as inflationary. Yet, traditional inflationary theories are also predominantly monistic. They differ about which property $F$—coherence, identity, superwarrant, correspondence, etc.—truth consists in, but concur that there is precisely one such property:
 
-- (8) there is a single property $F$ and truth consists in a single property $F$.
+* (8) there is a single property $F$ and truth consists in a single property $F$.
 
 The monistic supposition in (8) is tantamount to the claim that there is but one way of being true. In opposing that claim, pluralism counts as non-traditional.
 
@@ -67,7 +68,7 @@ The monistic supposition in (8) is tantamount to the claim that there is but one
 
 Pluralists’ rejection of (8) typically begins by rendering it as a claim about the invariant nature of truth across all regions of discourse (Acton 1935; Wright 1992, 1996; Lynch 2000, 2001; for more on domains see Edwards 2018b; Kim & Pedersen 2018, Wyatt 2013; Yu 2017)[^acton-1935][^edwards-2018b][^kim-2018][^lynch-2000][^lynch-2001][^pedersen-2018][^pedersen-2013][^wright-1992][^wright-1996][^wyatt-2013]. Thus rendered, the claim appears to be at odds with the following observation:
 
-- (9) the plausibility of each inflationist’s candidate for the property $F$ differs across different regions of discourse.
+* (9) the plausibility of each inflationist’s candidate for the property $F$ differs across different regions of discourse.
 
 For example, some theories—such as correspondence theories—seem intuitively plausible when applied to truths about ladders, ladles, and other ordinary objects. However, those theories seem much less convincing when applied to truths about comedy, fashion, ethical mores, numbers, jurisprudential dictates, etc. Conversely, theories that seem intuitively plausible when applied to legal, comic, or mathematical truths—such as those suggesting that the nature of truth is coherence—seem less convincing when applied to truths about the empirical world.
 
@@ -75,7 +76,7 @@ Pluralists typically take traditional inflationary theories of truth to be corre
 
 Pluralists respond to the scope problem by first rejecting (8) and replacing it with:
 
-- (10) truth consists in several properties $F_1 , \ldots ,F_n$.
+* (10) truth consists in several properties $F_1 , \ldots ,F_n$.
 
 With (10), pluralists contend that the nature of truth is not a single property $F$ that is invariant across all regions of discourse; rather the true sentences in different regions of discourse may consist in different properties among the plurality $F_1 , \ldots ,F_n$ that constitute truth’s nature.
 
@@ -95,43 +96,43 @@ A well-known version of platitude-based pluralism is discourse pluralism. The si
 
 Discourse pluralism is frequently associated with Crispin Wright (1992, 1996, 2001)[^wright-1992][^wright-1996][^wright-2001], although others have held similar views (see, e.g., Putnam 1994: 515)[^putnam-1994]. Wright has argued that discourse pluralism is supported by what he calls ‘minimalism’. According to minimalism, compliance with both the disquotational schema and the operator schema,
 
-- (11) ‘$p$’ is true if, and only if, $p$.
-- (12) it is true that $p$ if, and only if, $p$.
+* (11) ‘$p$’ is true if, and only if, $p$.
+* (12) it is true that $p$ if, and only if, $p$.
 
 as well as other ‘parent’ platitudes, is both necessary and sufficient for some term $t_i$ to qualify as expressing a concept worth regarding as TRUTH (1992: 34–5). Wright proposed that the parent platitudes, which basically serve as very superficial formal or syntactic constraints, fall into two subclasses: those connecting truth with assertion (‘transparency’),
 
-- (13) To assert is to present as true.
-- (14) Any attitude to a proposition is an attitude towards its truth.
+* (13) To assert is to present as true.
+* (14) Any attitude to a proposition is an attitude towards its truth.
 
 and those connecting truth with logical operations (‘embedding’),
 
-- (15) Any truth-apt content has a negation which is also truth-apt.
-- (16) Aptitude for truth is preserved under basic logical operations (disjunction, conjunction, etc.).
+* (15) Any truth-apt content has a negation which is also truth-apt.
+* (16) Aptitude for truth is preserved under basic logical operations (disjunction, conjunction, etc.).
 
 Any such term complying with these parent platitudes, regardless of region of discourse, counts as what Wright called a ‘lightweight’ or ‘minimal’ truth predicate. Yet, the establishment of some $t$ as a minimal truth predicate is compatible, argued Wright, with the nature of truth consisting in different things in different domains (2001: 752).
 
 Wright (2001)[^wright-2001] has also suggested that lightweight truth predicates tend to comply with five additional subclasses of platitudes, including those connecting truth with reality (‘correspondence’) and eternity (‘stability’),
 
-- (17) For a sentence to be true is for it to correspond with reality.
-- (18) True sentences accurately reflect how matters stand.
-- (19) To be true is to “tell it like it is”.
-- (20) A sentence is always true if it ever is.
-- (21) Whatever may be asserted truly may be asserted truly at any time.
+* (17) For a sentence to be true is for it to correspond with reality.
+* (18) True sentences accurately reflect how matters stand.
+* (19) To be true is to “tell it like it is”.
+* (20) A sentence is always true if it ever is.
+* (21) Whatever may be asserted truly may be asserted truly at any time.
 
 and those disconnecting truth from epistemic state (‘opacity’), justification (‘contrast’), and scalar degree (‘absoluteness’),
 
-- (22) A thinker may be so situated that a particular truth is beyond her ken.
-- (23) Some truths may never be known.
-- (24) Some truths may be unknowable in principle.
-- (25) A sentence may be true without being justified and vice-versa.
-- (26) Sentences cannot be more or less true.
-- (27) Sentences are completely true if at all.
+* (22) A thinker may be so situated that a particular truth is beyond her ken.
+* (23) Some truths may never be known.
+* (24) Some truths may be unknowable in principle.
+* (25) A sentence may be true without being justified and vice-versa.
+* (26) Sentences cannot be more or less true.
+* (27) Sentences are completely true if at all.
 
 The idea is that $t$ may satisfy additional platitudes beyond these, and in doing so may increase its ‘weight’. For example, some $t_i$ may be a more heavyweight truth predicate than $t_j$ in virtue of satisfying platitudes which entail that truth be evidence-transcendent or that there be mind-independent truth-makers. Finally, differences in what constitutes truth in $D_1 , \ldots ,D_n$ are tracked by differences in the weight of these predicates. In this way, Wright is able to accommodate the intuition that sentences about, e.g., macromolecules in biochemistry are amenable to realist truth in a way that sentences about distributive welfare in ethics may not be.
 
 Distinctions among truth predicates, according to the discourse pluralist, are due to more and less subtle differences among platitudes and principles with which they must comply. For example, assuming that accuracy of reflection is a matter of degree, predicates for truth and truthlikeness diverge because a candidate predicate may comply with either (18) or else either of (26) or (27); to accommodate both, two corollary platitudes must be included to make explicit that accurate reflection in the case of truth is necessarily maximal and that degrees of accuracy are not equivalent to degrees of truth. Indeed, it is not unusual for platitudes to presuppose certain attendant semantic or metaphysical views. For example,
 
-- (28) A sentence may be characterized as true just in case it expresses a true proposition.
+* (28) A sentence may be characterized as true just in case it expresses a true proposition.
 
 requires anti-nominalist commitments, an ontological commitment to propositions, and commitments to the expression relation (translation relations, an account of synonymy, etc.). Discourse pluralists requiring predicates to comply with (28) in order to count as truth-predicates must therefore be prepared to accommodate other claims that go along with (28) as a package-deal.
 
@@ -141,11 +142,11 @@ requires anti-nominalist commitments, an ontological commitment to propositions,
 
 Initially, Lynch’s brand of functionalism attempted to implicitly define the denotation of ‘truth’ using the quasi-formal technique of Ramsification. The technique commences by treating ‘true’ as the theoretical term *τ* issued by the theory $T$ and targeted for implicit definition. Firstly, the platitudes and principles of the theory are amassed $(T: p_1 , \ldots ,p_n)$ so that the $F$-role can be specified holistically. Secondly, a certain subset $A$ of essential platitudes $(p_i , \ldots ,p_k)$ must be extracted from $T$, and are then conjoined. Thirdly, following David Lewis, $T$ is rewritten as
 
-- (29) $R(\tau_1,\ldots , \tau_n , \omicron_1,\ldots , \omicron_n )$
+* (29) $R(\tau_1,\ldots , \tau_n , \omicron_1,\ldots , \omicron_n )$
 
 so as to isolate the *τ*-terms from the non-theoretical (‘old, original, other’) $o$-terms. Fourthly, all instances of ‘true’ and other cognate or closely related *τ*-terms are then replaced by subscripted variables $x_1 , \ldots ,x_n$. The resulting open sentence is prefixed with existential quantifiers to bind them. Next, the Ramsey sentence is embedded in a material biconditional; this allows functionalists to then specify the conditions by which a given truth-apt sentence $p$ has a property that plays the $F$-role:
 
-- (30) $p$ has some property $\varrho_i$ realizing the $F$-role $\equiv \exists x_1 , \ldots ,\exists x_n [R(x_1 , \ldots ,x_n , \omicron_1,\ldots , \omicron_n ) \amp p$ has $x_1$],
+* (30) $p$ has some property $\varrho_i$ realizing the $F$-role $\equiv \exists x_1 , \ldots ,\exists x_n [R(x_1 , \ldots ,x_n , \omicron_1,\ldots , \omicron_n ) \amp p$ has $x_1$],
 
 where, say, the variable $x_1$ is the one that replaced ‘true’. Having specified the conditions under which $p$ has some property realizing $F$, functionalists can then derive another material biconditional stating that $p$ is true iff $p$ has some property realizing the $F$-role.
 
@@ -159,7 +160,7 @@ For pluralists, this compromise may not be good enough, and critics of functiona
 
 The correspondence theory is often invoked as exemplary of traditional monistic theories of truth, and thus as a salient rival to pluralism about truth. Prima facie, however, the two are consistent. The most fundamental principle of any version of the correspondence theory,
 
-- (31) Truth consists in correspondence.
+* (31) Truth consists in correspondence.
 
 specifies what truth consists in. Since it involves no covert commitment about how many ways of being true there are, it does not require denying that there is more than one (Wright & Pedersen 2010)[^pedersen-2010][^wright-2010][^wright-2010-2][^wright-2010-3]. In principle, there may be different ways of consisting in correspondence that yield different ways of being true. Subsequently, whether the two theories turn out to be genuine rivals depends on whether further commitments are made to explicitly rule out pluralism.
 
@@ -171,31 +172,31 @@ Sher’s view can be regarded as a moderate form of pluralism. It combines the i
 
 For Sher, a specific matrix of ‘factors’ determines the unique form of correspondence as well as the correspondence principles that govern our theorizing about them. Which factors are in play depends primarily on the satisfaction conditions of predicates. For example, the form of correspondence for logical truths of the form
 
-- (32) Every $x$ either is or is not self-identical.
+* (32) Every $x$ either is or is not self-identical.
 
 is determined solely by the logical factor, which is reflected by the universality of the union of the set of self-identical things and its complement. Or again, consider the categorical sentences
 
-- (33) Some humans are disadvantaged.
+* (33) Some humans are disadvantaged.
 
 and
 
-- (34) Some humans are vain.
+* (34) Some humans are vain.
 
 Both (33) and (34) involve a logical factor, which is reflected in their standard form as I-statements (i.e., some $S$ are $P)$, as well as the satisfaction conditions of the existential quantifier and copula; a biological factor, which is reflected in the satisfaction conditions for the predicate ‘is human’; and a normative factor, which is reflected in the satisfaction conditions for the predicates ‘is disadvantaged’ and ‘is vain’. But whereas (34) involves a psychological factor, which is reflected in the satisfaction conditions for ‘is vain’, (33) does not. Also, (33) may involve a socioeconomic factor, which is reflected in the satisfaction conditions for ‘is disadvantaged’, whereas (34) does not.
 
 By focusing on subsentential factors instead of supersentential regions of discourse, Sher offers a more fine-grained way to individuate ways in which true sentences correspond. (Sher supposes that we cannot name the correspondent of a given true sentence since there is no single discrete hypostatized entity beyond the $n$-tuples of objects, properties and relations, functions, structures (complexes, configurations), etc. that already populate reality.) The upshot is a putative solution to problems of mixed discourse (see §4 below): the truth of sentences like
 
-- (35) Some humans are disadvantaged and vain.
+* (35) Some humans are disadvantaged and vain.
 
 is determined by all of the above factors, and which is—despite the large overlap—a different kind of truth than either of the atomic sentences (33) and (34), according to Sher.
 
 For their part, Horgan and colleagues propose a twist on the correspondence theorist’s claim that truth consists in a correspondence relation $R$ obtaining between a given truth-bearer and a fact. They propose that there are exactly two species of the relation $R$: ‘direct’ ($R_{dir}$) and ‘indirect correspondence’ ($R_{ind}$), and thus exactly two ways of being true. For Horgan and colleagues, which species of $R$—and thus which way of being true—obtains will depend on the austerity of ontological commitments involved in assessing sentences; in turn, which commitments are involved depends on discursive context and operative semantic standards. For example, an austere ontology commits to only a single extant object: namely, the world (affectionally termed the ‘blobject’). Truths about the blobject, such as
 
-- (36) The world is all that is the case.
+* (36) The world is all that is the case.
 
 if it is one, correspond to it directly. Truths about things other than the blobject correspond to them indirectly. For example, sentences such as
 
-- (37) Online universities are universities.
+* (37) Online universities are universities.
 
 may be true even if the extension of the predicate ‘university’ is—strictly speaking—empty or what is referred to by ‘online universities’ is not in the non-empty extension of ‘university’. In short, $p$ is true$_1$ iff $p$ is $R_{dir}$-related to the blobject given contextually operative standards $c_i, c_j , \ldots ,c_m$. Alternatively, $p$ is true$_2$ iff $p$ is $R_{ind}$-related to non-blobject entities given contextually operative standards $c_j, c_k , \ldots ,c_n$. So, truth always consists in correspondence. But the two types of correspondence imply that there is more than one way of being true.
 
@@ -235,7 +236,7 @@ An alternative conception emphasizes that the criteria should instead be the int
 
 Another objection to pluralism is that it is an inherently instable view: i.e., as soon as the view is formulated, simple reasoning renders it untenable (Pedersen 2006, 2010; see also Tappolet 1997, 2000; Wright 2012)[^pedersen-2006][^pedersen-2010][^tappolet-1997][^tappolet-2000][^wright-2012]. This so-called *instability challenge* can be presented as follows. According to the moderate pluralist, there is more than one truth property $F_1 , \ldots ,F_n$. Yet, given $F_1 , \ldots ,F_n$, it seems we should recognize another truth property:
 
-- (38) $\forall p[F_U (p) \leftrightarrow F_1 (p) \vee \cdots \vee F_n (p)]$.
+* (38) $\forall p[F_U (p) \leftrightarrow F_1 (p) \vee \cdots \vee F_n (p)]$.
 
 Observe that $F_U$ is not merely some property possessed by every $p$ which happens to have one of $F_1 , \ldots ,F_n$. (The property of being a sentence is one such a property, but it poses no trouble to the pluralist.) Rather, $F_U$ must be an alethic property whose extension perfectly positively covaries with the combined extension of the pluralist truth properties $F_1 , \ldots ,F_n$. And since nothing is required for the existence of this new property other than the truth properties already granted by the pluralist, (38) gives a necessary and sufficient condition for $F_U$ to be had by some $p$: a sentence $p$ is $F_U$ just in case $p$ is $F_1 \vee \cdots \vee F_n$. Thus, any sentence that is any of $F_1 , \ldots ,F_n$ may be true in some more generic or universal way, $F_U$. This suggests, at best, that strong pluralism is false, and moderate monism is true; and at worst, there seems to be something instable, or self-refuting, about pluralism.
 
@@ -249,7 +250,7 @@ Even if the sparse conception fails to ground pluralists’ rejection of the exi
 
 The content of some atomic sentences seems to hark exclusively from a particular region of discourse. For instance, ‘lactose is a sugar’ concerns chemical reality, while ‘$7 + 5 = 12$’ is solely about the realm of numbers (and operations on these). Not all discourse is pure or exclusive, however; we often engage in so-called ‘mixed discourse’, in which contents from different regions of discourse are combined. For example, consider:
 
-- (39) Causing pain is bad.
+* (39) Causing pain is bad.
 
 Mixed atomic sentences such as (39) are thought to pose problems for pluralists. It seems to implicate concepts from the physical domain (causation), the mental domain (pain), and the moral domain (badness) (Sher 2005: 321–22)[^sher-2005]. Yet, if pluralism is correct, then in which way is (39) true? Is it true in the way appropriate to talk of the physical, the mental, or the moral? Is it true in neither of these ways, or in all of these three ways, or in some altogether different way?
 
@@ -257,14 +258,14 @@ The source of the problem may be the difficulty in classifying discursive conten
 
 One suggestion is that a mixed atomic sentence $p$ belongs to no particular domain. Another is that it belongs to several (Wyatt 2013)[^wyatt-2013]. Lynch (2005b: 340–41)[^lynch-2005b] suggested paraphrasing mixed atomic sentences as sentences that are classifiable as belonging to particular domains. For example, (39) might be paraphrased as:
 
-- (40) We ought not cause pain.
+* (40) We ought not cause pain.
 
 Unlike (39), the paraphrased (40) appears to be a pure atomic sentence belonging to the domain of morals. This proposal remains underdeveloped, however. It is not at all clear that (40) counts as a felicitous paraphrase of (39), and, more generally, unclear whether all mixed atomic sentences can be paraphrased such that they belong to just one domain without thereby altering their meaning, truth-conditions, or truth-values.
 
 Another possible solution addresses the problem head-on by questioning whether atomic sentences really are mixed, thereby denying the need for any such paraphrases. Consider the following sentences:
 
-- (41) The Mona Lisa is beautiful.
-- (42) Speeding is illegal.
+* (41) The Mona Lisa is beautiful.
+* (42) Speeding is illegal.
 
 Prima facie, what determines the domain-membership of (41) and (42) is the aesthetic and legal predicates ‘is beautiful’ and ‘is illegal’, respectively. It is an aesthetic matter whether the Mona Lisa is beautiful; this is because (41) is true in some way just in case the Mona Lisa falls in the extension of the aesthetic predicate ‘is beautiful’ (and mutatis mutandis for (42)). In the same way, we might take (39) to exclusively belong to the moral domain given that the moral predicate ‘is bad’. (This solution was presented in the first 2012 version of this entry; see Edwards 2018a for later, more detailed treatment.)[^edwards-2018a]
 
@@ -274,7 +275,7 @@ It is crucial to the latter two proposals that any given mixed atomic sentence $
 
 Another related problem pertains to two or more sentences joined by one or more logical connectives, as in
 
-- (43) Killing innocent people is wrong and $7 + 5 = 12$.
+* (43) Killing innocent people is wrong and $7 + 5 = 12$.
 
 Unlike atomic sentences, the mixing here takes place at the sentential rather than sub-sentential level: (43) is a conjunction, which mixes the pure sentence ‘$7 + 5 = 12$’ with the pure sentence ‘killing innocent people is wrong’. (There are, of course, also mixed compounds that involve mixed atomic sentences.) For many theorists, each conjunct seems to be true in a different way, if true at all: the first conjunct in whatever way is appropriate to moral theory, and the second conjunct in whatever way is appropriate to arithmetic. But then, how is the pluralist going to account for the truth of the conjunction (Tappolet 2000: 384)[^tappolet-2000]? Pluralists owe an answer to the question of which way, exactly, a conjunction is true when its conjuncts are true in different ways.
 
@@ -282,16 +283,16 @@ Additional complications arise for pluralists who commit to facts being what mak
 
 Functionalists about truth (e.g., Lynch 2005b: 396–97)[^lynch-2005b] propose to deal with compounds by distinguishing between two kinds of realizers of the $F$-role. The first is an atomic realizer, such that an atomic proposition $p$ is true iff $p$ has a property that realizes the $F$-role. The second is a compound realizer, such that a compound $q * r$ (where $q$ and $r$ may themselves be complex) is true iff
 
-- (44) ${*} = \wedge : q \wedge r$ has the property of being an instance of the truth-function for conjunction with conjuncts that both have a property that realizes the $F$-role.
-- (45) ${*} = \vee : q \vee r$ has the property of being an instance of the truth-function for disjunction with at least one disjunct that has a property that realizes the $F$-role.
-- (46) ${*} = \rightarrow : q \rightarrow r$ has the property of being an instance of the truth-function for material conditional with an antecedent that does not have the property that realizes the $F$-role for its domain or a consequent that has a property that realizes the $F$-role.
+* (44) ${*} = \wedge : q \wedge r$ has the property of being an instance of the truth-function for conjunction with conjuncts that both have a property that realizes the $F$-role.
+* (45) ${*} = \vee : q \vee r$ has the property of being an instance of the truth-function for disjunction with at least one disjunct that has a property that realizes the $F$-role.
+* (46) ${*} = \rightarrow : q \rightarrow r$ has the property of being an instance of the truth-function for material conditional with an antecedent that does not have the property that realizes the $F$-role for its domain or a consequent that has a property that realizes the $F$-role.
 
 The realizers for atomic sentences are properties like correspondence, coherence, and superwarrant. The realizer properties for compounds are special, in the sense that realizer properties for a given kind of compound are only had by compounds of that kind. Witness that each of these compound realizer properties requires any of its bearers to be an instance of a specific truth-function. Pure and mixed compounds are treated equally on this proposal: when true, they are true because they instantiate the truth-function for conjunction, having two or more conjuncts that have a property that realizes the $F$-role (and mutatis mutandis for disjunctions and material conditionals).
 
 However, this functionalist solution to the problem of mixed compounds relies heavily on that theory’s monism—i.e., its insistence that the single role property $F$ is a universal truth property. This might leave one wondering whether a solution is readily available to someone who rejects the existence of such a property. One strategy is simply to identify the truth of conjunctions, disjunctions, and conditionals with the kind of properties specified by (44), (45), and (46), respectively (as opposed to taking them to be realizers of a single truth property). Thus, e.g., the truth of any conjunction simply $is$ to be an instance of the truth-function for conjunction with conjuncts that have the property that plays the $F$-role for them (Kim & Pedersen 2018, Pedersen & Lynch 2018 (Sect. 20.6.2.1). Another strategy is to try to use the resources of multi-valued logic. For example, one can posit an ordered set of designated values for each way of being true $F_1 , \ldots ,F_n$ (perhaps according to their status as ‘heavyweight’ or ‘lightweight’), and then take conjunction to be a minimizing operation and disjunction a maximizing one, i.e., $v(p \wedge q) = \min\{v(p), v(q)\}$ and $v(p \vee q) = \max\{v(p), v(q)\}$. Resultingly, each conjunction and disjunction—whether pure or mixed—will be either true in some way or false in some way straightforwardly determined by the values of the constituents. For example, consider the sentences
 
-- (47) Heat is mean molecular kinetic energy.
-- (48) Manslaughter is a felony.
+* (47) Heat is mean molecular kinetic energy.
+* (48) Manslaughter is a felony.
 
 Suppose that (47) is true in virtue of corresponding to physical reality, while (48) true in virtue of cohering with a body of law; and suppose further that correspondence $(F_1)$ is more ‘heavyweight’ than coherence $(F_2)$. Since conjunction is a minimizing operation and $F_2 \lt F_1$, then ‘heat is mean molecular kinetic energy and manslaughter is a felony’ will be $F_2$. Since disjunction is a maximizing operation, then ‘heat is mean molecular kinetic energy or manslaughter is a felony’ will be $F_1$.
 
@@ -299,7 +300,7 @@ The many-valued solution to the problem of mixed compounds just outlined is form
 
 Edwards (2008)[^edwards-2008] proposed another solution to the problem of mixed conjunctions, the main idea of which is to appeal to the following biconditional schema:
 
-- (49) $p$ is true$_i$ and $q$ is true$_j$ iff $p \wedge q$ is true$_k$.
+* (49) $p$ is true$_i$ and $q$ is true$_j$ iff $p \wedge q$ is true$_k$.
 
 Edwards suggests that pluralists can answer the challenge that mixed conjunctions pose by reading the stated biconditional as having an order of determination: $p \wedge q$ is true$_k$ in virtue of $p$’s being true$_i$ and $q$’s being true$_j$, but not vice-versa. This, he maintains, explains what kind of truth a conjunction $p \wedge q$ has when its conjuncts are true in different ways; for the conjunction is true$_k$ in virtue of having conjuncts that are both true, where it is inessential whether the conjuncts are true in the same way. Truth$_k$ is a further way of being true that depends on the conjuncts being true in some way without reducing to either of them. The property true$_k$ is thus not a generic or universal truth property that applies to the conjuncts as well as the conjunction.
 
@@ -309,9 +310,9 @@ As Cotnoir (2009)[^cotnoir-2009] emphasizes, Edwards’ proposal provides too li
 
 Mixed inferences—inferences involving truth-apt sentences from different domains—appear to be yet another problem for the pluralist (Tappolet 1997, 2000; Pedersen 2006)[^pedersen-2006][^tappolet-1997][^tappolet-2000]. One can illustrate the problem by supposing, with the pluralist, that there are two ways of being true, one of which is predicated of the antecedent of a conditional and the other as its consequent. It can be left open in what way the conditional itself is true. Consider the following inference:
 
-- (50) Satiated dogs are lazy.
-- (51) Our dog is satiated.
-- (52) Our dog is lazy.
+* (50) Satiated dogs are lazy.
+* (51) Our dog is satiated.
+* (52) Our dog is lazy.
 
 This inference would appear to be valid. However, it is not clear that pluralists can account for its validity by relying on the standard characterization of validity as necessary truth preservation from premises to conclusion. Given that the truth properties applicable to respectively (51) and (52) are different, what truth property is preserved in the inference? The pluralist owes an explanation of how the thesis that there are many ways of being true can account for the validity of mixed inferences.
 
@@ -321,19 +322,19 @@ Beall (2000)[^beall-2000] argued that the account of validity used in multi-valu
 
 Alethic terms are useful devices for generalizing. For instance, suppose we wish to state the law of excluded middle. A tedious way would be to produce a long—indeed, infinite—conjunction:
 
-- (53) Everything is either actual or non-actual, and thick or not thick, and red or not red, and …
+* (53) Everything is either actual or non-actual, and thick or not thick, and red or not red, and …
 
 However, given the equivalence schema for propositions,
 
-- (54) The proposition that $p$ is true iff $p$.
+* (54) The proposition that $p$ is true iff $p$.
 
 there is a much shorter formula, which captures what (54) is meant to express by using ‘true’, but without loss of explanatory power (Horwich 1990: 4)[^horwich-1990]:
 
-- (55) Every proposition of the form $\langle$everything is $G$ or not$-G\rangle$ is true.
+* (55) Every proposition of the form $\langle$everything is $G$ or not$-G\rangle$ is true.
 
 Alethic terms are also useful devices for generalizing over what speakers say, as in
 
-- (56) What Chen said is true.
+* (56) What Chen said is true.
 
 The utility of a generalization like (56) is not so much that it eliminates the need to rely on an infinite conjunction, but that it is ‘blind’ (i.e., made under partial ignorance of what was said).
 
@@ -343,23 +344,23 @@ Pluralists seem to have difficulty accounting for truth’s use as a device for 
 
 As is often noted, truth appears to be normative—i.e., a positive standard governing immanent content (Sher 2004: 26)[^sher-2004]. According to one prominent tradition (Engel 2002, 2013; Wedgwood 2002; Boghossian 2003; Shah 2003; Gibbard 2005; Ferrari 2018; Lynch 2009; Whiting 2013)[^boghossian-2003][^engel-2002][^engel-2013][^ferrari-2018][^ferrari-2018-2][^lynch-2009][^shah-2003][^wedgwood-2002][^whiting-2013], truth is a doxastic norm because it is the norm of correctness for belief:
 
-- (57) $\forall p$(a belief that $p$ is correct iff $p$ is true).
+* (57) $\forall p$(a belief that $p$ is correct iff $p$ is true).
 
 Indeed, many take it to be constitutive of belief that its norm of correctness is truth—i.e., part of what makes belief the kind of attitude that it is. If correctness is understood in prescriptive—rather than descriptive—terms, then (57) presumably gives way to the following schema:
 
-- (58) $\forall p$(one ought to believe that $p$ when $p$ is true).
+* (58) $\forall p$(one ought to believe that $p$ when $p$ is true).
 
 A third normative schema linking truth and belief classifies truth as a good of belief (Lynch, 2004a, 2005b: 390, 2009: 10; David 2005)[^david-2005][^lynch-2004a][^lynch-2005b][^lynch-2009]:
 
-- (59) $\forall p$(it is prima facie good to believe that $p$ when $p$ is true).
+* (59) $\forall p$(it is prima facie good to believe that $p$ when $p$ is true).
 
 What these schemas suggest is that the apparent doxastic and assertoric normativity of truth appears to be entirely general, in a manner analogous to which winning appears to be a general norm that applies to any competitive game (Dummett 1978: 8; Lynch 2005b: 390)[^dummett-1978][^lynch-2005b]. Hence, if $p$ is true, then it is correct and good to believe that $p$, and one should believe that $p$—regardless of whether $p$ concerns fashion or physics, comedy or chemistry. And again, the generalized normativity of truth appears to make trouble for pluralists, insofar as the thesis that there are several ways of being true apparently implies a proliferation of doxastic truth norms. Yet, instead of truth being the single normative property mentioned in (57), (58), and (59), the pluralist commits to a wide variety of norms—one for each domain-specific truth property $F_1 , \ldots ,F_n$. For example, for any given trigonometric statement p, it is prima facie good to believe $p$ when $p$ is true in the way appropriate to trigonometry, while the prima facie goodness of believing a truth about antibodies is tied to whatever truth property is apropos to immunology. Hence, whereas the normative aspects of truth seem characterized by unity, pluralism renders disunity.
 
 As before, a concessive response can be given by granting the existence of a disjunctive, universal truth property: the normative property of being $F_1 \vee \cdots \vee F_n$. Although this amounts to an endorsement moderate pluralism, it poses no threat to the importance of the domain-specific norms $F_1 , \ldots ,F_n$, insofar as these properties are explanatorily more basic than the normative property of being $F_1 \vee \cdots \vee F_n$. However, at the same time, they do provide the unity needed to maintain that the predicate *is true* in (57), (58), and (59) denotes a single, universally applicable norm:
 
-- (60) $\forall p$(a belief that $p$ is correct iff $p$ is $F_1 \vee \cdots \vee F_n)$.
-- (61) $\forall p$(one ought to believe $p$ when $p$ is $F_1 \vee \cdots \vee F_n)$.
-- (62) $\forall p$(it is prima facie good to believe that $p$ when $p$ is $F_1 \vee \cdots \vee F_n)$.
+* (60) $\forall p$(a belief that $p$ is correct iff $p$ is $F_1 \vee \cdots \vee F_n)$.
+* (61) $\forall p$(one ought to believe $p$ when $p$ is $F_1 \vee \cdots \vee F_n)$.
+* (62) $\forall p$(it is prima facie good to believe that $p$ when $p$ is $F_1 \vee \cdots \vee F_n)$.
 
 Likewise, functionalists once again respond to the challenge by invoking the monist aspect of their view. There is a single normative property—the property of having a property that realizes the $F$-role—that delivers a uniform understanding of (57), (58), and (59).
 
@@ -369,11 +370,7 @@ Likewise, functionalists once again respond to the challenge by invoking the mon
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-pluralist). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/truth-pluralist/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=truth-pluralist&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/truth-pluralist/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth-pluralist" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truth-pluralist/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truth-pluralist&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/truth-pluralist/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -381,7 +378,7 @@ Likewise, functionalists once again respond to the challenge by invoking the mon
 
 ## Related Entries
 
-ambiguity | cognitivism vs. non-cognitivism, moral | concepts | functionalism | monism | moral anti-realism | multiple realizability | properties | realism | relativism | truth | truth: coherence theory of | truth: correspondence theory of | truth: deflationism about | truth: identity theory of
+[ambiguity](../a/ambiguity.md) | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [concepts](../c/concepts.md) | [functionalism](../f/functionalism.md) | [monism](../m/monism.md) | [moral anti-realism](../m/moral-anti-realism.md) | [multiple realizability](../m/multiple-realizability.md) | [properties](../p/properties.md) | [realism](../r/realism.md) | [relativism](../r/relativism.md) | [truth](../t/truth.md) | [truth: coherence theory of](../t/truth-coherence.md) | [truth: correspondence theory of](../t/truth-correspondence.md) | [truth: deflationism about](../t/truth-deflationary.md) | [truth: identity theory of](../t/truth-identity.md)
 
 [^acton-1935]: Acton, Harry, 1935, “The correspondence theory of truth,” *Proceedings of the* *Aristotelian Society*, 35: 177–194.
 
