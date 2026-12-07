@@ -23,6 +23,7 @@
 """
 
 import json
+import math
 import re
 import subprocess
 import sys
@@ -51,7 +52,7 @@ def classify(old, new):
     if not a or not b:
         return None, ""
     sm = SequenceMatcher(None, a, b)
-    if sm.ratio() == 1.0:
+    if math.isclose(sm.ratio(), 1.0, rel_tol=0.0, abs_tol=1e-12):
         return "pure", "去标点逐字同"
     ops = sm.get_opcodes()
     ins = "".join(a[i1:i2] for tag, i1, i2, _, _ in ops if tag == "insert")

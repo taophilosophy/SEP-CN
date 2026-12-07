@@ -38,6 +38,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
+from tools.common import readable_path, writable_path  # noqa: E402
+
 QUERIES = os.path.join(ROOT, "specs", "008-terminology-campaign", "results", "queries")
 OUTDIR = os.path.join(QUERIES, "termonline-all")
 PROVIDER = "termonline-all"
@@ -90,6 +92,7 @@ def emit(out_path, pool=False, letter=None, table=None, unverified=False):
     """
     from tools import check_terms, cnki_query, registry_azsort
 
+    out_path = str(writable_path(out_path))
     args = type("Args", (), {"from_registry": True, "pool": pool, "terms": []})()
     pairs = cnki_query.collect_terms(args)
     if table:
@@ -108,7 +111,8 @@ def emit(out_path, pool=False, letter=None, table=None, unverified=False):
         variants = [v.strip() for v in display.split("/") if v.strip()]
         for v in variants if len(variants) > 1 else [display]:
             items.append({"row_key": key, "variant": v, "display": v})
-    with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+    target = writable_path(out_path)
+    with target.open("w", encoding="utf-8", newline="\n") as f:
         json.dump(
             {
                 "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -146,7 +150,10 @@ def load_variant_map(map_path):
     """emit 清单 → {norm_key(variant): row_key}；变体冲突取首个并告警。"""
     from tools import cnki_query
 
-    if not map_path or not os.path.exists(map_path):
+    if not map_path:
+        return {}
+    map_path = str(readable_path(map_path))
+    if not os.path.exists(map_path):
         return {}
     data = json.load(open(map_path, encoding="utf-8"))
     vmap, clash = {}, []
@@ -167,6 +174,7 @@ def ingest(in_path, map_path=None):
     """浏览器批次结果 → 凭证 JSON（按 row_key 归并，覆盖写）。"""
     from tools import cnki_query
 
+    in_path = str(readable_path(in_path))
     batch = json.load(open(in_path, encoding="utf-8"))
     results = batch.get("results") if isinstance(batch, dict) else batch
     if not isinstance(results, list):
@@ -222,9 +230,9 @@ def ingest(in_path, map_path=None):
             "error": "; ".join(errs) if errs else None,
             "raw": None,
         }
-        path = os.path.join(OUTDIR, cnki_query.safe_key(key) + ".json")
-        tmp = path + ".tmp"
-        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        path = writable_path(os.path.join(OUTDIR, cnki_query.safe_key(key) + ".json"))
+        tmp = writable_path(str(path) + ".tmp")
+        with tmp.open("w", encoding="utf-8", newline="\n") as f:
             json.dump(record, f, ensure_ascii=False, indent=1)
         os.replace(tmp, path)
         stat[status] += 1

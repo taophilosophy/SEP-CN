@@ -27,6 +27,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import axis_lib as ax  # noqa: E402
+from tools.common import readable_path  # noqa: E402
 
 STATE_DIR = os.path.join(ax.ROOT, "state", "axis")
 TOOLS = os.path.join(ax.ROOT, "tools")
@@ -78,6 +79,7 @@ def load_ja_lexicon():
 
 
 def run_prose(path):
+    path = str(readable_path(path))
     r = subprocess.run(
         [sys.executable, os.path.join(TOOLS, "check_prose.py"), path],
         capture_output=True,

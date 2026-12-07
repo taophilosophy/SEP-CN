@@ -102,8 +102,11 @@ def check_l2(declared, table):
 
 def check_l3(layout):
     bad = []
+    root_real = os.path.realpath(ROOT)
     for e in layout["entries"]:
-        full = os.path.join(ROOT, e["path"])
+        full = os.path.realpath(os.path.join(ROOT, e["path"]))
+        if not (full == root_real or full.startswith(root_real + os.sep)):
+            continue
         if not (e.get("tracked") and os.path.isdir(full)):
             continue
         if e.get("index_exempt"):

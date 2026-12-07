@@ -40,6 +40,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
+from tools.common import readable_path  # noqa: E402
 from tools.register_lib import (  # noqa: E402
     HEADER_WORDS,  # noqa: E402,F401
     PERSON_FILE,
@@ -204,6 +205,7 @@ def render(header, rows, docs, person=False):
 
 def _git_clean(path):
     try:
+        path = str(readable_path(path))
         r = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", path], cwd=ROOT, capture_output=True)
         return r.returncode == 0
     except OSError:

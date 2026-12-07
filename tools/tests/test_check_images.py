@@ -12,6 +12,7 @@ from contextlib import redirect_stdout
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import check_images
+from tools.tests import contained_io
 
 
 class ScanTest(unittest.TestCase):
@@ -28,8 +29,7 @@ class ScanTest(unittest.TestCase):
     def write(self, rel, text):
         full = os.path.join(self.root, rel)
         os.makedirs(os.path.dirname(full), exist_ok=True)
-        with open(full, "w", encoding="utf-8", newline="") as f:
-            f.write(text)
+        contained_io.write_text(full, text, self.root, newline="")
 
     def scan(self):
         buf = io.StringIO()
@@ -154,8 +154,7 @@ class GateTest(unittest.TestCase):
     def write(self, rel, text):
         full = os.path.join(self.root, rel)
         os.makedirs(os.path.dirname(full), exist_ok=True)
-        with open(full, "w", encoding="utf-8", newline="") as f:
-            f.write(text)
+        contained_io.write_text(full, text, self.root, newline="")
 
     def run_gate(self):
         out = os.path.join(self.root, "report.md")

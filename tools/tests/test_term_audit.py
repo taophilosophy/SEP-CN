@@ -13,6 +13,7 @@ from contextlib import redirect_stdout
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import term_audit
+from tools.tests import contained_io
 
 REG = """# 测试登记册
 
@@ -31,8 +32,7 @@ def write_cred(queries, term, status, hits):
     d = os.path.join(queries, "fakeprov")
     os.makedirs(d, exist_ok=True)
     rec = {"key": term, "term": term, "provider": "fakeprov", "status": status, "hits": hits, "error": None}
-    with open(os.path.join(d, term + ".json"), "w", encoding="utf-8") as f:
-        json.dump(rec, f, ensure_ascii=False)
+    contained_io.write_text(os.path.join(d, term + ".json"), json.dumps(rec, ensure_ascii=False), queries)
 
 
 class TermAuditTests(unittest.TestCase):

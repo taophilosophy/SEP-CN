@@ -100,7 +100,10 @@ class _PinnedHTTPSConnection(http.client.HTTPSConnection):
     """把连接钉在已校验的 IP 上，SNI/证书仍用原主机名。"""
 
     def __init__(self, host, ip, timeout):
-        super().__init__(host, 443, timeout=timeout, context=ssl.create_default_context())
+        ctx = ssl.create_default_context()
+        ctx.check_hostname = True
+        ctx.verify_mode = ssl.CERT_REQUIRED
+        super().__init__(host, 443, timeout=timeout, context=ctx)
         self._pinned_ip = ip
 
     def connect(self):

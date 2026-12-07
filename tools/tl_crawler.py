@@ -30,6 +30,7 @@ import argparse
 import json
 import os
 import sys
+import tempfile
 import time
 from datetime import datetime, timezone
 
@@ -41,6 +42,8 @@ except (AttributeError, ValueError, OSError):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
+
+from tools.common import readable_path, writable_path  # noqa: E402
 
 PROFILE = os.path.join(ROOT, "state", "tl-profile")
 STATE = os.path.join(ROOT, "state", "tl-crawl-state.json")
@@ -216,6 +219,7 @@ class Crawler:
 
     # ---- 批次循环 ----
     def run_batch(self, items, out_path, retries=2):
+        out_path = str(writable_path(out_path))
         token = self.token()
         if not token:
             raise SystemExit("未检测到登录令牌：先跑 --login 人工登录")
@@ -287,32 +291,34 @@ class Crawler:
                             flush=True,
                         )
                     time.sleep(self.interval)
-        tmp = out_path + ".tmp"
-        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        tmp = writable_path(str(out_path) + ".tmp")
+        with tmp.open("w", encoding="utf-8", newline="\n") as f:
             json.dump({"results": out}, f, ensure_ascii=False, indent=1)
         os.replace(tmp, out_path)
         return out
 
 
 def _load_state():
-    if os.path.exists(STATE):
+    state = str(readable_path(STATE))
+    if os.path.exists(state):
         try:
-            return json.load(open(STATE, encoding="utf-8"))
+            return json.load(open(state, encoding="utf-8"))
         except (ValueError, OSError):
             pass
     return {"next_offset": 0}
 
 
 def _save_state(offset):
-    os.makedirs(os.path.dirname(STATE), exist_ok=True)
-    tmp = STATE + ".tmp"
-    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+    state = str(writable_path(STATE))
+    os.makedirs(os.path.dirname(state), exist_ok=True)
+    tmp = writable_path(state + ".tmp")
+    with tmp.open("w", encoding="utf-8", newline="\n") as f:
         json.dump(
             {"next_offset": offset, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds")},
             f,
             ensure_ascii=False,
         )
-    os.replace(tmp, STATE)
+    os.replace(tmp, state)
 
 
 def main(argv=None):
@@ -322,7 +328,7 @@ def main(argv=None):
     ap.add_argument("--probe", metavar="TERM", help="单次探测四库形态")
     ap.add_argument("--crawl", action="store_true", help="按队列爬取")
     ap.add_argument("--queue", help="emit 产出的队列 JSON")
-    ap.add_argument("--out-dir", default=os.environ.get("TEMP", "/tmp"))
+    ap.add_argument("--out-dir", default=os.path.join(tempfile.gettempdir(), "sep-tl-crawl"))
     ap.add_argument("--start", type=int, help="起始 offset（默认读断点）")
     ap.add_argument("--size", type=int, default=8, help="每批词数（≤8）")
     ap.add_argument("--batches", type=int, default=1, help="本进程跑几批")

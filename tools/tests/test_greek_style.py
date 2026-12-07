@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspa
 
 from tools.check_math_zh import check_file  # noqa: E402
 from tools.check_pairs import GREEK_LONE_RE, check_counts  # noqa: E402
+from tools.tests import contained_io  # noqa: E402
 
 
 class LoneGreekC10(unittest.TestCase):
@@ -66,10 +67,8 @@ class PairsNormalization(unittest.TestCase):
             os.makedirs(letter)
             slug = "a-foo"
             zh_p = os.path.join(letter, slug + ".md")
-            with open(zh_p, "w", encoding="utf-8") as f:
-                f.write(zh)
-            with open(os.path.join(tmp, "html", "x", slug + ".md"), "w", encoding="utf-8") as f:
-                f.write(yw)
+            contained_io.write_text(zh_p, zh, tmp)
+            contained_io.write_text(os.path.join(tmp, "html", "x", slug + ".md"), yw, tmp)
             issues = []
             check_counts(zh_p, slug, zh, issues)
             return [i for i in issues if i["rule"] == "count-vs-source"]

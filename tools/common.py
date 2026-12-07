@@ -107,6 +107,7 @@ def sha256_bytes(data):
 
 
 def sha256_file(path):
+    path = str(readable_path(path))
     h = hashlib.sha256()
     with open(path, "rb") as f:
         for chunk in iter(lambda: f.read(1 << 16), b""):
@@ -116,6 +117,7 @@ def sha256_file(path):
 
 def read_text(path):
     """UTF-8 无 BOM 读入；容忍带 BOM 的历史文件但返回已剥离内容。"""
+    path = str(readable_path(path))
     with open(path, "rb") as f:
         data = f.read()
     if data.startswith(b"\xef\xbb\xbf"):
@@ -161,7 +163,8 @@ def write_json_verified(path, obj):
     最终读回再比对一次。任一环节不符抛 OSError，绝不留半截文件。
     """
     data = json.dumps(obj, ensure_ascii=False, indent=2).encode("utf-8")
-    directory = os.path.dirname(os.path.abspath(path))
+    path = str(writable_path(path))
+    directory = os.path.dirname(path)
     os.makedirs(directory, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=directory, suffix=".tmp")
     try:
