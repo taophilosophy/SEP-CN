@@ -17,6 +17,7 @@ import unittest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import check_terms
+from tools.tests.contained_io import write_text  # noqa: E402
 
 
 def row(term, nation, years, basis, lineno):
@@ -66,9 +67,12 @@ class PersonTerminalTests(unittest.TestCase):
     def test_nosource_ledger_exempts_but_pending_wins(self):
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, "per-line.jsonl")
-            with open(p, "w", encoding="utf-8") as f:
-                f.write(json.dumps({"key": "LedgerOnly", "v": "NOSOURCE"}, ensure_ascii=False) + "\n")
-                f.write(json.dumps({"key": "Pending", "v": "NOSOURCE"}, ensure_ascii=False) + "\n")
+            write_text(
+                p,
+                json.dumps({"key": "LedgerOnly", "v": "NOSOURCE"}, ensure_ascii=False) + "\n"
+                + json.dumps({"key": "Pending", "v": "NOSOURCE"}, ensure_ascii=False) + "\n",
+                d,
+            )
             check_terms.PERSON_TERMINAL_LEDGERS = ((p, "per-line"),)
             check_terms._PERSON_TERMINAL_CACHE = None
             missing = check_terms.person_missing(ROWS)
@@ -77,13 +81,14 @@ class PersonTerminalTests(unittest.TestCase):
     def test_gnd_none_and_reject_ledgers(self):
         with tempfile.TemporaryDirectory() as d:
             tri = os.path.join(d, "triage.tsv")
-            with open(tri, "w", encoding="utf-8") as f:
-                f.write("键\tverdict\t理由\t候选\n")
-                f.write("LedgerOnly\tnone\t查无\t-\n")
+            write_text(tri, "键\tverdict\t理由\t候选\nLedgerOnly\tnone\t查无\t-\n", d)
             dec = os.path.join(d, "decisions.tsv")
-            with open(dec, "w", encoding="utf-8") as f:
-                f.write("键\t候选名\t生卒\t出生地\t职业\tGND\t判定\t理由\n")
-                f.write("HalfMissing\t某某\t\t\t\t\t同名驳回\t同名异人\n")
+            write_text(
+                dec,
+                "键\t候选名\t生卒\t出生地\t职业\tGND\t判定\t理由\n"
+                "HalfMissing\t某某\t\t\t\t\t同名驳回\t同名异人\n",
+                d,
+            )
             check_terms.PERSON_TERMINAL_LEDGERS = ((tri, "triage"), (dec, "decisions"))
             check_terms._PERSON_TERMINAL_CACHE = None
             missing = check_terms.person_missing(ROWS)

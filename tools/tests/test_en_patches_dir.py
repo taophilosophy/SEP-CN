@@ -26,6 +26,7 @@ from tools import (  # noqa: E402
     check_en_patches,  # noqa: E402
     en_patch_lib,  # noqa: E402
 )
+from tools.tests.contained_io import write_text  # noqa: E402
 
 
 def patch_text(
@@ -84,8 +85,7 @@ class TestPublicProbe(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             for slug, body in (("a", "x Einstein1949b y"), ("b", "no hit"), ("c", "x Einstein1949b y")):
                 os.makedirs(os.path.join(td, slug))
-                with open(os.path.join(td, slug, "index.html"), "w", encoding="utf-8") as f:
-                    f.write(body)
+                write_text(os.path.join(td, slug, "index.html"), body, td)
             hits = check_en_patches.public_hits(["Einstein1949b"], en_root=td)
             self.assertEqual(hits["Einstein1949b"], {"a", "c"})
 
@@ -176,8 +176,7 @@ class TestIndex(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             body = patch_text()
             path = os.path.join(d, "P-900.patch")
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(body)
+            write_text(path, body, d, newline="\n")
             idx = {
                 "schema": "sep-cn-en-patches-dir/1",
                 "count": 1,
@@ -194,11 +193,9 @@ class TestIndex(unittest.TestCase):
                     }
                 ],
             }
-            with open(os.path.join(d, "INDEX.json"), "w", encoding="utf-8", newline="\n") as f:
-                f.write(json.dumps(idx, ensure_ascii=False))
+            write_text(os.path.join(d, "INDEX.json"), json.dumps(idx, ensure_ascii=False), d, newline="\n")
             self.assertEqual(check_en_patches._index_issues(d), [])
-            with open(path, "a", encoding="utf-8", newline="\n") as f:
-                f.write("\n")
+            write_text(path, body + "\n", d, newline="\n")
             issues = check_en_patches._index_issues(d)
             self.assertTrue(any("sha256" in m for m in issues), issues)
 

@@ -21,10 +21,20 @@ import sys
 import time
 from collections import Counter
 from datetime import datetime, timezone
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 RES = os.path.join(ROOT, 'specs', '062-phase12-recheck', 'results')
 ENTRIES = os.path.join(ROOT, 'baseline', 'entries.json')
+
+
+def _write(path, text):
+    """写入前校验目标在仓库根内（Mimosa 路径穿越判据）。"""
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open('w', encoding='utf-8', newline='\n') as fh:
+        fh.write(text)
 
 
 def run(args):
@@ -136,8 +146,7 @@ def main(argv=None):
         code, out, err = run_stream(args)
         fetch_result = {'exit': code, 'json': last_json(out),
                         'tail': (out or err).splitlines()[-3:]}
-        with open(fetch_last, 'w', encoding='utf-8', newline='\n') as fh:
-            fh.write(json.dumps(fetch_result, ensure_ascii=False, indent=1) + '\n')
+        _write(fetch_last, json.dumps(fetch_result, ensure_ascii=False, indent=1) + '\n')
         print('[%s] fetch_all（exit %d）' % ('OK' if code == 0 else 'WARN', code))
     elif os.path.exists(fetch_last):
         fetch_result = json.load(open(fetch_last, encoding='utf-8'))
@@ -212,8 +221,7 @@ def main(argv=None):
               'delta_counts': {k: len(v) for k, v in delta.items()},
               'patches': {'summary': patches, 'review': review},
               'fidelity': fidelity, 'progress': prog}
-    with open(os.path.join(RES, 'phase12-run.json'), 'w', encoding='utf-8', newline='\n') as f:
-        f.write(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
+    _write(os.path.join(RES, 'phase12-run.json'), json.dumps(report, ensure_ascii=False, indent=1) + '\n')
     write_md(report)
     ok = ((patches or {}).get('mismatch', 1) == 0
           and (fidelity or {}).get('issue_total', 1) == 0
@@ -259,8 +267,7 @@ def write_md(r):
     L += ['## 四、判据', '',
           '* 有效＝命中数等于 expect；已修复＝命中 0 且 replace 已存在（可退役）；失配＝其余（转换层会硬失败）。',
           '* 补丁必要性以“上游是否修复”为准；一致性由 INDEX／C2／git apply 三面承载。', '']
-    with open(os.path.join(RES, 'phase12-report.md'), 'w', encoding='utf-8', newline='\n') as fh:
-        fh.write('\n'.join(L))
+    _write(os.path.join(RES, 'phase12-report.md'), '\n'.join(L))
 
 
 if __name__ == '__main__':

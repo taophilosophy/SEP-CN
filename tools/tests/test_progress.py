@@ -11,6 +11,7 @@ import tempfile
 import unittest
 
 from tools import progress
+from tools.tests.contained_io import write_text
 
 
 def _write_ndjson(dirpath, slug, events):
@@ -18,9 +19,7 @@ def _write_ndjson(dirpath, slug, events):
     sub = os.path.join(dirpath, letter)
     os.makedirs(sub, exist_ok=True)
     path = os.path.join(sub, slug + ".ndjson")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        for e in events:
-            f.write(json.dumps(e, ensure_ascii=False) + "\n")
+    write_text(path, "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in events), dirpath, newline="\n")
 
 
 class TestLoadJournal(unittest.TestCase):
@@ -113,16 +112,14 @@ class TestCountSkeletons(unittest.TestCase):
             sub = os.path.join(root, "zh", "a")
             os.makedirs(sub, exist_ok=True)
             body = "# 标题 Title (Author)\n\n" + ("哲学论证的内容段落，足够长以过阈值，" * 12 if has_body else "")
-            with open(os.path.join(sub, slug + ".md"), "w", encoding="utf-8", newline="\n") as f:
-                f.write(body)
+            write_text(os.path.join(sub, slug + ".md"), body, root, newline="\n")
             if kind == "linked":
                 lines.append("* [标题 Title (Author)](a/%s.md)" % slug)
             elif kind == "alias":
                 lines.append("* \\*标题——见别处 (X — see Y)")
             else:
                 lines.append("* \\*分类名")
-        with open(os.path.join(root, "zh", "SUMMARY.md"), "w", encoding="utf-8", newline="\n") as f:
-            f.write("\n".join(lines) + "\n")
+        write_text(os.path.join(root, "zh", "SUMMARY.md"), "\n".join(lines) + "\n", root, newline="\n")
 
     def tearDown(self):
         self._dir.cleanup()
